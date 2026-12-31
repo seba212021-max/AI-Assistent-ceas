@@ -37,9 +37,10 @@ if [ -n "${DATE_PROBA:-}" ]; then
   # fără server: datele instalate rămân, iar butonul de actualizare spune ce s-a întâmplat
   LIM=90 sim launch --terminate-running-process "$W" $ID -ecran date-real -adresa "$A" >/dev/null; sleep 6; foto 4-fara-internet
   LIM=90 sim launch --terminate-running-process "$W" $ID -ecran diagnostic >/dev/null; sleep 5; foto 5-diagnostic
+  [ -f "$AJ/activ.json" ] || { say "descărcarea nu a instalat nimic"; find "$AJ" -type f | head -20; }
   python3 - "$AJ" "$DATE_PROBA/manifest.json" <<'PY' | tee "$OUT/descarcare.txt"
 import hashlib, json, os, sys
-a = json.load(open(sys.argv[1] + "/activ.json")); m = json.load(open(sys.argv[2])); ok = True
+c = sys.argv[1] + "/activ.json"; a = json.load(open(c)) if os.path.exists(c) else {}; m = json.load(open(sys.argv[2])); ok = True
 for p in m["pachete"]:
     f = os.path.join(sys.argv[1], "Pachete", a.get(p["id"], {}).get("fisier", "-")); s = hashlib.sha256(open(f, "rb").read()).hexdigest() if os.path.exists(f) else "lipsește"
     ok &= s == p["sha256"]; print(p["id"], p["versiune"], p["octeti"], "octeți", len(p["parti"]), "bucăți", s, "CORECT" if s == p["sha256"] else "GREȘIT")

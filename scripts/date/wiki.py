@@ -89,18 +89,33 @@ def tabele(t):   # {| ... |}, și imbricate
     if n == 0: r.append(t[i:])
     return "".join(r)
 
+def legatura(m):
+    if FISIER.match(m.group(1)) or re.match(r"^[a-z]{2,3}(-[a-z]+)?:", m.group(1)): return ""
+    return m.group(2).split("|")[-1] or m.group(1).split("#")[0]
+
+def rest(l):
+    """Curăță un rând de marcajele rămase din pagini scrise greșit: legături neînchise, antete de tabel, acolade."""
+    if re.match(r"!|\|", l): return ""   # rând de tabel fără început
+    l = re.sub(r"\[\[\s*:?(?:fișier|fişier|imagine|file|image)\s*:.*", "", l, flags=re.I)
+    l = re.sub(r"\[\[[^\[\]|]{0,80}\|", "", l)
+    l = re.sub(r"\[\[|\]\]|\{\{+|\}\}+|\{\||\|\}", "", l)
+    l = re.sub(r"\b(?:style|colspan|rowspan|align|bgcolor|valign|width|class|scope)\s*=\s*(?:\"[^\"]*\"|[\w#%-]+)\s*\|?", "", l) if re.search(r"\b(?:style|colspan|rowspan|bgcolor)\s*=", l) else l
+    return l.strip()
+
 def curata(t, limba):
     global ENGLEZA; ENGLEZA = limba == "en"
     t = COMENT.sub("", t); t = REF.sub("", t)
     t = re.sub(r"<math[^>]*>(.*?)</math>", lambda m: " " + formula(m.group(1)) + " ", t, flags=re.S | re.I)
     t = BLOC.sub("", t)
+    # legăturile întâi: bara din [[a|b]] ar tăia parametrii șabloanelor și, cu ei, citatele
+    for _ in range(3): t = INTERN.sub(lambda m: m.group() if "{" in m.group() else legatura(m), t)
     for _ in range(8):
         u = SABLON.sub(sablon, t)
         if u == t: break
         t = u
     t = tabele(t); t = re.sub(r"\{\{.*?\}\}", "", t, flags=re.S)
     for _ in range(4):
-        u = INTERN.sub(lambda m: "" if FISIER.match(m.group(1)) or re.match(r"^[a-z]{2,3}(-[a-z]+)?:", m.group(1)) else (m.group(2).split("|")[-1] or m.group(1).split("#")[0]), t)
+        u = INTERN.sub(legatura, t)
         if u == t: break
         t = u
     t = EXTERN.sub(r"\1", t); t = re.sub(r"</?(p|br|div|li|tr)[^>]*>", "\n", t, flags=re.I); t = ETICH.sub("", t)
@@ -122,6 +137,7 @@ def curata(t, limba):
             continue
         if opreste: continue
         l = re.sub(r"^[*#:;]+\s*", lambda m: "• " if m.group()[0] in "*#" else "", l.strip())
+        if "[[" in l or "]]" in l or "{" in l or "}" in l or "=" in l or l[:1] in "!|": l = rest(l)
         if l and not re.fullmatch(r"-{4,}", l) and l not in ("•", "|", "|-", "|}", "}}", "]]") and not l.startswith("|"): corp.append(l)
     gata()
     return sect
@@ -166,7 +182,7 @@ def simplu(v):
         u = SABLON.sub(sablon, v)
         if u == v: break
         v = u
-    for _ in range(3): v = INTERN.sub(lambda m: "" if FISIER.match(m.group(1)) else (m.group(2).split("|")[-1] or m.group(1).split("#")[0]), v)
+    for _ in range(3): v = INTERN.sub(legatura, v)
     v = html.unescape(html.unescape(ETICH.sub("", EXTERN.sub(r"\1", v)))).replace("\u00a0", " ")
     v = re.sub(r"'{2,5}|\([\s,;–-]*\)", "", v); v = re.sub(r"\s+", " ", v); v = re.sub(r"\s+([,;.)])", r"\1", v)
     return re.sub(r"(,\s*){2,}", ", ", v).strip(" ,;*")

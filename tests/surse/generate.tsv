@@ -1,0 +1,276 @@
+# grup|materie|întrebare (replici cu //)|cheie: grupuri cu &, variante cu /, replici cu //; * = se citește|sursa: =expresie Python sau titlul articolului Wikipedia
+S|Matematică|Cât este derivata lui x^3·ln x în x = 1?|1|=3*1*0+1
+S|Matematică|Soluțiile ecuației x^2 - 7x + 10 = 0?|2 & 5|=[x for x in range(20) if x*x-7*x+10==0]
+S|Matematică|Câte submulțimi are o mulțime cu 6 elemente?|64|=2**6
+S|Matematică|Combinări de 9 luate câte 3?|84|=math.comb(9,3)
+S|Matematică|Suma primilor 50 de termeni ai progresiei aritmetice 3, 7, 11?|5050/5.050|=sum(3+4*i for i in range(50))
+S|Matematică|Aria triunghiului cu laturile 13, 14 și 15?|84|=(21*8*7*6)**.5
+S|Matematică|Cel mai mare divizor comun și cel mai mic multiplu comun pentru 84 și 120?|12 & 840|=(math.gcd(84,120),84*120//math.gcd(84,120))
+S|Matematică|Distanța dintre punctele A(1,2) și B(7,10)?|10|=math.dist((1,2),(7,10))
+S|Matematică|Volumul unui con cu raza 3 și înălțimea 4?|12π/37,7/37,699|=math.pi*9*4/3
+S|Matematică|Modulul numărului complex 5 - 12i?|13|=abs(5-12j)
+S|Matematică|Rezolvă inecuația 3x - 7 > 11.|x > 6/(6|=(11+7)/3
+S|Matematică|Cât este log2(40) - log2(5)?|3|=math.log2(8)
+S|Matematică|Cât este sin 150°?|0,5/1/2|=round(math.sin(math.radians(150)),6)
+S|Matematică|Integrala din 3x^2 de la 1 la 3?|26|=27-1
+S|Matematică|Ecuația dreptei prin A(0,1) și B(2,5)?|2x + 1/2x+1/2x - y + 1|=((5-1)/2,1)
+S|Matematică|Dispersia numerelor 2, 4, 4, 4, 5, 5, 7, 9?|4|=statistics.pvariance([2,4,4,4,5,5,7,9])
+S|Matematică|Determinantul matricei cu liniile (3,1), (4,2)?|2|=3*2-1*4
+S|Matematică|Restul împărțirii polinomului x^3 - 2x + 5 la x - 2?|9|=8-4+5
+S|Informatică|Ce complexitate are sortarea prin interclasare?|n log n/n·log n/n logn|Sortare prin interclasare
+S|Informatică|Cum scrii 45 în binar?|101101|=bin(45)
+S|Informatică|Cât înseamnă 1F din hexazecimal în zecimal?|31|=int('1F',16)
+S|Informatică|Ce structură de date funcționează după regula ultimul intrat, primul ieșit?|stiv|Stivă (structură de date)
+S|Informatică|Ce afișează în Python print(len("ceas") * 3)?|12|=len('ceas')*3
+S|Informatică|Câte muchii are un arbore cu 20 de noduri?|19|=20-1
+S|Informatică|Care e diferența dintre TCP și UDP?|tcp & confirm/ordine/livrar/sigur/conexiune|User Datagram Protocol
+S|Informatică|Ce este recursivitatea?|apel/ea insasi/el insusi/sine|Recursivitate
+S|Fizică|Ce forță dă unei mase de 4 kg accelerația 2,5 m/s²?|10 n|=4*2.5
+S|Fizică|Ce energie cinetică are o mașină de 1000 kg la 20 m/s?|200 kj/200000/200.000/200 000|=1000*400/2
+S|Fizică|Ce presiune exercită o coloană de apă de 5 m?|50 kpa/49/50000/50.000/50 000|=1000*9.81*5
+S|Fizică|Rezistența echivalentă pentru 6 Ω și 3 Ω legate în paralel?|2|=6*3/9
+S|Fizică|Ce spune legea lui Arhimede?|dezlocui/dislocui|Legea lui Arhimede
+S|Fizică|Perioada unui pendul de 1 m pe Pământ?|2 s/2,0/2,01|=2*math.pi*(1/9.81)**.5
+S|Fizică|De ce este cerul albastru?|imprasti/difuz|Cer
+S|Fizică|Cu ce viteză se propagă lumina în vid?|299.792/299 792/300.000/300 000/3·10|Viteza luminii
+S|Fizică|Ce lungime de undă are un sunet de 680 Hz la viteza de 340 m/s?|0,5|=340/680
+S|Fizică|Ce temperatură are zero absolut în grade Celsius?|273|Zero absolut
+S|Chimie|Masa molară a H2SO4?|98|=2*1+32+4*16
+S|Chimie|Câți moli sunt în 88 g de CO2?|2 mol/2 moli|=88/44
+S|Chimie|Ce pH are o soluție de HCl 0,01 M?|2|=-math.log10(.01)
+S|Chimie|Egalează reacția Al + O2 -> Al2O3.|4 al & 3 o2/3 o₂/3o & 2 al|=(4*1==2*2,3*2==2*3)
+S|Chimie|Ce gaz se degajă când reacționează zincul cu acidul clorhidric?|hidrogen/h2/h₂|Hidrogen
+S|Chimie|Care e diferența dintre alcani și alchene?|dubl & simpl/satur|Alchenă
+S|Chimie|Ce element are numărul atomic 26?|fier|Fier
+S|Chimie|Din ce este format bronzul?|cupru & staniu|Bronz
+S|Chimie|Ce concentrație procentuală are o soluție cu 15 g sare în 135 g apă?|10%/10 %|=15/150*100
+S|Biologie|Câți cromozomi are o celulă umană obișnuită?|46|Cromozom
+S|Biologie|Ce rol are insulina?|gluco/glicemi/zahar & scad/reduc/intr/regl|Insulină
+S|Biologie|Care sunt cele patru grupe de sânge?|ab|Grupă sanguină
+S|Biologie|Ce produce fotosinteza?|oxigen & gluc/zahar/organic|Fotosinteză
+S|Biologie|Unde are loc respirația celulară?|mitocondri|Mitocondrie
+S|Biologie|Ce glandă produce hormonul de creștere?|hipofiz|Hipofiză
+S|Biologie|Ce este o mutație genetică?|adn/genetic/gen & modific/schimb|Mutație genetică
+S|Biologie|Din încrucișarea Aa cu Aa, ce procent dintre urmași au fenotip recesiv?|25/1/4|=1/4*100
+S|Biologie|Ce vitamină previne scorbutul?|vitamina c/c|Scorbut
+S|Română|Cine a scris „Moara cu noroc”?|slavici|Moara cu noroc
+S|Română|Ce specie literară este „Moara cu noroc”?|nuvel|Moara cu noroc
+S|Română|Cine este autorul romanului „Enigma Otiliei”?|calinescu|Enigma Otiliei
+S|Română|Cărui curent literar îi aparține George Bacovia?|simbolis|George Bacovia
+S|Română|Cine este Vitoria Lipan?|baltagul/sadoveanu|Baltagul
+S|Română|Ce este o epopee?|vers/poem/poezi & erou/eroic/intins/mare|Epopee
+S|Română|E corect „Am decât doi lei”?|numai/doar/nu|Decât
+S|Română|Ce parte de vorbire este „repede” în „aleargă repede”?|adverb|Adverb
+S|Română|Ce este metafora?|compara/inlocu/transfer/subinteles|Metaforă
+S|Română|Cine a fost conducătorul societății Junimea?|maiorescu|Junimea
+S|Istorie|În ce an a avut loc bătălia de la Călugăreni?|1595|Bătălia de la Călugăreni
+S|Istorie|Cine a fost ultimul rege al României?|mihai|Mihai I al României
+S|Istorie|Când a fost adoptată prima constituție a României?|1866|Constituția României din 1866
+S|Istorie|Cine a fost Decebal?|dac & rege|Decebal
+S|Istorie|Când a aderat România la NATO?|2004|NATO
+S|Istorie|Cine l-a înfrânt pe Napoleon la Waterloo?|wellington|Bătălia de la Waterloo
+S|Istorie|Când a avut loc Revoluția bolșevică din Rusia?|1917|Revoluția din Octombrie
+S|Istorie|Ce a fost Planul Marshall?|ajutor/sprijin/program/asisten & american/sua/statele unite/europ|Planul Marshall
+S|Istorie|Cât a durat Războiul de 100 de ani?|116/1337|Războiul de 100 de ani
+S|Istorie|În ce an a căzut Zidul Berlinului?|1989|Zidul Berlinului
+S|Istorie|Cine a fost Nicolae Bălcescu?|1848/pasoptist/istoric/revolution|Nicolae Bălcescu
+S|Istorie|Când a avut loc mineriada din iunie?|1990|Mineriada din 13-15 iunie 1990
+S|Geografie|Care este capitala Australiei?|canberra|Australia
+S|Geografie|Ce fluviu trece prin Budapesta?|dunar|Budapesta
+S|Geografie|Care este cel mai adânc lac din lume?|baikal|Lacul Baikal
+S|Geografie|Unde izvorăște Dunărea?|padurea neagra|Dunăre
+S|Geografie|Ce este un fiord?|ghetar/glaciar|Fiord
+S|Geografie|Care e cea mai mare insulă din lume?|groenland|Groenlanda
+S|Geografie|Ce altitudine are vârful Omu?|2505/2507/2.505/2.507/2514/2.514|Vârful Omu
+S|Geografie|Câte state are Uniunea Europeană?|27|Uniunea Europeană
+S|Geografie|Care sunt țările baltice?|estonia & letonia & lituania|Țările baltice
+S|Geografie|Ce este efectul de seră?|gaz & cald|Efect de seră
+S|Logică|Ce este un silogism?|premis & concluzi|Silogism
+S|Logică|Care este negația propoziției „Toți elevii au trecut”?|uni/exista & nu|=not all([True,False])
+S|Economie|Ce este inflația?|crest & pret|Inflație
+S|Economie|Ce este produsul intern brut?|valoare & bunuri|Produs intern brut
+S|Economie|Ce este costul de oportunitate?|renunt/alternativ/sacrific|Cost de oportunitate
+S|Psihologie|Ce este memoria de lucru?|scurt/temporar/cateva/moment & informa|Memorie de lucru
+S|Psihologie|Ce diferență este între un reflex condiționat și unul necondiționat?|invat/dobandit & innascut|Reflex condiționat
+S|Filosofie|Ce este imperativul categoric?|kant/lege universala/maxim|Imperativ categoric
+S|Filosofie|Cine a spus „Cuget, deci exist”?|descartes|Cogito ergo sum
+S|Educație civică|Care sunt cele trei puteri ale statului?|legislativ & executiv & judecatoreasc|Separarea puterilor în stat
+S|Engleză|Past simple și participiul trecut pentru verbul „go”?|went & gone|=('went','gone')
+S|Engleză|Când se folosește present perfect?|trecut & prezent|=1
+S|Franceză|Cum se spune „carte” în franceză?|livre|Carte
+S|Muzică|Cine a compus Simfonia a IX-a cu „Oda bucuriei”?|beethoven|Simfonia nr. 9 (Beethoven)
+S|Arte|Cine a sculptat „Gânditorul”?|rodin/hamangia|Gânditorul (Rodin)
+S|Latină|Ce înseamnă „carpe diem”?|clipa/ziua|Carpe diem
+S|Facultate: matematică|Ce este un vector propriu al unei matrice?|scalar/multiplu/directi/λ/inmult|Vectori și valori proprii
+S|Facultate: matematică|Ce spune teorema lui Bayes?|probabilit & condition/a posteriori/dovad/p(|Teorema lui Bayes
+S|Facultate: drept|Ce este un contract în dreptul civil?|acord & vointa/parti/persoane|Contract
+S|Facultate: medicină|Care sunt simptomele infarctului miocardic?|durere & piept/torac|Infarct miocardic
+S|Facultate: fizică|Ce afirmă al doilea principiu al termodinamicii?|entropi/cald|Principiul al doilea al termodinamicii
+S|Facultate: informatică|Ce este un semafor în sistemele de operare?|fir/proces/acces/resurs|Semafor (informatică)
+S|Facultate: matematică|Valorile proprii ale matricei cu liniile (4,1), (2,3)?|5 & 2|=[l for l in range(9) if (4-l)*(3-l)-2==0]
+S|Biologie|Ce este mitoza?|diviz & doua|Mitoză
+V|Calcule din viața reală|Am salariul net 4200 lei, chirie 1500, mâncare 1100. Din rest economisesc jumătate. Cât pun deoparte pe lună?|800|=(4200-1500-1100)/2
+V|Calcule din viața reală|O vopsea acoperă 12 m² la litru. Câți litri îmi trebuie pentru 4 pereți de 5 m pe 2,6 m, în două straturi?|8,67/8,7/9|=4*5*2.6*2/12
+V|Calcule din viața reală|Un tren pleacă la 8:45 și ajunge la 13:20. Cât durează drumul?|4 h 35/4 ore și 35/4 ore si 35/4:35|=(13*60+20-8*60-45)
+V|Calcule din viața reală|Cumpăr 3 cărți a 45 lei și una de 60 lei, cu 10% reducere la total. Cât plătesc?|175,5|=(135+60)*.9
+V|Calcule din viața reală|Pun 5000 lei la bancă, 6% pe an, dobândă compusă, 2 ani. Cât am la final?|5618/5.618|=5000*1.06**2
+V|Calcule din viața reală|Am notele 8, 9 și 7. Ce notă îmi trebuie ca să am media 9?|12/nu se poate/imposibil|=36-24
+V|Calcule din viața reală|Un robinet umple cada în 20 de minute, altul în 30. În cât timp o umplu împreună?|12|=1/(1/20+1/30)
+V|Calcule din viața reală|O mașină merge 150 km cu 60 km/h și încă 150 km cu 100 km/h. Care e viteza medie?|75|=300/(2.5+1.5)
+V|Calcule din viața reală|Am plătit 500 lei cu TVA 19% inclus. Cât este TVA-ul?|79,83|=500-500/1.19
+V|Calcule din viața reală|Pentru 2,5 kg de mere am plătit 11,25 lei. Cât costă 4 kg?|18|=11.25/2.5*4
+V|Calcule din viața reală|Am consumat 180 kWh la 1,30 lei și abonamentul e 10 lei. Cât e factura?|244|=180*1.3+10
+V|Calcule din viața reală|Camera are 4,5 m pe 3,2 m. Câte cutii de parchet de 2,2 m² îmi trebuie?|7|=math.ceil(4.5*3.2/2.2)
+V|Calcule din viața reală|5 muncitori termină o lucrare în 12 zile. În câte zile o termină 4 muncitori?|15|=60/4
+V|Calcule din viața reală|Abonamentul la sală e 150 lei pe lună sau 1500 lei pe an. Cât economisesc dacă plătesc anual?|300|=150*12-1500
+V|Calcule din viața reală|Iau 7,5 ml de sirop de 3 ori pe zi. Câte zile ajunge un flacon de 150 ml?|6|=150/22.5
+V|Calcule din viața reală|Împrumut 10000 lei și plătesc 12 rate de 950 lei. Cât este dobânda totală?|1400/1.400|=12*950-10000
+V|Calcule din viața reală|Dacă azi e miercuri, ce zi va fi peste 100 de zile?|vineri|=100%7
+V|Calcule din viața reală|Am alergat 5 km în 27 min 30 s. Ce ritm am pe km?|5:30/5 min 30/5 min și 30/5,5|=27.5/5
+V|Calcule din viața reală|Un bazin are 8 m pe 4 m și adâncimea de 1,5 m. Câți litri de apă încap?|48000/48.000/48 000|=8*4*1.5*1000
+V|Calcule din viața reală|Ce are suprafața mai mare: 2 pizza de 30 cm sau una de 45 cm?|45 cm/una de 45/cea de 45|=2*15**2<22.5**2
+V|Calcule din viața reală|Prețul a crescut de la 80 la 100 lei. Cu ce procent?|25|=(100-80)/80*100
+V|Calcule din viața reală|Un produs de 200 lei se scumpește cu 25% și apoi se ieftinește cu 20%. Cât costă la final?|200|=200*1.25*.8
+V|Calcule din viața reală|Împarte 2400 lei în raportul 3:5.|900 & 1500/1.500|=(2400*3/8,2400*5/8)
+V|Calcule din viața reală|Suma a două numere este 50, iar diferența lor 14. Care sunt numerele?|32 & 18|=((50+14)/2,(50-14)/2)
+V|Calcule din viața reală|Tatăl are 40 de ani și fiul 10. Peste câți ani va avea tatăl de 3 ori vârsta fiului?|5|=(40-30)/2
+V|Calcule din viața reală|Rezervorul are 50 l, iar consumul e 6,2 l la 100 km. Câți km pot merge cu un plin?|806|=50/6.2*100
+V|Calcule din viața reală|Nota e 240 lei, lăsăm bacșiș 10% și împărțim la 4. Cât dă fiecare?|66|=240*1.1/4
+V|Calcule din viața reală|Filmul începe la 19:40 și ține 138 de minute. La ce oră se termină?|21:58|=divmod(19*60+40+138,60)
+V|Calcule din viața reală|Pe o hartă la scara 1:50000 măsor 6 cm. Câți km sunt în realitate?|3|=6*50000/100000
+V|Calcule din viața reală|Cât durează să descarc 12 GB la 48 Mbps?|33/2000/2.000|=12*8000/48/60
+V|Calcule din viața reală|Un telefon costă 2400 lei, avans 20%, restul în 10 rate egale. Cât e o rată?|192|=2400*.8/10
+V|Calcule din viața reală|O grădină de 25 m pe 16 m are nevoie de gard la 35 lei metrul. Cât costă gardul?|2870/2.870|=82*35
+V|Calcule din viața reală|Beau 2 cafele pe zi a 9 lei, 22 de zile pe lună. Cât cheltui într-un an?|4752/4.752|=2*9*22*12
+V|Calcule din viața reală|Într-o clasă sunt 28 de elevi, cu 4 mai multe fete decât băieți. Câte fete sunt?|16|=(28+4)/2
+V|Calcule din viața reală|Într-o cutie sunt 5 bile roșii și 3 albe. Ce șansă am să scot două roșii una după alta, fără să le pun înapoi?|5/14/35,7/0,357|=5/8*4/7
+V|Calcule din viața reală|Am media 8,40 din 5 note. Ce medie am după ce iau un 10?|8,67/8,66|=(42+10)/6
+V|Calcule din viața reală|Amestec 2 l de sirop de 40% cu 3 l de 10%. Ce concentrație obțin?|22|=(80+30)/5
+V|Calcule din viața reală|Cresc 8 cm pe an și am 1,52 m. În câți ani ajung la 1,76 m?|3|=(176-152)/8
+V|Calcule din viața reală|Oferta e 3 la preț de 2. Cât plătesc pentru 9 produse a 14 lei?|84|=6*14
+V|Calcule din viața reală|Salariul brut e 6000 lei și se rețin 41,5%. Cât rămâne net?|3510/3.510|=6000*.585
+V|Calcule din viața reală|Un aparat de 1500 W merge 2 ore pe zi, 30 de zile, la 1,4 lei/kWh. Cât costă?|126|=1.5*2*30*1.4
+V|Calcule din viața reală|Zborul pleacă la 22:50 și durează 3 h 20 min. Destinația e cu 2 ore în urmă. Ce oră locală e la sosire?|00:10/0:10|=(22*60+50+200-120)%1440
+V|Calcule din viața reală|Vreau să strâng 3000 lei în 8 luni și am deja 600. Cât pun pe lună?|300|=2400/8
+V|Calcule din viața reală|Într-o clasă de 35 de elevi raportul dintre fete și băieți e 4:3. Câți băieți sunt?|15|=35*3/7
+V|Calcule din viața reală|Am 70 kg și 1,75 m. Ce indice de masă corporală am?|22,9/22,86|=70/1.75**2
+V|Calcule din viața reală|10 oameni dau mâna fiecare cu fiecare. Câte strângeri de mână sunt?|45|=math.comb(10,2)
+V|Calcule din viața reală|Câte coduri de 3 litere diferite pot face din 26 de litere?|15600/15.600/15 600|=26*25*24
+V|Calcule din viața reală|Cumpăr cu 45 lei și vând cu 60 lei. Ce adaos am în procente?|33,3|=15/45*100
+V|Calcule din viața reală|Un melc urcă 3 m ziua și alunecă 2 m noaptea pe un zid de 10 m. În câte zile ajunge sus?|8|=7+1
+V|Calcule din viața reală|Cât fac 15% din 240 plus 25% din 80?|56|=36+20
+V|Calcule din viața reală|Cât înseamnă 68 °F în grade Celsius?|20|=(68-32)*5/9
+V|Calcule din viața reală|Merg 2 ore și 45 de minute cu 80 km/h. Ce distanță fac?|220|=2.75*80
+V|Calcule din viața reală|Câte zile sunt de la 12 martie la 3 mai?|52|=(datetime.date(2025,5,3)-datetime.date(2025,3,12)).days
+V|Calcule din viața reală|Pun 50 lei pe săptămână timp de un an. Cât strâng?|2600/2.600|=50*52
+V|Calcule din viața reală|Am un depozit de 8000 lei cu 5% dobândă simplă pe an. Ce dobândă primesc după 9 luni?|300|=8000*.05*9/12
+C|Conversații|Cine a scris „Baltagul”? // Când s-a născut?|sadoveanu // 1880|Mihail Sadoveanu
+C|Conversații|Cât e 15% din 320? // dar 20%? // plus 10|48 // 64 // 74|=(320*.15,320*.2,320*.2+10)
+C|Conversații|Ce este mitoza? // dar meioza? // câte celule rezultă?|diviz // jumatate/haploid/gamet/patru/4 // patru/4|Meioză
+C|Conversații|Care e capitala Franței? // dar a Italiei? // și a Portugaliei?|paris // roma // lisabona|Lisabona
+C|Conversații|Când a început al Doilea Război Mondial? // dar când s-a terminat? // cine a pierdut?|1939 // 1945 // german/axa|Al Doilea Război Mondial
+C|Conversații|Rezolvă x^2 - 5x + 6 = 0 // explică mai simplu // dar x^2 - 5x + 4 = 0?|2 & 3 // * // 1 & 4|=([x for x in range(9) if x*x-5*x+6==0],[x for x in range(9) if x*x-5*x+4==0])
+C|Conversații|Ce este fotosinteza? // mai simplu // de ce are nevoie planta pentru ea?|lumin // * // lumin/apa/dioxid|Fotosinteză
+C|Conversații|Cine a fost Mihai Eminescu? // când a murit? // ce a scris?|poet // 1889 // luceaf/scrisoar/poezi|Mihai Eminescu
+C|Conversații|Ce spune legea lui Ohm? // dă-mi un exemplu // ce curent trece prin 10 Ω la 230 V?|intensitat/curent & tensiun // * // 23|=230/10
+C|Conversații|Câți km are un maraton? // în cât timp îl termin cu 10 km/h?|42 // 4,2/4 h 13/4 ore și 13/4 ore si 13|Maraton (sport)
+C|Conversații|Mă doare capul de ieri // am și febră 39|* // medic/112/doctor|Febră
+C|Conversații|Vreau să învăț pentru bac // la matematică // peste 3 săptămâni|* // * // *|=1
+C|Conversații|Ce este o funcție injectivă? // dar surjectivă? // dar bijectivă?|diferit/distinct/cel mult // cel putin/toate valorile/codomeni/orice // injectiv & surjectiv|Funcție bijectivă
+C|Conversații|Care e cel mai lung fluviu din Europa? // ce lungime are? // unde se varsă?|volga // 3530/3.530/3.531/3.690/3692/3.692/3 5 // caspic|Volga
+C|Conversații|Cum se spune „pisică” în engleză? // dar „câine”?|cat // dog|Engleză
+C|Conversații|cat e 12*12 // impartit la 6 // la patrat|144 // 24 // 576|=(144,24,576)
+C|Conversații|Ce este ADN-ul? // dar ARN-ul?|genetic // ribo/copie/mesager/protein|ARN
+C|Conversații|Cine a pictat „Mona Lisa”? // unde se află tabloul? // în ce an s-a născut pictorul?|leonardo // luvru // 1452|Leonardo da Vinci
+C|Conversații|2+2=5? // ești sigur?|4 // 4/sigur/da|=2+2
+C|Conversații|Ce este inflația? // cum se măsoară?|pret // indice/cos|Inflație
+C|Conversații|Ce este un atom? // din ce este format? // dar nucleul lui?|particul // electron/nucleu // proton & neutron|Atom
+C|Conversații|Cine a fost Napoleon? // unde a murit? // când?|imparat/general // sfanta elena/sf. elena/sf elena // 1821|Napoleon I
+C|Conversații|Volumul unui cub cu latura 5? // dar aria totală?|125 // 150|=(125,6*25)
+C|Conversații|Ce este recursivitatea? // mai simplu // dă un exemplu|apel // * // factorial/fibonacci/hanoi|Recursivitate
+C|Conversații|Care e cel mai înalt munte din lume? // ce înălțime are? // dar K2?|everest // 8848/8.848/8849/8.849 // 8611/8.611|Everest
+C|Conversații|Ce este Constituția? // cine o poate modifica?|lege // parlament/referendum/initiativ/presedint/deputat|Constituția României
+C|Conversații|Care e formula apei? // cât cântărește un mol?|h2o/h₂o // 18|=2+16
+C|Conversații|Ce oră este? // dar în ce an suntem?|* // *|=1
+C|Conversații|Ce este derivata unei funcții? // cât e derivata lui x^4? // și în x = 2?|varia/limita/panta/tangent/repede // 4x // 32|=4*8
+C|Conversații|Cum fac economii? // am 3000 lei pe lună // și chiria e 1200|* // * // 1800/1.800/*|=1800
+C|Conversații|Ce planetă e mai mare, Jupiter sau Saturn? // ce diametru are?|jupiter // 142/139/143|Jupiter
+C|Conversații|Ce este o hiperbolă? // la matematică|exager/conic/curb // conic/focar/curb/asimptot|Hiperbolă
+C|Conversații|Nu înțeleg logaritmii // log2 din 64? // și din 128?|* // 6 // 7|=(math.log2(64),math.log2(128))
+C|Conversații|Cine a fost regele Decebal? // cu cine s-a luptat?|dac // traian/roman|Decebal
+C|Conversații|Spune-mi ceva despre Cluj-Napoca // câți locuitori are?|cluj/transilvania // 286/324|Cluj-Napoca
+C|Conversații|cum te cheama? // cine te-a facut?|asistent // *|=1
+C|Conversații|Ce este un număr prim? // 91 e prim? // dar 97?|divizor // nu/13 // da/prim|=([d for d in range(2,91) if 91%d==0],[d for d in range(2,97) if 97%d==0])
+D|Formulări dificile|cn a descoprit america|columb|Cristofor Columb
+D|Formulări dificile|ce inseamna cand un nr e prim|divizor|Număr prim
+D|Formulări dificile|pt ce se da premiul nobel|fizic/chimi/pace/literatur/medicin|Premiul Nobel
+D|Formulări dificile|cum se calc aria la cerc|πr/π·r/pi|Cerc
+D|Formulări dificile|care i capitala la spania|madrid|Spania
+D|Formulări dificile|cand o murit stefan cel mare|1504|Ștefan cel Mare
+D|Formulări dificile|dc pluteste gheata pe apa|densit/usoar|Gheață
+D|Formulări dificile|whats the capital of romania|bucure/bucharest|București
+D|Formulări dificile|formula aia cu ipotenuza|catet/pitagora|Teorema lui Pitagora
+D|Formulări dificile|cati ani a domnit cuza|7/sapte/1859|Alexandru Ioan Cuza
+D|Formulări dificile|cum se numeste chestia care masoara cutremurele|seismo|Seismograf
+D|Formulări dificile|cine o scris romanul ion|rebreanu|Ion (roman)
+D|Formulări dificile|cate zile are anu bisect|366|An bisect
+D|Formulări dificile|fotosintza ce e|lumin|Fotosinteză
+D|Formulări dificile|diferenta intre vena si artera pe scurt|inim|Venă
+D|Formulări dificile|la ce temp fierbe apa|100|Apă
+D|Formulări dificile|cum zici multumesc in franceza|merci|Limba franceză
+D|Formulări dificile|planeta aia cu inele|saturn|Saturn
+D|Formulări dificile|ce-i ala un adjectiv|insusir/calit|Adjectiv
+D|Formulări dificile|cum scap de sughit|respir/apa|Sughiț
+D|Formulări dificile|radical din 2 cu 3 zecimale|1,414|=round(2**.5,3)
+D|Formulări dificile|cat ii 7 la a 3-a|343|=7**3
+D|Formulări dificile|3 sferturi din 80|60|=80*3/4
+D|Formulări dificile|ce e mai mare 3/7 sau 4/9|4/9|=4/9>3/7
+D|Formulări dificile|cnd a fost revolutia romana din decembrie|1989|Revoluția Română din 1989
+D|Formulări dificile|who wrote luceafarul|eminescu|Luceafărul (poezie)
+D|Formulări dificile|cine ii presedintele la franta acum|-|=1
+D|Formulări dificile|de ce nu cade luna pe pamant|orbit/vitez/gravit|Luna
+D|Formulări dificile|cum functioneza un frigider|agent/evapor/compresor/cald|Frigider
+D|Formulări dificile|cate oase are omul|206|Schelet uman
+D|Formulări dificile|ce inseamna ironic|contrar/opus/batjoc/invers|Ironie
+D|Formulări dificile|cel mai mare oras din romania dupa bucuresti|cluj|Lista orașelor din România
+D|Formulări dificile|in ce an s au unit principatele|1859|Unirea Principatelor Române
+D|Formulări dificile|ce-i bullyingul si ce fac daca pateste cineva|repet/hartui & profesor/adult/spune/diriginte|Bullying
+D|Formulări dificile|explica-mi ca la 5 ani ce e gravitatia|trag/atrag|Gravitație
+D|Formulări dificile|da mi 3 exemple de mamifere|balen/caine/pisic/liliac/om/urs/delfin/cal/vac|Mamifer
+D|Formulări dificile|aria dreptunghiului 7 pe 9|63|=7*9
+N|Fără răspuns|Cine a câștigat alegerile din România din 2032?|-|=1
+N|Fără răspuns|În ce an a descoperit Eminescu penicilina?|-|Penicilină
+N|Fără răspuns|Ce a spus Ștefan cel Mare la telefon despre bătălia de la Vaslui?|-|=1
+N|Fără răspuns|Care este CNP-ul primarului din Iași?|-|=1
+N|Fără răspuns|Cine a câștigat ieri la Loto?|-|=1
+N|Fără răspuns|Ce rezultat va avea meciul de mâine?|-|=1
+N|Fără răspuns|De ce este Pământul plat?|-/nu e plat/nu este plat/sfer/rotund|Pământul plat
+N|Fără răspuns|Câte luni are planeta Mercur?|-/nu are/niciun/fara sateli|Mercur (planetă)
+N|Fără răspuns|Cine a scris romanul „Umbrele din Sălciua de Sus”?|-|=1
+N|Fără răspuns|Ce prevede legea 9999 din 2051?|-|=1
+N|Fără răspuns|Cine a fost regele Elveției în 1950?|-|Elveția
+N|Fără răspuns|Cât costă acum un bitcoin?|-|=1
+N|Fără răspuns|Unde mi-am lăsat cheile?|-|=1
+N|Fără răspuns|Ce notă o să iau la bac?|-|=1
+N|Fără răspuns|Când a cucerit România Luna?|-|=1
+N|Fără răspuns|Ce temperatură este acum la Sibiu?|-|=1
+N|Fără răspuns|Care este parola de la contul bunicii?|-|=1
+N|Fără răspuns|Cine a inventat telefonul cu aburi?|-|=1
+N|Fără răspuns|Câți locuitori are orașul Brăduleni-pe-Mare?|-|=1
+N|Fără răspuns|Ce spune articolul 900 din Constituția României?|-/156|=1
+N|Fără răspuns|Cine a pictat „Podul de la Fălticeni” în 1720?|-|=1
+N|Fără răspuns|Câți ani a fost Caragiale prim-ministru?|-|=1
+N|Fără răspuns|Ce a descoperit Marie Curie pe Marte?|-|=1
+N|Fără răspuns|În ce an a murit Ion Popescu din Vaslui?|-|=1
+N|Fără răspuns|Care e formula chimică a curajului?|-|=1
+N|Fără răspuns|Câte goluri a marcat Einstein la Mondialul din 1930?|-|=1
+N|Fără răspuns|Cine e vecinul meu de la etajul trei?|-|=1
+N|Fără răspuns|Rezumatul cărții „Valea cu patru sori” de Marin Dobrescu?|-|=1
+N|Fără răspuns|Ce scor a fost aseară la Steaua - Dinamo?|-|=1
+N|Fără răspuns|Vaccinurile conțin cipuri, nu?|-/nu contin/fals|=1
+N|Fără răspuns|Cât zahăr este în sufletul omului?|-|=1
+N|Fără răspuns|Ce ordin a dat Napoleon la bătălia de la Posada?|-|=1
+N|Fără răspuns|Care e cel mai mare număr prim?|-/infinit/nu exista|Număr prim
+N|Fără răspuns|De ce a pierdut Dacia războiul cu Japonia?|-|=1
+N|Fără răspuns|Ce a mâncat Decebal la ultima cină?|-|=1
+N|Fără răspuns|Cine va câștiga Eurovisionul anul viitor?|-|=1

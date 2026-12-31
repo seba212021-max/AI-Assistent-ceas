@@ -116,6 +116,7 @@ struct EcranDate: View {
                         Orb(stare: d.stare == .activ ? .actualizeaza : .asteapta, progres: d.progres).frame(height: 92)
                         Text("\(Int(d.progres * 100))%").font(.system(.title3, design: .rounded, weight: .bold)).monospacedDigit().contentTransition(.numericText())
                         Text(d.stare == .pauza ? "Paused. It resumes from where it stopped." : "\(d.acum ?? "Downloading") · of \(Marime.text(d.total))").font(.footnote).foregroundStyle(.secondary).multilineTextAlignment(.center)
+                        if d.cuEcranulDeschis, d.stare == .activ { Text("Keep the app open until it finishes. If you leave, it resumes from here.").font(.footnote).foregroundStyle(.secondary).multilineTextAlignment(.center) }
                         Button { if d.stare == .activ { d.pauza() } else { Task { await d.reia() } } } label: { Pastila(text: d.stare == .activ ? "Pause" : "Resume", simbol: d.stare == .activ ? "pause.fill" : "play.fill", culoare: Color(hex: 0x2BD9C4)) }.buttonStyle(Apasat())
                     }.frame(maxWidth: .infinity)
                 case .eroare(let e):

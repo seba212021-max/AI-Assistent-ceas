@@ -30,18 +30,21 @@ final class Descarcari: NSObject {
     /// Bucățile se verifică una după alta, în afara firului interfeței; trezirea din fundal așteaptă ultima.
     @ObservationIgnored private var verificari: Task<Void, Never>?
     @ObservationIgnored private var sesiuneGata: Task<URLSession, Never>?
+    /// Sistemul a refuzat sesiunea de fundal: descărcăm direct, cât timp aplicația e deschisă.
+    private(set) var cuEcranulDeschis = false
     /// Crearea sesiunii de fundal așteaptă un serviciu al sistemului, uneori câteva secunde: niciodată pe firul interfeței.
     private var sesiune: URLSession {
         get async {
             if let t = sesiuneGata { return await t.value }
-            let t = Task.detached(priority: .userInitiated) { [self] in Descarcari.creeaza(self) }
+            let fundal = !cuEcranulDeschis
+            let t = Task.detached(priority: .userInitiated) { [self] in Descarcari.creeaza(self, fundal: fundal) }
             sesiuneGata = t
             return await t.value
         }
     }
-    private nonisolated static func creeaza(_ d: Descarcari) -> URLSession {
-        let c = URLSessionConfiguration.background(withIdentifier: Descarcari.sesiuneID)
-        c.isDiscretionary = false; c.sessionSendsLaunchEvents = true
+    private nonisolated static func creeaza(_ d: Descarcari, fundal: Bool) -> URLSession {
+        let c = fundal ? URLSessionConfiguration.background(withIdentifier: Descarcari.sesiuneID) : .default
+        if fundal { c.isDiscretionary = false; c.sessionSendsLaunchEvents = true } else { c.urlCache = nil }
         c.allowsCellularAccess = false; c.waitsForConnectivity = true
         c.httpMaximumConnectionsPerHost = 2
         c.timeoutIntervalForResource = 3 * 86400
@@ -174,10 +177,24 @@ final class Descarcari: NSObject {
         descarcati = coada.reduce(0) { $0 + depozit.progres($1) }
         if gata, coada.contains(where: { $0.fisier == p.fisier }) || depozit.active[p.id]?.versiune != p.versiune { instaleaza(p) }
     }
-    fileprivate func esec(_ id: String, _ e: Error) {
+    /// Refuzuri ale serviciului de fundal, nu ale rețelei sau ale serverului.
+    private nonisolated static let refuzFundal: Set<URLError.Code> = [.unknown, .backgroundSessionWasDisconnected, .backgroundSessionInUseByAnotherProcess, .backgroundSessionRequiresSharedContainer]
+    /// Codul rămâne în mesaj: „unknown error” singur nu ajută pe nimeni.
+    private static func spune(_ e: Error) -> String {
+        guard let u = e as? URLError else { return e.localizedDescription }
+        return "\(u.code == .unknown ? "The download was refused by the system" : u.localizedDescription) (\(u.errorCode))"
+    }
+    private func treciPeDirect() {
+        cuEcranulDeschis = true
+        let veche = sesiuneGata; sesiuneGata = nil; partial = [:]; esecuri = [:]
+        Task { await veche?.value.invalidateAndCancel(); await cere() }
+    }
+    fileprivate func esec(_ id: String, _ e: Error, dinFundal: Bool = false) {
         guard stare == .activ else { return }
+        if dinFundal, cuEcranulDeschis { return }   // ecoul sesiunii la care am renunțat
+        if dinFundal, let u = e as? URLError, Descarcari.refuzFundal.contains(u.code) { return treciPeDirect() }
         esecuri[id, default: 0] += 1
-        if esecuri[id]! >= 4 { stare = .eroare(e.localizedDescription); UserDefaults.standard.set(false, forKey: "descarcareActiva"); anuleaza() }
+        if esecuri[id]! >= 4 { stare = .eroare(Descarcari.spune(e)); UserDefaults.standard.set(false, forKey: "descarcareActiva"); anuleaza() }
         else { Task { try? await Task.sleep(for: .seconds(3 * esecuri[id]!)); await cere() } }
     }
     /// Când sistemul trezește aplicația pentru bucățile sosite.
@@ -198,7 +215,7 @@ extension Descarcari: URLSessionDownloadDelegate {
     }
     nonisolated func urlSession(_ s: URLSession, task t: URLSessionTask, didCompleteWithError e: Error?) {
         guard let e else { return }
-        let id = t.taskDescription ?? "", n = t.taskIdentifier
-        MainActor.assumeIsolated { partial[n] = nil; if (e as? URLError)?.code != .cancelled { esec(id, e) } }
+        let id = t.taskDescription ?? "", n = t.taskIdentifier, fundal = s.configuration.identifier != nil
+        MainActor.assumeIsolated { partial[n] = nil; if (e as? URLError)?.code != .cancelled { esec(id, e, dinFundal: fundal) } }
     }
 }
