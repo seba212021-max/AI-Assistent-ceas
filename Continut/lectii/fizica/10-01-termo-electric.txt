@@ -49,7 +49,7 @@ De la 20 °C la 40 °C temperatura absolută nu se dublează.
 - rămâne constantă
 = p/T este constant.
 # Principiile termodinamicii și motoarele termice
-@cuvinte căldură, energie internă, lucru mecanic, ciclu Carnot, randament, motor Otto, motor Diesel, căldură specifică, adiabatică, calorimetrie, principiul întâi, principiul al doilea, motor de mașină, frigider, benzină, entropie, Carnot, perpetuum mobile, răcire
+@cuvinte căldură, energie internă, lucru mecanic, ciclu Carnot, randament, motor Otto, motor Diesel, căldură specifică, adiabatică, calorimetrie, principiul întâi, principiul al doilea, motor de mașină, frigider, benzină, entropie, Carnot, perpetuum mobile, răcire, cum merge frigiderul
 ## Pe scurt
 Principiul întâi este conservarea energiei: ΔU = Q - L. Principiul al doilea spune că niciun motor termic nu poate transforma în lucru toată căldura primită. Randamentul maxim este cel al ciclului Carnot.
 ## Definiții
@@ -57,6 +57,7 @@ Energia internă U este energia totală a moleculelor corpului.
 Căldura Q este energia transferată datorită diferenței de temperatură.
 Căldura specifică este căldura necesară pentru a încălzi 1 kg cu 1 K.
 Transformarea adiabatică se face fără schimb de căldură.
+Frigiderul merge invers decât un motor: compresorul face lucru mecanic, iar un fluid ia căldura din interior și o cedează afară, prin grilajul din spate.
 ## Formule
 ΔU = Q - L
 Q = m·c·Δt

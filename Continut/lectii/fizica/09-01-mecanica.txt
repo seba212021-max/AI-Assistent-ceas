@@ -205,6 +205,7 @@ Indicele de refracție arată de câte ori lumina este mai lentă în mediu dec�
 Reflexia totală apare la trecerea într-un mediu cu indice mai mic, peste un unghi limită.
 Lentila convergentă strânge razele, cea divergentă le împrăștie.
 Convergența C este inversul distanței focale; unitatea este dioptria.
+Curcubeul se vede când Soarele e în spatele tău și plouă în față: picăturile de apă refractă și reflectă lumina și o despart în culori, de la roșu la violet.
 ## Formule
 Reflexia: i = r
 Refracția: n1·sin i = n2·sin r

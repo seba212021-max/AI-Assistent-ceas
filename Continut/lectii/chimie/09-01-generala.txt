@@ -182,7 +182,7 @@ La diluarea unui acid se toarnă acidul în apă, nu invers.
 - 7
 = -lg 0,1 = 1.
 # Reacții redox și electroliză
-@cuvinte oxidare, reducere, număr de oxidare, agent oxidant, agent reducător, pilă Daniell, electroliză, coroziune, acumulator, anod, catod, seria activității metalelor, rugină, baterie, pilă, cheamă electroni, galvanizare, Daniell, fier ruginește
+@cuvinte oxidare, reducere, număr de oxidare, agent oxidant, agent reducător, pilă Daniell, electroliză, coroziune, acumulator, anod, catod, seria activității metalelor, rugină, baterie, pilă, cheamă electroni, galvanizare, Daniell, fier ruginește, mașină ruginită
 ## Pe scurt
 Într-o reacție redox se transferă electroni. Oxidarea este cedarea de electroni, reducerea este acceptarea lor. Pilele transformă energia chimică în energie electrică, iar electroliza face invers.
 ## Definiții
@@ -190,6 +190,7 @@ Numărul de oxidare arată sarcina reală sau formală a unui atom.
 Agentul oxidant acceptă electroni și se reduce; agentul reducător cedează electroni și se oxidează.
 La anod are loc oxidarea, la catod are loc reducerea.
 Coroziunea este distrugerea metalelor sub acțiunea mediului, de exemplu ruginirea fierului.
+Ruginirea este oxidarea fierului de către oxigen, în prezența apei. Sarea o grăbește, de aceea mașinile ruginesc mai repede iarna, când drumurile sunt sărate.
 ## Formule
 Zn + CuSO₄ → ZnSO₄ + Cu
 Oxidare: Zn → Zn²⁺ + 2e⁻

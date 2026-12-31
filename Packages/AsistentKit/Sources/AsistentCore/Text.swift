@@ -201,6 +201,9 @@ public enum Text {
         return are(#"^(?:la |cu |de |pe |in |din )?(?:ce|cat|cata|cati|cate|unde|cand|care|cine)\b.*\bam\b"#)
             || are(#"\bma (?:cheama|numesc)\b|\bcine m a\b"#)
             || are(#"\b(?:e|este|i) afara$|^cum ajung (?:la|in|pana) |^cat costa\b|\bo sa (?:iau|fac|am|fiu|primesc|castig)\b"#)
+            || are(#"^(?:cat e(?:ste)? ceasul|ce ora e(?:ste)?)\b|^ce faci$|^(?:salut|buna|hei|noroc)(?: ziua| seara)?$|^(?:imi|mi) (?:e|este) \w+$|^sunt (?:trist|obosit|suparat|fericit)\w*$"#)
+            || are(#"^ce sa (?:ma |ii |i |imi |mi |le )*(?:mananc|gatesc|port|imbrac|scriu|spun|cumpar|joc)\b|\b(?:parola|codul) (?:de la|are|mea|meu)\b"#)
+            || are(#"^cum (?:imi |mi )?(?:sterg|recuperez|dezactivez|resetez|deblochez|repar|desfund|scap de)\b|^(?:suna|trimite) |^pune (?:o |un )?(?:alarma|muzica|cronometru|temporizator)|\btrafic pe\b|\b(?:melodia|piesa|poza) asta$"#)
             || are(#"\b(?:anul|saptamana|luna|vara|iarna) (?:acesta|asta|aceasta|viitor|viitoare)\b"#)
     }
     /// „Spune-mi cine a fost X”, „poți să-mi explici Y”: rugămintea nu face întrebarea personală.

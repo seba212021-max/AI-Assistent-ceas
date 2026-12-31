@@ -88,7 +88,7 @@ Teoria inteligențelor multiple a lui Gardner este cunoscută, dar dovezile expe
 - Sigmund Freud
 = Piaget a descris stadiile dezvoltării cognitive.
 # Memoria, uitarea și învățarea eficientă
-@cuvinte memorie de scurtă durată, memorie de lungă durată, curba uitării, Ebbinghaus, repetiție spațiată, cum învăț mai bine, cum învăț pentru examen, memorare, recunoaștere, reproducere, concentrare, de ce uităm, ținere de minte, repetiție, amintiri, tocit, examen, cum își amintește creierul
+@cuvinte memorie de scurtă durată, memorie de lungă durată, curba uitării, Ebbinghaus, repetiție spațiată, cum învăț mai bine, cum învăț pentru examen, memorare, recunoaștere, reproducere, concentrare, de ce uităm, ținere de minte, repetiție, amintiri, tocit, examen, cum își amintește creierul, cum țin minte mai ușor
 ## Pe scurt
 Memoria întipărește, păstrează și reactualizează informațiile. Uitarea este rapidă la început și apoi mai lentă. Repetarea la intervale tot mai mari și testarea ajută cel mai mult la păstrarea cunoștințelor.
 ## Definiții
@@ -96,6 +96,7 @@ Memoria de scurtă durată păstrează puține informații, câteva zeci de secu
 Memoria de lungă durată păstrează informații zile, ani sau toată viața.
 Reproducerea este reactualizarea fără obiectul în față; recunoașterea este reactualizarea în prezența lui.
 Curba uitării a fost descrisă de Hermann Ebbinghaus în 1885.
+Ca să ții minte mai ușor: repetă la intervale tot mai mari, încearcă să-ți amintești fără să te uiți pe text și leagă informația nouă de una cunoscută.
 ## Exemplu rezolvat
 Plan de recapitulare pentru o lecție: în aceeași zi, după o zi, după 3 zile, după o săptămână, după o lună.
 La fiecare repetare încerci întâi să spui lecția din memorie, apoi verifici.
