@@ -2,7 +2,7 @@
 @clasa X
 @capitol Combinatorică și probabilități
 # Permutări, aranjamente, combinări
-@cuvinte factorial, n!, P_n, numărare, combinări de n luate câte k, aranjamente de n luate câte k, regula produsului, combinatorică, în câte moduri, așez, aleg, echipă, câte numere, anagrame, loto, C de n luate câte k, A de n
+@cuvinte factorial, n!, P_n, numărare, combinări de n luate câte k, aranjamente de n luate câte k, regula produsului, combinatorică, în câte moduri, așez, aleg, echipă, câte numere, anagrame, loto, C de n luate câte k, A de n, câte combinații, 6 din 49
 ## Pe scurt
 Permutările numără ordonările a n elemente: n!. Aranjamentele numără alegerile ordonate de k elemente din n. Combinările numără alegerile în care ordinea nu contează.
 ## Definiții

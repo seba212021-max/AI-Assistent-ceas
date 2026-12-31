@@ -1,0 +1,48 @@
+@materie Limba engleză
+@clasa V
+@capitol Basics
+# To be, to have și pronumele
+@cuvinte engleză, verbul a fi, a avea, am is are, have has, I you he she it, pronume personale, posesive, my your, propoziții simple, cum spun sunt elev în engleză
+## Pe scurt
+Verbul „a fi” are trei forme la prezent: am, is, are. Verbul „a avea” are have și has. În engleză subiectul nu lipsește: „Sunt elev” este „I am a pupil”.
+## Definiții
+Pronumele personale: I (eu), you (tu, voi), he (el), she (ea), it (pentru lucruri și animale), we (noi), they (ei, ele).
+Adjectivele posesive: my, your, his, her, its, our, their.
+## Formule
+I am; you/we/they are; he/she/it is
+I/you/we/they have; he/she/it has
+Negativ: am not, isn't, aren't; don't have, doesn't have
+Întrebare: Are you...? Is she...? Do you have...? Does he have...?
+## Exemplu rezolvat
+„Ea are un câine. Câinele ei este mic.”
+She has a dog. Her dog is small.
+„Ești obosit?” - Are you tired? - Yes, I am. / No, I'm not.
+## Greșeli frecvente
+Its (al lui, al ei) este diferit de it's (it is).
+La vârstă se folosește „a fi”: I am eleven, nu „I have eleven years”.
+## Întrebări
+? They ___ my friends.
++ are
+- is
+- am
+= They cere are.
+? She ___ a bike.
++ has
+- have
+- is
+= He, she, it cer has.
+? Cum spui „Am 11 ani”?
++ I am eleven.
+- I have eleven years.
+- I has eleven.
+= Se folosește verbul a fi.
+? This is Tom. ___ sister is Ana.
++ His
+- Her
+- Its
+= Tom este el.
+? Care este întrebarea corectă?
++ Do you have a pen?
+- You do have pen?
+- Has you a pen?
+= Do + subiect + have.

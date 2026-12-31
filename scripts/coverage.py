@@ -1,6 +1,6 @@
 """Scrie COVERAGE.md din lecțiile existente. Starea „complet” se pune doar manual, în COMPLETE, după compararea cu programa."""
 import glob, re, collections
-ROM = "V VI VII VIII IX X XI XII".split()
+ROM = "V VI VII VIII IX X XI XII Facultate".split()
 MATERII = ["Limba și literatura română", "Matematică", "Informatică", "Istorie", "Geografie", "Fizică", "Chimie", "Biologie", "Limba engleză", "Limba franceză", "Logică", "Psihologie", "Economie", "Filosofie", "Educație civică"]
 d = collections.defaultdict(lambda: collections.defaultdict(lambda: collections.OrderedDict()))
 for f in sorted(glob.glob("Continut/lectii/*/*.txt")):
@@ -12,7 +12,7 @@ for f in sorted(glob.glob("Continut/lectii/*/*.txt")):
         elif l.startswith("# "): d[m][c].setdefault(k, []).append(l[2:].strip())
 n = sum(len(x) for a in d.values() for b in a.values() for x in b.values())
 o = ["# Acoperirea conținutului", "", "Fișier generat cu `scripts/coverage.py` din lecțiile care există cu adevărat.", "",
-     f"**Total: {n} de lecții** la clasele V-XII. O lecție are explicație, definiții, un exemplu rezolvat, greșeli frecvente și 5 întrebări.", "",
+     f"**Total: {n} de lecții** la clasele V-XII și facultate (introductiv). O lecție are explicație, definiții, un exemplu rezolvat, greșeli frecvente și 5 întrebări.", "",
      "**Nicio materie nu este marcată completă.** Lista capitolelor nu a fost încă comparată punct cu punct cu programele oficiale, iar lecțiile nu au fost verificate de un profesor.", "",
      "## Lecții pe materii și clase", "", "| Materie | " + " | ".join(ROM) + " |", "| --- |" + " ---: |" * 8]
 extra = [m for m in d if m not in MATERII]

@@ -1,0 +1,51 @@
+@materie Fizică
+@clasa VIII
+@capitol Electricitate și căldură
+# Circuite electrice simple, serie și paralel
+@cuvinte bec, baterie, întrerupător, circuit, serie, paralel, curent, amper, volt, ohm, scurtcircuit, siguranță, factură curent, kWh, cât consumă, kilowatt oră, instalație electrică
+## Pe scurt
+Un circuit are nevoie de sursă, fire și consumator, legate într-un drum închis. La legarea în serie curentul este același prin toate; la legarea în paralel tensiunea este aceeași. În casă, aparatele sunt legate în paralel.
+## Definiții
+Intensitatea curentului (I) se măsoară în amperi, cu ampermetrul legat în serie.
+Tensiunea (U) se măsoară în volți, cu voltmetrul legat în paralel.
+Rezistența (R) se măsoară în ohmi și arată cât de greu trece curentul.
+Scurtcircuitul apare când curentul ocolește consumatorul; devine foarte mare și poate da foc.
+## Formule
+I = U/R
+Serie: R = R1 + R2
+Paralel: 1/R = 1/R1 + 1/R2
+P = U·I; energia = P·t; 1 kWh = 3.600.000 J
+## Exemplu rezolvat
+Două rezistențe de 6 Ω și 3 Ω sunt legate în paralel la 12 V.
+1/R = 1/6 + 1/3 = 1/2, deci R = 2 Ω. Curentul total: I = 12/2 = 6 A.
+Un fierbător de 2.000 W folosit 15 minute consumă 2 kW · 0,25 h = 0,5 kWh.
+## Greșeli frecvente
+Rezistența echivalentă în paralel este mai mică decât cea mai mică dintre ele.
+Ampermetrul nu se leagă direct la bornele sursei.
+Nu se lucrează la priză: tensiunea de 230 V poate ucide.
+## Întrebări
+? Cum sunt legate aparatele din casă?
++ în paralel
+- în serie
+- nu contează
+= Fiecare primește 230 V.
+? U = 9 V, R = 3 Ω. Cât este I?
++ 3 A
+- 27 A
+- 6 A
+= 9/3.
+? Două rezistențe de 4 Ω în serie dau...
++ 8 Ω
+- 2 Ω
+- 4 Ω
+= Se adună.
+? Două rezistențe de 4 Ω în paralel dau...
++ 2 Ω
+- 8 Ω
+- 16 Ω
+= Jumătate, pentru că sunt egale.
+? Un bec de 10 W arde 100 de ore. Cât consumă?
++ 1 kWh
+- 10 kWh
+- 0,1 kWh
+= 0,01 kW · 100 h.

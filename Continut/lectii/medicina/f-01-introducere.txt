@@ -91,7 +91,7 @@ Nu omul devine rezistent la antibiotic, ci bacteria.
 - 2.000
 = Trei dublări: 500 · 8.
 # Primul ajutor: resuscitare și hemoragii
-@cuvinte 112, stop cardiac, RCP, compresii, masaj cardiac, defibrilator, DEA, sângerare, garou, leșin, înec cu mâncare, manevra Heimlich, accident, ce fac dacă nu respiră, prim ajutor
+@cuvinte 112, stop cardiac, RCP, compresii, masaj cardiac, defibrilator, DEA, sângerare, garou, leșin, înec cu mâncare, manevra Heimlich, accident, ce fac dacă nu respiră, prim ajutor, cineva nu respiră, nu respiră, nu are puls, leșinat, inconștient, a leșinat, sângerează, ce fac dacă
 ## Pe scurt
 Dacă o persoană nu răspunde și nu respiră normal, suni la 112 și începi imediat compresiile toracice. Compresiile țin sângele în mișcare până vine ajutorul. Informația este orientativă și nu înlocuiește un curs de prim ajutor.
 ## Definiții

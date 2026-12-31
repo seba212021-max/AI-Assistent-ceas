@@ -183,6 +183,17 @@ public enum Text {
 
     /// Întrebări despre viața celui care întreabă sau despre o alegere de moment: o enciclopedie nu are cum să răspundă.
     static let personale: Set<String> = ["imi", "ma", "mie", "mi", "ne", "eu", "tu", "iti", "te"]
+    /// „câți bani am în cont”, „ce mesaj am primit”, „cum mă cheamă”, „ce temperatură e afară”: răspunsul nu poate fi într-o bază de cunoștințe.
+    /// „Câte zile de concediu am”, „ce drepturi am” rămân întrebări despre lege.
+    static func deMoment(_ q: String) -> Bool {
+        let p = cuvinte(q).joined(separator: " ")
+        func are(_ r: String) -> Bool { p.range(of: r, options: .regularExpression) != nil }
+        if are(#"\b(?:drept\w*|voie|concedi\w*|obligat\w*|nevoie|varsta minima)\b"#) { return false }
+        return are(#"^(?:la |cu |de |pe |in |din )?(?:ce|cat|cata|cati|cate|unde|cand|care|cine)\b.*\bam\b"#)
+            || are(#"\bma (?:cheama|numesc)\b|\bcine m a\b"#)
+            || are(#"\b(?:e|este|i) afara$"#)
+            || are(#"\b(?:anul|saptamana|luna|vara|iarna) (?:acesta|asta|aceasta|viitor|viitoare)\b"#)
+    }
     /// „Spune-mi cine a fost X”, „poți să-mi explici Y”: rugămintea nu face întrebarea personală.
     static func faraRugaminte(_ q: String) -> String {
         let plat = Array(faraDiacritice(q)); var orig = Array(q.precomposedStringWithCanonicalMapping)

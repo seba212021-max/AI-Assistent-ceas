@@ -1,0 +1,50 @@
+@materie Limba engleză
+@clasa VII
+@capitol Grammar
+# Comparația adjectivelor și verbele modale
+@cuvinte comparativ, superlativ, bigger, the biggest, more, most, better, worse, can, must, should, may, modal verbs, trebuie în engleză, pot în engleză, grade de comparație
+## Pe scurt
+Adjectivele scurte primesc -er și -est, cele lungi primesc more și the most. Verbele modale (can, must, should, may) nu primesc -s și sunt urmate de verb la forma de bază.
+## Definiții
+Comparativul compară două lucruri: taller than.
+Superlativul alege unul dintre mai multe: the tallest.
+Can exprimă capacitatea sau permisiunea, must obligația, should sfatul, may posibilitatea sau permisiunea politicoasă.
+## Formule
+small - smaller - the smallest
+big - bigger - the biggest (se dublează consoana)
+happy - happier - the happiest (y devine i)
+interesting - more interesting - the most interesting
+good - better - the best; bad - worse - the worst; far - further - the furthest
+## Exemplu rezolvat
+„Matematica este mai grea decât desenul, dar cea mai interesantă materie este istoria.”
+Maths is harder than drawing, but the most interesting subject is history.
+## Greșeli frecvente
+Nu se combină: „more bigger” este greșit.
+După un modal nu se pune to: You must go, nu „You must to go”. Excepție: ought to, have to.
+Mustn't înseamnă „este interzis”; don't have to înseamnă „nu este nevoie”.
+## Întrebări
+? Comparativul lui „good” este...
++ better
+- gooder
+- more good
+= Este neregulat.
+? This film is ___ than that one.
++ more boring
+- boringer
+- the most boring
+= Boring are două silabe și se compară cu more.
+? You ___ smoke here. It's forbidden.
++ mustn't
+- don't have to
+- should
+= Mustn't exprimă interdicția.
+? Superlativul lui „happy” este...
++ the happiest
+- the most happiest
+- happier
+= y devine i.
+? Care propoziție este corectă?
++ She can swim.
+- She cans swim.
+- She can to swim.
+= Modalul nu primește -s și nici to.

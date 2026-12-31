@@ -2,32 +2,32 @@
 
 Fișier generat cu `scripts/coverage.py` din lecțiile care există cu adevărat.
 
-**Total: 265 de lecții** la clasele V-XII. O lecție are explicație, definiții, un exemplu rezolvat, greșeli frecvente și 5 întrebări.
+**Total: 282 de lecții** la clasele V-XII și facultate (introductiv). O lecție are explicație, definiții, un exemplu rezolvat, greșeli frecvente și 5 întrebări.
 
 **Nicio materie nu este marcată completă.** Lista capitolelor nu a fost încă comparată punct cu punct cu programele oficiale, iar lecțiile nu au fost verificate de un profesor.
 
 ## Lecții pe materii și clase
 
-| Materie | V | VI | VII | VIII | IX | X | XI | XII |
+| Materie | V | VI | VII | VIII | IX | X | XI | XII | Facultate |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Limba și literatura română | 2 | 1 | 1 | 2 | 4 | 2 | 11 | 3 |
-| Matematică | 5 | 4 | 5 | 4 | 18 | 11 | 8 | 6 |
-| Informatică | 2 | lipsă | lipsă | lipsă | 4 | 4 | 3 | 2 |
-| Istorie | 1 | 1 | lipsă | lipsă | 3 | 3 | 4 | 14 |
-| Geografie | 1 | 1 | 1 | lipsă | 4 | lipsă | lipsă | 5 |
-| Fizică | lipsă | 2 | 2 | lipsă | 5 | 4 | 4 | lipsă |
-| Chimie | lipsă | lipsă | 2 | 2 | 5 | 3 | lipsă | 2 |
-| Biologie | 1 | 1 | 1 | 1 | 5 | 3 | 11 | 3 |
-| Limba engleză | lipsă | lipsă | lipsă | lipsă | 4 | lipsă | lipsă | lipsă |
-| Limba franceză | lipsă | lipsă | lipsă | lipsă | 3 | lipsă | lipsă | lipsă |
-| Logică | lipsă | lipsă | lipsă | lipsă | 18 | lipsă | lipsă | lipsă |
-| Psihologie | lipsă | lipsă | lipsă | lipsă | lipsă | 5 | lipsă | lipsă |
-| Economie | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă | 5 | lipsă |
-| Filosofie | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă | 4 |
-| Educație civică | lipsă | lipsă | 2 | 2 | lipsă | lipsă | lipsă | lipsă |
-| Drept | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă |
-| Inginerie | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă |
-| Medicină | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă |
+| Limba și literatura română | 2 | 1 | 1 | 2 | 4 | 2 | 11 | 3 | lipsă |
+| Matematică | 5 | 4 | 5 | 4 | 18 | 11 | 8 | 6 | 3 |
+| Informatică | 2 | 1 | 1 | 1 | 4 | 4 | 3 | 2 | 3 |
+| Istorie | 1 | 1 | 2 | 1 | 3 | 3 | 4 | 14 | 1 |
+| Geografie | 1 | 1 | 1 | 1 | 4 | 1 | 1 | 5 | lipsă |
+| Fizică | lipsă | 2 | 2 | 1 | 5 | 4 | 4 | 1 | 1 |
+| Chimie | lipsă | lipsă | 2 | 2 | 5 | 3 | 1 | 2 | 1 |
+| Biologie | 1 | 1 | 1 | 1 | 5 | 3 | 11 | 3 | 2 |
+| Limba engleză | 1 | lipsă | 1 | lipsă | 4 | lipsă | 1 | lipsă | lipsă |
+| Limba franceză | lipsă | 1 | lipsă | lipsă | 3 | lipsă | 1 | lipsă | lipsă |
+| Logică | lipsă | lipsă | lipsă | lipsă | 18 | lipsă | lipsă | lipsă | lipsă |
+| Psihologie | lipsă | lipsă | lipsă | lipsă | lipsă | 5 | lipsă | lipsă | 3 |
+| Economie | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă | 5 | lipsă | 2 |
+| Filosofie | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă | 4 | lipsă |
+| Educație civică | lipsă | lipsă | 2 | 2 | lipsă | lipsă | lipsă | lipsă | lipsă |
+| Drept | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă | 3 |
+| Inginerie | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă | 3 |
+| Medicină | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă | 3 |
 
 Unele materii nu se predau în toate clasele (de exemplu Logica, doar în a IX-a), deci „lipsă” nu înseamnă mereu o restanță.
 
@@ -96,6 +96,9 @@ Unele materii nu se predau în toate clasele (de exemplu Logica, doar în a IX-a
 | Clasa | Capitol | Lecții |
 | --- | --- | --- |
 | V | Calculatorul | Componentele calculatorului: hardware și software; Internet și siguranța online |
+| VI | Algoritmi și programare vizuală | Scratch: blocuri, repetiții și decizii |
+| VII | Prelucrarea informației | Calcul tabelar: celule, formule, grafice |
+| VIII | Pagini web și programare | Pagini web: HTML și CSS |
 | IX | Algoritmi și programare | Algoritmul și structurile de control; Divizibilitate: cmmdc, numere prime, cifre; Bazele limbajului C++; Bazele limbajului Python |
 | X | Structuri de date și subprograme | Tablouri unidimensionale (vectori); Sortare și căutare binară; Matrice (tablouri bidimensionale); Subprograme și recursivitate |
 | XI | Tehnici de programare și grafuri | Backtracking, Greedy, Divide et impera, programare dinamică; Stive, cozi și liste; Grafuri și arbori |
@@ -108,6 +111,8 @@ Unele materii nu se predau în toate clasele (de exemplu Logica, doar în a IX-a
 | --- | --- | --- |
 | V | Începuturile | Preistoria și Orientul antic |
 | VI | Lumea modernă timpurie | Marile imperii și monarhia absolută |
+| VII | Lumea și românii în secolele XX și XXI | Lumea între războaie și Holocaustul; De la căderea comunismului la Uniunea Europeană |
+| VIII | Istoria românilor, recapitulare | Linia timpului: istoria românilor pe scurt |
 | IX | Antichitatea și Evul Mediu | Civilizația greacă și democrația ateniană; Roma antică: republică și imperiu; Feudalismul și Evul Mediu |
 | X | Epoca modernă | Renașterea, umanismul și marile descoperiri geografice; Revoluția Franceză și Napoleon; Revoluția industrială |
 | XI | Lumea în secolul XX | Primul Război Mondial; Totalitarismul: fascism, nazism, comunism; Al Doilea Război Mondial; Războiul Rece |
@@ -124,7 +129,10 @@ Unele materii nu se predau în toate clasele (de exemplu Logica, doar în a IX-a
 | V | Terra | Continentele și oceanele |
 | VI | Europa | Europa: țări, capitale, relief |
 | VII | Continente | Africa, Asia și America: repere |
+| VIII | România | Carpații, dealurile și câmpiile României |
 | IX | Terra, planeta oamenilor | Pământul în Univers și mișcările lui; Structura Pământului și plăcile tectonice; Atmosfera și clima; Relief, ape și harta |
+| X | Geografie umană | Populația lumii: natalitate, migrații, orașe |
+| XI | Mediul și problemele lumii | Schimbările climatice și efectul de seră |
 | XII | România și Uniunea Europeană | România: așezare și relief; Clima României; Apele României; Populația și orașele României; Uniunea Europeană: state și instituții |
 
 ### Fizică
@@ -133,9 +141,11 @@ Unele materii nu se predau în toate clasele (de exemplu Logica, doar în a IX-a
 | --- | --- | --- |
 | VI | Mărimi și fenomene | Mărimi fizice, măsurare, densitate; Căldura și temperatura; schimbarea stării |
 | VII | Mecanică și fluide | Pârghii, scripeți și momentul forței; Presiunea și legea lui Arhimede |
+| VIII | Electricitate și căldură | Circuite electrice simple, serie și paralel |
 | IX | Mecanică și optică | Mișcarea rectilinie uniformă și uniform variată; Principiile mecanicii: legile lui Newton; Lucrul mecanic, puterea și energia; Impulsul și ciocnirile; Reflexia și refracția luminii |
 | X | Termodinamică și electricitate | Gazul ideal și transformările lui; Principiile termodinamicii și motoarele termice; Curentul electric și legea lui Ohm; Electromagnetism și inducție |
 | XI | Oscilații, unde și fizică modernă | Oscilații și pendul; Unde mecanice și sunetul; Efectul fotoelectric și fizica cuantică; Nucleul atomic și radioactivitatea |
+| XII | Fizică modernă | Atomul lui Bohr și spectrele |
 | Facultate | Fizică modernă, introducere | Relativitatea restrânsă |
 
 ### Chimie
@@ -146,6 +156,7 @@ Unele materii nu se predau în toate clasele (de exemplu Logica, doar în a IX-a
 | VIII | Reacții chimice | Reacții chimice și egalarea ecuațiilor; Oxizi, acizi, baze și săruri |
 | IX | Chimie generală | Structura atomului și tabelul periodic; Legături chimice; Soluții și concentrații; Acizi, baze și pH; Reacții redox și electroliză |
 | X | Chimie organică | Alcani, alchene, alchine; Alcooli, acizi carboxilici și grăsimi; Zaharide și proteine |
+| XI | Reacții în chimia organică | Izomeria și tipurile de reacții organice |
 | XII | Termochimie și cinetică | Termochimie: reacții exoterme și endoterme; Viteza de reacție și echilibrul chimic |
 | Facultate | Chimie generală | Orbitali, hibridizare și forma moleculelor |
 
@@ -169,13 +180,18 @@ Unele materii nu se predau în toate clasele (de exemplu Logica, doar în a IX-a
 
 | Clasa | Capitol | Lecții |
 | --- | --- | --- |
+| V | Basics | To be, to have și pronumele |
+| VII | Grammar | Comparația adjectivelor și verbele modale |
 | IX | Timpuri și structuri | Present simple și present continuous; Past simple și present perfect; If clauses: propozițiile condiționale; Passive voice și reported speech |
+| XI | Advanced grammar and writing | Opinion essay și conectori |
 
 ### Limba franceză
 
 | Clasa | Capitol | Lecții |
 | --- | --- | --- |
+| VI | Les bases | Être, avoir și prezentarea |
 | IX | Timpuri și structuri | Le présent de l'indicatif; Le passé composé et l'imparfait; L'article, le futur et les pronoms |
+| XI | Grammaire | Le subjonctif et le conditionnel |
 
 ### Logică
 

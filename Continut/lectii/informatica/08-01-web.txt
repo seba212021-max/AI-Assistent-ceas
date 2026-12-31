@@ -1,0 +1,53 @@
+@materie Informatică
+@clasa VIII
+@capitol Pagini web și programare
+# Pagini web: HTML și CSS
+@cuvinte html, css, site, pagină web, etichetă, tag, link, imagine, browser, cum fac un site, hyperlink, titlu, paragraf, culoare
+## Pe scurt
+HTML descrie ce conține o pagină web: titluri, paragrafe, imagini, legături. CSS descrie cum arată: culori, mărimi, așezare. Browserul citește ambele și desenează pagina.
+## Definiții
+Eticheta (tag) este un marcaj între semnele < și >. Cele mai multe au început și sfârșit: <p> ... </p>.
+Atributul dă informații în plus unei etichete, de exemplu adresa unei legături.
+Selectorul CSS alege elementele cărora li se aplică stilul.
+## Formule
+<h1> titlu principal; <p> paragraf; <ul> și <li> listă
+<a href="adresa">text</a> legătură
+<img src="poza.jpg" alt="descriere"> imagine
+p { color: blue; font-size: 18px; } stil CSS
+## Exemplu rezolvat
+<html><body>
+<h1>Clubul de șah</h1>
+<p>Ne vedem vineri.</p>
+<a href="https://ro.wikipedia.org">Reguli</a>
+</body></html>
+Pagina are un titlu, un paragraf și o legătură.
+## Greșeli frecvente
+HTML nu este limbaj de programare: nu are decizii sau bucle.
+Eticheta uitată deschisă poate strica restul paginii.
+Atributul alt lipsă face imaginea de neînțeles pentru cine folosește un cititor de ecran.
+## Întrebări
+? Ce face HTML?
++ descrie conținutul paginii
+- calculează formule
+- protejează de viruși
+= CSS se ocupă de aspect.
+? Ce etichetă creează o legătură?
++ <a>
+- <p>
+- <h1>
+= Adresa se scrie în atributul href.
+? Ce schimbă regula p { color: red; }?
++ culoarea textului din paragrafe
+- fundalul imaginilor
+- titlul ferestrei
+= Selectorul p alege paragrafele.
+? La ce folosește atributul alt?
++ descrie imaginea în cuvinte
+- o mărește
+- o rotește
+= Ajută și când imaginea nu se încarcă.
+? Care este titlul cel mai important?
++ <h1>
+- <h6>
+- <li>
+= De la h1 la h6 importanța scade.

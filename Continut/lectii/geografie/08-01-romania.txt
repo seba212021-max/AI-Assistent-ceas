@@ -1,0 +1,49 @@
+@materie Geografie
+@clasa VIII
+@capitol România
+# Carpații, dealurile și câmpiile României
+@cuvinte munți, Moldoveanu, Făgăraș, Bucegi, Apuseni, Câmpia Română, Delta Dunării, cel mai înalt vârf, trecători, depresiuni, Podișul Transilvaniei, ce munți sunt în România, forme de relief
+## Pe scurt
+Relieful României este variat și așezat în trepte: munți în centru, dealuri și podișuri în jur, câmpii la margine. Carpații formează un arc. Cel mai înalt vârf este Moldoveanu, 2.544 m.
+## Definiții
+Carpații se împart în Orientali, Meridionali și Occidentali.
+Depresiunea este o zonă joasă, înconjurată de forme mai înalte.
+Trecătoarea (pasul) este locul pe unde se poate traversa muntele.
+Delta Dunării este cea mai joasă și mai tânără unitate de relief.
+## Formule
+Carpații Orientali: vârful Pietrosul Rodnei, 2.303 m
+Carpații Meridionali: vârful Moldoveanu, 2.544 m, în Făgăraș
+Carpații Occidentali: vârful Cucurbăta Mare (Bihor), 1.849 m
+## Exemplu rezolvat
+Diferența de altitudine dintre Moldoveanu și Cucurbăta Mare:
+2.544 - 1.849 = 695 m.
+Temperatura scade cu aproximativ 6 °C la 1.000 m, deci pe Moldoveanu este cu circa 4 °C mai frig.
+## Greșeli frecvente
+Omu (2.505 m) este în Bucegi și nu este cel mai înalt vârf din țară.
+Podișul Dobrogei are munți vechi și tociți, Munții Măcinului, care nu fac parte din Carpați.
+## Întrebări
+? Care este cel mai înalt vârf din România?
++ Moldoveanu
+- Omu
+- Pietrosul Rodnei
+= 2.544 m, în Munții Făgăraș.
+? Din ce grupă fac parte Munții Apuseni?
++ Carpații Occidentali
+- Carpații Meridionali
+- Carpații Orientali
+= Vârful lor cel mai înalt este Cucurbăta Mare.
+? Care este cea mai tânără unitate de relief?
++ Delta Dunării
+- Podișul Dobrogei
+- Munții Măcinului
+= Se formează și astăzi din aluviuni.
+? Ce este o depresiune?
++ o zonă joasă înconjurată de forme mai înalte
+- un vârf ascuțit
+- un râu subteran
+= De exemplu Depresiunea Brașov.
+? Unde sunt Munții Măcinului?
++ în Dobrogea
+- în Banat
+- în Maramureș
+= Sunt printre cei mai vechi din țară.

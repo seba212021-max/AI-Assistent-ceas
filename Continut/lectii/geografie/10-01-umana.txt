@@ -1,0 +1,49 @@
+@materie Geografie
+@clasa X
+@capitol Geografie umană
+# Populația lumii: natalitate, migrații, orașe
+@cuvinte populație, spor natural, natalitate, mortalitate, migrație, urbanizare, densitate, îmbătrânire, piramida vârstelor, câți oameni sunt pe Pământ, cea mai populată țară, demografie
+## Pe scurt
+Pe Pământ trăiesc peste 8 miliarde de oameni, răspândiți inegal. Numărul lor se schimbă prin nașteri, decese și migrații. Mai mult de jumătate locuiesc la oraș.
+## Definiții
+Natalitatea este numărul de născuți vii la 1.000 de locuitori într-un an.
+Mortalitatea este numărul de decese la 1.000 de locuitori într-un an.
+Sporul natural este diferența dintre ele.
+Urbanizarea este creșterea ponderii populației de la oraș.
+Imigrantul vine într-o țară, emigrantul pleacă din ea.
+## Formule
+Spor natural (‰) = natalitate - mortalitate
+Densitate = populație/suprafață
+Spor total = spor natural + spor migratoriu
+## Exemplu rezolvat
+O țară are 20 de milioane de locuitori, 180.000 de nașteri și 260.000 de decese.
+Natalitate: 180.000/20.000 = 9‰. Mortalitate: 13‰. Spor natural: -4‰, deci populația scade cu 80.000 de oameni pe an, fără migrație.
+## Greșeli frecvente
+Natalitatea se exprimă la mie, nu la sută.
+O țară cu populație mare nu are neapărat densitate mare: contează și suprafața.
+## Întrebări
+? Ce este sporul natural?
++ natalitatea minus mortalitatea
+- imigranți minus emigranți
+- populația orașelor
+= Poate fi și negativ.
+? 5 milioane de locuitori pe 50.000 km². Densitatea este...
++ 100 loc./km²
+- 10 loc./km²
+- 1.000 loc./km²
+= 5.000.000/50.000.
+? Natalitate 11‰, mortalitate 14‰. Sporul natural este...
++ -3‰
+- 3‰
+- 25‰
+= 11 - 14.
+? Cum se numește cel care pleacă din țară?
++ emigrant
+- imigrant
+- rezident
+= Imigrantul vine.
+? Unde locuiește majoritatea populației lumii?
++ la oraș
+- la munte
+- pe insule
+= Peste jumătate este urbană.

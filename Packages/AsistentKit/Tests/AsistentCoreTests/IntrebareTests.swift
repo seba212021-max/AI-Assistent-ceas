@@ -15,6 +15,11 @@ final class IntrebareTests: XCTestCase {
         for q in ["când s-a născut Mozart", "de ce plouă", "câte inimi are caracatița"] { XCTAssertFalse(Cautare.cereDefinitie(q), q) }
     }
 
+    func testIntrebarileDeMoment() {
+        for q in ["câți bani am în cont", "ce mesaj am primit", "Cum mă cheamă?", "ce temperatură e afară", "cine câștigă alegerile anul viitor"] { XCTAssertTrue(Text.deMoment(q), q) }
+        for q in ["câte zile de concediu am pe an", "ce drepturi am la muncă", "de ce e frig afară iarna", "am 3 mere și mănânc unul", "ce este un amper", "când a murit Cuza"] { XCTAssertFalse(Text.deMoment(q), q) }
+    }
+
     func testNumele() throws {
         let f = FileManager.default.temporaryDirectory.appendingPathComponent("nume-\(UUID().uuidString).db").path
         defer { try? FileManager.default.removeItem(atPath: f) }

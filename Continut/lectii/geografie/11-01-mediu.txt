@@ -1,0 +1,48 @@
+@materie Geografie
+@clasa XI
+@capitol Mediul și problemele lumii
+# Schimbările climatice și efectul de seră
+@cuvinte încălzire globală, dioxid de carbon, CO2, efect de seră, gaze cu efect de seră, metan, Acordul de la Paris, poluare, energie regenerabilă, topirea ghețarilor, nivelul mării, dezvoltare durabilă, de ce se încălzește planeta
+## Pe scurt
+Gazele cu efect de seră rețin o parte din căldura Pământului. Fără ele planeta ar fi înghețată, dar arderea cărbunelui, petrolului și gazelor a crescut mult cantitatea lor, iar temperatura medie a crescut cu peste 1 °C față de perioada preindustrială.
+## Definiții
+Efectul de seră este reținerea în atmosferă a radiației infraroșii emise de suprafața Pământului.
+Principalele gaze cu efect de seră sunt vaporii de apă, dioxidul de carbon, metanul și protoxidul de azot.
+Dezvoltarea durabilă acoperă nevoile de azi fără să le compromită pe cele ale generațiilor viitoare.
+Energia regenerabilă vine din surse care se refac: soare, vânt, apă.
+## Formule
+Temperatura medie fără efect de seră: circa -18 °C; reală: circa 15 °C
+CO₂ înainte de industrializare: circa 280 ppm; astăzi: peste 420 ppm
+## Exemplu rezolvat
+Cu cât a crescut concentrația de CO₂, în procente, de la 280 la 420 ppm?
+(420 - 280)/280 = 0,5, adică 50%.
+## Greșeli frecvente
+Efectul de seră natural este necesar vieții; problema este creșterea lui.
+Stratul de ozon și încălzirea globală sunt probleme diferite.
+Vremea este ce se întâmplă azi, clima este media pe zeci de ani.
+## Întrebări
+? Ce fac gazele cu efect de seră?
++ rețin o parte din căldură
+- blochează lumina soarelui
+- produc ploaia acidă
+= Absorb radiația infraroșie.
+? Ce ar fi Pământul fără efect de seră?
++ mult mai rece
+- mult mai cald
+- la fel
+= În medie circa -18 °C.
+? Care este o sursă regenerabilă?
++ vântul
+- cărbunele
+- petrolul
+= Se reface natural.
+? Care este principala cauză a creșterii CO₂?
++ arderea combustibililor fosili
+- respirația animalelor
+- erupțiile vulcanice
+= Se adaugă defrișările.
+? Diferența dintre vreme și climă este...
++ durata: zile față de zeci de ani
+- locul
+- nu există
+= Clima este media pe termen lung.

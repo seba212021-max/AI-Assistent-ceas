@@ -1,0 +1,48 @@
+@materie Limba franceză
+@clasa VI
+@capitol Les bases
+# Être, avoir și prezentarea
+@cuvinte franceză, a fi în franceză, a avea în franceză, je suis, j'ai, je m'appelle, cum mă prezint în franceză, bonjour, pronume, negație, ne pas, câți ani ai
+## Pe scurt
+Cele mai folosite verbe din franceză sunt être (a fi) și avoir (a avea). Vârsta se spune cu avoir: J'ai douze ans. Negația înconjoară verbul: ne ... pas.
+## Definiții
+Pronumele subiect: je, tu, il, elle, on, nous, vous, ils, elles. Ele nu se omit.
+Vous înseamnă „voi” și „dumneavoastră”.
+On înseamnă „noi” în vorbirea obișnuită și se acordă cu il.
+## Formule
+être: je suis, tu es, il est, nous sommes, vous êtes, ils sont
+avoir: j'ai, tu as, il a, nous avons, vous avez, ils ont
+Negativ: je ne suis pas; je n'ai pas
+## Exemplu rezolvat
+Bonjour! Je m'appelle Maria. J'ai douze ans. Je suis roumaine et j'habite à Cluj. Je n'ai pas de frère.
+Bună ziua! Mă numesc Maria. Am doisprezece ani. Sunt româncă și locuiesc la Cluj. Nu am frate.
+## Greșeli frecvente
+„Je suis douze ans” este greșit: vârsta cere avoir.
+După negație, un, une și des devin de: Je n'ai pas de chien.
+Ils sont (sunt) și ils ont (au) se pronunță diferit.
+## Întrebări
+? Nous ___ élèves.
++ sommes
+- avons
+- êtes
+= Verbul être la „noi”.
+? Cum spui „Am 12 ani”?
++ J'ai douze ans.
+- Je suis douze ans.
+- J'ai douze.
+= Se folosește avoir.
+? Negativul lui „Il est grand” este...
++ Il n'est pas grand.
+- Il ne pas est grand.
+- Il est ne pas grand.
+= Ne și pas înconjoară verbul.
+? Vous ___ un livre.
++ avez
+- êtes
+- avons
+= Avoir la „vous”.
+? J'ai un chat. La negativ:
++ Je n'ai pas de chat.
+- Je n'ai pas un chat.
+- Je ne suis pas chat.
+= Un devine de.

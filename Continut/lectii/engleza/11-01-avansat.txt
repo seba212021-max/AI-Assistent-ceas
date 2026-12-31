@@ -1,0 +1,53 @@
+@materie Limba engleză
+@clasa XI
+@capitol Advanced grammar and writing
+# Opinion essay și conectori
+@cuvinte eseu engleză, opinion essay, for and against, linking words, conectori, however, moreover, bac engleză, cambridge, cum scriu un eseu în engleză, introducere, concluzie, formal letter
+## Pe scurt
+Un eseu de opinie are introducere cu părerea ta, două sau trei paragrafe cu argumente și exemple, un argument contrar combătut și o concluzie. Stilul este formal, fără prescurtări.
+## Definiții
+Topic sentence este prima propoziție a paragrafului și îi spune ideea.
+Linking words sunt cuvintele care leagă ideile.
+Registrul formal evită prescurtările (don't), argoul și exclamațiile.
+## Formule
+A adăuga: moreover, furthermore, in addition
+A opune: however, although, on the other hand
+A da un exemplu: for instance, such as
+A arăta cauza sau efectul: because of, therefore, as a result
+A încheia: in conclusion, to sum up
+## Exemplu rezolvat
+Tema: Should phones be banned in schools?
+Introducere: Many schools forbid mobile phones. In my opinion, they should be restricted, not banned.
+Paragraf: First of all, phones distract pupils. For instance, a single notification can interrupt a lesson.
+Contraargument: Although phones are useful for research, school computers offer the same help.
+Concluzie: In conclusion, clear rules are better than a total ban.
+## Greșeli frecvente
+Although leagă două propoziții în aceeași frază; however începe de obicei o frază nouă și este urmat de virgulă.
+În concluzie nu se introduc argumente noi.
+Despite este urmat de substantiv sau de verb cu -ing, nu de propoziție.
+## Întrebări
+? Ce cuvânt introduce o opoziție?
++ however
+- moreover
+- therefore
+= Moreover adaugă, therefore arată urmarea.
+? ___ it was raining, we went out.
++ Although
+- Despite
+- However
+= Urmează o propoziție cu subiect și predicat.
+? Unde îți spui părerea într-un opinion essay?
++ în introducere și în concluzie
+- doar în titlu
+- nicăieri
+= Este chiar scopul eseului.
+? Care formă este potrivită într-un text formal?
++ do not
+- don't
+- gonna
+= Prescurtările se evită.
+? Ce rol are „for instance”?
++ introduce un exemplu
+- încheie textul
+- neagă
+= Este sinonim cu for example.

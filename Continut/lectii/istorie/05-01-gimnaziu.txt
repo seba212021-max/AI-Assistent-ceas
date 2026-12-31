@@ -2,7 +2,7 @@
 @clasa V
 @capitol Începuturile
 # Preistoria și Orientul antic
-@cuvinte oameni ai cavernelor, paleolitic, neolitic, foc, unelte, Egipt, faraon, piramide, mumie, hieroglife, Mesopotamia, Hammurabi, scriere cuneiformă, Nil, Homo sapiens, epoca pietrei, Cucuteni, sfinx
+@cuvinte oameni ai cavernelor, paleolitic, neolitic, foc, unelte, Egipt, faraon, piramide, mumie, hieroglife, Mesopotamia, Hammurabi, scriere cuneiformă, Nil, Homo sapiens, epoca pietrei, Cucuteni, sfinx, cine a construit piramidele, Keops
 ## Pe scurt
 Preistoria este perioada de dinainte de scriere. În neolitic oamenii au început să cultive plante și să crească animale. Primele state au apărut pe văile marilor fluvii: Mesopotamia, între Tigru și Eufrat, și Egiptul, pe Nil.
 ## Definiții

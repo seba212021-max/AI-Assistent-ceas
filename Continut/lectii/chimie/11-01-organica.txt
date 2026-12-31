@@ -1,0 +1,50 @@
+@materie Chimie
+@clasa XI
+@capitol Reacții în chimia organică
+# Izomeria și tipurile de reacții organice
+@cuvinte izomeri, substituție, adiție, eliminare, transpoziție, Markovnikov, compuși halogenați, stereoizomerie, enantiomeri, amine, nitrare, benzen, reacții organice
+## Pe scurt
+Izomerii au aceeași formulă moleculară, dar atomii sunt așezați altfel, deci proprietățile diferă. Reacțiile organice sunt de patru tipuri mari: substituție, adiție, eliminare și transpoziție.
+## Definiții
+Substituția înlocuiește un atom sau o grupă cu alta.
+Adiția leagă atomi la o legătură multiplă, care devine mai simplă.
+Eliminarea scoate o moleculă mică și formează o legătură multiplă.
+Transpoziția rearanjează atomii în aceeași moleculă.
+Enantiomerii sunt izomeri care se comportă ca mâna dreaptă și mâna stângă: imagini în oglindă, care nu se suprapun.
+## Formule
+Substituție: CH₄ + Cl₂ → CH₃Cl + HCl (la lumină)
+Adiție: C₂H₄ + H₂ → C₂H₆
+Eliminare: C₂H₅OH → C₂H₄ + H₂O (acid sulfuric, căldură)
+Regula lui Markovnikov: hidrogenul se leagă la carbonul care are deja mai mulți hidrogeni
+## Exemplu rezolvat
+Propena, CH₃-CH=CH₂, reacționează cu HCl.
+H se leagă la CH₂, iar Cl la carbonul din mijloc: CH₃-CHCl-CH₃, 2-cloropropan.
+## Greșeli frecvente
+Benzenul dă mai ales substituție, nu adiție, pentru că inelul aromatic este stabil.
+Izomerii nu sunt aceeași substanță: etanolul este lichid, dimetileterul este gaz, deși ambele au formula C₂H₆O.
+## Întrebări
+? Ce tip de reacție este C₂H₄ + H₂ → C₂H₆?
++ adiție
+- substituție
+- eliminare
+= Legătura dublă devine simplă.
+? Ce au în comun izomerii?
++ formula moleculară
+- structura
+- punctul de fierbere
+= Diferă așezarea atomilor.
+? Ce rezultă la clorurarea metanului, în prima etapă?
++ clorometan și HCl
+- doar clorometan
+- etan
+= Un hidrogen este înlocuit cu clor.
+? Ce produs principal dă propena cu HBr?
++ 2-bromopropan
+- 1-bromopropan
+- propan
+= După regula lui Markovnikov.
+? Deshidratarea etanolului este o reacție de...
++ eliminare
+- adiție
+- transpoziție
+= Se elimină apă.

@@ -127,6 +127,7 @@ public final class Cautare {
             let vec = nume.contains(w) || Text.usoare.contains(w) || w.contains(where: \.isNumber) ? [] : pachete.first { !$0.fundal.isEmpty }?.vecini(forme[0]) ?? []
             r.append(Termen(forme: cu.map(\.0), rude: ru.map(\.0), vecini: vec, idf: idf, df: tot, original: w, nume: nume.contains(w), corectat: corecturi[w] != nil))
         }
+        if Text.deMoment(q), !r.contains(where: { $0.forme == ["\u{1}"] }) { r.append(Termen(forme: ["\u{1}"], idf: 0.75 * log(1 + n), df: 0, original: "")) }
         return (r, corecturi)
     }
 

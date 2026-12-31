@@ -1,0 +1,48 @@
+@materie Limba franceză
+@clasa XI
+@capitol Grammaire
+# Le subjonctif et le conditionnel
+@cuvinte subjonctiv franceză, condițional franceză, il faut que, je voudrais, si imparfait, que je sois, que j'aie, exprimarea dorinței, ipoteză, aș vrea în franceză
+## Pe scurt
+Subjonctivul apare după que, când exprimi necesitate, dorință, îndoială sau emoție: Il faut que tu viennes. Condiționalul exprimă politețea sau o ipoteză: Je voudrais un café.
+## Definiții
+Le subjonctif présent se formează de la persoana ils a prezentului, cu terminațiile -e, -es, -e, -ions, -iez, -ent.
+Le conditionnel présent se formează de la tema viitorului, cu terminațiile imperfectului: -ais, -ais, -ait, -ions, -iez, -aient.
+## Formule
+Neregulate: que je sois, que j'aie, que j'aille, que je fasse, que je puisse
+Si + imparfait → conditionnel présent
+Si + présent → futur sau présent
+## Exemplu rezolvat
+„Dacă aș avea timp, aș călători.”
+Si + imparfait: Si j'avais le temps, je voyagerais.
+„Trebuie să fii atent.” - Il faut que tu sois attentif.
+## Greșeli frecvente
+După si nu se pune condițional: „si j'aurais” este greșit, corect este si j'avais.
+Espérer que cere indicativul: J'espère que tu viendras.
+Dacă subiectul este același, se folosește infinitivul: Je veux partir.
+## Întrebări
+? Il faut que tu ___ (être) à l'heure.
++ sois
+- es
+- seras
+= Il faut que cere subjonctivul.
+? Si j'avais de l'argent, j' ___ une maison.
++ achèterais
+- achète
+- achetais
+= Si + imparfait, apoi condițional.
+? Ce exprimă „Je voudrais un thé”?
++ o cerere politicoasă
+- un ordin
+- un fapt trecut
+= Este condiționalul de politețe.
+? J'espère que tu ___ demain.
++ viendras
+- viennes
+- vienne
+= Espérer que cere indicativul.
+? Tema condiționalului vine de la...
++ viitor
+- participiu
+- imperativ
+= Terminațiile sunt ale imperfectului.

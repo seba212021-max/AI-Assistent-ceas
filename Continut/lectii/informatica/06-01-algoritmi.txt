@@ -1,0 +1,45 @@
+@materie Informatică
+@clasa VI
+@capitol Algoritmi și programare vizuală
+# Scratch: blocuri, repetiții și decizii
+@cuvinte scratch, blocuri, programare pentru copii, personaj, sprite, joc, buclă, repetă, dacă atunci, variabilă, eveniment, steag verde, cum fac un joc
+## Pe scurt
+În Scratch un program se construiește din blocuri care se îmbină. Fiecare personaj are propriile scripturi. Un script pornește la un eveniment, de exemplu apăsarea steagului verde, și execută blocurile de sus în jos.
+## Definiții
+Personajul (sprite) este obiectul de pe scenă pe care îl programezi.
+Evenimentul este ceva care pornește un script: un clic, o tastă, steagul verde.
+Bucla repetă un grup de blocuri.
+Variabila păstrează o valoare care se poate schimba, de exemplu scorul.
+## Exemplu rezolvat
+Un personaj desenează un pătrat:
+când se dă clic pe steag → coboară stiloul → repetă de 4 ori: mergi 100 de pași, rotește-te 90 de grade.
+La fiecare repetare se desenează o latură și un colț.
+## Greșeli frecvente
+Dacă uiți să pui scorul pe 0 la început, jocul continuă cu scorul vechi.
+„Repetă la infinit” nu lasă să se execute blocuri după el.
+## Întrebări
+? Ce pornește de obicei un script?
++ un eveniment
+- o variabilă
+- un fundal
+= De exemplu steagul verde.
+? De câte ori repeți „mergi, rotește 90” pentru un pătrat?
++ de 4 ori
+- de 3 ori
+- de 90 de ori
+= Pătratul are 4 laturi.
+? Cu cât te rotești la fiecare colț al unui triunghi echilateral?
++ 120 de grade
+- 60 de grade
+- 90 de grade
+= 360 împărțit la 3.
+? Unde păstrezi scorul?
++ într-o variabilă
+- într-un costum
+- într-un sunet
+= Valoarea ei se schimbă în timpul jocului.
+? Ce face blocul „dacă ... atunci”?
++ execută blocurile doar când condiția este adevărată
+- repetă mereu
+- oprește programul
+= Este structura de decizie.

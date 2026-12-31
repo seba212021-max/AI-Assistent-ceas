@@ -1,0 +1,50 @@
+@materie Fizică
+@clasa XII
+@capitol Fizică modernă
+# Atomul lui Bohr și spectrele
+@cuvinte Bohr, nivel de energie, spectru, hidrogen, foton, linie spectrală, laser, Planck, electronvolt, emisie, absorbție, de ce are neonul culoare
+## Pe scurt
+Electronul din atomul de hidrogen poate avea doar anumite energii. Când trece pe un nivel mai jos, emite un foton cu energia egală cu diferența. De aceea fiecare element are propriul spectru de linii, ca o amprentă.
+## Definiții
+Nivelul fundamental este nivelul cu energia cea mai mică.
+Fotonul este porția de energie a luminii.
+Spectrul de emisie este format din linii luminoase; cel de absorbție, din linii întunecate pe fond continuu.
+Emisia stimulată este principiul laserului.
+## Formule
+En = -13,6 eV/n²
+h·ν = Em - En
+λ = h·c/E ≈ 1.240 eV·nm/E
+1 eV = 1,6·10⁻¹⁹ J
+## Exemplu rezolvat
+Electronul trece de pe nivelul 3 pe nivelul 2 în hidrogen.
+E3 = -1,51 eV, E2 = -3,40 eV. Energia fotonului: 1,89 eV.
+λ = 1.240/1,89 ≈ 656 nm: lumină roșie.
+## Greșeli frecvente
+Modelul lui Bohr funcționează bine doar pentru hidrogen și ioni cu un singur electron.
+Energia negativă înseamnă că electronul este legat de nucleu, nu că energia „lipsește”.
+## Întrebări
+? Ce energie are nivelul fundamental al hidrogenului?
++ -13,6 eV
+- 0 eV
+- 13,6 J
+= n = 1.
+? Când emite atomul un foton?
++ când electronul trece pe un nivel mai jos
+- când electronul urcă un nivel
+- mereu
+= Diferența de energie pleacă sub formă de lumină.
+? Ce energie are nivelul 2?
++ -3,4 eV
+- -6,8 eV
+- -27,2 eV
+= -13,6/4.
+? De ce are fiecare element alt spectru?
++ are alte niveluri de energie
+- are altă masă
+- are alt miros
+= Spectrul este folosit la identificare.
+? Ce lungime de undă are un foton de 2 eV?
++ 620 nm
+- 2.480 nm
+- 1.240 nm
+= 1.240/2.

@@ -1,0 +1,56 @@
+@materie Istorie
+@clasa VIII
+@capitol Istoria românilor, recapitulare
+# Linia timpului: istoria românilor pe scurt
+@cuvinte cronologie, date importante, ani importanți istorie, Decebal, Traian, Burebista, Mihai Viteazul, Cuza, Carol I, 1859, 1877, 1918, 1947, 1989, istoria României pe scurt
+## Pe scurt
+Istoria românilor se poate ține minte prin câteva repere: dacii și romanii, statele medievale, Unirea din 1859, Independența din 1877, Marea Unire din 1918, comunismul din 1947 și revoluția din 1989.
+## Definiții
+Etnogeneza este formarea unui popor. Poporul român s-a format din daci romanizați și coloniști romani, cu influențe slave ulterioare.
+Suzeranitatea este dependența unui stat de altul mai puternic, de exemplu față de Imperiul Otoman.
+Independența este dreptul unui stat de a decide singur.
+## Cronologie
+82-44 î.Hr.: domnia lui Burebista
+106: Traian cucerește Dacia lui Decebal
+1330: Basarab I învinge la Posada
+1457-1504: Ștefan cel Mare domnește în Moldova
+1600: Mihai Viteazul unește pentru scurt timp cele trei țări
+1859: Unirea Principatelor sub Alexandru Ioan Cuza
+1877: proclamarea Independenței
+1918: Marea Unire
+1947: abdicarea regelui Mihai I și instaurarea republicii
+1989: căderea regimului comunist
+2007: aderarea la Uniunea Europeană
+## Exemplu rezolvat
+În ce secol a avut loc bătălia de la Posada (1330)?
+Adaugi 1 la numărul sutelor: 13 + 1 = 14, deci secolul al XIV-lea.
+1600 este ultimul an al secolului al XVI-lea; secolul al XVII-lea începe în 1601.
+## Greșeli frecvente
+Cuza a fost domnitor, nu rege. Primul rege al României a fost Carol I, din 1881.
+Independența a fost proclamată în 1877 și recunoscută internațional în 1878.
+## Întrebări
+? Ce s-a întâmplat în 106?
++ Dacia a fost cucerită de Traian
+- a murit Burebista
+- a avut loc bătălia de la Posada
+= A urmat romanizarea.
+? Cine a fost domnitorul Unirii din 1859?
++ Alexandru Ioan Cuza
+- Carol I
+- Mihai Viteazul
+= A fost ales în Moldova și în Țara Românească.
+? În ce secol este anul 1457?
++ al XV-lea
+- al XIV-lea
+- al XVI-lea
+= 14 + 1.
+? Când a fost proclamată Independența?
++ 1877
+- 1859
+- 1918
+= La 9 mai, în Parlament.
+? Cine a fost primul rege al României?
++ Carol I
+- Ferdinand
+- Cuza
+= Din 1881.
