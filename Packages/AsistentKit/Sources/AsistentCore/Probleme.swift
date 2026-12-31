@@ -41,6 +41,7 @@ public enum Probleme {
                 else { r.append(Marime(n: Probleme.nr(g(3)), fel: "", simbol: g(4), factor: 1, loc: x.range.location, cuvant: g(4))) }
             }
             // „MB/s” și „Mb/s” diferă de opt ori
+            r = Probleme.uneste(r, t)
             m = r.map { $0.cuvant == "mb/s" && !q.contains("MB/s") ? Marime(n: $0.n, fel: "debit", simbol: "Mb/s", factor: 125_000, loc: $0.loc, cuvant: $0.cuvant) : $0 }
         }
         func toate(_ fel: String) -> [Marime] { m.filter { $0.fel == fel } }
@@ -50,6 +51,18 @@ public enum Probleme {
         /// „g=10”, „n = 1,5”
         func litera(_ l: String) -> Double? { g(#"\b\#(l) ?= ?(\#(N))"#).map { nr($0[1]) } }
         var grav: (Double, String) { litera("g").map { ($0, "g = \(s($0)) m/s²") } ?? (9.81, "g = 9,81 m/s²") }
+    }
+    /// „2 ore și 45 de minute” e o singură durată, nu două.
+    static func uneste(_ m: [Marime], _ t: String) -> [Marime] {
+        var r: [Marime] = []; let ns = t as NSString
+        for x in m {
+            if let a = r.last, a.fel == "timp", x.fel == "timp", x.factor < a.factor, x.v < a.factor, a.factor <= 86400 {
+                let intre = ns.substring(with: NSRange(location: a.loc, length: x.loc - a.loc))
+                if intre.range(of: #"^\#(N) ?(?:de )?[a-z]+,? ?(?:si )?$"#, options: .regularExpression) != nil { r[r.count - 1] = Marime(n: a.n + x.v / a.factor, fel: a.fel, simbol: a.simbol, factor: a.factor, loc: a.loc, cuvant: a.cuvant); continue }
+            }
+            r.append(x)
+        }
+        return r
     }
     static func s(_ d: Double, _ z: Int? = nil) -> String {
         let a = abs(d); if a > 0, a < 1e-4 || a >= 1e12 { return Calcul.scrie(d < 1 ? d : d) }
@@ -67,6 +80,7 @@ public enum Probleme {
     public static func rezolva(_ q: String) -> RezultatCalcul? {
         guard q.contains(where: \.isNumber) || q.contains("→") || q.contains("->") || q.contains("anagrame") || q.contains(where: \.isUppercase) else { return nil }
         let p = Problema(q)
+        if let r = scoala(p) ?? cotidian(p) { return r }
         for f in [ecuatieChimica, ph, stoechiometrie, gaze, incrucisare, legatDeX, adn, complement, numarare, zile, ore, rate, tva, dobanda, inflatie, elasticitate, bacsis, reduceri, vopsea, rotunde, drum, curent, descarcare, medie, harta,
                   cadere, rezistente, carnot, optica, franare, foton, injumatatire, oscilatii, energie, mase, miscare, regulaDeTrei] { if let r = f(p) { return r } }
         return nil
@@ -228,7 +242,12 @@ public enum Probleme {
             let a = l[0], b = l[1], x = ora(st + (d ?? 0) - a.1 * 60 + b.1 * 60)
             return R(rezultat: x.0 + zi(x.1), pasi: (d.map { ["\(ora(st).0) + \(durata($0 * 60)) = \(ora(st + $0).0)\(zi(ora(st + $0).1)), ora din \(a.0)"] } ?? []) + ["\(a.0): \(u(a.1)), \(b.0): \(u(b.1)) (\(sezon)); diferența este de \(s(abs(b.1 - a.1))) h"])
         }
-        guard let d, d > 0, p.are("cand|la ce ora|ajung|termin|sosi|se incheie") else { return nil }
+        let d2 = d ?? p.una("lungime").flatMap { l in p.una("viteză").map { l.v / $0.v / 60 } }
+        guard let d = d2, d > 0, p.are("cand|la ce ora|ce ora|ajung|termin|sosi|se incheie") else { return nil }
+        if let g = p.g(#"cu (\#(NL)) (?:ore|ora) (in urma|inapoi|mai putin|inainte|in fata|mai mult|in plus|in minus)"#) {
+            let k = nl(g[1]) * (["in urma", "inapoi", "mai putin", "in minus"].contains(g[2]) ? -1 : 1), a = ora(st + d), b = ora(st + d + k * 60)
+            return R(rezultat: "\(b.0)\(zi(b.1)), ora locală", pasi: ["\(ora(st).0) + \(durata(d * 60)) = \(a.0)\(zi(a.1)), ora de acasă", "Decalajul: \(k < 0 ? "−" : "+") \(s(abs(k))) h"])
+        }
         let x = ora(p.are("trebuie sa (?:fiu|ajung)|ca sa ajung|cand (?:sa )?plec") ? st - d : st + d); return R(rezultat: "La \(x.0)\(zi(x.1))", pasi: ["\(ora(st).0) \(p.are("trebuie sa (?:fiu|ajung)|ca sa ajung|cand (?:sa )?plec") ? "−" : "+") \(durata(d * 60)) = \(x.0)"])
     }
     static let luni = ["ianuarie", "februarie", "martie", "aprilie", "mai", "iunie", "iulie", "august", "septembrie", "octombrie", "noiembrie", "decembrie"]

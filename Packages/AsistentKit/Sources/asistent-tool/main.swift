@@ -92,6 +92,12 @@ do {
     case "scoruri" where a.count == 2:   // întrebări pe intrare → cele mai bune pasaje, fără prag
         let c = Cautare(try a[1].split(separator: ",").map { try Pachet(cale: String($0)) }); c.prag = 0; c.pragArticol = 0
         while let l = readLine() { print("## \(l)"); for g in c.cauta(l, limita: 6).gasite { print(String(format: "%.2f %.2f", g.scor, g.acoperire), g.pasaj.fisa.titlu, "|", g.pasaj.titlu, "|", g.pasaj.text.prefix(110).replacingOccurrences(of: "\n", with: " ")) } }
+    case "lipsa" where a.count == 3:   // lipsa <db,db> <intrebari.tsv> : ce cuvinte din întrebare nu apar în primul pasaj
+        let c = Cautare(try a[1].split(separator: ",").map { try Pachet(cale: String($0)) })
+        for l in try String(contentsOfFile: a[2], encoding: .utf8).split(separator: "\n") where !l.hasPrefix("#") {
+            let k = l.split(separator: "\t", omittingEmptySubsequences: false).map(String.init); guard k.count >= 4, let x = c.lipsuri(k[2]) else { continue }
+            print([k[0], k[3] == "-" ? "N" : "D", String(format: "%.2f %.2f", x.scor, x.acoperire), x.tip, x.titlu, k[2], x.lipsa].joined(separator: "\t"))
+        }
     case "intreaba" where a.count >= 3:   // intreaba <db,db> <întrebare>
         let c = Cautare(try a[1].split(separator: ",").map { try Pachet(cale: String($0)) }), q = a[2...].joined(separator: " ")
         switch Asamblare.raspunde(q, in: c) {

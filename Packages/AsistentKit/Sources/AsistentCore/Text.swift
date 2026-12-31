@@ -181,7 +181,7 @@ public enum Text {
     /// Cuvinte cu același înțeles într-o întrebare.
     static let unitati: Set<String> = ["km", "kilometri", "m", "metri", "cm", "centimetri", "mm", "kg", "kilograme", "g", "grame", "l", "litri", "ml", "grade", "secunde", "minute", "newtoni", "n", "volti", "v", "amperi", "wati", "w"]
     /// Prescurtările din mesaje, scrise întreg înainte de orice altceva.
-    static let slang: [String: String] = ["cn": "cine", "fst": "fost", "pt": "pentru", "ptr": "pentru", "ptc": "pentru că", "dc": "de ce", "k": "ca", "kre": "care", "cr": "care", "csf": "ce faci", "f": "foarte", "ff": "foarte", "bn": "bine", "tre": "trebuie", "tb": "trebuie", "vb": "vorbești", "nush": "nu știu", "nustiu": "nu știu", "cv": "ceva", "cnv": "cineva", "sal": "salut", "ms": "mulțumesc", "mersi": "mulțumesc", "dak": "dacă", "dk": "dacă", "cum": "cum", "inv": "învăț", "lb": "limba", "rom": "română", "cls": "clasa", "nr": "număr", "sec": "secolul", "ex": "exemplu"]
+    static let slang: [String: String] = ["cn": "cine", "cnd": "când", "cînd": "când", "cat'ii": "cât e", "calc": "calculează", "temp": "temperatură", "anu": "anul", "dif": "diferența", "def": "definiția", "mat": "matematică", "ist": "istorie", "geo": "geografie", "pr": "pentru", "ca-i": "că e", "ce-i": "ce e", "cine-i": "cine e", "care-i": "care e", "cum-i": "cum e", "unde-i": "unde e", "cat-i": "cât e", "cât-i": "cât e", "whats": "what is", "what's": "what is", "who's": "who is", "fst": "fost", "pt": "pentru", "ptr": "pentru", "ptc": "pentru că", "dc": "de ce", "k": "ca", "kre": "care", "cr": "care", "csf": "ce faci", "f": "foarte", "ff": "foarte", "bn": "bine", "tre": "trebuie", "tb": "trebuie", "vb": "vorbești", "nush": "nu știu", "nustiu": "nu știu", "cv": "ceva", "cnv": "cineva", "sal": "salut", "ms": "mulțumesc", "mersi": "mulțumesc", "dak": "dacă", "dk": "dacă", "cum": "cum", "inv": "învăț", "lb": "limba", "rom": "română", "cls": "clasa", "nr": "număr", "sec": "secolul", "ex": "exemplu"]
     public static func desfaPrescurtari(_ q: String) -> String {
         guard q.split(separator: " ").count > 1, !q.contains("="), q.range(of: #"\d ?(?:k|f|ms|sec)\b"#, options: .regularExpression) == nil else { return q }
         return q.split(separator: " ", omittingEmptySubsequences: false).map { w in
@@ -190,6 +190,19 @@ public enum Text {
             return x + c.dropFirst(gol.count)
         }.joined(separator: " ")
     }
+    /// Prescurtări, forme regionale și articole legate cu cratimă, aduse la scrierea obișnuită.
+    public static func indreapta(_ q: String) -> String {
+        var t = desfaPrescurtari(q)
+        // „ADN-ul”, „PIB-ului”, „GPS-ul”: terminația nu e un cuvânt
+        t = t.replacingOccurrences(of: #"(?<![\p{L}-])(\p{Lu}[\p{Lu}\d]+|(?i:adn|arn|pib|gps|ong|atp|tva|imc|cpu|ram|html|sql|usb|dvd|led|laser|bullying|online|site|link|blog|mouse|show|weekend|smartphone))-?(?:ului|ul|urile|urilor|uri|ii|ei|u)(?![\p{L}])"#, with: "$1", options: .regularExpression)
+        // „cine o scris”, „cand o murit” → „a”; „cat ii”, „cine ii” → „e”
+        t = t.replacingOccurrences(of: #"(?i)\b(cine|când|cand|unde|cum) o (?!(?:ajut|caut|arat|uit|mut|salut|las|invit|ascult|port|pierd|cert|sărut|sarut|simt|văd|vad)\b)(?=\p{L}{2,}(?:at|it|ut|ât|is|us|es|as|rs|ns|ps|pt|rt)\b)"#, with: "$1 a ", options: .regularExpression)
+        t = t.replacingOccurrences(of: #"(?i)\b(cât|cat|când|cand|unde|cine|care|ce|cum) (?:îi|ii|îs|is) (?=\d|(?:ziua|capitala|autorul|formula|valoarea|rezultatul|anul|orașul|orasul|cel mai|cea mai|diferența|diferenta|mai (?:mare|mic|lung|greu|înalt|inalt))\b)"#, with: "$1 e ", options: .regularExpression)
+        if t.range(of: #"(?i)^\W*(?:who|what|when|where)\b"#, options: .regularExpression) != nil { for (a, b) in engleza { t = t.replacingOccurrences(of: a, with: b, options: .regularExpression) } }
+        return t
+    }
+    /// Întrebările scurte în engleză se aduc la forma românească, fiindcă textele sunt în română.
+    static let engleza: [(String, String)] = [(#"(?i)^\W*who (?:wrote|has written) "#, "cine a scris "), (#"(?i)^\W*who (?:invented) "#, "cine a inventat "), (#"(?i)^\W*who (?:discovered) "#, "cine a descoperit "), (#"(?i)^\W*who (?:painted) "#, "cine a pictat "), (#"(?i)^\W*what is the capital(?: city)? of "#, "care este capitala "), (#"(?i)^\W*when was (.+?) born\W*$"#, "când s-a născut $1"), (#"(?i)^\W*when did (.+?) die\W*$"#, "când a murit $1"), (#"(?i)^\W*where was (.+?) born\W*$"#, "unde s-a născut $1"), (#"(?i)^\W*who (?:is|was) "#, "cine este "), (#"(?i)^\W*what (?:is|are) (?:a |an |the )?"#, "ce este ")]
     static let sinonime: [String: [String]] = {
         var r: [String: [String]] = [:]
         for g in ["batalie lupta confruntare infrangere victorie", "aparut publicat aparitie publicare", "calculator computer", "medic doctor", "automobil masina", "pret cost", "elev scolar", "deces moarte murit mort", "nascut nastere", "conducator domnitor domn voievod rege", "scriitor autor",

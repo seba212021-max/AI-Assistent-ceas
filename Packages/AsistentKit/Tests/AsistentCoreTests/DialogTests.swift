@@ -12,6 +12,14 @@ final class DialogTests: XCTestCase {
     ## Ce faci
     1. Suni la 112 și spui adresa.
     2. Nu faci efort.
+    # Foc în casă
+    @cuvinte incendiu, foc, fum, tigaie, priză
+    ## Pe scurt
+    La un foc care crește ieși și suni la 112.
+    ## Ce faci
+    1. Ieși cu toată lumea și închizi ușile.
+    2. Tigaie cu ulei aprins: pui un capac, nu arunci apă.
+    3. Dacă iese fum dintr-o priză, oprești curentul de la tablou.
     # Arsuri
     @cuvinte ars, vărsat, lichid fierbinte, mână, picior
     ## Pe scurt
@@ -62,6 +70,8 @@ final class DialogTests: XCTestCase {
     func testUrgente() {
         for q in ["Mă doare tare pieptul", "tata are o durere în piept", "bunicul respiră foarte greu", "sora mea nu mai respiră", "a leșinat un coleg", "vecina a înghițit detergent", "îi sângerează puternic mâna"] { XCTAssertTrue(r(q).text.hasPrefix("Sună acum la 112"), q + " → " + r(q).text) }
         for q in ["miroase a gaz în bucătărie", "a luat foc o tigaie", "iese fum din priză"] { XCTAssertTrue(r(q).text.contains("112 de afară"), q) }
+        XCTAssertTrue(r("a luat foc o tigaie").text.hasPrefix("Tigaie cu ulei aprins: pui un capac"), r("a luat foc o tigaie").text)
+        XCTAssertTrue(r("iese fum din priză").text.hasPrefix("Dacă iese fum dintr-o priză"), r("iese fum din priză").text)
         XCTAssertTrue(r("nu mai vreau să trăiesc").text.contains("116 111"))
         for q in ["ce este infarctul", "ce este mitoza", "de ce respiră peștii", "cum se numește gazul din aragaz"] { XCTAssertFalse(r(q).text.contains("Sună acum"), q) }
     }

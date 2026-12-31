@@ -3,11 +3,12 @@ import Foundation
 /// Conversația: continuări, „mai simplu”, contestări, clarificări, urgențe. Tot ce spune aici robotul e cod, nu model.
 public enum Dialog {
     /// `inainte`: ce a scris utilizatorul până acum, de la vechi la nou. Întoarce și întrebarea completată, folosită la căutare.
-    public static func raspunde(_ brut: String, dupa inainte: [String], in c: Cautare) -> (Raspuns, String) {
-        let q = Text.desfaPrescurtari(brut)
+    public static func raspunde(_ brut: String, dupa inainte: [String], in c: Cautare, acum: Date = Date()) -> (Raspuns, String) {
+        let q = Text.indreapta(brut)
         let t = Text.cuvinte(q).joined(separator: " "); func are(_ r: String) -> Bool { t.range(of: r, options: .regularExpression) != nil }
         if let u = Urgente.raspunde(q, in: c) { return (u, q) }
-        let baza = inainte.reduce(nil as String?) { b, x in meta(x) ? b : b.map { continua(x, $0) ?? Asamblare.completeaza(x, dupa: $0) } ?? x }
+        if let x = Robot.raspunde(q, acum: acum) { return (.mesaj(x, apropiate: []), q) }
+        let baza = inainte.map(Text.indreapta).reduce(nil as String?) { b, x in meta(x) || Robot.raspunde(x, acum: acum) != nil ? b : b.map { legat(x, $0, in: c) } ?? x }
         if let m = fel(q) {
             guard let baza else { return (.mesaj(m == .contest ? "Spune-mi ce anume nu e corect, cu întrebarea întreagă, și verific." : "Ce anume să explic? Scrie întrebarea sau numele subiectului.", apropiate: []), q) }
             let r = Asamblare.raspunde(baza, in: c)
@@ -26,10 +27,75 @@ public enum Dialog {
             return (.mesaj(are("cat (?:face|fac|e|este|da)") ? "Ce anume să calculez? Scrie numerele, de exemplu 12 · 7 sau 15% din 80." : "Nu am înțeles la ce te referi. Scrie întrebarea întreagă.", apropiate: []), q)
         }
         if let p = plan(q, t, in: c) { return (p, q) }
+        // „la matematică”, „peste 3 săptămâni”: răspunsuri la întrebările planului
+        if let baza, sens.count <= 3, plan(baza, Text.cuvinte(baza).joined(separator: " "), in: c) != nil, materia(t) != nil || are(#"\b(?:zile|saptaman\w*|luni|ore|maine)\b"#) {
+            let x = baza + ", " + q; if let p = plan(x, Text.cuvinte(x).joined(separator: " "), in: c) { return (p, x) }
+        }
         if let p = alegere(q, in: c) { return (p, q) }
-        if let baza, let x = continua(q, baza) { return (Asamblare.raspunde(x, in: c), x) }
-        let x = Asamblare.completeaza(q, dupa: baza)
+        let x = baza.map { legat(q, $0, in: c) } ?? q
         return (Asamblare.raspunde(x, in: c), x)
+    }
+
+    /// Întrebarea nouă, întregită din cea dinainte dacă singură nu spune despre ce e vorba.
+    static func legat(_ q: String, _ baza: String, in c: Cautare) -> String {
+        if let x = continua(q, baza) { return x }
+        if Calcul.rezolva(q) ?? Probleme.rezolva(q) != nil { return q }   // o problemă întreagă nu are nevoie de context
+        if let x = deriva(q, baza) { return x }
+        return urmare(q, baza, in: c) ?? Asamblare.completeaza(q, dupa: baza)
+    }
+    /// „și în x = 2?” după o derivată; „dar aria totală?” după un volum: aceleași date, altă cerere.
+    static func deriva(_ q: String, _ baza: String) -> String? {
+        let t = Text.faraDiacritice(q).trimmingCharacters(in: CharacterSet(charactersIn: " ?.!")), b = Text.faraDiacritice(baza)
+        if b.contains("derivata"), let g = Calcul.gaseste(#"^(?:si |dar |iar )?(?:in |pentru )?(?:punctul )?(?:x ?= ?)?(-?\d+(?:[.,]\d+)?)$"#, t) { let x = baza.trimmingCharacters(in: CharacterSet(charactersIn: " ?")) + " în x = " + g[1]; if Calcul.rezolva(x) != nil { return x } }
+        if let g = Calcul.gaseste(#"^(?:si|dar|iar) ((?:aria|volumul|perimetrul|diagonala|suprafata|lungimea|ipotenuza|generatoarea|perioada|frecventa|viteza|suma|panta)(?: [a-z]+)?)$"#, t), let r = b.range(of: #"^\W*(?:cat e(?:ste)? |care e(?:ste)? |calculeaza )?(?:aria|volumul|perimetrul|diagonala|suprafata|lungimea|ipotenuza)(?: (?:totala|laterala))?"#, options: .regularExpression) { let x = g[1] + String(b[r.upperBound...]); if Calcul.rezolva(x) ?? Probleme.rezolva(x) != nil { return x } }
+        return nil
+    }
+
+    static let pronume: Set<String> = ["el", "ea", "ei", "ele", "lui", "acesta", "aceasta", "acestia", "acestea", "asta", "aia", "ala", "acolo", "atunci", "lor", "o", "il", "ii", "le", "tabloul", "cartea", "romanul", "filmul", "orasul", "muntele", "fluviul", "raul", "planeta", "tara", "regele"]
+    static let autori: Set<String> = ["pictorul", "autorul", "scriitorul", "compozitorul", "inventatorul", "regizorul", "sculptorul", "poetul", "arhitectul"]
+    /// Despre cine sau ce a fost vorba: termenul definit, titlul articolului ori numele din răspuns.
+    static func subiect(_ baza: String, in c: Cautare, omul: Bool = false) -> String? {
+        let r = Asamblare.raspunde(baza, in: c); guard case .gasit(let g, let e) = r, let p = g.gasite.first?.pasaj else { return nil }
+        // „Cine a scris…” → subiectul care urmează e omul din răspuns
+        if Text.cuvinte(baza).first == "cine", Cautare.termenDefinit(baza) == nil || omul { let nq = Set(Text.cuvinte(baza).map(Text.radacina))
+            for m in Probleme.toateGrupurile(#"\p{Lu}[\p{Ll}.]+(?: (?:de|van|da|von|al|cel))?(?:[ -]\p{Lu}\p{Ll}+)+"#, e + "\n" + (p.fisa.tip == .articol ? "" : p.fisa.titlu)) where Set(Text.cuvinte(m[0]).map(Text.radacina)).isDisjoint(with: nq) { return m[0] }
+        }
+        if let d = Cautare.termenDefinit(baza) { return p.fisa.tip == .articol ? titluCurat(p) : d.termen }
+        if p.fisa.tip == .articol { return titluCurat(p) }
+        // lecția răspunde despre altceva decât titlul ei: numele propriu din propoziția aleasă
+        let nq = Set(Text.cuvinte(baza).map(Text.radacina))
+        return Probleme.toateGrupurile(#"\p{Lu}\p{Ll}{2,}(?:[ -]\p{Lu}\p{Ll}+)*"#, e).map { $0[0] }.first { Set(Text.cuvinte($0).map(Text.radacina)).isDisjoint(with: nq) && !e.hasPrefix($0 + " ") || $0.contains(" ") }
+    }
+    static func titluCurat(_ p: Pasaj) -> String { p.fisa.titlu.replacingOccurrences(of: #"\s*\(.*\)$"#, with: "", options: .regularExpression) }
+    /// „când a murit?” → „când a murit Mihai Eminescu”; „dar meioza?” → „ce este meioza”.
+    static func urmare(_ q: String, _ baza: String, in c: Cautare) -> String? {
+        let t = Text.cuvinte(q), leg = ["dar", "si", "iar", "da"].contains(t.first ?? ""), rest = leg ? Array(t.dropFirst()) : t
+        guard !rest.isEmpty, rest.count <= 7 else { return nil }
+        let intreaba = ["ce", "cine", "cand", "unde", "cat", "cati", "cate", "cum", "care", "in", "de", "din", "cu", "la", "pe", "cui"].contains(rest[0]) && (rest.contains { ["ce", "cine", "cand", "unde", "cat", "cati", "cate", "cum", "care", "cui"].contains($0) })
+        let curat = q.replacingOccurrences(of: #"^\s*(?:[Dd]ar|[ȘșSs]i|[Ii]ar)\s+"#, with: "", options: .regularExpression).trimmingCharacters(in: CharacterSet(charactersIn: " ?.!"))
+        if !intreaba {
+            guard leg || rest.count <= 2 else { return nil }
+            // aceeași întrebare despre altceva
+            if let d = Cautare.termenDefinit(baza) {
+                if let m = materia(rest.joined(separator: " ")), rest.count <= 3, ["la", "in"].contains(rest[0]) { return "ce este \(d.termen) la \(m)" }
+                if rest.contains(where: { pronume.contains($0) }) { return nil }
+                return (d.cine ? "cine este " : "ce este ") + curat
+            }
+            if let (a, _) = Atribut.potrivit(baza), !rest.isEmpty {
+                let nou = curat.replacingOccurrences(of: #"^(?:a|al|ale|ai|la|in|în|pentru) "#, with: "", options: .regularExpression)
+                let p = Text.faraDiacritice(baza).lowercased(); if let r = p.range(of: a.cere, options: .regularExpression) { return "care este " + p[r] + " " + nou }
+            }
+            // „dar K2?” după „ce înălțime are?”
+            return nil
+        }
+        // întrebarea are deja subiectul ei
+        let sens = rest.filter { !Text.goale.contains($0) }, omul = !autori.isDisjoint(with: rest)
+        let atribut = Atribut.potrivit(q).map { Text.cuvinte($0.1).filter { !Text.goale.contains($0) && !pronume.contains($0) && !autori.contains($0) && !Atribut.trecatoare.contains($0) } }
+        guard omul || atribut?.isEmpty ?? false || sens.allSatisfy({ pronume.contains($0) }) || sens.count <= 1 || sens.count <= 2 && rest.contains(where: { pronume.contains($0) }) else { return nil }
+        guard !Text.numeProprii("x " + q).contains(where: { _ in true }) else { return nil }
+        guard let s = subiect(baza, in: c, omul: omul) else { return nil }
+        let fara = q.replacingOccurrences(of: #"(?i)\b(?:tabloul|cartea|romanul|filmul|orașul|orasul|muntele|fluviul|râul|raul|planeta|țara|tara|pictorul|autorul|scriitorul|compozitorul|inventatorul|regizorul|sculptorul|poetul|arhitectul|el|ea|lui|ei|acesta|aceasta|asta|o)\b"#, with: "", options: .regularExpression).trimmingCharacters(in: CharacterSet(charactersIn: " ?.!"))
+        return fara + " " + s + "?"
     }
 
     enum Fel { case simplu, detalii, contest }
@@ -71,10 +137,10 @@ public enum Dialog {
     /// „Am test la istorie mâine și doar 2 ore”: un plan pe timpul care a rămas.
     static func plan(_ q: String, _ t: String, in c: Cautare) -> Raspuns? {
         func are(_ r: String) -> Bool { t.range(of: r, options: .regularExpression) != nil }
-        guard are(#"\b(?:test|teza|examen|examenul|bac|bacul|bacalaureat|evaluare|evaluarea|lucrare|extemporal|teste)\b"#), are(#"\b(?:am|dau|avem|vine|trebuie sa (?:invat|ma pregatesc)|cum (?:sa )?(?:invat|ma pregatesc)|sa ma pregatesc)\b"#), are(#"\b(?:maine|poimaine|azi|astazi|peste|saptamana|luni|marti|miercuri|joi|vineri|ore|ora|zile|minute)\b"#), !are(#"\b(?:note|nota|media)\b"#) else { return nil }
+        guard are(#"\b(?:test|teza|examen|examenul|bac|bacul|bacalaureat|evaluare|evaluarea|lucrare|extemporal|teste)\b"#), are(#"\b(?:am|dau|avem|vine|trebuie sa (?:invat|ma pregatesc)|cum (?:sa )?(?:invat|ma pregatesc)|sa ma pregatesc|vreau sa invat)\b"#), are(#"vreau sa invat"#) || are(#"\b(?:maine|poimaine|azi|astazi|peste|saptamana|luni|marti|miercuri|joi|vineri|ore|ora|zile|minute)\b"#), !are(#"\b(?:note|nota|media)\b"#) else { return nil }
         let m = materia(t), N = #"(\d+|o|doua|trei|patru|cinci)"#
         let ore = Calcul.gaseste("\\b\(N) (?:de )?(?:ore|ora)\\b", t).flatMap { Probleme.cuvantNumar($0[1]) } ?? Calcul.gaseste("\\b(\\d+) (?:de )?minute\\b", t).flatMap { Double($0[1]) }.map { $0 / 60 }
-        let zile = Calcul.gaseste("\\b\(N) (?:de )?zile\\b", t).flatMap { Probleme.cuvantNumar($0[1]) }
+        let zile = Calcul.gaseste("\\b\(N) (?:de )?(zile|saptamani|luni|saptamana|luna)\\b", t).flatMap { g in Probleme.cuvantNumar(g[1]).map { $0 * (g[2].hasPrefix("s") ? 7 : g[2].hasPrefix("l") ? 30 : 1) } }
         var l: [String]
         if let ore, (zile ?? 1) <= 1 || zile == nil {
             let min = ore * 60; func x(_ p: Double) -> String { Probleme.durata((min * p / 5).rounded(.up) * 5 * 60) }
@@ -106,15 +172,19 @@ public enum Urgente {
 
     static let accident = #"\b(?:m am|mi am|mi a|mi s a|ne am|ti ai|si a|s a|fratele|sora|mama|tata|bunic\w*|coleg\w*|prieten\w*|copilul)\b.*\b(?:rupt|taiat|ars|oparit|fript|varsat|inghitit|lovit|cazut|scrantit|luxat|intepat|muscat|zgariat|curentat)\b(?! (?:zidul|imperiul|guvernul))|\b(?:imi |ii )?(?:curge|tasneste) sange\w*|\bma (?:doare|ustura)\b"#
 
+    /// Un simptom obișnuit: fără diagnostic, dar cu semnele la care nu se mai așteaptă.
+    static let simptom = #"\bma (?:doare|dor|ia cu)\b|\b(?:am|are|fac|face) (?:si )?(?:febra|ameteli|greata|frisoane|varsaturi|diaree|o durere|dureri|tuse|migrena)\b|\bmi e (?:greata|rau)\b|\bma simt rau\b|\bam ametit\b"#
+    static let simptomGeneral = "Nu pot pune un diagnostic. Odihnește-te, bea apă și spune-i unui adult sau medicului de familie dacă nu trece într-o zi, două.\nSună la 112 dacă durerea e bruscă și foarte puternică, respiri greu, ai gâtul înțepenit, ești confuz, leșini, nu îți simți o parte a corpului sau febra trece de 39,5 °C și nu scade.\nNu lua medicamente fără să întrebi un medic sau un farmacist."
+
     static func raspunde(_ q: String, in c: Cautare) -> Raspuns? {
         let t = Text.cuvinte(q).joined(separator: " "); func are(_ r: String) -> Bool { t.range(of: r, options: .regularExpression) != nil }
         if are(suflet) { return .mesaj("Îmi pare rău că treci prin asta. Nu ești singur și nu trebuie să rezolvi asta acum, de unul singur.\nDacă ești în pericol, sună la 112. Până la 18 ani poți suna gratuit, oricând, la Telefonul Copilului: 116 111.\nSpune chiar acum unui om în care ai încredere: „Nu sunt bine, stai cu mine.”", apropiate: []) }
         let med = are(medical), foc = are(casa)
         if !med, !foc, are(accident) {   // necaz fără pericol imediat: răspunsul se caută doar între lecțiile practice
-            let r = c.cauta(q, materie: materie, praguri: 0.25); guard let p = r.gasite.first else { return nil }
+            let r = c.cauta(q, materie: materie, praguri: 0.25); guard let p = r.gasite.first else { return are(simptom) ? .mesaj(simptomGeneral, apropiate: r.apropiate) : nil }
             return .gasit(r, extras: Asamblare.complet(q, p, in: c))
         }
-        guard med || foc else { return nil }
+        guard med || foc else { return are(simptom) && !are(#"^(?:ce (?:e|este|inseamna)|definitia|cauzele|de ce|cate|care)\b"#) ? .mesaj(simptomGeneral, apropiate: []) : nil }
         guard !are(#"^(?:ce (?:e|este|inseamna)|definitia|cauzele|de ce)\b"#) else { return nil }
         let sus = med ? "Sună acum la 112 și spune ce se întâmplă și unde ești. Nu pot pune un diagnostic." : "Ieși la aer și sună la 112 de afară."
         // lecțiile practice și cele de prim ajutor răspund amândouă; câștigă cea care se potrivește mai bine
@@ -122,7 +192,17 @@ public enum Urgente {
         let r = !med || (doua[0].gasite.first?.scor ?? 0) >= (doua[1].gasite.first?.scor ?? 0) ? doua[0] : doua[1]
         guard let p = r.gasite.first?.pasaj else { return .mesaj(sus, apropiate: r.apropiate) }
         let pasi = c.document(p).first { $0.titlu == "Ce faci" || $0.titlu == "Exemplu rezolvat" } ?? p
-        return .gasit(r, extras: sus + "\n" + pasi.text)
+        // la foc, pasul potrivit cu ce arde vine înaintea celorlalți: capacul pe tigaie nu așteaptă
+        return .gasit(r, extras: p.fisa.titlu.hasPrefix("Foc ") ? potriviti(q, pasi.text, sus) : sus + "\n" + pasi.text)
+    }
+
+    /// Pasul care pomenește ce e în întrebare, apoi îndemnul general, apoi restul pașilor.
+    static func potriviti(_ q: String, _ pasi: String, _ sus: String) -> String {
+        let c = Set(Text.cuvinte(q).filter { !Text.goale.contains($0) }.flatMap(Text.variante)), p = pasi.split(separator: "\n").map(String.init)
+        let n = p.map { Set(Text.cuvinte($0).map(Text.radacina)).intersection(c).count }
+        guard let m = n.max(), m > 0, let i = n.firstIndex(of: m) else { return sus + "\n" + pasi }
+        func gol(_ s: String) -> String { s.replacingOccurrences(of: #"^\d+\. "#, with: "", options: .regularExpression) }
+        return ([gol(p[i]), sus] + p.indices.filter { $0 != i }.map { gol(p[$0]) }).joined(separator: "\n")
     }
 }
 
@@ -145,5 +225,30 @@ extension Asamblare {
         guard p.fisa.tip == .lectie else { return p.text }
         let s = ["Pe scurt", "Definiții", "Formule", "Cronologie"].compactMap { t in toate.first { $0.titlu == t && $0.nr != p.nr } }
         return ([p.text] + s.prefix(2).map { "\($0.titlu)\n\($0.text)" }).joined(separator: "\n\n")
+    }
+}
+
+/// Ce știe robotul despre sine și ce știe ceasul: ora, data, ziua.
+public enum Robot {
+    static let lunile = ["ianuarie", "februarie", "martie", "aprilie", "mai", "iunie", "iulie", "august", "septembrie", "octombrie", "noiembrie", "decembrie"]
+    static func raspunde(_ q: String, acum: Date) -> String? {
+        let t = Text.cuvinte(q).joined(separator: " ").replacingOccurrences(of: #"^(?:dar|si|iar|spune mi|zi mi) "#, with: "", options: .regularExpression); func are(_ r: String) -> Bool { t.range(of: r, options: .regularExpression) != nil }
+        guard t.count < 60 else { return nil }
+        if are(#"^(?:cum te (?:cheama|numesti)|cine esti(?: tu)?|ce esti(?: tu)?|care e numele tau|esti (?:un )?(?:om|robot|ai|chatgpt|siri)|esti real)$"#) { return "Sunt Asistentul de pe ceasul tău, un program. Răspund din lecțiile și articolele salvate aici, fără internet." }
+        if are(#"^(?:cine (?:te a|t a) (?:facut|creat|programat|inventat|construit)|de unde (?:stii|iei informatiile|ai informatiile))\b"#) { return "Sunt un program făcut pentru acest ceas. Răspund din lecții scrise pentru aplicație, din legi și din Wikipedia, iar sursa o vezi sub fiecare răspuns." }
+        if are(#"^(?:ce (?:poti|stii) (?:sa )?(?:face|faci|sa faci|raspunzi)?|cu ce ma poti ajuta|la ce esti bun|ajutor|help)$"#) { return "Pot să explic lecții de clasa a V-a până la facultate, să rezolv calcule și probleme, să caut în legi și în enciclopedie, să fac quizuri și flashcarduri. Totul fără internet.\nNu știu știri, vreme, prețuri de azi sau lucruri despre tine." }
+        if are(#"^(?:salut|buna|hei|noroc|servus|hello|hi|buna (?:ziua|dimineata|seara)|salutare|ceau|ciao)$"#) { return "Salut! Ce vrei să afli?" }
+        if are(#"^(?:multumesc|mersi|merci|ms|multam|thanks)(?: mult| frumos)?$"#) { return "Cu plăcere!" }
+        if are(#"^(?:pa|la revedere|noapte buna|pe curand)$"#) { return "Pe curând!" }
+        if are(#"^(?:ce (?:mai )?faci|cum esti|esti bine)$"#) { return "Sunt gata de întrebări. Cu ce te ajut?" }
+        var k = Calendar(identifier: .gregorian); k.timeZone = .current
+        func data(_ z: Int) -> String { let d = k.date(byAdding: .day, value: z, to: acum) ?? acum, x = k.dateComponents([.day, .month, .year, .weekday], from: d); return "\(Probleme.saptamanaRo[(x.weekday! + 5) % 7]), \(x.day!) \(lunile[x.month! - 1]) \(x.year!)" }
+        if are(#"^(?:cat e(?:ste)? (?:ceasul|ora)|ce ora (?:e|este)(?: acum)?|ora exacta)$"#) { let x = k.dateComponents([.hour, .minute], from: acum); return "Este ora \(x.hour!):" + String(format: "%02d", x.minute!) + ", după ceas." }
+        if are(#"^(?:in )?ce (?:zi|data) (?:e|este|suntem)(?: (?:azi|astazi|acum))?$|^(?:azi|astazi) ce (?:zi|data) (?:e|este)$|^in cat suntem(?: (?:azi|astazi))?$"#) { return "Azi este \(data(0))." }
+        if are(#"^ce (?:zi|data) (?:e|este|va fi) maine$|^maine ce (?:zi|data) (?:e|este)$"#) { return "Mâine este \(data(1))." }
+        if are(#"^ce (?:zi|data) a fost ieri$|^ieri ce (?:zi|data) a fost$"#) { return "Ieri a fost \(data(-1))." }
+        if are(#"^(?:in )?ce an (?:suntem|e|este)(?: (?:acum|azi))?$"#) { return "Suntem în \(k.component(.year, from: acum))." }
+        if are(#"^(?:in )?ce luna (?:suntem|e|este)(?: (?:acum|azi))?$"#) { return "Suntem în \(lunile[k.component(.month, from: acum) - 1])." }
+        return nil
     }
 }

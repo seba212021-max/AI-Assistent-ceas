@@ -5,6 +5,7 @@ public struct Gasit: Sendable, Identifiable {
     public let pasaj: Pasaj
     public let scor: Double          // 0...~2; peste prag înseamnă relevant
     public let acoperire: Double     // cât din întrebare apare în pasaj și în titlu, ponderat după raritate
+    var lipsa: [(String, Double)] = []   // cuvintele din întrebare care nu apar deloc în pasaj, cu greutatea lor
     public init(pasaj: Pasaj, scor: Double, acoperire: Double) { self.pasaj = pasaj; self.scor = scor; self.acoperire = acoperire }
 }
 
@@ -14,6 +15,7 @@ public struct Rezultat: Sendable {
     public var apropiate: [FisaDocument]     // subiecte de arătat când nu există răspuns
     public var corecturi: [String: String]   // cuvânt scris greșit → termenul folosit
     public var termeni: [String]
+    var ponderi: [(forme: Set<String>, pondere: Double, original: String)] = []   // cuvintele cu sens ale întrebării și cât cântăresc
     public var relevant: Bool { !gasite.isEmpty }
 }
 
@@ -156,6 +158,7 @@ public final class Cautare {
         var rez = Rezultat(gasite: [], apropiate: [], corecturi: corecturi, termeni: termeni.map(\.original))
         guard !termeni.isEmpty else { return rez }
         let total = termeni.reduce(0) { $0 + $1.idf }
+        rez.ponderi = termeni.map { (Set($0.forme + $0.rude), $0.idf / max(total, 1e-9), $0.original) }
         let cunoscuti = termeni.filter { $0.df > 0 || !$0.vecini.isEmpty }
         guard !cunoscuti.isEmpty, total > 0 else { return rez }
 
@@ -301,12 +304,12 @@ public final class Cautare {
         let articol = p.fisa.tip == .articol
         if articol { poz = Cautare.fereastra(poz, termeni, 28) }
         var acop = 0.0, putere = 0.0, inTitlu = 0.0, inCap = 0.0
-        var pozitii: [(Int, Int)] = []
+        var pozitii: [(Int, Int)] = [], lipsa: [(String, Double)] = []
         let lung = Double(corp.count)
         // un vecin de sens contează doar lângă o potrivire adevărată
         let exact = !cuVecini ? 0 : termeni.reduce(0.0) { s, t in s + (t.forme.contains { poz[$0] != nil || titlu.contains($0) || cap.contains($0) } ? t.idf : 0) } / total
         for (k, t) in termeni.enumerated() {
-            if t.nume, !t.forme.contains(where: { proprii.contains($0) }) { continue }
+            if t.nume, !t.forme.contains(where: { proprii.contains($0) }) { lipsa.append((t.original, t.idf / total)); continue }
             var aparitii = t.forme.flatMap { poz[$0] ?? [] }
             var laTitlu = t.forme.contains { titlu.contains($0) }, laCap = t.forme.contains { cap.contains($0) }
             var siguranta = t.corectat ? 0.92 : 1.0
@@ -322,6 +325,7 @@ public final class Cautare {
             for i in aparitii { pozitii.append((i, k)) }
             let prezent = !aparitii.isEmpty ? 1.0 : laTitlu ? 0.95 : laCap ? 0.88 : t.forme.contains(where: materie.contains) ? 0.7 : 0
             acop += t.idf * prezent * siguranta
+            if prezent == 0 { lipsa.append((t.original, t.idf / total)) }
             let tf = Double(aparitii.count)
             putere += t.idf * (tf * 2.2 / (tf + 1.2 * (0.4 + 0.6 * lung / 130)))
             if laTitlu { inTitlu += t.idf }
@@ -360,7 +364,7 @@ public final class Cautare {
             else if !subiect && inTitlu < 0.3 { masura = acop >= 0.93 && apropiere >= 0.85 ? 0.62 : 0.5 }   // articolul e despre altceva
         }
         let scor = masura * acop * (0.70 + 0.22 * apropiere + 0.16 * putere + 0.20 * inTitlu * titluAcoperit + 0.10 * titluAcoperit + inceput + prioritate)
-        return Gasit(pasaj: p, scor: scor, acoperire: acop)
+        var g = Gasit(pasaj: p, scor: scor, acoperire: acop); g.lipsa = lipsa; return g
     }
 
     /// Păstrează doar aparițiile din fereastra de `n` cuvinte care acoperă cel mai mult din întrebare.

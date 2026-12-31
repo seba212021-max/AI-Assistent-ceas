@@ -17,6 +17,9 @@ public enum Asamblare {
     public static func raspunde(_ q: String, in c: Cautare) -> Raspuns {
         if let r = Calcul.rezolva(q) ?? Probleme.rezolva(q) ?? Silogism.verifica(q) { return .calcul(r) }
         var r = c.cauta(q)
+        if let x = c.definitie(q) ?? c.superlativ(q) {
+            r.gasite = Array(([x.gasit] + r.gasite.filter { $0.pasaj.id != x.gasit.pasaj.id }).prefix(5)); return .gasit(r, extras: x.text)
+        }
         // o lecție care acoperă toată întrebarea rămâne prima, dacă articolul are doar o propoziție asemănătoare
         if let x = c.atribut(q), x.sigur || !(r.gasite.first.map { $0.pasaj.fisa.tip != .articol && $0.acoperire >= 0.95 } ?? false) {
             r.gasite = Array(([x.gasit] + r.gasite.filter { $0.pasaj.id != x.gasit.pasaj.id }).prefix(5))
@@ -29,6 +32,15 @@ public enum Asamblare {
                 || fapta.map { !Text.spuneCine($0, g.pasaj.fisa.titlu + "\n" + g.pasaj.titlu + "\n" + g.pasaj.text) } ?? false
         }
         r.gasite.removeAll(where: nuRaspunde); r.aproape.removeAll(where: nuRaspunde)
+        // la „cine”, „când”, „cât” contează propoziția care chiar răspunde, nu pasajul cu cele mai multe cuvinte comune
+        if let x = c.propozitie(q, r), x.acoperire > 0.8, x.acoperire > x.prima + 0.12 {
+            r.gasite = [x.gasit] + r.gasite.filter { $0.pasaj.id != x.gasit.pasaj.id }; return .gasit(r, extras: x.text)
+        }
+        // un nume, un an sau un articol de lege din întrebare care nu apare nicăieri: textul e despre altceva
+        if let g = r.gasite.first, let l = lipsaGrava(q, g) {
+            if l.allSatisfy(\.isNumber), Text.faraDiacritice(q).range(of: #"\b(?:articolul|art\.?|legea) \#(l)\b"#, options: .regularExpression) != nil { return .necunoscut(apropiate: r.apropiate, corecturi: r.corecturi, motiv: "Nu găsesc „\(l)” în legile salvate aici.") }
+            var x = r; x.gasite = r.gasite; return .aproape(x, extras: complet(q, g, in: c))
+        }
         guard let prim = r.gasite.first else {
             // la vreme sau la „ce am făcut ieri”, subiectele apropiate ar fi doar potriviri de cuvinte
             if let m = Text.dinAfaraBazei(q) { return .necunoscut(apropiate: [], corecturi: [:], motiv: m) }
@@ -36,6 +48,12 @@ public enum Asamblare {
             return .necunoscut(apropiate: r.apropiate, corecturi: r.corecturi, motiv: "")
         }
         return .gasit(r, extras: complet(q, prim, in: c))
+    }
+    /// Cuvântul important din întrebare pe care pasajul nu îl conține deloc, dacă întrebarea e despre ceva anume (un nume sau un an).
+    static func lipsaGrava(_ q: String, _ g: Gasit) -> String? {
+        if let an = g.lipsa.first(where: { $0.0.count >= 3 && $0.0.allSatisfy(\.isNumber) }) { return an.0 }
+        guard !Text.numeProprii(q).isEmpty, Text.fapta(q) == nil else { return nil }
+        return g.lipsa.first { $0.1 >= 0.2 && !Text.usoare.contains($0.0) }?.0
     }
     public static let nesigur = "Nu am un răspuns sigur. Cel mai apropiat text pe care îl am spune:"
 

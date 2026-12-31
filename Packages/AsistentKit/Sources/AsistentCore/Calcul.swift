@@ -269,6 +269,10 @@ public enum Calcul {
             t = String(t.dropFirst(p.count + 1)); break
         }
         t = t.trimmingCharacters(in: .whitespaces)
+        // „radical din 2 cu 3 zecimale”
+        if let z = gaseste(#"^(.+?),? (?:cu|la|rotunjit la) (\d) zecimale(?: exacte)?$"#, t), let k = Int(z[2]) {
+            var c = Cititor(expresie(z[1])); if let v = try? c.suma().constanta { c.sari(); if c.c == nil { return RezultatCalcul(rezultat: "≈ " + String(format: "%.\(k)f", v.d).replacingOccurrences(of: ".", with: ","), pasi: ["\(frumos(expresie(z[1]))) = \(scrie(v.d, zecimale: 8))"]) } }
+        }
         t = t.replacingOccurrences(of: #"\b(are|au|intr-) ?(?:o|un) (?=[a-z]+$)"#, with: "$1 1 ", options: .regularExpression)
         do {
             if let r = secol(t) ?? baze(t) ?? unitati(t) ?? intregi(t) { return r }
@@ -295,7 +299,7 @@ public enum Calcul {
     /// „radical din 144 plus 3 la puterea 2” → „sqrt(144)+3^2”
     static func expresie(_ s: String) -> String {
         var t = " " + s + " "
-        for (a, b) in [(#"\bradical(?:ul)? (?:de ordin(?:ul)? 3|cubic) din (\d[\d.,]*)"#, "cbrt($1)"), (#"\bradical(?:ul)? din (-?\d[\d.,]*)"#, "sqrt($1)"), (#"\bradical(?:ul)? din\b"#, "sqrt"), (#"\bradical\b"#, "sqrt"),
+        for (a, b) in [(#"(\d+(?:[.,]\d+)?) ?(?:%|la suta) din (\d+(?:[.,]\d+)?)"#, "($1/100*$2)"), (#"\bla a (\d+)-?a\b"#, "^$1"), (#"\blog ?(\d+) (?:din|de) (\d+)"#, "log($1;$2)"), (#"\blogaritm(?:ul)? (?:in baza|de baza) (\d+) (?:din|al lui) (\d+)"#, "log($1;$2)"), (#"\bradical(?:ul)? (?:de ordin(?:ul)? 3|cubic) din (\d[\d.,]*)"#, "cbrt($1)"), (#"\bradical(?:ul)? din (-?\d[\d.,]*)"#, "sqrt($1)"), (#"\bradical(?:ul)? din\b"#, "sqrt"), (#"\bradical\b"#, "sqrt"),
                        (#"\b(?:la puterea|ridicat la puterea|la a)\b"#, "^"), (#"\bla patrat\b"#, "^2"), (#"\bla cub\b"#, "^3"), (#"\b(?:inmultit cu|ori|inmultit)\b"#, "*"), (#"\b(?:impartit la|supra|impartit)\b"#, "/"), (#"\bplus\b"#, "+"), (#"\bminus\b"#, "-"), (#"\begal(?: cu)?\b"#, "="),
                        (#"\b(?:sinus)\b"#, "sin"), (#"\b(?:cosinus)\b"#, "cos"), (#"\b(?:tangenta)\b"#, "tg"), (#"\bfactorial de (\d+)"#, "$1!"), (#"(\d+) factorial"#, "$1!"), (#"(\d)\s*(?:de )?grade\b"#, "$1°"), (#"\b(sin|cos|tg|ctg|tan|ln|lg|log|sqrt)\s+(?:de |din )"#, "$1 "),
                        (#"(\d)\s*x\s*(\d)"#, "$1*$2"), (#"\bcombinari de (\d+) luate cate (\d+)"#, "comb($1;$2)"), (#"\baranjamente de (\d+) luate cate (\d+)"#, "aranj($1;$2)"), (#"\blog(?:aritm)? in baza (\d+) din (\d+)"#, "log($1;$2)"),
@@ -318,7 +322,7 @@ public enum Calcul {
 
     static func procente(_ t: String) throws -> RezultatCalcul? {
         let N = #"(\d[\d ]*(?:[.,]\d+)?)"#, P = #"\s*(?:%|la suta|procente|de procente)"#
-        if let g = gaseste("^\(N)\(P) (?:din|dintr-un|dintr-o) \(N)(?: .*)?$", t), let p = numar(g[1]), let x = numar(g[2]) {
+        if let g = gaseste("^\(N)\(P) (?:din|dintr-un|dintr-o) \(N)(?: [^\\d%+*/-]*)?$", t), !["plus", "minus", " ori ", "adunat", "impart"].contains(where: g[0].contains), let p = numar(g[1]), let x = numar(g[2]) {
             let r = p * x / Nr(100)
             return RezultatCalcul(rezultat: scrie(r), pasi: ["\(scrie(p))% din \(scrie(x)) = \(scrie(p))/100 · \(scrie(x)) = \(scrie(r))"])
         }
