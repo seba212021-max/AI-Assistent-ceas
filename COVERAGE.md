@@ -2,7 +2,7 @@
 
 Fișier generat cu `scripts/coverage.py` din lecțiile care există cu adevărat.
 
-**Total: 172 de lecții**, toate la clasele IX-XII. O lecție are explicație, definiții, un exemplu rezolvat, greșeli frecvente și 5 întrebări.
+**Total: 193 de lecții**, toate la clasele IX-XII. O lecție are explicație, definiții, un exemplu rezolvat, greșeli frecvente și 5 întrebări.
 
 **Nicio materie nu este marcată completă.** Lista capitolelor nu a fost încă comparată punct cu punct cu programele oficiale, iar lecțiile nu au fost verificate de un profesor.
 
@@ -18,12 +18,12 @@ Fișier generat cu `scripts/coverage.py` din lecțiile care există cu adevărat
 | Fizică | lipsă | lipsă | lipsă | lipsă | 5 | 4 | 4 | lipsă |
 | Chimie | lipsă | lipsă | lipsă | lipsă | 5 | 3 | lipsă | 2 |
 | Biologie | lipsă | lipsă | lipsă | lipsă | 5 | 3 | 11 | 3 |
-| Engleză | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă |
-| Franceză | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă |
+| Limba engleză | lipsă | lipsă | lipsă | lipsă | 4 | lipsă | lipsă | lipsă |
+| Limba franceză | lipsă | lipsă | lipsă | lipsă | 3 | lipsă | lipsă | lipsă |
 | Logică | lipsă | lipsă | lipsă | lipsă | 18 | lipsă | lipsă | lipsă |
-| Psihologie | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă |
-| Economie | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă |
-| Filosofie | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă |
+| Psihologie | lipsă | lipsă | lipsă | lipsă | lipsă | 5 | lipsă | lipsă |
+| Economie | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă | 5 | lipsă |
+| Filosofie | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă | 4 |
 | Educație civică | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă |
 
 Unele materii nu se predau în toate clasele (de exemplu Logica, doar în a IX-a), deci „lipsă” nu înseamnă mereu o restanță.
@@ -127,6 +127,18 @@ Unele materii nu se predau în toate clasele (de exemplu Logica, doar în a IX-a
 | XI | Funcțiile de nutriție și reproducere la om | Digestia și absorbția; Inima și circulația sângelui; Sângele, grupele sanguine și imunitatea; Respirația la om; Excreția și rinichii; Reproducerea la om |
 | XII | Genetică moleculară și ecologie umană | ADN și ARN; Sinteza proteinelor și codul genetic; Ecosistemul și relațiile trofice |
 
+### Limba engleză
+
+| Clasa | Capitol | Lecții |
+| --- | --- | --- |
+| IX | Timpuri și structuri | Present simple și present continuous; Past simple și present perfect; If clauses: propozițiile condiționale; Passive voice și reported speech |
+
+### Limba franceză
+
+| Clasa | Capitol | Lecții |
+| --- | --- | --- |
+| IX | Timpuri și structuri | Le présent de l'indicatif; Le passé composé et l'imparfait; L'article, le futur et les pronoms |
+
 ### Logică
 
 | Clasa | Capitol | Lecții |
@@ -136,3 +148,21 @@ Unele materii nu se predau în toate clasele (de exemplu Logica, doar în a IX-a
 | IX | Propoziții categorice și raționamente | Propozițiile categorice; Pătratul logic; Conversiunea și obversiunea; Silogismul |
 | IX | Propoziții compuse și inferențe | Propozițiile compuse și operatorii logici; Modus ponens și modus tollens; Inducția |
 | IX | Evaluarea argumentelor | Verificarea validității cu diagrame Venn; Erori de argumentare; Demonstrația și combaterea; Dezbaterea și eseul argumentativ |
+
+### Psihologie
+
+| Clasa | Capitol | Lecții |
+| --- | --- | --- |
+| X | Procese și însușiri psihice | Senzațiile, percepțiile și reprezentările; Gândirea și inteligența; Memoria, uitarea și învățarea eficientă; Motivația și afectivitatea; Personalitatea: temperament, aptitudini, caracter |
+
+### Economie
+
+| Clasa | Capitol | Lecții |
+| --- | --- | --- |
+| XI | Economie de piață | Nevoi, resurse și cost de oportunitate; Cererea, oferta și prețul de echilibru; Costuri, profit și productivitate; Concurența și formele pieței; Banii, inflația și șomajul |
+
+### Filosofie
+
+| Clasa | Capitol | Lecții |
+| --- | --- | --- |
+| XII | Omul, morala, politica, cunoașterea | Natura umană și sensul vieții; Morala: datorie, fericire și virtute; Libertate, dreptate și stat; Cunoaștere și adevăr |

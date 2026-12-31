@@ -1,0 +1,137 @@
+@materie Limba franceză
+@clasa IX
+@capitol Timpuri și structuri
+# Le présent de l'indicatif
+@cuvinte franceză, prezentul în franceză, conjugare, être, avoir, aller, faire, verbe grupa I, er, ir, conjugarea verbelor
+## Pe scurt
+Verbele în -er formează grupa I și au la prezent terminațiile -e, -es, -e, -ons, -ez, -ent. Verbele être, avoir, aller și faire sunt neregulate și trebuie învățate.
+## Definiții
+Grupa I: parler. je parle, tu parles, il parle, nous parlons, vous parlez, ils parlent.
+Grupa a II-a: finir. je finis, tu finis, il finit, nous finissons, vous finissez, ils finissent.
+être: je suis, tu es, il est, nous sommes, vous êtes, ils sont.
+avoir: j'ai, tu as, il a, nous avons, vous avez, ils ont.
+aller: je vais, tu vas, il va, nous allons, vous allez, ils vont.
+faire: je fais, tu fais, il fait, nous faisons, vous faites, ils font.
+## Exemplu rezolvat
+„Noi vorbim franceza.” → Nous parlons français.
+Negația stă în jurul verbului: Nous ne parlons pas français.
+## Greșeli frecvente
+Vous faites, nu vous faisez. Vous êtes, nu vous êtez.
+Terminația -ent de la ils parlent nu se pronunță.
+Aller este în -er, dar este neregulat.
+## Întrebări
+? Nous ___ français. (parler)
++ parlons
+- parlez
+- parlent
+= Terminația pentru nous este -ons.
+? Vous ___ un gâteau. (faire)
++ faites
+- faisez
+- faisons
+= Formă neregulată.
+? Ils ___ contents. (être)
++ sont
+- ont
+- font
+= Ils ont este de la avoir.
+? Cum se formează negația?
++ ne + verb + pas
+- pas + verb
+- non + verb
+= Je ne sais pas.
+? Je ___ à l'école. (aller)
++ vais
+- va
+- alle
+= je vais, tu vas, il va.
+# Le passé composé et l'imparfait
+@cuvinte trecut în franceză, perfectul compus, imperfectul, participe passé, acordul participiului, auxiliar être avoir, verbe de mișcare
+## Pe scurt
+Passé composé arată o acțiune încheiată. Imparfait descrie un cadru, o stare sau un obicei din trecut. Passé composé se formează cu avoir sau être și participiul trecut.
+## Definiții
+Verbe cu être: aller, venir, arriver, partir, entrer, sortir, naître, mourir, rester, tomber și verbele pronominale.
+La être participiul se acordă cu subiectul: elle est allée.
+Imparfait: radicalul de la nous la prezent + -ais, -ais, -ait, -ions, -iez, -aient.
+## Formule
+Passé composé: avoir/être la prezent + participiul trecut
+Participii: parler → parlé, finir → fini, faire → fait, avoir → eu, être → été, prendre → pris
+## Exemplu rezolvat
+„Citeam când a sunat telefonul.” → Je lisais quand le téléphone a sonné.
+Acțiunea de fundal este la imparfait, evenimentul este la passé composé.
+„Ea a plecat.” → Elle est partie.
+## Greșeli frecvente
+J'ai allé este greșit; corect este je suis allé.
+Se uită acordul: elles sont arrivées.
+## Întrebări
+? Elle ___ au cinéma. (aller, passé composé)
++ est allée
+- a allé
+- est allé
+= Auxiliarul être, acord la feminin.
+? Quand j'étais petit, je ___ au foot. (jouer)
++ jouais
+- ai joué
+- joue
+= Obicei din trecut: imparfait.
+? Care este participiul trecut al lui „faire”?
++ fait
+- fais
+- faisé
+= J'ai fait.
+? Ce arată imparfait?
++ o stare sau un obicei din trecut
+- o acțiune viitoare
+- un ordin
+= Descrie cadrul.
+? Cu ce auxiliar se conjugă „venir”?
++ être
+- avoir
+- faire
+= Je suis venu.
+# L'article, le futur et les pronoms
+@cuvinte articol hotărât, nehotărât, partitiv, du, de la, des, viitor în franceză, futur simple, futur proche, pronume COD COI, y, en
+## Pe scurt
+Articolul francez poate fi hotărât (le, la, les), nehotărât (un, une, des) sau partitiv (du, de la). Viitorul apropiat se formează cu aller și infinitivul, viitorul simplu cu terminațiile -ai, -as, -a, -ons, -ez, -ont.
+## Definiții
+Articolul partitiv arată o cantitate nedeterminată: du pain, de la confiture, de l'eau.
+După negație, partitivul și nehotărâtul devin de: je n'ai pas de pain.
+Contracții: à + le = au, à + les = aux, de + le = du, de + les = des.
+Pronumele COD: le, la, les. COI: lui, leur. Y înlocuiește un loc, en înlocuiește o cantitate cu de.
+## Formule
+Futur proche: aller la prezent + infinitiv
+Futur simple: infinitiv + -ai, -as, -a, -ons, -ez, -ont
+Neregulate: être → je serai, avoir → j'aurai, aller → j'irai, faire → je ferai, venir → je viendrai
+## Exemplu rezolvat
+„Voi mânca.” → Je vais manger sau Je mangerai.
+„Merg la piață.” → Je vais au marché.
+„Îi vorbesc lui Paul.” → Je lui parle. „Îl văd pe Paul.” → Je le vois.
+## Greșeli frecvente
+À le nu există: se spune au.
+Je n'ai pas du pain este greșit; corect este je n'ai pas de pain.
+## Întrebări
+? Je mange ___ pain.
++ du
+- de la
+- des
+= Pain este masculin.
+? Je vais ___ marché.
++ au
+- à le
+- aux
+= à + le = au.
+? Demain, je ___ à Paris. (aller, futur simple)
++ irai
+- allerai
+- vais
+= Formă neregulată.
+? Je n'ai pas ___ voiture.
++ de
+- une
+- la
+= După negație.
+? Tu parles à Marie? Oui, je ___ parle.
++ lui
+- la
+- y
+= Parler à cere COI.

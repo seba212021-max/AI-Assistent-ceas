@@ -1,0 +1,214 @@
+@materie Psihologie
+@clasa X
+@capitol Procese și însușiri psihice
+# Senzațiile, percepțiile și reprezentările
+@cuvinte iluzii optice, gestalt, prag senzorial, constanța percepției, simțuri, imagine, cunoaștere senzorială, analizator
+## Pe scurt
+Senzația reflectă o însușire izolată a unui obiect, de exemplu culoarea. Percepția reflectă obiectul întreg, prezent. Reprezentarea este imaginea unui obiect care nu mai este prezent.
+## Definiții
+Senzația este procesul prin care reflectăm însușiri simple ale obiectelor, prin simțuri.
+Percepția este imaginea unitară a unui obiect care acționează acum asupra simțurilor.
+Reprezentarea este imaginea mentală a unui obiect perceput în trecut.
+Pragul absolut minim este cea mai mică intensitate a unui stimul pe care o simțim.
+Iluzia perceptivă este o percepție deformată a realității.
+## Exemplu rezolvat
+Vezi un măr: roșul este o senzație, mărul întreg este o percepție.
+Închizi ochii și ți-l imaginezi: este o reprezentare.
+## Greșeli frecvente
+Iluzia nu este halucinație: iluzia deformează un obiect real, halucinația apare fără obiect.
+Reprezentarea este mai ștearsă decât percepția, dar nu este o copie a ei.
+## Întrebări
+? Ce reflectă senzația?
++ o însușire izolată a obiectului
+- obiectul întreg
+- un concept
+= De exemplu culoarea, gustul, temperatura.
+? Îți amintești chipul bunicii, care nu este de față. Ce proces este?
++ reprezentare
+- senzație
+- percepție
+= Obiectul lipsește.
+? Ce este percepția?
++ imaginea întreagă a unui obiect prezent
+- o idee abstractă
+- o amintire
+= Unește mai multe senzații.
+? Ce deosebește iluzia de halucinație?
++ iluzia pornește de la un obiect real
+- iluzia este o boală
+- halucinația este mai scurtă
+= Halucinația apare fără obiect.
+? Cum se numește cea mai mică intensitate pe care o simțim?
++ prag absolut minim
+- prag diferențial
+- prag maxim
+= Pragul diferențial este cea mai mică diferență sesizată.
+# Gândirea și inteligența
+@cuvinte operații ale gândirii, analiză, sinteză, comparație, abstractizare, generalizare, rezolvarea problemelor, algoritmi, euristică, IQ, coeficient de inteligență, Piaget, Gardner, inteligențe multiple
+## Pe scurt
+Gândirea este procesul prin care înțelegem esențialul, formăm noțiuni și rezolvăm probleme. Inteligența este capacitatea de a învăța, de a rezolva probleme noi și de a ne adapta.
+## Definiții
+Analiza desface un întreg în părți; sinteza unește părțile.
+Abstractizarea reține o însușire și lasă deoparte altele; generalizarea extinde o însușire la o clasă întreagă.
+Strategia algoritmică folosește pași siguri; strategia euristică folosește căutări și presupuneri.
+Gândirea convergentă caută un singur răspuns, gândirea divergentă caută mai multe.
+## Formule
+IQ clasic = vârsta mentală/vârsta cronologică × 100
+IQ modern: media populației este 100, abaterea standard este de obicei 15
+## Exemplu rezolvat
+Un copil de 10 ani rezolvă probele tipice pentru 12 ani.
+IQ clasic = 12/10·100 = 120.
+## Greșeli frecvente
+IQ-ul nu măsoară toate calitățile unei persoane.
+Teoria inteligențelor multiple a lui Gardner este cunoscută, dar dovezile experimentale pentru ea sunt slabe.
+## Întrebări
+? Ce operație desface întregul în părți?
++ analiza
+- sinteza
+- generalizarea
+= Sinteza face drumul invers.
+? Ce caracterizează strategia euristică?
++ căutarea prin încercări și presupuneri
+- pași siguri, mereu aceiași
+- memorarea
+= Nu garantează soluția.
+? Cât este media IQ în testele moderne?
++ 100
+- 120
+- 50
+= Testele sunt etalonate așa.
+? Ce gândire caută cât mai multe soluții?
++ divergentă
+- convergentă
+- algoritmică
+= Este legată de creativitate.
+? Cine a propus teoria inteligențelor multiple?
++ Howard Gardner
+- Jean Piaget
+- Sigmund Freud
+= Piaget a descris stadiile dezvoltării cognitive.
+# Memoria, uitarea și învățarea eficientă
+@cuvinte memorie de scurtă durată, memorie de lungă durată, curba uitării, Ebbinghaus, repetiție spațiată, cum învăț mai bine, cum învăț pentru examen, memorare, recunoaștere, reproducere, concentrare
+## Pe scurt
+Memoria întipărește, păstrează și reactualizează informațiile. Uitarea este rapidă la început și apoi mai lentă. Repetarea la intervale tot mai mari și testarea ajută cel mai mult la păstrarea cunoștințelor.
+## Definiții
+Memoria de scurtă durată păstrează puține informații, câteva zeci de secunde.
+Memoria de lungă durată păstrează informații zile, ani sau toată viața.
+Reproducerea este reactualizarea fără obiectul în față; recunoașterea este reactualizarea în prezența lui.
+Curba uitării a fost descrisă de Hermann Ebbinghaus în 1885.
+## Exemplu rezolvat
+Plan de recapitulare pentru o lecție: în aceeași zi, după o zi, după 3 zile, după o săptămână, după o lună.
+La fiecare repetare încerci întâi să spui lecția din memorie, apoi verifici.
+## Greșeli frecvente
+Recitirea dă impresia că știi, dar testarea fixează mai bine.
+Învățatul toată noaptea reduce somnul, care ajută la fixarea memoriei.
+## Întrebări
+? Cum evoluează uitarea?
++ rapid la început, apoi mai lent
+- constant
+- lent la început, apoi rapid
+= Este curba lui Ebbinghaus.
+? Ce metodă ajută cel mai mult la păstrarea pe termen lung?
++ repetarea spațiată cu testare
+- recitirea într-o singură noapte
+- sublinierea
+= Efortul de a-ți aminti întărește memoria.
+? La un test grilă alegi răspunsul văzut. Ce formă de reactualizare este?
++ recunoaștere
+- reproducere
+- uitare
+= Răspunsul este în fața ta.
+? Cât păstrează memoria de scurtă durată?
++ câteva zeci de secunde
+- câțiva ani
+- toată viața
+= Dacă nu repetăm informația.
+? Cine a studiat curba uitării?
++ Hermann Ebbinghaus
+- Ivan Pavlov
+- Carl Jung
+= A experimentat pe el însuși, cu silabe fără sens.
+# Motivația și afectivitatea
+@cuvinte Maslow, piramida nevoilor, trebuințe, emoții, sentimente, pasiuni, dispoziții, motivație intrinsecă, extrinsecă, optimum motivațional, afecte, stres
+## Pe scurt
+Motivația este ceea ce ne pune în mișcare: nevoi, interese, idealuri. Procesele afective arată relația noastră cu lumea: emoții, sentimente, pasiuni. Maslow a așezat nevoile într-o ierarhie.
+## Definiții
+Motivația intrinsecă vine din plăcerea activității; motivația extrinsecă vine din recompense sau pedepse.
+Optimumul motivațional este nivelul de motivație potrivit cu dificultatea sarcinii.
+Emoția este scurtă și legată de o situație; sentimentul este stabil și de durată.
+Piramida lui Maslow: nevoi fiziologice, de securitate, de apartenență, de stimă, de autorealizare.
+## Exemplu rezolvat
+Un elev învață chimie pentru că îl pasionează: motivație intrinsecă.
+Alt elev învață doar pentru notă: motivație extrinsecă.
+Prea multă teamă de examen depășește optimumul motivațional și scade rezultatul.
+## Greșeli frecvente
+Mai multă motivație nu înseamnă mereu rezultate mai bune.
+Emoția și sentimentul nu sunt sinonime.
+## Întrebări
+? Ce motivație are cel care învață din plăcere?
++ intrinsecă
+- extrinsecă
+- negativă
+= Activitatea este în sine o recompensă.
+? Ce se află la baza piramidei lui Maslow?
++ nevoile fiziologice
+- autorealizarea
+- stima
+= Foamea, setea, somnul.
+? Ce este mai stabil în timp?
++ sentimentul
+- emoția
+- afectul
+= Emoția este scurtă.
+? Ce este optimumul motivațional?
++ nivelul potrivit de motivație pentru o sarcină
+- motivația maximă
+- lipsa motivației
+= Prea mult sau prea puțin scade performanța.
+? O recompensă în bani este un exemplu de motivație:
++ extrinsecă
+- intrinsecă
+- fiziologică
+= Vine din exterior.
+# Personalitatea: temperament, aptitudini, caracter
+@cuvinte sangvinic, coleric, flegmatic, melancolic, introvertit, extravertit, Big Five, trăsături, talent, Freud, sine, eu, supraeu
+## Pe scurt
+Personalitatea este ansamblul stabil de trăsături care deosebește un om de altul. Are trei laturi clasice: temperamentul, latura dinamică, aptitudinile, latura instrumentală, și caracterul, latura relațional-valorică.
+## Definiții
+Temperamentul arată energia și viteza reacțiilor; este în mare parte înnăscut.
+Tipurile clasice sunt: sangvinic, coleric, flegmatic și melancolic.
+Aptitudinea este însușirea care permite rezultate peste medie într-o activitate.
+Caracterul cuprinde atitudinile și valorile după care ne purtăm; se formează prin educație.
+Modelul Big Five are cinci dimensiuni: extraversie, agreabilitate, conștiinciozitate, stabilitate emoțională, deschidere.
+## Exemplu rezolvat
+Andrei este vioi, sociabil și se adaptează ușor: descriere de temperament sangvinic.
+Andrei este cinstit: trăsătură de caracter. Andrei desenează foarte bine: aptitudine.
+## Greșeli frecvente
+Temperamentul nu este bun sau rău; judecăm moral doar caracterul.
+Tipurile temperamentale pure sunt rare, iar cercetarea actuală preferă modelul Big Five.
+## Întrebări
+? Ce latură a personalității se judecă moral?
++ caracterul
+- temperamentul
+- aptitudinile
+= El conține valorile și atitudinile.
+? Ce temperament este calm, lent și echilibrat?
++ flegmatic
+- coleric
+- melancolic
+= Colericul este impulsiv.
+? „Muncitor” este o trăsătură de:
++ caracter
+- temperament
+- aptitudine
+= Arată atitudinea față de muncă.
+? Câte dimensiuni are modelul Big Five?
++ 5
+- 4
+- 16
+= Extraversie, agreabilitate, conștiinciozitate, stabilitate emoțională, deschidere.
+? Ce este aptitudinea?
++ însușirea care permite rezultate peste medie
+- o notă mare
+- o stare de moment
+= Se dezvoltă prin exercițiu.

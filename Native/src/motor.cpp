@@ -138,7 +138,10 @@ int32_t motor_format(const motor *m, const char *sistem, const char *utilizator,
     if (n >= 0) {
         s.assign(buf.data(), n);
         // modelele care „gândesc” cu voce tare primesc gândul gol: pe ceas fiecare token contează
-        if (strstr(sablon, "enable_thinking") && strstr(sablon, "<think>")) s += "<think>\n\n</think>\n\n";
+        // (unele GGUF-uri din familia Qwen3 au un șablon scurtat, care nu mai pomenește gândirea)
+        char arh[64] = {0};
+        llama_model_meta_val_str(m->model, "general.architecture", arh, sizeof arh);
+        if (strstr(sablon, "enable_thinking") || strncmp(arh, "qwen3", 5) == 0) s += "<think>\n\n</think>\n\n";
     } else {
         // șablon necunoscut: ChatML, formatul cel mai răspândit
         if (sistem && *sistem) s += std::string("<|im_start|>system\n") + sistem + "<|im_end|>\n";

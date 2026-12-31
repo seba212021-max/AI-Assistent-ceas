@@ -1,0 +1,172 @@
+@materie Filosofie
+@clasa XII
+@capitol Omul, morala, politica, cunoașterea
+# Natura umană și sensul vieții
+@cuvinte Aristotel, animal social, zoon politikon, Rousseau, Hobbes, Pascal, trestie gânditoare, Sartre, existențialism, Camus, Sisif, absurdul, omul
+## Pe scurt
+Filosofii au răspuns diferit la întrebarea „Ce este omul?”. Pentru Aristotel, omul este prin natură o ființă socială și rațională. Pentru Sartre, omul nu are o natură dată: el devine ceea ce alege să fie.
+## Definiții
+Natura umană este ansamblul de trăsături considerate comune tuturor oamenilor.
+Existențialismul susține că existența precedă esența: omul se definește prin alegerile lui.
+Absurdul, la Camus, este confruntarea dintre dorința omului de sens și tăcerea lumii.
+## Exemplu rezolvat
+Aristotel: omul trăiește în cetate, pentru că are limbaj și poate deosebi binele de rău.
+Pascal: omul este o trestie, cea mai slabă din natură, dar o trestie gânditoare. Măreția lui stă în gândire.
+Rousseau: omul se naște liber și bun, societatea îl corupe.
+Hobbes: fără stat, oamenii ar trăi într-un război al tuturor împotriva tuturor.
+## Greșeli frecvente
+„Omul este bun de la natură” este ideea lui Rousseau, nu a lui Hobbes.
+La Sartre libertatea înseamnă și responsabilitate, nu că orice este permis fără urmări.
+## Întrebări
+? Cine a numit omul „trestie gânditoare”?
++ Blaise Pascal
+- Jean-Paul Sartre
+- Platon
+= Omul este slab, dar știe că este.
+? Ce susține Aristotel despre om?
++ este prin natură o ființă socială
+- este rău de la natură
+- nu are rațiune
+= Expresia este zoon politikon.
+? Ce înseamnă „existența precedă esența”?
++ omul se definește prin alegeri
+- omul are o natură dată
+- lumea nu există
+= Este teza lui Sartre.
+? Cine considera că societatea corupe omul?
++ Rousseau
+- Hobbes
+- Aristotel
+= La Hobbes, statul îl salvează de război.
+? Cine a scris „Mitul lui Sisif”?
++ Albert Camus
+- Immanuel Kant
+- John Locke
+= Tema este absurdul.
+# Morala: datorie, fericire și virtute
+@cuvinte etică, Kant, imperativul categoric, utilitarism, John Stuart Mill, Bentham, Aristotel, virtute, calea de mijloc, bine, rău, hedonism, Epicur, dilemă morală, problema tramvaiului
+## Pe scurt
+Etica se întreabă ce este binele și cum trebuie să ne purtăm. Kant judecă fapta după datorie și intenție. Utilitarismul o judecă după consecințe. Aristotel pune în centru caracterul și virtutea.
+## Definiții
+Imperativul categoric al lui Kant: acționează doar după acea regulă despre care poți voi să devină lege universală.
+Utilitarismul: este bună acțiunea care produce cea mai mare fericire pentru cei mai mulți oameni.
+Virtutea, la Aristotel, este calea de mijloc între două extreme; curajul stă între lașitate și nesăbuință.
+Hedonismul consideră plăcerea binele suprem. La Epicur, plăcerea înseamnă mai ales lipsa durerii și liniștea sufletului.
+## Exemplu rezolvat
+Ai voie să minți ca să salvezi un om?
+Kant: nu, pentru că minciuna nu poate deveni regulă universală.
+Utilitaristul: da, dacă minciuna produce mai mult bine decât adevărul.
+Aristotel: se întreabă ce ar face omul virtuos în acea situație.
+## Greșeli frecvente
+Utilitarismul nu înseamnă egoism: contează fericirea tuturor celor afectați.
+Imperativul categoric nu depinde de scopurile noastre; cel ipotetic depinde.
+## Întrebări
+? După ce judecă utilitarismul o faptă?
++ după consecințe
+- după intenție
+- după tradiție
+= Contează fericirea produsă.
+? Cine a formulat imperativul categoric?
++ Immanuel Kant
+- John Stuart Mill
+- Epicur
+= Regula trebuie să poată deveni lege universală.
+? Ce este virtutea la Aristotel?
++ calea de mijloc între extreme
+- plăcerea maximă
+- supunerea față de stat
+= Curajul este între lașitate și nesăbuință.
+? Ce contează cel mai mult la Kant?
++ acțiunea din datorie
+- rezultatul
+- plăcerea
+= Voința bună este bună în sine.
+? Ce este hedonismul?
++ concepția că plăcerea este binele suprem
+- concepția că totul este iluzie
+- iubirea de patrie
+= Epicur cere o plăcere măsurată.
+# Libertate, dreptate și stat
+@cuvinte contract social, Locke, Rousseau, Hobbes, Leviathan, Platon, Republica, Rawls, vălul ignoranței, egalitate, democrație, drepturi, separarea puterilor, Montesquieu, John Stuart Mill
+## Pe scurt
+Filosofia politică se întreabă de ce ascultăm de stat și ce este o societate dreaptă. Teoria contractului social spune că statul se bazează pe acordul oamenilor. Rawls înțelege dreptatea ca echitate.
+## Definiții
+Contractul social este acordul prin care oamenii renunță la o parte din libertate în schimbul siguranței și al drepturilor.
+Principiul vătămării, la Mill: libertatea cuiva poate fi limitată doar pentru a împiedica rănirea altora.
+Vălul ignoranței, la Rawls: alegem regulile societății fără să știm ce loc vom avea în ea.
+Separarea puterilor: legislativă, executivă și judecătorească.
+## Exemplu rezolvat
+Hobbes: statul puternic aduce pacea, chiar cu prețul libertății.
+Locke: statul există ca să apere viața, libertatea și proprietatea; dacă nu o face, poporul îl poate schimba.
+Rousseau: puterea aparține poporului, prin voința generală.
+## Greșeli frecvente
+Libertatea nu înseamnă lipsa oricărei reguli.
+Egalitatea în fața legii nu înseamnă aceleași venituri pentru toți.
+## Întrebări
+? Ce spune teoria contractului social?
++ statul se bazează pe acordul oamenilor
+- statul este dat de natură
+- statul nu este necesar
+= O găsim la Hobbes, Locke și Rousseau.
+? Ce drepturi naturale apără statul, după Locke?
++ viața, libertatea, proprietatea
+- averea regelui
+- doar siguranța
+= Altfel poporul îl poate schimba.
+? Cine a propus „vălul ignoranței”?
++ John Rawls
+- Platon
+- Montesquieu
+= Este o metodă de a alege reguli drepte.
+? Care sunt cele trei puteri în stat?
++ legislativă, executivă, judecătorească
+- armata, poliția, școala
+- regele, nobilii, poporul
+= Separarea lor este legată de Montesquieu.
+? Când poate fi limitată libertatea, după Mill?
++ când îi vatămă pe alții
+- oricând
+- niciodată
+= Este principiul vătămării.
+# Cunoaștere și adevăr
+@cuvinte empirism, raționalism, Descartes, cogito, gândesc deci exist, Locke, Hume, Kant, Platon, mitul peșterii, teoria adevărului, corespondență, coerență, scepticism, cunoaștere
+## Pe scurt
+Raționalismul spune că baza cunoașterii este rațiunea, empirismul spune că baza este experiența. Kant le unește: cunoașterea începe cu experiența, dar mintea o organizează.
+## Definiții
+Definiția clasică: cunoașterea este opinie adevărată întemeiată.
+Raționaliști: Descartes, Leibniz, Spinoza. Empiriști: Locke, Berkeley, Hume.
+Adevărul-corespondență: propoziția este adevărată dacă se potrivește cu faptele.
+Adevărul-coerență: propoziția este adevărată dacă se potrivește cu celelalte pe care le acceptăm.
+## Exemplu rezolvat
+Descartes se îndoiește de tot: de simțuri, de lume, de matematică. Nu se poate îndoi că se îndoiește, adică gândește.
+Concluzia: „Gândesc, deci exist” (cogito, ergo sum), primul adevăr sigur.
+Platon, mitul peșterii: prizonierii văd doar umbre și le cred realitate; filosoful iese la lumină și vede Ideile.
+## Greșeli frecvente
+„Tabula rasa” este expresia legată de Locke, nu de Descartes.
+Îndoiala lui Descartes este o metodă, nu o concluzie.
+## Întrebări
+? Cine a spus „Gândesc, deci exist”?
++ René Descartes
+- Platon
+- David Hume
+= În latină: cogito, ergo sum.
+? Pe ce se bazează cunoașterea după empiriști?
++ pe experiență
+- pe idei înnăscute
+- pe credință
+= Pentru Locke mintea este la început o tablă goală.
+? Ce reprezintă umbrele din mitul peșterii?
++ aparențele luate drept realitate
+- Ideile
+- zeii
+= Realitatea adevărată este lumea Ideilor.
+? Ce spune teoria corespondenței?
++ adevărul este potrivirea cu faptele
+- adevărul este ce crede majoritatea
+- adevărul nu există
+= Este cea mai veche teorie a adevărului.
+? Cine a încercat să unească raționalismul cu empirismul?
++ Immanuel Kant
+- Epicur
+- Thomas Hobbes
+= În „Critica rațiunii pure”.

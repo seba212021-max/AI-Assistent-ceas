@@ -1,0 +1,228 @@
+@materie Economie
+@clasa XI
+@capitol Economie de piață
+# Nevoi, resurse și cost de oportunitate
+@cuvinte raritate, bunuri economice, bunuri libere, alegere, resurse limitate, cost de oportunitate, legea rarității, factori de producție
+## Pe scurt
+Nevoile oamenilor sunt nelimitate, iar resursele sunt limitate. De aceea trebuie să alegem. Costul de oportunitate este valoarea celei mai bune variante la care renunțăm.
+## Definiții
+Bunul economic este rar și se obține cu efort; bunul liber, ca aerul, este disponibil fără plată.
+Factorii de producție sunt munca, natura și capitalul.
+Capitalul fix participă la mai multe cicluri de producție; capitalul circulant se consumă într-un singur ciclu.
+## Formule
+Costul de oportunitate = câștigul celei mai bune alternative sacrificate
+Cost de oportunitate al unei unități din X = cantitatea din Y pierdută/cantitatea din X câștigată
+## Exemplu rezolvat
+Cu aceleași resurse un fermier produce 100 kg de grâu sau 50 kg de porumb.
+Costul de oportunitate pentru 1 kg de porumb este 100/50 = 2 kg de grâu.
+## Greșeli frecvente
+Costul de oportunitate nu este suma tuturor variantelor pierdute, ci doar a celei mai bune.
+Utilajul este capital fix, materia primă este capital circulant.
+## Întrebări
+? Ce este costul de oportunitate?
++ cea mai bună alternativă sacrificată
+- prețul plătit
+- suma tuturor alternativelor
+= Apare la orice alegere.
+? De ce trebuie să alegem?
++ resursele sunt limitate față de nevoi
+- nevoile sunt puține
+- banii nu contează
+= Este legea rarității.
+? Ce fel de capital este materia primă?
++ circulant
+- fix
+- uman
+= Se consumă într-un singur ciclu.
+? Care nu este factor de producție clasic?
++ consumul
+- munca
+- capitalul
+= Clasicii sunt munca, natura și capitalul.
+? Renunți la un job de 3000 lei ca să faci un curs. Costul de oportunitate este:
++ 3000 lei
+- 0 lei
+- prețul diplomei
+= La el se adaugă costurile directe ale cursului, dar ele nu sunt alternativa pierdută.
+# Cererea, oferta și prețul de echilibru
+@cuvinte legea cererii, legea ofertei, elasticitate, piață, preț, surplus, penurie, bunuri substituibile, complementare, echilibrul pieței
+## Pe scurt
+Când prețul crește, cantitatea cerută scade, iar cantitatea oferită crește. Prețul de echilibru este prețul la care cantitatea cerută este egală cu cea oferită.
+## Definiții
+Cererea arată cantitățile pe care cumpărătorii vor și pot să le cumpere la diferite prețuri.
+Oferta arată cantitățile pe care producătorii vor să le vândă la diferite prețuri.
+Bunurile substituibile se înlocuiesc unul pe altul; bunurile complementare se folosesc împreună.
+Elasticitatea arată cât de mult reacționează cantitatea la schimbarea prețului.
+## Formule
+Echilibru: Qc = Qo
+Elasticitatea cererii la preț: Ec = -(ΔQ/Q)/(ΔP/P)
+Ec > 1: cerere elastică; Ec < 1: cerere inelastică
+## Exemplu rezolvat
+Qc = 100 - 2P, Qo = 10 + P. La echilibru: 100 - 2P = 10 + P, deci P = 30 și Q = 40.
+Dacă prețul ar fi 40, Qc = 20 și Qo = 50: există un surplus de 30.
+## Greșeli frecvente
+Schimbarea prețului mută cantitatea cerută de-a lungul curbei; schimbarea venitului mută întreaga curbă.
+Un preț sub echilibru produce penurie, nu surplus.
+## Întrebări
+? Ce se întâmplă cu cantitatea cerută când prețul crește?
++ scade
+- crește
+- nu se schimbă
+= Este legea cererii.
+? Ce este prețul de echilibru?
++ prețul la care cererea este egală cu oferta
+- cel mai mic preț
+- prețul fixat de stat
+= Nu există surplus sau penurie.
+? Untul și margarina sunt bunuri:
++ substituibile
+- complementare
+- libere
+= Unul îl poate înlocui pe celălalt.
+? Prețul crește cu 10%, cantitatea cerută scade cu 20%. Ce fel de cerere este?
++ elastică
+- inelastică
+- unitară
+= Elasticitatea este 2.
+? Ce apare când prețul este peste echilibru?
++ surplus
+- penurie
+- echilibru
+= Se oferă mai mult decât se cere.
+# Costuri, profit și productivitate
+@cuvinte cost fix, cost variabil, cost total, cost marginal, cost mediu, venit, cifră de afaceri, rata profitului, productivitatea muncii, salariu, producție, firmă, afacere
+## Pe scurt
+Costul total este suma costurilor fixe și variabile. Profitul este diferența dintre venituri și costuri. Productivitatea arată câtă producție se obține cu o unitate de factor.
+## Definiții
+Costul fix nu depinde de producție, de exemplu chiria.
+Costul variabil crește odată cu producția, de exemplu materiile prime.
+Costul marginal este costul unei unități suplimentare.
+Cifra de afaceri este valoarea totală a vânzărilor.
+## Formule
+CT = CF + CV
+CTM = CT/Q
+Cmg = ΔCT/ΔQ
+Profit = venit total - cost total
+Rata profitului la cost = Profit/CT × 100
+Productivitatea medie a muncii: WL = Q/L
+## Exemplu rezolvat
+CF = 1000 lei, costul variabil pe bucată = 5 lei, prețul = 10 lei, Q = 500.
+CT = 1000 + 2500 = 3500. Venit = 5000. Profit = 1500 lei.
+Rata profitului la cost: 1500/3500·100 ≈ 42,9%. Pragul de rentabilitate: 1000/(10 - 5) = 200 de bucăți.
+## Greșeli frecvente
+Cifra de afaceri nu este profit.
+Costul fix total rămâne constant, dar costul fix pe bucată scade când producția crește.
+## Întrebări
+? Ce este profitul?
++ venitul minus costurile
+- totalul vânzărilor
+- costul fix
+= Totalul vânzărilor este cifra de afaceri.
+? Chiria unei fabrici este un cost:
++ fix
+- variabil
+- marginal
+= Nu depinde de cantitatea produsă.
+? CT = 200 pentru 10 bucăți și 215 pentru 11. Cât este costul marginal?
++ 15
+- 21,5
+- 415
+= Costul unității suplimentare.
+? 20 de muncitori fac 400 de piese. Ce productivitate medie au?
++ 20 de piese pe muncitor
+- 8000
+- 420
+= 400/20.
+? Ce se întâmplă cu costul fix mediu când producția crește?
++ scade
+- crește
+- rămâne constant
+= Același cost se împarte la mai multe bucăți.
+# Concurența și formele pieței
+@cuvinte monopol, oligopol, concurență perfectă, concurență monopolistică, cartel, monopson, Consiliul Concurenței, bursă, piața de capital, acțiuni, obligațiuni
+## Pe scurt
+Piețele se deosebesc după numărul și puterea vânzătorilor. În concurența perfectă nimeni nu influențează prețul. În monopol există un singur vânzător, iar în oligopol câțiva vânzători mari.
+## Definiții
+Concurența monopolistică are mulți vânzători cu produse diferențiate, de exemplu restaurante.
+Cartelul este o înțelegere între firme pentru a controla prețul sau piața; este interzis de lege.
+Acțiunea reprezintă o parte din capitalul firmei și aduce dividend; obligațiunea este un împrumut și aduce dobândă.
+## Exemplu rezolvat
+Piața telefoniei mobile are câțiva operatori mari: oligopol.
+Rețeaua de apă dintr-un oraș are un singur furnizor: monopol natural.
+## Greșeli frecvente
+Concurența perfectă este un model teoretic, rar întâlnit în realitate.
+Acționarul este coproprietar, deținătorul de obligațiuni este creditor.
+## Întrebări
+? Câți vânzători are un monopol?
++ unul
+- câțiva
+- foarte mulți
+= Mai mulți vânzători mari înseamnă oligopol.
+? Ce venit aduce o acțiune?
++ dividend
+- dobândă
+- salariu
+= Dobânda vine de la obligațiuni.
+? Restaurantele dintr-un oraș sunt un exemplu de:
++ concurență monopolistică
+- monopol
+- oligopol
+= Sunt multe și au produse diferite.
+? Ce este cartelul?
++ o înțelegere între firme pentru a limita concurența
+- o firmă de stat
+- o bursă
+= Este interzis.
+? În ce piață nimeni nu poate influența prețul?
++ concurență perfectă
+- oligopol
+- monopol
+= Fiecare participant este prea mic.
+# Banii, inflația și șomajul
+@cuvinte Banca Națională, BNR, dobândă, credit, puterea de cumpărare, rata inflației, șomeri, rata șomajului, PIB, creștere economică, buget, impozite, ciclul economic, recesiune, politică monetară
+## Pe scurt
+Inflația este creșterea generală și de durată a prețurilor, care scade puterea de cumpărare a banilor. Șomajul apare când persoane care pot și vor să muncească nu găsesc de lucru. PIB-ul măsoară valoarea bunurilor finale produse într-o țară într-un an.
+## Definiții
+Funcțiile banilor: mijloc de schimb, etalon al valorii, mijloc de economisire.
+Rata dobânzii este prețul plătit pentru banii împrumutați.
+Puterea de cumpărare este cantitatea de bunuri care se poate cumpăra cu o sumă.
+Recesiunea este o perioadă de scădere a activității economice.
+## Formule
+Dobânda simplă: D = C·d'·n
+Dobânda compusă: Sn = C·(1 + d')^n
+Rata inflației = (IPC - 100)%
+Rata șomajului = șomeri/populația activă × 100
+Salariul real = salariul nominal/indicele prețurilor × 100
+## Exemplu rezolvat
+Salariul crește cu 5%, prețurile cresc cu 10%.
+Salariul real: 105/110·100 ≈ 95,5%, deci puterea de cumpărare scade cu aproximativ 4,5%.
+Dobânda compusă: 1000 lei, 10%, 2 ani: 1000·1,1² = 1210 lei.
+## Greșeli frecvente
+Când inflația scade de la 10% la 5%, prețurile cresc în continuare, dar mai lent.
+Elevii și pensionarii care nu caută de lucru nu sunt șomeri.
+## Întrebări
+? Ce este inflația?
++ creșterea generală și de durată a prețurilor
+- scăderea prețurilor
+- creșterea unui singur preț
+= Scăderea generală se numește deflație.
+? 50 de șomeri la o populație activă de 1000. Ce rată a șomajului este?
++ 5%
+- 50%
+- 20%
+= 50/1000·100.
+? Ce măsoară PIB-ul?
++ valoarea bunurilor finale produse într-o țară
+- banii din bănci
+- averea cetățenilor
+= De obicei pe un an.
+? Salariul crește cu 3%, prețurile cu 8%. Ce face puterea de cumpărare?
++ scade
+- crește
+- rămâne la fel
+= Prețurile cresc mai repede.
+? Cine conduce politica monetară în România?
++ Banca Națională a României
+- Parlamentul
+- băncile comerciale
+= BNR stabilește de exemplu rata dobânzii de politică monetară.

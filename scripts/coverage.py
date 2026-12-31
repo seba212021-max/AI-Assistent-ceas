@@ -1,7 +1,7 @@
 """Scrie COVERAGE.md din lecțiile existente. Starea „complet” se pune doar manual, în COMPLETE, după compararea cu programa."""
 import glob, re, collections
 ROM = "V VI VII VIII IX X XI XII".split()
-MATERII = ["Limba și literatura română", "Matematică", "Informatică", "Istorie", "Geografie", "Fizică", "Chimie", "Biologie", "Engleză", "Franceză", "Logică", "Psihologie", "Economie", "Filosofie", "Educație civică"]
+MATERII = ["Limba și literatura română", "Matematică", "Informatică", "Istorie", "Geografie", "Fizică", "Chimie", "Biologie", "Limba engleză", "Limba franceză", "Logică", "Psihologie", "Economie", "Filosofie", "Educație civică"]
 d = collections.defaultdict(lambda: collections.defaultdict(lambda: collections.OrderedDict()))
 for f in sorted(glob.glob("Continut/lectii/*/*.txt")):
     m = c = k = ""

@@ -1,0 +1,180 @@
+@materie Limba engleză
+@clasa IX
+@capitol Timpuri și structuri
+# Present simple și present continuous
+@cuvinte engleză, prezent simplu, prezent continuu, timpuri în engleză, he she it s, do does, am is are ing, tenses, verbe de stare
+## Pe scurt
+Present simple se folosește pentru obiceiuri și adevăruri generale. Present continuous se folosește pentru acțiuni care au loc acum sau în perioada aceasta.
+## Definiții
+Present simple: I work, he works. La persoana a III-a singular se adaugă -s.
+Present continuous: am/is/are + verb cu -ing.
+Verbele de stare (know, like, want, believe) nu se folosesc de obicei la continuous.
+Cuvinte-semnal: always, usually, every day pentru simple; now, at the moment, today pentru continuous.
+## Formule
+Simple afirmativ: subiect + verb(-s)
+Simple negativ: subiect + don't/doesn't + verb
+Simple interogativ: Do/Does + subiect + verb?
+Continuous: subiect + am/is/are + verb-ing
+## Exemplu rezolvat
+„Ea citește în fiecare seară.” → She reads every evening.
+„Ea citește acum.” → She is reading now.
+„Nu știu.” → I don't know, nu I'm not knowing.
+## Greșeli frecvente
+He don't este greșit; corect este he doesn't.
+După does verbul nu mai primește -s: Does she like tea?
+## Întrebări
+? He ___ to school every day.
++ goes
+- go
+- is going
+= Obicei, persoana a III-a singular.
+? Look! The baby ___.
++ is sleeping
+- sleeps
+- sleep
+= Acțiune în desfășurare.
+? Care formă este corectă?
++ She doesn't like coffee.
+- She don't like coffee.
+- She doesn't likes coffee.
+= După doesn't urmează verbul fără -s.
+? Care verb nu se folosește de obicei la continuous?
++ know
+- run
+- write
+= Este verb de stare.
+? Cum se formează întrebarea la present simple?
++ Do/Does + subiect + verb
+- subiect + verb + do
+- Is + subiect + verb
+= De exemplu: Do you speak English?
+# Past simple și present perfect
+@cuvinte trecut în engleză, prezent perfect, have has, verbe neregulate, ago, yesterday, since, for, already, yet, ever, never, participiu trecut
+## Pe scurt
+Past simple arată o acțiune terminată, la un moment precis din trecut. Present perfect leagă trecutul de prezent: contează rezultatul sau experiența, nu momentul.
+## Definiții
+Past simple: verb + -ed sau forma a II-a a verbelor neregulate (go, went).
+Present perfect: have/has + participiul trecut (have gone).
+Semnale pentru past simple: yesterday, last week, in 2010, two days ago.
+Semnale pentru present perfect: already, yet, just, ever, never, since, for.
+## Formule
+Past simple negativ: didn't + verb la forma I
+Past simple interogativ: Did + subiect + verb la forma I?
+Present perfect: have/has + V3
+since + moment de început; for + durată
+## Exemplu rezolvat
+„Am văzut filmul ieri.” → I saw the film yesterday.
+„Am văzut filmul acesta.” (experiență) → I have seen this film.
+„Locuiesc aici de cinci ani.” → I have lived here for five years.
+## Greșeli frecvente
+I have seen him yesterday este greșit: cu yesterday folosim past simple.
+După did verbul stă la forma I: Did you go?, nu Did you went?
+## Întrebări
+? I ___ him yesterday.
++ saw
+- have seen
+- see
+= Momentul este precis.
+? She ___ here since 2015.
++ has lived
+- lives
+- lived
+= Acțiune începută în trecut, care continuă.
+? Care este corectă?
++ Did you see it?
+- Did you saw it?
+- Do you saw it?
+= După did, forma I.
+? Completează: for sau since? „___ three months”
++ for
+- since
+- ago
+= Este o durată.
+? Care este participiul trecut al lui „write”?
++ written
+- wrote
+- writed
+= write, wrote, written.
+# If clauses: propozițiile condiționale
+@cuvinte if clauses, conditionals, zero conditional, first conditional, second conditional, third conditional, condiționale, would, dacă în engleză
+## Pe scurt
+Tipul 1 arată o condiție posibilă în viitor. Tipul 2 arată o situație ireală în prezent. Tipul 3 arată o situație ireală din trecut, care nu mai poate fi schimbată.
+## Definiții
+Tipul 0: adevăr general, If + present, present.
+Tipul 1: If + present, will + verb.
+Tipul 2: If + past simple, would + verb.
+Tipul 3: If + past perfect, would have + participiu trecut.
+## Exemplu rezolvat
+Tip 1: If it rains, we will stay at home. (Dacă plouă, stăm acasă.)
+Tip 2: If I were rich, I would travel. (Dacă aș fi bogat, aș călători.)
+Tip 3: If I had studied, I would have passed. (Dacă aș fi învățat, aș fi trecut.)
+## Greșeli frecvente
+După if nu se pune will sau would în condiționalele obișnuite.
+La tipul 2 se folosește de regulă were la toate persoanele: If I were you.
+## Întrebări
+? If it rains, I ___ at home.
++ will stay
+- would stay
+- stayed
+= Tipul 1.
+? If I ___ you, I would accept.
++ were
+- am
+- will be
+= Tipul 2.
+? If she had known, she ___.
++ would have come
+- will come
+- came
+= Tipul 3.
+? Ce exprimă tipul 3?
++ o situație ireală din trecut
+- un adevăr general
+- o condiție probabilă
+= Nu mai poate fi schimbată.
+? Care este greșită?
++ If I will see him, I will tell him.
+- If I see him, I will tell him.
+- If I saw him, I would tell him.
+= După if nu se pune will.
+# Passive voice și reported speech
+@cuvinte diateza pasivă, vorbire indirectă, pasiv în engleză, reported speech, by, said that, backshift, concordanța timpurilor
+## Pe scurt
+Diateza pasivă pune în față obiectul acțiunii: verbul be la timpul potrivit plus participiul trecut. Vorbirea indirectă redă spusele cuiva și mută de obicei timpul cu un pas în trecut.
+## Definiții
+Pasiv: subiect + be + V3 (+ by agent).
+Vorbire indirectă: He said (that) + propoziție cu timpul mutat.
+Schimbări tipice: present simple → past simple; past simple → past perfect; will → would; now → then; tomorrow → the next day.
+## Exemplu rezolvat
+Activ: They built the bridge in 1890. Pasiv: The bridge was built in 1890.
+Direct: „I am tired,” she said. Indirect: She said she was tired.
+Întrebare: „Where do you live?” → He asked me where I lived.
+## Greșeli frecvente
+La întrebările indirecte nu se inversează subiectul cu verbul: he asked where I lived, nu where did I live.
+Se uită verbul be la pasiv: The letter was written, nu The letter written.
+## Întrebări
+? The house ___ in 1950.
++ was built
+- built
+- is build
+= Pasiv, trecut.
+? „I like pizza,” he said. → He said he ___ pizza.
++ liked
+- likes
+- will like
+= Present simple devine past simple.
+? Cum se formează pasivul?
++ be + participiul trecut
+- have + ing
+- do + verb
+= Timpul îl arată verbul be.
+? „I will help” → She said she ___ help.
++ would
+- will
+- shall
+= Will devine would.
+? Care este corectă?
++ He asked where I lived.
+- He asked where did I live.
+- He asked where do I live.
+= Ordinea este ca în propoziția afirmativă.
