@@ -96,7 +96,7 @@ def legatura(m):
 def rest(l):
     """Curăță un rând de marcajele rămase din pagini scrise greșit: legături neînchise, antete de tabel, acolade."""
     if re.match(r"!|\|", l): return ""   # rând de tabel fără început
-    l = re.sub(r"\[\[\s*:?(?:fișier|fişier|imagine|file|image)\s*:.*", "", l, flags=re.I)
+    l = re.sub(r"\[\[\s*:?(?:fișier|fişier|imagine|file|image)\s*:.*?(?:\]\]|$)", "", l, flags=re.I)
     l = re.sub(r"\[\[[^\[\]|]{0,80}\|", "", l)
     l = re.sub(r"\[\[|\]\]|\{\{+|\}\}+|\{\||\|\}", "", l)
     l = re.sub(r"\b(?:style|colspan|rowspan|align|bgcolor|valign|width|class|scope)\s*=\s*(?:\"[^\"]*\"|[\w#%-]+)\s*\|?", "", l) if re.search(r"\b(?:style|colspan|rowspan|bgcolor)\s*=", l) else l
