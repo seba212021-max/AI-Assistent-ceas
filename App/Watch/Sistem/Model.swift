@@ -119,8 +119,8 @@ final class Model {
         case .calcul(let c):
             schimba(id) { $0.fel = .calcul; $0.text = c.rezultat; $0.pasi = c.pasi; $0.gata = true }
             incheie(id, .raspunde)
-        case .necunoscut(let a, let c):
-            schimba(id) { $0.fel = .necunoscut; $0.text = "Nu am informația asta."; $0.apropiate = a; $0.corecturi = c; $0.gata = true }
+        case .necunoscut(let a, let c, let m):
+            schimba(id) { $0.fel = .necunoscut; $0.text = m.isEmpty ? "Nu am informația asta." : "Nu am informația asta. " + m; $0.apropiate = a; $0.corecturi = c; $0.gata = true }
             incheie(id, .nuStie)
         case .gasit(let g, let extras):
             schimba(id) { $0.gasite = g.gasite; $0.corecturi = g.corecturi; $0.text = extras }

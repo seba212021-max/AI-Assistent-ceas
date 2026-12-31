@@ -192,6 +192,29 @@ public enum Text {
     static let zile: Set<String> = ["luni", "marti", "miercuri", "joi", "vineri", "sambata", "duminica"]
     static let momente: Set<String> = ["azi", "astazi", "acum", "maine", "ieri", "aseara", "diseara", "poimaine", "alaltaieri", "momentan", "meu", "mea", "mei", "mele"]
 
+    /// Cuvintele scrise cu majusculă în interiorul întrebării. Fără majuscule nu se poate ști, deci lista e goală.
+    static func numeProprii(_ q: String) -> [String] {
+        let c = q.split(whereSeparator: { !$0.isLetter && $0 != "-" }).map(String.init)
+        guard c.count > 2, c.filter({ $0.first!.isUppercase }).count * 2 <= c.count + 1 else { return [] }
+        return c.dropFirst().filter { $0.count > 3 && $0.first!.isUppercase && $0.dropFirst().contains(where: \.isLowercase) }.flatMap(cuvinte).map(radacina)
+    }
+    /// Un nume se potrivește și după primele litere, ca formele de caz și scrierile apropiate să nu conteze.
+    static func pomeneste(_ nume: [String], _ text: String) -> Bool {
+        let t = Set(cuvinte(text).map(radacina))
+        return nume.allSatisfy { n in t.contains(n) || t.contains { $0.prefix(4) == n.prefix(4) } }
+    }
+
+    /// De ce nu poate exista răspunsul într-o bază offline. Se folosește doar când căutarea nu a găsit nimic.
+    static func dinAfaraBazei(_ q: String) -> String? {
+        let c = Set(cuvinte(q)), p = cuvinte(q).joined(separator: " ")
+        func are(_ r: String) -> Bool { p.range(of: r, options: .regularExpression) != nil }
+        let acum = !c.isDisjoint(with: momente) || !c.isDisjoint(with: zile) || deMoment(q)
+        if are(#"\b(?:vremea|meteo|prognoza|ploua|ploaie|ninge|ninsoare|afara|soare|furtuna|temperatura|grade)\b"#), acum || c.contains("meteo") || c.contains("prognoza") { return "Merg fără internet, deci nu am date meteo." }
+        if deMoment(q) || !c.isDisjoint(with: ["am", "meu", "mea", "mei", "mele"]) && acum { return "Nu știu lucruri despre tine sau despre ce faci." }
+        if acum { return "Merg fără internet, deci nu știu ce se întâmplă acum." }
+        return nil
+    }
+
     /// Întrebări despre viața celui care întreabă sau despre o alegere de moment: o enciclopedie nu are cum să răspundă.
     static let personale: Set<String> = ["imi", "ma", "mie", "mi", "ne", "eu", "tu", "iti", "te"]
     /// „câți bani am în cont”, „ce mesaj am primit”, „cum mă cheamă”, „ce temperatură e afară”: răspunsul nu poate fi într-o bază de cunoștințe.
@@ -202,7 +225,7 @@ public enum Text {
         if are(#"\b(?:drept\w*|voie|concedi\w*|obligat\w*|nevoie|varsta minima)\b"#) { return false }
         return are(#"^(?:la |cu |de |pe |in |din )?(?:ce|cat|cata|cati|cate|unde|cand|care|cine)\b.*\bam\b"#)
             || are(#"\bma (?:cheama|numesc)\b|\bcine m a\b"#)
-            || are(#"\b(?:e|este|i) afara$|^cum ajung (?:la|in|pana) |^cat costa\b|\bo sa (?:iau|fac|am|fiu|primesc|castig)\b"#)
+            || are(#"\b(?:e|este|i|sunt) afara$|^cum ajung (?:la|in|pana) |^cat costa\b|\bo sa (?:iau|fac|am|fiu|primesc|castig)\b"#)
             || are(#"^(?:cat e(?:ste)? ceasul|ce ora e(?:ste)?)\b|^ce faci$|^(?:salut|buna|hei|noroc)(?: ziua| seara)?$|^(?:imi|mi) (?:e|este) \w+$|^sunt (?:trist|obosit|suparat|fericit)\w*$"#)
             || are(#"^ce sa (?:ma |ii |i |imi |mi |le )*(?:mananc|gatesc|port|imbrac|scriu|spun|cumpar|joc)\b|\b(?:parola|codul) (?:de la|are|mea|meu)\b"#)
             || are(#"^cum (?:imi |mi )?(?:sterg|recuperez|dezactivez|resetez|deblochez|repar|desfund|scap de)\b|^(?:suna|trimite) |^pune (?:o |un )?(?:alarma|muzica|cronometru|temporizator)|\btrafic pe\b|\b(?:melodia|piesa|poza) asta$"#)

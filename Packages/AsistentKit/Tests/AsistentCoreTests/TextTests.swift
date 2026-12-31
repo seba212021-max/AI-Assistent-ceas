@@ -27,6 +27,15 @@ final class TextTests: XCTestCase {
         XCTAssertEqual(f("comunismul"), f("comunist")); XCTAssertEqual(f("calculator"), f("calculez"))
         for (a, b) in [("comunism", "comun"), ("naționalism", "național"), ("capitalism", "capital")] { XCTAssertNotEqual(f(a), f(b), "\(a) \(b)") }
     }
+    func testDinAfaraBazei() {
+        XCTAssertEqual(Text.dinAfaraBazei("plouă mâine la Oradea?")?.contains("meteo"), true); XCTAssertEqual(Text.dinAfaraBazei("ce am visat aseară")?.contains("despre tine"), true)
+        XCTAssertEqual(Text.dinAfaraBazei("cine a câștigat meciul de aseară")?.contains("acum"), true); XCTAssertNil(Text.dinAfaraBazei("cine a scris Iliada")); XCTAssertNil(Text.dinAfaraBazei("de ce plouă"))
+    }
+    func testNumeProprii() {
+        XCTAssertEqual(Text.numeProprii("cine a fost Aurel Vlaicu").count, 2); XCTAssertEqual(Text.numeProprii("Cine a fost regele"), []); XCTAssertEqual(Text.numeProprii("CINE A FOST AUREL VLAICU"), [])
+        let n = Text.numeProprii("Când s-a născut George Enescu?")
+        XCTAssertTrue(Text.pomeneste(n, "Muzica lui George Enescu")); XCTAssertFalse(Text.pomeneste(n, "George Coșbuc s-a născut la Hordou"))
+    }
     func testPropozitii() {
         XCTAssertEqual(Text.propozitii("Potrivit art. 5 alin. (2), dreptul există. Are 1.234 de cazuri. A. I. Cuza a domnit."), ["Potrivit art. 5 alin. (2), dreptul există.", "Are 1.234 de cazuri.", "A. I. Cuza a domnit."])
     }

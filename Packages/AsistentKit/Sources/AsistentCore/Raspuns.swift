@@ -3,7 +3,7 @@ import Foundation
 public enum Raspuns: Sendable {
     case calcul(RezultatCalcul)
     case gasit(Rezultat, extras: String)
-    case necunoscut(apropiate: [FisaDocument], corecturi: [String: String])
+    case necunoscut(apropiate: [FisaDocument], corecturi: [String: String], motiv: String)
 }
 
 public enum Stil: String, Sendable { case scurt, simplu, detalii }
@@ -11,14 +11,21 @@ public enum Stil: String, Sendable { case scurt, simplu, detalii }
 /// De la întrebare la răspuns, fără model. Modelul poate doar să reformuleze ce s-a găsit aici.
 public enum Asamblare {
     public static func raspunde(_ q: String, in c: Cautare) -> Raspuns {
-        if let r = Calcul.rezolva(q) { return .calcul(r) }
+        if let r = Calcul.rezolva(q) ?? Silogism.verifica(q) { return .calcul(r) }
         var r = c.cauta(q)
         // o lecție care acoperă toată întrebarea rămâne prima, dacă articolul are doar o propoziție asemănătoare
         if let x = c.atribut(q), x.sigur || !(r.gasite.first.map { $0.pasaj.fisa.tip != .articol && $0.acoperire >= 0.95 } ?? false) {
             r.gasite = Array(([x.gasit] + r.gasite.filter { $0.pasaj.id != x.gasit.pasaj.id }).prefix(5))
             return .gasit(r, extras: x.text)
         }
-        guard let prim = r.gasite.first else { return .necunoscut(apropiate: r.apropiate, corecturi: r.corecturi) }
+        // „Când a fost Caragiale președinte?”: un pasaj despre președinți care nu pomenește numele nu e un răspuns
+        let nume = Text.numeProprii(q)
+        if !nume.isEmpty { r.gasite.removeAll { g in !Text.pomeneste(nume, [g.pasaj.fisa.titlu, g.pasaj.titlu, g.pasaj.text, g.pasaj.fisa.cuvinte].joined(separator: " ")) } }
+        guard let prim = r.gasite.first else {
+            // la vreme sau la „ce am făcut ieri”, subiectele apropiate ar fi doar potriviri de cuvinte
+            if let m = Text.dinAfaraBazei(q) { return .necunoscut(apropiate: [], corecturi: [:], motiv: m) }
+            return .necunoscut(apropiate: r.apropiate, corecturi: r.corecturi, motiv: "")
+        }
         return .gasit(r, extras: extras(q, prim.pasaj))
     }
 

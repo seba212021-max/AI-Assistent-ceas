@@ -80,8 +80,36 @@ do {
         let c = Cautare(try a[1].split(separator: ",").map { try Pachet(cale: String($0)) }), q = a[2...].joined(separator: " ")
         switch Asamblare.raspunde(q, in: c) {
         case .calcul(let r): print("CALCUL \(r.rezultat)\n" + r.pasi.joined(separator: "\n"))
-        case .necunoscut(let x, let k): print("NU ȘTIU. Apropiate: \(x.map(\.titlu)) \(k)")
+        case .necunoscut(let x, let k, let m): print("NU ȘTIU. \(m) Apropiate: \(x.map(\.titlu)) \(k)")
         case .gasit(let r, let e): print(e + "\n"); for g in r.gasite { print(String(format: "%.3f %.2f", g.scor, g.acoperire), g.pasaj.fisa.materie, "|", g.pasaj.fisa.titlu, "|", g.pasaj.titlu) }; print(r.corecturi)
+        }
+    case "lant" where a.count == 3 || a.count == 4:   // lant <db,db> <replici.jsonl> [raspunsuri model.jsonl] : ce ajunge pe ecran, ca în aplicație
+        struct L: Codable { var id: String, replici: [String] }
+        struct M: Codable { var id: String, raspuns: String }
+        let c = Cautare(try a[1].split(separator: ",").map { try Pachet(cale: String($0)) })
+        let linii = { (f: String) in try String(contentsOfFile: f, encoding: .utf8).split(separator: "\n").map { Data($0.utf8) } }
+        let model = a.count == 4 ? Dictionary(try linii(a[3]).compactMap { try? JSONDecoder().decode(M.self, from: $0) }.map { ($0.id, $0.raspuns) }, uniquingKeysWith: { $1 }) : [:]
+        for l in try linii(a[2]) {
+            let x = try JSONDecoder().decode(L.self, from: l); var inainte: String?
+            for (i, r) in x.replici.enumerated() {
+                let q = Asamblare.completeaza(r, dupa: inainte), id = "\(x.id)#\(i + 1)", t0 = Date(), raspuns = Asamblare.raspunde(q, in: c), ms = Date().timeIntervalSince(t0) * 1000; inainte = r
+                var o: [String: Any] = ["id": id, "intrebare": r, "completata": q, "cautare_ms": (ms * 10).rounded() / 10]
+                switch raspuns {
+                case .calcul(let y): o["fel"] = "calcul"; o["ecran"] = y.rezultat; o["pasi"] = y.pasi
+                case .necunoscut(let ap, _, let m): o["fel"] = "nu știu"; o["ecran"] = m.isEmpty ? "Nu am informația asta." : "Nu am informația asta. " + m; o["apropiate"] = ap.map(\.titlu)
+                case .gasit(let g, let extras):
+                    o["pasaje"] = g.gasite.prefix(5).map { ["titlu": $0.pasaj.fisa.titlu, "sectiune": $0.pasaj.titlu, "scor": String(format: "%.2f", $0.scor), "text": $0.pasaj.text] }
+                    o["fel"] = "sursă"; o["ecran"] = extras; o["fara_model"] = extras
+                    // aceleași condiții ca în Model.formuleaza
+                    if let prim = g.gasite.first, prim.pasaj.fisa.tip != .lege, !Asamblare.eValoare(prim) {
+                        o["sistem"] = Asamblare.sistem; o["mesaj"] = Asamblare.mesaj(q, g.gasite, stil: .scurt)
+                        if let t = model[id]?.trimmingCharacters(in: .whitespacesAndNewlines) {
+                            o["model"] = t; let bun = Asamblare.seArata(t, q, g.gasite); o["model_acceptat"] = bun; if bun { o["ecran"] = t; o["fel"] = "model" }
+                        }
+                    }
+                }
+                print(String(decoding: try JSONSerialization.data(withJSONObject: o, options: [.sortedKeys, .withoutEscapingSlashes]), as: UTF8.self))
+            }
         }
     case "evalueaza" where a.count == 3:   // evalueaza <db,db> <intrebari.tsv>: id, fel, întrebare, titlu așteptat (sau „-” la cele fără răspuns)
         let c = Cautare(try a[1].split(separator: ",").map { try Pachet(cale: String($0)) })
@@ -92,7 +120,7 @@ do {
             var bun = false, prima = false, detaliu = ""
             switch r {
             case .calcul(let x): bun = k[3] == "=" + x.rezultat.replacingOccurrences(of: "\u{202F}", with: " "); prima = bun; detaliu = "calcul \(x.rezultat)"
-            case .necunoscut(let ap, _): bun = k[3] == "-"; prima = bun; detaliu = "nu știu; apropiate: " + ap.prefix(2).map(\.titlu).joined(separator: " / ")
+            case .necunoscut(let ap, _, _): bun = k[3] == "-"; prima = bun; detaliu = "nu știu; apropiate: " + ap.prefix(2).map(\.titlu).joined(separator: " / ")
             case .gasit(let g, _):
                 let tinte = k[3].split(separator: "|").map { Text.faraDiacritice($0.trimmingCharacters(in: .whitespaces)) }
                 let i = g.gasite.prefix(5).firstIndex { x in tinte.contains { Text.faraDiacritice(x.pasaj.fisa.titlu) == $0 } }

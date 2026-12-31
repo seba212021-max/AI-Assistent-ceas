@@ -4,9 +4,10 @@
 | --- | --- |
 | `intrebari_dificile.json` | Setul 1: 100 de întrebări (id 1-100) |
 | `intrebari_dificile_2.json` | Setul 2: 25 de întrebări (id S2-1 - S2-25) |
+| `ruleaza.py` | Trece întrebările alese prin lanțul aplicației: `--id 87,94-97` |
 | `verifica_calcule.py` | Recalculează răspunsurile așteptate numerice, fără să ruleze aplicația |
 
-Stare: **salvate, nerulate.** Întrebările și răspunsurile sunt exact cele primite.
+Stare: rulate doar 87 și 94-97 din setul 1 (`RAPORT_TESTE.md`). **Celelalte 120 nu au fost rulate.** Întrebările și răspunsurile sunt exact cele primite.
 
 ## Când se rulează
 
