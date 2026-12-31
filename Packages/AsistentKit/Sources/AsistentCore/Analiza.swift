@@ -195,7 +195,7 @@ public enum Analiza {
         case .put(let a, let b):
             let j = scrie(a, v, 3)
             if case .n(let d) = b, d == d.rounded(), abs(d) < 100 { return j + Calcul.sus(Int(d)) }
-            return j + "^" + scrie(b, v, 3)
+            let t = scrie(b, v); return j + "^" + (t.count == 1 || t.allSatisfy { $0.isNumber } ? t : "(\(t))")
         case .f("sqrt", let a): let s = scrie(a, v); return "√" + (s.count == 1 ? s : "(\(s))")
         case .f("abs", let a): return "|\(scrie(a, v))|"
         case .f(let n, let a): return "\(n)(\(scrie(a, v)))"
@@ -347,7 +347,7 @@ public enum Analiza {
         let g = { (m: String) in Calcul.gaseste(m, t) }
         // integrale
         if t.contains("integral") || t.contains("∫") || t.contains("primitiv") {
-            let cap = #"(?:de la|intre) ([^ ]+(?: infinit)?) (?:la|si) ([^ ]+?(?: infinit)?)"#
+            let cap = #"(?:de la|intre) ([^ ]+(?: infinit)?) (?:la|si) ([^ ]+?(?: infinit)?)(?=[ ,]|$)"#
             if let m = g(#"(?:integrala(?: definita)?|∫)\s*(?:\#(cap)\s*)?(?:din|lui|a|functiei|pentru)?\s*(.+?)(?:\s*d[xt])?(?:,?\s+(?:pe|\#(cap)))?$"#), !(m[1].isEmpty && m[4].isEmpty) || g(#"\[ ?\#(N) ?[,;] ?\#(N) ?\]"#) != nil {
                 var (a, b, f) = (m[1].isEmpty ? m[4] : m[1], m[2].isEmpty ? m[5] : m[2], m[3])
                 if a.isEmpty, let i = Calcul.gaseste(#"\s*(?:pe|,)?\s*(?:intervalul )?\[ ?([^,;\]]+)[,;]([^\]]+)\]"#, f) ?? g(#"\s*(?:pe|,)?\s*(?:intervalul )?\[ ?([^,;\]]+)[,;]([^\]]+)\]"#) { a = i[1]; b = i[2]; f = f.replacingOccurrences(of: i[0], with: "") }
@@ -358,7 +358,7 @@ public enum Analiza {
                 if let F = primitiva(e).map({ simplu(simplu($0)) }), verifica(F, e, p, q) { pasi.append("O primitivă este \(scrie(F, String(v ?? "x"))).") }
                 return RezultatCalcul(rezultat: valoare(r), pasi: pasi)
             }
-            if let m = g(#"(?:integrala(?: nedefinita)?|∫|primitivele|primitiva)\s*(?:din|lui|a|ale|functiei|pentru)?\s*(?:functiei\s*)?(?:f\([a-z]\) ?= ?)?(.+?)(?:\s*d[xt])?$"#), let (e, v) = citeste(m[1]), e.areX, let F = primitiva(e).map({ simplu(simplu($0)) }), verifica(F, e, 0.7, 1.9) {
+            if let m = g(#"(?:integrala(?: nedefinita)?|∫|primitivele|primitiva)\s*(?:din|lui|a|ale|functiei|pentru)?\s*(?:functiei\s*)?(?:f\([a-z]\) ?= ?)?(.+?)(?:\s*d[xt])?$"#), let (e, v) = citeste(m[1]), e.areX, let F = (primitiva(e) ?? Liceu.substitutie(e)).map({ simplu(simplu($0)) }), verifica(F, e, 0.7, 1.9) {
                 return RezultatCalcul(rezultat: scrie(F, String(v ?? "x")) + " + C", pasi: ["Verificare: derivata rezultatului este \(scrie(e, String(v ?? "x")))."])
             }
             return nil

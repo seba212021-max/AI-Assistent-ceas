@@ -101,7 +101,7 @@ public enum Probleme {
         guard q.contains(where: \.isNumber) || q.contains("→") || q.contains("->") || q.contains("anagrame") || q.contains("izomeri") || q.contains(where: \.isUppercase) || Text.faraDiacritice(q).range(of: #"(?i)fahr|celsius|kelvin|molar|jumatat|sfert|treim|electron|cate zile|atomic|simbol|unitat|masoar|masuram|\binch|\btol\b|\bmil[ae]\b|\bcati (?:cm|km|m)\b"#, options: .regularExpression) != nil else { return nil }
         // întâi regula care folosește toate numerele din enunț; dacă niciuna nu o face, prima găsită (iar `nefolosite` o oprește mai departe)
         let p = Problema(q), n = Problema(normal(p.t), brut: p.brut); var rezerva: R?
-        func bun(_ r: R?) -> R? { guard let r else { return nil }; if nefolosite(q, r).isEmpty { return r }; rezerva = rezerva ?? r; return nil }
+        func bun(_ r: R?) -> R? { guard let r else { return nil }; if nefolosite(q, r).isEmpty, !Liceu.nepotrivit(q, r) { return r }; rezerva = rezerva ?? r; return nil }
         if let r = bun(cuvinte(n)) ?? bun(scoala(p)) ?? bun(cotidian(p)) { return r }
         for f in [ecuatieChimica, ph, stoechiometrie, gaze, incrucisare, legatDeX, adn, complement, numarare, zile, ore, rate, tva, dobanda, inflatie, elasticitate, bacsis, reduceri, vopsea, rotunde, drum, curent, descarcare, medie, harta,
                   cadere, rezistente, carnot, optica, franare, foton, injumatatire, oscilatii, energie, mase, miscare, regulaDeTrei] { if let r = bun(f(p)) { return r } }

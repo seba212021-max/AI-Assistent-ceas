@@ -32,10 +32,17 @@ public enum Dialog {
             var r = c.cauta(baza); if case .gasit(let g, _) = Asamblare.raspunde(baza, in: c) { r.gasite = g.gasite + r.gasite }
             for g in r.gasite where g.pasaj.fisa.tip == .lectie { if let e = c.document(g.pasaj).first(where: { $0.titlu == "Exemplu rezolvat" }) { r.gasite = [Gasit(pasaj: e, scor: 1, acoperire: 1)]; return (.gasit(r, extras: e.text), baza) } }
         }
-        if let p = alegere(q, in: c) { return (p, q) }
+        if let p = alegere(q, in: c) ?? comparatie(q, inainte, in: c) { return (p, q) }
         let x = baza.map { legat(q, $0, vechi: inainte, in: c) } ?? q
+        if let baza, let r = calc(baza) {
+            // „de ce?”, „cum ai calculat?” după un calcul: pașii lui
+            if are(#"^(?:de ce|cum|cum (?:ai |s a )?(?:calculat|aflat|ajuns|facut|obtinut|gasit)\b.*|arata mi pasii|care sunt pasii|explica(?: mi)?(?: pasii)?)$"#) { return (.mesaj("Pașii au fost:\n" + r.pasi.joined(separator: "\n") + "\nRezultat: \(r.rezultat).", apropiate: []), baza) }
+            // o continuare care nu s-a putut lega de calculul dinainte: un text oarecare din bază ar fi pe lângă
+            if x == q, calc(q) == nil, are(#"^(?:dar|si|iar|apoi|atunci|cu cat)\b"#), sens.count <= 4, Text.numeProprii("x " + q).isEmpty, !are(#"^(?:dar |si |iar )?(?:ce (?:e|este|inseamna)|cine)\b"#) { return (.mesaj("Nu am înțeles cum se leagă de calculul dinainte. Scrie întrebarea întreagă, cu numerele ei.", apropiate: []), q) }
+        }
         if x != q, let p = plan(x, Text.cuvinte(x).joined(separator: " "), in: c) { return (p, x) }
-        let r = Asamblare.raspunde(x, in: c)
+        // „când a trăit X?”: anii stau în fișa omului
+        let r = Asamblare.raspunde(Calcul.gaseste(#"(?i)^\W*(?:când|cand|în ce (?:ani|perioadă)|in ce (?:ani|perioada)) a trăit (.+?)\W*$"#, x).map { "Cine a fost \($0[1])?" } ?? x, in: c)
         // subiectul dinainte nu s-a potrivit: întrebarea se încearcă și așa cum a fost scrisă, dacă nu trimite la ceva („el”, „acolo”)
         if x != q, !r.sigur, sens.count >= 2, !Text.cuvinte(q).contains(where: { pronume.contains($0) }), !["dar", "si", "iar"].contains(Text.cuvinte(q)[0]) {
             let singura = Asamblare.raspunde(q, in: c); if singura.sigur, case .gasit(let g, _) = singura, g.gasite.first?.acoperire ?? 0 >= 0.9 { return (singura, q) }
@@ -46,7 +53,7 @@ public enum Dialog {
     /// Întrebarea nouă, întregită din cea dinainte dacă singură nu spune despre ce e vorba.
     static func legat(_ q: String, _ baza: String, vechi: [String] = [], in c: Cautare) -> String {
         if deSineStatatoare(q, in: c) { return q }
-        if let x = continua(q, baza) { return x }
+        if let x = urmatoarea(q, baza, vechi: vechi) ?? continua(q, baza) { return x }
         if let x = formula(q, baza) { return x }
         let t = Text.cuvinte(q).joined(separator: " "); func are(_ r: String) -> Bool { t.range(of: r, options: .regularExpression) != nil }
         // „la matematică”, „peste 3 săptămâni”: răspunsuri la întrebările planului
@@ -81,7 +88,7 @@ public enum Dialog {
     static func deriva(_ q: String, _ baza: String) -> String? {
         let t = Text.faraDiacritice(q).trimmingCharacters(in: CharacterSet(charactersIn: " ?.!")), b = Text.faraDiacritice(baza)
         if b.contains("derivata"), let g = Calcul.gaseste(#"^(?:si |dar |iar )?(?:in |pentru )?(?:punctul )?(?:x ?= ?)?(-?\d+(?:[.,]\d+)?)$"#, t) { let x = baza.trimmingCharacters(in: CharacterSet(charactersIn: " ?")) + " în x = " + g[1]; if Calcul.rezolva(x) != nil { return x } }
-        if let g = Calcul.gaseste(#"^(?:si|dar|iar) ((?:aria|volumul|perimetrul|diagonala|suprafata|lungimea|ipotenuza|generatoarea|perioada|frecventa|viteza|suma|panta)(?: [a-z]+)?)$"#, t), let r = b.range(of: #"^\W*(?:cat e(?:ste)? |care e(?:ste)? |calculeaza )?(?:aria|volumul|perimetrul|diagonala|suprafata|lungimea|ipotenuza)(?: (?:totala|laterala))?"#, options: .regularExpression) { let x = g[1] + String(b[r.upperBound...]); if Calcul.rezolva(x) ?? Probleme.rezolva(x) != nil { return x } }
+        if let g = Calcul.gaseste(#"^(?:si|dar|iar) ((?:aria|volumul|perimetrul|diagonala|suprafata|lungimea|ipotenuza|generatoarea|perioada|frecventa|viteza|suma|panta)(?: [a-z]+)?)$"#, t.replacingOccurrences(of: #" (?:lui|ei|sa|sau)$"#, with: "", options: .regularExpression)), let r = b.range(of: #"^\W*(?:cat e(?:ste)? |care e(?:ste)? |calculeaza )?(?:aria|volumul|perimetrul|diagonala|suprafata|lungimea|ipotenuza)(?: (?:totala|laterala))?"#, options: .regularExpression) { let x = g[1] + String(b[r.upperBound...]).replacingOccurrences(of: g[1] == "lungimea" ? #"\bunui cerc\b"# : "$^", with: "cercului", options: .regularExpression); if Calcul.rezolva(x) ?? Probleme.rezolva(x) != nil { return x } }
         return nil
     }
 
@@ -144,7 +151,7 @@ public enum Dialog {
 
     static let pronume: Set<String> = ["el", "ea", "ei", "ele", "lui", "acesta", "aceasta", "acestia", "acestea", "asta", "aia", "ala", "acolo", "atunci", "lor", "o", "il", "ii", "le", "tabloul", "cartea", "romanul", "filmul", "orasul", "muntele", "fluviul", "raul", "planeta", "tara", "regele"]
     static let deLucru = ["varsa", "trec", "tar", "mar", "strabat", "izvor", "izvoras", "afluent", "rege", "conduc", "condus", "loc", "plec", "ajung", "durat", "incep", "sfarsit", "castig", "pierd", "semn", "temperatur", "fierb", "topest", "densit", "greutat", "curent", "publicat", "aparut", "scris", "formul", "mas", "molar", "masoar", "unitat", "aparat", "instrument", "simbol", "locuit", "populat", "suprafat", "inaltim", "lungim", "adancim", "camer", "reform", "rol", "cauz", "efect", "simptom", "tratament", "tip", "propriet", "important", "clasific", "consecint", "component", "alcatu", "culoar", "limb", "moned", "vecin", "presedint", "caracterist", "functi", "structur", "formeaz", "produc", "folos"]
-    static let deViata = ["varst", "murit", "deced", "trait", "nascut", "domnit", "condus", "epoc", "perioad", "secol", "an", "tar", "oras", "local", "sat", "national", "profesi", "meseri", "ocup", "studi", "scoal", "facultat", "casator", "sotie", "sotul", "copii", "premi", "muzical", "literar", "curent", "origin", "cauz"]
+    static let deViata = ["varst", "murit", "deced", "trait", "nascut", "domnit", "condus", "epoc", "perioad", "secol", "an", "tar", "oras", "local", "sat", "national", "profesi", "meseri", "ocup", "studi", "scoal", "facultat", "casator", "sotie", "sotul", "copii", "premi", "luat", "primit", "obtinut", "muzical", "literar", "curent", "origin", "cauz"]
     static let autori: Set<String> = ["pictorul", "autorul", "scriitorul", "compozitorul", "inventatorul", "regizorul", "sculptorul", "poetul", "arhitectul"]
     /// Despre cine sau ce a fost vorba: termenul definit, titlul articolului ori numele din răspuns.
     static func subiect(_ baza: String, in c: Cautare, omul: Bool = false) -> String? {
@@ -205,7 +212,7 @@ public enum Dialog {
         guard omul || viata || atribut?.isEmpty ?? false || sens.allSatisfy({ pronume.contains($0) }) || sens.count <= 1 || sens.count <= 2 && rest.contains(where: { pronume.contains($0) }) else { return nil }
         guard Text.numeProprii("x " + q.prefix(1).lowercased() + q.dropFirst()).isEmpty else { return nil }
         // „în ce an s-a născut pictorul?”: omul e în răspunsul la „cine a pictat…”, chiar dacă între timp s-a întrebat altceva
-        let sursa = omul ? vechi.last { Text.cuvinte($0).first == "cine" } ?? baza : baza
+        let sursa = omul ? intrebareaDespreAutor(vechi) ?? baza : baza
         guard let s = subiect(sursa, in: c, omul: omul) else { return nil }
         let fara = q.replacingOccurrences(of: #"(?i)\b(?:tabloul|cartea|romanul|filmul|orașul|orasul|muntele|fluviul|râul|raul|planeta|țara|tara|pictorul|autorul|scriitorul|compozitorul|inventatorul|regizorul|sculptorul|poetul|arhitectul|el|ea|lui|ei|acesta|aceasta|asta|o)\b"#, with: "", options: .regularExpression).trimmingCharacters(in: CharacterSet(charactersIn: " ?.!"))
         return fara + " " + s + "?"

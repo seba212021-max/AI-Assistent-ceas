@@ -131,7 +131,8 @@ final class Model {
         // căutarea e de obicei instantanee; orbul are nevoie de o clipă ca trecerea să se vadă
         let ramas = Duration.milliseconds(420) - (ContinuousClock.now - inceput)
         if ramas > .zero { try? await Task.sleep(for: ramas) }
-        guard !Task.isCancelled else { return }
+        // oprită cât căuta: nu rămâne la „Searching…”
+        guard !Task.isCancelled else { return schimba(id) { if !$0.gata { $0.fel = .mesaj; $0.text = "Am oprit căutarea."; $0.nota = "Stopped"; $0.gata = true } } }
         switch r {
         case .calcul(let c):
             schimba(id) { $0.fel = .calcul; $0.text = c.rezultat; $0.pasi = c.pasi; $0.gata = true }
@@ -156,7 +157,7 @@ final class Model {
         revino(dupa: s == .nuStie ? 3.5 : 2.2)
         if let x = schimburi.first(where: { $0.id == id }) {
             let f = x.gasite.first?.pasaj.fisa
-            try? utilizator.noteaza(intrebare: x.intrebare, raspuns: x.text, sursa: f.map { "\($0.titlu) · \($0.sursa.nume)" } ?? "", cheie: f?.cheie ?? "", fel: "\(x.fel)")
+            salveaza { try utilizator.noteaza(intrebare: x.intrebare, raspuns: x.text, sursa: f.map { "\($0.titlu) · \($0.sursa.nume)" } ?? "", cheie: f?.cheie ?? "", fel: "\(x.fel)") }
         }
     }
 
@@ -182,7 +183,11 @@ final class Model {
                 case .gata(let s): stat = s
                 }
             }
-            guard !Task.isCancelled else { schimba(id) { $0.gata = true; $0.nota = "Stopped" }; return revino(dupa: 0) }
+            // oprit la mijloc: ce s-a scris trece prin același filtru ca un răspuns întreg
+            guard !Task.isCancelled else {
+                let s = Asamblare.faraEcou(scris, q), bun = !s.isEmpty && Asamblare.seArata(s, q, g, original: "")
+                schimba(id) { if bun { $0.text = s } else { $0.text = original; $0.fel = .sursa }; $0.gata = true; $0.nota = "Stopped" }; return revino(dupa: 0)
+            }
             // ce nu apare în sursă nu se arată: revine textul original
             let final = Asamblare.faraEcou(scris, q), bun = Asamblare.seArata(final, q, g, original: stil == .scurt ? original : "")
             schimba(id) { if bun { $0.text = final } else { $0.text = original; $0.fel = .sursa }; $0.gata = true }
@@ -208,7 +213,9 @@ final class Model {
         }
     }
 
-    func stergeTot() { opreste(); schimburi = []; try? utilizator.stergeTot() }
+    func stergeTot() { opreste(); schimburi = []; salveaza { try utilizator.stergeTot() } }
+    /// Istoricul, cardurile și favoritele: dacă scrierea nu reușește, utilizatorul află, nu se pierde pe tăcute.
+    func salveaza(_ f: () throws -> Void) { do { try f() } catch { avertisment = "Could not save: \(error.localizedDescription)" } }
 
     // MARK: Prim-plan și fundal
 

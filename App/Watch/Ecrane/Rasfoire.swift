@@ -77,7 +77,7 @@ struct EcranLectie: View {
             }.padding(.horizontal, 6).padding(.bottom, 12)
         }
         .toolbar { ToolbarItem(placement: .topBarTrailing) {
-            Button { favorit = (try? model.utilizator.comutaFavorit(cheie: fisa.cheie, titlu: fisa.titlu, materie: fisa.materie)) ?? favorit; model.vibreaza(.click) } label: { Image(systemName: favorit ? "star.fill" : "star").foregroundStyle(Color(hex: 0xF2C94C)) }
+            Button { model.salveaza { favorit = try model.utilizator.comutaFavorit(cheie: fisa.cheie, titlu: fisa.titlu, materie: fisa.materie) }; model.vibreaza(.click) } label: { Image(systemName: favorit ? "star.fill" : "star").foregroundStyle(Color(hex: 0xF2C94C)) }
                 .accessibilityLabel(favorit ? "Remove from favorites" : "Add to favorites")
         } }
         .task { favorit = model.utilizator.eFavorit(fisa.cheie); (pasaje, intrebari) = await model.biblioteca.citeste(fisa) }

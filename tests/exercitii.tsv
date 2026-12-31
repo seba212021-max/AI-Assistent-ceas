@@ -1,0 +1,373 @@
+# Exerciții scrise ca loturi nevăzute (prima rulare: RAPORT_TESTE.md), apoi folosite la reparații. Rezultatele au fost comparate de om cu răspunsul calculat separat.
+Împarte 630 în părți invers proporționale cu 2, 4 și 5,5	338,05, 169,02, 122,93
+Împart 260 lei invers proporțional cu 2, 3 și 4	120 lei, 80 lei, 60 lei
+Împarte 180 direct proporțional cu 2, 3 și 4	40 și 60 și 80
+5 caiete și 4 stilouri costă 73 lei, iar un caiet costă 5 lei. Cât costă un stilou?	12 lei
+Un pantof costă după reducerea de 20% 240 lei. Cât costa înainte?	300 lei
+După o scumpire de 15% un bilet e 46 lei. Care era prețul vechi?	40 lei
+Un avion merge 1200 km cu vânt din spate în 2 ore și se întoarce în 2,5 ore. Ce viteză are avionul fără vânt?	540 km/h
+O șalupă merge cu 18 km/h în aval și cu 12 km/h în amonte. Care e viteza apei?	3 km/h
+Un tren de 150 m trece printr-un tunel de 450 m cu 72 km/h. Cât timp îi ia?	30 s
+Un biciclist pleacă cu 15 km/h, iar după 2 ore pleacă după el o mașină cu 60 km/h. După cât timp îl ajunge?	40 min
+Mama are 36 de ani și fiica 8. Peste câți ani mama va avea de 3 ori vârsta fiicei?	Peste 6 ani
+Suma vârstelor a doi frați este 27, iar unul e cu 5 ani mai mare. Ce vârste au?	11 și 16
+Un bazin se umple cu un robinet în 6 ore și se golește prin altul în 9 ore. În cât timp se umple dacă sunt deschise amândouă?	18 h
+Ana face o lucrare în 12 zile, Bogdan în 6. În cât timp o termină împreună?	4 zile
+8 muncitori fac un gard în 6 zile. Câți muncitori trebuie ca să fie gata în 4 zile?	12 muncitori
+Amestec 200 ml soluție 30% cu 300 ml soluție 10%. Ce concentrație are amestecul?	18%
+La 400 g soluție de sare 15% adaug 100 g de apă. Ce concentrație are?	12%
+Am 30 de bancnote de 5 lei și 10 lei, în total 220 lei. Câte sunt de 10?	16 de 5 lei și 14 de 10 lei
+Un număr mărit cu 20% dă 144. Care e numărul?	120
+De la 80 la 60 cu cât la sută a scăzut?	25% scădere
+Un magazin reduce prețul cu 20%, apoi cu încă 10%. Cât e reducerea totală?	28% reducere
+Salariul de 4000 lei crește cu 5% în fiecare an. Cât va fi după 3 ani?	4630,50 lei
+Depun 5000 lei cu dobândă compusă 6% pe an. Cât am după 2 ani?	5618 lei
+Triplul unui număr minus 7 este 20. Care e numărul?	9
+Găsește două numere cu suma 45 și diferența 9	27 și 18
+Produsul a două numere consecutive este 132. Care sunt?	11 și 12
+Lungimea unui dreptunghi e cu 4 cm mai mare decât lățimea, iar perimetrul e 40 cm. Cât e aria?	96 cm²
+Rezolvă ecuația 3^(2x-1) = 27	x = 2
+Rezolvă ecuația log3(x) + log3(x-2) = 1	x = 3
+Rezolvă ecuația lg(x+1) = 2	x = 99
+Rezolvă ecuația |x - 3| = 2x	x = 1
+Rezolvă ecuația √(2x+1) = 3	x = 4
+Rezolvă inecuația 2x - 5 ≤ 3	x ∈ (−∞; 4]
+Rezolvă inecuația |x| < 3	x ∈ (−3; 3)
+Rezolvă inecuația x² - 5x + 6 ≤ 0	x ∈ [2; 3]
+Rezolvă ecuația cos x = 0 în [0, 2π]	x = π/2 și x = 3π/2
+Rezolvă ecuația 2 sin x = 1	x = (−1)ᵏ·(π/6) + kπ, k întreg
+Rezolvă sistemul 2x + 3y = 12, x - y = 1	x = 3, y = 2
+Pentru ce m funcția f(x) = x² + mx + 4 are o singură rădăcină?	m = ±4
+Suma și produsul rădăcinilor ecuației 2x² - 8x + 6 = 0	S = 4, P = 3
+Dacă x1 și x2 sunt soluțiile ecuației x² - 5x + 6 = 0, cât e x1² + x2²?	13
+Vârful parabolei y = x² - 6x + 5	V(3; −4)
+Imaginea funcției f(x) = x² - 4x + 1	[−3; ∞)
+Domeniul maxim al funcției f(x) = √(x-2)	D = [2; ∞)
+Este funcția f(x) = x³ + x impară?	Este impară
+Derivata lui sin(3x)	3cos(3x)
+Derivata lui ln(x² + 1)	2x/(x² + 1)
+Derivata a doua a lui x⁴ - 2x	12x²
+Ecuația tangentei la graficul lui f(x) = x² în x = 3	y = 6x − 9
+Limita când x tinde la 0 din sin(5x)/x	5
+Limita când x tinde la infinit din (3x²+1)/(2x²-x)	3/2 ≈ 1,5
+Integrala din 2x·e^(x²)	e^(x²) + C
+Integrala de la 1 la e din ln x	1
+Aria dintre graficul f(x) = x², axa Ox, x = 0 și x = 3	9
+Asimptota oblică a funcției f(x) = (x²+1)/(x-1)	x = 1 (verticală); y = x + 1 (oblică)
+Determinantul matricei (1,2;3,4)	−2
+Inversa matricei (2,1;1,1)	A⁻¹ = (1, −1; −1, 2)
+Modulul numărului complex 3 - 4i	5
+Cât e (2+i)(3-i)?	7 + i
+Conjugatul lui 5 - 2i	5 + 2i
+Distanța dintre punctele A(1,2) și B(4,6)	5
+Mijlocul segmentului A(2,3), B(6,9)	(4; 6)
+Ecuația dreptei prin A(1,2) și B(3,6)	y = 2x
+Panta dreptei 2x - 3y + 6 = 0	m = 2/3
+Distanța de la punctul (1,1) la dreapta 3x + 4y - 2 = 0	1
+Aria triunghiului cu vârfurile A(0,0), B(4,0), C(0,3)	6
+Triunghi cu laturile 13, 14, 15. Cât e aria?	84
+Un triunghi dreptunghic are catetele 9 și 12. Cât e înălțimea din unghiul drept?	36/5 ≈ 7,2
+Raza cercului înscris în triunghiul cu laturile 3, 4, 5	r = 1
+Raza cercului circumscris unui triunghi dreptunghic cu ipotenuza 10	R = 5
+Aria unui triunghi echilateral cu latura 6	9√3 ≈ 15,588
+Aria hexagonului regulat cu latura 4	24√3 ≈ 41,569
+Volumul unui tetraedru regulat cu muchia 6	18√2 ≈ 25,456
+Diagonala unui cub cu latura 5	5√3 ≈ 8,66
+Volumul unei piramide cu baza un pătrat de latură 6 și înălțimea 4	48
+Aria laterală a unui cilindru cu raza 3 și înălțimea 5	30π ≈ 94,248
+Câte numere de 3 cifre distincte se pot forma cu cifrele 1, 2, 3, 4, 5?	60
+În câte moduri pot sta 5 persoane pe o bancă?	120
+Câte echipe de 3 se pot face din 8 elevi?	56
+Coeficientul lui x² din dezvoltarea (1+x)^6	15
+Arunc două zaruri. Ce probabilitate e ca suma să fie 7?	1/6 ≈ 16,67%
+Extrag 2 cărți dintr-un pachet de 52. Ce probabilitate am să fie ambii ași?	1/221 ≈ 0,45%
+Probabilitatea ca un număr de două cifre să fie pătrat perfect	1/15 = 6,67%
+Primul termen 4, rația 3. Cât e a20?	61
+Progresie geometrică b1 = 2, q = 3. Cât e b5?	162
+Suma primilor 20 de termeni ai progresiei aritmetice cu a1 = 3 și r = 2	S = 440
+Suma tuturor numerelor pare de la 2 la 100	2550
+Ultima cifră a lui 7^2023	3
+Câte cifre are 2^30?	10 cifre
+Transformă 45 din baza 10 în baza 2	101101
+Cât e 101101 în baza 2 convertit în baza 10?	45
+O mașină de 800 kg accelerează cu 2 m/s². Ce forță o împinge?	F = 1600 N
+Un corp de 10 kg e pe un plan înclinat de 30° fără frecare. Ce accelerație are? g = 10	a = 5 m/s²
+Pe un corp de 4 kg acționează 30 N spre dreapta și 10 N spre stânga. Ce accelerație are?	a = 5 m/s²
+Un corp de 2 kg are coeficientul de frecare 0,2. Cât e forța de frecare? g = 10	4 N
+O mașină trece de la 0 la 108 km/h în 10 s. Ce accelerație are?	a = 3 m/s²
+O mașină frânează de la 20 m/s cu 4 m/s². Ce distanță parcurge până se oprește?	50 m
+Arunc o minge în sus cu 20 m/s. La ce înălțime ajunge? g = 10	20 m
+Un corp cade 3 s. Ce viteză are? g = 10	h = 45 m, v = 30 m/s
+Ce lucru mecanic face o forță de 50 N pe 8 m?	400 J
+O macara ridică 500 kg la 12 m în 20 s. Ce putere are? g = 10	3000 W
+Ce energie potențială are un corp de 3 kg la 5 m? g = 10	150 J
+Ce presiune face o ladă de 600 N pe 0,5 m²?	1200 Pa
+Ce presiune e la 10 m adâncime în apă? g = 10	≈ 100 kPa
+Densitatea unui corp de 540 g cu volumul 200 cm³	2700 kg/m³ = 2,7 g/cm³
+Ce masă are 2 l de ulei cu densitatea 0,9 kg/l?	1,8 kg
+Un pendul de 1 m ce perioadă are?	T ≈ 2,006 s
+O undă are frecvența 50 Hz și viteza 340 m/s. Ce lungime de undă are?	6,8 m
+O undă radio are frecvența 100 MHz. Ce lungime de undă are?	2,998 m
+Ce energie are un foton cu frecvența 5·10^14 Hz?	≈ 3,31·10⁻¹⁹ J ≈ 2,07 eV
+Un rezistor de 20 ohmi e legat la 10 V. Ce curent trece?	I = 0,5 A
+Două rezistoare de 6 și 3 ohmi în paralel. Ce rezistență echivalentă au?	2 Ω
+Rezistoare de 2, 3 și 6 ohmi în paralel	1 Ω
+Rezistoare de 4 și 6 ohmi în serie la 20 V. Ce curent trece?	I = 2 A
+Un bec de 60 W merge 5 ore. Câți kWh consumă?	0,3 kWh
+Un radiator de 1500 W merge 4 ore pe zi, 30 de zile, la 0,8 lei/kWh. Cât plătesc?	144 lei
+Ce putere disipă un rezistor de 10 ohmi prin care trec 3 A?	P = 90 W
+O baterie cu 12 V și rezistența internă 1 ohm alimentează un rezistor de 5 ohmi. Ce curent trece?	I = 2 A
+Câtă căldură trebuie ca să încălzesc 2 kg de apă cu 30 de grade? c = 4200	252000 J = 252 kJ
+O lentilă convergentă cu f = 10 cm are obiectul la 15 cm. Cât e mărirea?	de 2 ori, imagine răsturnată
+Ce convergență are o lentilă cu distanța focală 50 cm?	2 dioptrii
+Raza de lumină cade la 30° din aer în apă cu n = 1,33. Ce unghi de refracție are?	r ≈ 22,1°
+Un gaz ocupă 6 l la 2 atm. Ce volum are la 3 atm la aceeași temperatură?	4 l
+Un gaz la 300 K ocupă 3 l. Ce volum are la 400 K la presiune constantă?	4 l
+Randamentul unei mașini Carnot între 600 K și 300 K	50%
+Ce volum ocupă 3 moli de gaz în condiții normale?	≈ 67,2 l
+Câți moli sunt în 88 g de CO2?	2 mol
+Masa molară a acidului sulfuric	98 g/mol
+Câte grame de NaOH trebuie pentru 500 ml soluție 0,2 M?	4 g NaOH
+Procentul de carbon în CO2	27,27% C
+Echilibrează Al + HCl → AlCl3 + H2	2 Al + 6 HCl → 2 AlCl₃ + 3 H₂
+Echilibrează KMnO4 → K2MnO4 + MnO2 + O2	2 KMnO₄ → K₂MnO₄ + MnO₂ + O₂
+Ce masă de CO2 rezultă din arderea a 32 g de metan?	88 g CO₂
+Câte grame de CaO se obțin din 200 g de CaCO3?	112 g CaO
+Ce pH are HCl 0,01 M?	pH = 2
+O soluție are pH 3. Ce concentrație de H+ are?	[H⁺] = 10⁻³ mol/l
+Dizolv 20 g sare în 180 g apă. Ce concentrație are?	10%
+Câte grame de zahăr sunt în 250 g sirop 60%?	150 g
+Câți electroni are ionul Cl-?	18 electroni
+Câți neutroni are Na cu A = 23?	12 neutroni
+Timp de înjumătățire 8 zile. Cât rămâne din 80 g după 24 de zile?	10 g, adică 1/8 (12,5%)
+Dau 50 lei pentru 3 sucuri de 7,50 lei. Ce rest primesc?	27,50 lei
+Am 100 lei. Cumpăr 2 kg de mere cu 6 lei kg și 1,5 kg de carne cu 30 lei kg. Cât îmi rămâne?	43 lei
+Benzina e 7,20 lei litrul și mașina consumă 6,5 l la 100 km. Cât mă costă 250 km?	117 lei
+Merg 8 km în 1h 40min. Ce viteză medie am?	4,8 km/h
+Conduc 2 ore cu 90 km/h și 1 oră cu 60 km/h. Ce viteză medie am?	80 km/h
+Filmul începe la 19:45 și ține 128 de minute. La ce oră se termină?	La 21:53
+Mă culc la 23:15 și mă trezesc la 6:40. Cât dorm?	7 h 25 min
+Rețeta e pentru 4 persoane și cere 300 g făină. Cât îmi trebuie pentru 10?	750 g faina
+Un pachet de 6 beri e 27 lei, iar una singură 5 lei. Cât economisesc la pachet?	3 lei
+500 g cașcaval costă 24 lei, 800 g costă 36 lei. Care e mai ieftin?	Mai ieftin: 800 g la 36 lei
+Am note 7, 9, 8, 10. Ce medie am?	8,5
+Am media 8 din 4 note. Ce notă îmi trebuie ca să am 8,40?	Nota 10
+Câte săptămâni are un an bisect?	52 de săptămâni și 2 zile
+Cât e 5 euro în lei dacă un euro e 5,08 lei?	25,40 lei
+Am 60 kg și 1,70 m. Ce indice de masă corporală am?	IMC ≈ 20,8, greutate normală
+Un film de 4,5 GB se descarcă cu 100 Mbps. Cât durează?	≈ 6 min
+Pe o hartă 1:25000 două puncte sunt la 6 cm. Ce distanță e în realitate?	1,5 km
+Câte plăci de 30x30 cm trebuie pentru o baie de 3 m pe 2,4 m?	80 de plăci
+Câtă vopsea îmi trebuie pentru 36 m² dacă un litru acoperă 9 m² și dau două straturi?	8 l
+Un teren are 2,5 hectare. Câți metri pătrați are?	25000 m²
+Un robinet picură 5 ml pe minut. Cât pierde într-o zi?	7200 ml
+Trei prieteni împart 100 lei după cât au muncit: 2, 3 și 5 ore. Cât ia fiecare?	20 lei, 30 lei, 50 lei
+Cu 3 l de vopsea acopăr 24 m². Cât îmi trebuie pentru 40 m²?	5 l
+Dorm 8 ore pe zi. Cât la sută din zi dorm?	33,3%
+În clasă sunt 12 fete și 18 băieți. Ce procent sunt fete?	40%
+Din 28 de elevi, 3/4 au trecut testul. Câți nu au trecut?	7
+O carte are 320 de pagini și citesc 40 pe zi. În cât timp o termin?	8 zile
+Citesc 25 de pagini pe zi și mai am 180. În câte zile termin?	8 zile
+Am economisit 350 lei din 1400. Cât la sută?	25%
+Un produs are TVA 21% inclus și costă 121 lei. Cât e fără TVA?	100 lei fără TVA
+Împart 940 lei invers proporțional cu 3, 5 și 8. Cât revine fiecăruia?	475,95 lei, 285,57 lei, 178,48 lei
+Un hanorac a ajuns la 153 lei după ce s-a ieftinit cu 15%. Cât era la început?	180 lei
+Dacă merg cu vântul fac 90 km în 3 ore, iar contra vântului 90 km în 4,5 ore. Ce viteză are vântul?	5 km/h
+Un fermier are găini și iepuri, 35 de capete și 94 de picioare. Câți iepuri are?	23 găini și 12 iepuri
+Trei numere pare consecutive au suma 78. Care sunt?	24, 26, 28
+Un tată are 44 de ani, iar fiul 14. Acum câți ani tatăl era de 4 ori mai mare?	Asta a fost acum 4 ani
+Un robinet umple rezervorul în 3 ore, altul în 5 ore. În cât timp îl umplu împreună?	1,875 ore
+Dacă 12 kg de cireșe costă 180 lei, cât costă 7 kg?	105 lei
+Am cumpărat 4 cărți a 32 lei și 3 caiete a 8,50 lei. Cât am plătit în total?	153,50 lei
+Un telefon de 1800 lei se plătește cu avans 20% și restul în 12 rate egale. Cât e rata?	120 lei pe lună
+Prețul crește cu 30% și apoi scade cu 30%. Cu cât s-a schimbat în total?	9% reducere
+Rezolvă ecuația x² - 2x - 15 = 0	x₁ = −3, x₂ = 5
+Rezolvă ecuația 5^x = 125	x = 3
+Rezolvă ecuația 4^x - 5·2^x + 4 = 0	x₁ = 0, x₂ = 2
+Rezolvă ecuația log2(x) = 5	x = 32
+Rezolvă ecuația sin 2x = 1	x = π/4 + kπ, k întreg
+Rezolvă ecuația tg x = √3	x = π/3 + kπ, k întreg
+Rezolvă inecuația (x-2)(x+3) > 0	x ∈ (−∞; −3) ∪ (2; ∞)
+Rezolvă sistemul x + y + z = 6, x - y = 1, z = 3	x = 2, y = 1, z = 3
+Domeniul funcției f(x) = ln(4 - x²)	D = (−2; 2)
+Domeniul funcției f(x) = 1/(x² - 9)	D = R ∖ {−3; 3}
+Minimul funcției f(x) = x² - 8x + 20	minim local în x = 4, f = 4
+Maximul funcției f(x) = -x² + 6x - 5	maxim local în x = 3, f = 4
+Intervalele de monotonie ale funcției f(x) = x³ - 12x	crescătoare pe (−∞; −2) și pe (2; ∞); descrescătoare pe (−2; 2)
+Derivata lui (x+1)/(x-1)	(x − 1 − (x + 1))/(x − 1)²
+Derivata lui √(x² + 1)	x/√(x² + 1)
+Derivata lui x²·ln x	2x·ln(x) + x
+Integrala din cos²x dx	x/2 + sin(2x)/4 + C
+Integrala de la 0 la π/2 din sin x	1
+Integrala din x/(x² + 1)	ln(|x² + 1|)/2 + C
+Limita când x tinde la 2 din (x² - 4)/(x - 2)	4
+Limita lui (1 + 3/x)^x când x tinde la infinit	≈ 20,085537
+Cât este log2(8) + log2(4)?	5
+Cât este sin 120°?	0,866025
+Cât este cos²(30°) + sin²(30°)?	1
+C(10,3)	120
+Câte anagrame are cuvântul BANANE?	180
+Câte numere de 4 cifre distincte există?	4536
+Un punct M(3,4). La ce distanță e de origine?	5
+Ecuația cercului cu centrul (1,2) și raza 3	(x − 1)² + (y − 2)² = 9
+Dreapta perpendiculară pe y = 2x + 1 prin punctul (0,3)	y = (−1/2)x + 3
+Dreptele y = 2x + 1 și y = 2x - 4 sunt paralele?	Da, sunt paralele
+Produsul scalar al vectorilor (2,3) și (4,-1)	5
+Suma cifrelor lui 2^10	7
+Un cub are aria totală 54. Cât e volumul?	27
+Un trapez isoscel are bazele 12 și 6 și laturile neparalele 5. Cât e înălțimea?	4
+Un paralelipiped are dimensiunile 3, 4 și 12. Cât e diagonala?	13
+Lungimea cercului cu raza 7	14π ≈ 43,982
+Aria unui sector de cerc cu raza 6 și unghiul de 60°	6π ≈ 18,85
+Un corp de 3 kg cade de la 20 m. Ce energie cinetică are jos? g = 10	600 J
+Două bile de 2 kg și 3 kg au 4 m/s și 1 m/s în același sens și se ciocnesc plastic. Ce viteză au după?	2,2 m/s
+Un elevator de 600 kg urcă uniform cu 2 m/s. Ce putere are motorul? g = 10	12000 W
+Un kilowatt oră câți jouli are?	3600000 J = 3,6 MJ
+Cât e 90 km/h în m/s?	25 m/s
+La ce temperatură fierbe apa în Fahrenheit?	212 °F
+O soluție de 200 g conține 30 g de sare. Ce concentrație procentuală are?	15%
+Câtă apă adaug la 300 g soluție 20% ca să ajungă la 12%?	200 g de apă se adaugă
+Câte molecule sunt în 9 g de apă?	≈ 3,01·10²³ molecule
+Ce volum de H2 rezultă din 6,5 g de zinc cu HCl în condiții normale?	2,24 l H₂
+Echilibrează C3H8 + O2 → CO2 + H2O	C₃H₈ + 5 O₂ → 3 CO₂ + 4 H₂O
+Ce volum ocupă 11 g de CO2 în condiții normale?	5,6 l
+Ce pH are KOH 0,01 M?	pH = 12
+Calculează f(3) dacă f(x) = 2x² - x + 1	16
+Cât e aria unui cerc cu raza 5?	25π ≈ 78,54
+Am 500 lei și cheltui 35%. Cât rămâne?	325 lei
+Un tricou costă 60 lei. Se scumpește cu 10%. Cât costă?	66 lei
+Rezolvă x² - 4 = 0	x₁ = −2, x₂ = 2
+Cât fac 25 ori 4?	100
+Rezolvă ecuația |x - 3| = 5	x₁ = −2, x₂ = 8
+Rezolvă ecuația √(x+5) = x - 1	x = 4
+Rezolvă ecuația 3^(2x) = 81	x = 2
+Rezolvă ecuația lg(x+1) = 2	x = 99
+Rezolvă sistemul 3x - y = 7 și x + 2y = 7	x = 3, y = 2
+Rezolvă ecuația cos x = 1/2 în [0, 2π]	x = π/3 și x = 5π/3
+Dacă sin x = 3/5 și x e în cadranul I, cât e cos x?	4/5
+Pentru ce valori ale lui m ecuația x² - 2mx + 9 = 0 are rădăcini reale?	m ∈ (−∞; −3] ∪ [3; ∞)
+Află a și b dacă f(x) = ax + b, f(1) = 5 și f(3) = 11	a = 3, b = 2; f(x) = 3x + 2
+Compunerea f(g(x)) pentru f(x) = 2x + 1 și g(x) = x²	f(g(x)) = 2x² + 1
+Inversa funcției f(x) = 3x - 6	f⁻¹(x) = (x + 6)/3
+Media geometrică a numerelor 4 și 25	10
+Media armonică a lui 3 și 6	4
+Într-o progresie geometrică b1 = 3 și q = 2. Cât e b6?	96
+Suma primelor 6 termeni dintr-o progresie geometrică cu b1 = 2 și q = 3	728
+Determină x dacă 2, x, 18 sunt în progresie geometrică	x = −6 sau x = 6
+Determină x dacă x-1, x+3, 2x+1 sunt în progresie aritmetică	x = 6
+Rezolvă în numere complexe x² + 9 = 0	x = ±3i
+Modulul lui 6 - 8i	10
+(3+2i)(1-i)	5 − i
+Derivata lui e^(3x)	3e^(3x)
+Derivata lui sin(2x) în x = 0	2
+Integrala de la 1 la e din 1/x	1
+Integrala de la 0 la 1 din x·e^x	1
+Limita din sin(5x)/x când x tinde la 0	5
+Limita când x tinde la infinit din (3x²+1)/(2x²-x)	3/2 ≈ 1,5
+Punctele de inflexiune ale funcției x³ - 3x²	x = 1, punctul (1; −2)
+Rangul matricei (1,2;2,4)	rang = 1
+Determinantul matricei 1 2 3 / 4 5 6 / 7 8 10	−3
+Produsul matricelor (1,2;3,4) și (0,1;1,0)	(2, 1; 4, 3)
+Distanța dintre punctele A(1,2) și B(4,6)	5
+Mijlocul segmentului cu capetele (2,-1) și (6,5)	(4; 2)
+Distanța de la punctul (1,1) la dreapta 3x + 4y - 2 = 0	1
+Ecuația dreptei prin A(1,2) și B(3,8)	y = 3x − 1
+Un triunghi are laturile 7, 8 și 9. Cât e aria?	12√5 ≈ 26,833
+Un triunghi are laturile 5 și 8 și unghiul dintre ele 60°. Cât e a treia latură?	7
+Un romb are diagonalele 6 și 8. Cât e perimetrul?	20
+Un con are raza 3 și înălțimea 4. Cât e aria laterală?	15π ≈ 47,124
+Volumul unei sfere cu diametrul 6	36π ≈ 113,1
+Cât la sută e 45 din 180?	25%
+Cu cât la sută a crescut prețul de la 80 la 100 lei?	25% creștere
+Un număr împărțit la 7 dă câtul 12 și restul 5. Care e numărul?	89
+Cel mai mare divizor comun al lui 84 și 126	42
+Descompune 360 în factori primi	2³ · 3² · 5
+Este 221 număr prim?	Nu, 221 nu e prim
+Transformă 1011011 din baza 2 în baza 10	91
+Transformă 255 în hexazecimal	FF
+Câți divizori are 72?	12 divizori naturali
+Un tren pleacă la 8:15 și ajunge la 11:05. Cât durează drumul?	2 h 50 min
+Un mobil pleacă din repaus cu 2 m/s². Ce distanță face în 6 s?	36 m
+Un corp cade liber 3 s. Ce viteză atinge? g = 10	h = 45 m, v = 30 m/s
+O mașină accelerează de la 10 la 30 m/s în 5 s. Ce accelerație are?	a = 4 m/s²
+Ce lucru mecanic face o forță de 50 N pe 8 m?	400 J
+Un corp de 2 kg are viteza 5 m/s. Ce impuls are?	10 kg·m/s
+Un pendul de 1 m are ce perioadă? g = 9,8	T ≈ 2,007 s
+Ce presiune face o forță de 200 N pe 0,5 m²?	400 Pa
+Un corp cu volumul 0,02 m³ e scufundat în apă. Ce forță arhimedică are? g = 10	200 N
+Trei rezistoare de 6 ohmi în paralel	2 Ω
+Un bec de 60 W merge 5 ore pe zi timp de 30 zile. Câți kWh consumă?	9 kWh
+Ce energie are un condensator de 10 μF la 100 V?	0,05 J
+Un gaz la 300 K și 1 atm e încălzit la volum constant la 600 K. Ce presiune are?	2 atm
+Indicele de refracție al sticlei e 1,5. Ce viteză are lumina în ea?	2·10⁸ m/s
+Câți moli sunt în 80 g de NaOH?	2 mol
+Ce masă au 0,5 moli de H2SO4?	49 g
+Ce concentrație molară are o soluție cu 2 moli în 500 ml?	4 mol/l
+Echilibrează Al + HCl → AlCl3 + H2	2 Al + 6 HCl → 2 AlCl₃ + 3 H₂
+O oră de meditații costă 80 lei. Cât plătesc pentru 1 oră și jumătate?	120 lei
+Am dormit de la 23:30 până la 7:15. Cât am dormit?	7 h 45 min
+Un litru de vopsea ajunge pentru 8 m². Câți litri îmi trebuie pentru 50 m²?	6,25 l
+O rețetă pentru 4 persoane cere 300 g de făină. Cât pentru 6?	450 g
+Un abonament costă 45 lei pe lună. Cât dau într-un an?	540 lei
+Merg 12 km pe zi, 5 zile pe săptămână. Câți km fac în 4 săptămâni?	240 km
+Dacă pun deoparte 15 lei pe zi, în câte zile strâng 600 lei?	40 de zile
+Brut 5000, rețin 41,5%. Cât primesc net?	2925 lei
+O mașină consumă 6,5 l la 100 km. Câtă benzină consumă la 340 km?	22,1 l
+Integrala de la 0 la π/2 din sin x	1
+Integrala de la 0 la π din x·sin x	π ≈ 3,141593
+Un kilowatt oră câți jouli are?	3600000 J = 3,6 MJ
+Un lemn de 2 dm³ stă jumătate scufundat în apă. Ce forță arhimedică acționează? g = 10	10 N
+Un aisberg de 3 m³ e complet scufundat în apă. Cât e forța arhimedică? g=10	30000 N
+Primitiva lui 3x² - 4x + 1	x³ − 2x² + x + C
+Rezolvă ecuația z² + 2z + 5 = 0 în C	x = −1 ± 2i
+Rezolvă ecuația x³ - 6x² + 11x - 6 = 0	x₁ = 1, x₂ = 2, x₃ = 3
+Rezolvă ecuația x⁴ - 5x² + 4 = 0	x₁ = −2, x₂ = −1, x₃ = 1, x₄ = 2
+Câtul și restul împărțirii polinomului x³ + 2x - 1 la x - 1	câtul x² + x + 3, restul 2
+Restul împărțirii lui x³ - 2x + 5 la x - 2	9
+Suma coeficienților polinomului (2x - 1)^10	1
+Termenul al treilea din (x + 2)^5	T3 = 40x³
+Dacă log2(3) = a, cât e log2(12)?	a + 2
+Simplifică (x² - 4)/(x² + 4x + 4)	(x − 2)/(x + 2)
+Descompune x² - 7x + 12	(x − 3)(x − 4)
+Raționalizează 1/(√3 - 1)	(√3 + 1)/2
+Calculează √50 - √18	2√2 ≈ 2,828
+Calculează (2/3)^(-2)	2,25
+Ordonează crescător: 2/3, 3/5, 5/8	3/5 < 5/8 < 2/3
+Ce unghi fac vectorii (1,0) și (1,1)?	45°
+Vectorii (2,3) și (-3,2) sunt perpendiculari?	Da, sunt perpendiculari
+Coordonatele centrului de greutate al triunghiului A(0,0), B(6,0), C(0,9)	G(2; 3)
+Coordonatele simetricului lui A(1,2) față de B(3,5)	(5; 8)
+Aria unui triunghi cu două laturi de 6 și 10 și unghiul dintre ele de 30°	15
+Un pătrat are diagonala 10. Cât e aria?	50
+Un cilindru are raza 3 și înălțimea 10. Cât e volumul?	90π ≈ 282,74
+O piramidă patrulateră regulată are latura bazei 6 și înălțimea 4. Volumul?	48
+O piramidă patrulateră regulată are latura bazei 6 și înălțimea 4. Aria laterală?	60
+Arunc două zaruri. Ce probabilitate am ca suma să fie 7?	1/6 ≈ 16,67%
+Arunc două zaruri. Probabilitatea să fie amândouă pare?	1/4 ≈ 25%
+Dintr-o urnă cu 5 bile albe și 3 negre scot două. Ce probabilitate e să fie ambele albe?	5⁄14 ≈ 35,71%
+Câte numere pare de trei cifre există?	450
+Câte submulțimi are o mulțime cu 6 elemente?	64
+Câte submulțimi cu 2 elemente are o mulțime cu 7 elemente?	21
+În câte moduri se pot așeza 5 oameni pe o bancă?	120
+Este funcția f(x) = x² + 1 injectivă?	Nu este injectivă pe R
+Rezolvă ecuația 2x ≡ 3 (mod 7)	x ≡ 5 (mod 7)
+7^100 mod 10	1
+Un autobuz merge 45 minute cu 60 km/h. Câți km face?	45 km
+Viteza medie dacă merg 100 km cu 50 km/h și 100 km cu 100 km/h	66,667 km/h
+Un resort de 200 N/m e comprimat cu 5 cm. Ce energie are?	0,25 J
+Un corp de 0,5 kg se rotește cu 4 m/s pe un cerc de rază 2 m. Ce forță centripetă are?	4 N
+Un încărcător dă 5 V și 2 A. Ce putere are?	10 W
+Ce rezistență are un bec de 100 W la 220 V?	484 Ω
+Ce sarcină trece prin fir la 2 A în 3 minute?	360 C
+Câte grame de O2 trebuie ca să arzi 4 g de H2?	32 g O₂
+Ce masă de sare trebuie pentru 500 g soluție 5%?	25 g
+Amestec 200 g soluție 10% cu 300 g soluție 20%. Ce concentrație iese?	16%
+Câți atomi are molecula C6H12O6?	24 atomi
+Configurația electronică a fierului	2, 8, 14, 2
+Un bilet costă 25 lei, iar elevii au 40% reducere. Cât plătesc 3 elevi?	45 lei
+Un elev are notele 7, 9, 10, 6. Ce medie are?	8
+Dobândă de 5% pe an la 2000 lei, 3 ani compus	2315,25 lei
+Am 3/4 dintr-o pizza și mănânc jumătate din ea. Cât rămâne?	3/8
+Un tren are 12 vagoane cu câte 64 de locuri. Câte locuri are?	768
+Un litru de motorină costă 7,2 lei. Cât costă plinul de 45 l?	324 lei
+O pizza cu diametrul de 32 cm costă 35 lei, una de 40 cm costă 50 lei. Care e mai avantajoasă?	Cea de 40 cm e mai avantajoasă

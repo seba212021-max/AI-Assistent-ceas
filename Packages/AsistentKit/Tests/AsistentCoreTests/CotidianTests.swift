@@ -39,7 +39,7 @@ final class CotidianTests: XCTestCase {
             ("Python: a=3; b=a; b+=1; print(a, b)", "3 4"),
             ("Python: l=[3,1,2]; l.sort(); print(l[0], l[-1])", "1 3"),
         ])
-        XCTAssertEqual(r("Ce afișează: for i in range(3): print(i)"), "nil")
+        XCTAssertEqual(r("Ce afișează: for i in range(3): print(i)"), "0, 1, 2")
         XCTAssertEqual(r("Ce înseamnă simbolul inimii în poezie?"), "nil")
     }
     func testNuInventeaza() {

@@ -63,7 +63,7 @@ struct Quiz: View {
                     withAnimation(.snappy) { ales = v }
                     if bun { corecte += 1 }
                     model.vibreaza(bun ? .success : .failure)
-                    try? model.utilizator.raspundeCard(x.id, materie: x.fisa.materie, bun ? .usor : .gresit)
+                    model.salveaza { try model.utilizator.raspundeCard(x.id, materie: x.fisa.materie, bun ? .usor : .gresit) }
                     withAnimation(.smooth.delay(0.35)) { sr.scrollTo("jos", anchor: .bottom) }
                 } label: {
                     HStack { Text(x.intrebare.variante[v]).multilineTextAlignment(.leading); Spacer(minLength: 4); if ales != nil, bun || v == ales { Image(systemName: bun ? "checkmark.circle.fill" : "xmark.circle.fill").foregroundStyle(vopsea) } }
@@ -129,7 +129,7 @@ struct Carduri: View {
     }
     private func nota(_ t: String, _ n: Utilizator.Nota, _ c: UInt32, _ x: IntrebareQuiz) -> some View {
         Button {
-            try? model.utilizator.raspundeCard(x.id, materie: x.fisa.materie, n)
+            model.salveaza { try model.utilizator.raspundeCard(x.id, materie: x.fisa.materie, n) }
             model.vibreaza(.click); facute += 1
             withAnimation(.smooth) { intors = false; q.removeFirst(); if n == .gresit { q.append(x) } }
         } label: { Text(t).font(.system(.footnote, design: .rounded, weight: .bold)).foregroundStyle(Color(hex: c)).lineLimit(1).minimumScaleFactor(0.7).frame(maxWidth: .infinity, minHeight: 46).background(Capsule().fill(Color(hex: c).opacity(0.18))) }.buttonStyle(Apasat())

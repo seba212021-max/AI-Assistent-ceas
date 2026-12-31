@@ -150,7 +150,7 @@ extension Probleme {
         return R(rezultat: Calcul.scrie(an), pasi: [geo ? "aₙ = a₁ · qⁿ⁻¹ = \(s(a1)) · \(s(r))\(Calcul.sus(Int(n) - 1))" : "aₙ = a₁ + (n − 1) · r = \(s(a1)) + \(s(n - 1)) · \(s(r))"])
     }
     static func polinom(_ p: Problema) -> R? {
-        guard let g = p.g(#"restul impartirii(?: polinomului)?(?: (?:f|p) ?(?:\(x\))? ?=)?\s+(.+?) (?:la|prin) \(?x ?([+\-]) ?(\#(N))\)?"#), let (e, v) = Analiza.citeste(Calcul.expresie(g[1])), v != nil || e.areX else { return nil }
+        guard let g = p.g(#"(?<!catul si )restul impartirii(?: polinomului)?(?: (?:f|p) ?(?:\(x\))? ?=)?(?: lui)?\s+(.+?) (?:la|prin) \(?x ?([+\-]) ?(\#(N))\)?"#), let (e, v) = Analiza.citeste(Calcul.expresie(g[1])), v != nil || e.areX else { return nil }
         let a = (g[2] == "-" ? 1 : -1) * nr(g[3]), r = e.val(a); guard r.isFinite else { return nil }
         return R(rezultat: Analiza.valoare(r), pasi: ["Teorema restului: restul împărțirii la x − a este f(a)", "f(\(s(a))) = \(Analiza.valoare(r))"])
     }
@@ -167,7 +167,7 @@ extension Probleme {
     }
     static func matrice(_ p: Problema) -> R? {
         guard p.are("valori\\w* propri|invers|polinom\\w* caracteristic|urma"), p.are("matric") else { return nil }
-        let v = toateGrupurile(#"[(\[]\s*(-?\#(N))\s*[,; ]\s*(-?\#(N))\s*[)\]]"#, p.t).map { [nr($0[1]), nr($0[2])] }; guard v.count == 2 else { return nil }
+        let v = toateGrupurile(#"[(\[]\s*(-?\#(N))\s*[,; ]\s*(-?\#(N))\s*[)\]]"#, p.t.replacingOccurrences(of: #"\(\s*(-?\d+)\s*[,;]\s*(-?\d+)\s*;\s*(-?\d+)\s*[,;]\s*(-?\d+)\s*\)"#, with: "($1,$2),($3,$4)", options: .regularExpression)).map { [nr($0[1]), nr($0[2])] }; guard v.count == 2 else { return nil }
         let (a, b, c, d) = (v[0][0], v[0][1], v[1][0], v[1][1]), tr = a + d, det = a * d - b * c
         if p.are("propri|caracteristic") {
             let D = tr * tr - 4 * det, pas = ["λ² − (urma)λ + det = 0", "Urma = \(s(tr)), det = \(s(det)), deci λ² − \(s(tr))λ + \(s(det)) = 0"]

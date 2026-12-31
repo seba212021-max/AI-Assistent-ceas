@@ -260,6 +260,9 @@ public enum Calcul {
 
     /// Rezolvă întrebarea dacă e un calcul; altfel întoarce nil și urmează căutarea.
     public static func rezolva(_ intrebare: String) -> RezultatCalcul? {
+        if let r = Liceu.rezolva(intrebare) { return r }
+        // „x⁴”, „10⁻³”: exponenții scriși sus
+        if intrebare.range(of: "[⁰¹⁴-⁹⁻]", options: .regularExpression) != nil { var t = intrebare; for (i, c) in "⁰¹²³⁴⁵⁶⁷⁸⁹".enumerated() { t = t.replacingOccurrences(of: String(c), with: "^\(i)") }; t = t.replacingOccurrences(of: "⁻^", with: "^-").replacingOccurrences(of: #"(\^-?\d+)\^(\d)"#, with: "$1$2", options: .regularExpression); if !t.contains("⁻") { return rezolva(t) } }
         // „un covor rotund cu diametrul de 2 m”: cerc
         let plat = Text.faraDiacritice(intrebare).lowercased()
         if plat.contains("rotund") || plat.contains("circular"), plat.contains("ari") || plat.contains("suprafat"), !plat.contains("cerc"), let d = gaseste(#"(diametru\w*|raza) (?:de |este |e )?([\d.,]+ ?(?:cm|dm|mm|km|m)?)\b"#, plat) { return Probleme.rezolva("aria cercului cu \(d[1]) de \(d[2])") }

@@ -62,6 +62,14 @@ final class DialogTests: XCTestCase {
         }
         XCTAssertNotEqual(Dialog.raspunde("câte faze are?", dupa: ["ce este mitoza"], in: Self.c).1, "câte faze are?")
     }
+    /// Continuările unui calcul: păstrează funcția, suma sau figura dinainte.
+    func testContinuariDeCalcul() {
+        XCTAssertEqual(r("dar f(0)?", dupa: ["Calculează f(2) dacă f(x) = 3x² - x + 4"]).text, "4")
+        XCTAssertTrue(r("dar derivata?", dupa: ["Calculează f(2) dacă f(x) = 3x² - x + 4"]).text.contains("6x − 1"))
+        XCTAssertTrue(r("dar lungimea lui?", dupa: ["Cât e aria unui cerc cu raza 3?"]).text.contains("6π"))
+        XCTAssertTrue(r("de ce?", dupa: ["Rezolvă x² + 9 = 0"]).text.contains("Δ"), "pașii calculului")
+        XCTAssertTrue(["mesaj", "necunoscut"].contains(r("dar cu cât s-a schimbat?", dupa: ["Un pulover de 80 lei se scumpește cu 10%. Cât costă?"]).fel), "nu un text oarecare")
+    }
     func testFiltrulModelului() {
         let t = "Vectorul propriu al unei matrice nu își schimbă direcția când se înmulțește cu matricea, doar se lungește sau se scurtează. Factorul este valoarea proprie. Grupa 0 este donator universal, iar grupa AB este primitor universal."
         let f = FisaDocument(pachet: "", doc: 0, cheie: "", titlu: "Vector propriu", tip: .lectie, materie: "", clasa: "", capitol: "", url: "", data: "", sursa: Sursa(nume: "", licenta: ""), cuvinte: "")

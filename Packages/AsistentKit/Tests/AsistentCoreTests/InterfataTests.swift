@@ -20,7 +20,7 @@ final class InterfataTests: XCTestCase {
 
     /// Diacriticele românești au voie doar în textele spuse de robot, în cheile din bază și în scenele de probă.
     func testEcraneleNuAuTexteInRomana() throws {
-        let permise: Set<String> = ["Greșeli frecvente", "Nu am informația asta.", "Nu am informația asta. "]
+        let permise: Set<String> = ["Greșeli frecvente", "Nu am informația asta.", "Nu am informația asta. ", "Am oprit căutarea."]
         let folder = Self.radacina.appendingPathComponent("App/Watch"), text = try NSRegularExpression(pattern: #""((?:[^"\\]|\\.)*)""#)
         for case let u as URL in FileManager.default.enumerator(at: folder, includingPropertiesForKeys: nil)! where u.pathExtension == "swift" && !["Demo.swift", "Proba.swift", "Tema.swift"].contains(u.lastPathComponent) {
             for (i, l) in try String(contentsOf: u, encoding: .utf8).components(separatedBy: "\n").enumerated() where !l.contains("\"Ce este") && !l.contains("Mitoza este") && !l.contains("fazele mitozei") {   // sugestiile și textul testului de memorie

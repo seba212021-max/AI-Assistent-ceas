@@ -134,6 +134,14 @@ extension Cautare {
         }
     }
     /// O întrebare de quiz răspunde doar la aproape aceeași întrebare: „Câți autozomi are o celulă?” nu răspunde la „câți cromozomi are?”.
+    /// „unghi drept” și „unghi alungit”: același cuvânt, dar alt fel. Quizul despre celălalt fel nu răspunde.
+    static func altCalificativ(_ q: String, _ quiz: String, _ text: String) -> Bool {
+        func perechi(_ s: String) -> [(String, String)] { let c = Text.cuvinte(s), nume = Set(s.split(whereSeparator: { !$0.isLetter }).filter { $0.first!.isUppercase }.flatMap { Text.cuvinte(String($0)) }); return zip(c, c.dropFirst()).filter { !nume.contains($1) &&  !Text.goale.contains($0) && !Text.goale.contains($1) && !Text.usoare.contains($1) && $1.count > 3 }.map { (Text.radacina($0), Text.radacina($1)) } }
+        let a = perechi(q), b = perechi(quiz); guard !a.isEmpty, !b.isEmpty else { return false }
+        let mele = Set(Text.cuvinte(q).map(Text.radacina)), strain = Set(Text.cuvinte(quiz).filter { !Text.goale.contains($0) && !Text.usoare.contains($0) }.map(Text.radacina)).subtracting(mele); guard strain.count == 1 else { return false }   // singura deosebire
+        let ale = Set(Text.cuvinte(text).map(Text.radacina))
+        return a.contains { x in !ale.contains(x.1) && b.contains { $0.0 == x.0 && $0.1 != x.1 && !mele.contains($0.1) } }
+    }
     static func quizPotrivit(_ q: String, _ p: Pasaj, _ ponderi: [(forme: Set<String>, pondere: Double, original: String)]) -> Bool {
         guard p.nr >= Pachet.nrIntrebari, !ponderi.isEmpty else { return true }
         // „Cu ce țară NU se învecinează…” nu răspunde la „cu cine se învecinează”
@@ -143,6 +151,7 @@ extension Cautare {
         if rand.count == 2, Text.cuvinte(q).starts(with: ["care", "sunt"]), !(rand[1].components(separatedBy: ". ")[0]).contains(","), numarat(rand[0]) != nil { return false }
         if let a = numarat(q) { if let b = numarat(rand[0]) { return !a.isDisjoint(with: b) }; let mele = ponderi.reduce(into: Set<String>()) { $0.formUnion($1.forme) }; return numara(p.text, a) && ale.filter(mele.contains).count * 2 >= ale.count }
         guard !ale.isEmpty else { return false }
+        if altCalificativ(q, rand[0], p.text) { return false }
         let mele = ponderi.reduce(into: Set<String>()) { $0.formUnion($1.forme) }, titlu = Set(Text.cuvinte(p.fisa.titlu).map(Text.radacina))
         // „Cine a formulat imperativul?” nu răspunde la „ce cere imperativul?”
         if Text.cuvinte(rand[0]).first == "cine", Set(Text.cuvinte(q)).isDisjoint(with: ["cine", "cui", "autor", "autorul", "care"]), !ale.isSubset(of: mele) { return false }

@@ -26,6 +26,10 @@ final class Descarcari: NSObject {
     let depozit: Depozit
     @ObservationIgnored private var coada: [PachetLa] = []
     @ObservationIgnored private var esecuri: [String: Int] = [:]
+    /// Octeții pachetelor deja instalate din descărcarea de acum: fără ei, procentul ar scădea la fiecare instalare.
+    @ObservationIgnored private var instalati = 0
+    /// Un pachet care nu s-a putut instala: se spune la sfârșit, chiar dacă celelalte au reușit.
+    @ObservationIgnored private var eroarePachet: String?
     @ObservationIgnored private var partial: [Int: Int] = [:]
     /// Bucățile se verifică una după alta, în afara firului interfeței; trezirea din fundal așteaptă ultima.
     @ObservationIgnored private var verificari: Task<Void, Never>?
@@ -66,6 +70,14 @@ final class Descarcari: NSObject {
         manifest = (try? Data(contentsOf: fisierManifest)).flatMap { try? JSONDecoder().decode(Manifest.self, from: $0) }
         // o descărcare începută înainte de închiderea aplicației continuă singură
         if UserDefaults.standard.bool(forKey: "descarcareActiva") { Task { await reia() } }
+        else if UserDefaults.standard.bool(forKey: "descarcarePauza"), !deReluat.isEmpty {   // pusă pe pauză înainte de închidere: rămâne pe pauză
+            total = deReluat.reduce(0) { $0 + $1.octeti }; descarcati = deReluat.reduce(0) { $0 + depozit.progres($1) }; stare = .pauza
+        }
+    }
+    /// Pachetele cerute de utilizator și neinstalate încă.
+    private var deReluat: [PachetLa] {
+        let nume = Set(UserDefaults.standard.stringArray(forKey: "descarcareCoada") ?? [])
+        return (manifest?.pachete ?? []).filter { nume.contains($0.fisier) && depozit.active[$0.id]?.versiune != $0.versiune }
     }
 
     var progres: Double { total > 0 ? min(1, Double(descarcati + partial.values.reduce(0, +)) / Double(total)) : 0 }
@@ -111,28 +123,27 @@ final class Descarcari: NSObject {
 
     func porneste(_ p: [PachetLa]) {
         guard !p.isEmpty else { return }
-        coada = p; esecuri = [:]; partial = [:]
-        total = p.reduce(0) { $0 + $1.octeti }
+        coada = p; esecuri = [:]; partial = [:]; instalati = 0; eroarePachet = nil
+        total = p.reduce(0) { $0 + $1.octeti }; descarcati = p.reduce(0) { $0 + depozit.progres($1) }
+        // lista se ține minte înaintea verificării spațiului: „Try again” trebuie să știe ce are de adus
+        UserDefaults.standard.set(p.map(\.fisier), forKey: "descarcareCoada"); UserDefaults.standard.set(false, forKey: "descarcarePauza")
         do { try depozit.verificaSpatiul(p) } catch { stare = .eroare(error.localizedDescription); return }
         UserDefaults.standard.set(true, forKey: "descarcareActiva")
-        UserDefaults.standard.set(p.map(\.fisier), forKey: "descarcareCoada")
         stare = .activ
         Task { await cere() }
     }
     func pauza() {
-        stare = .pauza; UserDefaults.standard.set(false, forKey: "descarcareActiva")
+        stare = .pauza; UserDefaults.standard.set(false, forKey: "descarcareActiva"); UserDefaults.standard.set(true, forKey: "descarcarePauza")
         anuleaza()
         partial = [:]
     }
     func reia() async {
-        guard let m = manifest else { return }
-        let nume = Set(UserDefaults.standard.stringArray(forKey: "descarcareCoada") ?? [])
-        porneste(m.pachete.filter { nume.contains($0.fisier) && depozit.active[$0.id]?.versiune != $0.versiune })
-        if coada.isEmpty { termina() }
+        guard manifest != nil else { stare = .nimic; return }   // fără listă: „Update information” o aduce din nou
+        let p = deReluat; if p.isEmpty { termina() } else { porneste(p) }
     }
     private func termina() {
-        stare = .nimic; acum = nil; coada = []; partial = [:]
-        UserDefaults.standard.set(false, forKey: "descarcareActiva")
+        stare = eroarePachet.map { .eroare($0) } ?? .nimic; acum = nil; coada = []; partial = [:]; eroarePachet = nil
+        UserDefaults.standard.set(false, forKey: "descarcareActiva"); UserDefaults.standard.set(false, forKey: "descarcarePauza")
     }
 
     /// Cere bucățile lipsă care nu sunt deja pe drum.
@@ -140,7 +151,7 @@ final class Descarcari: NSObject {
         let sesiune = await sesiune
         let peDrum = Set(await sesiune.allTasks.filter { $0.state == .running || $0.state == .suspended }.compactMap(\.taskDescription))
         guard stare == .activ else { return }
-        descarcati = coada.reduce(0) { $0 + depozit.progres($1) }
+        numara()
         for p in coada {
             guard let l = try? depozit.lipsa(p) else { continue }
             if l.isEmpty { instaleaza(p); continue }
@@ -155,14 +166,17 @@ final class Descarcari: NSObject {
         acum = coada.first?.nume
     }
 
+    private func numara() { descarcati = instalati + coada.reduce(0) { $0 + depozit.progres($1) } }
+
     private func instaleaza(_ p: PachetLa) {
         let d = depozit
+        if coada.contains(where: { $0.id == p.id }) { instalati += p.octeti }
         coada.removeAll { $0.id == p.id }
         Task.detached(priority: .utility) {
             do {
                 try d.instaleaza(p)
                 await MainActor.run { self.laInstalare(); self.acum = self.coada.first?.nume; if self.coada.isEmpty { self.termina() } }
-            } catch { await MainActor.run { self.stare = .eroare(error.localizedDescription); UserDefaults.standard.set(false, forKey: "descarcareActiva") } }
+            } catch { await MainActor.run { self.eroarePachet = "\(p.nume): \(error.localizedDescription)"; self.acum = self.coada.first?.nume; if self.coada.isEmpty { self.termina() } } }
         }
     }
 
@@ -182,7 +196,7 @@ final class Descarcari: NSObject {
         }
     }
     private func lipita(_ p: PachetLa, _ gata: Bool) {
-        descarcati = coada.reduce(0) { $0 + depozit.progres($1) }
+        numara()
         if gata, coada.contains(where: { $0.fisier == p.fisier }) || depozit.active[p.id]?.versiune != p.versiune { instaleaza(p) }
     }
     /// Refuzuri ale serviciului de fundal, nu ale rețelei sau ale serverului.

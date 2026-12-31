@@ -144,6 +144,11 @@ final class ButoaneTests: XCTestCase {
         porneste("date", ["-adresa", a]); apasa("Update information"); vede("Choose what you want"); poza("pachete")
         apasa("Lessons"); XCTAssertFalse(gaseste("Download").exists, "fără niciun pachet bifat nu e nimic de descărcat"); apasa("Lessons")
         apasa("Download"); vede("Start"); poza("intrebare-pornire"); apasa("Start"); vede("Pause", 20); poza("in-curs")
-        apasa("Pause"); vede("Resume"); poza("pauza"); apasa("Resume"); vede("on watch", 120); poza("instalat")
+        apasa("Pause"); vede("Resume"); poza("pauza")
+        // pauza rămâne și după închiderea aplicației
+        app.terminate(); porneste("date", ["-adresa", a]); vede("Resume", 25); poza("pauza-dupa-repornire")
+        apasa("Resume"); vede("on watch", 120); poza("instalat")
+        // ștergerea cere confirmare
+        apasa("Lessons"); apasa("Delete unchecked"); vede("Delete the unchecked"); poza("confirma-stergerea")
     }
 }

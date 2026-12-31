@@ -13,7 +13,7 @@ struct Istoric: View {
                 NavigationLink { DetaliuIstoric(x: x) } label: {
                     VStack(alignment: .leading, spacing: 2) { Text(x.intrebare).font(.system(.subheadline, design: .rounded, weight: .semibold)).lineLimit(2); Text(x.raspuns).font(.footnote).foregroundStyle(.secondary).lineLimit(2) }
                 }
-            }.onDelete { for i in $0 { try? model.utilizator.stergeIstoric(l[i].id) }; ia() }
+            }.onDelete { for i in $0 { model.salveaza { try model.utilizator.stergeIstoric(l[i].id) } }; ia() }
         }
         .searchable(text: $cauta, prompt: "Search").navigationTitle("Recents").onAppear(perform: ia).onChange(of: cauta) { _, _ in ia() }
     }
@@ -41,7 +41,7 @@ struct Favorite: View {
             ForEach(l) { f in
                 let t = Materie.pentru(f.materie)
                 Button { Task { if let x = await model.biblioteca.fisa(f.cheie) { model.drum.append(x) } } } label: { Rand(titlu: f.titlu, detaliu: Interfata.materie(f.materie), simbol: t.simbol, culoare: t.culoare) }
-            }.onDelete { for i in $0 { try? model.utilizator.comutaFavorit(cheie: l[i].cheie, titlu: "", materie: "") }; ia() }
+            }.onDelete { for i in $0 { model.salveaza { _ = try model.utilizator.comutaFavorit(cheie: l[i].cheie, titlu: "", materie: "") } }; ia() }
         }.navigationTitle("Favorites").onAppear(perform: ia)
     }
     private func ia() { l = (try? model.utilizator.favorite()) ?? [] }
@@ -106,6 +106,7 @@ struct EcranDate: View {
     @State private var verifica = false
     @State private var mesaj = ""
     @State private var intreabaPornire = false
+    @State private var deSters: [String] = []
     var body: some View {
         let d = model.descarcari, active = model.depozit.active
         ScrollView {
@@ -140,7 +141,7 @@ struct EcranDate: View {
                     if m.pachete.contains(where: { !$0.potrivit }) { Text("Some packages need a newer version of the app. Install the latest build, then update again.").font(.footnote).foregroundStyle(.orange) }
                     let aduse = model.depozit.deAdus(m, alese: alese), sterse = active.keys.filter { k in m.pachete.contains { $0.id == k && $0.fel != .noutati } && !alese.contains(k) }
                     if d.stare != .activ, !aduse.isEmpty { Button { intreabaPornire = true } label: { Pastila(text: "Download \(Marime.text(aduse.reduce(0) { $0 + $1.octeti }))", simbol: "arrow.down", culoare: Color(hex: 0x3DDC6B)) }.buttonStyle(Apasat()) }
-                    if !sterse.isEmpty { Button { for k in sterse { try? model.depozit.sterge(k) }; Task { await model.deschideDatele() } } label: { Pastila(text: "Delete unchecked", simbol: "trash", culoare: Color(hex: 0xFF5D73)) }.buttonStyle(Apasat()) }
+                    if !sterse.isEmpty { Button { deSters = Array(sterse) } label: { Pastila(text: "Delete unchecked", simbol: "trash", culoare: Color(hex: 0xFF5D73)) }.buttonStyle(Apasat()) }
                     if !m.noutati.isEmpty {
                         Text("What's new").font(.system(.headline, design: .rounded)).padding(.top, 4)
                         ForEach(m.noutati.prefix(20)) { n in VStack(alignment: .leading, spacing: 1) { Text(n.titlu).font(.footnote); Text("\(Interfata.materie(n.materie)) · \(n.data)").font(.caption2).foregroundStyle(.secondary) } }
@@ -149,6 +150,9 @@ struct EcranDate: View {
             }.padding(.horizontal, 4).padding(.bottom, 12)
         }
         .navigationTitle("Data").onAppear { alese = d.alese; _ = propune() }
+        .confirmationDialog("Delete the unchecked packages from the watch? You can download them again.", isPresented: Binding { !deSters.isEmpty } set: { if !$0 { deSters = [] } }, titleVisibility: .visible) {
+            Button("Delete", role: .destructive) { for k in deSters { model.salveaza { try model.depozit.sterge(k) } }; deSters = []; Task { await model.deschideDatele() } }
+        }
         .confirmationDialog(Descarcari.intrebarePornire, isPresented: $intreabaPornire, titleVisibility: .visible) {
             Button("Start") { if let m = d.manifest { d.porneste(model.depozit.deAdus(m, alese: alese)) } }
         }

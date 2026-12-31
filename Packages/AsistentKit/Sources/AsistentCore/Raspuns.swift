@@ -20,6 +20,9 @@ public enum Stil: String, Sendable { case scurt, simplu, detalii }
 public enum Asamblare {
     public static func raspunde(_ q: String, in c: Cautare) -> Raspuns {
         var r = unaSingura(q, in: c)
+        // „câți locuitori are X?”: un text fără niciun număr de oameni nu e răspunsul, oricât ar vorbi despre populație
+        if case .gasit(let x, let e) = r, let (a, _) = Atribut.potrivit(Text.faraRugaminte(q)), let m = a.propozitie, m.contains("locuitori"), e.range(of: #"\d"#, options: .regularExpression) != nil,
+           e.range(of: m, options: .regularExpression) == nil, e.range(of: #"(?i)populați|locuitori|recensăm"#, options: .regularExpression) != nil, e.range(of: #"\d{1,3}(?:[. ]\d{3})+|\d[\d,]* (?:de )?(?:milioane|mii)|:\s*\d"#, options: .regularExpression) == nil || r.sigur && Atribut.potrivit(Text.faraRugaminte(q))?.0.propozitie?.contains("locuitori") ?? false && Calcul.gaseste(#"\b1[0-8]\d\d\b"#, e) != nil && Calcul.gaseste(#"\b(?:19|20)\d\d\b"#, e) == nil { r = .aproape(x, extras: e) }
         // „ce e bullyingul și ce fac dacă pățește cineva”: două întrebări într-una; fiecare își are răspunsul
         if !r.sigur, let g = Calcul.gaseste(#"(?i)^(.{8,}?)[,;]? (?:și|si) ((?:ce|cine|când|cand|unde|cum|de ce|cât|cat|câți|câte|cati|cate|care)\b.{5,})$"#, q) {
             // „de ce e lent X și cum îl repari?”: „îl” trimite la prima parte, deci amândouă se caută în aceeași lecție
@@ -31,6 +34,8 @@ public enum Asamblare {
             if Text.faraDiacritice(g[2]).range(of: #"^(?:ce|cum) (?:sa )?(?:fac|facem|face)\b"#, options: .regularExpression) != nil, case .gasit(let y, _) = b, y.gasite.first?.pasaj.fisa.tip == .articol { b = .necunoscut(apropiate: [], corecturi: [:], motiv: "") }
             if case .gasit(var x, let e) = a { if case .gasit(let y, let f) = b, f != e { x.gasite = Array((x.gasite.prefix(1) + y.gasite.prefix(1) + x.gasite.dropFirst()).prefix(5)); r = .gasit(x, extras: e + "\n\n" + f) } else { r = .gasit(x, extras: e + "\n\nLa partea a doua a întrebării nu am un răspuns sigur.") } }
         }
+        // un exemplu din lecție cu alte numere decât cele din întrebare nu e răspunsul ei
+        if case .gasit(let x, let e) = r, let p = x.gasite.first?.pasaj, p.fisa.tip == .lectie || p.nr >= Pachet.nrIntrebari, Liceu.altExemplu(q, e) { r = .aproape(x, extras: e) }
         // „descoprit”, „romna”: dacă nu s-a găsit nimic sigur, se încearcă o dată întrebarea cu literele îndreptate
         let greseli = switch r { case .aproape(let x, _): x.corecturi; case .necunoscut(_, let x, _): x; default: [String: String]() }
         guard !greseli.isEmpty else { return r }
@@ -39,10 +44,13 @@ public enum Asamblare {
         x.corecturi = greseli; return .gasit(x, extras: e)
     }
     static func unaSingura(_ q: String, in c: Cautare) -> Raspuns {
-        if let r = Gramatica.verb(q) ?? Calcul.rezolva(q) ?? Probleme.rezolva(q) ?? Silogism.verifica(q) {
+        var oprit = false   // un rezultat de alt fel decât cel cerut nu se arată; se încearcă regula următoare
+        func potrivit(_ r: RezultatCalcul?) -> RezultatCalcul? { guard let r else { return nil }; if Liceu.nepotrivit(q, r) { oprit = true; return nil }; return r }
+        if let r = Gramatica.verb(q) ?? potrivit(Calcul.rezolva(q)) ?? potrivit(Probleme.rezolva(q)) ?? Silogism.verifica(q) {
             let n = Probleme.nefolosite(q, r); if n.isEmpty { return .calcul(r) }
             return .mesaj("Nu sunt sigur că pot rezolva problema asta: nu am știut ce să fac cu \(n.joined(separator: " și ")). Împarte-o în pași mai scurți și întreabă-mă pe rând.", apropiate: [])
         }
+        if oprit { return .mesaj("Nu sunt sigur că pot rezolva problema asta fără greșeală. Împarte-o în pași mai scurți și întreabă-mă pe rând.", apropiate: []) }
         if let x = c.capitalaGresita(q) { return .gasit(Rezultat(gasite: [x.gasit], aproape: [], apropiate: [], corecturi: [:], termeni: []), extras: x.text) }
         // cuvinte: sinonime, plural, traduceri; „ce înseamnă X” întâi din lecții
         if let x = Cautare.despreCuvant(q), !(x.cuvant.count > 1 && q.contains(x.cuvant.uppercased()) && x.cerere == .inteles) {
