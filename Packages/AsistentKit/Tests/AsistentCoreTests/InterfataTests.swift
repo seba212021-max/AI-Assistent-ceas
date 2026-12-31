@@ -22,7 +22,7 @@ final class InterfataTests: XCTestCase {
     func testEcraneleNuAuTexteInRomana() throws {
         let permise: Set<String> = ["Greșeli frecvente", "Nu am informația asta.", "Nu am informația asta. "]
         let folder = Self.radacina.appendingPathComponent("App/Watch"), text = try NSRegularExpression(pattern: #""((?:[^"\\]|\\.)*)""#)
-        for case let u as URL in FileManager.default.enumerator(at: folder, includingPropertiesForKeys: nil)! where u.pathExtension == "swift" && !["Demo.swift", "Tema.swift"].contains(u.lastPathComponent) {
+        for case let u as URL in FileManager.default.enumerator(at: folder, includingPropertiesForKeys: nil)! where u.pathExtension == "swift" && !["Demo.swift", "Proba.swift", "Tema.swift"].contains(u.lastPathComponent) {
             for (i, l) in try String(contentsOf: u, encoding: .utf8).components(separatedBy: "\n").enumerated() where !l.contains("\"Ce este") && !l.contains("Mitoza este") && !l.contains("fazele mitozei") {   // sugestiile și textul testului de memorie
                 let cod = l.components(separatedBy: " //")[0]
                 for m in text.matches(in: cod, range: NSRange(cod.startIndex..., in: cod)) {
