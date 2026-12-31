@@ -79,6 +79,7 @@ public final class Pachet {
         try? sql.ruleaza("SELECT termen, raritate FROM fundal") { r[$0.text(0)] = Float($0.int(1)) / 1000; return true }
         return r
     }()
+    var enciclopedie: Bool { id.hasPrefix("wiki") || id.hasPrefix("noutati") }
     /// Cuvinte apropiate ca sens care apar în lecții, cu asemănarea lor (0...1).
     func vecini(_ rad: String) -> [(String, Double)] {
         guard areVecini, let l = try? sql.unul("SELECT lista FROM vecin WHERE termen=?", [.text(rad)], { $0.text(0) }) else { return [] }
@@ -155,7 +156,7 @@ public final class Pachet {
     // MARK: Răsfoire
 
     public func materii() throws -> [(materie: String, documente: Int)] {
-        try sql.toate("SELECT materie, count(*) FROM document GROUP BY materie ORDER BY materie") { ($0.text(0), $0.int(1)) }
+        try sql.toate("SELECT materie, count(*) FROM document WHERE materie<>'Fapte interesante' GROUP BY materie ORDER BY materie") { ($0.text(0), $0.int(1)) }
     }
     public func clase(materie: String) throws -> [String] {
         try sql.toate("SELECT clasa FROM document WHERE materie=? GROUP BY clasa ORDER BY min(ordine)", [.text(materie)]) { $0.text(0) }
@@ -166,6 +167,9 @@ public final class Pachet {
     public func documente(materie: String, clasa: String, capitol: String, limita: Int = 500) throws -> [FisaDocument] {
         try sql.toate("SELECT \(Pachet.campuriFisa) FROM document d JOIN sursa s ON s.id=d.sursa WHERE d.materie=? AND d.clasa=? AND d.capitol=? ORDER BY d.ordine, d.id LIMIT ?",
                       [.text(materie), .text(clasa), .text(capitol), .numar(limita)]) { fisa($0) }.filter { !ascunse.contains($0.doc) }
+    }
+    public func numar(materie: String, clasa: String, capitol: String) throws -> Int {
+        try sql.unul("SELECT count(*) FROM document WHERE materie=? AND clasa=? AND capitol=?", [.text(materie), .text(clasa), .text(capitol)]) { $0.int(0) } ?? 0
     }
     public func alTip(_ tip: TipDocument, index: Int) throws -> FisaDocument? {
         let n = try sql.unul("SELECT count(*) FROM document WHERE tip=?", [.text(tip.rawValue)]) { $0.int(0) } ?? 0

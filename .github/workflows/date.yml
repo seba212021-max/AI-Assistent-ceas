@@ -1,14 +1,16 @@
 # Publică modelul și pachetele de date în Releases, eticheta „date”.
-# Nu pornește la push: îl pornește proprietarul din Actions > Date > Run workflow (după ce fișierul ajunge în main).
+# Nu pornește la push. Prima dată îl pornește proprietarul din Actions > Date > Run workflow (după ce fișierul ajunge în main).
+# După aceea, la 5 zile, publică singur doar pachetul mic de noutăți și lecțiile, dacă s-au schimbat.
 name: Date
 on:
+  schedule: [{ cron: "23 4 */5 * *" }]
   workflow_dispatch:
     inputs:
       ce:
         description: Ce se publică
         type: choice
-        options: [model, wikipedia, tot]
-        default: model
+        options: [tot, noutati, model, wikipedia]
+        default: tot
 concurrency: { group: date, cancel-in-progress: false }
 permissions:
   contents: write
@@ -16,7 +18,7 @@ env:
   GH_TOKEN: ${{ github.token }}
 jobs:
   model:
-    if: inputs.ce != 'wikipedia'
+    if: inputs.ce == 'model' || inputs.ce == 'tot'
     runs-on: ubuntu-latest
     timeout-minutes: 30
     env:
@@ -30,10 +32,10 @@ jobs:
           echo "$SUMA  model.gguf" | sha256sum -c
       - name: Publică
         run: |
-          echo '{"pachete":[{"id":"model-lfm350","nume":"Model AI: LFM2.5 350M","fel":"model","versiune":"2026.12.31","descriere":"Licență: LFM Open License 1.0","recomandat":true,"fisier":"model.gguf"}]}' > p.json
+          echo '{"pachete":[{"id":"model-lfm350","nume":"Model AI: LFM2.5 350M","fel":"model","versiune":"2026.12.31","descriere":"Experimental: greșește des. Licență: LFM Open License 1.0","recomandat":false,"fisier":"model.gguf"}]}' > p.json
           python3 scripts/date/publica.py p.json
   wikipedia:
-    if: always() && inputs.ce != 'model'
+    if: ${{ !cancelled() && (inputs.ce == 'wikipedia' || inputs.ce == 'tot') }}
     needs: model   # manifestul e unul singur, deci publicările merg pe rând
     runs-on: ubuntu-latest
     timeout-minutes: 300
@@ -54,4 +56,57 @@ jobs:
         run: |
           ls -la wiki-ro.db
           printf '{"pachete":[{"id":"wiki-ro","nume":"Wikipedia în română","fel":"date","versiune":"%s","descriere":"Textul articolelor. CC BY-SA 4.0","recomandat":true,"fisier":"wiki-ro.db"}]}' "$DUMP" > p.json
+          python3 scripts/date/publica.py p.json
+  noutati:
+    if: ${{ !cancelled() && (github.event_name == 'schedule' || inputs.ce == 'noutati' || inputs.ce == 'tot') }}
+    needs: [model, wikipedia]
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    env: { DATE: "https://github.com/${{ github.repository }}/releases/download/date" }
+    steps:
+      - uses: actions/checkout@v4
+        with: { fetch-depth: 0 }
+      - name: Ce este publicat acum
+        run: |
+          curl -sSfL -o vechi.json "$DATE/manifest.json" || echo '{"pachete":[]}' > vechi.json
+          curl -sSfL -o anterior.jsonl.gz "$DATE/anterior.jsonl.gz" || rm -f anterior.jsonl.gz
+          python3 - >> "$GITHUB_ENV" <<'PY'
+          import json, subprocess
+          m = {p["id"]: p["versiune"] for p in json.load(open("vechi.json"))["pachete"]}
+          lectii = subprocess.check_output(["git", "log", "-1", "--format=%cd", "--date=format:%Y.%m.%d", "--", "Continut"], text=True).strip()
+          print("WIKI=" + m.get("wiki-ro", "")); print("NOUTATI=" + m.get("noutati-ro", "")); print("LECTII=" + lectii); print("LECTII_NOI=" + str(int(m.get("lectii", "") < lectii)))
+          PY
+      - name: Descarcă și verifică modificările zilnice
+        run: |
+          B=https://dumps.wikimedia.org/other/incr/rowiki; mkdir zile
+          # după baza veche sau după noutățile anterioare, cu o zi suprapusă; fișierele se păstrează acolo aproximativ 40 de zile
+          DE=$(test -f anterior.jsonl.gz && echo "$NOUTATI" | tr -d . || echo "$WIKI"); DE=${DE:-$(date -u -d '-10 days' +%Y%m%d)}; DE=$(date -u -d "$DE -2 days" +%Y%m%d)
+          for d in $(curl -sSfL $B/ | grep -oE 'href="[0-9]{8}/' | grep -oE '[0-9]{8}' | sort -u); do
+            test "$d" -ge "$DE" || continue; curl -sSfL "$B/$d/status.txt" | grep -q done:all || continue
+            f=rowiki-$d-pages-meta-hist-incr.xml.bz2; curl -sSfL --retry 4 -o "zile/$f" "$B/$d/$f"
+            curl -sSfL "$B/$d/rowiki-$d-md5sums.txt" | tr "*" " " | grep " $f\$" | (cd zile && md5sum -c)
+          done
+          ls zile
+      - name: Alege și validează articolele
+        run: |
+          python3 scripts/date/noutati.py zile noutati.jsonl lista.json $(test -f anterior.jsonl.gz && echo --vechi anterior.jsonl.gz)
+          gzip -9 -c noutati.jsonl > anterior.jsonl.gz
+      - name: Construiește pachetele și le încearcă
+        run: |
+          V=$(date -u +%Y.%m.%d); echo "V=$V" >> "$GITHUB_ENV"
+          docker run --rm -v "$PWD":/r -w /r -e V -e LECTII swift:6.2-noble sh -ec '
+            apt-get update -qq && apt-get install -y -qq zlib1g-dev >/dev/null
+            swift build --package-path Packages/AsistentKit -c release --product asistent-tool; T=Packages/AsistentKit/.build/release/asistent-tool
+            $T pachet noutati.jsonl noutati.db noutati-ro "Noutăți" '"$V"' 0
+            $T verifica Continut/lectii; $T lectii Continut/lectii lectii.db "$LECTII"
+            $T valideaza lectii.db,noutati.db'
+          ls -la noutati.db lectii.db; test "$(stat -c %s noutati.db)" -lt 60000000
+      - name: Publică
+        run: |
+          python3 - <<'PY'
+          import json, os
+          p = [{"id": "noutati-ro", "nume": "Noutăți", "fel": "noutati", "versiune": os.environ["V"], "descriere": "Articole Wikipedia schimbate de curând. CC BY-SA 4.0", "recomandat": True, "fisier": "noutati.db"}]
+          if os.environ["LECTII_NOI"] == "1": p.append({"id": "lectii", "nume": "Lecții", "fel": "date", "versiune": os.environ["LECTII"], "descriere": "Lecții originale, Constituția și fapte interesante. CC BY-SA 4.0", "recomandat": True, "fisier": "lectii.db"})
+          json.dump({"pachete": p, "noutati": json.load(open("lista.json")), "pastreaza": ["anterior.jsonl.gz"]}, open("p.json", "w"))
+          PY
           python3 scripts/date/publica.py p.json

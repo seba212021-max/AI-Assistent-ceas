@@ -6,11 +6,11 @@ actor Biblioteca {
     private var cautare = Cautare()
     private(set) var versiuni: [(nume: String, versiune: String, pasaje: Int)] = []
 
-    /// Pachetul de start din aplicație se folosește doar cât timp nu există unul descărcat cu același nume.
+    /// Pachetul de start din aplicație se folosește dacă nu există unul descărcat cu același nume sau dacă acela e mai vechi.
     func deschide(_ cai: [URL]) {
         var p: [Pachet] = []
         for u in cai { if let x = try? Pachet(cale: u.path) { p.append(x) } }
-        if let s = Bundle.main.url(forResource: "start", withExtension: "db"), let x = try? Pachet(cale: s.path), !p.contains(where: { $0.id == x.id }) { p.append(x) }
+        if let s = Bundle.main.url(forResource: "start", withExtension: "db"), let x = try? Pachet(cale: s.path), !p.contains(where: { $0.id == x.id && $0.versiune >= x.versiune }) { p.removeAll { $0.id == x.id }; p.append(x) }
         cautare.pune(p)
         versiuni = p.map { ($0.nume, $0.versiune, $0.pasaje) }
     }
@@ -26,6 +26,7 @@ actor Biblioteca {
     func clase(_ m: String) -> [String] { unice { try $0.clase(materie: m) } }
     func capitole(_ m: String, _ c: String) -> [String] { unice { try $0.capitole(materie: m, clasa: c) } }
     func documente(_ m: String, _ c: String, _ cap: String) -> [FisaDocument] { cautare.pachete.flatMap { (try? $0.documente(materie: m, clasa: c, capitol: cap)) ?? [] } }
+    func numar(_ m: String, _ c: String, _ cap: String) -> Int { cautare.pachete.reduce(0) { $0 + ((try? $1.numar(materie: m, clasa: c, capitol: cap)) ?? 0) } }
     func citeste(_ f: FisaDocument) -> (pasaje: [Pasaj], intrebari: Int) {
         guard let p = cautare.pachete.first(where: { $0.id == f.pachet }) else { return ([], 0) }
         return ((try? p.pasaje(doc: f.doc)) ?? [], ((try? p.intrebari(doc: f.doc)) ?? []).count)

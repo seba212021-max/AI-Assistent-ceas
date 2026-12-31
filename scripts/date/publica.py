@@ -1,7 +1,7 @@
 """Publică pachete de date în GitHub Releases (eticheta „date”): bucăți mici, SHA-256, manifest pus ultimul.
 
 Utilizare: publica.py <pachete.json> [--uscat folder]
-pachete.json: {"pachete": [{"id","nume","fel": "model|date|noutati","versiune","descriere","recomandat","fisier"}], "noutati": [...], "sterge": ["id", ...]}
+pachete.json: {"pachete": [{"id","nume","fel": "model|date|noutati","versiune","descriere","recomandat","fisier"}], "noutati": [...], "sterge": ["id", ...], "pastreaza": [fișiere puse lângă pachete, pentru rularea următoare]}
 Bucățile au numele „id@versiune.NNN”, deci o versiune nouă nu atinge bucățile celei vechi: un ceas aflat la jumătatea descărcării nu e stricat.
 Cu --uscat scrie bucățile și manifestul într-un folder, fără să publice (pentru teste).
 """
@@ -59,6 +59,10 @@ def main():
     c = os.path.join(lucru, "manifest.json")
     json.dump(m, open(c, "w", encoding="utf8"), ensure_ascii=False, separators=(",", ":"))
     if uscat: return print("scris în", uscat)
+    for f in conf.get("pastreaza", []):
+        n = os.path.basename(f)
+        if n in active: gh("-X", "DELETE", f"repos/{DEPOZIT}/releases/assets/{active.pop(n)['id']}")
+        gh("-X", "POST", f"https://uploads.github.com/repos/{DEPOZIT}/releases/{r['id']}/assets?name={n}", "-H", "Content-Type: application/octet-stream", "--input", f)
     # manifestul nou se încarcă sub alt nume și e redenumit, ca să lipsească cât mai puțin
     if "manifest.nou.json" in active: gh("-X", "DELETE", f"repos/{DEPOZIT}/releases/assets/{active['manifest.nou.json']['id']}")
     a = gh("-X", "POST", f"https://uploads.github.com/repos/{DEPOZIT}/releases/{r['id']}/assets?name=manifest.nou.json", "-H", "Content-Type: application/json", "--input", c)
@@ -67,7 +71,7 @@ def main():
     # bucățile versiunilor scoase din manifest se șterg abia după o săptămână, ca descărcările începute să se poată termina
     folosite = {x["url"].rsplit("/", 1)[1] for p in m["pachete"] for x in p["parti"]}; acum = datetime.datetime.now(datetime.timezone.utc)
     for n, x in active.items():
-        if not n.startswith("manifest") and n not in folosite and (acum - datetime.datetime.fromisoformat(x["created_at"].replace("Z", "+00:00"))).days >= 7:
+        if not n.startswith("manifest") and not n.startswith("anterior") and n not in folosite and (acum - datetime.datetime.fromisoformat(x["created_at"].replace("Z", "+00:00"))).days >= 7:
             gh("-X", "DELETE", f"repos/{DEPOZIT}/releases/assets/{x['id']}"); print("șters", n)
     print("publicat", len(m["pachete"]), "pachete")
 main()

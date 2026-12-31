@@ -33,4 +33,19 @@ final class IntrebareTests: XCTestCase {
         XCTAssertEqual(r.gasite.first?.pasaj.fisa.titlu, "Albert Einstein")
         XCTAssertEqual(r.gasite.first?.pasaj.nr, 0)
     }
+
+    /// Un articol venit cu noutățile îl înlocuiește pe cel vechi, dar se găsește și după redirecționarea din baza veche.
+    func testNoutatilePastreazaRedirectionarile() throws {
+        let d = FileManager.default.temporaryDirectory, s = Sursa(nume: "Test", licenta: "CC BY-SA 4.0")
+        func pachet(_ id: String, _ cuvinte: String, _ text: String) throws -> Pachet {
+            let f = d.appendingPathComponent("\(id)-\(UUID().uuidString).db").path
+            let k = try Constructor(cale: f, id: id, nume: id, versiune: "1", prioritate: 0, mostre: ["x"])
+            try k.adauga(Document(cheie: "wiki-ro/7", titlu: "RMS Olympic", tip: .articol, materie: "Cultură generală", cuvinte: cuvinte, sectiuni: [Sectiune(titlu: "", text: text)], sursa: s))
+            try k.incheie(); return try Pachet(cale: f)
+        }
+        let c = Cautare([try pachet("wiki-ro", "Vaporul Zefir", "Text vechi despre vapor."), try pachet("noutati-ro", "", "Text nou despre vapor.")])
+        let r = c.cauta("ce este vaporul Zefir")
+        XCTAssertEqual(r.gasite.first?.pasaj.text, "Text nou despre vapor.")
+        XCTAssertFalse(r.gasite.contains { $0.pasaj.text.contains("vechi") })
+    }
 }

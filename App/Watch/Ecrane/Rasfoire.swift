@@ -38,11 +38,15 @@ struct ListaLectii: View {
     @Environment(Model.self) private var model
     let materie: String, clasa: String, capitol: String
     @State private var l: [FisaDocument]?
+    @State private var total = 0
     var body: some View {
         let t = Materie.pentru(materie)
-        List(l ?? []) { f in NavigationLink(value: f) { Rand(titlu: f.titlu, simbol: t.simbol, culoare: t.culoare) }.listRowBackground(RoundedRectangle(cornerRadius: 20).fill(t.culoare.opacity(0.12))) }
+        List {
+            ForEach(l ?? []) { f in NavigationLink(value: f) { Rand(titlu: f.titlu, simbol: t.simbol, culoare: t.culoare) }.listRowBackground(RoundedRectangle(cornerRadius: 20).fill(t.culoare.opacity(0.12))) }
+            if let n = l?.count, n < total { Text("Aici sunt \(n) din \(total) articole. Pe celelalte le găsești dacă le scrii numele în întrebare.").font(.footnote).foregroundStyle(.secondary).listRowBackground(Color.clear) }
+        }
             .overlay { if l == nil { ProgressView() } }
-            .navigationTitle(capitol.isEmpty ? materie : capitol).task { if l == nil { l = await model.biblioteca.documente(materie, clasa, capitol) } }
+            .navigationTitle(capitol.isEmpty ? materie : capitol).task { if l == nil { l = await model.biblioteca.documente(materie, clasa, capitol); total = await model.biblioteca.numar(materie, clasa, capitol) } }
     }
 }
 

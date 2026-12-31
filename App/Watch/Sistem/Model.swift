@@ -45,7 +45,8 @@ final class Model {
 
     init() {
         let u = UserDefaults.standard
-        u.register(defaults: ["folosesteModel": false, "vibratii": true]   // vezi Evaluare/model/RAPORT.md: textul original răspunde mai corect)
+        // AI-ul e oprit din start: textul original răspunde mai corect (Evaluare/model)
+        u.register(defaults: ["folosesteModel": false, "vibratii": true])
         foloseste = u.bool(forKey: "folosesteModel"); vibratii = u.bool(forKey: "vibratii")
         let radacina = URL.applicationSupportDirectory.appending(path: "Asistent")
         // fără aceste două fișiere aplicația nu are ce arăta; un eșec aici înseamnă disc plin

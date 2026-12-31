@@ -147,10 +147,21 @@ public final class Cautare {
         let cuv = Text.cuvinte(q), practica = cuv.contains(where: Text.practice.contains)
         let personala = practica || cuv.contains(where: Text.personale.contains) || termeni.contains { $0.forme == ["\u{1}"] }
         if personala { for i in termeni.indices { termeni[i].vecini = [] } }
+        // un articol înlocuit de noutăți se găsește mai departe după numele și redirecționările din baza veche
+        var numitePe = pachete.map { personala && $0.enciclopedie ? [:] : numite($0, q) }
+        for (i, p) in pachete.enumerated() {
+            for (d, r) in numitePe[i] where p.ascunse.contains(d) {
+                numitePe[i][d] = nil
+                guard let cheie = (try? p.fisa(doc: d))??.cheie else { continue }
+                for (j, alt) in pachete.enumerated() where j != i {
+                    if let f = (try? alt.fisa(cheie: cheie)) ?? nil, !alt.ascunse.contains(f.doc) { numitePe[j][f.doc] = (numitePe[j][f.doc] ?? []).union(r) }
+                }
+            }
+        }
         var toate: [Gasit] = []
-        for p in pachete {
-            if personala, p.id.hasPrefix("wiki") { continue }
-            let numite = numite(p, q)
+        for (i, p) in pachete.enumerated() {
+            if personala, p.enciclopedie { continue }
+            let numite = numitePe[i]
             for id in candidati(p, cunoscuti.filter { $0.df > 0 }, cuVecini: p.id == "lectii" && !personala ? cunoscuti : [], numite: Array(numite.keys)) {
                 guard let pas = try? p.pasaj(id), !p.ascunse.contains(pas.fisa.doc) else { continue }
                 if let materie, pas.fisa.materie != materie { continue }
@@ -248,7 +259,7 @@ public final class Cautare {
         // un nume propriu din întrebare trebuie să fie nume și în pasaj: „Mariei” nu e „mare”
         let proprii: Set<String> = termeni.contains(where: \.nume)
             ? Set((p.fisa.titlu + " " + p.titlu + " " + p.fisa.capitol + " " + p.fisa.cuvinte + " " + p.fisa.materie + " " + p.text).split(whereSeparator: { !$0.isLetter && !$0.isNumber })
-                .filter { $0.first!.isUppercase || $0.first!.isNumber }.flatMap { Text.cuvinte(String($0)) }.map(Text.radacina)) : []
+                .filter { $0.first!.isUppercase || $0.first!.isNumber }.flatMap { Text.cuvinte(String($0)) }.map(Text.radacina)).union(numit) : []
         // Dacă lecția e chiar despre un cuvânt rar din întrebare („Vaslui”), un verb pe care baza nu îl cunoaște contează pe jumătate.
         let maxim = termeni.filter { $0.df > 0 }.map(\.idf).max() ?? 0
         let subiect = maxim > 0 && termeni.contains { t in t.df > 0 && !t.corectat && t.idf > 0.8 * maxim && t.forme.contains { titlu.contains($0) || cap.contains($0) } }

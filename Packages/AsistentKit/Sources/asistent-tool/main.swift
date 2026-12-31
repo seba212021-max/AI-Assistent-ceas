@@ -30,8 +30,9 @@ do {
         for d in l { try k.adauga(d) }
         if let t = try? String(contentsOfFile: a[1] + "/../frecvente.txt", encoding: .utf8) { try k.fundal(t) }
         if let t = try? String(contentsOfFile: a[1] + "/../vecini.txt", encoding: .utf8) { try k.vecini(t) }
-        let f = a[1] + "/../fapte.jsonl"
+        let f = a[1] + "/../fapte.jsonl", cons = a[1] + "/../constitutie.jsonl"
         var fapte = 0
+        if FileManager.default.fileExists(atPath: cons) { try pentruFiecare(cons) { try k.adauga($0) } }
         if FileManager.default.fileExists(atPath: f) { try pentruFiecare(f) { try k.adauga($0); fapte += 1 } }
         print("\(l.count) lecții, \(fapte) fapte, \(try k.incheie()) pasaje, \(l.reduce(0) { $0 + $1.intrebari.count }) întrebări")
     case "pachet" where a.count == 7:   // pachet <intrare.jsonl> <iesire.db> <id> <nume> <versiune> <prioritate>
@@ -40,6 +41,18 @@ do {
         let k = try Constructor(cale: a[2], id: a[3], nume: a[4], versiune: a[5], prioritate: Double(a[6]) ?? 0, prag: n > 50_000 ? 3 : 1, mostre: mostre)
         try pentruFiecare(a[1]) { try k.adauga($0) }
         print("\(n) documente, \(try k.incheie()) pasaje")
+    case "valideaza" where a.count == 2:   // valideaza <db,db> : se deschid, sunt întregi, iar fiecare document e lizibil și se găsește după titlu
+        for f in a[1].split(separator: ",").map(String.init) {
+            let s = try BazaSQL(f), stare = try s.unul("PRAGMA integrity_check") { $0.text(0) }; guard stare == "ok" else { oprit("\(f): \(stare ?? "?")") }
+            let p = try Pachet(cale: f), c = Cautare([p]), id = try s.toate("SELECT id FROM document WHERE tip<>'fapt'") { $0.int(0) }
+            var gasite = 0, probe = 0
+            for (i, d) in id.enumerated() {
+                guard let fisa = try p.fisa(doc: d), !fisa.url.isEmpty || fisa.tip == .lectie, !fisa.sursa.licenta.isEmpty else { oprit("\(f): documentul \(d) nu are sursă sau licență") }
+                guard try p.pasaje(doc: d).allSatisfy({ !$0.text.isEmpty }) else { oprit("\(f): \(fisa.titlu) nu se poate citi") }
+                if i % max(1, id.count / 200) == 0 { probe += 1; if c.cauta(fisa.titlu).gasite.prefix(5).contains(where: { $0.pasaj.fisa.doc == d }) { gasite += 1 } }
+            }
+            print("\(f): \(id.count) documente bune; găsite după titlu \(gasite) din \(probe)"); if gasite * 10 < probe * 8 { oprit("căutarea nu găsește destule documente") }
+        }
     case "nume" where a.count == 2:   // nume <pachet.db> : adaugă tabelul titlu → articol unui pachet mai vechi
         let s = try BazaSQL(a[1], .scriere); try s.executa("DROP TABLE IF EXISTS nume; BEGIN"); try Constructor.nume(s); try s.executa("COMMIT")
         print("\(try s.unul("SELECT count(*) FROM nume") { $0.int(0) } ?? 0) nume")

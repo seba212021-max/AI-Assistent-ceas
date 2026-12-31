@@ -33,7 +33,8 @@ Unele materii nu se predau în toate clasele (de exemplu Logica, doar în a IX-a
 | Parte | Stare |
 | --- | --- |
 | Facultate, introductiv | neînceput |
-| Legislație | neînceput |
+| Legislație: Constituția | toate cele 156 de articole (republicarea din 2003), copie de pe Wikisource, necomparată cu Monitorul Oficial |
+| Legislație: Codul civil, penal, de procedură, al muncii, rutier, fiscal, legile educației | lipsesc: portalul oficial legislatie.just.ro nu permite accesul automat |
 | Wikipedia în română, integral | extrasă (532.098 de articole, dumpul din 01.12.2026); pachetul nu este publicat încă |
 | Wikipedia în engleză, articole esențiale | neînceput |
 | Wikidata | neînceput |

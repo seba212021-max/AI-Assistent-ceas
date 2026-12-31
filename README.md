@@ -51,15 +51,15 @@ Cu un Apple ID gratuit, aplicația merge 7 zile. WatchBridge are reînnoire auto
 ## Actualizări
 
 - **Aplicația:** rulează din nou comanda de la pasul 1 și instalează peste versiunea veche.
-- **Informațiile:** aplicația verifică la deschidere dacă au trecut 5 zile. Poți verifica și din **Date > Actualizează informațiile**. Serverul de actualizări nu este pornit încă.
+- **Informațiile:** aplicația verifică la deschidere dacă au trecut 5 zile. Poți verifica și din **Date > Actualizează informațiile**. Actualizările pornesc după ce rulezi prima dată workflow-ul **Date** din Actions; apoi se fac singure la 5 zile.
 
 Întrebările, istoricul și progresul nu părăsesc ceasul. Aplicația descarcă doar fișiere publice, aceleași pentru toți.
 
 ## Limite cunoscute
 
-- **Conținut:** există 240 de lecții pentru clasele V-XII, la o parte dintre materii, și 5.691 de fapte interesante din Wikipedia. Lipsesc facultatea și legislația. Pachetul Wikipedia este construit, dar nepublicat.
-- **Căutare:** pe întrebări nevăzute găsește lecția potrivită în aproximativ 8 cazuri din 10. Ținta este 9 din 10.
-- **AI:** niciun model nu a fost ales sau măsurat încă. Fără model, aplicația arată direct textul din lecție.
+- **Conținut:** există 240 de lecții pentru clasele V-XII, la o parte dintre materii, și 5.691 de fapte interesante din Wikipedia. Din legislație există doar Constituția. Lipsesc codurile și facultatea. Pachetul Wikipedia este construit, dar nepublicat.
+- **Căutare:** pe întrebări nevăzute găsește textul potrivit în 8 cazuri din 10 doar cu lecțiile și în 9 din 10 cu Wikipedia descărcată (60 de întrebări). Când nu există răspuns, refuză doar în 3 cazuri din 4.
+- **AI:** modelele mici încercate greșesc des în română, așa că AI-ul este oprit din start și marcat experimental. Aplicația arată direct textul din sursă.
 - **Memorie:** limita de memorie a ceasului nu este documentată de Apple; ecranul **Diagnostic** o măsoară.
 - **Dictarea în română cere internet.** Offline se scrie de la tastatură.
 
