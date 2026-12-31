@@ -1,0 +1,50 @@
+@materie Fizică
+@clasa VIII
+@capitol Energia și viața
+# Curentul electric acasă: rezistență, putere, consum și siguranță
+@cuvinte curent electric, tensiune, rezistență, legea lui Ohm, putere electrică, kilowatt-oră, factura la curent, siguranță fuzibilă, scurtcircuit, împământare, cât consumă, 230 V, serie, paralel
+## Pe scurt
+Tensiunea împinge curentul prin circuit, iar rezistența îl frânează. Un aparat consumă mai mult dacă are putere mare și stă pornit mult. Siguranța întrerupe curentul când acesta devine periculos de mare.
+## Definiții
+Intensitatea I arată cât curent trece; se măsoară în amperi (A).
+Tensiunea U se măsoară în volți (V); la priză este 230 V.
+Rezistența R se măsoară în ohmi (Ω).
+Puterea P arată cât de repede se consumă energia; se măsoară în wați (W).
+Scurtcircuitul este o legătură directă cu rezistență foarte mică, prin care trece un curent foarte mare.
+## Formule
+I = U/R
+P = U · I
+Energia = P · t; 1 kWh = 1.000 W timp de o oră = 3.600.000 J
+Serie: R = R₁ + R₂; paralel: 1/R = 1/R₁ + 1/R₂
+## Exemplu rezolvat
+Un fierbător de 2.300 W merge la 230 V, 6 minute. Curentul: I = P/U = 2.300/230 = 10 A. Energia: 2,3 kW · 0,1 h = 0,23 kWh.
+## Greșeli frecvente
+kW este putere, kWh este energie.
+Nu pune mai multe aparate puternice în același prelungitor: se încălzește.
+Nu umbla la prize și nu atinge aparate electrice cu mâinile ude. Dacă cineva este curentat, întrerupe întâi curentul și sună la 112.
+## Întrebări
+? U = 12 V, R = 4 Ω. Curentul este...
++ 3 A
+- 48 A
+- 8 A
+= I = U/R = 12/4.
+? Ce măsoară contorul de acasă?
++ energia, în kWh
+- tensiunea
+- rezistența
+= Se plătește energia consumată.
+? Un bec de 10 W arde 100 de ore. Consumă...
++ 1 kWh
+- 10 kWh
+- 0,1 kWh
+= 0,01 kW · 100 h.
+? Ce face siguranța?
++ întrerupe curentul prea mare
+- mărește tensiunea
+- economisește energie
+= Previne supraîncălzirea firelor.
+? Două rezistoare de 5 Ω în serie au împreună...
++ 10 Ω
+- 2,5 Ω
+- 25 Ω
+= În serie se adună.

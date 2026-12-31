@@ -1,0 +1,49 @@
+@materie Educație civică
+@clasa VIII
+@capitol Cetățenie activă
+# Mass-media, opinia publică și participarea la viața comunității
+@cuvinte mass-media, știri false, fake news, opinie publică, petiție, voluntariat, ONG, participare civică, libertatea presei, manipulare, vot, consiliul elevilor, cum verific o știre
+## Pe scurt
+Presa informează și urmărește cum folosesc autoritățile puterea. Cetățenii participă prin vot, petiții, voluntariat și asociații. O știre se verifică înainte de a fi dată mai departe.
+## Definiții
+Opinia publică este părerea unei mari părți a societății despre un subiect.
+Petiția este o cerere scrisă adresată unei autorități.
+ONG-ul este o organizație independentă de stat, care nu urmărește profitul.
+Dezinformarea este răspândirea voită a unor informații false.
+## Formule
+Verificarea unei știri: cine a scris-o, când, ce dovezi are, cine o mai confirmă
+Art. 30 din Constituție: libertatea de exprimare
+Art. 51 din Constituție: dreptul de petiționare
+## Exemplu rezolvat
+Primești mesajul „Mâine se închid toate școlile! Dă mai departe!”.
+Nu are autor, dată sau sursă și te grăbește. Cauți pe site-ul ministerului și în două publicații cunoscute. Dacă nu apare nicăieri, nu îl trimiți.
+## Greșeli frecvente
+Libertatea de exprimare nu acoperă calomnia sau îndemnul la violență.
+O fotografie adevărată poate fi pusă într-un context fals.
+O opinie nu este un fapt: faptul se poate verifica.
+## Întrebări
+? Ce faci întâi cu o știre șocantă fără sursă?
++ o verific
+- o trimit prietenilor
+- o cred
+= Caută autorul, data și alte surse.
+? Ce este o petiție?
++ o cerere scrisă către o autoritate
+- un partid
+- o lege
+= Dreptul este prevăzut în Constituție.
+? Care afirmație este un fapt?
++ România a intrat în UE în 2007
+- Cel mai frumos oraș este Brașovul
+- Politica este plictisitoare
+= Se poate verifica.
+? Ce este un ONG?
++ o organizație independentă de stat, fără scop de profit
+- un minister
+- o bancă
+= De exemplu, o asociație de mediu.
+? Ce înseamnă dezinformare?
++ răspândirea voită de informații false
+- lipsa internetului
+- o reclamă la radio
+= Scopul este înșelarea oamenilor.

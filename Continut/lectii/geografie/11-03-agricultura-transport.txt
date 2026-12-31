@@ -1,0 +1,47 @@
+@materie Geografie
+@clasa XI
+@capitol Geografia economică
+# Transporturi, comerț și globalizare
+@cuvinte transporturi, comerț mondial, globalizare, Canalul Suez, Canalul Panama, Rotterdam, containere, export, import, transport maritim, OMC, state dezvoltate, state în dezvoltare, PIB pe locuitor
+## Pe scurt
+Cele mai multe mărfuri din comerțul mondial circulă pe mare, pentru că transportul este ieftin la cantități mari. Canalele Suez și Panama scurtează drumurile. Globalizarea leagă economiile: un telefon se proiectează într-o țară, se asamblează în alta și se vinde peste tot.
+## Definiții
+Exportul este vânzarea în altă țară, importul este cumpărarea din altă țară.
+Balanța comercială este diferența dintre exporturi și importuri.
+Globalizarea este creșterea legăturilor economice și culturale dintre țări.
+PIB pe locuitor este valoarea bunurilor și serviciilor produse într-un an, împărțită la numărul de oameni.
+## Formule
+Balanța comercială = export - import
+Canalul Suez leagă Marea Mediterană de Marea Roșie; deschis în 1869
+Canalul Panama leagă Atlanticul de Pacific; deschis în 1914
+## Exemplu rezolvat
+O țară exportă de 80 de miliarde și importă de 100 de miliarde. Balanța este 80 - 100 = -20 de miliarde, deci are deficit comercial.
+## Greșeli frecvente
+PIB-ul mare nu înseamnă oameni bogați; contează și câți locuitori sunt și cum se împart veniturile.
+Avionul este rapid, dar scump: se folosește pentru mărfuri ușoare, urgente sau valoroase.
+## Întrebări
+? Ce leagă Canalul Suez?
++ Marea Mediterană și Marea Roșie
+- Atlanticul și Pacificul
+- Marea Neagră și Marea Egee
+= Navele nu mai ocolesc Africa.
+? Export 50, import 30. Balanța este...
++ +20
+- -20
+- 80
+= 50 - 30.
+? Cum se transportă cele mai multe mărfuri între continente?
++ pe mare
+- cu avionul
+- cu trenul
+= Costul pe tonă este mic.
+? PIB pe locuitor se obține împărțind PIB-ul la...
++ numărul de locuitori
+- suprafață
+- numărul de orașe
+= Este o medie.
+? Ce mijloc alegi pentru un medicament urgent?
++ avionul
+- vaporul
+- barja
+= Contează viteza.

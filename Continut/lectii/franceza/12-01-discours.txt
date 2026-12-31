@@ -1,0 +1,49 @@
+@materie Limba franceză
+@clasa XII
+@capitol Grammaire et expression
+# Le subjonctif, l'hypothèse et le discours indirect
+@cuvinte subjonctif, il faut que, si imparfait conditionnel, ipoteza în franceză, vorbirea indirectă în franceză, subjonctiv francez, bien que, pour que, essai argumenté, conditionnel présent
+## Pe scurt
+Subjonctivul apare după expresii de voință, necesitate, îndoială sau sentiment: il faut que tu viennes. Condiția ireală se spune cu imperfectul după si și condiționalul în cealaltă parte. În vorbirea indirectă la trecut, timpurile se schimbă.
+## Definiții
+Subjonctivul prezent se formează de la persoana a III-a plural a prezentului plus -e, -es, -e, -ions, -iez, -ent.
+Vorbirea indirectă redă spusele cuiva fără ghilimele: il dit que...
+## Formule
+Être: que je sois; avoir: que j'aie; aller: que j'aille; faire: que je fasse
+Si + présent → futur: S'il pleut, je resterai.
+Si + imparfait → conditionnel présent: Si j'avais le temps, je lirais.
+Si + plus-que-parfait → conditionnel passé: Si j'avais su, je serais venu.
+Indirect la trecut: présent → imparfait; passé composé → plus-que-parfait; futur → conditionnel
+## Exemplu rezolvat
+„Je viendrai demain”, a-t-il dit. Il a dit qu'il viendrait le lendemain.
+Viitorul devine condițional, iar demain devine le lendemain.
+## Greșeli frecvente
+După si de condiție nu se pune condiționalul: „si j'aurais” este greșit.
+Espérer que cere indicativul: j'espère que tu viendras.
+Après que cere indicativul, avant que cere subjonctivul.
+## Întrebări
+? Il faut que tu ___ patient.
++ sois
+- es
+- seras
+= Il faut que cere subjonctivul.
+? Si j'avais de l'argent, je ___.
++ voyagerais
+- voyagerai
+- voyageais
+= Imperfect după si, condițional în principală.
+? Forma corectă:
++ si j'avais
+- si j'aurais
+- si j'aurai
+= După si nu se pune condiționalul.
+? J'espère que tu ___.
++ viendras
+- viennes
+- venais
+= Espérer cere indicativul.
+? „Je suis malade.” Il a dit qu'il ___ malade.
++ était
+- est été
+- sera
+= Prezentul devine imperfect.

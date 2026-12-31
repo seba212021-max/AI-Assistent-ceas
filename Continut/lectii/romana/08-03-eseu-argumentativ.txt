@@ -1,0 +1,50 @@
+@materie Limba și literatura română
+@clasa VIII
+@capitol Redactarea textelor
+# Textul argumentativ: opinie, argumente, concluzie
+@cuvinte text argumentativ, argument, opinie, concluzie, cum scriu un text argumentativ, conectori, compunere, Evaluarea Națională, părerea mea, în primul rând, prin urmare
+## Pe scurt
+Un text argumentativ își spune părerea și o susține. Are trei părți: opinia, argumentele cu exemple și concluzia. Fiecare argument stă în paragraful lui.
+## Definiții
+Opinia este părerea ta despre temă, spusă clar de la început.
+Argumentul este motivul pentru care crezi asta.
+Exemplul arată că argumentul este adevărat.
+Conectorii leagă ideile: în primul rând, de exemplu, pe de altă parte, prin urmare.
+## Formule
+Opinie: Consider că ... / În opinia mea, ...
+Argumentul 1: În primul rând, ... De exemplu, ...
+Argumentul 2: În al doilea rând, ... Astfel, ...
+Concluzie: În concluzie, ...
+## Exemplu rezolvat
+Tema: importanța lecturii.
+Consider că lectura ne ajută să ne dezvoltăm. În primul rând, ne îmbogățește vocabularul; de exemplu, după un roman de aventuri am învățat cuvinte din navigație. În al doilea rând, ne arată cum gândesc alții, pentru că trăim alături de personaje. În concluzie, cititul merită timpul nostru.
+## Greșeli frecvente
+„Părerea mea personală” este pleonasm; ajunge „părerea mea”.
+Un exemplu fără argument nu convinge.
+Concluzia nu aduce idei noi.
+## Întrebări
+? Cu ce începe textul argumentativ?
++ cu opinia
+- cu concluzia
+- cu dialogul
+= Cititorul trebuie să știe ce susții.
+? „Prin urmare” introduce...
++ o concluzie
+- un exemplu
+- o descriere
+= Arată un rezultat.
+? Ce este un argument?
++ motivul care susține opinia
+- un personaj
+- titlul
+= Răspunde la întrebarea „de ce?”.
+? Care expresie este greșită?
++ părerea mea personală
+- părerea mea
+- consider că
+= Este pleonasm.
+? Unde se scrie fiecare argument?
++ într-un paragraf separat
+- tot textul într-un rând
+- după semnătură
+= Așa textul se urmărește ușor.

@@ -1,0 +1,49 @@
+@materie Geografie
+@clasa VII
+@capitol Continentele extraeuropene
+# Africa, Australia și Antarctica: natură și oameni
+@cuvinte Africa, Sahara, Nil, Congo, Kilimanjaro, savană, Egipt, Nigeria, Australia, Marea Barieră de Corali, canguri, aborigeni, Antarctica, calota glaciară, pinguini, Oceania, Noua Zeelandă
+## Pe scurt
+Africa este tăiată de Ecuator și are păduri tropicale, savane și cel mai mare deșert cald, Sahara. Australia este cel mai mic continent, uscat în interior. Antarctica este acoperită aproape toată de gheață și nu are locuitori permanenți.
+## Definiții
+Savana este o câmpie cu ierburi înalte și arbori rari, cu un anotimp ploios și unul secetos.
+Oaza este un loc din deșert unde apa ajunge la suprafață.
+Calota glaciară este un strat uriaș de gheață care acoperă uscatul.
+Speciile endemice trăiesc într-o singură regiune, cum sunt cangurii.
+## Formule
+Africa: circa 30 de milioane km²; Kilimanjaro, 5.895 m; Nilul, circa 6.650 km
+Australia: circa 7,7 milioane km²; capitala Canberra
+Antarctica: circa 14 milioane km²; circa 98% acoperită de gheață
+## Exemplu rezolvat
+De ce are Egiptul orașele înșirate pe malurile Nilului?
+Restul țării este deșert. Nilul aduce apă și a depus pământ roditor, deci aproape toți oamenii trăiesc în valea și în delta lui.
+## Greșeli frecvente
+Capitala Australiei este Canberra, nu Sydney.
+Pinguinii trăiesc în emisfera sudică, urșii polari în Arctica; nu se întâlnesc.
+Africa este un continent, nu o țară: are 54 de state recunoscute de ONU.
+## Întrebări
+? Care este capitala Australiei?
++ Canberra
+- Sydney
+- Melbourne
+= Sydney este cel mai mare oraș, nu capitala.
+? Care este cel mai înalt munte din Africa?
++ Kilimanjaro
+- Atlas
+- Everest
+= Are 5.895 m și se află în Tanzania.
+? Ce este savana?
++ o câmpie cu ierburi înalte și arbori rari
+- o pădure deasă
+- un ghețar
+= Are un anotimp ploios și unul secetos.
+? Unde trăiesc urșii polari?
++ în Arctica
+- în Antarctica
+- în Australia
+= În Antarctica trăiesc pinguini.
+? De ce locuiesc egiptenii lângă Nil?
++ acolo sunt apă și pământ roditor
+- acolo este mai frig
+- acolo sunt păduri
+= În rest este deșert.

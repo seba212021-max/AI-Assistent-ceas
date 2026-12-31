@@ -1,0 +1,48 @@
+@materie Limba și literatura română
+@clasa VI
+@capitol Părțile de vorbire
+# Adverbul, prepoziția, conjuncția și interjecția
+@cuvinte adverb, prepoziție, conjuncție, interjecție, părți de vorbire neflexibile, ce parte de vorbire este repede, bine, acolo, ieri, pe, la, cu, și, dar, că, vai, adverb sau adjectiv
+## Pe scurt
+Unele părți de vorbire nu își schimbă forma. Adverbul arată cum, unde sau când se petrece acțiunea. Prepoziția leagă un cuvânt de altul, conjuncția leagă cuvinte sau propoziții, iar interjecția redă o emoție sau un sunet.
+## Definiții
+Adverbul stă de obicei lângă verb: vorbește repede, vine mâine, stă acolo.
+Prepoziția: la, pe, cu, din, pentru, fără, despre.
+Conjuncția coordonatoare: și, dar, sau, deci. Conjuncția subordonatoare: că, să, dacă, deoarece.
+Interjecția: vai, of, hai, trosc.
+## Formule
+Adverb de mod: bine, repede; de loc: aici, sus; de timp: azi, mereu
+Grade de comparație: repede, mai repede, cel mai repede, foarte repede
+## Exemplu rezolvat
+Ce parte de vorbire este „frumos”?
+În „un tablou frumos” determină un substantiv, deci este adjectiv. În „cântă frumos” determină un verb, deci este adverb.
+## Greșeli frecvente
+Adverbul nu se acordă: „noi-născuți” este greșit, corect: nou-născuți.
+Se spune „cei mai bine pregătiți elevi”, nu „cei mai buni pregătiți”.
+Conjuncția „ci” se scrie într-un cuvânt și apare după o negație: nu azi, ci mâine.
+## Întrebări
+? Ce parte de vorbire este „repede” în „aleargă repede”?
++ adverb
+- adjectiv
+- substantiv
+= Determină verbul „aleargă”.
+? Care este prepoziție?
++ despre
+- dar
+- mereu
+= „Dar” este conjuncție, „mereu” este adverb.
+? „Vai!” este...
++ interjecție
+- conjuncție
+- verb
+= Exprimă o emoție.
+? Forma corectă:
++ copii nou-născuți
+- copii noi-născuți
+- copii noii născuți
+= Adverbul „nou” nu se acordă.
+? În „scrie frumos”, „frumos” este...
++ adverb
+- adjectiv
+- pronume
+= Arată cum scrie.

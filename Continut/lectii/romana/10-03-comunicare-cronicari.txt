@@ -1,0 +1,49 @@
+@materie Limba și literatura română
+@clasa X
+@capitol Începuturile literaturii române
+# Cronicarii și Școala Ardeleană
+@cuvinte cronicari, Grigore Ureche, Miron Costin, Ion Neculce, O samă de cuvinte, Letopisețul Țării Moldovei, Școala Ardeleană, Gheorghe Șincai, Petru Maior, Samuil Micu, Ion Budai-Deleanu, Țiganiada, Scrisoarea lui Neacșu, Dosoftei, Coresi
+## Pe scurt
+Primul text românesc păstrat și datat este Scrisoarea lui Neacșu, din 1521. În secolele XVII-XVIII, cronicarii moldoveni au scris istoria țării în română. La sfârșitul secolului al XVIII-lea, Școala Ardeleană a susținut originea latină a românilor și a limbii.
+## Definiții
+Cronica, numită și letopiseț, povestește întâmplările în ordinea anilor.
+Școala Ardeleană a fost mișcarea învățaților români din Transilvania, legată de iluminism.
+Iluminismul punea preț pe rațiune și pe educația poporului.
+## Cronologie
+1521: Scrisoarea lui Neacșu din Câmpulung
+1559-1581: Coresi tipărește cărți în română, la Brașov
+1673: Dosoftei publică Psaltirea în versuri
+1688: Biblia de la București
+1791: Supplex Libellus Valachorum cere drepturi pentru românii din Transilvania
+## Exemplu rezolvat
+Prin ce se deosebesc cei trei cronicari moldoveni?
+Grigore Ureche are portrete scurte, precum cel al lui Ștefan cel Mare. Miron Costin este cărturar și meditează la soartă. Ion Neculce povestește viu, aproape de vorbirea populară, iar „O samă de cuvinte” cuprinde 42 de legende.
+## Greșeli frecvente
+Scrisoarea lui Neacșu este un text practic, nu literar: anunță mișcările turcilor.
+Ion Budai-Deleanu, autorul „Țiganiadei”, face parte din Școala Ardeleană, nu dintre cronicari.
+## Întrebări
+? Din ce an este Scrisoarea lui Neacșu?
++ 1521
+- 1688
+- 1848
+= Este cel mai vechi text românesc datat păstrat.
+? Cine a scris „O samă de cuvinte”?
++ Ion Neculce
+- Grigore Ureche
+- Petru Maior
+= Sunt 42 de legende.
+? Ce a susținut Școala Ardeleană?
++ originea latină a românilor
+- originea slavă a românilor
+- renunțarea la limba română
+= Argumentele erau istorice și lingvistice.
+? Cine a scris „Țiganiada”?
++ Ion Budai-Deleanu
+- Miron Costin
+- Dosoftei
+= Este o epopee comică.
+? Ce este un letopiseț?
++ o cronică
+- o poezie
+- o piesă de teatru
+= Povestește faptele pe ani.

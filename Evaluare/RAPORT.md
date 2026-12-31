@@ -1,6 +1,6 @@
 # Raport de evaluare
 
-Ultima actualizare: 31 decembrie 2026. Conținut măsurat: 324 de lecții (clasele V-XII și un început de facultate), Constituția (156 de articole) și, separat, același conținut împreună cu Wikipedia în română completă (540.013 articole, 2.142.125 de pasaje, 1,18 GB). Totul a rulat pe Linux, **nimic pe ceas**.
+Ultima actualizare: 31 decembrie 2026. Conținut măsurat: 334 de lecții (clasele V-XII și un început de facultate), Constituția (156 de articole) și, separat, același conținut împreună cu Wikipedia în română completă (540.013 articole, 2.142.125 de pasaje, 1,18 GB). Totul a rulat pe Linux, **nimic pe ceas**.
 
 ## Cât de bună este căutarea
 
@@ -35,11 +35,13 @@ Ce s-a schimbat: șabloanele Wikipedia cu numere și date nu se mai pierd la ext
 
 | Seturi | Întrebări | Doar lecțiile | Cu Wikipedia |
 | --- | ---: | ---: | ---: |
-| Pe materii, legislație și întrebări naturale (seturile 1-5 au intrat aici) | 747 | 740 (99%) | 737 (99%) |
+| Pe materii, legislație și întrebări naturale (seturile 1-5 au intrat aici) | 747 | 741 (99%) | 738 (99%) |
 | Setul 6, după corecturi | 63 | 61 (97%) | 59 (94%) |
 | Cultură generală (`enciclopedie.txt`) | 60 | - | 53 (88%) |
 | O valoare anume (`infocasete.txt`), articolul corect | 25 | - | 25 (100%) |
 | Fără răspuns, refuzate corect | 174 | 171 (98%) | 154 (89%) |
+
+Când apare o lecție nouă care răspunde la o întrebare veche, titlul ei se adaugă la răspunsurile acceptate (ultima dată la două întrebări: rezistența în serie și felul cuvântului „repede”).
 
 În total sunt 1.069 de întrebări: 895 cu răspuns (inclusiv calculele) și 174 fără. Cu pachetul în engleză adăugat, rezultatele rămân aceleași.
 

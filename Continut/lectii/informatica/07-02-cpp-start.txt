@@ -1,0 +1,56 @@
+@materie Informatică
+@clasa VII
+@capitol Algoritmi și programare
+# Primii pași în programare: variabile, decizii și repetări
+@cuvinte variabilă, if, while, for, print, input, primul program, Python începător, C++ începător, structuri de control, Hello World, scratch, buclă, indentare, cum învăț programare
+## Pe scurt
+Un program citește date, le prelucrează și afișează un rezultat. Variabila ține minte o valoare. Cu if programul alege, iar cu for și while repetă. În Python, spațiile de la începutul rândului arată ce instrucțiuni stau împreună.
+## Definiții
+Variabila este un nume dat unei valori păstrate în memorie.
+Decizia execută instrucțiuni doar dacă o condiție este adevărată.
+Bucla repetă instrucțiuni.
+Indentarea este spațiul de la începutul rândului.
+## Formule
+Citire: n = int(input())
+Afișare: print("Salut")
+Rest: 7 % 2 este 1; cât întreg: 7 // 2 este 3
+Repetare de 5 ori: for i in range(5):
+## Exemplu rezolvat
+Suma numerelor de la 1 la n:
+n = int(input())
+s = 0
+for i in range(1, n + 1):
+    s = s + i
+print(s)
+Pentru n = 4, s devine 1, 3, 6, 10. Se afișează 10.
+## Greșeli frecvente
+= dă o valoare, == compară.
+range(5) dă 0, 1, 2, 3, 4, deci fără 5.
+input() dă text; pentru calcule folosește int().
+Un while a cărui condiție rămâne adevărată nu se mai oprește.
+## Întrebări
+? Ce afișează print(7 % 3)?
++ 1
+- 2
+- 3
+= Este restul împărțirii.
+? Cum verifici dacă a este egal cu 5?
++ if a == 5:
+- if a = 5:
+- a equals 5
+= Două semne egal compară.
+? Ce numere dă range(3)?
++ 0, 1, 2
+- 1, 2, 3
+- 0, 1, 2, 3
+= Începe de la 0 și se oprește înainte de 3.
+? Ce face int("12")?
++ transformă textul în numărul 12
+- afișează 12
+- împarte la 12
+= Apoi se pot face calcule.
+? Ce este o buclă?
++ o repetare de instrucțiuni
+- o variabilă
+- o eroare
+= De exemplu for sau while.
