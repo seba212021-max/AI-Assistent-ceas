@@ -9,6 +9,7 @@ Aplicație în limba română pentru Apple Watch Series 10 (46 mm), gândită s�
 | Ce este gata și ce urmează | [PLAN.md](PLAN.md) |
 | Ce lecții există | [COVERAGE.md](COVERAGE.md) |
 | Cât de bine răspunde | [Evaluare/RAPORT.md](Evaluare/RAPORT.md) |
+| Ce model AI a fost ales și de ce e oprit | [Evaluare/model/RAPORT.md](Evaluare/model/RAPORT.md) |
 
 ## Instalare
 
@@ -58,10 +59,10 @@ Cu un Apple ID gratuit, aplicația merge 7 zile. WatchBridge are reînnoire auto
 ## Limite cunoscute
 
 - **Conținut:** există 324 de lecții, pentru clasele V-XII și un început de facultate, la o parte dintre materii, și 5.724 de fapte interesante din Wikipedia. Din legislație există doar Constituția. Lipsesc codurile și cea mai mare parte din facultate. Pachetul Wikipedia este construit, dar nepublicat.
-- **Căutare:** pe întrebări nevăzute găsește textul potrivit în 8 cazuri din 10 doar cu lecțiile și în 9 din 10 cu Wikipedia descărcată (60 de întrebări). Când nu există răspuns, refuză doar în 3 cazuri din 4.
+- **Căutare:** pe cele mai noi 120 de întrebări nevăzute, textul potrivit apare în primele 5 rezultate în 9 cazuri din 10, dar pe întrebări mai libere a fost și 8 din 10. Când nu există răspuns, refuză corect în circa 9 cazuri din 10 cu lecțiile și în 8 din 10 cu Wikipedia; în rest arată un text care nu răspunde la întrebare.
 - **AI:** modelele mici încercate greșesc des în română, așa că AI-ul este oprit din start și marcat experimental. Aplicația arată direct textul din sursă.
 - **Memorie:** limita de memorie a ceasului nu este documentată de Apple; ecranul **Diagnostic** o măsoară.
-- **Dictarea în română cere internet.** Offline se scrie de la tastatură.
+- **Dictarea în română cere internet.** Offline se scrie de la tastatură. Recunoașterea vocală offline a fost încercată și nu a trecut testele ([raport](Evaluare/voce/RAPORT.md)).
 
 ## Pentru dezvoltare
 
