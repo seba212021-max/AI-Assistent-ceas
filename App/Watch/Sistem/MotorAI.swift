@@ -47,9 +47,9 @@ final class MotorAI: @unchecked Sendable {
             opreste.withLock { $0 = false }
             flux.onTermination = { [weak self] r in if case .cancelled = r { self?.cereOprire() } }
             coada.async { [self] in
-                guard let m else { return flux.finish(throwing: EroareMotor(mesaj: "Modelul nu e încărcat.")) }
+                guard let m else { return flux.finish(throwing: EroareMotor(mesaj: "The model is not loaded.")) }
                 var buf = [CChar](repeating: 0, count: 4 * (sistem.utf8.count + mesaj.utf8.count) + 2048)
-                guard motor_format(m, sistem, mesaj, &buf, Int32(buf.count)) > 0 else { return flux.finish(throwing: EroareMotor(mesaj: "Întrebarea e prea lungă.")) }
+                guard motor_format(m, sistem, mesaj, &buf, Int32(buf.count)) > 0 else { return flux.finish(throwing: EroareMotor(mesaj: "The question is too long.")) }
                 final class Cutie { let flux: AsyncThrowingStream<Eveniment, Error>.Continuation; let stop: OSAllocatedUnfairLock<Bool>; init(_ f: AsyncThrowingStream<Eveniment, Error>.Continuation, _ s: OSAllocatedUnfairLock<Bool>) { flux = f; stop = s } }
                 let cutie = Cutie(flux, opreste)
                 var s = motor_stat()
@@ -65,8 +65,8 @@ final class MotorAI: @unchecked Sendable {
                 case 0:
                     flux.yield(.gata(Statistica(tokeniPrompt: Int(s.tokeni_prompt), tokeniRaspuns: Int(s.tokeni_raspuns), secundePrompt: s.secunde_prompt, secundeRaspuns: s.secunde_raspuns, oprit: s.oprit)))
                     flux.finish()
-                case 1: flux.finish(throwing: EroareMotor(mesaj: "Textul nu încape în memoria modelului."))
-                default: flux.finish(throwing: EroareMotor(mesaj: "Modelul s-a oprit cu o eroare."))
+                case 1: flux.finish(throwing: EroareMotor(mesaj: "The text does not fit in the model's memory."))
+                default: flux.finish(throwing: EroareMotor(mesaj: "The model stopped with an error."))
                 }
             }
         }

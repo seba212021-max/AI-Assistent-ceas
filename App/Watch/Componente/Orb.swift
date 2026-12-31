@@ -70,7 +70,7 @@ struct Orb: View {
         .accessibilityElement().accessibilityLabel(eticheta)
     }
 
-    private var eticheta: String { switch stare { case .asteapta: "Asistentul așteaptă"; case .cauta: "Caută"; case .gandeste: "Se gândește"; case .raspunde: "Răspunde"; case .nuStie: "Nu știe"; case .actualizeaza: "Se actualizează" } }
+    private var eticheta: String { switch stare { case .asteapta: "Assistant is waiting"; case .cauta: "Searching"; case .gandeste: "Thinking"; case .raspunde: "Answering"; case .nuStie: "Does not know"; case .actualizeaza: "Updating" } }
 
     private func culoare(_ v: SIMD3<Double>, _ a: Double = 1) -> Color { Color(.sRGB, red: v.x, green: v.y, blue: v.z, opacity: a) }
 

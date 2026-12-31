@@ -33,10 +33,10 @@ struct RandSchimb: View {
                 if ultimul { Orb(stare: model.orb, simplu: model.genereaza).frame(width: 46, height: 46) }
                 Text(s.intrebare).font(.system(.footnote, design: .rounded, weight: .medium)).foregroundStyle(.secondary).lineLimit(3)
             }
-            if !s.corecturi.isEmpty { Text("Am căutat și: \(s.corecturi.values.sorted().joined(separator: ", "))").font(.caption2).foregroundStyle(.tertiary) }
-            if s.text.isEmpty { Text("Caut…").font(.footnote).foregroundStyle(.secondary) } else { raspuns }
+            if !s.corecturi.isEmpty { Text("Also searched: \(s.corecturi.values.sorted().joined(separator: ", "))").font(.caption2).foregroundStyle(.tertiary) }
+            if s.text.isEmpty { Text("Searching…").font(.footnote).foregroundStyle(.secondary) } else { raspuns }
             if model.genereaza, ultimul {
-                Button { model.opreste(); model.pune(.asteapta) } label: { Pastila(text: "Oprește", simbol: "stop.fill", culoare: Color(hex: 0xFF5D73)) }.buttonStyle(Apasat())
+                Button { model.opreste(); model.pune(.asteapta) } label: { Pastila(text: "Stop", simbol: "stop.fill", culoare: Color(hex: 0xFF5D73)) }.buttonStyle(Apasat())
             }
             if s.gata { actiuni }
         }
@@ -62,29 +62,29 @@ struct RandSchimb: View {
             }.font(.caption2).padding(.horizontal, 4)
         }
         if s.fel == .necunoscut, !s.apropiate.isEmpty {
-            Text("Subiecte apropiate").font(.system(.footnote, design: .rounded, weight: .semibold)).foregroundStyle(.secondary)
-            ForEach(s.apropiate) { f in NavigationLink(value: f) { Rand(titlu: f.titlu, detaliu: f.materie, simbol: f.tema.simbol, culoare: f.tema.culoare) }.buttonStyle(Apasat()) }
+            Text("Related topics").font(.system(.footnote, design: .rounded, weight: .semibold)).foregroundStyle(.secondary)
+            ForEach(s.apropiate) { f in NavigationLink(value: f) { Rand(titlu: f.titlu, detaliu: Interfata.materie(f.materie), simbol: f.tema.simbol, culoare: f.tema.culoare) }.buttonStyle(Apasat()) }
         }
     }
     private func eticheta(_ f: FisaDocument) -> String {
-        let cum = f.tip == .lege ? "Text exact" : s.fel == .model ? "Formulat de AI din sursă" : "Text din sursă"
-        return [cum, f.sursa.nume, f.data.isEmpty ? "" : "versiunea \(f.data)"].filter { !$0.isEmpty }.joined(separator: " · ")
+        let cum = f.tip == .lege ? "Exact text" : s.fel == .model ? "Worded by AI from the source" : "Text from the source"
+        return [cum, f.sursa.nume, f.data.isEmpty ? "" : "version \(f.data)"].filter { !$0.isEmpty }.joined(separator: " · ")
     }
 
     @ViewBuilder private var actiuni: some View {
         if let p = s.gasite.first?.pasaj {
             if p.fisa.tip != .lege {
                 HStack(spacing: 6) {
-                    Button { model.altfel(s, .simplu) } label: { Pastila(text: "Mai simplu", simbol: "face.smiling", culoare: culoare) }
-                    Button { model.altfel(s, .detalii) } label: { Pastila(text: "Detalii", simbol: "text.alignleft", culoare: culoare) }
+                    Button { model.altfel(s, .simplu) } label: { Pastila(text: "Simpler", simbol: "face.smiling", culoare: culoare) }
+                    Button { model.altfel(s, .detalii) } label: { Pastila(text: "Details", simbol: "text.alignleft", culoare: culoare) }
                 }.buttonStyle(Apasat())
             }
             HStack(spacing: 6) {
-                NavigationLink(value: p) { Pastila(text: "Vezi sursa", simbol: "doc.text") }.buttonStyle(Apasat())
-                if Voce.comuna.disponibila { Button { Voce.comuna.comuta(s.text) } label: { Pastila(text: "Ascultă", simbol: "speaker.wave.2.fill") }.buttonStyle(Apasat()) }
+                NavigationLink(value: p) { Pastila(text: "View source", simbol: "doc.text") }.buttonStyle(Apasat())
+                if Voce.comuna.disponibila { Button { Voce.comuna.comuta(s.text) } label: { Pastila(text: "Listen", simbol: "speaker.wave.2.fill") }.buttonStyle(Apasat()) }
             }
             ForEach(s.gasite.dropFirst().prefix(3)) { g in
-                if g.pasaj.fisa.id != p.fisa.id { NavigationLink(value: g.pasaj) { Rand(titlu: g.pasaj.fisa.titlu, detaliu: g.pasaj.fisa.materie, simbol: g.pasaj.fisa.tema.simbol, culoare: g.pasaj.fisa.tema.culoare) }.buttonStyle(Apasat()) }
+                if g.pasaj.fisa.id != p.fisa.id { NavigationLink(value: g.pasaj) { Rand(titlu: g.pasaj.fisa.titlu, detaliu: Interfata.materie(g.pasaj.fisa.materie), simbol: g.pasaj.fisa.tema.simbol, culoare: g.pasaj.fisa.tema.culoare) }.buttonStyle(Apasat()) }
             }
         }
     }
@@ -100,17 +100,17 @@ struct EcranSursa: View {
                 if !pasaj.titlu.isEmpty, pasaj.titlu != pasaj.fisa.titlu { Text(pasaj.titlu).font(.system(.footnote, design: .rounded, weight: .semibold)).foregroundStyle(.secondary) }
                 TextLectie(text: pasaj.text, culoare: pasaj.fisa.tema.culoare)
                 InfoSursa(f: pasaj.fisa)
-                NavigationLink(value: pasaj.fisa) { Pastila(text: "Deschide tot", simbol: "book", culoare: pasaj.fisa.tema.culoare) }.buttonStyle(Apasat())
+                NavigationLink(value: pasaj.fisa) { Pastila(text: "Open all", simbol: "book", culoare: pasaj.fisa.tema.culoare) }.buttonStyle(Apasat())
             }.padding(.horizontal, 6).padding(.bottom, 10)
-        }.navigationTitle("Sursa")
+        }.navigationTitle("Source")
     }
 }
 struct InfoSursa: View {
     let f: FisaDocument
     var body: some View {
         VStack(alignment: .leading, spacing: 2) {
-            Text("Sursa: \(f.sursa.nume)"); Text("Licență: \(f.sursa.licenta)")
-            if !f.data.isEmpty { Text("Versiunea din \(f.data)") }
+            Text("Source: \(f.sursa.nume)"); Text("License: \(f.sursa.licenta)")
+            if !f.data.isEmpty { Text("Version from \(f.data)") }
             if !f.url.isEmpty { Text(f.url).lineLimit(3) }
         }.font(.caption2).foregroundStyle(.secondary).padding(.top, 4)
     }

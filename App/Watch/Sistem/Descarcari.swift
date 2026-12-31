@@ -83,16 +83,16 @@ final class Descarcari: NSObject {
         let c = WKInterfaceDevice.current(); c.isBatteryMonitoringEnabled = true
         let peIncarcator = c.batteryState == .charging || c.batteryState == .full
         return peIncarcator
-            ? "Ceasul e pe încărcător. Lasă-l acolo, pe Wi-Fi: descărcarea continuă și cu ecranul stins."
-            : "Ceasul nu e pe încărcător. Pune-l la încărcat, pe Wi-Fi, înainte să pornești: descărcarea consumă multă baterie."
+            ? "The watch is charging. Leave it there, on Wi-Fi: the download continues with the screen off."
+            : "The watch is not charging. Put it on the charger, on Wi-Fi, before you start: the download uses a lot of battery."
     }
 
     /// Doar pentru capturile din simulator: o listă de pachete inventată, fără rețea și fără scriere pe disc.
     func demonstratie(activ: Bool) {
         func p(_ id: String, _ nume: String, _ fel: PachetLa.Fel, _ mb: Int) -> PachetLa { PachetLa(id: id, nume: nume, fel: fel, versiune: "demo", octeti: mb * 1_000_000, sha256: "", recomandat: false, parti: []) }
-        manifest = Manifest(data: "2026-12-31", pachete: [p("demo-ro", "Wikipedia în română", .date, 1000), p("demo-en", "Articole esențiale în engleză", .date, 48), p("demo-model", "Model AI (experimental)", .model, 250)],
+        manifest = Manifest(data: "2026-12-31", pachete: [p("demo-ro", "Wikipedia in Romanian", .date, 1000), p("demo-en", "Wikipedia in English, essentials", .date, 48), p("demo-model", "AI model (experimental)", .model, 250)],
                             noutati: [Noutate(data: "2026-12-31", titlu: "Exemplu de noutate", materie: "Istorie")])
-        if activ { stare = .activ; acum = "Wikipedia în română"; total = 1_000_000_000; descarcati = 420_000_000 }
+        if activ { stare = .activ; acum = "Wikipedia in Romanian"; total = 1_000_000_000; descarcati = 420_000_000 }
     }
 
     // MARK: Pornire, pauză, reluare
@@ -158,7 +158,7 @@ final class Descarcari: NSObject {
         let c = id.split(separator: "|")
         guard c.count == 2, let i = Int(c[1]), let p = coada.first(where: { $0.fisier == c[0] }) ?? manifest?.pachete.first(where: { $0.fisier == c[0] }), p.parti.indices.contains(i) else { try? FileManager.default.removeItem(at: fisier); return }
         do {
-            guard cod == 200 else { try? FileManager.default.removeItem(at: fisier); throw EroareDate.retea("Serverul a răspuns \(cod).") }
+            guard cod == 200 else { try? FileManager.default.removeItem(at: fisier); throw EroareDate.retea("The server answered \(cod).") }
             try depozit.primeste(p, i, fisier)
             descarcati = coada.reduce(0) { $0 + depozit.progres($1) }
             if try depozit.lipsa(p).isEmpty { instaleaza(p) }

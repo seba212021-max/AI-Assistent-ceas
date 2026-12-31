@@ -41,10 +41,10 @@ public enum EroareDate: Error, Equatable, LocalizedError {
     case spatiu(lipsesc: Int), corupt(String), retea(String), manifest(String)
     public var errorDescription: String? {
         switch self {
-        case .spatiu(let n): "Nu e destul loc pe ceas. Mai trebuie \(Marime.text(n))."
-        case .corupt(let f): "Fișierul \(f) a ajuns stricat. Se descarcă din nou."
-        case .retea(let m): "Conexiune întreruptă. \(m)"
-        case .manifest(let m): "Lista de date nu poate fi citită. \(m)"
+        case .spatiu(let n): "Not enough space on the watch. You need \(Marime.text(n)) more."
+        case .corupt(let f): "The file \(f) arrived damaged. It will be downloaded again."
+        case .retea(let m): "Connection interrupted. \(m)"
+        case .manifest(let m): "The data list cannot be read. \(m)"
         }
     }
 }
@@ -52,7 +52,7 @@ public enum EroareDate: Error, Equatable, LocalizedError {
 public enum Marime {
     public static func text(_ n: Int) -> String {
         let d = Double(n)
-        return (d >= 1e9 ? String(format: "%.2f GB", d / 1e9) : d >= 1e6 ? String(format: "%.0f MB", d / 1e6) : String(format: "%.0f kB", max(d / 1e3, n > 0 ? 1 : 0))).replacingOccurrences(of: ".", with: ",")
+        return (d >= 1e9 ? String(format: "%.2f GB", d / 1e9) : d >= 1e6 ? String(format: "%.0f MB", d / 1e6) : String(format: "%.0f kB", max(d / 1e3, n > 0 ? 1 : 0)))
     }
 }
 
@@ -227,7 +227,7 @@ public final class Depozit: @unchecked Sendable {
     public func primeste(_ p: PachetLa, _ i: Int, _ fisier: URL) throws {
         try blocat {
             let q = p.parti[i]
-            guard marime(fisier) == q.octeti, try Suma.fisier(fisier) == q.sha256 else { try? fm.removeItem(at: fisier); throw EroareDate.corupt("\(p.nume), bucata \(i + 1)") }
+            guard marime(fisier) == q.octeti, try Suma.fisier(fisier) == q.sha256 else { try? fm.removeItem(at: fisier); throw EroareDate.corupt("\(p.nume), part \(i + 1)") }
             var n = try stare(p)
             guard i >= n else { try? fm.removeItem(at: fisier); return }
             try? fm.removeItem(at: bucata(p, i))
@@ -247,7 +247,7 @@ public final class Depozit: @unchecked Sendable {
     /// Ultimul pas: suma întregului fișier, deschiderea lui de probă, apoi comutarea. Versiunea veche dispare doar la sfârșit.
     public func instaleaza(_ p: PachetLa, proba: (URL) throws -> Bool = Depozit.proba) throws {
         try blocat {
-            guard try lipsa(p).isEmpty else { throw EroareDate.retea("Descărcare neterminată.") }
+            guard try lipsa(p).isEmpty else { throw EroareDate.retea("Download not finished.") }
             let f = intreg(p)
             guard marime(f) == p.octeti, try Suma.fisier(f) == p.sha256, try proba(f) else { try? fm.removeItem(at: dosar(p)); throw EroareDate.corupt(p.nume) }
             let tinta = pachete.appendingPathComponent(p.fisier)
@@ -296,7 +296,7 @@ public struct TransportURL: Transport {
         let (f, r) = try await sesiune.download(from: url)
         try FileManager.default.moveItem(at: f, to: t)
         #endif
-        if let c = (r as? HTTPURLResponse)?.statusCode, c != 200 { try? FileManager.default.removeItem(at: t); throw EroareDate.retea("Serverul a răspuns \(c).") }
+        if let c = (r as? HTTPURLResponse)?.statusCode, c != 200 { try? FileManager.default.removeItem(at: t); throw EroareDate.retea("The server answered \(c).") }
         return t
     }
 }
@@ -311,8 +311,8 @@ public struct Descarcator: Sendable {
         let f: URL
         do { f = try await transport.adu(u) } catch let e as EroareDate { throw e } catch { throw EroareDate.retea(error.localizedDescription) }
         defer { try? FileManager.default.removeItem(at: f) }
-        guard let m = try? JSONDecoder().decode(Manifest.self, from: Data(contentsOf: f)) else { throw EroareDate.manifest("Format greșit.") }
-        guard m.schema <= Manifest.schema else { throw EroareDate.manifest("Instalează versiunea nouă a aplicației.") }
+        guard let m = try? JSONDecoder().decode(Manifest.self, from: Data(contentsOf: f)) else { throw EroareDate.manifest("Wrong format.") }
+        guard m.schema <= Manifest.schema else { throw EroareDate.manifest("Install the new version of the app.") }
         return m
     }
 

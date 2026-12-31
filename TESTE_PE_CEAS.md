@@ -7,8 +7,8 @@ Aceste lucruri nu pot fi verificate în simulator. **Niciunul nu a fost făcut �
 | Nr. | Ce faci | Ce trebuie să vezi | Rezultat |
 | --- | --- | --- | --- |
 | 1 | Instalezi cu WatchBridge și un Apple ID gratuit | Asistent apare pe ceas și pornește | |
-| 2 | Deschizi **Setări > Diagnostic** și citești „Limita sistemului” | O valoare în MB. Trimite-o: de ea depinde alegerea modelului | |
-| 3 | În Diagnostic, la Model, cauți mesajul „Procesorul nu are instrucțiunile necesare” | Mesajul nu apare | |
+| 2 | Deschizi **Settings > Diagnostic** și citești „System limit” | O valoare în MB. Trimite-o: de ea depinde alegerea modelului | |
+| 3 | În Diagnostic, la Model, cauți mesajul „The processor lacks the instructions” | Mesajul nu apare | |
 | 4 | Pornești modul avion și întrebi „ce este mitoza” | Răspuns și sursă, fără internet | |
 | 5 | Întrebi „cine a câștigat meciul de aseară” | „Nu am informația asta” | |
 | 6 | Scrii cu tastatura, fără diacritice | Merge și offline | |
@@ -16,19 +16,19 @@ Aceste lucruri nu pot fi verificate în simulator. **Niciunul nu a fost făcut �
 | 8 | Aștepți 7 zile și reînnoiești | Favoritele și istoricul sunt încă acolo | |
 | 9 | Derulezi listele cu Digital Crown și privești orbul un minut | Mișcare fluidă, ceasul nu se încălzește | |
 | 10 | Cobori mâna, apoi o ridici | Animația s-a oprit și repornește | |
-| 11 | Cu o voce română instalată pe ceas, apeși **Ascultă** sub un răspuns | Răspunsul este citit în română. Fără voce română, butonul nu apare | |
+| 11 | Cu o voce română instalată pe ceas, apeși **Listen** sub un răspuns | Răspunsul este citit în română. Fără voce română, butonul nu apare | |
 
 ## După publicarea modelelor
 
-Sunt două, amândouă experimentale. Instalează întâi LFM2.5 350M (pentru el există o cifră de comparat: 267 MB pe Series 11), fă testul, șterge-l din **Date**, apoi repetă cu Bonsai 1.7B, care răspunde mai bine.
+Sunt două, amândouă experimentale. Instalează întâi LFM2.5 350M (pentru el există o cifră de comparat: 267 MB pe Series 11), fă testul, șterge-l din **Data**, apoi repetă cu Bonsai 1.7B, care răspunde mai bine.
 
 | Nr. | Ce faci | Ce trebuie să vezi | LFM2.5 350M | Bonsai 1.7B |
 | --- | --- | --- | --- | --- |
-| 12 | **Diagnostic > Test de memorie** | Testul se termină. Vârful este sub 260 MB | | |
+| 12 | **Diagnostic > Memory test** | Testul se termină. Vârful este sub 260 MB | | |
 | 13 | Dacă aplicația se închide la test, o deschizi și revii în Diagnostic | Scrie la ce pas s-a oprit | | |
-| 14 | Pornești „Formulare cu AI” și pui 10 întrebări la rând | Notezi viteza (tokeni/s) și starea termică | | |
-| 15 | Apeși oprirea în timpul răspunsului | Textul se oprește imediat | | |
-| 16 | Dacă aplicația se închide în timpul unui răspuns, o deschizi din nou | „Formulare cu AI” s-a oprit singură, iar Diagnostic spune de ce | | |
+| 14 | Pornești „AI wording” și pui 10 întrebări la rând | Notezi viteza (tokens/s) și starea termică | | |
+| 15 | Apeși **Stop** în timpul răspunsului | Textul se oprește imediat | | |
+| 16 | Dacă aplicația se închide în timpul unui răspuns, o deschizi din nou | „AI wording” s-a oprit singură, iar Diagnostic spune de ce | | |
 
 ## După publicarea pachetelor mari
 
@@ -42,20 +42,20 @@ Sunt două, amândouă experimentale. Instalează întâi LFM2.5 350M (pentru el
 
 ## Testul de rezistență
 
-Fă-l întâi fără AI, apoi, după publicarea modelelor, cu „Formulare cu AI” pornit. Înainte: ceasul descărcat de pe încărcător și ținut la mână, nivelul bateriei între 60% și 90%, nicio altă aplicație pornită.
+Fă-l întâi fără AI, apoi, după publicarea modelelor, cu „AI wording” pornit. Înainte: ceasul descărcat de pe încărcător și ținut la mână, nivelul bateriei între 60% și 90%, nicio altă aplicație pornită.
 
 ### 20 de întrebări la rând
 
 Pune-le una după alta, fără pauză: ce este mitoza, ce este fotosinteza, ce este un silogism, legea lui Ohm, teorema lui Pitagora, ce este un atom, cine a fost Mihai Viteazul, ce este inflația, ce este o metaforă, ce este ADN-ul, 15% din 240, x²-9=0, 5 km în m, ce este un algoritm, Marea Unire, ce este democrația, clima României, ce este un acid, ce este memoria, ce este un vector.
 
-Bateria o citești din Centrul de control, restul din **Setări > Diagnostic**.
+Bateria o citești din Centrul de control, restul din **Settings > Diagnostic**.
 
 | Nr. | Ce notezi | Fără AI | Cu AI |
 | --- | --- | --- | --- |
-| 22 | Memoria „Folosită” înainte și după cele 20 de întrebări | | |
-| 23 | Memoria „Vârf” la final. Cu AI, ținta este sub 260 MB | | |
+| 22 | Memoria „Used” înainte și după cele 20 de întrebări | | |
+| 23 | Memoria „Peak” la final. Cu AI, ținta este sub 260 MB | | |
 | 24 | Temperatura din Diagnostic la întrebările 1, 10 și 20 și dacă ceasul s-a încălzit la mână | | |
-| 25 | Cât durează răspunsul la întrebările 1 și 20 (și tokeni/s, cu AI) | | |
+| 25 | Cât durează răspunsul la întrebările 1 și 20 (și tokens/s, cu AI) | | |
 | 26 | Bateria înainte și după, plus câte minute a durat | | |
 | 27 | Dacă aplicația s-a închis singură și la a câta întrebare | | |
 
@@ -64,7 +64,7 @@ Bateria o citești din Centrul de control, restul din **Setări > Diagnostic**.
 | Nr. | Ce faci | Ce trebuie să vezi | Rezultat |
 | --- | --- | --- | --- |
 | 28 | Pornești modul avion, închizi aplicația de tot, o redeschizi și pui 5 dintre întrebările de mai sus | Răspunsuri cu sursă, fără mesaj de eroare despre internet | |
-| 29 | În mod avion, apeși **Actualizează informațiile** | Un mesaj clar că nu e internet. Datele vechi merg în continuare | |
+| 29 | În mod avion, apeși **Update information** | Un mesaj clar că nu e internet. Datele vechi merg în continuare | |
 | 30 | Sub 20% baterie, pui 5 întrebări, apoi repeți cu modul consum redus pornit | Răspunde la toate. Notezi dacă e mai lent | |
 | 31 | Pui o întrebare și cobori imediat mâna. O ridici după 10 secunde | Răspunsul e întreg sau continuă; aplicația nu s-a închis | |
 | 32 | La fel, dar o ridici după 2 minute | Conversația e tot acolo | |

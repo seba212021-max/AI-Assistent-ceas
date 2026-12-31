@@ -26,7 +26,7 @@ do {
     case "lectii" where a.count == 4:   // lectii <dosar> <iesire.db> <versiune>
         let l = try lectii(a[1], a[3])
         var chei = Set<String>(); for d in l where !chei.insert(d.cheie).inserted { oprit("cheie dublă: \(d.cheie)") }
-        let k = try Constructor(cale: a[2], id: "lectii", nume: "Lecții", versiune: a[3], prioritate: 0.12, mostre: l.compactMap { $0.sectiuni.first?.text })
+        let k = try Constructor(cale: a[2], id: "lectii", nume: "Lessons", versiune: a[3], prioritate: 0.12, mostre: l.compactMap { $0.sectiuni.first?.text })
         for d in l { try k.adauga(d) }
         if let t = try? String(contentsOfFile: a[1] + "/../frecvente.txt", encoding: .utf8) { try k.fundal(t) }
         if let t = try? String(contentsOfFile: a[1] + "/../vecini.txt", encoding: .utf8) { try k.vecini(t) }

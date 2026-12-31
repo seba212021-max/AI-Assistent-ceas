@@ -63,7 +63,7 @@ final class Model {
         descarcari = Descarcari(depozit: depozit)
         descarcari.laInstalare = { [weak self] in Task { await self?.deschideDatele() } }
         urmaresteMemoria()
-        if inchisa { motivFaraAI = "Aplicația s-a închis data trecută cât lucra modelul, probabil din lipsă de memorie." }
+        if inchisa { motivFaraAI = "The app was closed last time while the model was working, probably out of memory." }
     }
 
     /// Cu două modele instalate se alege mereu același, primul în ordine alfabetică.
@@ -80,11 +80,11 @@ final class Model {
 
     private func urmaresteMemoria() {
         let s = DispatchSource.makeMemoryPressureSource(eventMask: [.warning, .critical], queue: .main)
-        s.setEventHandler { [weak self] in MainActor.assumeIsolated { self?.renuntaLaModel("Memoria ceasului e plină.") } }
+        s.setEventHandler { [weak self] in MainActor.assumeIsolated { self?.renuntaLaModel("The watch is low on memory.") } }
         s.resume(); presiune = s
         NotificationCenter.default.addObserver(forName: ProcessInfo.thermalStateDidChangeNotification, object: nil, queue: .main) { [weak self] _ in
             MainActor.assumeIsolated {
-                if ProcessInfo.processInfo.thermalState.preaCald { self?.renuntaLaModel("Ceasul e prea cald.") } else if self?.motivFaraAI == "Ceasul e prea cald." { self?.motivFaraAI = nil }
+                if ProcessInfo.processInfo.thermalState.preaCald { self?.renuntaLaModel("The watch is too hot.") } else if self?.motivFaraAI == "The watch is too hot." { self?.motivFaraAI = nil }
             }
         }
     }
@@ -163,7 +163,7 @@ final class Model {
                 case .gata(let s): stat = s
                 }
             }
-            guard !Task.isCancelled else { schimba(id) { $0.gata = true; $0.nota = "Oprit" }; return revino(dupa: 0) }
+            guard !Task.isCancelled else { schimba(id) { $0.gata = true; $0.nota = "Stopped" }; return revino(dupa: 0) }
             // ce nu apare în sursă nu se arată: revine textul original
             let final = scris.trimmingCharacters(in: .whitespacesAndNewlines)
             let bun = Asamblare.seArata(final, q, g)

@@ -9,20 +9,20 @@ struct AlegeQuiz: View {
     private let claseBac = ["IX", "X", "XI", "XII"]
     var body: some View {
         List {
-            if bac { Text("\(model.profil.nume): 20 de întrebări din clasele IX-XII, cu nota la final.").font(.footnote).foregroundStyle(.secondary).listRowBackground(Color.clear) }
-            else { NavigationLink { Quiz(titlu: "Amestecat") { [d = model.profil.deExersat, c = model.deExersat] in await $0.quiz(din: d, clase: c) } } label: { Rand(titlu: "Amestecat", detaliu: model.profil == .toate ? "Din toate materiile" : "Profilul \(model.profil.nume)", simbol: "shuffle") } }
+            if bac { Text("\(model.profil.nume): 20 questions from grades 9-12, with a mark at the end.").font(.footnote).foregroundStyle(.secondary).listRowBackground(Color.clear) }
+            else { NavigationLink { Quiz(titlu: "Mixed") { [d = model.profil.deExersat, c = model.deExersat] in await $0.quiz(din: d, clase: c) } } label: { Rand(titlu: "Mixed", detaliu: model.profil == .toate ? "From all subjects" : "\(model.profil.nume) profile", simbol: "shuffle") } }
             if bac, !model.profil.probe.isEmpty {
                 ForEach(model.profil.probe, id: \.nume) { p in
                     Section(p.nume) { ForEach(p.materii.compactMap { n in m.first { $0.materie == n } }, id: \.materie) { rand($0) } }
                 }
             } else { ForEach(model.profil.ordoneaza(m) { $0.materie }, id: \.materie) { rand($0) } }
         }
-        .navigationTitle(bac ? "Mod Bac" : "Quiz").task { m = await model.biblioteca.materiiQuiz(); st = (try? model.utilizator.statistici()) ?? [] }
+        .navigationTitle(bac ? "Bac mode" : "Quiz").task { m = await model.biblioteca.materiiQuiz(); st = (try? model.utilizator.statistici()) ?? [] }
     }
     private func rand(_ x: (materie: String, intrebari: Int)) -> some View {
         let t = Materie.pentru(x.materie), s = st.first { $0.materie == x.materie }
-        return NavigationLink { if bac { Quiz(titlu: x.materie, cuNota: true) { [claseBac] in await $0.quiz(x.materie, clase: claseBac, limita: 20) } } else { Quiz(titlu: x.materie) { [c = model.deExersat] in await $0.quiz(din: [x.materie], clase: c) } } }
-            label: { Rand(titlu: x.materie, detaliu: s.map { "\(100 * $0.corecte / max(1, $0.total))% corecte din \($0.total)" } ?? "\(x.intrebari) întrebări", simbol: t.simbol, culoare: t.culoare) }
+        return NavigationLink { if bac { Quiz(titlu: Interfata.materie(x.materie), cuNota: true) { [claseBac] in await $0.quiz(x.materie, clase: claseBac, limita: 20) } } else { Quiz(titlu: Interfata.materie(x.materie)) { [c = model.deExersat] in await $0.quiz(din: [x.materie], clase: c) } } }
+            label: { Rand(titlu: Interfata.materie(x.materie), detaliu: s.map { "\(100 * $0.corecte / max(1, $0.total))% correct of \($0.total)" } ?? "\(x.intrebari) questions", simbol: t.simbol, culoare: t.culoare) }
             .listRowBackground(RoundedRectangle(cornerRadius: 20).fill(t.culoare.opacity(0.12)))
     }
 }
@@ -42,7 +42,7 @@ struct Quiz: View {
         ScrollViewReader { sr in
             ScrollView {
                 if !incarcat { ProgressView().padding(.top, 40) }
-                else if q.isEmpty { Text("Nu sunt întrebări pentru această alegere.").font(.footnote).foregroundStyle(.secondary) }
+                else if q.isEmpty { Text("No questions for this choice.").font(.footnote).foregroundStyle(.secondary) }
                 else if i >= q.count { final } else { intrebare(q[i], sr) }
             }
         }
@@ -73,7 +73,7 @@ struct Quiz: View {
             }
             if ales != nil {
                 if !x.intrebare.explicatie.isEmpty { Text(x.intrebare.explicatie).font(.footnote).foregroundStyle(.secondary) }
-                Button { withAnimation(.smooth) { i += 1; ales = nil; amesteca(); sr.scrollTo("sus", anchor: .top) } } label: { Pastila(text: i + 1 < q.count ? "Mai departe" : "Rezultat", simbol: "arrow.right", culoare: c) }.buttonStyle(Apasat()).id("jos")
+                Button { withAnimation(.smooth) { i += 1; ales = nil; amesteca(); sr.scrollTo("sus", anchor: .top) } } label: { Pastila(text: i + 1 < q.count ? "Next" : "Result", simbol: "arrow.right", culoare: c) }.buttonStyle(Apasat()).id("jos")
             }
         }.padding(.horizontal, 4).padding(.bottom, 8)
     }
@@ -81,10 +81,10 @@ struct Quiz: View {
         let p = Double(corecte) / Double(max(1, q.count))
         return VStack(spacing: 10) {
             Orb(stare: p >= 0.5 ? .raspunde : .nuStie).frame(height: 84)
-            Text(cuNota ? "Nota \(String(format: "%.2f", 1 + 9 * p).replacingOccurrences(of: ".", with: ","))" : "\(corecte) din \(q.count)").font(.system(.title2, design: .rounded, weight: .bold))
-            Text(p >= 0.9 ? "Excelent!" : p >= 0.7 ? "Foarte bine." : p >= 0.5 ? "Bine, mai repetă puțin." : "Reia lecțiile și încearcă din nou.").font(.footnote).foregroundStyle(.secondary)
-            Text("Ce ai greșit apare din nou la Carduri.").font(.caption2).foregroundStyle(.tertiary).multilineTextAlignment(.center)
-            Button { inchide() } label: { Pastila(text: "Gata", simbol: "checkmark") }.buttonStyle(Apasat())
+            Text(cuNota ? "Mark: \(String(format: "%.2f", 1 + 9 * p))" : "\(corecte) of \(q.count)").font(.system(.title2, design: .rounded, weight: .bold))
+            Text(p >= 0.9 ? "Excellent!" : p >= 0.7 ? "Very good." : p >= 0.5 ? "Good, review a little more." : "Go over the lessons and try again.").font(.footnote).foregroundStyle(.secondary)
+            Text("What you missed comes back in Flashcards.").font(.caption2).foregroundStyle(.tertiary).multilineTextAlignment(.center)
+            Button { inchide() } label: { Pastila(text: "Done", simbol: "checkmark") }.buttonStyle(Apasat())
         }.padding(.horizontal, 4)
     }
 }
@@ -104,21 +104,21 @@ struct Carduri: View {
                 VStack(spacing: 10) {
                     Button { withAnimation(.smooth(duration: 0.35)) { intors.toggle() }; model.vibreaza(.click) } label: {
                         VStack(alignment: .leading, spacing: 8) {
-                            Text(intors ? "Răspuns" : x.fisa.titlu).font(.caption2.weight(.semibold)).foregroundStyle(c)
+                            Text(intors ? "Answer" : x.fisa.titlu).font(.caption2.weight(.semibold)).foregroundStyle(c)
                             Text(intors ? x.intrebare.variante[x.intrebare.corect] : x.intrebare.text).font(.system(.body, design: .rounded, weight: .semibold)).multilineTextAlignment(.leading)
                             if intors, !x.intrebare.explicatie.isEmpty { Text(x.intrebare.explicatie).font(.footnote).foregroundStyle(.secondary).multilineTextAlignment(.leading) }
-                            if !intors { Text("Atinge ca să întorci").font(.caption2).foregroundStyle(.secondary) }
+                            if !intors { Text("Tap to flip").font(.caption2).foregroundStyle(.secondary) }
                         }
                         .frame(maxWidth: .infinity, minHeight: 110, alignment: .leading).padding(14)
                         .background(RoundedRectangle(cornerRadius: 24, style: .continuous).fill(LinearGradient(colors: [c.opacity(0.30), c.opacity(0.10)], startPoint: .topLeading, endPoint: .bottomTrailing)))
                     }.buttonStyle(Apasat())
-                    if intors { HStack(spacing: 5) { nota("Greșit", .gresit, 0xFF5D73, x); nota("Greu", .greu, 0xFF9F2E, x); nota("Ușor", .usor, 0x3DDC6B, x) } }
+                    if intors { HStack(spacing: 5) { nota("Wrong", .gresit, 0xFF5D73, x); nota("Hard", .greu, 0xFF9F2E, x); nota("Easy", .usor, 0x3DDC6B, x) } }
                 }.padding(.horizontal, 4)
             } else {
-                VStack(spacing: 8) { Orb(stare: .raspunde).frame(height: 84); Text(facute > 0 ? "Gata pe azi: \(facute) carduri." : "Nu ai carduri de repetat.").font(.footnote) }
+                VStack(spacing: 8) { Orb(stare: .raspunde).frame(height: 84); Text(facute > 0 ? "Done for today: \(facute) cards." : "No cards to review.").font(.footnote) }
             }
         }
-        .navigationTitle(q.isEmpty ? "Carduri" : "Rămase: \(q.count)")
+        .navigationTitle(q.isEmpty ? "Flashcards" : "Left: \(q.count)")
         .task {
             guard !incarcat else { return }
             var r: [IntrebareQuiz] = []

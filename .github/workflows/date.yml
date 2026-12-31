@@ -33,8 +33,8 @@ jobs:
         run: |
           cat > p.json <<'J'
           {"pachete":[
-           {"id":"model-bonsai17","nume":"Model AI: Bonsai 1.7B","fel":"model","versiune":"2026.12.31","descriere":"Experimental, cel mai bun la teste. Poate cere prea multă memorie. Licență: Apache 2.0","recomandat":false,"fisier":"bonsai.gguf"},
-           {"id":"model-lfm350","nume":"Model AI: LFM2.5 350M","fel":"model","versiune":"2026.12.31","descriere":"Doar pentru testul de memorie: greșește des. Licență: LFM Open License 1.0","recomandat":false,"fisier":"lfm.gguf"}]}
+           {"id":"model-bonsai17","nume":"AI model: Bonsai 1.7B","fel":"model","versiune":"2026.12.31","descriere":"Experimental, best in our tests. May need too much memory. License: Apache 2.0","recomandat":false,"fisier":"bonsai.gguf"},
+           {"id":"model-lfm350","nume":"AI model: LFM2.5 350M","fel":"model","versiune":"2026.12.31","descriere":"Only for the memory test: often wrong. License: LFM Open License 1.0","recomandat":false,"fisier":"lfm.gguf"}]}
           J
           python3 scripts/date/publica.py p.json
   wikipedia:
@@ -54,11 +54,11 @@ jobs:
       - name: Extrage textul
         run: python3 -I scripts/date/wiki.py ro.xml.bz2 ro.jsonl ro "${DUMP:0:4}-${DUMP:4:2}-${DUMP:6:2}" --procese 4 && rm ro.xml.bz2
       - name: Construiește baza
-        run: docker run --rm -v "$PWD":/r -w /r swift:6.2-noble sh -c 'apt-get update -qq && apt-get install -y -qq zlib1g-dev >/dev/null && swift run --package-path Packages/AsistentKit -c release asistent-tool pachet ro.jsonl wiki-ro.db wiki-ro "Wikipedia în română" "$0" 0' "$DUMP"
+        run: docker run --rm -v "$PWD":/r -w /r swift:6.2-noble sh -c 'apt-get update -qq && apt-get install -y -qq zlib1g-dev >/dev/null && swift run --package-path Packages/AsistentKit -c release asistent-tool pachet ro.jsonl wiki-ro.db wiki-ro "Wikipedia in Romanian" "$0" 0' "$DUMP"
       - name: Publică
         run: |
           ls -la wiki-ro.db
-          printf '{"pachete":[{"id":"wiki-ro","nume":"Wikipedia în română","fel":"date","versiune":"%s","descriere":"Textul articolelor. CC BY-SA 4.0","recomandat":true,"fisier":"wiki-ro.db"}]}' "$DUMP" > p.json
+          printf '{"pachete":[{"id":"wiki-ro","nume":"Wikipedia in Romanian","fel":"date","versiune":"%s","descriere":"Article text. CC BY-SA 4.0","recomandat":true,"fisier":"wiki-ro.db"}]}' "$DUMP" > p.json
           python3 scripts/date/publica.py p.json
   engleza:
     if: ${{ !cancelled() && (inputs.ce == 'engleza' || inputs.ce == 'tot') }}
@@ -76,11 +76,11 @@ jobs:
           python3 -I scripts/date/esentiale.py index.txt.bz2 en.xml.bz2 "$D"
           python3 -I scripts/date/wiki.py en.xml.bz2 en.jsonl en "${D:0:4}-${D:4:2}-${D:6:2}" --procese 4
       - name: Construiește baza
-        run: docker run --rm -v "$PWD":/r -w /r swift:6.2-noble sh -c 'apt-get update -qq && apt-get install -y -qq zlib1g-dev >/dev/null && swift run --package-path Packages/AsistentKit -c release asistent-tool pachet en.jsonl wiki-en.db wiki-en "Wikipedia în engleză, esențial" "$0" 0' "$DUMP"
+        run: docker run --rm -v "$PWD":/r -w /r swift:6.2-noble sh -c 'apt-get update -qq && apt-get install -y -qq zlib1g-dev >/dev/null && swift run --package-path Packages/AsistentKit -c release asistent-tool pachet en.jsonl wiki-en.db wiki-en "Wikipedia in English, essentials" "$0" 0' "$DUMP"
       - name: Publică
         run: |
           ls -la wiki-en.db
-          printf '{"pachete":[{"id":"wiki-en","nume":"Wikipedia în engleză, esențial","fel":"date","versiune":"%s","descriere":"Circa 1.000 de articole de bază, în engleză. CC BY-SA 4.0","recomandat":false,"fisier":"wiki-en.db"}]}' "$DUMP" > p.json
+          printf '{"pachete":[{"id":"wiki-en","nume":"Wikipedia in English, essentials","fel":"date","versiune":"%s","descriere":"About 1,000 core articles, in English. CC BY-SA 4.0","recomandat":false,"fisier":"wiki-en.db"}]}' "$DUMP" > p.json
           python3 scripts/date/publica.py p.json
   noutati:
     if: ${{ !cancelled() && (github.event_name == 'schedule' || inputs.ce == 'noutati' || inputs.ce == 'tot') }}
@@ -122,7 +122,7 @@ jobs:
           docker run --rm -v "$PWD":/r -w /r -e V -e LECTII swift:6.2-noble sh -ec '
             apt-get update -qq && apt-get install -y -qq zlib1g-dev >/dev/null
             swift build --package-path Packages/AsistentKit -c release --product asistent-tool; T=Packages/AsistentKit/.build/release/asistent-tool
-            $T pachet noutati.jsonl noutati.db noutati-ro "Noutăți" '"$V"' 0
+            $T pachet noutati.jsonl noutati.db noutati-ro "Updates" '"$V"' 0
             $T verifica Continut/lectii; $T lectii Continut/lectii lectii.db "$LECTII"
             $T valideaza lectii.db,noutati.db'
           ls -la noutati.db lectii.db; test "$(stat -c %s noutati.db)" -lt 60000000
@@ -130,8 +130,8 @@ jobs:
         run: |
           python3 - <<'PY'
           import json, os
-          p = [{"id": "noutati-ro", "nume": "Noutăți", "fel": "noutati", "versiune": os.environ["V"], "descriere": "Articole Wikipedia schimbate de curând. CC BY-SA 4.0", "recomandat": True, "fisier": "noutati.db"}]
-          if os.environ["LECTII_NOI"] == "1": p.append({"id": "lectii", "nume": "Lecții", "fel": "date", "versiune": os.environ["LECTII"], "descriere": "Lecții originale, Constituția și fapte interesante. CC BY-SA 4.0", "recomandat": True, "fisier": "lectii.db"})
+          p = [{"id": "noutati-ro", "nume": "Updates", "fel": "noutati", "versiune": os.environ["V"], "descriere": "Recently changed Wikipedia articles. CC BY-SA 4.0", "recomandat": True, "fisier": "noutati.db"}]
+          if os.environ["LECTII_NOI"] == "1": p.append({"id": "lectii", "nume": "Lessons", "fel": "date", "versiune": os.environ["LECTII"], "descriere": "Original lessons, the Constitution and fun facts. CC BY-SA 4.0", "recomandat": True, "fisier": "lectii.db"})
           json.dump({"pachete": p, "noutati": json.load(open("lista.json")), "pastreaza": ["anterior.jsonl.gz"]}, open("p.json", "w"))
           PY
           python3 scripts/date/publica.py p.json

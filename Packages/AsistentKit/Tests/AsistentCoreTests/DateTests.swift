@@ -100,7 +100,7 @@ final class DateTests: XCTestCase {
         try await descarcator(d, s).aduce(p1)
         let p2 = publica(try baza("2", text: "Mitoza are patru faze."), "2", pe: s)
         s.stricate["biologie-2-0"] = 99
-        do { try await descarcator(d, s).aduce(p2); XCTFail("trebuia să pice") } catch { XCTAssertEqual(error as? EroareDate, .corupt("Biologie, bucata 1")) }
+        do { try await descarcator(d, s).aduce(p2); XCTFail("trebuia să pice") } catch { XCTAssertEqual(error as? EroareDate, .corupt("Biologie, part 1")) }
         XCTAssertEqual(try Pachet(cale: try depozit().cale("biologie")!.path).versiune, "1")
         // suma totală greșită, deși bucățile sunt bune
         var p3 = p2; p3.sha256 = String(repeating: "0", count: 64); s.stricate = [:]

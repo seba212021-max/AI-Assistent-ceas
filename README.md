@@ -1,6 +1,8 @@
 # Asistent
 
-Aplicație în limba română pentru Apple Watch Series 10 (46 mm), gândită să meargă fără internet. Caută în lecțiile de pe ceas, arată răspunsul și sursa, iar când nu găsește spune că nu știe.
+Asistent care răspunde în limba română, pentru Apple Watch Series 10 (46 mm), gândită să meargă fără internet. Caută în lecțiile de pe ceas, arată răspunsul și sursa, iar când nu găsește spune că nu știe.
+
+Butoanele și meniurile sunt în engleză; răspunsurile, lecțiile și întrebările sunt în română.
 
 > **Stadiu: în lucru.** Aplicația nu a fost încă încercată pe un ceas real. Ce trebuie verificat acolo este în [TESTE_PE_CEAS.md](TESTE_PE_CEAS.md).
 
@@ -39,7 +41,7 @@ Se folosește [WatchBridge](https://github.com/AdminZachary/WatchBridge), un pro
 
 ### 3. Descarcă datele
 
-Aplicația vine cu un pachet mic de lecții și merge imediat. Modelul AI și pachetele mari **nu sunt publicate încă**. Când vor fi, se descarcă din **Date**, o singură dată, cu ceasul pe Wi-Fi și pe încărcător.
+Aplicația vine cu un pachet mic de lecții și merge imediat. Modelul AI și pachetele mari **nu sunt publicate încă**. Când vor fi, se descarcă din **Data**, o singură dată, cu ceasul pe Wi-Fi și pe încărcător.
 
 ## Reînnoirea la 7 zile
 
@@ -52,13 +54,13 @@ Cu un Apple ID gratuit, aplicația merge 7 zile. WatchBridge are reînnoire auto
 ## Actualizări
 
 - **Aplicația:** rulează din nou comanda de la pasul 1 și instalează peste versiunea veche.
-- **Informațiile:** aplicația verifică la deschidere dacă au trecut 5 zile. Poți verifica și din **Date > Actualizează informațiile**. Actualizările pornesc după ce rulezi prima dată workflow-ul **Date** din Actions; apoi se fac singure la 5 zile.
+- **Informațiile:** aplicația verifică la deschidere dacă au trecut 5 zile. Poți verifica și din **Data > Update information**. Actualizările pornesc după ce rulezi prima dată workflow-ul **Date** din Actions; apoi se fac singure la 5 zile.
 
 Întrebările, istoricul și progresul nu părăsesc ceasul. Aplicația descarcă doar fișiere publice, aceleași pentru toți.
 
 ## Limite cunoscute
 
-- **Profilul:** aplicația este reglată pentru matematică-informatică. Matematica, informatica și fizica apar primele, iar Modul Bac arată probele profilului. În Setări se pot schimba profilul și clasa.
+- **Profilul:** aplicația este reglată pentru matematică-informatică. Matematica, informatica și fizica apar primele, iar **Bac mode** arată probele profilului. În **Settings** se pot schimba profilul și clasa.
 - **Conținut:** există 467 de lecții, pentru clasele V-XII și un început de facultate, la o parte dintre materii, și 5.724 de fapte interesante din Wikipedia. Din legislație există doar Constituția. Lipsesc codurile și cea mai mare parte din facultate. Pachetul Wikipedia este construit, dar nepublicat.
 - **Căutare:** pe cele mai noi 120 de întrebări nevăzute, textul potrivit apare în primele 5 rezultate în 9 cazuri din 10, dar pe întrebări mai libere a fost și 8 din 10. Când nu există răspuns, refuză corect în circa 9 cazuri din 10 cu lecțiile și în 8 din 10 cu Wikipedia; în rest arată un text care nu răspunde la întrebare.
 - **AI:** modelele mici încercate greșesc des în română, așa că AI-ul este oprit din start și marcat experimental. Aplicația arată direct textul din sursă.

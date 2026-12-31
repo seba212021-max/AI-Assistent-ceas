@@ -6,11 +6,11 @@ public enum Profil: String, CaseIterable, Sendable, Identifiable {
     public var id: String { rawValue }
     public var nume: String {
         switch self {
-        case .mateInfo: "Mate-info"
-        case .stiinteNaturii: "Științe ale naturii"
-        case .filologie: "Filologie"
-        case .stiinteSociale: "Științe sociale"
-        case .toate: "Toate materiile"
+        case .mateInfo: "Math & CS"
+        case .stiinteNaturii: "Natural sciences"
+        case .filologie: "Humanities"
+        case .stiinteSociale: "Social sciences"
+        case .toate: "All subjects"
         }
     }
     /// Materiile principale, în ordinea importanței. Goală înseamnă fără preferință.
@@ -36,12 +36,12 @@ public enum Profil: String, CaseIterable, Sendable, Identifiable {
     public struct Proba: Sendable, Equatable { public let nume: String, materii: [String] }
     /// Probele scrise de la Bacalaureat. Goală înseamnă că se arată toate materiile.
     public var probe: [Proba] {
-        let romana = Proba(nume: "Proba comună", materii: ["Limba și literatura română"])
-        let umana = Proba(nume: "La alegere", materii: ["Geografie", "Logică", "Psihologie", "Economie", "Filosofie"])
+        let romana = Proba(nume: "Common exam", materii: ["Limba și literatura română"])
+        let umana = Proba(nume: "Elective exam", materii: ["Geografie", "Logică", "Psihologie", "Economie", "Filosofie"])
         switch self {
-        case .mateInfo: return [romana, Proba(nume: "Proba profilului", materii: ["Matematică"]), Proba(nume: "La alegere", materii: ["Informatică", "Fizică", "Chimie", "Biologie"])]
-        case .stiinteNaturii: return [romana, Proba(nume: "Proba profilului", materii: ["Matematică"]), Proba(nume: "La alegere", materii: ["Biologie", "Chimie", "Fizică", "Informatică"])]
-        case .filologie, .stiinteSociale: return [romana, Proba(nume: "Proba profilului", materii: ["Istorie"]), umana]
+        case .mateInfo: return [romana, Proba(nume: "Profile exam", materii: ["Matematică"]), Proba(nume: "Elective exam", materii: ["Informatică", "Fizică", "Chimie", "Biologie"])]
+        case .stiinteNaturii: return [romana, Proba(nume: "Profile exam", materii: ["Matematică"]), Proba(nume: "Elective exam", materii: ["Biologie", "Chimie", "Fizică", "Informatică"])]
+        case .filologie, .stiinteSociale: return [romana, Proba(nume: "Profile exam", materii: ["Istorie"]), umana]
         case .toate: return []
         }
     }

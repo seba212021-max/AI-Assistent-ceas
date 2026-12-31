@@ -22,7 +22,7 @@ enum Memorie {
 }
 
 extension ProcessInfo.ThermalState {
-    var nume: String { switch self { case .nominal: "Normal"; case .fair: "Călduț"; case .serious: "Cald"; case .critical: "Supraîncălzit"; @unknown default: "Necunoscut" } }
+    var nume: String { switch self { case .nominal: "Normal"; case .fair: "Warm"; case .serious: "Hot"; case .critical: "Overheated"; @unknown default: "Unknown" } }
     var preaCald: Bool { self == .serious || self == .critical }
 }
 

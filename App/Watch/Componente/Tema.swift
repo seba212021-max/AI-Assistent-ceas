@@ -6,9 +6,9 @@ struct Materie {
     let culoare: Color, simbol: String
     private static let tabel: [(String, UInt32, String)] = [
         ("Matematică", 0x4C8DFF, "function"), ("Informatică", 0x2BD9C4, "chevron.left.forwardslash.chevron.right"), ("Fizică", 0xA06BFF, "atom"), ("Chimie", 0xFF9F2E, "flask.fill"), ("Biologie", 0x3DDC6B, "leaf.fill"),
-        ("Istorie", 0xE8A24C, "building.columns.fill"), ("Geografie", 0x37B6E9, "globe.europe.africa.fill"), ("Limba și literatura română", 0xFF5D73, "book.fill"), ("Engleză", 0x6F8CFF, "textformat.abc"), ("Franceză", 0x5AA8FF, "character.bubble.fill"),
+        ("Istorie", 0xE8A24C, "building.columns.fill"), ("Geografie", 0x37B6E9, "globe.europe.africa.fill"), ("Limba și literatura română", 0xFF5D73, "book.fill"), ("Limba engleză", 0x6F8CFF, "textformat.abc"), ("Limba franceză", 0x5AA8FF, "character.bubble.fill"),
         ("Logică", 0xC98BFF, "arrow.triangle.branch"), ("Psihologie", 0xFF7AC6, "brain.head.profile.fill"), ("Economie", 0xF2C94C, "chart.line.uptrend.xyaxis"), ("Filosofie", 0xB6A6FF, "sparkle.magnifyingglass"), ("Educație civică", 0x62D2A2, "person.3.fill"),
-        ("Legislație", 0xD9B26A, "text.book.closed.fill"), ("Cultură generală", 0x8FD14F, "lightbulb.fill"), ("Enciclopedie", 0x9FB3C8, "books.vertical.fill"), ("Medicină", 0xFF6B6B, "cross.case.fill"), ("Drept", 0xD9B26A, "scalemass.fill"), ("Inginerie", 0xFFB057, "gearshape.2.fill")]
+        ("Legislație", 0xD9B26A, "text.book.closed.fill"), ("Cultură generală", 0x8FD14F, "lightbulb.fill"), ("Fapte interesante", 0xF2C94C, "sparkles"), ("Medicină", 0xFF6B6B, "cross.case.fill"), ("Drept", 0xD9B26A, "scalemass.fill"), ("Inginerie", 0xFFB057, "gearshape.2.fill")]
     static func pentru(_ n: String) -> Materie {
         let t = tabel.first { $0.0 == n } ?? tabel.first { n.hasPrefix($0.0) } ?? ("", 0x8E9BFF, "book.closed.fill")
         return Materie(culoare: Color(hex: t.1), simbol: t.2)
@@ -20,7 +20,7 @@ extension Color {
 }
 extension FisaDocument {
     var tema: Materie { .pentru(materie) }
-    var loc: String { [clasa.isEmpty ? "" : (clasa.contains { "IVX".contains($0) } && clasa.count <= 4 ? "Clasa \(clasa)" : clasa), capitol].filter { !$0.isEmpty }.joined(separator: " · ") }
+    var loc: String { [clasa.isEmpty ? "" : Interfata.clasa(clasa), capitol].filter { !$0.isEmpty }.joined(separator: " · ") }
 }
 
 /// Cardul folosit peste tot: fundal aproape negru, colorat discret după materie.

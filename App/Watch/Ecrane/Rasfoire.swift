@@ -6,9 +6,9 @@ struct ListaMaterii: View {
     var body: some View {
         List(model.profil.ordoneaza(model.materii) { $0.materie }, id: \.materie) { m in
             let t = Materie.pentru(m.materie)
-            NavigationLink(value: Destinatie.materie(m.materie)) { Rand(titlu: m.materie, detaliu: "\(m.documente) \(m.documente == 1 ? "subiect" : "subiecte")", simbol: t.simbol, culoare: t.culoare) }
+            NavigationLink(value: Destinatie.materie(m.materie)) { Rand(titlu: Interfata.materie(m.materie), detaliu: "\(m.documente) \(m.documente == 1 ? "topic" : "topics")", simbol: t.simbol, culoare: t.culoare) }
                 .listRowBackground(RoundedRectangle(cornerRadius: 20).fill(t.culoare.opacity(0.12)))
-        }.navigationTitle("Materii")
+        }.navigationTitle("Subjects")
     }
 }
 /// O listă de nume încărcată din bază; un singur element se sare.
@@ -28,11 +28,11 @@ private struct ListaNume: View {
 }
 struct ListaClase: View {
     let materie: String
-    var body: some View { ListaNume(titlu: materie, materie: materie, simbol: "square.stack.3d.up.fill", ia: { await $0.clase(materie) }, spre: { .clasa(materie, $0) }, nume: { $0.isEmpty ? "General" : $0.allSatisfy { "IVX".contains($0) } ? "Clasa a \($0)-a" : $0 }) }
+    var body: some View { ListaNume(titlu: Interfata.materie(materie), materie: materie, simbol: "square.stack.3d.up.fill", ia: { await $0.clase(materie) }, spre: { .clasa(materie, $0) }, nume: Interfata.clasa) }
 }
 struct ListaCapitole: View {
     let materie: String, clasa: String
-    var body: some View { ListaNume(titlu: clasa.isEmpty ? materie : clasa, materie: materie, simbol: "folder.fill", ia: { await $0.capitole(materie, clasa) }, spre: { .capitol(materie, clasa, $0) }, nume: { $0.isEmpty ? "Toate" : $0 }) }
+    var body: some View { ListaNume(titlu: clasa.isEmpty ? Interfata.materie(materie) : Interfata.clasa(clasa), materie: materie, simbol: "folder.fill", ia: { await $0.capitole(materie, clasa) }, spre: { .capitol(materie, clasa, $0) }, nume: { $0.isEmpty ? "All" : $0 }) }
 }
 struct ListaLectii: View {
     @Environment(Model.self) private var model
@@ -43,10 +43,10 @@ struct ListaLectii: View {
         let t = Materie.pentru(materie)
         List {
             ForEach(l ?? []) { f in NavigationLink(value: f) { Rand(titlu: f.titlu, simbol: t.simbol, culoare: t.culoare) }.listRowBackground(RoundedRectangle(cornerRadius: 20).fill(t.culoare.opacity(0.12))) }
-            if let n = l?.count, n < total { Text("Aici sunt \(n) din \(total) articole. Pe celelalte le găsești dacă le scrii numele în întrebare.").font(.footnote).foregroundStyle(.secondary).listRowBackground(Color.clear) }
+            if let n = l?.count, n < total { Text("Showing \(n) of \(total) articles. Find the others by typing their name in a question.").font(.footnote).foregroundStyle(.secondary).listRowBackground(Color.clear) }
         }
             .overlay { if l == nil { ProgressView() } }
-            .navigationTitle(capitol.isEmpty ? materie : capitol).task { if l == nil { l = await model.biblioteca.documente(materie, clasa, capitol); total = await model.biblioteca.numar(materie, clasa, capitol) } }
+            .navigationTitle(capitol.isEmpty ? Interfata.materie(materie) : capitol).task { if l == nil { l = await model.biblioteca.documente(materie, clasa, capitol); total = await model.biblioteca.numar(materie, clasa, capitol) } }
     }
 }
 
@@ -70,13 +70,13 @@ struct EcranLectie: View {
                         if ["Formule", "Greșeli frecvente"].contains(p.titlu) { Card(culoare: p.titlu == "Formule" ? c : Color(hex: 0xFF9F2E)) { TextLectie(text: p.text, culoare: c) } } else { TextLectie(text: p.text, culoare: c) }
                     }
                 }
-                if intrebari > 0 { NavigationLink { Quiz(titlu: fisa.titlu) { await $0.quizLectie(fisa) } } label: { Pastila(text: "Verifică-te (\(intrebari))", simbol: "checkmark.seal.fill", culoare: c) }.buttonStyle(Apasat()) }
+                if intrebari > 0 { NavigationLink { Quiz(titlu: fisa.titlu) { await $0.quizLectie(fisa) } } label: { Pastila(text: "Test yourself (\(intrebari))", simbol: "checkmark.seal.fill", culoare: c) }.buttonStyle(Apasat()) }
                 InfoSursa(f: fisa)
             }.padding(.horizontal, 6).padding(.bottom, 12)
         }
         .toolbar { ToolbarItem(placement: .topBarTrailing) {
             Button { favorit = (try? model.utilizator.comutaFavorit(cheie: fisa.cheie, titlu: fisa.titlu, materie: fisa.materie)) ?? favorit; model.vibreaza(.click) } label: { Image(systemName: favorit ? "star.fill" : "star").foregroundStyle(Color(hex: 0xF2C94C)) }
-                .accessibilityLabel(favorit ? "Scoate de la favorite" : "Adaugă la favorite")
+                .accessibilityLabel(favorit ? "Remove from favorites" : "Add to favorites")
         } }
         .task { favorit = model.utilizator.eFavorit(fisa.cheie); (pasaje, intrebari) = await model.biblioteca.citeste(fisa) }
     }
@@ -85,7 +85,7 @@ struct EcranLectie: View {
 /// Formulele sau cronologia, adunate din toate lecțiile.
 struct Adunate: View {
     @Environment(Model.self) private var model
-    let titlu: String, gol: String
+    let titlu: String, sectiune: String, gol: String
     @State private var p: [Pasaj]?
     var body: some View {
         let grupe = model.profil.ordoneaza(Dictionary(grouping: p ?? [], by: \.fisa.materie).sorted { $0.key < $1.key }) { $0.key }
@@ -94,7 +94,7 @@ struct Adunate: View {
                 if let p, p.isEmpty { Text(gol).font(.footnote).foregroundStyle(.secondary) }
                 ForEach(grupe, id: \.key) { g in
                     let t = Materie.pentru(g.key)
-                    Label(g.key, systemImage: t.simbol).font(.system(.headline, design: .rounded)).foregroundStyle(t.culoare)
+                    Label(Interfata.materie(g.key), systemImage: t.simbol).font(.system(.headline, design: .rounded)).foregroundStyle(t.culoare)
                     ForEach(g.value) { x in
                         NavigationLink(value: x.fisa) { Card(culoare: t.culoare) { VStack(alignment: .leading, spacing: 5) { Text(x.fisa.titlu).font(.system(.footnote, design: .rounded, weight: .bold)); TextLectie(text: x.text, culoare: t.culoare).font(.footnote) } } }.buttonStyle(Apasat())
                     }
@@ -102,7 +102,7 @@ struct Adunate: View {
             }.padding(.horizontal, 4).padding(.bottom, 10)
         }
         .overlay { if p == nil { ProgressView() } }
-        .navigationTitle(titlu).task { if p == nil { p = await model.biblioteca.sectiuni(titlu) } }
+        .navigationTitle(titlu).task { if p == nil { p = await model.biblioteca.sectiuni(sectiune) } }
     }
 }
 
@@ -116,11 +116,11 @@ struct Fapte: View {
                 if let f {
                     Card(culoare: Color(hex: 0xF2C94C)) { Text(f.text).font(.body).fixedSize(horizontal: false, vertical: true) }.id(f.id).transition(.opacity)
                     InfoSursa(f: f.fisa)
-                } else { Text("Nu sunt fapte descărcate încă.").font(.footnote).foregroundStyle(.secondary) }
-                Button { n += 1; model.vibreaza(.click) } label: { Pastila(text: "Altul", simbol: "shuffle", culoare: Color(hex: 0xF2C94C)) }.buttonStyle(Apasat())
+                } else { Text("No facts downloaded yet.").font(.footnote).foregroundStyle(.secondary) }
+                Button { n += 1; model.vibreaza(.click) } label: { Pastila(text: "Another one", simbol: "shuffle", culoare: Color(hex: 0xF2C94C)) }.buttonStyle(Apasat())
             }.padding(.horizontal, 4)
         }
-        .navigationTitle("Știai că…")
+        .navigationTitle("Did you know?")
         .task(id: n) { let x = n == 0 ? model.fapt : await model.biblioteca.faptulZilei(Int.random(in: 0..<100_000)); withAnimation(.smooth) { f = x } }
     }
 }

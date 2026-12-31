@@ -23,23 +23,23 @@ struct Acasa: View {
                     NavigationLink(value: Destinatie.fapte) {
                         Card(culoare: Color(hex: 0xF2C94C)) {
                             VStack(alignment: .leading, spacing: 4) {
-                                Label("Știai că…", systemImage: "sparkles").font(.system(.footnote, design: .rounded, weight: .bold)).foregroundStyle(Color(hex: 0xF2C94C))
+                                Label("Did you know?", systemImage: "sparkles").font(.system(.footnote, design: .rounded, weight: .bold)).foregroundStyle(Color(hex: 0xF2C94C))
                                 Text(f.text).font(.footnote).lineLimit(5)
                             }
                         }
                     }.buttonStyle(Apasat())
                 }
                 LazyVGrid(columns: Array(repeating: GridItem(.flexible(), spacing: 8), count: marime >= .accessibility1 ? 1 : 2), spacing: 8) {
-                    dala("Materii", "books.vertical.fill", 0x4C8DFF, .materii); dala("Quiz", "checkmark.seal.fill", 0x3DDC6B, .quiz)
-                    dala("Carduri", "rectangle.on.rectangle.angled.fill", 0xFF7AC6, .carduri); dala("Mod Bac", "graduationcap.fill", 0xFF9F2E, .bac)
-                    dala("Formule", "function", 0xA06BFF, .formule); dala("Cronologie", "calendar", 0xE8A24C, .cronologie)
-                    dala("Istoric", "clock.fill", 0x37B6E9, .istoric); dala("Favorite", "star.fill", 0xF2C94C, .favorite)
-                    dala("Date", "arrow.down.circle.fill", 0x2BD9C4, .date); dala("Setări", "gearshape.fill", 0x9FB3C8, .setari)
+                    dala("Subjects", "books.vertical.fill", 0x4C8DFF, .materii); dala("Quiz", "checkmark.seal.fill", 0x3DDC6B, .quiz)
+                    dala("Flashcards", "rectangle.on.rectangle.angled.fill", 0xFF7AC6, .carduri); dala("Bac mode", "graduationcap.fill", 0xFF9F2E, .bac)
+                    dala("Formulas", "function", 0xA06BFF, .formule); dala("Timeline", "calendar", 0xE8A24C, .cronologie)
+                    dala("Recents", "clock.fill", 0x37B6E9, .istoric); dala("Favorites", "star.fill", 0xF2C94C, .favorite)
+                    dala("Data", "arrow.down.circle.fill", 0x2BD9C4, .date); dala("Settings", "gearshape.fill", 0x9FB3C8, .setari)
                 }
             }
             .padding(.horizontal, 4).padding(.bottom, 12)
         }
-        .toolbar { if !model.schimburi.isEmpty { ToolbarItem(placement: .topBarTrailing) { NavigationLink(value: Destinatie.conversatie) { Image(systemName: "bubble.left.fill") }.accessibilityLabel("Conversația") } } }
+        .toolbar { if !model.schimburi.isEmpty { ToolbarItem(placement: .topBarTrailing) { NavigationLink(value: Destinatie.conversatie) { Image(systemName: "bubble.left.fill") }.accessibilityLabel("Conversation") } } }
     }
     private func intreaba(_ s: String) { model.intreaba(s); model.drum.append(Destinatie.conversatie) }
     private func dala(_ t: String, _ s: String, _ c: UInt32, _ d: Destinatie) -> some View {
@@ -59,8 +59,8 @@ struct Intrare: View {
     @Environment(Model.self) private var model
     var continuare = false
     var body: some View {
-        TextFieldLink(prompt: Text("Scrie întrebarea")) {
-            Label(continuare ? "Continuă" : "Întreabă", systemImage: "keyboard").font(.system(.body, design: .rounded, weight: .semibold)).foregroundStyle(.white)
+        TextFieldLink(prompt: Text("Type your question")) {
+            Label(continuare ? "Continue" : "Ask", systemImage: "keyboard").font(.system(.body, design: .rounded, weight: .semibold)).foregroundStyle(.white)
                 .frame(maxWidth: .infinity, minHeight: 46)
                 .background(Capsule().fill(LinearGradient(colors: [Color(hex: 0x5B6BFF), Color(hex: 0x9A5BFF)], startPoint: .leading, endPoint: .trailing)))
         } onSubmit: { t in
