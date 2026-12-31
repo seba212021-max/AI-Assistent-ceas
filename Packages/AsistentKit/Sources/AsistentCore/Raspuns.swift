@@ -12,7 +12,12 @@ public enum Stil: String, Sendable { case scurt, simplu, detalii }
 public enum Asamblare {
     public static func raspunde(_ q: String, in c: Cautare) -> Raspuns {
         if let r = Calcul.rezolva(q) { return .calcul(r) }
-        let r = c.cauta(q)
+        var r = c.cauta(q)
+        // o lecție care acoperă toată întrebarea rămâne prima, dacă articolul are doar o propoziție asemănătoare
+        if let x = c.atribut(q), x.sigur || !(r.gasite.first.map { $0.pasaj.fisa.tip != .articol && $0.acoperire >= 0.95 } ?? false) {
+            r.gasite = Array(([x.gasit] + r.gasite.filter { $0.pasaj.id != x.gasit.pasaj.id }).prefix(5))
+            return .gasit(r, extras: x.text)
+        }
         guard let prim = r.gasite.first else { return .necunoscut(apropiate: r.apropiate, corecturi: r.corecturi) }
         return .gasit(r, extras: extras(q, prim.pasaj))
     }

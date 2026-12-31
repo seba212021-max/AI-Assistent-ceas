@@ -86,10 +86,13 @@ public final class Pachet {
         return l.split(separator: " ").compactMap { let p = $0.split(separator: ":"); return p.count == 2 ? Double(p[1]).map { v in (String(p[0]), v / 100) } : nil }
     }
     private lazy var areNume = ((try? sql.unul("SELECT count(*) FROM sqlite_master WHERE name='nume'") { $0.int(0) }) ?? 0) ?? 0 > 0
+    /// Cuvintele din paranteza titlului după care se caută opera cerută, nu omonimul ei.
+    static let feluri: Set<String> = ["film", "serial", "roman", "carte", "piesa", "poezie", "nuvela", "opera", "cantec", "album", "limbaj", "planeta", "element", "oras"]
     /// Articolul cu exact acest titlu sau cu o redirecționare așa. Cheia: rădăcinile, fără cuvintele de legătură.
     /// Un singur cuvânt poate fi și numele de familie al cuiva cunoscut; acela stă sub cheia cu „~”.
-    func numit(_ cheie: String) -> [Int] {
+    func numit(_ cheie: String, feluri f: [String] = []) -> [Int] {
         guard areNume else { return [] }
+        if !f.isEmpty { return f.compactMap { try? sql.unul("SELECT doc FROM nume WHERE cheie=?", [.text(cheie + " ~" + $0)]) { $0.int(0) } } }
         return (try? sql.toate("SELECT doc FROM nume WHERE cheie IN (?,?) ORDER BY cheie DESC", [.text(cheie), .text("~" + cheie)]) { $0.int(0) }) ?? []
     }
     private lazy var areVecini = ((try? sql.unul("SELECT count(*) FROM sqlite_master WHERE name='vecin'") { $0.int(0) }) ?? 0) ?? 0 > 0
@@ -321,6 +324,16 @@ public final class Constructor {
             comun[k] = (try sql.unul("SELECT nr FROM vocab WHERE termen=?", [.text(k)]) { $0.int(0) } ?? 0) > max(20, toate / 500)
             if comun[k] == false { alese["~" + k] = v.0 }
         }
+        // „Titanic (film din 1997)”: și sub „titanic ~film”; dintre mai multe, articolul cel mai lung
+        var feluri: [String: (Int, Int)] = [:]
+        try sql.ruleaza("SELECT d.titlu, p.doc, count(*) FROM pasaj p JOIN document d ON d.id=p.doc WHERE d.tip='articol' AND d.titlu LIKE '% (%' GROUP BY p.doc") {
+            let t = $0.text(0), i = t.firstIndex(of: "(")!, c = cheie(String(t[..<i]))
+            guard !c.isEmpty, let f = Text.cuvinte(String(t[i...])).first(where: Pachet.feluri.contains) else { return true }
+            let k = c + " ~" + f
+            if $0.int(2) > feluri[k]?.1 ?? 0 { feluri[k] = ($0.int(1), $0.int(2)) }
+            return true
+        }
+        for (k, v) in feluri { alese[k] = v.0 }
         for (c, d) in alese.sorted(by: { $0.key < $1.key }) { try sql.ruleaza("INSERT INTO nume VALUES(?,?)", [.text(c), .numar(d)]) }
     }
 

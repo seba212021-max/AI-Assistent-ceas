@@ -19,13 +19,44 @@ TITLU = re.compile(r"^(={2,6})\s*(.*?)\s*\1\s*$")
 SABLON = re.compile(r"\{\{([^{}]*)\}\}", re.S)
 FISIER = re.compile(r"^\s*:?(fișier|fişier|imagine|file|image|categorie|category|media|wikt|commons|s|d)\s*:", re.I)
 
+LUNI = "ianuarie februarie martie aprilie mai iunie iulie august septembrie octombrie noiembrie decembrie".split()
+LIMBI = set("de hu fr en it la pl es eu uk sr-latn sr sv pt ru bg tr el gr he ar cs sk hr sl sq nl da no fi et lv lt ja zh ko fa hy ka ga cy ca gl ro rum".split())
+MASURI = {"km2": "km²", "km²": "km²", "m2": "m²", "m3": "m³", "km3": "km³", "sqmi": "mile pătrate", "oilbbl": "barili de petrol", "ft": "ft", "c": "°C", "f": "°F", "km/h": "km/h", "ha": "ha"}
+
+TARI = dict(x.split(":") for x in "ROM:România ROU:România MDA:Moldova FRA:Franța DEU:Germania GER:Germania ITA:Italia ESP:Spania PRT:Portugalia GBR:Regatul_Unit ENG:Anglia SCO:Scoția IRL:Irlanda USA:Statele_Unite CAN:Canada MEX:Mexic BRA:Brazilia ARG:Argentina RUS:Rusia UKR:Ucraina POL:Polonia CZE:Cehia SVK:Slovacia HUN:Ungaria AUT:Austria CHE:Elveția SUI:Elveția BEL:Belgia NLD:Olanda NED:Olanda DNK:Danemarca SWE:Suedia NOR:Norvegia FIN:Finlanda GRC:Grecia GRE:Grecia TUR:Turcia BGR:Bulgaria BUL:Bulgaria SRB:Serbia HRV:Croația CRO:Croația SVN:Slovenia CHN:China JPN:Japonia KOR:Coreea_de_Sud IND:India AUS:Australia NZL:Noua_Zeelandă EGY:Egipt ISR:Israel ZAF:Africa_de_Sud KAZ:Kazahstan MNG:Mongolia".replace(" ", "\n").split("\n"))
+TARI = {k: v.replace("_", " ") for k, v in TARI.items()}
+
+def numar(x):   # în șabloane numerele sunt scrise englezește: 4000000, 12.5
+    x = x.replace("\u2212", "-")
+    if re.fullmatch(r"-?\d{5,}", x): return f"{int(x):,}".replace(",", ".")
+    if re.fullmatch(r"-?\d+\.\d{1,2}", x): return x.replace(".", ",")
+    if re.fullmatch(r"\d{1,3}(,\d{3})+(\.\d+)?", x): return x.replace(",", "§").replace(".", ",").replace("§", ".")
+    return x
+
+def data_text(z):
+    z = [int(x) for x in z]
+    if len(z) >= 2 and 1 <= z[1] <= 12: return (f"{z[2]} " if len(z) > 2 and 1 <= z[2] <= 31 else "") + f"{LUNI[z[1] - 1]} {z[0]}"
+    return str(z[0]) if z else ""
+
 def sablon(m):
     p = [x.strip() for x in m.group(1).split("|")]; n = p[0].lower().replace("_", " ")
     a = [x for x in p[1:] if not re.match(r"^[a-zA-Z_0-9 ăâîșț-]{1,25}=", x)]
     if n in ("nowrap", "nobr", "small", "mic", "big", "math", "mvar", "var", "smallcaps", "sc", "abbr", "abrev", "formatnum", "ill", "ill-wd", "li", "sort", "nihongo", "unicode", "script", "transl", "transliterație", "ipa", "smaller", "larger", "center", "em", "strong", "nts") or n.startswith("formatnum:"):
-        return n[10:] if n.startswith("formatnum:") else (a[-1] if n in ("transl", "sort", "script") and a else a[0] if a else "")
+        return numar(n[10:]) if n.startswith("formatnum:") else (a[-1] if n in ("transl", "sort", "script") and a else a[0] if a else "")
     if n in ("lang", "limbă", "lang-ro") or re.match(r"^(lang|limba|jez)-", n): return a[-1] if a else ""
-    if n in ("convert", "conv", "convertește", "cvt", "unitate", "unit", "val", "num"): return " ".join(a[:2])
+    if n in ("convert", "conv", "convertește", "cvt", "conversie", "unitate", "unități", "unit", "val", "num", "dim"):
+        if n == "val":
+            z = dict(x.split("=", 1) for x in p[1:] if "=" in x); return ((numar(a[0]) if a else "") + (f"·10^{z['e'].strip()}" if "e" in z else "") + " " + z.get("u", z.get("ul", "")).strip()).strip()
+        if len(a) > 2 and a[1] in ("-", "–", "to", "și", "x", "by"): return f"{numar(a[0])}{'–' if a[1] in ('-', '–', 'to') else ' ' + a[1] + ' '}{numar(a[2])} " + (MASURI.get(a[3].lower(), a[3]) if len(a) > 3 else "")
+        return " ".join([numar(a[0])] + [MASURI.get(x.lower(), x) for x in a[1:2]]) if a else ""
+    if n == "plural" and a and len(a) >= 3:
+        try: k = int(re.sub(r"\D", "", a[0]))
+        except ValueError: return ""
+        return numar(a[0]) + " " + (a[1] if k == 1 else a[2] if len(a) < 4 or 1 <= k % 100 <= 19 else a[3])
+    if n in LIMBI or n in ("nc", "sic", "jud", "partid", "grafem", "afi", "sms", "hms", "uss", "legend"): return a[-1] if n == "legend" and a else a[0] if a else ""
+    if n in ("unbulleted list", "ubl", "ublist", "plainlist", "flatlist", "hlist", "listă simplă"): return ", ".join(x.strip(" *\n").replace("\n*", ", ") for x in a if x.strip(" *\n"))
+    if n.upper() in TARI and len(n) == 3: return TARI[n.upper()]
+    if n == "com": return a[0] if a else ""
     if n in ("dn", "d-n", "î.hr.", "î.hr", "îhr", "î.e.n."): return "î.Hr."
     if n in ("d.hr.", "dhr"): return "d.Hr."
     if n in ("e", "exp"): return "·10^" + a[0] if a else ""
@@ -34,9 +65,9 @@ def sablon(m):
     if n in ("ndash", "–", "spaced ndash", "snd"): return " – "
     if n in ("circa", "ca", "cca"): return "c. " + a[0] if a else "c."
     if n in ("·", "•", "dot"): return " · "
-    if n in ("data nașterii", "data nașterii și vârsta", "birth date", "birth date and age", "data decesului", "dts", "start date", "data"):
+    if n in ("data nașterii", "data nașterii și vârsta", "birth date", "birth date and age", "data decesului", "dts", "start date", "start date and age", "data", "dată", "data decesului și vârsta", "death date", "death date and age", "film date"):
         z = [x for x in a if x.isdigit()][:3]
-        return ".".join(reversed(z)) if z else ""
+        return data_text(z)
     return ""
 
 def tabele(t):   # {| ... |}, și imbricate
@@ -105,19 +136,24 @@ for nume, chei in {
     "Data decesului": "data_decesului datadecesului dată_deces death_date decedat", "Locul decesului": "locul_decesului loculdecesului loc_deces death_place", "Naționalitate": "naționalitate",
     "Ocupație": "ocupație profesiune ocupatie occupation", "Domnie": "domnie reign", "Predecesor": "predecesor", "Succesor": "succesor", "Părinți": "părinți",
     "Capitala": "capitala capitală capital", "Limbi oficiale": "limbi_oficiale limba_oficială limbă_oficială official_languages", "Moneda": "moneda monedă currency", "Continent": "continent",
-    "Populație": "populație populatie populație_totală population pop einwohner population_total populația", "Recensământ": "recensământ recensamant recensământ_an an_recensământ population_as_of",
-    "Suprafață (km²)": "suprafață_totală_km2 suprafață_km2 area_total_km2 fläche", "Suprafață": "suprafață suprafața", "Densitate": "densitate", "Altitudine (m)": "altitudine elevation_m höhe altitudine_m", "Prima atestare": "atestare",
-    "Înălțime": "înălțime altitudine_maximă înălțimea height elevation", "Lungime (km)": "lungime length_km", "Izvor": "izvor zonă-izvor zona-izvor", "Vărsare": "vărsare punct-vărsare", "Țări străbătute": "țări-traversate țări-bazin", "Adâncime maximă": "adâncime-max adâncime_maximă depth_max",
-    "Autor": "autor", "Regizor": "regizor", "Scenarist": "scenarist", "Compozitor": "compozitor", "Premieră": "premiera premieră", "Data apariției": "data_apariției data_publicării lansat lansare", "Gen": "gen", "Durată": "durată", "Creat de": "creator dezvoltator",
-    "Fondat": "fondat fondată data_fondării înființat fondare", "Fondatori": "fondator fondatori", "Sediu": "sediu", "Stadion": "stadion", "Arhitect": "arhitect", "Construit": "construit an_construcție",
-    "Simbol": "simbol_chimic", "Număr atomic": "număr_atomic număratomic", "Masă atomică": "masă_atomică masăatomică", "Formula chimică": "formula_chimică formulă_chimică formula", "Punct de topire": "punct_de_topire", "Punct de fierbere": "punct_de_fierbere", "Densitatea substanței": "densitatea",
-    "Rază": "rază rază_medie raza_ecuatorială raza_medie", "Diametru": "diametru diametru_ecuatorial", "Masă": "masă masa", "Perioadă orbitală": "perioadă_orbitală per_orbitală perioada_orbitală", "Sateliți": "sateliți", "Dată eveniment": "data dată_luptă", "Rezultat": "rezultat",
+    "Populație": "populație populatie populație_totală populație_recensământ population pop einwohner population_total populația", "Recensământ": "recensământ recensamant recensământ_an populație_recensământ_an an_recensământ population_as_of",
+    "Populație (estimare)": "populație_estimare", "Anul estimării": "populație_estimare_an",
+    "Suprafață (km²)": "suprafață_totală_km2 suprafață_km2 area_total_km2 fläche", "Suprafață": "suprafață suprafața", "Densitate": "densitate densitate_populație_km2", "Cel mai mare oraș": "cel_mai_mare_oraș", "Fus orar": "fus_orar", "Deviză": "deviză", "Imn": "imn imn_național", "PIB nominal": "pib_nominal", "Prefix telefonic": "prefix_telefonic", "Suprafața bazinului (km²)": "supr-bazin", "Debit mediu (m³/s)": "debit-mediu", "Altitudinea izvorului (m)": "cotă-izvor", "Volum": "volum", "Țară": "țara țară country", "Altitudine (m)": "altitudine elevation_m höhe altitudine_m", "Prima atestare": "atestare",
+    "Înălțime": "înălțime inaltime altitudine_maximă înălțimea height elevation", "Lungime (km)": "lungime length_km", "Izvor": "izvor zonă-izvor zona-izvor", "Vărsare": "vărsare punct-vărsare", "Țări străbătute": "țări-traversate țări-bazin", "Adâncime maximă": "adâncime-max adâncime_maximă adâncime_max depth_max",
+    "Autor": "autor", "Regizor": "regizor director", "Scenarist": "scenarist", "Compozitor": "compozitor muzica", "Distribuție": "rolurile_principale", "Buget": "buget", "Încasări": "încasări", "Editură": "editură", "Limba originală": "limba_originală", "Premieră": "premiera premieră", "Data apariției": "data_apariției data_publicării lansat lansare", "Gen": "gen", "Durată": "durată", "Creat de": "creator designer dezvoltator",
+    "Fondat": "fondat fondată data_fondării înființat înființare fondare foundation founded", "Fondatori": "fondator fondatori founder founders", "Sediu": "sediu", "Stadion": "stadion ground", "Capacitate": "capacity capacitate", "Arhitect": "arhitect", "Construit": "construit an_construcție", "Început": "data_start_constructie", "Terminat": "data_terminare", "Deschis": "data_deschidere",
+    "Clasă": "classis", "Ordin": "ordo", "Familie": "familia", "Simbol": "simbol_chimic", "Număr atomic": "număr_atomic număratomic", "Masă atomică": "masă_atomică masăatomică", "Formula chimică": "formula_chimică formulă_chimică formula", "Punct de topire": "punct_de_topire", "Punct de fierbere": "punct_de_fierbere", "Densitatea substanței": "densitatea",
+    "Rază": "rază rază_medie raza_ecuatorială raza_medie mean_radius", "Diametru": "diametru diametru_ecuatorial", "Masă": "masă masa mass", "Accelerație gravitațională": "surface_grav gravitație", "Viteză de evadare": "escape_velocity", "Perioadă orbitală": "perioadă_orbitală per_orbitală perioada_orbitală period", "Sateliți": "sateliți satellites", "Dată eveniment": "data dată_luptă", "Rezultat": "rezultat",
 }.items():
     for k in chei.split(): CAMPURI[k] = nume
 
+ELEMENT = {"simbol": "Simbol", "număr": "Număr atomic", "grupă": "Grupă", "perioadă": "Perioadă"}
+
 def simplu(v):
     v = REF.sub("", COMENT.sub("", v))
-    v = re.sub(r"<br[^>]*>", ", ", re.sub(r"<sup>\s*[\d*]\s*</sup>", " ", v, flags=re.I), flags=re.I)
+    v = re.sub(r"10\s*<sup>\s*([−-]?\d+)\s*</sup>", r"10^\1", v, flags=re.I)
+    v = re.sub(r"(?<=[a-zA-Z])<sup>\s*([23])\s*</sup>", lambda m: "²" if m.group(1) == "2" else "³", v, flags=re.I)
+    v = re.sub(r"<br[^>]*>", ", ", re.sub(r"<sup>.*?</sup>", " ", v, flags=re.I | re.S), flags=re.I)
     for _ in range(5):
         u = SABLON.sub(sablon, v)
         if u == v: break
@@ -128,36 +164,49 @@ def simplu(v):
     return re.sub(r"(,\s*){2,}", ", ", v).strip(" ,;*")
 
 def infocaseta(t):
-    """„Populație: 1.716.961. Altitudine (m): 70.” din prima infocasetă a articolului, sau gol."""
-    m = re.search(r"\{\{\s*(?:infocaset|cutie|infobox|caset[aă]|info)", t[:20000], re.I)
-    if not m: return ""
-    i, n, r, start = m.start(), 0, [], None; capat = min(len(t), i + 30000)
-    while i < capat:   # desparte la „|” doar pe primul nivel
+    """„Populație: 1.716.961. Altitudine (m): 70.” din primul șablon din introducere care are măcar două câmpuri cunoscute, sau gol."""
+    t = REF.sub("", COMENT.sub("", t[:60000])); m = re.search(r"\n==[^=]", t); t = t[:m.start()] if m else t
+    i = 0
+    for _ in range(8):
+        i = t.find("{{", i)
+        if i < 0: return ""
+        campuri, i = parametri(t, i)
+        if len(campuri) > 3 and (d := principale(campuri)): return d
+    return ""
+
+def parametri(t, i):   # desparte șablonul de la poziția i la „|” doar pe primul nivel
+    n, r, start = 0, [], None
+    while i < len(t):
         d = t[i:i + 2]
         if d in ("{{", "[["): n += 1; i += 2; continue
         if d in ("}}", "]]"):
             n -= 1
             if n == 0:
                 if start is not None: r.append(t[start:i])
-                break
+                return r, i + 2
             i += 2; continue
         if t[i] == "|" and n == 1:
             if start is not None: r.append(t[start:i])
             start = i + 1
         i += 1
-    else: return ""
-    gasite = {}
+    return [], len(t)
+
+def principale(r):
+    gasite, subd = {}, {}; element = any(x.strip().startswith("serie_chimică") for x in r)
     for x in r:
         k, e, v = x.partition("=")
-        nume = CAMPURI.get(re.sub(r"\s+", "_", k.strip().lower().replace("ş", "ș").replace("ţ", "ț")))
+        cheie = re.sub(r"\s+", "_", k.strip().lower().replace("ş", "ș").replace("ţ", "ț")); nume = CAMPURI.get(cheie) or (ELEMENT.get(cheie) if element else None)
+        if e and (z := re.fullmatch(r"(tip|nume)_subdiviziune(\d?)", cheie)): subd.setdefault(z.group(2), {})[z.group(1)] = simplu(v)
         if not e or not nume or nume in gasite or not v.strip() or len(v) > 1500: continue
         v = simplu(v)
         if not v or len(v) > 160 or "{{" in v or "|" in v or "http" in v or not re.search(r"\w", v): continue
-        if re.fullmatch(r"\d{5,}", v): v = f"{int(v):,}".replace(",", ".")
         if re.fullmatch(r"\d{1,3}(,\d{3})+", v):   # „1,808”: mii scrise englezește sau zecimale? doar la populație e sigur
             if nume != "Populație": continue
             v = v.replace(",", ".")
-        gasite[nume] = v
+        gasite[nume] = numar(v)
+    for x in subd.values():   # „Țară: România”, „Județ: Cluj”
+        a, b = x.get("tip", ""), x.get("nume", "")
+        if 2 < len(a) < 30 and 1 < len(b) < 60 and "|" not in a + b and "{" not in a + b: gasite.setdefault(a[0].upper() + a[1:], b)
     if len(gasite) < 2: return ""
     return "\n".join(f"{k}: {v}{'' if v.endswith('.') else '.'}" for k, v in gasite.items())
 

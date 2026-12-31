@@ -53,6 +53,27 @@ final class IntrebareTests: XCTestCase {
         XCTAssertEqual(r.gasite.first?.pasaj.nr, 0)
     }
 
+    /// Valoarea cerută vine din câmpul cu acel nume, nu din pasajul cel mai asemănător.
+    func testInsusirile() throws {
+        let f = FileManager.default.temporaryDirectory.appendingPathComponent("insusiri-\(UUID().uuidString).db").path
+        defer { try? FileManager.default.removeItem(atPath: f) }
+        let s = Sursa(nume: "Test", licenta: "CC BY-SA 4.0")
+        func articol(_ t: String, _ text: String, _ date: String) -> Document {
+            Document(cheie: t, titlu: t, tip: .articol, materie: "Cultură generală", cuvinte: "", sectiuni: [Sectiune(titlu: "", text: text)] + (date.isEmpty ? [] : [Sectiune(titlu: "Date principale", text: date)]), sursa: s)
+        }
+        let k = try Constructor(cale: f, id: "wiki", nume: "Test", versiune: "1", prioritate: 0, mostre: ["x"])
+        for d in [articol("Cluj-Napoca", "Oraș din Transilvania.", "Recensământ: 2021.\nPopulație: 286.598."), articol("Titanic", "Un transatlantic scufundat în 1912.", ""),
+                  articol("Titanic (film din 1997)", "Un film despre naufragiu.", "Regizor: James Cameron."), articol("Turnul Eiffel", "Turn din Paris. Are o înălțime de 330 m.", "")] { try k.adauga(d) }
+        try k.incheie()
+        let c = Cautare([try Pachet(cale: f)])
+        func text(_ q: String) -> String { if case .gasit(_, let e) = Asamblare.raspunde(q, in: c) { return e }; return "" }
+        XCTAssertEqual(text("Ce populație are Cluj-Napoca?"), "Cluj-Napoca\nPopulație: 286.598.\nRecensământ: 2021.")
+        XCTAssertEqual(text("cine a regizat titanic"), "Titanic (film din 1997)\nRegizor: James Cameron.")
+        XCTAssertEqual(text("cât de înalt este turnul eiffel"), "Are o înălțime de 330 m.")
+        XCTAssertNil(c.atribut("ce populație are Atlantida")?.text)
+        XCTAssertNil(c.atribut("ce este populația")?.text)
+    }
+
     /// Un articol venit cu noutățile îl înlocuiește pe cel vechi, dar se găsește și după redirecționarea din baza veche.
     func testNoutatilePastreazaRedirectionarile() throws {
         let d = FileManager.default.temporaryDirectory, s = Sursa(nume: "Test", licenta: "CC BY-SA 4.0")
