@@ -1,0 +1,175 @@
+@materie Limba și literatura română
+@clasa IX
+@capitol Noțiuni de teorie literară
+# Genurile literare: epic, liric, dramatic
+@cuvinte gen epic, gen liric, gen dramatic, specii literare, narator, eu liric, personaje, roman, nuvelă, schiță, basm, odă, elegie, pastel
+## Pe scurt
+Genul epic povestește, genul liric exprimă sentimente, genul dramatic este scris pentru a fi jucat pe scenă. Fiecare gen are specii: romanul și nuvela, oda și elegia, comedia și tragedia.
+## Definiții
+Genul epic: există narator, acțiune și personaje. Specii: basm, schiță, povestire, nuvelă, roman, fabulă, baladă.
+Genul liric: eul liric își exprimă direct trăirile. Specii: pastel, odă, imn, elegie, sonet, doină, idilă.
+Genul dramatic: dialog, didascalii, împărțire în acte și scene. Specii: comedie, tragedie, dramă.
+## Exemplu rezolvat
+Un text are narator, un singur episod din viața personajelor și este scurt: este o schiță, gen epic.
+Exemplu: „D-l Goe...” de I.L. Caragiale.
+## Greșeli frecvente
+Autorul nu este același cu naratorul, iar poetul nu este același cu eul liric.
+Balada și fabula sunt în versuri, dar aparțin genului epic.
+## Întrebări
+? Cine povestește într-un text epic?
++ naratorul
+- eul liric
+- regizorul
+= Autorul scrie, naratorul povestește.
+? Din ce gen face parte pastelul?
++ liric
+- epic
+- dramatic
+= Este o poezie care descrie natura.
+? Ce sunt didascaliile?
++ indicațiile scenice
+- replicile
+- titlurile capitolelor
+= Apar în textul dramatic.
+? Ce specie epică este cea mai amplă?
++ romanul
+- schița
+- nuvela
+= Are mai multe planuri și personaje.
+? Fabula aparține genului...
++ epic
+- liric
+- dramatic
+= Povestește o întâmplare cu morală.
+# Figurile de stil
+@cuvinte metaforă, comparație, epitet, personificare, hiperbolă, antiteză, repetiție, enumerație, aliterație, inversiune, metonimie, oximoron, imagini artistice
+## Pe scurt
+Figurile de stil sunt folosiri expresive ale cuvintelor. Cele mai frecvente sunt epitetul, comparația, metafora, personificarea, hiperbola, antiteza și repetiția.
+## Definiții
+Epitetul: determinant care dă o însușire expresivă, „lună argintie”.
+Comparația: alăturare cu „ca, precum”, „ca un vis”.
+Metafora: comparație fără termenul „ca”, „corola de minuni”.
+Personificarea: însușiri omenești date lucrurilor, „vântul plânge”.
+Hiperbola: exagerare, „râu de lacrimi”.
+Antiteza: opoziție între două idei sau imagini.
+Aliterația: repetarea unor consoane, „vâjâind ca vijelia”.
+Oximoronul: alăturarea a doi termeni contradictorii, „dulce-amar”.
+## Exemplu rezolvat
+„Lacul codrilor albastru / Nuferi galbeni îl încarcă” (Eminescu).
+Epitete cromatice: „albastru”, „galbeni”. Inversiune: „Lacul codrilor albastru”.
+Rol: creează o imagine vizuală de basm.
+## Greșeli frecvente
+Identificarea fără explicarea efectului.
+Confundarea metaforei cu comparația: dacă apare „ca”, este comparație.
+Nu orice adjectiv este epitet: „casă mare” este o simplă informație.
+## Întrebări
+? Ce figură de stil este „vântul plânge”?
++ personificare
+- hiperbolă
+- comparație
+= Vântului i se dă o acțiune omenească.
+? Ce figură este în „ochi ca marea”?
++ comparație
+- metaforă
+- epitet
+= Apare termenul „ca”.
+? Ce este hiperbola?
++ o exagerare
+- o opoziție
+- o repetare de sunete
+= Mărește sau micșorează realitatea.
+? Ce figură repetă consoanele?
++ aliterația
+- antiteza
+- metafora
+= Creează efect sonor.
+? „Dulce durere” este...
++ oximoron
+- enumerație
+- comparație
+= Termenii se contrazic.
+# Prozodie: rimă, ritm, măsură
+@cuvinte rima împerecheată, rima încrucișată, rima îmbrățișată, monorimă, picior metric, iamb, troheu, versificație, strofă, catren, vers liber
+## Pe scurt
+Prozodia studiază versurile: rima este potrivirea sunetelor de la sfârșit, măsura este numărul de silabe, ritmul este alternarea silabelor accentuate și neaccentuate.
+## Definiții
+Rima împerecheată: aabb. Rima încrucișată: abab. Rima îmbrățișată: abba. Monorima: aaaa.
+Măsura este numărul silabelor dintr-un vers.
+Ritmul iambic: silabă neaccentuată, apoi accentuată. Ritmul trohaic: accentuată, apoi neaccentuată.
+Strofa de patru versuri se numește catren.
+## Exemplu rezolvat
+„A fost odată ca-n povești, / A fost ca niciodată, / Din rude mari împărătești, / O prea frumoasă fată.”
+Rima: povești-împărătești, niciodată-fată, deci abab, încrucișată.
+Măsura: 8 și 7 silabe. Ritmul: iambic.
+## Greșeli frecvente
+Confundarea rimei încrucișate cu cea îmbrățișată.
+La măsură se numără silabele pronunțate, nu literele.
+## Întrebări
+? Ce rimă are schema abab?
++ încrucișată
+- îmbrățișată
+- împerecheată
+= Versul 1 rimează cu 3, versul 2 cu 4.
+? Ce este măsura?
++ numărul de silabe dintr-un vers
+- numărul strofelor
+- potrivirea sunetelor
+= Potrivirea sunetelor este rima.
+? Cum se numește strofa de patru versuri?
++ catren
+- terțină
+- distih
+= Distihul are două versuri, terțina are trei.
+? Ce ritm începe cu silabă neaccentuată, urmată de una accentuată?
++ iambic
+- trohaic
+- dactilic
+= Troheul este invers.
+? Ce schemă are rima îmbrățișată?
++ abba
+- aabb
+- abab
+= Primul vers rimează cu ultimul.
+# Moduri de expunere și perspectiva narativă
+@cuvinte narațiune, descriere, dialog, monolog, perspectivă, narator obiectiv, narator subiectiv, persoana a III-a, persoana I, omniscient
+## Pe scurt
+Modurile de expunere sunt narațiunea, descrierea, dialogul și monologul. Perspectiva narativă arată cine povestește și cât știe: naratorul poate fi obiectiv, la persoana a III-a, sau subiectiv, la persoana I.
+## Definiții
+Narațiunea prezintă întâmplări în timp; mărci: verbe de mișcare, perfect simplu sau compus.
+Descrierea prezintă trăsături; mărci: adjective, imperfect sau prezent.
+Dialogul redă replici; mărci: linie de dialog, verbe de declarație.
+Naratorul omniscient știe tot, și gândurile personajelor.
+Naratorul-personaj participă la acțiune și povestește la persoana I.
+## Exemplu rezolvat
+„Eram student și locuiam singur. Într-o seară am auzit pași pe scară.”
+Persoana I, verbe „eram”, „am auzit”: narator subiectiv, personaj.
+Mod de expunere: narațiune.
+## Greșeli frecvente
+Confundarea autorului cu naratorul.
+Prezența persoanei I în dialog nu face naratorul subiectiv.
+## Întrebări
+? Ce mod de expunere redă replicile personajelor?
++ dialogul
+- descrierea
+- narațiunea
+= Se marchează cu linie de dialog.
+? Cum este naratorul care știe tot?
++ omniscient
+- subiectiv
+- necreditabil
+= Povestește de obicei la persoana a III-a.
+? Ce timp verbal apare des în descriere?
++ imperfectul
+- viitorul
+- mai mult ca perfectul
+= Arată stări și fundal.
+? La ce persoană povestește naratorul-personaj?
++ persoana I
+- persoana a II-a
+- persoana a III-a
+= El participă la acțiune.
+? Ce parte de vorbire domină în descriere?
++ adjectivul
+- conjuncția
+- interjecția
+= Adjectivele arată însușirile.

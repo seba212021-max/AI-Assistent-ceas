@@ -1,0 +1,89 @@
+@materie Limba și literatura română
+@clasa X
+@capitol Limbă și comunicare corectă
+# Greșeli frecvente de exprimare
+@cuvinte pleonasm, tautologie, cacofonie, anacolut, dezacord, paronime, exprimare corectă, ortografie, ortoepie
+## Pe scurt
+Cele mai frecvente greșeli sunt pleonasmul, cacofonia, dezacordul, anacolutul și confuzia paronimelor. Ele se corectează prin eliminarea cuvântului în plus sau prin refacerea acordului.
+## Definiții
+Pleonasmul: alăturarea unor cuvinte cu același înțeles, „a coborî jos”.
+Cacofonia: succesiune neplăcută de sunete, „ca care”.
+Anacolutul: întreruperea construcției gramaticale.
+Dezacordul: lipsa acordului dintre subiect și predicat sau dintre substantiv și adjectiv.
+Paronimele: cuvinte asemănătoare ca formă, diferite ca sens, „a investi” și „a învesti”.
+## Exemplu rezolvat
+„Fata care am văzut-o” – greșit. Corect: „Fata pe care am văzut-o”.
+„Avansați înainte” – pleonasm. Corect: „Avansați”.
+„Mi-ar place” – greșit. Corect: „Mi-ar plăcea”.
+„Trebuiesc făcute” – greșit. Corect: „Trebuie făcute”.
+## Greșeli frecvente
+Folosirea lui „ca și” ca să evităm o cacofonie: „ca și profesor” este greșit; corect: „ca profesor” sau „în calitate de profesor”.
+„Decât” se folosește în propoziții negative: „Nu am decât doi lei”, dar „Am doar doi lei”.
+## Întrebări
+? Care este un pleonasm?
++ a urca sus
+- a urca scările
+- a merge repede
+= „A urca” înseamnă deja în sus.
+? Care formă este corectă?
++ Mi-ar plăcea
+- Mi-ar place
+- Mi-ar plăce
+= Verbul este „a plăcea”.
+? Cum este corect?
+- Am decât un leu
++ Am doar un leu
+- Nu am doar un leu, am decât unul
+= „Decât” cere un verb la forma negativă.
+? Cum se spune corect?
++ Băiatul pe care l-am întâlnit
+- Băiatul care l-am întâlnit
+- Băiatul la care l-am întâlnit
+= Complementul direct cere „pe”.
+? Ce sunt „a investi” și „a învesti”?
++ paronime
+- sinonime
+- antonime
+= A investi bani; a învesti pe cineva într-o funcție.
+# Scrierea corectă cu cratimă și „i”
+@cuvinte ortograme, cratimă, sa sau s-a, la sau l-a, ia sau i-a, nai sau n-ai, copiii, copii, niciun, nici un, fii, fi, vreun, odată, o dată
+## Pe scurt
+„S-a” este pronume plus verb auxiliar, „sa” este adjectiv posesiv. „Copii” este nearticulat, „copiii” este articulat. „Fii” se folosește la imperativ și la conjunctiv, „fi” după „a”, „voi” sau „aș”.
+## Definiții
+Ortograma este o scriere care poate fi confundată cu alta pronunțată la fel.
+Cratima leagă cuvinte pronunțate împreună sau arată căderea unei vocale: „într-o”, „n-am”.
+## Exemplu rezolvat
+„S-a dus la mama sa.” Primul: pronume reflexiv + verb. Al doilea: a cui mamă?
+„Niciun elev nu lipsește”: adjectiv. „Nu am nici un frate, nici o soră”: conjuncție + numeral.
+„Fii atent! Vreau să fii cuminte. Va fi bine. Nu fi trist!”
+„Odată am fost aici” (cândva); „O dată pe an” (o singură dată).
+## Greșeli frecvente
+„Nu fii trist” este greșit; corect: „Nu fi trist”.
+„Vroiam” este greșit; corect: „voiam” sau „vream”.
+„Copii mei” este greșit; corect: „copiii mei”.
+## Întrebări
+? Care formă este corectă?
++ Copiii mei sunt acasă
+- Copii mei sunt acasă
+- Copiiii mei sunt acasă
+= Substantivul este articulat: copii + i.
+? Care este forma corectă?
+- Nu fii trist!
++ Nu fi trist!
+- Nu fiii trist!
+= Imperativul negativ folosește infinitivul „fi”.
+? Completează: „El ... dus la mama ...”.
++ s-a, sa
+- sa, s-a
+- s-a, s-a
+= Prima formă are pronume și verb, a doua arată posesia.
+? Care este corect?
++ Niciun coleg nu a venit
+- Nici un coleg nu a venit
+- Ni-ciun coleg nu a venit
+= Este adjectiv pronominal negativ.
+? Care formă a verbului este corectă?
++ voiam
+- vroiam
+- vroiem
+= Forma corectă este de la „a voi”; „vream” este de la „a vrea”.

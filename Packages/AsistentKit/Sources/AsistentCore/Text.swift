@@ -165,12 +165,12 @@ public enum Text {
         return String(decoding: b, as: UTF8.self)
     }
     /// Cuvinte care spun ce fel de răspuns se cere, nu despre ce; cântăresc puțin.
-    static let usoare: Set<String> = Set("rezolv rezolva calculez calculeaza calcula transform transforma demonstrez demonstreaza demonstra formula formule teorema proprietati proprietatile regula reguli regulile legea legile fac scriu scrie afla gasesc tipuri tipurile feluri cauze cauzele caracteristici caracteristicile rol rolul importanta exemple lista principalele principale definitia notiunea intalnesc verific verifica structura alcatuirea alcatuit inventat descoperit introdus diferenta diferentele deosebirea asemanari rezumat".split(separator: " ").map(String.init))
+    static let usoare: Set<String> = Set("rezolv rezolva calculez calculeaza calcula transform transforma demonstrez demonstreaza demonstra formula formule teorema proprietati proprietatile regula reguli regulile legea legile fac scriu scrie afla gasesc tipuri tipurile feluri cauze cauzele caracteristici caracteristicile rol rolul importanta exemple lista principalele principale definitia notiunea intalnesc verific verifica structura alcatuirea alcatuit inventat descoperit introdus diferenta diferentele deosebirea asemanari rezumat an anul ani data perioada".split(separator: " ").map(String.init))
 
     /// Cuvinte cu același înțeles într-o întrebare.
     static let sinonime: [String: [String]] = {
         var r: [String: [String]] = [:]
-        for g in ["batalie lupta confruntare", "calculator computer", "medic doctor", "automobil masina", "pret cost", "elev scolar", "deces moarte murit mort", "nascut nastere", "conducator domnitor domn voievod rege", "scriitor autor",
+        for g in ["batalie lupta confruntare infrangere victorie", "aparut publicat aparitie publicare", "calculator computer", "medic doctor", "automobil masina", "pret cost", "elev scolar", "deces moarte murit mort", "nascut nastere", "conducator domnitor domn voievod rege", "scriitor autor",
                   "sofer conducator", "salariu remuneratie", "munca serviciu", "concediere concediat demis", "inalt inaltime altitudine", "adanc adancime", "lung lungime", "populatie locuitori", "viteza rapiditate", "marime dimensiune", "amenda sanctiune", "chirie inchiriere locatiune"] {
             let w = g.split(separator: " ").map { radacina(String($0)) }
             for x in w { r[x, default: []] += w.filter { $0 != x } }

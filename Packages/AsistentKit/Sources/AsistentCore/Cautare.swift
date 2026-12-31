@@ -99,7 +99,7 @@ public final class Cautare {
             var cu = forme.map { ($0, df($0)) }
             if !cu.contains(where: { $0.1 > 0 }), rude(forme[0], forme).isEmpty, let c = corecteaza(forme[0]) { cu = [(c, df(c))]; corecturi[w] = c }
             let total = cu.reduce(0) { $0 + $1.1 }
-            if Text.momente.contains(w) { r.append(Termen(forme: ["\u{1}"], idf: 0.6 * log(1 + n), df: 0, original: w)); continue }
+            if Text.momente.contains(w) { r.append(Termen(forme: ["\u{1}"], idf: 0.75 * log(1 + n), df: 0, original: w)); continue }
             let ru = rude(forme[0], forme) + (Text.sinonime[forme[0]] ?? []).filter { !forme.contains($0) }.map { ($0, df($0)) }.filter { $0.1 > 0 }
             let tot = total + ru.reduce(0) { $0 + $1.1 }
             var idf = log(1 + (n - min(Double(tot), n) + 0.5) / (Double(tot) + 0.5))

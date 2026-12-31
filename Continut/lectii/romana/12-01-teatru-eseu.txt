@@ -1,0 +1,135 @@
+@materie Limba și literatura română
+@clasa XII
+@capitol Dramaturgie și pregătirea examenului
+# I.L. Caragiale: „O scrisoare pierdută”
+@cuvinte Caragiale, Cațavencu, Zoe, Tipătescu, Trahanache, Farfuridi, Dandanache, Cetățeanul turmentat, Pristanda, comedie, tipuri de comic, comic de limbaj
+## Pe scurt
+„O scrisoare pierdută”, jucată prima dată în 1884, este o comedie de moravuri despre lupta electorală dintr-un oraș de provincie. Nae Cațavencu șantajează cu o scrisoare de dragoste ca să obțină candidatura. Alesul va fi însă Agamiță Dandanache.
+## Definiții
+Comedia este specia dramatică în care conflicte neserioase și caractere ridicole provoacă râsul, iar finalul este fericit.
+Tipuri de comic: de situație, de caracter, de moravuri, de limbaj, de nume, de intenție.
+Didascaliile sunt indicațiile scenice ale autorului.
+## Exemplu rezolvat
+Exemplificăm comicul de limbaj.
+Cațavencu: „Industria română e admirabilă, e sublimă, putem zice, dar lipsește cu desăvârșire!” – contradicție în termeni.
+Pristanda repetă „curat”: tic verbal care arată slugărnicia.
+Farfuridi: discurs fără logică, plin de contradicții.
+## Greșeli frecvente
+Rezumatul acțiunii nu ține loc de analiză.
+Personajul care găsește de două ori scrisoarea este Cetățeanul turmentat.
+Dandanache este mai prost și mai canalie decât Cațavencu, după cum spunea chiar autorul.
+## Întrebări
+? Ce specie este „O scrisoare pierdută”?
++ comedie
+- tragedie
+- dramă
+= Mai exact, o comedie de moravuri.
+? Cine folosește scrisoarea pentru șantaj?
++ Nae Cațavencu
+- Ghiță Pristanda
+- Zaharia Trahanache
+= Vrea să fie propus candidat.
+? Cine câștigă alegerile?
++ Agamiță Dandanache
+- Nae Cațavencu
+- Tache Farfuridi
+= Este trimis de la București.
+? Ce fel de comic apare în numele „Dandanache”?
++ comic de nume
+- comic de situație
+- umor negru
+= Numele sugerează încurcătură, „dandana”.
+? Când a avut loc premiera?
++ 1884
+- 1920
+- 1859
+= Pe 13 noiembrie 1884, la București.
+# Cum se scrie eseul de la Bacalaureat
+@cuvinte subiectul al III-lea, structură eseu, română bac, temă și viziune, relația dintre două personaje, caracterizare, redactare, punctaj, minimum 400 de cuvinte
+## Pe scurt
+Eseul de la subiectul al III-lea are cel puțin 400 de cuvinte și urmărește reperele din cerință. Structura lui este introducere, cuprins și încheiere. Fiecare idee se susține cu exemple din text.
+## Definiții
+Tema este aspectul general al textului: iubirea, războiul, condiția geniului.
+Viziunea despre lume este felul în care autorul interpretează realitatea.
+Incipitul este începutul textului, finalul este încheierea lui.
+Relația dintre personaje se arată prin statut, conflict și două scene semnificative.
+## Exemplu rezolvat
+Plan pentru „particularități ale unui text narativ”:
+1. Încadrarea în tip, curent sau perioadă, cu două trăsături.
+2. Două episoade sau secvențe care susțin tema.
+3. Două elemente de structură sau de compoziție: titlu, incipit, final, conflict, perspectivă narativă.
+4. Concluzie scurtă.
+## Greșeli frecvente
+Povestirea întregii opere.
+Lipsa încadrării sau a exemplelor.
+Sub 400 de cuvinte se pierd punctele pentru redactare.
+Greșeli de ortografie: „nu-l”, „într-un”, „s-a”, „niciun”.
+## Întrebări
+? Câte cuvinte trebuie să aibă cel puțin eseul?
++ 400
+- 150
+- 800
+= Altfel se pierd punctele de redactare.
+? Ce arată încadrarea într-un curent literar?
++ două trăsături exemplificate
+- doar numele curentului
+- anul nașterii autorului
+= Trăsăturile trebuie legate de text.
+? Ce este incipitul?
++ începutul operei
+- titlul
+- morala
+= Se discută adesea împreună cu finalul.
+? Ce trebuie evitat în eseu?
++ povestirea întregii opere
+- citatele scurte
+- concluzia
+= Se cere analiză, nu rezumat.
+? Câte părți are eseul?
++ trei
+- două
+- cinci
+= Introducere, cuprins, încheiere.
+# Texte nonliterare și stilurile limbii
+@cuvinte stil științific, stil publicistic, stil oficial, administrativ, stil beletristic, stil colocvial, funcțiile limbajului, funcție expresivă, metalingvistică, referențială, conativă, fatică, poetică
+## Pe scurt
+Limba se folosește în stiluri diferite, după scop: științific, juridico-administrativ, publicistic și beletristic, la care se adaugă stilul colocvial. Fiecare are vocabular și reguli proprii.
+## Definiții
+Stilul științific: termeni de specialitate, precizie, demonstrație.
+Stilul oficial: formule fixe, claritate, fără emoție; exemplu: cererea.
+Stilul publicistic: informare și opinie; exemplu: știrea, articolul.
+Stilul beletristic: figuri de stil, sensuri figurate; exemplu: poezia.
+Funcțiile limbajului: referențială, emotivă, conativă, fatică, metalingvistică, poetică.
+## Exemplu rezolvat
+„Subsemnatul Popescu Ion vă rog să-mi aprobați...” – stil oficial.
+„Mitoza este diviziunea celulară din care rezultă două celule identice.” – stil științific.
+„Alo? Mă auzi?” – stil colocvial, cu funcție fatică: verifică legătura.
+## Greșeli frecvente
+Folosirea figurilor de stil într-o cerere.
+Confundarea funcției emotive, centrată pe emițător, cu cea conativă, centrată pe receptor.
+## Întrebări
+? Ce stil are o cerere?
++ oficial
+- beletristic
+- colocvial
+= Folosește formule fixe.
+? Ce funcție a limbajului se referă la receptor?
++ conativă
+- emotivă
+- poetică
+= De exemplu un îndemn: „Citește!”
+? Ce stil folosește des figuri de stil?
++ beletristic
+- științific
+- oficial
+= Urmărește efectul artistic.
+? Ce funcție are „Alo?” la telefon?
++ fatică
+- metalingvistică
+- referențială
+= Menține contactul.
+? Ce caracterizează stilul științific?
++ termenii de specialitate și precizia
+- limbajul popular
+- exclamațiile
+= Scopul este transmiterea exactă a informației.

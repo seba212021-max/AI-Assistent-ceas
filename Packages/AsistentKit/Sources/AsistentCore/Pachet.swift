@@ -63,6 +63,7 @@ public struct Pasaj: Hashable, Sendable, Identifiable {
 /// Un pachet de date deschis (o materie, legislația, enciclopedia).
 public final class Pachet {
     public static let schema = 1
+    static let nrIntrebari = 10_000, titluIntrebare = "Întrebare și răspuns"
     public let id: String, nume: String, versiune: String, prioritate: Double
     public let pasaje: Int
     let sql: BazaSQL
@@ -117,7 +118,7 @@ public final class Pachet {
     /// Toate pasajele unui document, în ordine.
     public func pasaje(doc: Int) throws -> [Pasaj] {
         guard let f = try fisa(doc: doc) else { return [] }
-        return try sql.toate("SELECT nr, titlu, marime, text FROM pasaj WHERE doc=? ORDER BY nr", [.numar(doc)]) {
+        return try sql.toate("SELECT nr, titlu, marime, text FROM pasaj WHERE doc=? AND nr<\(Pachet.nrIntrebari) ORDER BY nr", [.numar(doc)]) {
             Pasaj(fisa: f, nr: $0.int(0), titlu: $0.text(1), text: text($0.data(3), $0.int(2)))
         }
     }
@@ -218,18 +219,23 @@ public final class Constructor {
         let doc = sql.ultimulID
         let titlu = Text.pentruIndex(d.titlu)
         var nr = 0
+        func pune(_ bucata: String, _ titluSectiune: String, _ numar: Int) throws {
+            let brut = Data(bucata.utf8)
+            guard let z = Zip.strange(brut, dictionar: dictionar) else { throw EroareSQL(cod: 0, text: "comprimare") }
+            try sql.ruleaza("INSERT INTO pasaj(doc,nr,titlu,marime,text) VALUES(?,?,?,?,?)", [.numar(doc), .numar(numar), .text(titluSectiune), .numar(brut.count), .date(z)])
+            let rid = sql.ultimulID
+            let corp = Text.cuvinte(bucata).map(Text.radacina)
+            let cap = Text.cuvinte(titluSectiune + " " + (numar == 0 ? d.capitol + " " + d.cuvinte : d.cuvinte)).map(Text.radacina)
+            try sql.ruleaza("INSERT INTO cauta(rowid,titlu,cap,corp) VALUES(?,?,?,?)", [.numar(rid), .text(titlu), .text(cap.joined(separator: " ")), .text(corp.joined(separator: " "))])
+            for t in Set(corp).union(cap).union(titlu.split(separator: " ").map(String.init)) { termeni[t, default: 0] += 1 }
+            pasaje += 1
+        }
         for s in d.sectiuni {
-            for (i, bucata) in Constructor.taie(s.text, tinta: d.tip == .lege ? 4000 : 900).enumerated() {
-                let brut = Data(bucata.utf8)
-                guard let z = Zip.strange(brut, dictionar: dictionar) else { throw EroareSQL(cod: 0, text: "comprimare") }
-                try sql.ruleaza("INSERT INTO pasaj(doc,nr,titlu,marime,text) VALUES(?,?,?,?,?)", [.numar(doc), .numar(nr), .text(s.titlu), .numar(brut.count), .date(z)])
-                let rid = sql.ultimulID
-                let corp = Text.cuvinte(bucata).map(Text.radacina)
-                let cap = Text.cuvinte(s.titlu + " " + (i == 0 && nr == 0 ? d.capitol + " " + d.cuvinte : d.cuvinte)).map(Text.radacina)
-                try sql.ruleaza("INSERT INTO cauta(rowid,titlu,cap,corp) VALUES(?,?,?,?)", [.numar(rid), .text(titlu), .text(cap.joined(separator: " ")), .text(corp.joined(separator: " "))])
-                for t in Set(corp).union(cap).union(titlu.split(separator: " ").map(String.init)) { termeni[t, default: 0] += 1 }
-                nr += 1; pasaje += 1
-            }
+            for bucata in Constructor.taie(s.text, tinta: d.tip == .lege ? 4000 : 900) { try pune(bucata, s.titlu, nr); nr += 1 }
+        }
+        // întrebările verificate sunt și răspunsuri directe: se caută, dar nu apar în textul lecției
+        for (i, q) in d.intrebari.enumerated() where q.corect < q.variante.count {
+            try pune("\(q.text)\n\(q.variante[q.corect].prefix(1).uppercased() + q.variante[q.corect].dropFirst()). \(q.explicatie)", Pachet.titluIntrebare, Pachet.nrIntrebari + i)
         }
         for q in d.intrebari {
             try sql.ruleaza("INSERT INTO intrebare(doc,text,variante,corect,explicatie) VALUES(?,?,?,?,?)",

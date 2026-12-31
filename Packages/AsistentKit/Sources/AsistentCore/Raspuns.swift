@@ -31,7 +31,7 @@ public enum Asamblare {
 
     /// Propozițiile din pasaj care răspund cel mai bine, în ordinea din text. Nimic reformulat.
     public static func extras(_ q: String, _ p: Pasaj, maxim: Int = 280) -> String {
-        if p.fisa.tip == .lege { return p.text }
+        if p.fisa.tip == .lege || p.nr >= Pachet.nrIntrebari { return p.text }
         let caut = Set(Text.cuvinte(q).filter { !Text.goale.contains($0) }.flatMap(Text.variante))
         let titlu = Set(Text.cuvinte(p.fisa.titlu).map(Text.radacina))
         let prop = Text.propozitii(p.text)
