@@ -1,0 +1,139 @@
+# Acoperirea conținutului
+
+Fișier generat cu `scripts/coverage.py` din lecțiile care există cu adevărat.
+
+**Total: 172 de lecții**, toate la clasele IX-XII. O lecție are explicație, definiții, un exemplu rezolvat, greșeli frecvente și 5 întrebări.
+
+**Nicio materie nu este marcată completă.** Lista capitolelor nu a fost încă comparată punct cu punct cu programele oficiale, iar lecțiile nu au fost verificate de un profesor.
+
+## Lecții pe materii și clase
+
+| Materie | V | VI | VII | VIII | IX | X | XI | XII |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| Română | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă |
+| Matematică | lipsă | lipsă | lipsă | lipsă | 18 | 11 | 8 | 6 |
+| Informatică | lipsă | lipsă | lipsă | lipsă | 4 | 4 | 3 | 2 |
+| Istorie | lipsă | lipsă | lipsă | lipsă | 3 | 3 | 4 | 14 |
+| Geografie | lipsă | lipsă | lipsă | lipsă | 4 | lipsă | lipsă | 5 |
+| Fizică | lipsă | lipsă | lipsă | lipsă | 5 | 4 | 4 | lipsă |
+| Chimie | lipsă | lipsă | lipsă | lipsă | 5 | 3 | lipsă | 2 |
+| Biologie | lipsă | lipsă | lipsă | lipsă | 5 | 3 | 11 | 3 |
+| Engleză | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă |
+| Franceză | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă |
+| Logică | lipsă | lipsă | lipsă | lipsă | 18 | lipsă | lipsă | lipsă |
+| Psihologie | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă |
+| Economie | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă |
+| Filosofie | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă |
+| Educație civică | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă |
+| Limba și literatura română | lipsă | lipsă | lipsă | lipsă | 4 | 2 | 11 | 3 |
+
+Unele materii nu se predau în toate clasele (de exemplu Logica, doar în a IX-a), deci „lipsă” nu înseamnă mereu o restanță.
+
+## Restul bazei de date
+
+| Parte | Stare |
+| --- | --- |
+| Facultate, introductiv | neînceput |
+| Legislație | neînceput |
+| Wikipedia în română, integral | neînceput |
+| Wikipedia în engleză, articole esențiale | neînceput |
+| Wikidata | neînceput |
+| Fun facts cu sursă (minimum 5.000) | neînceput |
+| Evaluarea Națională | neînceput |
+| Bacalaureat | doar ce acoperă lecțiile IX-XII |
+
+## Lecțiile, pe capitole
+
+### Matematică
+
+| Clasa | Capitol | Lecții |
+| --- | --- | --- |
+| IX | Mulțimi și numere reale | Mulțimea numerelor reale; Modulul unui număr real; Partea întreagă și partea fracționară; Inducția matematică |
+| IX | Șiruri | Progresia aritmetică; Progresia geometrică; Șiruri: monotonie și mărginire |
+| IX | Funcții | Noțiunea de funcție; Proprietăți ale funcțiilor: paritate, monotonie, periodicitate |
+| IX | Funcția de gradul I | Funcția de gradul I |
+| IX | Funcția de gradul al II-lea | Ecuația de gradul al II-lea; Relațiile lui Viète; Funcția de gradul al II-lea și parabola; Semnul funcției de gradul al II-lea și inecuații |
+| IX | Vectori și trigonometrie | Vectori în plan; Funcții trigonometrice și cercul trigonometric; Formule trigonometrice; Teorema sinusurilor și teorema cosinusului |
+| X | Numere reale și complexe | Puteri și radicali; Logaritmi; Numere complexe |
+| X | Funcții și ecuații | Funcții injective, surjective și bijective; Funcția exponențială și funcția logaritmică; Ecuații exponențiale, logaritmice și iraționale |
+| X | Combinatorică și probabilități | Permutări, aranjamente, combinări; Binomul lui Newton; Probabilități și statistică; Procente, dobânzi și TVA |
+| X | Geometrie analitică | Dreapta în plan |
+| XI | Algebră liniară | Matrice; Determinanți; Matricea inversă și sisteme liniare |
+| XI | Analiză matematică | Limite de șiruri și numărul e; Limite de funcții și asimptote; Funcții continue; Derivata; Studiul funcțiilor cu ajutorul derivatelor |
+| XII | Structuri algebrice și polinoame | Legi de compoziție și grupuri; Inele și corpuri; Polinoame |
+| XII | Integrale | Primitive; Integrala definită; Aplicații ale integralei: arii și volume |
+
+### Informatică
+
+| Clasa | Capitol | Lecții |
+| --- | --- | --- |
+| IX | Algoritmi și programare | Algoritmul și structurile de control; Divizibilitate: cmmdc, numere prime, cifre; Bazele limbajului C++; Bazele limbajului Python |
+| X | Structuri de date și subprograme | Tablouri unidimensionale (vectori); Sortare și căutare binară; Matrice (tablouri bidimensionale); Subprograme și recursivitate |
+| XI | Tehnici de programare și grafuri | Backtracking, Greedy, Divide et impera, programare dinamică; Stive, cozi și liste; Grafuri și arbori |
+| XII | Baze de date și sisteme | Baze de date și SQL; Sisteme de numerație și reprezentarea datelor |
+
+### Istorie
+
+| Clasa | Capitol | Lecții |
+| --- | --- | --- |
+| IX | Antichitatea și Evul Mediu | Civilizația greacă și democrația ateniană; Roma antică: republică și imperiu; Feudalismul și Evul Mediu |
+| X | Epoca modernă | Renașterea, umanismul și marile descoperiri geografice; Revoluția Franceză și Napoleon; Revoluția industrială |
+| XI | Lumea în secolul XX | Primul Război Mondial; Totalitarismul: fascism, nazism, comunism; Al Doilea Război Mondial; Războiul Rece |
+| XII | Popoare și spații istorice | Romanitatea românilor |
+| XII | Statul și politica | Autonomii locale și formarea statelor medievale; Mircea cel Bătrân, Vlad Țepeș și Iancu de Hunedoara; Ștefan cel Mare; Mihai Viteazul |
+| XII | Statul român modern | Regimul fanariot și reformele din secolul al XVIII-lea; Revoluția de la 1848; Unirea din 1859 și domnia lui Cuza; Carol I, Constituția din 1866 și Independența; Marea Unire din 1918 |
+| XII | România în secolul XX | România interbelică; România în al Doilea Război Mondial; Regimul comunist în România; Revoluția din 1989 și România democratică |
+
+### Geografie
+
+| Clasa | Capitol | Lecții |
+| --- | --- | --- |
+| IX | Terra, planeta oamenilor | Pământul în Univers și mișcările lui; Structura Pământului și plăcile tectonice; Atmosfera și clima; Relief, ape și harta |
+| XII | România și Uniunea Europeană | România: așezare și relief; Clima României; Apele României; Populația și orașele României; Uniunea Europeană: state și instituții |
+
+### Fizică
+
+| Clasa | Capitol | Lecții |
+| --- | --- | --- |
+| IX | Mecanică și optică | Mișcarea rectilinie uniformă și uniform variată; Principiile mecanicii: legile lui Newton; Lucrul mecanic, puterea și energia; Impulsul și ciocnirile; Reflexia și refracția luminii |
+| X | Termodinamică și electricitate | Gazul ideal și transformările lui; Principiile termodinamicii și motoarele termice; Curentul electric și legea lui Ohm; Electromagnetism și inducție |
+| XI | Oscilații, unde și fizică modernă | Oscilații și pendul; Unde mecanice și sunetul; Efectul fotoelectric și fizica cuantică; Nucleul atomic și radioactivitatea |
+
+### Chimie
+
+| Clasa | Capitol | Lecții |
+| --- | --- | --- |
+| IX | Chimie generală | Structura atomului și tabelul periodic; Legături chimice; Soluții și concentrații; Acizi, baze și pH; Reacții redox și electroliză |
+| X | Chimie organică | Alcani, alchene, alchine; Alcooli, acizi carboxilici și grăsimi; Zaharide și proteine |
+| XII | Termochimie și cinetică | Termochimie: reacții exoterme și endoterme; Viteza de reacție și echilibrul chimic |
+
+### Biologie
+
+| Clasa | Capitol | Lecții |
+| --- | --- | --- |
+| IX | Celula | Structura celulei; Diviziunea celulară: mitoza și meioza |
+| IX | Diversitatea lumii vii și ereditatea | Clasificarea viețuitoarelor; Legile lui Mendel; Ereditatea la om și bolile genetice |
+| X | Țesuturi și funcții de nutriție | Țesuturi vegetale și animale; Fotosinteza; Respirația și fermentația |
+| XI | Funcțiile de relație la om | Neuronul și sinapsa; Sistemul nervos; Organele de simț: ochiul și urechea; Glandele endocrine; Sistemul osos și sistemul muscular |
+| XI | Funcțiile de nutriție și reproducere la om | Digestia și absorbția; Inima și circulația sângelui; Sângele, grupele sanguine și imunitatea; Respirația la om; Excreția și rinichii; Reproducerea la om |
+| XII | Genetică moleculară și ecologie umană | ADN și ARN; Sinteza proteinelor și codul genetic; Ecosistemul și relațiile trofice |
+
+### Logică
+
+| Clasa | Capitol | Lecții |
+| --- | --- | --- |
+| IX | Argumentare și comunicare | Ce studiază logica; Argumentul și structura lui; Comunicarea și argumentarea |
+| IX | Termeni, definiție, clasificare | Termenii logici; Raporturi între termeni; Definiția; Clasificarea |
+| IX | Propoziții categorice și raționamente | Propozițiile categorice; Pătratul logic; Conversiunea și obversiunea; Silogismul |
+| IX | Propoziții compuse și inferențe | Propozițiile compuse și operatorii logici; Modus ponens și modus tollens; Inducția |
+| IX | Evaluarea argumentelor | Verificarea validității cu diagrame Venn; Erori de argumentare; Demonstrația și combaterea; Dezbaterea și eseul argumentativ |
+
+### Limba și literatura română
+
+| Clasa | Capitol | Lecții |
+| --- | --- | --- |
+| IX | Noțiuni de teorie literară | Genurile literare: epic, liric, dramatic; Figurile de stil; Prozodie: rimă, ritm, măsură; Moduri de expunere și perspectiva narativă |
+| X | Limbă și comunicare corectă | Greșeli frecvente de exprimare; Scrierea corectă cu cratimă și „i” |
+| XI | Poezia | Mihai Eminescu: „Luceafărul”; Curentele literare: de la romantism la postmodernism; George Bacovia: „Plumb”; Lucian Blaga: „Eu nu strivesc corola de minuni a lumii”; Tudor Arghezi: „Testament” |
+| XI | Proza | Liviu Rebreanu: „Ion”; Camil Petrescu: „Ultima noapte de dragoste, întâia noapte de război”; George Călinescu: „Enigma Otiliei”; Marin Preda: „Moromeții”; Ioan Slavici: „Moara cu noroc”; Ion Creangă: „Povestea lui Harap-Alb” |
+| XII | Dramaturgie și pregătirea examenului | I.L. Caragiale: „O scrisoare pierdută”; Cum se scrie eseul de la Bacalaureat; Texte nonliterare și stilurile limbii |

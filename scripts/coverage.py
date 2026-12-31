@@ -1,0 +1,29 @@
+"""Scrie COVERAGE.md din lecțiile existente. Starea „complet” se pune doar manual, în COMPLETE, după compararea cu programa."""
+import glob, re, collections
+ROM = "V VI VII VIII IX X XI XII".split()
+MATERII = ["Română", "Matematică", "Informatică", "Istorie", "Geografie", "Fizică", "Chimie", "Biologie", "Engleză", "Franceză", "Logică", "Psihologie", "Economie", "Filosofie", "Educație civică"]
+d = collections.defaultdict(lambda: collections.defaultdict(lambda: collections.OrderedDict()))
+for f in sorted(glob.glob("Continut/lectii/*/*.txt")):
+    m = c = k = ""
+    for l in open(f, encoding="utf8"):
+        if l.startswith("@materie "): m = l[9:].strip()
+        elif l.startswith("@clasa "): c = l[7:].strip()
+        elif l.startswith("@capitol "): k = l[9:].strip()
+        elif l.startswith("# "): d[m][c].setdefault(k, []).append(l[2:].strip())
+n = sum(len(x) for a in d.values() for b in a.values() for x in b.values())
+o = ["# Acoperirea conținutului", "", "Fișier generat cu `scripts/coverage.py` din lecțiile care există cu adevărat.", "",
+     f"**Total: {n} de lecții**, toate la clasele IX-XII. O lecție are explicație, definiții, un exemplu rezolvat, greșeli frecvente și 5 întrebări.", "",
+     "**Nicio materie nu este marcată completă.** Lista capitolelor nu a fost încă comparată punct cu punct cu programele oficiale, iar lecțiile nu au fost verificate de un profesor.", "",
+     "## Lecții pe materii și clase", "", "| Materie | " + " | ".join(ROM) + " |", "| --- |" + " ---: |" * 8]
+extra = [m for m in d if m not in MATERII]
+for m in MATERII + extra:
+    o.append(f"| {m} | " + " | ".join(str(sum(len(x) for x in d[m][c].values()) or "lipsă") if m in d else "lipsă" for c in ROM) + " |")
+o += ["", "Unele materii nu se predau în toate clasele (de exemplu Logica, doar în a IX-a), deci „lipsă” nu înseamnă mereu o restanță.", "", "## Restul bazei de date", "",
+      "| Parte | Stare |", "| --- | --- |", "| Facultate, introductiv | neînceput |", "| Legislație | neînceput |", "| Wikipedia în română, integral | neînceput |", "| Wikipedia în engleză, articole esențiale | neînceput |", "| Wikidata | neînceput |", "| Fun facts cu sursă (minimum 5.000) | neînceput |", "| Evaluarea Națională | neînceput |", "| Bacalaureat | doar ce acoperă lecțiile IX-XII |", "", "## Lecțiile, pe capitole"]
+for m in MATERII + extra:
+    if m not in d: continue
+    o += ["", f"### {m}", "", "| Clasa | Capitol | Lecții |", "| --- | --- | --- |"]
+    for c in sorted(d[m], key=lambda x: ROM.index(x) if x in ROM else 99):
+        for k, l in d[m][c].items(): o.append(f"| {c} | {k} | {'; '.join(l)} |")
+open("COVERAGE.md", "w", encoding="utf8").write("\n".join(o) + "\n")
+print(n, "lecții")
