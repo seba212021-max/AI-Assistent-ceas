@@ -78,7 +78,6 @@ struct BunVenit: View {
         .presentationBackground(.black)   // altfel ecranul de sub el se vede prin text
         .onDisappear { UserDefaults.standard.set(true, forKey: "intampinat") }
     }
-    /// Închide prin starea aplicației: „dismiss” nu mai avea efect după ce se alegea profilul din listă.
     private func gata() { UserDefaults.standard.set(true, forKey: "intampinat"); model.intampina = false }
 }
 

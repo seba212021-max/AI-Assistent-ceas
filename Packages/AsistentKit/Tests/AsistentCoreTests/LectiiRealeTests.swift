@@ -26,6 +26,11 @@ final class LectiiRealeTests: XCTestCase {
     func testVecini() { contine([("Cu ce state se învecinează România?", ["Ungaria", "Serbia", "Bulgaria"])]) }
     /// „Cine a descris operonul lac?” (quiz) nu răspunde la ce face operonul.
     func testQuizCineNuRaspundeLaCe() { for q in ["Ce face operonul lac?", "Ce descrie operonul lactozei?"] { XCTAssertFalse(text(q).contains("Cine a"), "\(q) → \(text(q))"); XCTAssertFalse(text(q).isEmpty, q) } }
+    /// Explicația unui quiz pomenește imperativul, dar întrebarea lui este alta. Un verb general („produce”) nu alege subiectul.
+    func testQuizCuAltaIntrebare() {
+        XCTAssertFalse(text("Ce cere imperativul categoric al lui Kant?").contains("Ce spune Kant despre om"))
+        contine([("Ce produce fotosinteza?", ["oxigen", "substanțe organice"])])
+    }
     func testVarsta() { contine([("Pot să muncesc la 15 ani?", ["părin"])]) }
     func testNumeFaraMajuscula() { XCTAssertEqual(Text.indreapta("cand a intrat romania in ue"), "cand a intrat România in ue"); XCTAssertTrue(text(Text.indreapta("cand a fost revolutia din romania")).contains("1989")) }
     /// O carte cu titlul „Primii oameni în Lună” nu este un om.

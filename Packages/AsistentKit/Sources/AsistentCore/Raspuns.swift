@@ -47,6 +47,7 @@ public enum Asamblare {
         }
         var r = c.cauta(q)
         r.gasite.removeAll { !Cautare.quizPotrivit(q, $0.pasaj, r.ponderi) }; r.aproape.removeAll { !Cautare.quizPotrivit(q, $0.pasaj, r.ponderi) }
+        if let d = Cautare.definitieNumita(r) { r.gasite = [d] + r.gasite.filter { $0.pasaj.id != d.pasaj.id } }
         // „cine e premierul României”: fără numele din caseta țării, un text despre funcție nu spune cine o ocupă acum
         if let (a, _) = Atribut.potrivit(Text.faraRugaminte(q)), a.inPrezent {
             if let x = c.atribut(q), x.sigur { r.gasite = [x.gasit]; return .gasit(r, extras: x.text) }

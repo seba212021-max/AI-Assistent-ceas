@@ -5,11 +5,13 @@ import WatchKit
 @main
 struct AsistentApp: App {
     @State private var model = Model()
+    @State private var pornit = false
     @Environment(\.scenePhase) private var faza
     var body: some Scene {
         WindowGroup {
             Radacina().environment(model).preferredColorScheme(.dark).tint(.accent).dynamicTypeSize(Demo.text)
-                .task { await model.deschideDatele(); Demo.porneste(model); await Voce.comuna.cauta() }
+                // sistemul reia „task” când se închide un ecran de deasupra; pornirea se face o singură dată
+                .task { guard !pornit else { return }; pornit = true; await model.deschideDatele(); Demo.porneste(model); await Voce.comuna.cauta() }
         }
         .onChange(of: faza) { _, f in
             if f == .active { model.activ(true) } else if f == .background { model.activ(false); Model.programeazaVerificarea() }

@@ -341,9 +341,11 @@ public final class Cautare {
             if laTitlu { inTitlu += t.idf }
             if laCap { inCap += t.idf }
         }
-        acop /= total; putere /= total * 2.2; inTitlu /= total
         // titlul e chiar subiectul întrebării
         let titluAcoperit = titlu.isEmpty ? 0 : Double(titlu.filter { cautate.contains($0) }.count) / Double(titlu.count)
+        // „ce produce fotosinteza?”: în lecția „Fotosinteza”, un verb general care lipsește nu o face mai puțin potrivită
+        let usoare = titluAcoperit == 1 && p.fisa.tip == .lectie && p.nr == 0 ? termeni.reduce(0) { s, t in s + (Text.usoare.contains(t.original) && lipsa.contains { $0.0 == t.original } ? t.idf : 0) } : 0
+        acop /= total - usoare; putere /= total * 2.2; inTitlu /= total
         // termenii apropiați între ei
         var apropiere = 0.0
         if termeni.count > 1 {

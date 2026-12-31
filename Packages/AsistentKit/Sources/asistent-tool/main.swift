@@ -49,7 +49,10 @@ do {
             for (i, d) in id.enumerated() {
                 guard let fisa = try p.fisa(doc: d), !fisa.url.isEmpty || fisa.tip == .lectie, !fisa.sursa.licenta.isEmpty else { oprit("\(f): documentul \(d) nu are sursă sau licență") }
                 guard try p.pasaje(doc: d).allSatisfy({ !$0.text.isEmpty }) else { oprit("\(f): \(fisa.titlu) nu se poate citi") }
-                if i % max(1, id.count / 200) == 0 { probe += 1; if c.cauta(fisa.titlu).gasite.prefix(5).contains(where: { $0.pasaj.fisa.doc == d }) { gasite += 1 } }
+                if i % max(1, id.count / 200) == 0 { probe += 1; 
+                    // un dicționar se întreabă „ce înseamnă…”, nu se caută ca o lecție
+                    if p.id == "dictionar" { if case .gasit(let y, _) = Asamblare.raspunde("Ce înseamnă „\(fisa.titlu)”?", in: c), y.gasite.first?.pasaj.fisa.doc == d { gasite += 1 } }
+                    else if c.cauta(fisa.titlu).gasite.prefix(5).contains(where: { $0.pasaj.fisa.doc == d }) { gasite += 1 } }
             }
             print("\(f): \(id.count) documente bune; găsite după titlu \(gasite) din \(probe)"); if gasite * 10 < probe * 8 { oprit("căutarea nu găsește destule documente") }
         }

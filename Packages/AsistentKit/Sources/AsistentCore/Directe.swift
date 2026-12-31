@@ -139,6 +139,15 @@ extension Cautare {
         let tot = Set(Text.cuvinte(p.text).map(Text.radacina)).union(titlu)
         return comune >= 0.5 && acoperit >= 0.45 || comune >= 0.3 && ponderi.reduce(0.0) { $0 + ($1.forme.isDisjoint(with: tot) ? 0 : $1.pondere) } >= (Text.cuvinte(q).contains("sau") ? 0.6 : 0.85)
     }
+    /// „Imperativul categoric al lui Kant: …”: o definiție al cărei cap numește subiectul întrebării răspunde mai bine
+    /// decât un quiz care pomenește subiectul abia în explicație.
+    static func definitieNumita(_ r: Rezultat) -> Gasit? {
+        guard let g = r.gasite.first, g.pasaj.nr >= Pachet.nrIntrebari, r.ponderi.count > 1 else { return nil }
+        func cat(_ s: String) -> Double { let w = Set(Text.cuvinte(s).map(Text.radacina)); return r.ponderi.reduce(0) { $0 + ($1.forme.isDisjoint(with: w) ? 0 : $1.pondere) } }
+        let quiz = cat(g.pasaj.text.components(separatedBy: "\n")[0])
+        return r.gasite.dropFirst().first { x in x.pasaj.titlu == "Definiții" && x.pasaj.text.split(separator: "\n").contains { l in
+            guard let i = l.firstIndex(of: ":") else { return false }; let c = cat(String(l[..<i])); return c >= 0.6 && c > quiz + 0.2 } }
+    }
     /// Cât din întrebare stă la un loc, într-o propoziție sau două vecine, socotind și titlul: un pasaj lung are toate cuvintele, dar despre lucruri diferite.
     static func strans(_ p: Pasaj, _ ponderi: [(forme: Set<String>, pondere: Double, original: String)], fereastra: Int? = nil) -> Double {
         let titlu = Set(Text.cuvinte(p.fisa.titlu + " " + p.fisa.cuvinte).map(Text.radacina)), n = fereastra ?? (p.fisa.tip == .articol ? 14 : 20), pas = n < 10 ? 1 : 5

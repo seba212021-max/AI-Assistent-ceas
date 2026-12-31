@@ -117,11 +117,13 @@ final class ButoaneTests: XCTestCase {
         apasa("Delete history"); vede("cannot be undone"); poza("stergere"); apasa("Delete all"); sleep(1)
         app.terminate(); porneste("istoric"); vede("Your questions appear here")
     }
+    /// Drumul adevărat al primei porniri, fără scenă de probă: `-intampinat NO` este starea de după instalare.
     func testPrimaPornire() {
-        porneste("bunvenit"); vede("Welcome", 25); apasa("Profile"); sleep(1); poza("profil")
+        func primaOara() { app = XCUIApplication(); app.launchArguments = ["-intampinat", "NO"]; app.launch(); vede("Welcome", 25) }
+        primaOara(); apasa("Profile"); sleep(1); poza("profil")
         app.cells.element(boundBy: 1).tap(); sleep(1)
         apasa("Start"); sleep(2); poza("dupa-start"); XCTAssertTrue(text("Welcome").waitForNonExistence(timeout: 15), "ecranul de întâmpinare nu se închide"); XCTAssertTrue(gaseste("Ask").waitForExistence(timeout: 10)); poza("dupa-intampinare")
-        app.terminate(); porneste("bunvenit"); vede("Welcome", 25); apasa("Get Wikipedia"); vede("Update information"); poza("din-intampinare-la-date")
+        app.terminate(); primaOara(); apasa("Get Wikipedia"); vede("Update information"); poza("din-intampinare-la-date")
     }
     func testScrisDeLaTastatura() {
         porneste(); vede("Ask", 25); apasa("Ask")
