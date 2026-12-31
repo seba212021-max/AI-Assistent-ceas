@@ -334,6 +334,8 @@ public final class Constructor {
         }
         for (k, v) in familie {
             comun[k] = (try sql.unul("SELECT nr FROM vocab WHERE termen=?", [.text(k)]) { $0.int(0) } ?? 0) > max(20, toate / 500)
+            // „Napoleon”: articolul numit chiar așa, dacă e mai lung, nu omonimul cu același nume de familie
+            if let d = alese[k], d != v.0, (try sql.unul("SELECT count(*) FROM pasaj WHERE doc=?", [.numar(d)]) { $0.int(0) } ?? 0) > v.1 { continue }
             if comun[k] == false { alese["~" + k] = v.0 }
         }
         // „Titanic (film din 1997)”: și sub „titanic ~film”; dintre mai multe, articolul cel mai lung

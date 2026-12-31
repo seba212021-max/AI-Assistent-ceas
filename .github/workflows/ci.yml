@@ -19,6 +19,8 @@ jobs:
       - run: apt-get update -qq && apt-get install -y -qq zlib1g-dev python3 >/dev/null
       - name: Teste
         run: swift test --package-path Packages/AsistentKit
+      - name: Extragerea din Wikipedia
+        run: python3 tests/test_wiki.py
       - name: Pachetul de start
         run: |
           swift run --package-path Packages/AsistentKit -c release asistent-tool lectii Continut/lectii start.db "$(date +%Y.%m.%d)"

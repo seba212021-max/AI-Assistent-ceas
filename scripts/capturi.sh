@@ -45,10 +45,13 @@ if [ -n "${DATE_PROBA:-}" ]; then
   A="http://127.0.0.1:8790/manifest.json"; M=$(python3 -c "import json,sys;print(sum(p['octeti'] for p in json.load(open(sys.argv[1]))['pachete']))" "$DATE_PROBA/manifest.json")
   python3 tests/server_date.py "$DATE_PROBA" 8790 --rata $((M / 50)) > "$OUT/server.txt" & SRV=$!
   foto() { sim io "$W" screenshot "$OUT/descarcare-$1.png" >/dev/null 2>&1 && say "descarcare-$1" || say "descarcare-$1: captură eșuată"; }
-  LIM=90 sim launch --terminate-running-process "$W" $ID -ecran date-real -adresa "$A" >/dev/null; sleep 16; foto 1-in-curs
+  LIM=90 sim launch --terminate-running-process "$W" $ID -ecran date-real -adresa "$A" >/dev/null
+  CD=$(sim get_app_container "$W" $ID data); AJ="$CD/Library/Application Support/Asistent"
+  # se închide aplicația abia după ce a lipit primele bucăți; pe un runner încet, pornirea durează mai mult decât o pauză fixă
+  for _ in $(seq 90); do grep -qsE '"lipite":([3-9]|1[0-9])' "$AJ"/Descarcari/*/stare.json && break; sleep 1; done; foto 1-in-curs
+  [ ! -f "$AJ/activ.json" ] || say "atenție: descărcarea s-a terminat înainte de întrerupere"
   sim terminate "$W" $ID || true; sleep 3
   LIM=90 sim launch "$W" $ID -ecran date -adresa "$A" >/dev/null; sleep 6; foto 2-dupa-repornire
-  CD=$(sim get_app_container "$W" $ID data); AJ="$CD/Library/Application Support/Asistent"
   for _ in $(seq 60); do [ -f "$AJ/activ.json" ] && break; sleep 3; done; sleep 3; foto 3-gata
   kill $SRV; cat "$OUT/server.txt"
   # fără server: datele instalate rămân, iar butonul de actualizare spune ce s-a întâmplat

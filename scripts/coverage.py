@@ -3,9 +3,11 @@ import glob, re, collections
 ROM = "V VI VII VIII IX X XI XII Facultate".split()
 MATERII = ["Limba și literatura română", "Matematică", "Informatică", "Istorie", "Geografie", "Fizică", "Chimie", "Biologie", "Limba engleză", "Limba franceză", "Logică", "Psihologie", "Economie", "Filosofie", "Educație civică", "Arte vizuale", "Muzică", "Educație tehnologică", "Limba latină"]
 d = collections.defaultdict(lambda: collections.defaultdict(lambda: collections.OrderedDict()))
+cuv, intr = collections.Counter(), collections.Counter()
 for f in sorted(glob.glob("Continut/lectii/*/*.txt")):
     m = c = k = ""
     for l in open(f, encoding="utf8"):
+        if not l.startswith(("@", "#")): cuv[m, c] += len(re.findall(r"\w+", l)); intr[m, c] += l.startswith("? ")
         if l.startswith("@materie "): m = l[9:].strip()
         elif l.startswith("@clasa "): c = l[7:].strip()
         elif l.startswith("@capitol "): k = l[9:].strip()
@@ -36,8 +38,26 @@ o = ["# Acoperirea conținutului", "", "Fișier generat cu `scripts/coverage.py`
 extra = [m for m in d if m not in MATERII]
 for m in MATERII + extra:
     o.append(f"| {m} | " + " | ".join(str(sum(len(x) for x in d[m][c].values()) or "lipsă") if m in d else "lipsă" for c in ROM) + " |")
+# Cât ar trebui: 10 lecții pentru fiecare oră pe săptămână din planul-cadru obișnuit (profil real). Este o măsură de volum, nu o comparație cu programa.
+ORE = {"Limba și literatura română": "4 4 4 4 4 3 3 3", "Matematică": "4 4 4 4 4 4 4 4", "Informatică": "1 1 1 1 4 4 4 4", "Istorie": "2 1 1 2 2 1 1 1", "Geografie": "1 1 1 2 1 1 1 1", "Fizică": "0 2 2 2 3 3 3 3", "Chimie": "0 0 2 2 2 2 2 1", "Biologie": "1 2 2 1 2 2 1 1",
+       "Limba engleză": "2 2 2 2 2 2 2 2", "Limba franceză": "2 2 2 2 2 1 1 1", "Logică": "0 0 0 0 1 0 0 0", "Psihologie": "0 0 0 0 0 1 0 0", "Economie": "0 0 0 0 0 0 1 0", "Filosofie": "0 0 0 0 0 0 0 1", "Educație civică": "1 1 1 1 0 0 0 0", "Arte vizuale": "1 1 1 1 0 0 0 0", "Muzică": "1 1 1 1 0 0 0 0", "Educație tehnologică": "1 1 1 1 0 0 0 0", "Limba latină": "0 0 0 1 0 0 0 0"}
+def nl(m, c): return sum(len(x) for x in d[m][c].values()) if m in d else 0
+o += ["", "## Cuvinte și întrebări de quiz", "", "În fiecare căsuță: cuvinte / întrebări.", "", "| Materie | " + " | ".join(ROM) + " |", "| --- |" + " ---: |" * len(ROM)]
+for m in MATERII + extra: o.append(f"| {m} | " + " | ".join(f"{cuv[m, c]:,}".replace(",", ".") + f" / {intr[m, c]}" if cuv[m, c] else "lipsă" for c in ROM) + " |")
+o += ["", "## Cât la sută este acoperit, estimat", "", "Metoda: pentru o oră pe săptămână din planul-cadru obișnuit (profil real) am socotit 10 lecții pe an. Procentul este numărul de lecții împărțit la cât ar trebui, cel mult 100. **Este o estimare a volumului, nu o comparație cu programa, capitol cu capitol.**", "",
+      "| Materie | " + " | ".join(ROM[:8]) + " |", "| --- |" + " ---: |" * 8]
+tot = collections.defaultdict(lambda: [0, 0])
+for m in MATERII:
+    r = []
+    for c, h in zip(ROM, map(int, ORE[m].split())):
+        if not h: r.append("nu se predă"); continue
+        n0, t = min(nl(m, c), h * 10), h * 10; r.append(f"{100 * n0 // t}%"); z = tot["V-VIII" if ROM.index(c) < 4 else "IX-XII"]; z[0] += n0; z[1] += t
+    o.append(f"| {m} | " + " | ".join(r) + " |")
+fac = sum(nl(m, "Facultate") for m in d)
+o += ["", "| Nivel | Lecții socotite / necesare | Acoperit |", "| --- | --- | ---: |"] + [f"| {k} | {a} / {b} | {100 * a // b}% |" for k, (a, b) in tot.items()] + [
+    f"| Facultate, introductiv: 10 domenii, câte 30 de lecții | {fac} / 300 | {100 * fac // 300}% |", "| Legislație: articole din Constituție față de cele circa 6.300 de articole din actele cerute | 156 / 6.300 | 2% |"]
 o += ["", "Unele materii nu se predau în toate clasele (de exemplu Logica, doar în a IX-a), deci „lipsă” nu înseamnă mereu o restanță.", "", "## Restul bazei de date", "",
-      "| Parte | Stare |", "| --- | --- |", "| Facultate, introductiv | început: 36 de lecții la 11 domenii, câte una până la șase pe domeniu |", "| Legislație: Constituția | toate cele 156 de articole (republicarea din 2003), copie de pe Wikisource, necomparată cu Monitorul Oficial |", "| Legislație: Codul civil, penal, de procedură, al muncii, rutier, fiscal, legile educației | lipsesc: portalul oficial legislatie.just.ro nu permite accesul automat |", "| Wikipedia în română, integral | extrasă (540.013 articole, dumpul din 01.12.2026); pachetul nu este publicat încă |", "| Wikipedia în engleză, articole esențiale | extrasă: 999 de articole din lista „Vital articles” nivelul 3 (48 MB); nepublicată |", "| Wikidata | neinclusă; în schimb, 212.046 de articole au secțiunea „Date principale”, din infocasete |", "| Fun facts cu sursă (minimum 5.000) | 5.724 în aplicație, propoziții din Wikipedia în română cu linkul articolului; alese automat și verificate doar prin sondaj |", "| Evaluarea Națională | două lecții despre structura probelor și materia de gimnaziu de mai jos; fără subiecte rezolvate |", "| Bacalaureat | doar ce acoperă lecțiile IX-XII |", "", "## Lecțiile, pe capitole"]
+      "| Parte | Stare |", "| --- | --- |", "| Facultate, introductiv | început: " + str(sum(sum(len(x) for x in d[m]["Facultate"].values()) for m in d)) + " de lecții la " + str(sum(1 for m in d if d[m]["Facultate"])) + " domenii, câte două până la șapte pe domeniu |", "| Legislație: Constituția | toate cele 156 de articole (republicarea din 2003), copie de pe Wikisource, necomparată cu Monitorul Oficial |", "| Legislație: Codul civil, penal, de procedură, al muncii, rutier, fiscal, legile educației | lipsesc: portalul oficial legislatie.just.ro nu permite accesul automat |", "| Wikipedia în română, integral | extrasă (541.592 de articole din 01.12.2026; 9.410 pagini fără text au fost sărite); pachetul nu este publicat încă |", "| Wikipedia în engleză, articole esențiale | extrasă: 999 de articole din lista „Vital articles” nivelul 3 (48 MB); nepublicată |", "| Wikidata | inclusă în pachetul Wikipedia: date de naștere și deces, capitale, populații, autori etc. la 302.612 articole; licență CC0 |", "| Fun facts cu sursă (minimum 5.000) | 5.724 în aplicație, propoziții din Wikipedia în română cu linkul articolului; alese automat și verificate doar prin sondaj |", "| Evaluarea Națională | două lecții despre structura probelor și materia de gimnaziu de mai jos; fără subiecte rezolvate |", "| Bacalaureat | doar ce acoperă lecțiile IX-XII |", "", "## Lecțiile, pe capitole"]
 for m in MATERII + extra:
     if m not in d: continue
     o += ["", f"### {m}", "", "| Clasa | Capitol | Lecții |", "| --- | --- | --- |"]

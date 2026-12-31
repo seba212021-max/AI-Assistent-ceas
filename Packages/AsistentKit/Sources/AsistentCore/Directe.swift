@@ -158,6 +158,14 @@ extension Cautare {
             if g[1] == "trait" { guard let n, let m, let a = an(n), let b = an(m), b > a, !k.contains("î.Hr") else { continue }
                 return (Gasit(pasaj: prim, scor: 1.2, acoperire: 1), "\(nume) a trăit aproximativ \(b - a) ani (\(k)).") }
             guard (g[1] == "nascut" ? n : m) != nil else { continue }
+            // „unde a murit?”: paranteza trebuie să spună și locul; altfel, îl caută în „Date principale”, iar dacă nici acolo nu e, răspunde căutarea obișnuită
+            if t.hasPrefix("unde") {
+                let nascut = g[1] == "nascut", parte = k.range(of: #"[–;-] ?(?:d\.|decedat)"#, options: .regularExpression).map { nascut ? String(k[..<$0.lowerBound]) : String(k[$0.lowerBound...]) } ?? k
+                if parte.range(of: "\\d{3,4}(?: î\\.Hr\\.)?, ?(?:în |la )?\\p{Lu}", options: .regularExpression) == nil {
+                    guard let f = pas.first(where: { $0.titlu == Atribut.sectiune }), let r = Calcul.gaseste(nascut ? #"Locul nașterii: ([^\n]+)"# : #"Locul (?:decesului|morții): ([^\n]+)"#, f.text) else { continue }
+                    return (Gasit(pasaj: f, scor: 1.2, acoperire: 1), "\(nume), locul \(nascut ? "nașterii" : "decesului"): \(r[1])")
+                }
+            }
             return (Gasit(pasaj: prim, scor: 1.2, acoperire: 1), "\(nume) (\(k)).")
         } }
         return nil

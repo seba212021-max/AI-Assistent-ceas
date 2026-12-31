@@ -57,6 +57,40 @@ def biografie(p):   # {{date biografice}} ia datele din Wikidata; parametrii scr
     a = [y for y in ("n. " + ", ".join(filter(None, (n, ln))) if n else "", "d. " + ", ".join(filter(None, (d, ld))) if d else "") if y]
     return "(" + " – ".join(a) + ")" if a else ""
 
+def fara_coduri(s):
+    """Codurile Wikidata fără etichetă („tradus de Q239652”) nu spun nimic: ies din liste, iar în propoziții rămân „…”."""
+    r = []
+    for x in s:
+        t = x["text"]
+        if re.search(r"\bQ\d{5,}\b", t):
+            if x.get("titlu") == "Date principale":
+                l = []
+                for rand in t.split("\n"):
+                    k, sep, v = rand.partition(": ")
+                    if sep and re.search(r"\bQ\d{5,}\b", v):
+                        v = ", ".join(y for y in v.rstrip(".").split(", ") if not re.search(r"\bQ\d{5,}\b", y)); rand = f"{k}: {v}." if v else ""
+                    if rand: l.append(rand)
+                t = "\n".join(l)
+            else: t = re.sub(r"\bQ\d{5,}\b", "…", "\n".join(y for y in t.split("\n") if not re.fullmatch(r"\W*Q\d{5,}\W*", y)))
+        if x.get("titlu") != "Date principale": t = fara_goluri(t)
+        if t.strip(): r.append({**x, "text": t})
+    return r
+
+GOL = re.compile(r"(?:^|[\s,(])(?:în|din|de|la|pe|cu|al|ale|prin|pentru|despre|către|spre|între|sub)\s*(?:[.,;)](?=\s|$)|$)")
+def fara_goluri(t):
+    """Propozițiile rămase fără cuvinte („Primarul,, de la, este în funcție din.”) vin din șabloane care nu se pot citi: mai bine lipsesc."""
+    l = []
+    for rand in t.split("\n"):
+        if re.fullmatch(r"\W*\(\d{4}[^)]*\)\W*", rand): continue   # „• (1994)”: titlul lipsește
+        rand = re.sub(r",(?:\s*,)+", ",", re.sub(r" și a fost educată? la\.", ".", re.sub(r"\(în,\s*", "(", rand)))
+        p = [y for y in re.split(r"(?<=[.!?…])(?<!\b\w\.)\s+(?=[A-ZĂÂÎȘȚ„\"(•])", rand) if not GOL.search(y)]
+        if p: l.append(" ".join(p))
+    while l and l[-1].rstrip().endswith(":"):   # „Componența este următoarea:” fără nimic după
+        l[-1] = re.sub(r"(?:^|(?<=[.!?…])\s+)[^.!?…]*:\s*$", "", l[-1])
+        if l[-1].strip(): break
+        l.pop()
+    return "\n".join(l)
+
 def sablon(m):
     p = [x.strip() for x in m.group(1).split("|")]; n = p[0].lower().replace("_", " ")
     if n == "date biografice": return biografie(p[1:])
@@ -164,12 +198,23 @@ def curata(t, limba):
 GREC = dict(alpha="α", beta="β", gamma="γ", delta="δ", Delta="Δ", epsilon="ε", varepsilon="ε", theta="θ", lambda_="λ", mu="μ", nu="ν", pi="π", rho="ρ", sigma="σ", Sigma="Σ", tau="τ", phi="φ", varphi="φ", omega="ω", Omega="Ω", infty="∞", times="×", cdot="·", pm="±", leq="≤", le="≤", geq="≥", ge="≥", neq="≠", ne="≠", approx="≈", to="→", rightarrow="→", Rightarrow="⇒", sum="Σ", prod="Π", int="∫", partial="∂", nabla="∇", ldots="...", dots="...", cdots="...", quad=" ", in_="∈", equiv="≡", sim="~", hbar="ħ", ell="l", cup="∪", cap="∩", subset="⊂", forall="∀", exists="∃", circ="°", prime="'")
 def formula(s):
     s = html.unescape(s)
+    # \\frac32, \\frac{a}2, \\frac ab, \\sqrt2: argumentele de un singur semn se pot scrie fără acolade
+    for _ in range(3):
+        u = re.sub(r"(\\d?t?frac)\s*(\{(?:[^{}]|\{[^{}]*\})*\})\s*([A-Za-z0-9]|\\[A-Za-z]+)", r"\1\2{\3}", re.sub(r"(\\d?t?frac)\s*(?:([0-9])|(?<=frac)\s+([A-Za-z])|(?<=frac)\s*(\\(?!d?t?frac)[A-Za-z]+))", lambda m: m.group(1) + "{" + (m.group(2) or m.group(3) or m.group(4)) + "}", s))
+        u = re.sub(r"\\sqrt\s*(?:([0-9])|\s([A-Za-z]))", lambda m: "\\sqrt{" + (m.group(1) or m.group(2)) + "}", u)
+        if u == s: break
+        s = u
+    # matricele și sistemele: rândurile despărțite prin „;”, elementele prin spațiu
+    s = re.sub(r"\\begin\s*\{(\w*matrix|cases|array|aligned|align|gathered|split)\*?\}(?:\{[clr| ]*\})?(.*?)\\end\s*\{\1\*?\}", lambda m: ("[" if "matrix" in m.group(1) or m.group(1) == "array" else "") + re.sub(r"\s*;\s*$", "", re.sub(r"\s*\\\\(?:\[[^\]]*\])?\s*", "; ", m.group(2)).replace("&", " ")).strip() + ("]" if "matrix" in m.group(1) or m.group(1) == "array" else ""), s, flags=re.S)
+    s = re.sub(r"\\(?:left|right|[bB]igg?[lr]?)\s*\.?", "", s); s = re.sub(r"\\sqrt\s*(\\[A-Za-z]+)", r"\\sqrt{\1}", s)
+    for _ in range(3): s = re.sub(r"([\^_])\s*\{([^{}]*)\}", lambda m: m.group(1) + (m.group(2) if re.fullmatch(r"[+-]?\w{1,2}", m.group(2)) else "(" + m.group(2) + ")"), s)
     for _ in range(4):
         u = re.sub(r"\\d?t?frac\s*\{([^{}]*)\}\s*\{([^{}]*)\}", r"(\1)/(\2)", s); u = re.sub(r"\\sqrt\s*\{([^{}]*)\}", r"√(\1)", u); u = re.sub(r"\\(?:mathrm|mathbf|text|mathit|operatorname|vec|bar|hat|overline|mathbb|mathcal|boldsymbol|textrm)\s*\{([^{}]*)\}", r"\1", u)
         if u == s: break
         s = u
     s = re.sub(r"\\([A-Za-z]+)", lambda m: GREC.get(m.group(1)) or GREC.get(m.group(1) + "_") or (m.group(1) if m.group(1) in ("sin", "cos", "tan", "log", "ln", "exp", "lim", "max", "min", "det") else ""), s)
     s = re.sub(r"\{([A-Za-z0-9+\-]{1,3})\}", r"\1", s)
+    s = re.sub(r"\((\d+|[^\W\d])\)/", r"\1/", s); s = re.sub(r"/\((\d+|[^\W\d])\)(?![\w(√^])", r"/\1", s); s = re.sub(r"√\((\d+|[^\W\d])\)(?![\w(^])", r"√\1", s)
     return re.sub(r"\s+", " ", s.replace("\\,", " ").replace("\\;", " ").replace("\\!", "").replace("\\", "").replace("{", "(").replace("}", ")").replace("&", "")).strip()
 
 # Câmpurile păstrate din infocasete, cu numele afișat. Funcțiile de moment (primar, președinte) lipsesc intenționat: se învechesc.
@@ -315,6 +360,6 @@ if __name__ == "__main__":
         for l in i:
             idp, titlu, s, dez = json.loads(l); alt = [x for x in red.get(titlu, []) if x.lower() != titlu.lower() and "," not in x][:12]
             o.write(json.dumps({"cheie": f"wiki-{limba}/{idp}", "titlu": titlu, "tip": "articol", "materie": "Cultură generală" if limba == "ro" else "Cultură generală (engleză)", "clasa": "", "capitol": titlu[:1].upper(), "ordine": 1 if dez else 0,
-                                "url": f"https://{RADAC[limba]}/wiki/" + urllib.parse.quote(titlu.replace(" ", "_"), safe="/():,'"), "data": data, "cuvinte": ", ".join(alt), "sectiuni": s, "intrebari": [], "sursa": sursa}, ensure_ascii=False) + "\n")
+                                "url": f"https://{RADAC[limba]}/wiki/" + urllib.parse.quote(titlu.replace(" ", "_"), safe="/():,'"), "data": data, "cuvinte": ", ".join(alt), "sectiuni": fara_coduri(s), "intrebari": [], "sursa": sursa}, ensure_ascii=False) + "\n")
     import os; os.remove(ies + ".tmp")
     print(n, "articole;", gol, "goale;", sum(map(len, red.values())), "redirecționări")
