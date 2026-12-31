@@ -1,0 +1,45 @@
+@materie Fizică
+@clasa VIII
+@capitol Optică
+# Reflexia, oglinda plană și culorile corpurilor
+@cuvinte reflexie, oglindă plană, unghi de incidență, unghi de reflexie, imagine virtuală, culori, prismă, dispersie, curcubeu, spectru
+## Pe scurt
+Raza reflectată face cu perpendiculara același unghi ca raza incidentă. Oglinda plană dă o imagine virtuală, la fel de mare și la aceeași distanță în spatele ei. Un corp are culoarea luminii pe care o trimite înapoi.
+## Definiții
+Imaginea virtuală se vede, dar nu se poate prinde pe un ecran.
+Dispersia este despărțirea luminii albe în culori, într-o prismă.
+Curcubeul apare când lumina Soarelui se refractă, se despart culorile și se reflectă în picăturile de ploaie.
+## Formule
+unghiul de incidență = unghiul de reflexie
+## Exemplu rezolvat
+Stai la 2 m de oglindă. La ce distanță de tine este imaginea?
+2 + 2 = 4 m.
+## Greșeli frecvente
+Unghiurile se măsoară față de perpendiculară, nu față de oglindă.
+Un corp negru absoarbe aproape toată lumina, de aceea se încălzește mai tare la soare.
+## Întrebări
+? Ce imagine dă oglinda plană?
++ virtuală, la fel de mare
+- reală, mai mică
+- răsturnată sus-jos
+= Este în spatele oglinzii.
+? Unghiul de incidență este 30°. Cel de reflexie?
++ 30°
+- 60°
+- 90°
+= Sunt egale.
+? De ce pare iarba verde?
++ reflectă lumina verde
+- absoarbe verdele
+- emite lumină
+= Celelalte culori sunt mai mult absorbite.
+? Ce face prisma?
++ desparte lumina albă în culori
+- oprește lumina
+- încălzește aerul
+= Este dispersia.
+? La 3 m de oglindă, imaginea e față de tine la
++ 6 m
+- 3 m
+- 1,5 m
+= 3 + 3.

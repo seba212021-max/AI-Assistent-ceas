@@ -1,0 +1,43 @@
+@materie Limba engleză
+@clasa VIII
+@capitol Writing
+# Informal letter și povestire: cum scrii în engleză
+@cuvinte informal letter, email to a friend, story writing, linking words, first, then, after that, finally, greeting, Dear, Best wishes, scrisoare engleză
+## Pe scurt
+Un e-mail către un prieten are salut (Hi Tom,), o întrebare de politețe, mesajul, o încheiere (Write soon!, Best wishes) și numele. O povestire folosește past simple și cuvinte care leagă: first, then, after that, finally.
+## Definiții
+Într-un text informal poți folosi forme scurte: I'm, don't.
+Povestirea are început (cine, unde, când), mijloc (problema) și sfârșit (rezolvarea).
+## Exemplu rezolvat
+Hi Tom,
+How are you? Last weekend I went to the mountains with my family. First, we climbed a hill. Then it started to rain! Finally, we found a small house and drank hot tea.
+Write soon, Andrei
+## Greșeli frecvente
+Nu amesteca timpurile: dacă povestești în trecut, rămâi la trecut.
+„Dear Sir or Madam” este formal, nu pentru un prieten.
+## Întrebări
+? Cum începi un e-mail către un prieten?
++ Hi Tom,
+- Dear Sir or Madam,
+- To whom it may concern,
+= Este informal.
+? Ce timp folosești într-o povestire?
++ past simple
+- future simple
+- imperativ
+= Întâmplarea s-a terminat.
+? Ce cuvânt arată ultimul pas?
++ finally
+- first
+- because
+= Înseamnă „în cele din urmă”.
+? Cum închei informal?
++ Best wishes,
+- Yours faithfully,
+- Respectfully submitted,
+= Yours faithfully este formal.
+? Forme scurte precum „I'm” sunt potrivite în
++ textul informal
+- eseul formal
+- un contract
+= La prieteni.

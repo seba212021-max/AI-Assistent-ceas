@@ -1,0 +1,43 @@
+@materie Limba și literatura română
+@clasa V
+@capitol Textul literar
+# Basmul popular: formule, personaje, probe
+@cuvinte basm, formule, a fost odată, Făt-Frumos, zmeu, Ileana Cosânzeana, probe, obiecte magice, ajutoare, bine și rău, cifra trei, Prâslea cel voinic
+## Pe scurt
+Basmul este o poveste cu întâmplări și personaje fabuloase, în care binele învinge răul. Are formule de început, de mijloc și de sfârșit. Eroul trece prin probe, este ajutat de ființe sau obiecte magice și este răsplătit.
+## Definiții
+Formula inițială: „A fost odată ca niciodată”. Formula finală: „Și-am încălecat pe-o șa…”.
+Personajele pozitive (Făt-Frumos) se luptă cu cele negative (zmeul).
+Cifra magică este adesea trei: trei frați, trei probe.
+## Exemplu rezolvat
+„Prâslea cel voinic și merele de aur”: cum se vede binele?
+Prâslea, cel mai mic, păzește merele, îi învinge pe zmei, iar frații invidioși sunt pedepsiți.
+## Greșeli frecvente
+Basmul nu este legendă: legenda explică de unde vine ceva.
+Eroul nu este mereu puternic de la început; se maturizează prin probe.
+## Întrebări
+? Cum începe, de obicei, un basm?
++ A fost odată ca niciodată
+- Stimate domn
+- În concluzie
+= Este formula inițială.
+? Cine este eroul negativ obișnuit?
++ zmeul
+- Făt-Frumos
+- calul năzdrăvan
+= El se opune eroului.
+? Ce cifră apare des?
++ trei
+- unsprezece
+- patruzeci
+= Trei frați, trei zile, trei probe.
+? Cine învinge în basm?
++ binele
+- răul
+- nimeni
+= Este ideea lui.
+? Ce explică legenda?
++ originea unui lucru sau loc
+- o rețetă
+- o regulă de joc
+= Prin asta diferă de basm.

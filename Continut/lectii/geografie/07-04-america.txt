@@ -1,0 +1,43 @@
+@materie Geografie
+@clasa VII
+@capitol Continentele
+# America de Nord și America de Sud: relief, climă, orașe
+@cuvinte America de Nord, America de Sud, Munții Stâncoși, Anzi, Amazon, Mississippi, Marile Lacuri, Aconcagua, Niagara, pampa, Amazonia, Canada, Mexic
+## Pe scurt
+America de Nord are Munții Stâncoși în vest, câmpii în centru și Munții Appalachi în est. America de Sud are Anzii, cel mai lung lanț muntos de pe uscat, și Amazonul, fluviul cu cel mai mare debit. Pădurea amazoniană este cea mai mare pădure tropicală.
+## Definiții
+Marile Lacuri, între SUA și Canada: Superior, Michigan, Huron, Erie, Ontario.
+Pampa este câmpia întinsă din Argentina, cu pășuni și cereale.
+Podișul Boliviei are lacul Titicaca, la peste 3.800 m.
+## Exemplu rezolvat
+De ce sunt marile orașe din SUA pe coaste și la Marile Lacuri?
+Acolo se putea face comerț pe apă și au ajuns primii coloniști și fabricile.
+## Greșeli frecvente
+Mexicul este în America de Nord, dar se vorbește spaniola, deci ține de America Latină.
+Capitala SUA este Washington, nu New York.
+## Întrebări
+? Care este cel mai înalt vârf din Americi?
++ Aconcagua
+- Denali
+- Popocatépetl
+= În Anzi, în Argentina, circa 6.960 m.
+? Ce fluviu are cel mai mare debit?
++ Amazonul
+- Nilul
+- Mississippi
+= Se varsă în Atlantic.
+? Unde este cascada Niagara?
++ între SUA și Canada
+- în Brazilia
+- în Mexic
+= Între lacurile Erie și Ontario.
+? Ce munți sunt în vestul Americii de Sud?
++ Anzii
+- Appalachii
+- Stâncoșii
+= De-a lungul Pacificului.
+? Ce este pampa?
++ o câmpie din Argentina
+- un deșert
+- un vulcan
+= Este zonă agricolă.

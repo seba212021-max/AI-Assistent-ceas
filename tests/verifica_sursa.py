@@ -4,7 +4,7 @@ verifica_sursa.py <wiki-ro.db> [câte] [sămânța]
 Un pasaj e „la fel” dacă aproape toate grupurile lui de 4 cuvinte la rând există și în textul brut al articolului. Restul se listează și se citesc de om:
 diferența poate fi o greșeală de extragere, dar și o editare făcută pe Wikipedia după data pachetului.
 """
-import json, random, re, sqlite3, sys, time, urllib.parse, urllib.request, zlib
+import json, random, re, sqlite3, sys, time, urllib.error, urllib.parse, urllib.request, zlib
 c = sqlite3.connect(f"file:{sys.argv[1]}?mode=ro", uri=True); n = int(sys.argv[2]) if len(sys.argv) > 2 else 100; random.seed(sys.argv[3] if len(sys.argv) > 3 else "1")
 mx = c.execute("select max(id) from pasaj").fetchone()[0]; UA = {"User-Agent": "asistent-offline-build/1.0"}
 def desface(b):
@@ -37,12 +37,17 @@ while bune + rele + lipsa < n:
     if not r or r[0] == "Date principale": continue
     t = text(r[1]) if isinstance(r[1], bytes) else r[1]
     if len(t) < 120: continue
-    try: brut = urllib.request.urlopen(urllib.request.Request(r[3] + ("&" if "?" in r[3] else "?") + "action=raw", headers=UA), timeout=30).read().decode()
+    try:
+      for k in range(4):
+        try: brut = urllib.request.urlopen(urllib.request.Request(r[3] + ("&" if "?" in r[3] else "?") + "action=raw", headers=UA), timeout=30).read().decode(); break
+        except urllib.error.HTTPError as e:
+            if e.code != 429 or k == 3: raise
+            time.sleep(30 * (k + 1))   # Wikipedia cere pauză
     except Exception as e: lipsa += 1; lista.append((-1, r[2], str(e), "")); continue
     a = cuv(t); s = " " + " ".join(cuv(curat(brut))) + " "; g = [a[i:i + 4] for i in range(0, max(1, len(a) - 3))]
     p = sum(" " + " ".join(x) + " " in s for x in g) / len(g)
     if p >= .85: bune += 1
     else: rele += 1; lista.append((round(p, 2), r[2], r[0], t.replace("\n", " | ")[:500]))
-    time.sleep(.3)
+    time.sleep(1.5)
 print(f"la fel: {bune}  de citit: {rele}  articol negăsit: {lipsa}  din {n}")
 for x in sorted(lista, key=str): print(x)

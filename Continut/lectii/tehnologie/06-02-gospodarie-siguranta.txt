@@ -1,0 +1,43 @@
+@materie Educație tehnologică
+@clasa VI
+@capitol Mediul construit
+# Casa: materiale, instalații și economie de energie
+@cuvinte locuință, cărămidă, beton, izolație, instalație electrică, apă, gaz, etichetă energetică, economie de energie, risipă, bec LED, termostat
+## Pe scurt
+O casă are structură (fundație, ziduri, acoperiș), instalații (apă, curent, gaz, încălzire) și finisaje. Izolația bună ține căldura. Economisești energie cu becuri LED, aparate din clasă bună, ferestre închise iarna și termostat.
+## Definiții
+Fundația duce greutatea casei în pământ.
+Izolația, de exemplu polistirenul sau vata minerală, încetinește trecerea căldurii.
+Eticheta energetică arată consumul: A este cel mai bun, G cel mai slab.
+## Exemplu rezolvat
+Un bec vechi de 60 W și unul LED de 8 W stau aprinse 5 ore pe zi. Cât economisești într-un an?
+(60 − 8)·5·365 = 94.900 Wh, adică circa 95 kWh.
+## Greșeli frecvente
+Robinetul care picură pierde zeci de litri pe zi.
+La gaz și la tabloul electric nu lucrezi singur; cheamă un specialist autorizat.
+## Întrebări
+? Ce rol are fundația?
++ susține casa
+- izolează fonic
+- aduce apa
+= Duce greutatea în pământ.
+? Ce clasă energetică este cea mai bună?
++ A
+- G
+- D
+= Consum mic.
+? Ce ține căldura în casă?
++ izolația
+- becul
+- vopseaua
+= Aerul prins în ea conduce slab.
+? Ce bec consumă mai puțin?
++ LED
+- cu incandescență
+- cu halogen
+= Dă aceeași lumină cu mai puțină energie.
+? Cine repară instalația de gaz?
++ un specialist autorizat
+- un elev
+- oricine
+= Este periculos.

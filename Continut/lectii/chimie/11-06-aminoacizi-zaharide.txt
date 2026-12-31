@@ -1,0 +1,45 @@
+@materie Chimie
+@clasa XI
+@capitol Compuși de interes biologic
+# Aminoacizi, proteine și zaharide: structură și recunoaștere
+@cuvinte aminoacid, legătură peptidică, proteină, denaturare, biuret, glucoză, fructoză, zaharoză, amidon, celuloză, reactiv Tollens, reactiv Fehling, iod, amfoter
+## Pe scurt
+Aminoacizii au o grupă amino și una carboxil, deci reacționează și cu acizi, și cu baze. Se leagă prin legături peptidice și formează proteine. Glucoza are grupă aldehidă și reduce reactivul Tollens. Amidonul se recunoaște cu iod: albastru.
+## Definiții
+Denaturarea este stricarea formei proteinei prin căldură sau acizi, ca la oul fiert.
+Zaharoza este formată din glucoză și fructoză.
+Amidonul și celuloza sunt formate din glucoză, legată în feluri diferite.
+## Formule
+Glucoză, fructoză: C₆H₁₂O₆; zaharoză: C₁₂H₂₂O₁₁; amidon: (C₆H₁₀O₅)ₙ
+## Exemplu rezolvat
+Câte molecule de apă se elimină la legarea a 4 aminoacizi într-un lanț?
+Trei, câte una la fiecare legătură peptidică.
+## Greșeli frecvente
+Celuloza este tot din glucoză, dar omul nu o digeră: îi lipsesc enzimele.
+Zaharoza nu reduce reactivul Tollens.
+## Întrebări
+? Cum recunoști amidonul?
++ cu iod, se face albastru
+- cu Tollens
+- cu apă de var
+= Culoarea dispare la încălzire.
+? Ce legătură unește aminoacizii?
++ peptidică
+- ionică
+- glicozidică
+= Glicozidica unește zaharidele.
+? Ce este oul fiert, chimic?
++ proteină denaturată
+- proteină sintetizată
+- grăsime
+= Și-a pierdut forma.
+? Din ce este formată zaharoza?
++ glucoză și fructoză
+- două glucoze
+- amidon
+= Este dizaharidă.
+? Ce înseamnă amfoter?
++ reacționează cu acizi și cu baze
+- este neutru mereu
+- nu reacționează
+= Aminoacizii au ambele grupe.

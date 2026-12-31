@@ -1,0 +1,42 @@
+@materie Informatică
+@clasa VI
+@capitol Algoritmi și internet
+# Algoritmi în viața reală: pași, condiții, repetiții
+@cuvinte algoritm, pași, condiție, dacă, altfel, repetă, schemă logică, rețetă, date de intrare, date de ieșire, clasa a VI-a
+## Pe scurt
+Un algoritm este un șir de pași clari care duc la un rezultat. Primește date de intrare și dă date de ieșire. Folosește trei structuri: pași unul după altul, decizie (dacă… altfel…) și repetiție (cât timp…).
+## Definiții
+Un algoritm bun are pași clari, se termină și dă același rezultat pentru aceleași date.
+Decizia alege un drum după o condiție adevărată sau falsă.
+## Exemplu rezolvat
+Cum afli cel mai mare din trei numere?
+Pui max = primul. Dacă al doilea este mai mare, max = al doilea. Dacă al treilea este mai mare, max = al treilea.
+## Greșeli frecvente
+„Pune puțină sare” nu este un pas bun pentru calculator: „puțină” nu e clar.
+O repetiție fără condiție de oprire nu se termină niciodată.
+## Întrebări
+? Ce este un algoritm?
++ un șir de pași clari
+- un calculator
+- un joc
+= Duce la un rezultat.
+? Ce structură folosește „dacă… altfel…”?
++ decizia
+- repetiția
+- secvența
+= Alege un drum.
+? Ce se întâmplă fără condiție de oprire?
++ repetă la infinit
+- se termină mai repede
+- nimic
+= Programul se blochează.
+? Ce sunt datele de intrare?
++ ce primește algoritmul
+- rezultatul
+- greșelile
+= Rezultatul este ieșirea.
+? Care pas este clar?
++ Adaugă 5 la număr
+- Adaugă ceva
+- Fă-l mai mare
+= Calculatorul cere exact cât.

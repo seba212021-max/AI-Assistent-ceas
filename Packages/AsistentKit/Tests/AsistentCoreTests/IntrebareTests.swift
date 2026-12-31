@@ -53,6 +53,19 @@ final class IntrebareTests: XCTestCase {
         XCTAssertEqual(r.gasite.first?.pasaj.nr, 0)
     }
 
+    /// Pe baza întreagă, căutarea numelor fără index nu se mai termina: indexul se face înaintea lor, chiar dacă lipsește.
+    func testNumeleAuIndex() throws {
+        let f = FileManager.default.temporaryDirectory.appendingPathComponent("index-\(UUID().uuidString).db").path
+        defer { try? FileManager.default.removeItem(atPath: f) }
+        let k = try Constructor(cale: f, id: "wiki", nume: "Test", versiune: "1", prioritate: 0, mostre: ["x"])
+        try k.adauga(Document(cheie: "a", titlu: "Albert Einstein", tip: .articol, materie: "Cultură generală", sectiuni: [Sectiune(titlu: "", text: "Fizician.")], sursa: Sursa(nume: "Test", licenta: "CC BY-SA 4.0")))
+        try k.incheie()
+        let s = try BazaSQL(f, .scriere)
+        try s.executa("DROP TABLE nume; DROP INDEX pasaj_doc")
+        try Constructor.nume(s)
+        XCTAssertEqual(try s.unul("SELECT group_concat(name) FROM pragma_index_info('pasaj_doc')") { $0.text(0) }, "doc,nr")
+    }
+
     /// Valoarea cerută vine din câmpul cu acel nume, nu din pasajul cel mai asemănător.
     func testInsusirile() throws {
         let f = FileManager.default.temporaryDirectory.appendingPathComponent("insusiri-\(UUID().uuidString).db").path

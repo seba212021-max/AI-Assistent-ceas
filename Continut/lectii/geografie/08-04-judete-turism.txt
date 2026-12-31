@@ -1,0 +1,42 @@
+@materie Geografie
+@clasa VIII
+@capitol România
+# Orașele mari, județele și locurile de vizitat din România
+@cuvinte județe, București, Cluj-Napoca, Timișoara, Iași, Constanța, Brașov, turism, Bran, Peleș, Voroneț, Sighișoara, Delta Dunării, UNESCO, regiuni
+## Pe scurt
+România are 41 de județe și municipiul București. După București, orașele cele mai mari sunt Cluj-Napoca, Iași, Timișoara, Constanța și Craiova. Locuri cunoscute: castelele Peleș și Bran, mănăstirile pictate din Bucovina, Sighișoara, Delta Dunării.
+## Definiții
+Județul este unitatea administrativă condusă de consiliul județean; prefectul reprezintă Guvernul.
+Patrimoniul UNESCO cuprinde, din România, Delta Dunării, bisericile pictate din Moldova, centrul istoric al Sighișoarei, bisericile de lemn din Maramureș, cetățile dacice din Munții Orăștiei.
+## Exemplu rezolvat
+Pe ce drum ajungi de la București la Brașov?
+Pe Valea Prahovei, prin Ploiești, Sinaia și Predeal.
+## Greșeli frecvente
+Castelul Bran este legat de Dracula mai ales prin turism; Vlad Țepeș nu a locuit acolo.
+Reședința județului Ilfov este în București, dar Bucureștiul nu face parte din județ.
+## Întrebări
+? Câte județe are România?
++ 41
+- 40
+- 50
+= Plus municipiul București.
+? Unde este Castelul Peleș?
++ la Sinaia
+- la Bran
+- la Iași
+= A fost construit de Carol I.
+? Pentru ce este cunoscută mănăstirea Voroneț?
++ pentru culoarea albastră a frescelor
+- pentru aur
+- pentru înălțime
+= A fost ridicată de Ștefan cel Mare.
+? Ce oraș este port la Marea Neagră?
++ Constanța
+- Brașov
+- Oradea
+= În Dobrogea.
+? Cine conduce prefectura?
++ prefectul
+- primarul
+- președintele țării
+= Reprezintă Guvernul în județ.

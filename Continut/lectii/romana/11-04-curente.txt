@@ -1,0 +1,43 @@
+@materie Limba și literatura română
+@clasa XI
+@capitol Epoci și ideologii literare
+# Simbolismul, modernismul, tradiționalismul: cum le deosebești
+@cuvinte simbolism, modernism, tradiționalism, avangardă, Bacovia, Arghezi, Blaga, Barbu, Pillat, Voiculescu, Lovinescu, Sburătorul, Gândirea, Tristan Tzara, dadaism
+## Pe scurt
+Simbolismul sugerează stări prin simboluri și muzicalitate (Bacovia). Modernismul rupe cu formele vechi, cu teme din viața interioară și limbaj nou (Arghezi, Blaga, Barbu). Tradiționalismul se întoarce la sat, credință și trecut (Pillat, Voiculescu).
+## Definiții
+Sincronismul este teoria lui Eugen Lovinescu: literatura română trebuie să țină pasul cu cea europeană.
+Avangarda neagă tradiția: dadaismul lui Tristan Tzara, suprarealismul.
+Cenaclul și revista „Sburătorul” susțineau modernismul; revista „Gândirea”, tradiționalismul.
+## Exemplu rezolvat
+Cărui curent aparține „Aci sosi pe vremuri”, de Ion Pillat?
+Tradiționalismului: casa bunicilor, trecutul, satul și trecerea timpului.
+## Greșeli frecvente
+Blaga a publicat în „Gândirea”, dar poezia lui este modernistă.
+Un text poate avea trăsături din mai multe curente; în eseu dovedești cu exemple.
+## Întrebări
+? Cine a formulat teoria sincronismului?
++ Eugen Lovinescu
+- Titu Maiorescu
+- George Bacovia
+= Critic și susținător al modernismului.
+? Cărui curent aparține Bacovia?
++ simbolismului
+- tradiționalismului
+- romantismului
+= Cu trăsături moderniste.
+? Ce revistă susținea tradiționalismul?
++ „Gândirea”
+- „Sburătorul”
+- „Contimporanul”
+= A apărut în 1921.
+? Cine a inițiat dadaismul?
++ Tristan Tzara
+- Ion Pillat
+- Vasile Voiculescu
+= La Zürich, în 1916.
+? Ce teme preferă tradiționalismul?
++ satul, credința, trecutul
+- orașul și mașinile
+- călătoriile în spațiu
+= Caută rădăcinile.

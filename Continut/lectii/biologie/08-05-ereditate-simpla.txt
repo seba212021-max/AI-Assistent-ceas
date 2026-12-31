@@ -1,0 +1,43 @@
+@materie Biologie
+@clasa VIII
+@capitol Ereditate și sănătate
+# Ereditatea simplă: gene dominante, recesive și sexul copilului
+@cuvinte gene, dominant, recesiv, cromozomi sexuali, XX, XY, ochi albaștri, ereditate, pătrat Punnett, alele, homozigot, heterozigot, gemeni
+## Pe scurt
+Pentru fiecare caracter primim câte o genă de la fiecare părinte. O genă dominantă se vede chiar dacă e una singură; cea recesivă se vede doar când este dublă. Sexul copilului este hotărât de cromozomul adus de spermatozoid: X sau Y.
+## Definiții
+Homozigot: două gene la fel (AA, aa). Heterozigot: gene diferite (Aa).
+Fetele au XX, băieții XY.
+Gemenii identici vin dintr-un singur ovul fecundat; cei neidentici, din două.
+## Exemplu rezolvat
+Părinți Aa și Aa. Ce copii pot avea?
+AA, Aa, Aa, aa: 3 din 4 arată caracterul dominant, 1 din 4 pe cel recesiv.
+## Greșeli frecvente
+„1 din 4” este o șansă la fiecare copil, nu o promisiune că unul din patru va fi așa.
+Mama nu hotărăște sexul copilului: ovulul are mereu X.
+## Întrebări
+? Ce cromozomi sexuali are un băiat?
++ XY
+- XX
+- YY
+= Y vine de la tată.
+? Când se vede o genă recesivă?
++ când este dublă
+- mereu
+- niciodată
+= Aa arată dominanta.
+? Din Aa × aa, ce parte este aa?
++ jumătate
+- un sfert
+- toți
+= Aa, Aa, aa, aa.
+? Cine hotărăște sexul copilului?
++ cromozomul din spermatozoid
+- ovulul
+- hrana
+= X sau Y.
+? Gemenii identici provin din
++ un singur ovul fecundat
+- două ovule
+- doi tați
+= Au aceleași gene.

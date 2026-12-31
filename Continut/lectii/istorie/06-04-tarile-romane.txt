@@ -1,0 +1,43 @@
+@materie Istorie
+@clasa VI
+@capitol Evul Mediu și epoca modernă
+# Oameni și meserii în Evul Mediu românesc
+@cuvinte Evul Mediu, boieri, țărani, clăcași, târgoveți, domn, sfat domnesc, dregători, logofăt, vornic, spătar, bir, mănăstiri, cronici, Țara Românească, Moldova
+## Pe scurt
+În Țara Românească și Moldova, domnul conducea țara împreună cu sfatul domnesc, format din boieri. Cei mai mulți oameni erau țărani: unii liberi, alții dependenți de boieri. În târguri trăiau meșteșugari și negustori. Mănăstirile erau centre de cultură.
+## Definiții
+Dregătorii erau boierii cu funcții: logofătul (actele), vornicul (judecata), spătarul (oastea), vistiernicul (banii).
+Birul era darea în bani către domnie; dijma, a zecea parte din recoltă.
+Haraciul era tributul plătit Imperiului Otoman.
+## Exemplu rezolvat
+De ce plăteau domnii haraci?
+Ca să păstreze țara, legile și credința, fără să devină provincie otomană.
+## Greșeli frecvente
+Moldova și Țara Românească nu au fost transformate în pașalâcuri.
+Domnul nu era ales de tot poporul, ci de boieri, dintre urmașii domnitorilor; mai târziu l-a impus sultanul.
+## Întrebări
+? Cine se ocupa de actele domniei?
++ logofătul
+- spătarul
+- paharnicul
+= Conducea cancelaria.
+? Ce era haraciul?
++ tributul către otomani
+- un dans
+- o haină
+= Se plătea anual.
+? Cine conducea oastea?
++ spătarul
+- vistiernicul
+- logofătul
+= În numele domnului.
+? Unde se scriau multe cronici?
++ la mănăstiri și la curte
+- la târg
+- la vamă
+= Acolo erau știutori de carte.
+? Ce era dijma?
++ a zecea parte din recoltă
+- jumătate din pământ
+- o armă
+= O dădeau țăranii.

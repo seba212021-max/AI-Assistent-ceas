@@ -299,7 +299,8 @@ public final class Constructor {
 
     /// Tabelul titlu → articol. Titlurile exacte au întâietate, apoi redirecționările, apoi titlurile cu paranteză.
     public static func nume(_ sql: BazaSQL) throws {
-        try sql.executa("CREATE TABLE nume(cheie TEXT PRIMARY KEY, doc INTEGER) WITHOUT ROWID")
+        // indexul stă înaintea numelor: fără el, fiecare nume de familie ar citi toată baza
+        try sql.executa("CREATE INDEX IF NOT EXISTS pasaj_doc ON pasaj(doc, nr); CREATE TABLE nume(cheie TEXT PRIMARY KEY, doc INTEGER) WITHOUT ROWID")
         var alese: [String: Int] = [:], forma: [String: String] = [:]
         func cheie(_ s: String) -> String { let c = Text.cuvinte(s).filter { !Text.goale.contains($0) }.map(Text.radacina); return c.count > 6 ? "" : c.joined(separator: " ") }
         func pune(_ s: String, _ doc: Int) {
@@ -355,7 +356,7 @@ public final class Constructor {
         for (t, n) in termeni.sorted(by: { $0.key < $1.key }) where n >= prag { try sql.ruleaza("INSERT INTO vocab VALUES(?,?)", [.text(t), .numar(n)]) }
         try Constructor.nume(sql)
         try sql.ruleaza("INSERT INTO meta VALUES('pasaje',?)", [.text(String(pasaje))])
-        try sql.executa("INSERT INTO cauta(cauta) VALUES('optimize'); COMMIT; CREATE INDEX pasaj_doc ON pasaj(doc, nr); CREATE INDEX doc_loc ON document(materie, clasa, capitol, ordine); CREATE INDEX doc_tip ON document(tip); CREATE INDEX intrebare_doc ON intrebare(doc); ANALYZE; VACUUM;")
+        try sql.executa("INSERT INTO cauta(cauta) VALUES('optimize'); COMMIT; CREATE INDEX doc_loc ON document(materie, clasa, capitol, ordine); CREATE INDEX doc_tip ON document(tip); CREATE INDEX intrebare_doc ON intrebare(doc); ANALYZE; VACUUM;")
         return pasaje
     }
 }

@@ -2,17 +2,18 @@
 
 | Fișier | Ce conține |
 | --- | --- |
-| `intrebari_dificile.json` | Setul 1: 100 de întrebări (id 1-100) |
-| `intrebari_dificile_2.json` | Setul 2: 25 de întrebări (id S2-1 - S2-25) |
-| `ruleaza.py` | Trece întrebările alese prin lanțul aplicației: `--id 87,94-97` |
-| `verifica_calcule.py` | Recalculează răspunsurile așteptate numerice, fără să ruleze aplicația |
+| `intrebari_dificile.json` | Setul 1: 100 de întrebări primite (id 1-100) |
+| `intrebari_dificile_2.json` | Setul 2: 25 de întrebări primite (id S2-1 - S2-25) |
+| `generate.json` | 275 de întrebări scrise pentru audit (id G-…); după ele s-a reparat |
+| `noi.json` | 100 de întrebări noi, scrise după reparații (id R-…); doar **prima** lor rulare spune ceva despre întrebări nevăzute |
+| `secrete.json` | 100 de întrebări scrise de un agent separat, rulate o singură dată, la final (id X-…) |
+| `ruleaza.py` | Trece întrebările prin lanțul aplicației: `--id 87,94-97`, `--id G`, `--id R` |
+| `noteaza.py` | Notează răspunsurile după cheile așteptate |
+| `verifica_calcule.py` | Recalculează răspunsurile numerice așteptate, fără aplicație |
+| `verifica_sursa.py` | Compară pasaje luate la întâmplare din bază cu Wikipedia |
+| `test_wiki.py` | Teste pentru curățarea textului din Wikipedia |
 
-Stare: rulate doar 87 și 94-97 din setul 1 (`RAPORT_TESTE.md`). **Celelalte 120 nu au fost rulate.** Întrebările și răspunsurile sunt exact cele primite.
-
-## Când se rulează
-
-1. După etapa 2: doar întrebările din materia completă, plus 94-97 din setul 1.
-2. După etapa 5: se generează cele 375 de întrebări noi și se rulează tot.
+Rezultatele sunt în `RAPORT_TESTE.md`.
 
 ## Reguli de notare, aceleași pentru ambele seturi
 

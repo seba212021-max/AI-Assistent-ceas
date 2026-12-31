@@ -1,0 +1,42 @@
+@materie Limba franceză
+@clasa VIII
+@capitol Grammaire
+# Futur proche, futur simple și expresii de timp
+@cuvinte futur proche, futur simple, aller, demain, hier, la semaine prochaine, viitor în franceză, conjugare, terminații
+## Pe scurt
+Futur proche arată ceva ce urmează curând: aller la prezent + infinitiv: Je vais manger. Futur simple se face din infinitiv + -ai, -as, -a, -ons, -ez, -ont: Je mangerai.
+## Definiții
+Neregulate: être – je serai; avoir – j'aurai; aller – j'irai; faire – je ferai; venir – je viendrai.
+Expresii: demain (mâine), la semaine prochaine (săptămâna viitoare), dans deux jours (peste două zile).
+## Exemplu rezolvat
+„Mâine voi merge la școală.”
+Demain, j'irai à l'école. Sau: Demain, je vais aller à l'école.
+## Greșeli frecvente
+La verbele în -re cade „e”: prendre – je prendrai.
+După „si” (dacă) nu se pune viitorul: Si j'ai le temps, je viendrai.
+## Întrebări
+? Cum se formează futur proche?
++ aller la prezent + infinitiv
+- avoir + participiu
+- être + infinitiv
+= Je vais lire.
+? „Je serai” vine de la
++ être
+- avoir
+- savoir
+= Este viitorul lui a fi.
+? Alege: Demain, nous ___ au cinéma.
++ irons
+- allions
+- sommes
+= Futur simple de la aller.
+? Ce terminație are „vous” la viitor?
++ -ez
+- -ons
+- -ont
+= Vous parlerez.
+? Ce înseamnă „la semaine prochaine”?
++ săptămâna viitoare
+- ieri
+- săptămâna trecută
+= Prochain = următor.

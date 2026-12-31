@@ -1,0 +1,43 @@
+@materie Filosofie
+@clasa XII
+@capitol Omul și societatea
+# Utilitarismul, egalitatea și teoria dreptății
+@cuvinte utilitarism, John Stuart Mill, Bentham, John Rawls, vălul ignoranței, dreptate, egalitate, libertate, contract social, Hobbes, Locke, consecințe
+## Pe scurt
+Utilitarismul spune că fapta bună aduce cea mai multă fericire pentru cei mai mulți. Rawls propune să alegem regulile societății fără să știm ce loc vom avea în ea, sub „vălul ignoranței”. Hobbes și Locke explică statul printr-un contract între oameni.
+## Definiții
+Utilitarismul (Bentham, Mill) judecă fapta după consecințe; etica datoriei (Kant), după regulă.
+La Hobbes, starea naturală este „războiul tuturor împotriva tuturor”, deci e nevoie de un conducător puternic.
+La Locke, statul apără drepturile naturale: viața, libertatea, proprietatea.
+## Exemplu rezolvat
+Un medic ar putea salva cinci oameni sacrificând unul. Ce spun teoriile?
+Un utilitarist simplu ar compara numărul de vieți. Kant spune nu: omul nu poate fi folosit doar ca mijloc.
+## Greșeli frecvente
+Utilitarismul nu înseamnă „fac ce îmi place”; contează fericirea tuturor.
+Rawls nu cere egalitate totală: inegalitățile sunt acceptate dacă îi ajută pe cei mai dezavantajați.
+## Întrebări
+? Ce urmărește utilitarismul?
++ cea mai mare fericire pentru cei mai mulți
+- respectarea tradiției
+- avantajul propriu
+= Contează consecințele.
+? Cine a propus „vălul ignoranței”?
++ John Rawls
+- Karl Marx
+- Platon
+= În „O teorie a dreptății”, 1971.
+? Cum vede Hobbes starea naturală?
++ ca pe un război al tuturor
+- ca pe un paradis
+- ca pe o școală
+= De aceea apare statul.
+? Ce drepturi apără statul la Locke?
++ viața, libertatea, proprietatea
+- numai religia
+- numai comerțul
+= Sunt drepturi naturale.
+? Ce spune Kant despre om?
++ este scop, nu doar mijloc
+- este o mașină
+- nu are datorii
+= Este o formă a imperativului categoric.

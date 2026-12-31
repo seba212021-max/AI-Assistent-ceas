@@ -1,0 +1,42 @@
+@materie Limba franceză
+@clasa XII
+@capitol Expression écrite
+# Les connecteurs logiques et l'accord du participe passé
+@cuvinte connecteurs logiques, cependant, donc, car, pourtant, d'abord, ensuite, enfin, accord du participe passé, COD, passé composé, eseu franceză
+## Pe scurt
+Conectorii leagă ideile: d'abord, ensuite, enfin (ordine), car, parce que (cauză), donc (consecință), cependant, pourtant (contrast). Participiul se acordă cu subiectul la être și cu complementul direct aflat înainte, la avoir.
+## Definiții
+Cu être: Elle est allée. Ils sont partis.
+Cu avoir, COD înainte: Les pommes que j'ai mangées. COD după: J'ai mangé les pommes.
+## Exemplu rezolvat
+„Florile pe care le-am cumpărat” = Les fleurs que j'ai achetées.
+„Que” ține locul lui „les fleurs”, feminin plural, deci -es.
+## Greșeli frecvente
+„Car” nu se pune la început de frază.
+Cu avoir nu acorzi participiul cu subiectul: Elle a mangé, nu mangée.
+## Întrebări
+? Ce exprimă „cependant”?
++ contrast
+- cauză
+- ordine
+= Înseamnă „totuși”.
+? Alege: Elle est ___ hier.
++ arrivée
+- arrivé
+- arrivés
+= Acord cu subiectul, la être.
+? Alege: La lettre que j'ai ___ .
++ écrite
+- écrit
+- écrites
+= COD feminin singular, înainte.
+? Ce înseamnă „donc”?
++ deci
+- pentru că
+- dar
+= Arată consecința.
+? Care arată ordinea?
++ d'abord, ensuite, enfin
+- car, donc
+- pourtant
+= Întâi, apoi, în sfârșit.

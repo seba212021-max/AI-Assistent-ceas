@@ -1,0 +1,42 @@
+@materie Matematică
+@clasa VIII
+@capitol Calcul algebric
+# Fracții algebrice: simplificare și operații
+@cuvinte fracții algebrice, fracții raționale, simplificare, domeniu, condiții de existență, numitor comun, amplificare, expresii algebrice
+## Pe scurt
+O fracție algebrică are litere la numitor. Întâi pui condiția ca numitorul să nu fie 0. Pentru simplificare descompui în factori și tai factorii comuni. Adunarea cere numitor comun.
+## Definiții
+Condiția de existență: numitorul diferit de zero.
+Simplificarea se face doar cu factori, nu cu termeni ai unei sume.
+## Exemplu rezolvat
+(x² − 9)/(x² + 3x) = (x − 3)(x + 3) / (x(x + 3)) = (x − 3)/x, cu x ≠ 0 și x ≠ −3.
+1/x + 1/(x+1) = (2x + 1)/(x(x + 1)).
+## Greșeli frecvente
+Greșit: (x + 3)/3 = x + 1. Corect: 3 nu este factor la numărător.
+Condițiile se pun pe fracția de la început, nu după simplificare.
+## Întrebări
+? Pentru ce x nu există 5/(x − 2)?
++ x = 2
+- x = 0
+- x = 5
+= Numitorul devine 0.
+? (x² − 1)/(x − 1) este
++ x + 1
+- x − 1
+- x
+= x² − 1 = (x−1)(x+1).
+? Ce se poate tăia?
++ factorii comuni
+- termenii unei sume
+- orice literă
+= Doar la produse.
+? 2/x + 3/x este
++ 5/x
+- 5/(2x)
+- 6/x
+= Același numitor.
+? (x/2)·(4/x) este
++ 2
+- x
+- 4/x
+= x se simplifică.

@@ -1,0 +1,47 @@
+@materie Matematică
+@clasa X
+@capitol Geometrie analitică
+# Coordonate în plan: distanță, mijloc, arie, coliniaritate
+@cuvinte distanța dintre două puncte, mijlocul segmentului, centru de greutate, aria triunghiului cu coordonate, coliniare, determinant, geometrie analitică
+## Pe scurt
+Cu coordonatele punctelor afli distanța prin teorema lui Pitagora, mijlocul prin media coordonatelor și aria triunghiului printr-un determinant. Trei puncte sunt coliniare când aria este zero.
+## Definiții
+Mijlocul segmentului este punctul aflat la distanță egală de capete.
+Centrul de greutate este punctul în care se întâlnesc medianele.
+## Formule
+AB = √((x₂ − x₁)² + (y₂ − y₁)²)
+Mijlocul: ((x₁ + x₂)/2, (y₁ + y₂)/2)
+Centrul de greutate: ((x₁+x₂+x₃)/3, (y₁+y₂+y₃)/3)
+Aria = ½·|x₁(y₂−y₃) + x₂(y₃−y₁) + x₃(y₁−y₂)|
+## Exemplu rezolvat
+A(0, 0), B(4, 0), C(1, 3): aria = ½·|0 + 4·3 + 1·0| = 6.
+Mijlocul lui BC este (2,5; 1,5).
+## Greșeli frecvente
+La distanță ridici la pătrat diferențele, nu coordonatele separat.
+Aria este pozitivă: nu uita modulul.
+## Întrebări
+? Distanța dintre (1, 2) și (4, 6) este
++ 5
+- 7
+- 25
+= √(9 + 16).
+? Mijlocul lui (2, 4) și (6, 8) este
++ (4, 6)
+- (8, 12)
+- (2, 2)
+= Media coordonatelor.
+? Când sunt trei puncte coliniare?
++ când aria triunghiului este 0
+- când au același x, mereu
+- niciodată
+= Nu formează triunghi.
+? Centrul de greutate pentru (0,0), (3,0), (0,6) este
++ (1, 2)
+- (3, 6)
+- (1,5; 3)
+= Sumele împărțite la 3.
+? Ce teoremă stă la baza distanței?
++ Pitagora
+- Thales
+- Menelaus
+= Diferențele sunt catete.

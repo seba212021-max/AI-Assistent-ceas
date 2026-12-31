@@ -1,0 +1,45 @@
+@materie Economie
+@clasa XI
+@capitol Piețe și comerț
+# Comerțul internațional, cursul valutar și balanța comercială
+@cuvinte comerț internațional, export, import, curs valutar, balanța comercială, avantaj comparativ, Ricardo, taxe vamale, globalizare, euro, leu, depreciere
+## Pe scurt
+Țările fac comerț fiindcă fiecare se pricepe mai bine la anumite produse. Exportul înseamnă vânzări în străinătate, importul cumpărături de acolo. Balanța comercială este export minus import. Cursul valutar arată prețul unei monede în alta.
+## Definiții
+Avantajul comparativ (David Ricardo): produci ce te costă cel mai puțin față de alternative și cumperi restul.
+Deprecierea este scăderea valorii monedei: dai mai mulți lei pe un euro.
+Taxa vamală este taxa pusă pe mărfurile importate.
+## Formule
+Balanța comercială = export − import
+## Exemplu rezolvat
+Export 80 de miliarde, import 105 miliarde: balanța este −25 de miliarde, deficit.
+Dacă un euro trece de la 5,00 la 5,20 lei, leul s-a depreciat cu circa 3,8%.
+## Greșeli frecvente
+Deprecierea ajută exportatorii și scumpește importurile.
+Un deficit nu este automat rău: depinde ce se importă și cum se plătește.
+## Întrebări
+? Ce este importul?
++ cumpărarea din alte țări
+- vânzarea în alte țări
+- o taxă
+= Exportul este vânzarea.
+? Export 50, import 40. Balanța este
++ +10
+- −10
+- 90
+= Excedent.
+? Cine a explicat avantajul comparativ?
++ David Ricardo
+- Adam Smith
+- Keynes
+= În 1817.
+? Leul se depreciază. Importurile
++ se scumpesc
+- se ieftinesc
+- dispar
+= Plătești mai mulți lei.
+? Ce este taxa vamală?
++ taxa pe mărfuri importate
+- taxa pe salarii
+- o amendă
+= O încasează vama.

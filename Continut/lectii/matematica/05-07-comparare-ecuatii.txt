@@ -1,0 +1,85 @@
+@materie Matematică
+@clasa V
+@capitol Numere naturale
+# Scrierea, compararea și rotunjirea numerelor naturale
+@cuvinte numere naturale, cifre, ordine, clase, unități, zeci, sute, mii, milioane, comparare, rotunjire, cifre romane, axa numerelor
+## Pe scurt
+Un număr natural se scrie cu cifrele 0-9, iar valoarea unei cifre depinde de locul ei. Cifrele se grupează câte trei în clase: unități, mii, milioane. La comparare, numărul cu mai multe cifre este mai mare; la fel de multe, compari de la stânga.
+## Definiții
+Rotunjirea la zeci: dacă cifra unităților este cel puțin 5, urci la zecea următoare; altfel cobori.
+Cifrele romane: I=1, V=5, X=10, L=50, C=100, D=500, M=1000.
+## Formule
+abc = 100·a + 10·b + c
+## Exemplu rezolvat
+Rotunjim 3.476 la sute.
+Cifra zecilor este 7, deci urcăm: 3.500.
+MCMXVIII = 1000 + 900 + 10 + 8 = 1918.
+## Greșeli frecvente
+0 este număr natural, dar un număr nu începe cu 0.
+În cifre romane, un semn mai mic așezat în față se scade: IX = 9.
+## Întrebări
+? Ce valoare are cifra 5 în 2.531?
++ 500
+- 50
+- 5
+= Este la sute.
+? Rotunjește 687 la zeci.
++ 690
+- 680
+- 700
+= Unitățile sunt 7.
+? Cum se scrie 40 cu cifre romane?
++ XL
+- XXXX
+- LX
+= 50 fără 10.
+? Care este mai mare: 9.899 sau 9.989?
++ 9.989
+- 9.899
+- sunt egale
+= La sute, 9 este mai mare decât 8.
+? Câte numere de două cifre sunt?
++ 90
+- 99
+- 100
+= De la 10 la 99.
+# Ecuații simple: cum afli un număr necunoscut
+@cuvinte ecuație, necunoscută, termen necunoscut, factor necunoscut, operația inversă, probă, x, descăzut, împărțitor
+## Pe scurt
+O ecuație este o egalitate cu un număr necunoscut, notat x. Îl afli cu operația inversă: adunarea se desface prin scădere, înmulțirea prin împărțire. La sfârșit faci proba.
+## Definiții
+Termenul necunoscut = suma − termenul cunoscut.
+Descăzutul = diferența + scăzătorul; scăzătorul = descăzutul − diferența.
+Factorul necunoscut = produsul : factorul cunoscut.
+## Exemplu rezolvat
+3·x + 7 = 25.
+3·x = 25 − 7 = 18; x = 18 : 3 = 6. Proba: 3·6 + 7 = 25.
+## Greșeli frecvente
+La 20 − x = 8 nu aduni: x = 20 − 8 = 12.
+Întâi scapi de termenul liber, apoi de factor.
+## Întrebări
+? x + 15 = 40. Cât este x?
++ 25
+- 55
+- 15
+= 40 − 15.
+? x − 9 = 11. Cât este x?
++ 20
+- 2
+- 9
+= 11 + 9.
+? 5·x = 45. Cât este x?
++ 9
+- 40
+- 225
+= 45 : 5.
+? 2·x + 4 = 10. Cât este x?
++ 3
+- 7
+- 5
+= 2x = 6.
+? Ce este proba?
++ înlocuirea lui x cu numărul găsit
+- un desen
+- o altă ecuație
+= Verifică egalitatea.

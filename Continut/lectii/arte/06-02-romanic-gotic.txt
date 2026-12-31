@@ -1,0 +1,43 @@
+@materie Arte vizuale
+@clasa VI
+@capitol Istoria artei
+# Stilurile romanic, gotic, renascentist și baroc: cum le recunoști
+@cuvinte romanic, gotic, renascentist, baroc, catedrală, arc frânt, vitraliu, Notre-Dame, Biserica Neagră, cupolă, arhitectură, stiluri
+## Pe scurt
+Romanicul are ziduri groase, ferestre mici și arce semicirculare. Goticul are înălțime, arce frânte și vitralii. Renașterea aduce simetrie, coloane și cupole, ca la Florența. Barocul are mișcare, aur și decor bogat.
+## Definiții
+Vitraliul este o fereastră din bucăți de sticlă colorată prinse cu plumb.
+Arcul frânt, ascuțit la vârf, permite ziduri mai înalte și ferestre mari.
+Contrafortul sprijină zidul din afară.
+## Exemplu rezolvat
+Biserica Neagră din Brașov: ce stil are?
+Gotic: ferestre înalte cu arce frânte și contraforturi.
+## Greșeli frecvente
+„Gotic” nu înseamnă trist sau negru; Biserica Neagră își trage numele din legătura cu incendiul din 1689.
+O clădire poate avea mai multe stiluri, dacă a fost construită în secole diferite.
+## Întrebări
+? Ce stil are arce frânte și vitralii?
++ gotic
+- romanic
+- baroc
+= Apare în Franța, în secolul al XII-lea.
+? Ce stil are ziduri groase și ferestre mici?
++ romanic
+- gotic
+- renascentist
+= Arcele sunt semicirculare.
+? Ce caracterizează barocul?
++ decorul bogat și mișcarea
+- simplitatea
+- lipsa culorii
+= Secolele XVII-XVIII.
+? Ce este vitraliul?
++ fereastră din sticlă colorată
+- o statuie
+- un covor
+= Este tipic goticului.
+? Ce stil are Notre-Dame din Paris?
++ gotic
+- baroc
+- romanic, în întregime
+= Începută în 1163.

@@ -1,0 +1,43 @@
+@materie Limba latină
+@clasa VIII
+@capitol Limbă și civilizație
+# Expresii latinești folosite azi și viața la Roma
+@cuvinte expresii latinești, carpe diem, alea iacta est, veni vidi vici, etc, et cetera, alma mater, sine qua non, Roma, forum, terme, Colosseum, toga
+## Pe scurt
+Multe expresii latinești sunt vii: „carpe diem” (trăiește clipa), „et cetera” (și celelalte), „sine qua non” (condiție obligatorie). Romanii se adunau în forum, se îmbăiau în terme și mergeau la spectacole în Colosseum.
+## Definiții
+„Alea iacta est” = zarurile au fost aruncate; Cezar, la trecerea râului Rubicon.
+„Veni, vidi, vici” = am venit, am văzut, am învins; tot Cezar.
+„Mens sana in corpore sano” = minte sănătoasă în corp sănătos.
+## Exemplu rezolvat
+Ce înseamnă „etc.”?
+Este prescurtarea lui „et cetera”; în fața lui „etc.” nu mai pui „și”.
+## Greșeli frecvente
+„Carpe diem” este de la poetul Horațiu, nu de la Cezar.
+„Vice versa” se scrie în două cuvinte.
+## Întrebări
+? Ce înseamnă „carpe diem”?
++ trăiește clipa
+- zarurile sunt aruncate
+- bună ziua
+= De la Horațiu.
+? Cine a spus „Veni, vidi, vici”?
++ Iulius Cezar
+- Nero
+- Horațiu
+= După o victorie rapidă.
+? Ce era forumul?
++ piața publică
+- o baie
+- un drum
+= Acolo se judecau procese și se făcea politică.
+? Ce înseamnă „sine qua non”?
++ condiție obligatorie
+- fără bani
+- mai târziu
+= „Fără de care nu”.
+? Ce erau termele?
++ băi publice
+- temple
+- școli
+= Romanii mergeau zilnic.

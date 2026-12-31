@@ -1,0 +1,42 @@
+@materie Limba și literatura română
+@clasa VI
+@capitol Limba română
+# Complementul direct, indirect și circumstanțial
+@cuvinte complement direct, complement indirect, circumstanțial de loc, de timp, de mod, întrebări, sintaxă, verb, pe cine, cui, unde, când, cum
+## Pe scurt
+Complementul direct răspunde la „pe cine?” sau „ce?”; cel indirect la „cui?”, „despre cine?”, „la ce?”. Circumstanțialele arată locul (unde?), timpul (când?) și modul (cum?).
+## Definiții
+Complementul determină un verb; atributul determină un substantiv.
+„Pe” apare la complementul direct când este vorba de o persoană: „O văd pe Ana”.
+## Exemplu rezolvat
+„Ieri, Ion i-a dat Mariei o carte acasă.”
+Când? ieri (timp). Cui? Mariei (indirect). Ce? o carte (direct). Unde? acasă (loc).
+## Greșeli frecvente
+„Ce” poate întreba și subiectul: verifică cine face acțiunea.
+„Casa din deal”: „din deal” este atribut, nu complement, fiindcă determină un substantiv.
+## Întrebări
+? La ce întrebare răspunde complementul direct?
++ pe cine? ce?
+- cui?
+- unde?
+= Arată asupra cui trece acțiunea.
+? „I-am scris mamei”: ce este „mamei”?
++ complement indirect
+- complement direct
+- subiect
+= Cui? mamei.
+? „Aleargă repede”: „repede” este
++ circumstanțial de mod
+- de loc
+- de timp
+= Cum aleargă?
+? „Merg la munte”: „la munte” este
++ circumstanțial de loc
+- complement direct
+- atribut
+= Unde?
+? Atributul determină
++ un substantiv
+- un verb
+- un adverb
+= Complementul determină verbul.

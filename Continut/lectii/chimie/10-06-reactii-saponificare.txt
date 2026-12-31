@@ -1,0 +1,45 @@
+@materie Chimie
+@clasa X
+@capitol Compuși cu importanță practică
+# Esterificarea, grăsimile și săpunul
+@cuvinte ester, esterificare, saponificare, săpun, grăsimi, trigliceride, acid acetic, acetat de etil, hidroliză, ulei, detergent, hidrofil, hidrofob
+## Pe scurt
+Acidul și alcoolul dau ester și apă; reacția este reversibilă. Grăsimile sunt esteri ai glicerolului cu acizi grași. Cu NaOH, grăsimea dă glicerol și săpun. Săpunul curăță fiindcă o parte a moleculei iubește apa, iar cealaltă grăsimea.
+## Definiții
+Saponificarea este hidroliza grăsimilor cu o bază.
+Hidrofil înseamnă care atrage apa; hidrofob, care o respinge.
+## Formule
+CH₃COOH + C₂H₅OH ⇌ CH₃COOC₂H₅ + H₂O
+Grăsime + 3 NaOH → glicerol + 3 săpun
+## Exemplu rezolvat
+De ce nu spală apa simplă untul de pe farfurie?
+Grăsimea este hidrofobă. Săpunul o înconjoară cu partea hidrofobă, iar partea hidrofilă o trage în apă.
+## Greșeli frecvente
+Acidul sulfuric este catalizator la esterificare și leagă apa, deplasând echilibrul spre ester.
+Săpunul face puțină spumă în apa dură, fiindcă ionii de calciu îl precipită.
+## Întrebări
+? Ce rezultă din acid și alcool?
++ ester și apă
+- sare și hidrogen
+- doar apă
+= Este esterificarea.
+? Ce este săpunul?
++ sarea de sodiu a unui acid gras
+- un alcool
+- o proteină
+= Se obține prin saponificare.
+? Ce alcool este în grăsimi?
++ glicerolul
+- etanolul
+- metanolul
+= Are trei grupe OH.
+? Ce parte a săpunului prinde grăsimea?
++ cea hidrofobă
+- cea hidrofilă
+- niciuna
+= Este lanțul lung de carbon.
+? Ce încurcă spălarea cu săpun?
++ apa dură
+- apa caldă
+- apa distilată
+= Se formează săpun de calciu, insolubil.

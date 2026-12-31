@@ -37,7 +37,7 @@ O ecuație de gradul întâi în Zₙ poate avea mai multe soluții când n nu e
 - 2
 - 4
 = 2 · 3 = 6 = 1.
-? Ce este 2 în Z₆?
+? Ce este elementul 2 în Z₆?
 + divizor al lui zero
 - inversabil
 - element neutru la înmulțire

@@ -9,9 +9,15 @@ După publicare, fișierele stau în [Releases, eticheta „date”](https://git
 | Model Bonsai 1.7B (1 bit) | [prism-ml/Bonsai-1.7B-gguf](https://huggingface.co/prism-ml/Bonsai-1.7B-gguf) | [Apache 2.0](licente/Bonsai-Apache-2.0.txt), [notă](licente/Bonsai-NOTICE.txt) | niciuna, fișierul este doar tăiat în bucăți |
 | Model LFM2.5-350M (Q4_K_M) | [LiquidAI/LFM2.5-350M-GGUF](https://huggingface.co/LiquidAI/LFM2.5-350M-GGUF) | [LFM Open License 1.0](licente/LFM-Open-License-1.0.txt); folosirea comercială este permisă doar sub 10 milioane USD venit anual | niciuna, fișierul este doar tăiat în bucăți |
 | Lecții originale | acest proiect, `Continut/lectii` | CC BY-SA 4.0 | |
-| Wikipedia în română | [dumps.wikimedia.org/rowiki](https://dumps.wikimedia.org/rowiki/), articolele au adresa lor în aplicație | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.ro) | scoase tabelele, notele; din infocasete rămân câmpurile de bază, în secțiunea „Date principale”; scoase, galeriile și bibliografiile; formulele trecute în text simplu |
+| Wikipedia în română | [dumps.wikimedia.org/rowiki](https://dumps.wikimedia.org/rowiki/), articolele au adresa lor în aplicație | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.ro) | scoase tabelele, notele, galeriile și bibliografiile; din casete rămân câmpurile de bază, în secțiunea „Date principale”; formulele trecute în text simplu; scoase propozițiile rămase fără cuvinte după curățare |
+| Wikidata (în pachetul Wikipedia) | [dumps.wikimedia.org/wikidatawiki](https://dumps.wikimedia.org/wikidatawiki/) | [CC0](https://creativecommons.org/publicdomain/zero/1.0/deed.ro) | date scurte (naștere, funcții, populație, capitale), adăugate la „Date principale”; valorile fără nume în română sau engleză sunt scoase |
+| Dicționar român | [Wikționar, dumps.wikimedia.org/rowiktionary](https://dumps.wikimedia.org/rowiktionary/) | CC BY-SA 4.0 | 97.761 de cuvinte: sensuri, plural, sinonime, traduceri |
 | Fapte interesante (în aplicație) | propoziții din Wikipedia în română, `Continut/fapte.jsonl`; fiecare are titlul și adresa articolului | CC BY-SA 4.0 | alese automat cu `scripts/date/fapte.py`, text neschimbat; verificate doar prin sondaj |
 | Frecvențe și vecini de sens (în aplicație) | calculate din Wikipedia în română, `Continut/frecvente.txt` și `Continut/vecini.txt` | CC BY-SA 4.0 | liste de rădăcini de cuvinte, fără text din articole |
 | Constituția României (în aplicație) | [Wikisource](https://ro.wikisource.org/wiki/Constitu%C8%9Bia_Rom%C3%A2niei_(2003)), textul republicat în Monitorul Oficial nr. 767/2003 | text oficial, fără drepturi de autor | împărțit pe articole; necomparat cu Monitorul Oficial |
 | Wikipedia în engleză, esențial | [dumps.wikimedia.org/enwiki](https://dumps.wikimedia.org/enwiki/), lista „Vital articles”, nivelul 3 | CC BY-SA 4.0 | circa 1.000 de articole, prelucrate la fel ca cele în română |
 | Noutăți, la 5 zile | [modificările zilnice publicate de Wikimedia](https://dumps.wikimedia.org/other/incr/rowiki/) | CC BY-SA 4.0 | doar articole editate de oameni, în versiunea care a rezistat cel puțin 24 de ore |
+
+## Mărimi, măsurate pe fișierele construite la 31.12.2026
+
+@MARIMI@

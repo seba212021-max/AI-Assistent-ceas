@@ -26,7 +26,9 @@ public enum Asamblare {
             if Text.cuvinte(g[2]).contains(where: { ["il", "o", "le", "ii", "l", "i"].contains($0) }), case .gasit(let x, let e) = unaSingura(g[1], in: c), let y = x.gasite.first {
                 let tot = complet(q, y, in: c); return .gasit(x, extras: tot.count > e.count ? tot : e)
             }
-            let a = unaSingura(g[1], in: c), b = unaSingura(completeaza(g[2], dupa: g[1]), in: c)
+            let a = unaSingura(g[1], in: c); var b = unaSingura(completeaza(g[2], dupa: g[1]), in: c)
+            // „ce fac dacă pățește cineva” cere un sfat: un articol de enciclopedie (satul „Pătești”) nu e unul
+            if Text.faraDiacritice(g[2]).range(of: #"^(?:ce|cum) (?:sa )?(?:fac|facem|face)\b"#, options: .regularExpression) != nil, case .gasit(let y, _) = b, y.gasite.first?.pasaj.fisa.tip == .articol { b = .necunoscut(apropiate: [], corecturi: [:], motiv: "") }
             if case .gasit(var x, let e) = a { if case .gasit(let y, let f) = b, f != e { x.gasite = Array((x.gasite.prefix(1) + y.gasite.prefix(1) + x.gasite.dropFirst()).prefix(5)); r = .gasit(x, extras: e + "\n\n" + f) } else { r = .gasit(x, extras: e + "\n\nLa partea a doua a întrebării nu am un răspuns sigur.") } }
         }
         // „descoprit”, „romna”: dacă nu s-a găsit nimic sigur, se încearcă o dată întrebarea cu literele îndreptate

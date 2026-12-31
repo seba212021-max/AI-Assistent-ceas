@@ -1,0 +1,43 @@
+@materie Biologie
+@clasa VI
+@capitol Înmulțirea viețuitoarelor
+# Floarea, polenizarea, fructul și sămânța
+@cuvinte floare, polenizare, fecundație, fruct, sămânță, stamină, pistil, ovar, polen, germinație, albine, petale, înmulțirea plantelor
+## Pe scurt
+Floarea este organul de înmulțire al plantelor cu flori. Polenul din stamine ajunge pe pistil, adus de vânt sau de insecte. După fecundație, ovarul devine fruct, iar ovulul devine sămânță. Sămânța încolțește dacă are apă, aer și căldură.
+## Definiții
+Polenizarea este ducerea polenului pe pistil; fecundația este unirea celulelor.
+Germinația este încolțirea seminței.
+Înmulțirea vegetativă se face fără semințe: butași, bulbi, tuberculi, stoloni.
+## Exemplu rezolvat
+De ce sunt importante albinele pentru livezi?
+Duc polenul de la o floare la alta. Fără ele, mulți pomi fac puține fructe.
+## Greșeli frecvente
+Roșia și castravetele sunt fructe, în sens botanic, fiindcă au semințe.
+Cartoful nu este rădăcină, ci tulpină subterană.
+## Întrebări
+? Ce devine ovarul florii?
++ fructul
+- frunza
+- rădăcina
+= Protejează semințele.
+? Ce este polenizarea?
++ ducerea polenului pe pistil
+- căderea frunzelor
+- încolțirea
+= O fac insectele sau vântul.
+? Ce îi trebuie seminței ca să încolțească?
++ apă, aer, căldură
+- numai lumină
+- îngrășământ, mereu
+= Hrana o are în ea.
+? Cum se înmulțește cartoful?
++ prin tuberculi
+- prin polen, mereu
+- prin frunze
+= Este înmulțire vegetativă.
+? Unde se formează polenul?
++ în stamine
+- în rădăcină
+- în sepale
+= În antere, la vârful staminelor.
