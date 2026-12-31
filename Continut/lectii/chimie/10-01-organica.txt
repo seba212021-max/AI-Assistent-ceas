@@ -2,7 +2,7 @@
 @clasa X
 @capitol Chimie organică
 # Alcani, alchene, alchine
-@cuvinte hidrocarburi, metan, etenă, acetilenă, izomerie, serie omoloagă, substituție, adiție, polimerizare, cracare, ardere, legătură dublă, legătură triplă, formula generală
+@cuvinte hidrocarburi, metan, arde, gaz metan, etenă, acetilenă, izomerie, serie omoloagă, substituție, adiție, polimerizare, cracare, ardere, legătură dublă, legătură triplă, formula generală
 ## Pe scurt
 Hidrocarburile conțin doar carbon și hidrogen. Alcanii au numai legături simple, alchenele au o legătură dublă, alchinele au o legătură triplă. Alcanii dau substituții, alchenele și alchinele dau adiții.
 ## Definiții

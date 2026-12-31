@@ -170,7 +170,7 @@ România are 41 de județe și municipiul București.
 - orașe pe județ
 = Se împarte populația la suprafață.
 # Uniunea Europeană: state și instituții
-@cuvinte UE, Schengen, zona euro, Bruxelles, Parlamentul European, Comisia Europeană, Consiliul, Tratatul de la Maastricht, Tratatul de la Roma, Brexit, state membre, extindere, euro
+@cuvinte UE, Schengen, Anglia, Regatul Unit, zona euro, Bruxelles, Parlamentul European, Comisia Europeană, Consiliul, Tratatul de la Maastricht, Tratatul de la Roma, Brexit, state membre, extindere, euro
 ## Pe scurt
 Uniunea Europeană este o uniune economică și politică formată din 27 de state, după ieșirea Marii Britanii în 2020. România și Bulgaria au aderat la 1 ianuarie 2007, iar Croația la 1 iulie 2013.
 ## Definiții

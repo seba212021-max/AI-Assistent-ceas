@@ -63,7 +63,7 @@ Inerția este proprietatea corpului de a-și păstra starea de mișcare.
 ## Formule
 F = m·a
 G = m·g
-Forța de frecare la alunecare: Ff = μ·N
+Forța de frecare la alunecare: Ff = μ·N, unde μ este coeficientul de frecare. Pe gheață μ este mic, de aceea alunecăm.
 Forța elastică: Fe = k·Δl
 Pe plan înclinat: Gt = m·g·sin α, Gn = m·g·cos α
 ## Exemplu rezolvat

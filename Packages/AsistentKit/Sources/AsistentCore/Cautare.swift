@@ -91,6 +91,11 @@ public final class Cautare {
         let nume = Cautare.numeProprii(q)
         var cuv = Text.cuvinte(q).filter { !Text.goale.contains($0) }
         if cuv.isEmpty { cuv = Text.cuvinte(q) }
+        // „se scrie sau sau s-au?”: întrebarea e despre cratimă, iar cuvintele în sine sunt de legătură
+        func are(_ r: String) -> Bool { q.range(of: r, options: [.regularExpression, .caseInsensitive]) != nil }
+        let scriere = are(#"\b(?:scrie|scriu|corect)\b"#), parere = are(#"\bmai bun(?:[aăie])?\b"#)   // „cel mai bun telefon” cere o părere
+        if scriere, are(#"\p{L}-\p{L}"#) { cuv.append("cratima") }
+        if parere { cuv.append("bun") }
         let n = Double(max(1, pachete.reduce(0) { $0 + $1.pasaje }))
         // „pentru luni”, „de marți”: o zi anume, nu lunile anului
         let norm = Text.cuvinte(q), zile = Set(zip(norm, norm.dropFirst()).filter { ["pentru", "pe", "de"].contains($0.0) && Text.zile.contains($0.1) }.map(\.1))
@@ -101,7 +106,7 @@ public final class Cautare {
             var cu = forme.map { ($0, df($0)) }
             if !cu.contains(where: { $0.1 > 0 }), rude(forme[0], forme).isEmpty, let c = corecteaza(forme[0]) { cu = [(c, df(c))]; corecturi[w] = c }
             let total = cu.reduce(0) { $0 + $1.1 }
-            if Text.momente.contains(w) || zile.contains(w) { r.append(Termen(forme: ["\u{1}"], idf: 0.75 * log(1 + n), df: 0, original: w)); continue }
+            if (Text.momente.contains(w) && !scriere) || zile.contains(w) || parere && ["bun", "buna", "buni", "bune"].contains(w) { r.append(Termen(forme: ["\u{1}"], idf: 0.75 * log(1 + n), df: 0, original: w)); continue }
             let ru = rude(forme[0], forme) + (Text.sinonime[forme[0]] ?? []).filter { !forme.contains($0) }.map { ($0, df($0)) }.filter { $0.1 > 0 }
             let tot = total + ru.reduce(0) { $0 + $1.1 }
             var idf = log(1 + (n - min(Double(tot), n) + 0.5) / (Double(tot) + 0.5))
@@ -177,8 +182,10 @@ public final class Cautare {
         let corp = Text.cuvinte(p.text).map(Text.radacina)
         let titluLista = Text.cuvinte(p.fisa.titlu).filter { !Text.goale.contains($0) }.map(Text.radacina)
         let titlu = Set(titluLista)
-        let cap = Set(Text.cuvinte(p.titlu + " " + p.fisa.capitol + " " + p.fisa.cuvinte).map(Text.radacina))
-        let materie = Set(Text.cuvinte(p.fisa.materie).map(Text.radacina))
+        // „Definiții”, „Formule” sunt titluri în orice lecție, deci spun puțin despre subiect
+        let general = Lectie.sectiuniCerute.contains(p.titlu) || p.titlu == "Formule" || p.titlu == "Întrebare și răspuns"
+        let cap = Set(Text.cuvinte((general ? "" : p.titlu) + " " + p.fisa.capitol + " " + p.fisa.cuvinte).map(Text.radacina))
+        let materie = Set(Text.cuvinte(p.fisa.materie + (general ? " " + p.titlu : "")).map(Text.radacina))
         var poz: [String: [Int]] = [:]
         let cautate = Set(termeni.flatMap { $0.forme + $0.rude })
         for (i, w) in corp.enumerated() where cautate.contains(w) { poz[w, default: []].append(i) }
@@ -187,6 +194,10 @@ public final class Cautare {
         let proprii: Set<String> = termeni.contains(where: \.nume)
             ? Set((p.fisa.titlu + " " + p.titlu + " " + p.fisa.capitol + " " + p.fisa.cuvinte + " " + p.fisa.materie + " " + p.text).split(whereSeparator: { !$0.isLetter && !$0.isNumber })
                 .filter { $0.first!.isUppercase || $0.first!.isNumber }.flatMap { Text.cuvinte(String($0)) }.map(Text.radacina)) : []
+        // Dacă lecția e chiar despre un cuvânt rar din întrebare („Vaslui”), un verb pe care baza nu îl cunoaște contează pe jumătate.
+        let maxim = termeni.filter { $0.df > 0 }.map(\.idf).max() ?? 0
+        let subiect = maxim > 0 && termeni.contains { t in t.df > 0 && !t.corectat && t.idf > 0.8 * maxim && t.forme.contains { titlu.contains($0) || cap.contains($0) } }
+        let total = subiect ? total - 0.5 * termeni.reduce(0) { $0 + ($1.df == 0 && !$1.nume && $1.forme != ["\u{1}"] ? $1.idf : 0) } : total
         var acop = 0.0, putere = 0.0, inTitlu = 0.0, inCap = 0.0
         var pozitii: [(Int, Int)] = []
         let lung = Double(corp.count)

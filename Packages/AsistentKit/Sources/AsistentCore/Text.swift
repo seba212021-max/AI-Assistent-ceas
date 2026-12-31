@@ -69,9 +69,9 @@ public enum Text {
     public static let goale: Set<String> = Set("""
     a ai al ale am ar are as asa asta astea ati atat atunci au avea avem aveti avut aia ala alt alta alte altii ba ca cam care carei caror carora caruia cat cata cate cati ce cea ceea cei cel cele celor \
     cere ceva chiar ci cine cineva cu cui cum cumva da daca dar dau de deci deja deoarece desi despre din dintr dintre doar dupa e ea ei el ele era erau este esti eu face fac faci facut fara fi fie fiind fiecare fost \
-    iar ii il imi in inca insa intr intre isi iti iata la le li lor lui l m ma mai mea mei mele meu mi mie mod multa multe multi mult ne nici nimic niste noi nostru noastra nu o ori orice \
+    iar ii il imi in inca insa intr intre isi iti iata la le li lor lui l m ma mai mi mie mod multa multe multi mult ne nici nimic niste noi nostru noastra nu o ori orice \
     pana parca pe pentru peste poate pot poti prea prin printr printre putea s sa sale sau se si sunt sub suntem sunteti ta tale tau te ti tot toata toate toti totusi tu un una unde unei unele uneia unii unor unui unul \
-    va vei veti vom vor voi vrea vreau vreo vrei v x i d n zi zice zici spune spuneti explica explicami arata aratami descrie defineste definitie inseamna numeste numesc numeau intelege intelegi stii stiu afla rog mersi salut buna \
+    va vei veti vom vor voi vrea vreau vreo vrei v x i d n zi zice zici spune spuneti explica explicami arata aratami descrie defineste inseamna numeste numesc numeau intelege intelegi stii stiu afla rog mersi salut seama buna bun bine corect corecta \
     care anume oare ocupa trebuie exact simplu pascurt scurt detalii exemplu aia aceasta acest acesta acestea acestei acestui aceste acestia acel acela acele acelea acolo aici cand folosit folosesc foloseste functioneaza reprezinta intrebare raspunde ajuta
     """.split(whereSeparator: { $0 == " " || $0 == "\n" }).map(String.init))
 
@@ -165,7 +165,7 @@ public enum Text {
         return String(decoding: b, as: UTF8.self)
     }
     /// Cuvinte care spun ce fel de răspuns se cere, nu despre ce; cântăresc puțin.
-    static let usoare: Set<String> = Set("rezolv rezolva calculez calculeaza calcula transform transforma demonstrez demonstreaza demonstra formula formule teorema proprietati proprietatile regula reguli regulile legea legile fac scriu scrie afla gasesc tipuri tipurile feluri cauze cauzele caracteristici caracteristicile rol rolul importanta exemple lista principalele principale definitia notiunea intalnesc verific verifica structura alcatuirea alcatuit inventat descoperit introdus diferenta diferentele deosebirea asemanari rezumat recunosc masoara masor an anul ani data perioada".split(separator: " ").map(String.init))
+    static let usoare: Set<String> = Set("rezolv rezolva calculez calculeaza calcula transform transforma demonstrez demonstreaza demonstra formula formule teorema proprietati proprietatile regula reguli regulile legea legile fac scriu scrie afla gasesc tipuri tipurile feluri cauze cauzele caracteristici caracteristicile rol rolul importanta exemple lista principalele principale definitia notiunea intalnesc verific verifica structura alcatuirea alcatuit inventat descoperit introdus diferenta diferentele deosebirea asemanari rezumat recunosc masoara masor aflu definitie determin determina loc apare an anul ani data perioada".split(separator: " ").map(String.init))
 
     /// Cuvinte cu același înțeles într-o întrebare.
     static let sinonime: [String: [String]] = {
@@ -179,7 +179,7 @@ public enum Text {
     }()
     /// Întrebările despre „azi” sau „ieri” nu au răspuns într-o bază offline.
     static let zile: Set<String> = ["luni", "marti", "miercuri", "joi", "vineri", "sambata", "duminica"]
-    static let momente: Set<String> = ["azi", "astazi", "acum", "maine", "ieri", "aseara", "diseara", "poimaine", "alaltaieri", "momentan"]
+    static let momente: Set<String> = ["azi", "astazi", "acum", "maine", "ieri", "aseara", "diseara", "poimaine", "alaltaieri", "momentan", "meu", "mea", "mei", "mele"]
 
     /// Textul pregătit pentru index: rădăcinile, despărțite prin spațiu.
     public static func pentruIndex(_ s: String) -> String { cuvinte(s).map(radacina).joined(separator: " ") }

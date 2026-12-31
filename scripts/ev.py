@@ -1,6 +1,7 @@
 """Transformă Evaluare/intrebari/*.txt (întrebare = titlu | alt titlu) în TSV pentru `asistent-tool evalueaza`."""
 import glob, os, sys
-for f in sorted(glob.glob("Evaluare/intrebari/*.txt")):
+d = sys.argv[1] if len(sys.argv) > 1 else "intrebari"
+for f in sorted(glob.glob(f"Evaluare/{d}/*.txt")):
     fel = os.path.basename(f)[:-4]
     for i, l in enumerate(open(f, encoding="utf8")):
         l = l.strip()
