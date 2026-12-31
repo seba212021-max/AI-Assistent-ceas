@@ -51,6 +51,10 @@ public struct FisaDocument: Hashable, Sendable, Identifiable {
     public let pachet: String, doc: Int, cheie: String, titlu: String, tip: TipDocument
     public let materie: String, clasa: String, capitol: String, url: String, data: String, sursa: Sursa
     public let cuvinte: String     // termeni de căutare care nu apar în text
+    public init(pachet: String, doc: Int, cheie: String, titlu: String, tip: TipDocument, materie: String, clasa: String, capitol: String, url: String, data: String, sursa: Sursa, cuvinte: String) {
+        self.pachet = pachet; self.doc = doc; self.cheie = cheie; self.titlu = titlu; self.tip = tip; self.materie = materie; self.clasa = clasa
+        self.capitol = capitol; self.url = url; self.data = data; self.sursa = sursa; self.cuvinte = cuvinte
+    }
 }
 
 /// Un pasaj găsit sau citit.
@@ -58,6 +62,7 @@ public struct Pasaj: Hashable, Sendable, Identifiable {
     public var id: String { "\(fisa.id)#\(nr)" }
     public let fisa: FisaDocument
     public let nr: Int, titlu: String, text: String
+    public init(fisa: FisaDocument, nr: Int, titlu: String, text: String) { self.fisa = fisa; self.nr = nr; self.titlu = titlu; self.text = text }
 }
 
 /// Un pachet de date deschis (o materie, legislația, enciclopedia).
@@ -74,6 +79,19 @@ public final class Pachet {
         try? sql.ruleaza("SELECT termen, raritate FROM fundal") { r[$0.text(0)] = Float($0.int(1)) / 1000; return true }
         return r
     }()
+    /// Cuvinte apropiate ca sens care apar în lecții, cu asemănarea lor (0...1).
+    func vecini(_ rad: String) -> [(String, Double)] {
+        guard areVecini, let l = try? sql.unul("SELECT lista FROM vecin WHERE termen=?", [.text(rad)], { $0.text(0) }) else { return [] }
+        return l.split(separator: " ").compactMap { let p = $0.split(separator: ":"); return p.count == 2 ? Double(p[1]).map { v in (String(p[0]), v / 100) } : nil }
+    }
+    private lazy var areNume = ((try? sql.unul("SELECT count(*) FROM sqlite_master WHERE name='nume'") { $0.int(0) }) ?? 0) ?? 0 > 0
+    /// Articolul cu exact acest titlu sau cu o redirecționare așa. Cheia: rădăcinile, fără cuvintele de legătură.
+    /// Un singur cuvânt poate fi și numele de familie al cuiva cunoscut; acela stă sub cheia cu „~”.
+    func numit(_ cheie: String) -> [Int] {
+        guard areNume else { return [] }
+        return (try? sql.toate("SELECT doc FROM nume WHERE cheie IN (?,?) ORDER BY cheie DESC", [.text(cheie), .text("~" + cheie)]) { $0.int(0) }) ?? []
+    }
+    private lazy var areVecini = ((try? sql.unul("SELECT count(*) FROM sqlite_master WHERE name='vecin'") { $0.int(0) }) ?? 0) ?? 0 > 0
     /// documente înlocuite de un pachet de noutăți; nu mai apar în rezultate
     var ascunse: Set<Int> = []
 
@@ -230,11 +248,12 @@ public final class Constructor {
             guard let z = Zip.strange(brut, dictionar: dictionar) else { throw EroareSQL(cod: 0, text: "comprimare") }
             try sql.ruleaza("INSERT INTO pasaj(doc,nr,titlu,marime,text) VALUES(?,?,?,?,?)", [.numar(doc), .numar(numar), .text(titluSectiune), .numar(brut.count), .date(z)])
             let rid = sql.ultimulID
+            pasaje += d.tip == .fapt ? 0 : 1
+            if d.tip == .fapt { return }   // faptele se arată zilnic; în căutare ar acoperi lecțiile
             let corp = Text.cuvinte(bucata).map(Text.radacina)
             let cap = Text.cuvinte(titluSectiune + " " + (numar == 0 ? d.capitol + " " + d.cuvinte : d.cuvinte)).map(Text.radacina)
             try sql.ruleaza("INSERT INTO cauta(rowid,titlu,cap,corp) VALUES(?,?,?,?)", [.numar(rid), .text(titlu), .text(cap.joined(separator: " ")), .text(corp.joined(separator: " "))])
             for t in Set(corp).union(cap).union(titlu.split(separator: " ").map(String.init)) { termeni[t, default: 0] += 1 }
-            pasaje += 1
         }
         for s in d.sectiuni {
             for bucata in Constructor.taie(s.text, tinta: d.tip == .lege ? 4000 : 900) { try pune(bucata, s.titlu, nr); nr += 1 }
@@ -258,10 +277,52 @@ public final class Constructor {
             try sql.ruleaza("INSERT OR IGNORE INTO fundal VALUES(?,?)", [.text(String(p[0])), .numar(Int(1000 * log((n + 1) / (k + 0.5)) / log(n + 1)))])
         }
     }
+    /// Liste „rădăcină vecin:asemănare ...” (scripts/date/vecini.py).
+    public func vecini(_ text: String) throws {
+        try sql.executa("CREATE TABLE vecin(termen TEXT PRIMARY KEY, lista TEXT) WITHOUT ROWID")
+        for x in text.split(separator: "\n") { let p = x.split(separator: " ", maxSplits: 1); if p.count == 2 { try sql.ruleaza("INSERT OR IGNORE INTO vecin VALUES(?,?)", [.text(String(p[0])), .text(String(p[1]))]) } }
+    }
     public func retrage(cheie: String) throws { try sql.ruleaza("INSERT OR IGNORE INTO retras VALUES(?)", [.text(cheie)]) }
+
+    /// Tabelul titlu → articol. Titlurile exacte au întâietate, apoi redirecționările, apoi titlurile cu paranteză.
+    public static func nume(_ sql: BazaSQL) throws {
+        try sql.executa("CREATE TABLE nume(cheie TEXT PRIMARY KEY, doc INTEGER) WITHOUT ROWID")
+        var alese: [String: Int] = [:]
+        func cheie(_ s: String) -> String { let c = Text.cuvinte(s).filter { !Text.goale.contains($0) }.map(Text.radacina); return c.count > 6 ? "" : c.joined(separator: " ") }
+        func pune(_ s: String, _ doc: Int) { let c = cheie(s); if c.utf8.count > 1, alese[c] == nil { alese[c] = doc } }
+        for trecere in 0..<3 {
+            try sql.ruleaza(trecere == 1 ? "SELECT id, titlu, cuvinte FROM document WHERE tip='articol' AND cuvinte<>''" : "SELECT id, titlu FROM document WHERE tip='articol'") {
+                let t = $0.text(1), d = $0.int(0)
+                if t.contains("(dezambiguizare)") { return true }
+                let i = t.firstIndex(of: "(")
+                switch trecere {
+                case 0: if i == nil { pune(t, d) }
+                case 1: for x in $0.text(2).components(separatedBy: ", ") where !x.contains("(") { pune(x, d) }
+                default: if let i { pune(String(t[..<i]), d) }
+                }
+                return true
+            }
+        }
+        // numele de familie duce la persoana cu articolul cel mai lung; cuvintele obișnuite („Ștefan cel Mare”) nu sunt nume
+        let toate = try sql.unul("SELECT count(*) FROM pasaj") { $0.int(0) } ?? 0
+        var familie: [String: (Int, Int)] = [:], comun: [String: Bool] = [:]
+        try sql.ruleaza("SELECT d.titlu, p.doc, count(*) FROM pasaj p JOIN document d ON d.id=p.doc WHERE d.tip='articol' GROUP BY p.doc HAVING count(*)>=8") {
+            let c = $0.text(0).split(separator: " "), n = $0.int(2)
+            guard (2...4).contains(c.count), c.allSatisfy({ $0.first!.isUppercase && $0.allSatisfy { $0.isLetter || $0 == "-" || $0 == "." } }) else { return true }
+            let k = Text.radacina(Text.cuvinte(String(c.last!)).last ?? "")
+            if k.utf8.count > 3, n > familie[k]?.1 ?? 0 { familie[k] = ($0.int(1), n) }
+            return true
+        }
+        for (k, v) in familie {
+            comun[k] = (try sql.unul("SELECT nr FROM vocab WHERE termen=?", [.text(k)]) { $0.int(0) } ?? 0) > max(20, toate / 500)
+            if comun[k] == false { alese["~" + k] = v.0 }
+        }
+        for (c, d) in alese.sorted(by: { $0.key < $1.key }) { try sql.ruleaza("INSERT INTO nume VALUES(?,?)", [.text(c), .numar(d)]) }
+    }
 
     @discardableResult public func incheie() throws -> Int {
         for (t, n) in termeni.sorted(by: { $0.key < $1.key }) where n >= prag { try sql.ruleaza("INSERT INTO vocab VALUES(?,?)", [.text(t), .numar(n)]) }
+        try Constructor.nume(sql)
         try sql.ruleaza("INSERT INTO meta VALUES('pasaje',?)", [.text(String(pasaje))])
         try sql.executa("INSERT INTO cauta(cauta) VALUES('optimize'); COMMIT; CREATE INDEX pasaj_doc ON pasaj(doc, nr); CREATE INDEX doc_loc ON document(materie, clasa, capitol, ordine); CREATE INDEX doc_tip ON document(tip); CREATE INDEX intrebare_doc ON intrebare(doc); ANALYZE; VACUUM;")
         return pasaje

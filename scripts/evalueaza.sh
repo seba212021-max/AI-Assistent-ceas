@@ -7,3 +7,5 @@ python3 scripts/ev.py separat > build/separat.tsv
 r $T verifica Continut/lectii && r $T lectii Continut/lectii build/start.db "$(date +%Y.%m.%d)" && r $T evalueaza "build/start.db${1:+,$1}" build/intrebari.tsv
 echo "Setul separat, după care nu se reglează:"
 r $T evalueaza "build/start.db${1:+,$1}" build/separat.tsv
+# întrebări de cultură generală, doar când există și pachetul enciclopediei
+if [ -n "$1" ]; then python3 scripts/ev.py enciclopedie > build/enciclopedie.tsv; r $T evalueaza "build/start.db,$1" build/enciclopedie.tsv; fi

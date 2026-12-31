@@ -94,6 +94,13 @@ public enum Asamblare {
         return r
     }
 
+    /// Se poate arăta răspunsul modelului? Aproape toate cuvintele vin din sursă, iar răspunsul spune ceva în plus față de întrebare.
+    /// Pragul e ales pe Evaluare/model: modelele care încap pe ceas greșesc des, iar textul original e mereu la îndemână.
+    public static func seArata(_ raspuns: String, _ q: String, _ g: [Gasit]) -> Bool {
+        let rq = Set(Text.cuvinte(q).map(Text.radacina)), w = Text.cuvinte(raspuns).filter { !Text.goale.contains($0) }
+        return w.contains { !rq.contains(Text.radacina($0)) } && neacoperite(raspuns, q, g).isEmpty && fidelitate(raspuns, q, g) >= 0.85
+    }
+
     /// Cât din cuvintele cu sens ale răspunsului se regăsesc în sursă (0...1).
     public static func fidelitate(_ raspuns: String, _ q: String, _ g: [Gasit]) -> Double {
         let rad = Set(Text.cuvinte(q + " " + g.prefix(2).map { "\($0.pasaj.fisa.titlu) \($0.pasaj.text)" }.joined(separator: " ")).map(Text.radacina))

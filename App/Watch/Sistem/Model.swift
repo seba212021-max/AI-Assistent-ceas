@@ -45,7 +45,7 @@ final class Model {
 
     init() {
         let u = UserDefaults.standard
-        u.register(defaults: ["folosesteModel": true, "vibratii": true])
+        u.register(defaults: ["folosesteModel": false, "vibratii": true]   // vezi Evaluare/model/RAPORT.md: textul original răspunde mai corect)
         foloseste = u.bool(forKey: "folosesteModel"); vibratii = u.bool(forKey: "vibratii")
         let radacina = URL.applicationSupportDirectory.appending(path: "Asistent")
         // fără aceste două fișiere aplicația nu are ce arăta; un eșec aici înseamnă disc plin
@@ -154,7 +154,7 @@ final class Model {
             guard !Task.isCancelled else { schimba(id) { $0.gata = true; $0.nota = "Oprit" }; return revino(dupa: 0) }
             // ce nu apare în sursă nu se arată: revine textul original
             let final = scris.trimmingCharacters(in: .whitespacesAndNewlines)
-            let bun = !final.isEmpty && Asamblare.neacoperite(final, q, g).isEmpty && Asamblare.fidelitate(final, q, g) >= 0.6
+            let bun = Asamblare.seArata(final, q, g)
             schimba(id) { if !bun { $0.text = original; $0.fel = .sursa }; $0.gata = true }
             incheie(id, .raspunde)
         } catch {

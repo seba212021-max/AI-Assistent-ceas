@@ -29,6 +29,7 @@ do {
         let k = try Constructor(cale: a[2], id: "lectii", nume: "Lecții", versiune: a[3], prioritate: 0.12, mostre: l.compactMap { $0.sectiuni.first?.text })
         for d in l { try k.adauga(d) }
         if let t = try? String(contentsOfFile: a[1] + "/../frecvente.txt", encoding: .utf8) { try k.fundal(t) }
+        if let t = try? String(contentsOfFile: a[1] + "/../vecini.txt", encoding: .utf8) { try k.vecini(t) }
         let f = a[1] + "/../fapte.jsonl"
         var fapte = 0
         if FileManager.default.fileExists(atPath: f) { try pentruFiecare(f) { try k.adauga($0); fapte += 1 } }
@@ -39,8 +40,25 @@ do {
         let k = try Constructor(cale: a[2], id: a[3], nume: a[4], versiune: a[5], prioritate: Double(a[6]) ?? 0, prag: n > 50_000 ? 3 : 1, mostre: mostre)
         try pentruFiecare(a[1]) { try k.adauga($0) }
         print("\(n) documente, \(try k.incheie()) pasaje")
+    case "nume" where a.count == 2:   // nume <pachet.db> : adaugă tabelul titlu → articol unui pachet mai vechi
+        let s = try BazaSQL(a[1], .scriere); try s.executa("DROP TABLE IF EXISTS nume; BEGIN"); try Constructor.nume(s); try s.executa("COMMIT")
+        print("\(try s.unul("SELECT count(*) FROM nume") { $0.int(0) } ?? 0) nume")
     case "radacini":   // text pe intrare, câte o propoziție pe linie → rădăcinile, fără cuvinte de legătură
         while let l = readLine() { let r = Text.cuvinte(l).filter { !Text.goale.contains($0) }.map(Text.radacina); if r.count > 3 { print(r.joined(separator: " ")) } }
+    case "fidelitate" where a.count == 3:   // fidelitate <set.jsonl> <raspunsuri.jsonl|-> : filtrul din aplicație; „-” = răspunsul fără model
+        struct Q: Codable { var id: String, titlu: String, text: String, intrebare: String }
+        struct R: Codable { var id: String, raspuns: String }
+        func g(_ x: Q) -> Gasit {
+            Gasit(pasaj: Pasaj(fisa: FisaDocument(pachet: "", doc: 0, cheie: "", titlu: x.titlu, tip: .lectie, materie: "", clasa: "", capitol: "", url: "", data: "", sursa: Sursa(nume: "", licenta: ""), cuvinte: ""), nr: 0, titlu: "", text: x.text), scor: 1, acoperire: 1)
+        }
+        let set = try String(contentsOfFile: a[1], encoding: .utf8).split(separator: "\n").map { try JSONDecoder().decode(Q.self, from: Data($0.utf8)) }
+        if a[2] == "-" { for x in set { print(String(decoding: try JSONSerialization.data(withJSONObject: ["id": x.id, "raspuns": Asamblare.extras(x.intrebare, g(x).pasaj), "tr": 0, "sr": 0.0, "anon_kb": 0]), as: UTF8.self)) } }
+        else {
+            let dupa = Dictionary(uniqueKeysWithValues: set.map { ($0.id, $0) })
+            for l in try String(contentsOfFile: a[2], encoding: .utf8).split(separator: "\n") {
+                if let r = try? JSONDecoder().decode(R.self, from: Data(l.utf8)), let x = dupa[r.id] { print(r.id, Asamblare.seArata(r.raspuns.trimmingCharacters(in: .whitespacesAndNewlines), x.intrebare, [g(x)]) ? 1 : 0, separator: "\t") }
+            }
+        }
     case "verifica" where a.count == 2:   // ce le lipsește lecțiilor
         let l = try lectii(a[1], ""); var rele = 0
         for d in l { let x = Lectie.lipsuri(d); if !x.isEmpty { rele += 1; print("\(d.cheie): lipsesc \(x.joined(separator: ", "))") } }

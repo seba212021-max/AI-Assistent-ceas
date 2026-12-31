@@ -116,7 +116,7 @@ struct Setari: View {
     var body: some View {
         @Bindable var m = model
         List {
-            Section { Toggle("Răspunsuri formulate de AI", isOn: $m.foloseste) } footer: { Text(model.caleModel == nil ? "Modelul nu e descărcat. Aplicația arată direct textul din sursă." : "Oprit, aplicația arată direct textul din sursă.") }
+            Section { Toggle("Formulare cu AI (experimental)", isOn: $m.foloseste) } footer: { Text(model.caleModel == nil ? "Modelul nu e descărcat. Aplicația arată direct textul din sursă." : "Modelul mic greșește des. Oprit, aplicația arată direct textul din sursă, care e mai sigur.") }
             Toggle("Vibrații", isOn: $m.vibratii)
             Section { Label("Tastatura merge offline", systemImage: "keyboard"); Label("Dictarea în română cere internet", systemImage: "mic.slash") } footer: { Text("Dictarea aparține ceasului și trimite vocea la Apple. Fără internet, scrie sau alege din materii.") }
             NavigationLink(value: Destinatie.diagnostic) { Label("Diagnostic", systemImage: "waveform.path.ecg") }

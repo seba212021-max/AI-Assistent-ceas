@@ -5,6 +5,7 @@ public struct Gasit: Sendable, Identifiable {
     public let pasaj: Pasaj
     public let scor: Double          // 0...~2; peste prag înseamnă relevant
     public let acoperire: Double     // cât din întrebare apare în pasaj și în titlu, ponderat după raritate
+    public init(pasaj: Pasaj, scor: Double, acoperire: Double) { self.pasaj = pasaj; self.scor = scor; self.acoperire = acoperire }
 }
 
 public struct Rezultat: Sendable {
@@ -20,8 +21,13 @@ public final class Cautare {
     public private(set) var pachete: [Pachet] = []
     /// Sub acest scor aplicația spune „Nu am informația asta”. Ales pe setul de test (vezi Evaluare/).
     public var prag = 0.62
+    /// Enciclopedia are de o mie de ori mai multe pasaje, deci mai multe potriviri din întâmplare.
+    public var pragArticol = 0.72
 
-    static let putereFundal = Float(ProcessInfo.processInfo.environment["PF"] ?? "") ?? 1
+    static let enciclopedie = 0.7   // lecția bate articolul la potriviri apropiate
+    static let minimExact = 0.35   // cât din întrebare trebuie să se potrivească exact ca vecinii să conteze
+    static let increderea = 0.9   // cât contează un cuvânt cu sens apropiat
+    static let putereFundal = Float(1)
 
     public init(_ p: [Pachet] = []) { pune(p) }
 
@@ -35,7 +41,7 @@ public final class Cautare {
         }
     }
 
-    struct Termen { var forme: [String]; var rude: [String] = []; var idf: Double; var df: Int; let original: String; var nume = false; var corectat = false }
+    struct Termen { var forme: [String]; var rude: [String] = []; var vecini: [(String, Double)] = []; var idf: Double; var df: Int; let original: String; var nume = false; var corectat = false }
 
     func df(_ t: String) -> Int {
         pachete.reduce(0) { $0 + ((try? $1.sql.unul("SELECT nr FROM vocab WHERE termen=?", [.text(t)]) { $0.int(0) }) ?? 0) }
@@ -118,25 +124,37 @@ public final class Cautare {
             if let f = forme.compactMap({ fundal[$0] }).min() { idf = min(idf, Double(pow(f, Cautare.putereFundal)) * log(1 + n)) }
             if Text.usoare.contains(w) { idf *= 0.35 }
             if nume.contains(w) { idf = max(idf, 0.6 * log(1 + n)) }
-            r.append(Termen(forme: cu.map(\.0), rude: ru.map(\.0), idf: idf, df: tot, original: w, nume: nume.contains(w), corectat: corecturi[w] != nil))
+            let vec = nume.contains(w) || Text.usoare.contains(w) || w.contains(where: \.isNumber) ? [] : pachete.first { !$0.fundal.isEmpty }?.vecini(forme[0]) ?? []
+            r.append(Termen(forme: cu.map(\.0), rude: ru.map(\.0), vecini: vec, idf: idf, df: tot, original: w, nume: nume.contains(w), corectat: corecturi[w] != nil))
         }
         return (r, corecturi)
     }
 
-    public func cauta(_ q: String, limita: Int = 5, materie: String? = nil) -> Rezultat {
-        let (termeni, corecturi) = pregateste(q)
+    /// „Ce este X?”, „Cine a fost X?”: răspunsul e la începutul articolului sau în definițiile lecției.
+    static func cereDefinitie(_ q: String) -> Bool {
+        Text.faraDiacritice(q).range(of: #"^\W*(?:ce|cine)\s+(?:e|i|este|sunt|era|erau|a fost|au fost|inseamna)\b|^\W*ce-i\b|\bce inseamna\b|^\W*(?:defineste|definitia)\b|\bdespre\b"#, options: [.regularExpression, .caseInsensitive]) != nil
+    }
+
+    public func cauta(_ intrebare: String, limita: Int = 5, materie: String? = nil) -> Rezultat {
+        let q = Text.faraRugaminte(intrebare), definitie = Cautare.cereDefinitie(q), cine = q.range(of: #"^\W*[Cc]ine\b"#, options: .regularExpression) != nil
+        var (termeni, corecturi) = pregateste(q)
         var rez = Rezultat(gasite: [], apropiate: [], corecturi: corecturi, termeni: termeni.map(\.original))
         guard !termeni.isEmpty else { return rez }
         let total = termeni.reduce(0) { $0 + $1.idf }
-        let cunoscuti = termeni.filter { $0.df > 0 }
+        let cunoscuti = termeni.filter { $0.df > 0 || !$0.vecini.isEmpty }
         guard !cunoscuti.isEmpty, total > 0 else { return rez }
 
+        let cuv = Text.cuvinte(q), practica = cuv.contains(where: Text.practice.contains)
+        let personala = practica || cuv.contains(where: Text.personale.contains) || termeni.contains { $0.forme == ["\u{1}"] }
+        if personala { for i in termeni.indices { termeni[i].vecini = [] } }
         var toate: [Gasit] = []
         for p in pachete {
-            for id in candidati(p, cunoscuti) {
+            if personala, p.id.hasPrefix("wiki") { continue }
+            let numite = numite(p, q)
+            for id in candidati(p, cunoscuti.filter { $0.df > 0 }, cuVecini: p.id == "lectii" && !personala ? cunoscuti : [], numite: Array(numite.keys)) {
                 guard let pas = try? p.pasaj(id), !p.ascunse.contains(pas.fisa.doc) else { continue }
                 if let materie, pas.fisa.materie != materie { continue }
-                toate.append(noteaza(pas, termeni, total: total, prioritate: p.prioritate))
+                toate.append(noteaza(pas, termeni, total: total, prioritate: p.prioritate, numit: numite[pas.fisa.doc] ?? [], definitie: definitie, cine: cine))
             }
         }
         toate.sort { $0.scor > $1.scor }
@@ -149,14 +167,27 @@ public final class Cautare {
             bune.append(g)
             if bune.count >= max(limita, 8) { break }
         }
-        rez.gasite = Array(bune.filter { $0.scor >= prag }.prefix(limita))
+        rez.gasite = Array(bune.filter { $0.scor >= (practica ? 2 * prag : $0.pasaj.fisa.tip == .articol ? pragArticol : prag) }.prefix(limita))
         var vazute = Set<String>()
         rez.apropiate = bune.map(\.pasaj.fisa).filter { vazute.insert($0.id).inserted }.prefix(4).map { $0 }
         return rez
     }
 
+    /// Articolele al căror nume întreg apare în întrebare, cu rădăcinile numelui. Numele lung îl înlocuiește pe cel cuprins în el.
+    private func numite(_ p: Pachet, _ q: String) -> [Int: Set<String>] {
+        let c = Text.cuvinte(q).filter { !Text.goale.contains($0) }, r = c.map(Text.radacina)
+        var gasite: [(Range<Int>, Int)] = []
+        for n in stride(from: min(5, r.count), through: 1, by: -1) {
+            for i in 0...(r.count - n) where !gasite.contains(where: { $0.0.count > n && $0.0.contains(i) && $0.0.contains(i + n - 1) }) {
+                if n == 1, Text.usoare.contains(c[i]) { continue }
+                for d in p.numit(r[i..<(i + n)].joined(separator: " ")) { gasite.append((i..<(i + n), d)) }
+            }
+        }
+        return Dictionary(gasite.prefix(6).map { ($0.1, Set(r[$0.0])) }, uniquingKeysWith: { $0.union($1) })
+    }
+
     /// Primele pasaje după bm25: întâi cu toți termenii, apoi renunțând la cei mai comuni.
-    private func candidati(_ p: Pachet, _ termeni: [Termen]) -> [Int] {
+    private func candidati(_ p: Pachet, _ termeni: [Termen], cuVecini: [Termen], numite: [Int]) -> [Int] {
         var ids: [Int] = [], vazute = Set<Int>()
         func ruleaza(_ m: String, _ n: Int) {
             try? p.sql.ruleaza("SELECT rowid FROM cauta WHERE cauta MATCH ? ORDER BY bm25(cauta, 6.0, 3.0, 1.0) LIMIT ?", [.text(m), .numar(n)]) {
@@ -165,6 +196,23 @@ public final class Cautare {
             }
         }
         func grup(_ t: Termen) -> String { let f = t.forme + t.rude; return f.count == 1 ? "\"\(f[0])\"" : "(" + f.map { "\"\($0)\"" }.joined(separator: " OR ") + ")" }
+        // articolul numit în întrebare: începutul lui și pasajele cu cei mai mulți termeni
+        let oricare = termeni.map(grup).joined(separator: " OR ")
+        for d in numite where !termeni.isEmpty {
+            let l = (try? p.sql.unul("SELECT min(id), max(id) FROM pasaj WHERE doc=?", [.numar(d)]) { ($0.int(0), $0.int(1)) }) ?? nil
+            guard let (a, b) = l else { continue }
+            if vazute.insert(a).inserted { ids.append(a) }
+            try? p.sql.ruleaza("SELECT rowid FROM cauta WHERE cauta MATCH ? AND rowid BETWEEN ? AND ? ORDER BY bm25(cauta, 6.0, 3.0, 1.0) LIMIT 6", [.text(oricare), .numar(a), .numar(b)]) {
+                if vazute.insert($0.int(0)).inserted { ids.append($0.int(0)) }
+                return true
+            }
+        }
+        if !cuVecini.isEmpty {
+            func larg(_ t: Termen) -> String { "(" + (t.forme + t.rude + t.vecini.prefix(5).map(\.0)).map { "\"\($0)\"" }.joined(separator: " OR ") + ")" }
+            ruleaza(cuVecini.map(larg).joined(separator: " AND "), 20)
+            ruleaza(cuVecini.map(larg).joined(separator: " OR "), 30)
+        }
+        guard !termeni.isEmpty else { return ids }
         let rari = termeni.sorted { $0.idf > $1.idf }
         ruleaza(rari.map(grup).joined(separator: " AND "), 25)
         if rari.count > 2 {   // fără câte unul dintre termeni, de la cel mai comun
@@ -184,16 +232,17 @@ public final class Cautare {
         return ids
     }
 
-    private func noteaza(_ p: Pasaj, _ termeni: [Termen], total: Double, prioritate: Double) -> Gasit {
+    private func noteaza(_ p: Pasaj, _ termeni: [Termen], total: Double, prioritate: Double, numit: Set<String>, definitie: Bool, cine: Bool) -> Gasit {
         let corp = Text.cuvinte(p.text).map(Text.radacina)
         let titluLista = Text.cuvinte(p.fisa.titlu).filter { !Text.goale.contains($0) }.map(Text.radacina)
-        let titlu = Set(titluLista)
+        let titlu = numit.isEmpty ? Set(titluLista) : numit   // o redirecționare valorează cât titlul
         // „Definiții”, „Formule” sunt titluri în orice lecție, deci spun puțin despre subiect
         let general = Lectie.sectiuniCerute.contains(p.titlu) || p.titlu == "Formule" || p.titlu == "Întrebare și răspuns"
         let cap = Set(Text.cuvinte((general ? "" : p.titlu) + " " + p.fisa.capitol + " " + p.fisa.cuvinte).map(Text.radacina))
         let materie = Set(Text.cuvinte(p.fisa.materie + (general ? " " + p.titlu : "")).map(Text.radacina))
         var poz: [String: [Int]] = [:]
-        let cautate = Set(termeni.flatMap { $0.forme + $0.rude })
+        let cuVecini = p.fisa.tip == .lectie && Cautare.increderea > 0
+        let cautate = Set(termeni.flatMap { $0.forme + $0.rude + (cuVecini ? $0.vecini.map(\.0) : []) })
         for (i, w) in corp.enumerated() where cautate.contains(w) { poz[w, default: []].append(i) }
 
         // un nume propriu din întrebare trebuie să fie nume și în pasaj: „Mariei” nu e „mare”
@@ -211,6 +260,8 @@ public final class Cautare {
         var acop = 0.0, putere = 0.0, inTitlu = 0.0, inCap = 0.0
         var pozitii: [(Int, Int)] = []
         let lung = Double(corp.count)
+        // un vecin de sens contează doar lângă o potrivire adevărată
+        let exact = !cuVecini ? 0 : termeni.reduce(0.0) { s, t in s + (t.forme.contains { poz[$0] != nil || titlu.contains($0) || cap.contains($0) } ? t.idf : 0) } / total
         for (k, t) in termeni.enumerated() {
             if t.nume, !t.forme.contains(where: { proprii.contains($0) }) { continue }
             var aparitii = t.forme.flatMap { poz[$0] ?? [] }
@@ -220,6 +271,10 @@ public final class Cautare {
                 aparitii = t.rude.flatMap { poz[$0] ?? [] }
                 laTitlu = t.rude.contains { titlu.contains($0) }; laCap = t.rude.contains { cap.contains($0) }
                 siguranta = 0.88
+            }
+            if aparitii.isEmpty, !laTitlu, !laCap, exact >= Cautare.minimExact, let v = t.vecini.first(where: { poz[$0.0] != nil || titlu.contains($0.0) || cap.contains($0.0) }) {   // alt cuvânt, sens apropiat
+                aparitii = poz[v.0] ?? []; laTitlu = titlu.contains(v.0); laCap = cap.contains(v.0)
+                siguranta = v.1 * Cautare.increderea
             }
             for i in aparitii { pozitii.append((i, k)) }
             let prezent = !aparitii.isEmpty ? 1.0 : laTitlu ? 0.95 : laCap ? 0.88 : t.forme.contains(where: materie.contains) ? 0.7 : 0
@@ -246,14 +301,20 @@ public final class Cautare {
         } else { apropiere = acop }
         apropiere = max(apropiere, 0.9 * inCap / total)   // cuvintele-cheie ale lecției sunt alese de autor
         // începutul documentului definește de obicei subiectul
-        let inceput = p.nr == 0 ? 0.05 : 0
+        let defineste = definitie && titluAcoperit == 1 && acop > 0.85 && (p.nr == 0 || p.titlu == "Definiții")
+        // „cine a fost Eminescu” cere viața lui, nu lecția despre un poem
+        let biografie = defineste && cine && articol && !numit.isEmpty
+            && p.text.prefix(400).range(of: #"\bn\. |[Nn]ăscut|\d{3,4}\s*[–-]|a fost (?:un|o|al|a|cel|cea|prim\w+)\b"#, options: .regularExpression) != nil
+        let inceput = biografie ? 0.6 : defineste ? 0.3 : p.nr == 0 ? 0.05 : 0
         // acoperirea decide relevanța; restul doar ordonează
         var masura = 1.0
         if articol {
             // paginile de ani și de zile („1973”, „4 septembrie”) răspund doar când sunt cerute
             let calendar = titluLista.first.map { $0.allSatisfy(\.isNumber) } ?? false
-            if calendar { masura = titluAcoperit == 1 ? 1 : 0.62 }
-            else if !subiect && inTitlu < 0.3 { masura = acop >= 0.93 && apropiere >= 0.85 ? 0.9 : 0.66 }   // articolul e despre altceva
+            masura = Cautare.enciclopedie
+            if calendar { masura = titluAcoperit == 1 ? 1 : 0.6 }
+            else if biografie { masura = 1 }
+            else if !subiect && inTitlu < 0.3 { masura = acop >= 0.93 && apropiere >= 0.85 ? 0.62 : 0.5 }   // articolul e despre altceva
         }
         let scor = masura * acop * (0.70 + 0.22 * apropiere + 0.16 * putere + 0.20 * inTitlu * titluAcoperit + 0.10 * titluAcoperit + inceput + prioritate)
         return Gasit(pasaj: p, scor: scor, acoperire: acop)

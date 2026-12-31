@@ -181,6 +181,25 @@ public enum Text {
     static let zile: Set<String> = ["luni", "marti", "miercuri", "joi", "vineri", "sambata", "duminica"]
     static let momente: Set<String> = ["azi", "astazi", "acum", "maine", "ieri", "aseara", "diseara", "poimaine", "alaltaieri", "momentan", "meu", "mea", "mei", "mele"]
 
+    /// Întrebări despre viața celui care întreabă sau despre o alegere de moment: o enciclopedie nu are cum să răspundă.
+    static let personale: Set<String> = ["imi", "ma", "mie", "mi", "ne", "eu", "tu", "iti", "te"]
+    /// „Spune-mi cine a fost X”, „poți să-mi explici Y”: rugămintea nu face întrebarea personală.
+    static func faraRugaminte(_ q: String) -> String {
+        let plat = Array(faraDiacritice(q)); var orig = Array(q.precomposedStringWithCanonicalMapping)
+        guard plat.count == orig.count else { return q }   // literele mari contează la nume, deci se taie din textul original
+        let p = String(plat); var de = p.startIndex, gasit = false
+        while de < p.endIndex, let r = p.range(of: Text.rugaminte, options: .regularExpression, range: de..<p.endIndex), !r.isEmpty {
+            let a = p.distance(from: p.startIndex, to: r.lowerBound), b = p.distance(from: p.startIndex, to: r.upperBound)
+            for i in a..<b { orig[i] = " " }
+            gasit = true; de = r.upperBound
+        }
+        let r = String(orig).trimmingCharacters(in: .whitespaces)
+        return !gasit || cuvinte(r).isEmpty ? q : r
+    }
+    static let rugaminte = #"\b(?:te rog|ajuta-?\s?ma|vreau sa (?:stiu|inteleg|aflu)|(?:spune|zi|explica|arata|povesteste|aminteste|da|descrie)[- ]?(?:mi|ne)|(?:poti|ai putea|vrei) sa[- ]?(?:mi|imi|ne|ma)\s+\w+|(?:imi|ne) (?:poti|spui|explici|zici|arati|povestesti)(?: (?:spune|explica|zice|arata|povesti))?|(?:cate )?ceva (?=despre))\b"#
+    /// Cereri practice, fără legătură cu materia sau cu enciclopedia.
+    static let practice: Set<String> = ["recomanzi", "cumpar", "cumpara", "repar", "instalez", "conectez", "resetez", "parca", "parchez", "slabesc"]
+
     /// Textul pregătit pentru index: rădăcinile, despărțite prin spațiu.
     public static func pentruIndex(_ s: String) -> String { cuvinte(s).map(radacina).joined(separator: " ") }
 

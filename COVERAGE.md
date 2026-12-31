@@ -37,7 +37,7 @@ Unele materii nu se predau în toate clasele (de exemplu Logica, doar în a IX-a
 | Wikipedia în română, integral | extrasă (532.098 de articole, dumpul din 01.12.2026); pachetul nu este publicat încă |
 | Wikipedia în engleză, articole esențiale | neînceput |
 | Wikidata | neînceput |
-| Fun facts cu sursă (minimum 5.000) | neînceput |
+| Fun facts cu sursă (minimum 5.000) | 5.691 în aplicație, propoziții din Wikipedia în română cu linkul articolului; alese automat și verificate doar prin sondaj |
 | Evaluarea Națională | două lecții despre structura probelor și materia de gimnaziu de mai jos; fără subiecte rezolvate |
 | Bacalaureat | doar ce acoperă lecțiile IX-XII |
 

@@ -57,7 +57,7 @@ Cu un Apple ID gratuit, aplicația merge 7 zile. WatchBridge are reînnoire auto
 
 ## Limite cunoscute
 
-- **Conținut:** există lecții doar pentru clasele IX-XII, la o parte dintre materii. Lipsesc V-VIII, facultatea, legislația, Wikipedia și fun facts.
+- **Conținut:** există 240 de lecții pentru clasele V-XII, la o parte dintre materii, și 5.691 de fapte interesante din Wikipedia. Lipsesc facultatea și legislația. Pachetul Wikipedia este construit, dar nepublicat.
 - **Căutare:** pe întrebări nevăzute găsește lecția potrivită în aproximativ 8 cazuri din 10. Ținta este 9 din 10.
 - **AI:** niciun model nu a fost ales sau măsurat încă. Fără model, aplicația arată direct textul din lecție.
 - **Memorie:** limita de memorie a ceasului nu este documentată de Apple; ecranul **Diagnostic** o măsoară.
