@@ -390,6 +390,8 @@ public enum Calcul {
     static func baze(_ t: String) -> RezultatCalcul? {
         guard let g = gaseste(#"^(?:numarul )?(?:0x|0b)?([0-9a-z]+)(?: (?:din|in|scris in) ((?:baza \d+)|binar|octal|zecimal|hexazecimal|hexa|hex))? (?:in|to|la) ((?:baza \d+)|binar|octal|zecimal|hexazecimal|hexa|hex)$"#, t), let spre = baza(g[3]) else { return nil }
         let din = g[2].isEmpty ? (t.contains("0x") ? 16 : t.contains("0b") ? 2 : 10) : baza(g[2]) ?? 10
+        // „conversie din baza 10 în baza 2” este o întrebare de lecție, nu un număr.
+        guard g[1].contains(where: \.isNumber) || Int(g[1], radix: din) != nil else { return nil }
         guard let v = Int(g[1], radix: din) else { return RezultatCalcul(rezultat: "Nu se poate", pasi: ["„\(g[1].uppercased())” nu este un număr în baza \(din)."]) }
         let r = String(v, radix: spre).uppercased()
         var pasi = ["\(g[1].uppercased())₍\(din)₎ = \(r)₍\(spre)₎"]

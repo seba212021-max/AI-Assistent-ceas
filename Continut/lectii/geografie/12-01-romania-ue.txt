@@ -1,0 +1,224 @@
+@materie Geografie
+@clasa XII
+@capitol România și Uniunea Europeană
+# România: așezare și relief
+@cuvinte Carpați, Moldoveanu, Negoiu, Subcarpați, Podișul Transilvaniei, Câmpia Română, Delta Dunării, Dobrogea, suprafață, granițe, vecini, paralela 45, unități de relief, cel mai înalt vârf, Munții Făgăraș, Bărăgan
+## Pe scurt
+România se află în sud-estul Europei Centrale, la intersecția paralelei 45° N cu meridianul 25° E. Are 238.397 km². Relieful este proporțional: munți, dealuri și podișuri, câmpii. Cel mai înalt vârf este Moldoveanu, 2544 m.
+## Definiții
+Carpații românești se împart în Carpații Orientali, Meridionali și Occidentali.
+Subcarpații sunt dealuri formate la marginea Carpaților.
+Unitățile de podiș: Transilvaniei, Moldovei, Getic, Dobrogei, Mehedinți și Dealurile de Vest.
+Unitățile de câmpie: Câmpia Română și Câmpia de Vest.
+Delta Dunării este cea mai joasă și cea mai nouă unitate de relief.
+## Exemplu rezolvat
+Comparăm Carpații Orientali cu cei Meridionali.
+Orientali: altitudine maximă 2303 m (Pietrosul Rodnei), roci dispuse în trei fâșii, vulcanică, cristalină și sedimentară, trecători multe.
+Meridionali: altitudine maximă 2544 m (Moldoveanu), roci dure cristaline, urme de ghețari, masivitate.
+## Greșeli frecvente
+Podișul Dobrogei este cel mai vechi pământ din țară, dar nu este înalt: maximum 467 m, Vârful Țuțuiatu.
+Vecinii României: Ucraina, Republica Moldova, Marea Neagră, Bulgaria, Serbia, Ungaria.
+## Întrebări
+? Care este cel mai înalt vârf din România?
++ Moldoveanu
+- Omu
+- Pietrosul Rodnei
+= Are 2544 m și se află în Munții Făgăraș.
+? Ce suprafață are România?
++ 238.397 km²
+- 131.957 km²
+- 312.679 km²
+= Este a 12-a țară din Europa ca mărime.
+? Ce paralelă trece prin mijlocul României?
++ 45° N
+- 25° N
+- 60° N
+= Este la jumătatea distanței dintre Ecuator și Pol.
+? Care este cea mai nouă unitate de relief?
++ Delta Dunării
+- Podișul Dobrogei
+- Carpații Meridionali
+= Se formează și azi.
+? În ce grupă se află Munții Făgăraș?
++ Carpații Meridionali
+- Carpații Orientali
+- Carpații Occidentali
+= Se numesc și Alpii Transilvaniei.
+# Clima României
+@cuvinte cea mai scăzută temperatură, cea mai ridicată temperatură, record, Bod, temperat-continentală, precipitații, crivăț, temperatură medie, influențe climatice, Ion Sion, minimă absolută, maximă absolută, vânturi
+## Pe scurt
+România are climă temperat-continentală de tranziție. Temperatura medie anuală scade de la aproximativ 11 °C în sud la sub 0 °C pe munții înalți. Precipitațiile medii sunt de aproximativ 640 mm pe an.
+## Definiții
+Clima este regimul mediu al vremii, calculat pe mulți ani.
+Influențele climatice: oceanice în vest, submediteraneene în sud-vest, de ariditate în est și sud-est, baltice în nord, pontice pe litoral.
+Crivățul este vântul rece de iarnă care bate dinspre nord-est.
+## Exemplu rezolvat
+De ce plouă mai mult la munte? Aerul urcă, se răcește și apa condensează.
+La munte cad peste 1000 mm pe an, în Delta Dunării și pe litoral sub 400 mm.
+Temperatura scade cu aproximativ 6 °C la fiecare 1000 m altitudine.
+## Greșeli frecvente
+Vremea nu este clima: vremea este starea de moment.
+Recordul de căldură este 44,5 °C, la Ion Sion, în 1951; recordul de frig este -38,5 °C, la Bod, în 1942.
+## Întrebări
+? Ce tip de climă are România?
++ temperat-continentală de tranziție
+- mediteraneană
+- polară
+= Are patru anotimpuri și influențe din mai multe direcții.
+? Unde cad cele mai puține precipitații?
++ în Delta Dunării și pe litoral
+- în Munții Apuseni
+- în Făgăraș
+= Sub 400 mm pe an.
+? Ce influențe sunt în vestul țării?
++ oceanice
+- de ariditate
+- pontice
+= Aduc ierni mai blânde și mai multe ploi.
+? Ce vânt aduce ger și viscol în est?
++ crivățul
+- austrul
+- foehnul
+= Bate dinspre nord-est.
+? Cum se schimbă temperatura cu altitudinea?
++ scade
+- crește
+- rămâne constantă
+= Cu aproximativ 6 °C la 1000 m.
+# Apele României
+@cuvinte Dunărea, Mureș, Olt, Siret, Prut, Marea Neagră, lacuri, Razim, Bâlea, Sfânta Ana, Porțile de Fier, râuri, hidrografie, Cernavodă, Sulina, Chilia, Sfântu Gheorghe
+## Pe scurt
+Aproape toate râurile României ajung în Dunăre. Dunărea are 1075 km pe teritoriul sau la granița României și se varsă în Marea Neagră prin trei brațe: Chilia, Sulina și Sfântu Gheorghe. Cel mai lung râu interior este Mureșul.
+## Definiții
+Bazinul hidrografic este teritoriul de pe care un râu își adună apele.
+Debitul este volumul de apă care trece într-o secundă.
+Tipuri de lacuri: glaciare (Bâlea), vulcanice (Sfânta Ana), de baraj natural (Lacul Roșu), carstice, limane fluviatile și maritime, lagune (Razim), de acumulare (Vidraru).
+## Exemplu rezolvat
+Brațele Dunării: Chilia, cel mai nordic, duce cea mai multă apă și aluviuni. Sulina, central, este canalizat și navigabil pentru nave maritime. Sfântu Gheorghe este cel sudic și are multe meandre.
+## Greșeli frecvente
+Dunărea nu este râu interior: Mureșul este cel mai lung râu interior, cu aproximativ 761 km pe teritoriul țării.
+Lacul Sfânta Ana este singurul lac vulcanic din România, nu glaciar.
+## Întrebări
+? În ce mare se varsă Dunărea?
++ Marea Neagră
+- Marea Adriatică
+- Marea Egee
+= Prin Delta Dunării.
+? Care braț al Dunării este folosit de navele maritime?
++ Sulina
+- Chilia
+- Borcea
+= Este canalizat.
+? Care este cel mai lung râu interior?
++ Mureșul
+- Oltul
+- Argeșul
+= Trece prin Târgu Mureș și Arad.
+? Ce lac are origine vulcanică?
++ Sfânta Ana
+- Bâlea
+- Razim
+= Este în craterul Ciomatu.
+? Câte brațe principale are Dunărea la vărsare?
++ 3
+- 2
+- 5
+= Chilia, Sulina, Sfântu Gheorghe.
+# Populația și orașele României
+@cuvinte densitate, spor natural, natalitate, mortalitate, migrație, recensământ, București, Cluj-Napoca, Iași, Timișoara, Constanța, populație urbană, îmbătrânire demografică, județe
+## Pe scurt
+La recensământul din 2021, populația rezidentă a României era de aproximativ 19 milioane de locuitori. Populația scade din cauza sporului natural negativ și a emigrației. Cel mai mare oraș este București, capitala.
+## Definiții
+Natalitatea este numărul de născuți la 1000 de locuitori într-un an.
+Sporul natural este diferența dintre natalitate și mortalitate.
+Densitatea este numărul de locuitori pe km².
+Migrația este deplasarea populației cu schimbarea domiciliului.
+## Formule
+Spor natural = natalitate - mortalitate
+Densitate = populație/suprafață
+Rata natalității = născuți·1000/populație
+## Exemplu rezolvat
+O regiune are 2.000.000 de locuitori și 25.000 km². Densitatea: 2.000.000/25.000 = 80 loc./km².
+Natalitatea este 9‰, mortalitatea 13‰: sporul natural este -4‰.
+## Greșeli frecvente
+Sporul natural nu include migrația.
+România are 41 de județe și municipiul București.
+## Întrebări
+? Câte județe are România?
++ 41
+- 40
+- 42
+= La ele se adaugă municipiul București.
+? Ce este sporul natural?
++ natalitate minus mortalitate
+- născuți plus morți
+- populația pe km²
+= Poate fi negativ.
+? De ce scade populația României?
++ spor natural negativ și emigrație
+- suprafața scade
+- imigrație mare
+= Este o tendință de după 1990.
+? Care este cel mai mare port maritim al României?
++ Constanța
+- Galați
+- Brăila
+= Este la Marea Neagră.
+? Ce arată densitatea?
++ locuitori pe km²
+- născuți pe an
+- orașe pe județ
+= Se împarte populația la suprafață.
+# Uniunea Europeană: state și instituții
+@cuvinte UE, Schengen, zona euro, Bruxelles, Parlamentul European, Comisia Europeană, Consiliul, Tratatul de la Maastricht, Tratatul de la Roma, Brexit, state membre, extindere, euro
+## Pe scurt
+Uniunea Europeană este o uniune economică și politică formată din 27 de state, după ieșirea Marii Britanii în 2020. România și Bulgaria au aderat la 1 ianuarie 2007, iar Croația la 1 iulie 2013.
+## Definiții
+Parlamentul European este ales direct de cetățeni, la fiecare cinci ani.
+Comisia Europeană propune legi și urmărește aplicarea lor.
+Consiliul Uniunii Europene reunește miniștrii statelor membre.
+Spațiul Schengen este zona fără controale la frontierele interne.
+Zona euro cuprinde statele care folosesc moneda euro.
+## Cronologie
+1951: Tratatul de la Paris, Comunitatea Europeană a Cărbunelui și Oțelului
+1957: Tratatul de la Roma, Comunitatea Economică Europeană
+1973: aderă Danemarca, Irlanda și Marea Britanie
+1992: se semnează Tratatul de la Maastricht
+2002: euro intră în circulație ca numerar
+2004: aderă zece state
+2007: aderă România și Bulgaria
+2013: aderă Croația
+2020: Marea Britanie iese din Uniune
+2025: România și Bulgaria intră complet în Schengen, de la 1 ianuarie
+## Exemplu rezolvat
+Statele fondatoare sunt șase: Franța, Germania (de Vest), Italia, Belgia, Olanda, Luxemburg.
+Le ținem minte ca Benelux plus trei state mari.
+## Greșeli frecvente
+Elveția și Norvegia nu sunt membre UE, dar fac parte din Schengen.
+Consiliul Europei nu este instituție a Uniunii Europene.
+## Întrebări
+? Câte state are Uniunea Europeană după Brexit?
++ 27
+- 28
+- 25
+= Marea Britanie a ieșit la 31 ianuarie 2020.
+? Când a aderat România?
++ 1 ianuarie 2007
+- 1 mai 2004
+- 1 iulie 2013
+= Împreună cu Bulgaria.
+? Ce instituție este aleasă direct de cetățeni?
++ Parlamentul European
+- Comisia Europeană
+- Consiliul European
+= La fiecare cinci ani.
+? Care este stat fondator?
++ Italia
+- Spania
+- Austria
+= Fondatorii sunt șase.
+? Ce este Spațiul Schengen?
++ zona fără controale la frontierele interne
+- zona cu moneda euro
+- o alianță militară
+= Nu toate statele UE fac parte din zona euro.

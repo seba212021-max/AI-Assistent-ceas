@@ -1,0 +1,172 @@
+@materie Geografie
+@clasa IX
+@capitol Terra, planeta oamenilor
+# Pământul în Univers și mișcările lui
+@cuvinte Sistemul Solar, planete, rotație, revoluție, anotimpuri, zi și noapte, axa Pământului, solstițiu, echinocțiu, fus orar, an bisect, ecliptică
+## Pe scurt
+Pământul se rotește în jurul axei sale în aproximativ 24 de ore, ceea ce produce ziua și noaptea. El înconjoară Soarele în aproximativ 365 de zile și 6 ore. Anotimpurile apar pentru că axa este înclinată cu 23° 27'.
+## Definiții
+Rotația este mișcarea în jurul axei, de la vest la est.
+Revoluția este mișcarea în jurul Soarelui.
+Echinocțiul este momentul în care ziua este egală cu noaptea: în jur de 20-21 martie și 22-23 septembrie.
+Solstițiul de vară, în jur de 21 iunie, are cea mai lungă zi în emisfera nordică; solstițiul de iarnă, în jur de 21-22 decembrie, cea mai scurtă.
+Fusul orar are 15° de longitudine și corespunde unei ore.
+## Exemplu rezolvat
+La București, fusul GMT+2, este ora 12. Cât este la New York, GMT-5 (iarna)?
+Diferența: 2 - (-5) = 7 ore. New York este la vest, deci este ora 5.
+## Greșeli frecvente
+Anotimpurile nu apar din cauza distanței față de Soare: în ianuarie Pământul este chiar cel mai aproape.
+Spre est ora crește, spre vest scade.
+## Întrebări
+? Ce produce alternanța zi-noapte?
++ mișcarea de rotație
+- mișcarea de revoluție
+- eclipsele
+= Rotația durează aproximativ 24 de ore.
+? De ce avem anotimpuri?
++ axa Pământului este înclinată în timpul revoluției
+- Pământul se apropie de Soare vara
+- Luna acoperă Soarele
+= Înclinarea este de 23° 27'.
+? Câte grade are un fus orar?
++ 15
+- 24
+- 30
+= 360/24.
+? A câta planetă de la Soare este Pământul?
++ a treia
+- a doua
+- a patra
+= După Mercur și Venus.
+? Când este cea mai lungă zi la noi?
++ la solstițiul de vară
+- la echinocțiu
+- la 1 iulie
+= În jurul datei de 21 iunie.
+# Structura Pământului și plăcile tectonice
+@cuvinte scoarță, manta, nucleu, vulcani, cutremure, seism, epicentru, hipocentru, Richter, tectonica plăcilor, Pangeea, Vrancea, magmă, lavă, dorsală, subducție
+## Pe scurt
+Pământul are trei învelișuri interne: scoarța, mantaua și nucleul. Scoarța este ruptă în plăci care se mișcă lent. La marginile lor apar cutremure, vulcani și munți. În România, zona seismică principală este Vrancea.
+## Definiții
+Scoarța terestră este stratul solid subțire de la suprafață.
+Hipocentrul este locul din adânc unde pornește cutremurul; epicentrul este punctul de la suprafață de deasupra lui.
+Magnitudinea măsoară energia eliberată; intensitatea măsoară efectele într-un loc.
+Subducția este coborârea unei plăci sub alta.
+Magma este topitura din adânc; lava este magma ajunsă la suprafață.
+## Exemplu rezolvat
+Cutremurul din 4 martie 1977 a avut magnitudinea 7,4 pe scara Gutenberg-Richter, în zona Vrancea.
+Magnitudinea este una singură. Intensitatea a fost mare la București și mai mică în vestul țării.
+## Greșeli frecvente
+Magnitudinea și intensitatea nu sunt același lucru.
+Continentele nu plutesc pe apă: ele fac parte din plăci.
+În timpul unui cutremur nu se folosește liftul și nu se fuge pe scări.
+## Întrebări
+? Care este zona seismică principală din România?
++ Vrancea
+- Banat
+- Dobrogea
+= Aici au loc cutremure de adâncime intermediară.
+? Ce este epicentrul?
++ punctul de la suprafață de deasupra hipocentrului
+- locul din adânc al cutremurului
+- un vulcan
+= Acolo se simte de obicei cel mai puternic.
+? Cum se numește topitura ajunsă la suprafață?
++ lavă
+- magmă
+- cenușă
+= În adânc se numește magmă.
+? Cum se numea continentul unic din trecut?
++ Pangeea
+- Eurasia
+- Atlantida
+= S-a rupt începând cu aproximativ 200 de milioane de ani în urmă.
+? Care este stratul din centrul Pământului?
++ nucleul
+- mantaua
+- scoarța
+= Este format mai ales din fier și nichel.
+# Atmosfera și clima
+@cuvinte troposferă, stratosferă, stratul de ozon, presiune atmosferică, vânt, precipitații, zone climatice, efect de seră, azot, oxigen, ecuatorial, tropical, temperat, polar
+## Pe scurt
+Atmosfera este învelișul de aer al Pământului, format din aproximativ 78% azot și 21% oxigen. Fenomenele meteo au loc în troposferă. Temperatura scade de la Ecuator spre poli și împarte Pământul în zone de climă.
+## Definiții
+Troposfera este stratul de jos, cu o grosime medie de aproximativ 11-12 km.
+Stratul de ozon, din stratosferă, oprește o mare parte din radiația ultravioletă.
+Vântul este mișcarea aerului dinspre presiune mare spre presiune mică.
+Zonele de căldură: una caldă, două temperate, două reci.
+## Exemplu rezolvat
+De ce este mai cald la Ecuator? Razele cad aproape perpendicular și încălzesc o suprafață mică.
+La poli razele cad oblic, aceeași energie se împrăștie pe o suprafață mare.
+## Greșeli frecvente
+Cel mai abundent gaz din aer este azotul, nu oxigenul.
+Stratul de ozon și efectul de seră sunt probleme diferite.
+## Întrebări
+? Care gaz este cel mai abundent în aer?
++ azotul
+- oxigenul
+- dioxidul de carbon
+= Aproximativ 78%.
+? În ce strat au loc ploile și norii?
++ în troposferă
+- în stratosferă
+- în termosferă
+= Este stratul cel mai de jos.
+? Ce oprește stratul de ozon?
++ radiația ultravioletă
+- ploaia
+- sunetul
+= De aceea este important pentru viață.
+? Cum se mișcă aerul?
++ de la presiune mare la presiune mică
+- de la presiune mică la presiune mare
+- doar vertical
+= Așa apare vântul.
+? De ce este mai cald la Ecuator?
++ razele cad aproape perpendicular
+- este mai aproape de Soare
+- nu are nori
+= Energia este concentrată pe o suprafață mică.
+# Relief, ape și harta
+@cuvinte scară, coordonate geografice, latitudine, longitudine, meridian, paralelă, Greenwich, Ecuator, oceane, Oceanul Pacific, eroziune, Everest, Groapa Marianelor, hartă, continente
+## Pe scurt
+Poziția unui loc este dată de latitudine și longitudine. Scara arată de câte ori a fost micșorată distanța reală pe hartă. Apa acoperă aproximativ 71% din suprafața Pământului, iar cel mai mare ocean este Pacificul.
+## Definiții
+Latitudinea este distanța în grade față de Ecuator, nordică sau sudică.
+Longitudinea este distanța în grade față de meridianul Greenwich, estică sau vestică.
+Eroziunea este roaderea rocilor de către ape, vânt sau gheață.
+## Formule
+Distanța reală = distanța pe hartă × numitorul scării
+1 km = 100.000 cm
+## Exemplu rezolvat
+Pe o hartă la scara 1:500.000 măsurăm 4 cm.
+4 · 500.000 = 2.000.000 cm = 20 km.
+## Greșeli frecvente
+O scară 1:10.000 este mai mare și mai detaliată decât 1:1.000.000.
+Se uită transformarea din centimetri în kilometri.
+## Întrebări
+? Față de ce se măsoară latitudinea?
++ față de Ecuator
+- față de Greenwich
+- față de Polul Nord
+= Longitudinea se măsoară față de Greenwich.
+? 3 cm pe o hartă 1:200.000. Ce distanță reală este?
++ 6 km
+- 60 km
+- 0,6 km
+= 600.000 cm = 6 km.
+? Care este cel mai mare ocean?
++ Pacific
+- Atlantic
+- Indian
+= Acoperă aproape o treime din Pământ.
+? Care este cel mai înalt vârf din lume?
++ Everest
+- Mont Blanc
+- Kilimanjaro
+= Are aproximativ 8849 m.
+? Cât din suprafața Pământului este acoperită de apă?
++ aproximativ 71%
+- aproximativ 50%
+- aproximativ 29%
+= 29% este uscatul.

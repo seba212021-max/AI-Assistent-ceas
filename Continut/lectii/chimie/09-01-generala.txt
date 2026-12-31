@@ -1,0 +1,230 @@
+@materie Chimie
+@clasa IX
+@capitol Chimie generală
+# Structura atomului și tabelul periodic
+@cuvinte proton, neutron, electron, număr atomic, număr de masă, straturi, configurație electronică, grupă, perioadă, valență, Mendeleev, sistem periodic, izotopi
+## Pe scurt
+Atomul are nucleu, cu protoni și neutroni, și înveliș de electroni. Numărul atomic Z este numărul de protoni. În tabelul periodic elementele sunt așezate după Z; cele din aceeași grupă au proprietăți asemănătoare.
+## Definiții
+Numărul de masă A este suma dintre protoni și neutroni.
+Izotopii sunt atomi cu același Z și A diferit.
+Grupa este coloana din tabel; pentru grupele principale arată numărul electronilor de pe ultimul strat.
+Perioada este rândul din tabel și arată numărul de straturi ocupate.
+Electronii de valență sunt electronii de pe ultimul strat, care participă la legături.
+## Formule
+A = Z + N
+Numărul maxim de electroni pe strat: 2n²
+Atom neutru: numărul de electroni = Z
+## Exemplu rezolvat
+Sodiu: Z = 11, A = 23. Are 11 protoni, 11 electroni și 23 - 11 = 12 neutroni.
+Configurația: 2, 8, 1. Trei straturi, deci perioada a 3-a. Un electron pe ultimul strat, deci grupa I A.
+## Greșeli frecvente
+Numărul de neutroni nu este A, ci A - Z.
+Ionul pozitiv are mai puțini electroni decât protoni, nu mai mulți.
+## Întrebări
+? Ce arată numărul atomic Z?
++ numărul de protoni
+- numărul de neutroni
+- masa atomului
+= Definește elementul chimic.
+? Câți neutroni are un atom cu A = 27 și Z = 13?
++ 14
+- 13
+- 40
+= N = A - Z.
+? Câți electroni încap pe primul strat?
++ 2
+- 8
+- 18
+= 2·1² = 2.
+? Ce au în comun elementele din grupa a VII-a A?
++ 7 electroni pe ultimul strat
+- 7 straturi
+- 7 protoni
+= Se numesc halogeni.
+? Cine a publicat în 1869 tabelul periodic?
++ Dmitri Mendeleev
+- Marie Curie
+- Lavoisier
+= A lăsat locuri libere pentru elemente nedescoperite.
+# Legături chimice
+@cuvinte legătură ionică, legătură covalentă, polară, nepolară, coordinativă, legătură de hidrogen, electronegativitate, regula octetului, ioni, legătură metalică
+## Pe scurt
+Atomii se leagă ca să ajungă la o configurație stabilă, de obicei cu 8 electroni pe ultimul strat. Legătura ionică se face prin cedare și acceptare de electroni, cea covalentă prin punere în comun.
+## Definiții
+Electronegativitatea este tendința unui atom de a atrage electroni.
+Legătura ionică apare între un metal și un nemetal, de exemplu NaCl.
+Legătura covalentă nepolară apare între atomi identici, de exemplu H₂, Cl₂.
+Legătura covalentă polară apare între nemetale diferite, de exemplu HCl.
+Legătura coordinativă: perechea de electroni vine de la un singur atom, de exemplu în NH₄⁺.
+Legătura de hidrogen este o atracție între molecule, de exemplu la apă.
+## Exemplu rezolvat
+NaCl: sodiul cedează un electron și devine Na⁺, clorul îl acceptă și devine Cl⁻. Ionii se atrag.
+H₂O: oxigenul pune în comun câte un electron cu fiecare hidrogen; legăturile sunt polare.
+## Greșeli frecvente
+Legătura de hidrogen nu este legătura dintre H și O din molecula de apă, ci cea dintre molecule.
+Nu toate substanțele au molecule: NaCl este o rețea de ioni.
+## Întrebări
+? Ce legătură are NaCl?
++ ionică
+- covalentă nepolară
+- metalică
+= Este între un metal și un nemetal.
+? Ce legătură este în molecula de Cl₂?
++ covalentă nepolară
+- ionică
+- covalentă polară
+= Atomii sunt identici.
+? Ce legături există între moleculele de apă?
++ de hidrogen
+- ionice
+- metalice
+= Ele explică temperatura ridicată de fierbere.
+? Ce devine un atom care cedează electroni?
++ ion pozitiv
+- ion negativ
+- izotop
+= Rămâne cu mai mulți protoni decât electroni.
+? Ce spune regula octetului?
++ atomii tind să aibă 8 electroni pe ultimul strat
+- atomii au 8 protoni
+- moleculele au 8 atomi
+= Hidrogenul și heliul tind spre 2.
+# Soluții și concentrații
+@cuvinte solvent, solvat, solubilitate, concentrație procentuală, concentrație molară, molaritate, dizolvare, diluare, mol, masă molară, calcule chimice
+## Pe scurt
+O soluție este un amestec omogen format din solvent și solvat. Concentrația procentuală arată câte grame de solvat sunt în 100 g de soluție. Concentrația molară arată câți moli de solvat sunt într-un litru de soluție.
+## Definiții
+Solventul dizolvă, solvatul este dizolvat.
+Soluția saturată nu mai poate dizolva solvat la acea temperatură.
+Molul conține 6,022·10²³ particule. Masa molară μ este masa unui mol, în g/mol.
+## Formule
+c% = md·100/ms, unde ms = md + m apă
+Cm = n/V, V în litri
+n = m/μ
+La gaze în condiții normale: n = V/22,4
+Diluare: c1·m1 = c2·m2
+## Exemplu rezolvat
+Dizolvăm 20 g de sare în 180 g de apă. ms = 200 g. c = 20·100/200 = 10%.
+Pentru 40 g NaOH (μ = 40) în 2 l de soluție: n = 1 mol, Cm = 0,5 mol/l.
+## Greșeli frecvente
+Masa soluției include și solvatul: 180 + 20, nu 180.
+Volumul se pune în litri la concentrația molară.
+## Întrebări
+? 25 g de zahăr în 75 g de apă. Ce concentrație are soluția?
++ 25%
+- 33%
+- 75%
+= 25·100/100.
+? Câți moli sunt în 36 g de apă (μ = 18)?
++ 2
+- 18
+- 0,5
+= n = 36/18.
+? Ce volum ocupă 1 mol de gaz în condiții normale?
++ 22,4 l
+- 1 l
+- 18 l
+= La 0 °C și 1 atm.
+? Ce este solventul?
++ substanța care dizolvă
+- substanța dizolvată
+- soluția saturată
+= Apa este cel mai folosit solvent.
+? 2 moli în 4 l de soluție. Ce concentrație molară?
++ 0,5 mol/l
+- 8 mol/l
+- 2 mol/l
+= Cm = n/V.
+# Acizi, baze și pH
+@cuvinte acid, bază, pH, neutralizare, indicatori, turnesol, fenolftaleină, acid clorhidric, hidroxid de sodiu, sare, acid tare, acid slab, Brønsted
+## Pe scurt
+Acizii cedează protoni H⁺, bazele acceptă protoni. pH-ul arată aciditatea: sub 7 soluția este acidă, la 7 este neutră, peste 7 este bazică. Un acid și o bază reacționează și formează sare și apă.
+## Definiții
+Acidul tare ionizează total în apă: HCl, HNO₃, H₂SO₄. Acidul slab ionizează parțial: CH₃COOH, H₂CO₃.
+Baza tare ionizează total: NaOH, KOH. Baza slabă ionizează parțial: NH₃.
+Indicatorul își schimbă culoarea după pH: turnesolul este roșu în acid și albastru în bază, fenolftaleina este incoloră în acid și roșu-carmin în bază.
+## Formule
+pH = -lg[H₃O⁺]
+pH + pOH = 14, la 25 °C
+Neutralizare: HCl + NaOH → NaCl + H₂O
+## Exemplu rezolvat
+O soluție de HCl are concentrația 0,01 mol/l. Acid tare, deci [H₃O⁺] = 10⁻² și pH = 2.
+O soluție de NaOH 0,001 mol/l: pOH = 3, pH = 11.
+## Greșeli frecvente
+pH mic înseamnă aciditate mare.
+O diferență de o unitate de pH înseamnă o concentrație de 10 ori mai mare.
+La diluarea unui acid se toarnă acidul în apă, nu invers.
+## Întrebări
+? Ce pH are o soluție neutră la 25 °C?
++ 7
+- 0
+- 14
+= Sub 7 este acidă, peste 7 bazică.
+? Ce culoare are turnesolul în mediu acid?
++ roșu
+- albastru
+- incolor
+= În mediu bazic este albastru.
+? Ce rezultă din HCl + NaOH?
++ NaCl și apă
+- Cl₂ și Na
+- H₂ și NaO
+= Este o reacție de neutralizare.
+? Care este un acid slab?
++ acidul acetic
+- acidul clorhidric
+- acidul azotic
+= Se găsește în oțet.
+? Ce pH are HCl 0,1 mol/l?
++ 1
+- 10
+- 7
+= -lg 0,1 = 1.
+# Reacții redox și electroliză
+@cuvinte oxidare, reducere, număr de oxidare, agent oxidant, agent reducător, pilă Daniell, electroliză, coroziune, acumulator, anod, catod, seria activității metalelor
+## Pe scurt
+Într-o reacție redox se transferă electroni. Oxidarea este cedarea de electroni, reducerea este acceptarea lor. Pilele transformă energia chimică în energie electrică, iar electroliza face invers.
+## Definiții
+Numărul de oxidare arată sarcina reală sau formală a unui atom.
+Agentul oxidant acceptă electroni și se reduce; agentul reducător cedează electroni și se oxidează.
+La anod are loc oxidarea, la catod are loc reducerea.
+Coroziunea este distrugerea metalelor sub acțiunea mediului, de exemplu ruginirea fierului.
+## Formule
+Zn + CuSO₄ → ZnSO₄ + Cu
+Oxidare: Zn → Zn²⁺ + 2e⁻
+Reducere: Cu²⁺ + 2e⁻ → Cu
+Seria activității: K, Ca, Na, Mg, Al, Zn, Fe, Sn, Pb, H, Cu, Hg, Ag, Au
+## Exemplu rezolvat
+Punem un cui de fier în soluție de CuSO₄. Fierul este mai activ decât cuprul.
+Fe + CuSO₄ → FeSO₄ + Cu. Cuiul se acoperă cu cupru roșiatic.
+Fierul se oxidează de la 0 la +2, cuprul se reduce de la +2 la 0.
+## Greșeli frecvente
+Agentul oxidant nu se oxidează, ci se reduce.
+Cuprul nu dezlocuiește hidrogenul din acidul clorhidric.
+## Întrebări
+? Ce este oxidarea?
++ cedare de electroni
+- acceptare de electroni
+- cedare de protoni
+= Numărul de oxidare crește.
+? Unde are loc reducerea?
++ la catod
+- la anod
+- în ambele
+= La anod are loc oxidarea.
+? Care metal reacționează cu soluția de CuSO₄?
++ zincul
+- argintul
+- aurul
+= Zincul este mai activ decât cuprul.
+? Ce număr de oxidare are oxigenul în H₂O?
++ -2
+- +2
+- 0
+= Hidrogenul are +1.
+? Ce energie transformă o pilă?
++ energia chimică în electrică
+- energia electrică în chimică
+- energia luminii în căldură
+= Electroliza face transformarea inversă.

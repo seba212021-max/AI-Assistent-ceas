@@ -1,0 +1,187 @@
+@materie Informatică
+@clasa IX
+@capitol Algoritmi și programare
+# Algoritmul și structurile de control
+@cuvinte pseudocod, structură liniară, structură alternativă, structură repetitivă, cât timp, pentru, execută, dacă atunci altfel, schemă logică, variabilă, instrucțiune
+## Pe scurt
+Un algoritm este o succesiune finită de pași clari care rezolvă o problemă. Orice algoritm se poate scrie cu trei structuri: liniară, alternativă și repetitivă.
+## Definiții
+Proprietățile algoritmului: claritate, generalitate, finitudine.
+Variabila este o zonă de memorie cu nume, a cărei valoare se poate schimba.
+Structura alternativă alege între ramuri: dacă condiție atunci ... altfel ...
+Structura repetitivă repetă pași: cu număr cunoscut (pentru) sau necunoscut de pași (cât timp, repetă până când).
+## Exemplu rezolvat
+Suma cifrelor lui n, în pseudocod:
+citește n; s ← 0
+cât timp n > 0 execută: s ← s + n % 10; n ← [n/10]
+scrie s
+Pentru n = 253: s = 3, apoi 8, apoi 10.
+## Greșeli frecvente
+Neinițializarea sumei cu 0 sau a produsului cu 1.
+O condiție care nu devine niciodată falsă produce o buclă infinită.
+„Cât timp” poate să nu execute niciodată corpul, „repetă” îl execută cel puțin o dată.
+## Întrebări
+? Care sunt cele trei structuri de bază?
++ liniară, alternativă, repetitivă
+- intrare, ieșire, stocare
+- mare, medie, mică
+= Teorema lui Böhm și Jacopini arată că sunt suficiente.
+? Cu ce valoare inițializăm o sumă?
++ 0
+- 1
+- 10
+= 0 este element neutru la adunare.
+? Ce face n % 10 pentru n = 47?
++ dă 7
+- dă 4
+- dă 4,7
+= Restul împărțirii la 10 este ultima cifră.
+? Ce structură execută corpul cel puțin o dată?
++ repetă ... până când
+- cât timp
+- dacă
+= Condiția se verifică la final.
+? Ce înseamnă finitudinea algoritmului?
++ se termină după un număr finit de pași
+- are un singur pas
+- nu are intrări
+= Un algoritm nu poate rula la infinit.
+# Divizibilitate: cmmdc, numere prime, cifre
+@cuvinte Euclid, cel mai mare divizor comun, cmmmc, număr prim, divizori, descompunere în factori primi, palindrom, invers, ciurul lui Eratostene
+## Pe scurt
+Cel mai mare divizor comun se află cu algoritmul lui Euclid, prin împărțiri repetate. Un număr este prim dacă are exact doi divizori; este suficient să căutăm divizori până la radicalul lui. Ciurul lui Eratostene găsește toate numerele prime până la n.
+## Definiții
+cmmdc(a, b) este cel mai mare număr care divide și pe a, și pe b.
+cmmmc(a, b) este cel mai mic multiplu comun.
+Palindromul este numărul egal cu răsturnatul lui, de exemplu 1221.
+## Formule
+Euclid: cmmdc(a, b) = cmmdc(b, a % b), cmmdc(a, 0) = a
+cmmmc(a, b) = a·b/cmmdc(a, b)
+Complexitatea ciurului: O(n log log n)
+## Exemplu rezolvat
+C++: int cmmdc(int a, int b) { while (b) { int r = a % b; a = b; b = r; } return a; }
+Pentru 48 și 18: (48,18) → (18,12) → (12,6) → (6,0). Rezultat 6.
+Verificare prim: for (int d = 2; d * d <= n; d++) if (n % d == 0) return false;
+## Greșeli frecvente
+1 nu este număr prim. 2 este singurul număr prim par.
+Condiția corectă este d * d <= n, nu d * d < n: pentru 9 s-ar rata divizorul 3.
+## Întrebări
+? Cât este cmmdc(24, 36)?
++ 12
+- 6
+- 72
+= 72 este cmmmc.
+? Este 1 număr prim?
+- da
++ nu
+- doar în C++
+= Un număr prim are exact doi divizori.
+? Până unde căutăm divizori ca să verificăm dacă n este prim?
++ până la √n
+- până la n
+- până la 10
+= Divizorii apar în perechi.
+? Ce algoritm află toate numerele prime până la n?
++ ciurul lui Eratostene
+- algoritmul lui Euclid
+- căutarea binară
+= Taie multiplii fiecărui număr prim.
+? Cât este cmmmc(4, 6)?
++ 12
+- 24
+- 2
+= 4·6/2.
+# Bazele limbajului C++
+@cuvinte C++, int, long long, double, char, cin, cout, operatori, include iostream, tipuri de date, if, for, while, using namespace std, împărțire întreagă
+## Pe scurt
+Un program C++ începe cu funcția main. Citirea se face cu cin, afișarea cu cout. Tipurile de bază sunt int, long long, double, char și bool. Împărțirea a două numere întregi dă un număr întreg.
+## Definiții
+int: întreg, aproximativ ±2 miliarde. long long: întreg mare, aproximativ ±9·10¹⁸.
+double: număr real. char: caracter. bool: true sau false.
+Operatorul % dă restul împărțirii. && înseamnă și, || înseamnă sau, ! înseamnă negație.
+== compară, = atribuie.
+## Exemplu rezolvat
+#include <iostream>
+using namespace std;
+int main() {
+int n, s = 0; cin >> n;
+for (int i = 1; i <= n; i++) s += i;
+cout << s; return 0; }
+Pentru n = 4 afișează 10.
+## Greșeli frecvente
+if (a = 5) atribuie, nu compară; corect if (a == 5).
+7 / 2 este 3; pentru 3.5 scriem 7 / 2.0.
+Depășirea tipului int la produse mari: folosim long long.
+## Întrebări
+? Cât este 7 / 2 în C++, cu numere întregi?
++ 3
+- 3.5
+- 4
+= Se păstrează doar partea întreagă.
+? Ce operator compară egalitatea?
++ ==
+- =
+- !=
+= Un singur egal atribuie.
+? Ce tip folosim pentru 10¹²?
++ long long
+- int
+- char
+= int ajunge până la aproximativ 2·10⁹.
+? Ce afișează cout << 17 % 5?
++ 2
+- 3
+- 3.4
+= Restul împărțirii lui 17 la 5.
+? Cum se citește o valoare de la tastatură?
++ cin >> x;
+- cout << x;
+- read x;
+= cout afișează.
+# Bazele limbajului Python
+@cuvinte python, print, input, listă, dicționar, tuplu, indentare, range, funcții, def, string, șir de caractere, for, while
+## Pe scurt
+Python este un limbaj interpretat, cu sintaxă simplă. Blocurile se delimitează prin indentare, nu prin acolade. Citirea se face cu input, afișarea cu print.
+## Definiții
+Lista păstrează elemente în ordine și se poate modifica: [1, 2, 3].
+Tuplul nu se poate modifica: (1, 2).
+Dicționarul leagă chei de valori: {"ana": 10}.
+range(a, b) generează numerele de la a la b - 1.
+## Exemplu rezolvat
+n = int(input())
+s = 0
+for i in range(1, n + 1):
+    s += i
+print(s)
+Pentru n = 4 afișează 10. Mai scurt: print(sum(range(1, n + 1))).
+## Greșeli frecvente
+input() întoarce text: pentru numere folosim int(input()).
+range(1, n) nu îl include pe n.
+/ dă număr real, // dă partea întreagă a împărțirii.
+Lipsa celor două puncte după if, for sau def.
+## Întrebări
+? Ce delimitează blocurile în Python?
++ indentarea
+- acoladele
+- parantezele
+= De obicei patru spații.
+? Ce întoarce input()?
++ text
+- număr întreg
+- listă
+= Se convertește cu int() sau float().
+? Ce numere dă range(1, 5)?
++ 1, 2, 3, 4
+- 1, 2, 3, 4, 5
+- 0, 1, 2, 3, 4
+= Limita din dreapta nu este inclusă.
+? Cât este 7 // 2?
++ 3
+- 3.5
+- 4
+= // este împărțirea întreagă.
+? Ce structură leagă chei de valori?
++ dicționarul
+- lista
+- tuplul
+= Se scrie cu acolade: {"cheie": valoare}.

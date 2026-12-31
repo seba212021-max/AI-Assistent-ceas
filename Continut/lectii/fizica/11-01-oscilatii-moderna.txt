@@ -1,0 +1,194 @@
+@materie Fizică
+@clasa XI
+@capitol Oscilații, unde și fizică modernă
+# Oscilații și pendul
+@cuvinte oscilator armonic, perioadă, frecvență, amplitudine, pendul gravitațional, resonanță, rezonanță, pulsație, resort
+## Pe scurt
+O oscilație este o mișcare care se repetă în jurul unei poziții de echilibru. Perioada este timpul unei oscilații complete, iar frecvența este numărul de oscilații pe secundă. Rezonanța apare când frecvența forței exterioare este egală cu cea proprie.
+## Definiții
+Amplitudinea A este depărtarea maximă față de echilibru.
+Perioada T se măsoară în secunde, frecvența ν în hertzi (Hz).
+Oscilația amortizată are amplitudinea în scădere din cauza frecării.
+Rezonanța este creșterea amplitudinii la egalitatea frecvențelor.
+## Formule
+ν = 1/T
+ω = 2π/T = 2πν
+y = A·sin(ωt + φ0)
+Pendulul gravitațional: T = 2π√(l/g)
+Pendulul elastic: T = 2π√(m/k)
+Energia oscilatorului: E = k·A²/2
+## Exemplu rezolvat
+Un pendul are lungimea de 1 m, g = 9,8 m/s².
+T = 2π√(1/9,8) ≈ 2 s.
+Pentru perioadă dublă, lungimea trebuie să fie de 4 ori mai mare.
+## Greșeli frecvente
+Perioada pendulului gravitațional nu depinde de masă, la oscilații mici.
+Amplitudinea este distanța de la echilibru la extrem, nu între extreme.
+## Întrebări
+? Ce frecvență are o oscilație cu T = 0,5 s?
++ 2 Hz
+- 0,5 Hz
+- 5 Hz
+= ν = 1/T.
+? De ce depinde perioada pendulului gravitațional?
++ de lungime și de g
+- de masă
+- de culoare
+= T = 2π√(l/g).
+? Ce este amplitudinea?
++ depărtarea maximă de echilibru
+- timpul unei oscilații
+- viteza maximă
+= Se măsoară în metri.
+? Când apare rezonanța?
++ când frecvențele sunt egale
+- când nu există forțe
+- când masa este zero
+= Amplitudinea devine foarte mare.
+? Lungimea pendulului crește de 4 ori. Ce face perioada?
++ se dublează
+- crește de 4 ori
+- se înjumătățește
+= Depinde de radicalul lungimii.
+# Unde mecanice și sunetul
+@cuvinte lungime de undă, viteza sunetului, unde transversale, longitudinale, ecou, interferență, difracție, ultrasunete, efect Doppler, unde electromagnetice, spectru
+## Pe scurt
+Unda transportă energie, nu substanță. Lungimea de undă este distanța parcursă într-o perioadă: λ = v·T. Sunetul este o undă mecanică longitudinală și nu se propagă în vid.
+## Definiții
+Unda transversală oscilează perpendicular pe direcția de propagare; unda longitudinală oscilează de-a lungul ei.
+Sunetele auzite de om au între 20 Hz și 20.000 Hz.
+Infrasunetele sunt sub 20 Hz, ultrasunetele peste 20.000 Hz.
+Undele electromagnetice, ca lumina și undele radio, se propagă și în vid.
+## Formule
+λ = v·T = v/ν
+Viteza sunetului în aer: aproximativ 340 m/s
+Ecou: d = v·t/2
+## Exemplu rezolvat
+Auzim ecoul după 2 s. Sunetul a mers până la perete și înapoi.
+d = 340·2/2 = 340 m.
+## Greșeli frecvente
+Sunetul nu se aude în spațiul cosmic, pentru că nu are mediu.
+La ecou se uită împărțirea la 2.
+Sunetul merge mai repede în solide decât în aer.
+## Întrebări
+? Ce viteză are sunetul în aer, aproximativ?
++ 340 m/s
+- 300.000 km/s
+- 34 m/s
+= 300.000 km/s este viteza luminii.
+? Se propagă sunetul în vid?
+- da
++ nu
+- doar cel grav
+= Are nevoie de un mediu material.
+? Ce lungime de undă are un sunet de 170 Hz în aer, cu v = 340 m/s?
++ 2 m
+- 0,5 m
+- 510 m
+= λ = v/ν.
+? Ce transportă unda?
++ energie
+- substanță
+- electroni
+= Particulele doar oscilează în jurul poziției lor.
+? Ce sunt ultrasunetele?
++ sunete peste 20.000 Hz
+- sunete sub 20 Hz
+- unde radio
+= Se folosesc la ecografie.
+# Efectul fotoelectric și fizica cuantică
+@cuvinte foton, Einstein, Planck, constanta lui Planck, lucru de extracție, frecvență de prag, cuantă, dualism undă-corpuscul, de Broglie
+## Pe scurt
+Efectul fotoelectric este emisia de electroni dintr-un metal luminat. Einstein l-a explicat prin fotoni, porții de energie E = h·ν. Efectul apare numai dacă frecvența luminii depășește un prag.
+## Definiții
+Fotonul este particula de lumină, cu energia h·ν.
+Lucrul de extracție este energia minimă necesară ca un electron să iasă din metal.
+Frecvența de prag este frecvența minimă pentru care apare efectul.
+Dualismul undă-corpuscul: lumina și particulele au și proprietăți de undă, și de corpuscul.
+## Formule
+E = h·ν = h·c/λ, h ≈ 6,63·10⁻³⁴ J·s
+Einstein: h·ν = Lext + Ec
+Frecvența de prag: ν0 = Lext/h
+Tensiunea de stopare: e·Us = Ec max
+de Broglie: λ = h/(m·v)
+1 eV = 1,6·10⁻¹⁹ J
+## Exemplu rezolvat
+Un foton are 5 eV, lucrul de extracție al metalului este 3 eV.
+Ec = 5 - 3 = 2 eV. Tensiunea de stopare este 2 V.
+Dacă fotonul ar avea 2 eV, nu s-ar emite electroni, oricât de intensă ar fi lumina.
+## Greșeli frecvente
+Intensitatea mai mare dă mai mulți electroni, nu electroni mai rapizi.
+Einstein a primit premiul Nobel pentru efectul fotoelectric, nu pentru relativitate.
+## Întrebări
+? Ce este fotonul?
++ o cuantă de lumină
+- un electron
+- un atom
+= Are energia h·ν.
+? De ce depinde energia cinetică maximă a electronilor emiși?
++ de frecvența luminii
+- de intensitatea luminii
+- de forma metalului
+= Ec = hν - Lext.
+? Ce este lucrul de extracție?
++ energia minimă pentru scoaterea electronului
+- energia fotonului
+- masa electronului
+= Depinde de metal.
+? Cine a explicat efectul fotoelectric în 1905?
++ Albert Einstein
+- Isaac Newton
+- Michael Faraday
+= A primit premiul Nobel pentru anul 1921.
+? Foton de 4 eV, extracție de 4,5 eV. Ce se întâmplă?
++ nu se emit electroni
+- se emit cu 0,5 eV
+- metalul se topește
+= Energia fotonului este sub prag.
+# Nucleul atomic și radioactivitatea
+@cuvinte protoni, neutroni, izotopi, timp de înjumătățire, radiații alfa, beta, gama, fisiune, fuziune, reactor nuclear, E = mc², defect de masă, Becquerel, Curie
+## Pe scurt
+Nucleul are protoni și neutroni. Nucleele instabile se dezintegrează și emit radiații alfa, beta sau gama. Fisiunea rupe nuclee grele, fuziunea unește nuclee ușoare; ambele eliberează energie, după E = m·c².
+## Definiții
+Numărul atomic Z este numărul de protoni; numărul de masă A este numărul de protoni și neutroni.
+Izotopii au același Z și A diferit.
+Timpul de înjumătățire este timpul în care se dezintegrează jumătate din nuclee.
+Radiația alfa este formată din nuclee de heliu, beta din electroni sau pozitroni, gama din fotoni de energie mare.
+## Formule
+E = m·c²
+N = N0·2^(-t/T)
+Dezintegrare alfa: A scade cu 4, Z scade cu 2
+Dezintegrare beta minus: A rămâne, Z crește cu 1
+## Exemplu rezolvat
+O probă are 80 g dintr-un izotop cu timpul de înjumătățire de 10 zile. Cât rămâne după 30 de zile?
+Sunt 3 înjumătățiri: 80 → 40 → 20 → 10 g.
+## Greșeli frecvente
+După două perioade nu dispare tot, ci rămâne un sfert.
+Soarele produce energie prin fuziune, centralele nucleare prin fisiune.
+Radiația alfa este oprită de o foaie de hârtie, dar este periculoasă dacă sursa este inhalată.
+## Întrebări
+? Ce au în comun izotopii unui element?
++ numărul de protoni
+- numărul de neutroni
+- masa
+= Diferă numărul de neutroni.
+? Ce fracțiune rămâne după două perioade de înjumătățire?
++ un sfert
+- jumătate
+- nimic
+= 1/2·1/2.
+? Ce proces are loc în Soare?
++ fuziunea
+- fisiunea
+- arderea cărbunelui
+= Hidrogenul se transformă în heliu.
+? Ce radiație are cea mai mare putere de pătrundere?
++ gama
+- alfa
+- beta
+= Este oprită de plumb gros sau beton.
+? Ce formulă leagă masa de energie?
++ E = mc²
+- E = mgh
+- E = mv
+= A fost dată de Einstein.

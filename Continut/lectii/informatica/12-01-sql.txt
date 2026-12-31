@@ -1,0 +1,96 @@
+@materie Informatică
+@clasa XII
+@capitol Baze de date și sisteme
+# Baze de date și SQL
+@cuvinte tabel, cheie primară, cheie externă, SELECT, INSERT, UPDATE, DELETE, JOIN, WHERE, GROUP BY, relație, entitate, SGBD, normalizare
+## Pe scurt
+O bază de date păstrează informații organizate în tabele. SQL este limbajul cu care le citim și le modificăm. Cheia primară identifică în mod unic fiecare rând, iar cheia externă leagă tabelele.
+## Definiții
+SGBD: sistem de gestiune a bazelor de date, de exemplu Oracle, MySQL, SQLite.
+Entitatea este un lucru despre care păstrăm date, de exemplu elev.
+Relațiile pot fi unu la unu, unu la mulți, mulți la mulți.
+Normalizarea organizează tabelele ca să evite repetarea datelor.
+## Formule
+SELECT coloane FROM tabel WHERE condiție ORDER BY coloană
+INSERT INTO tabel VALUES (...)
+UPDATE tabel SET coloană = valoare WHERE condiție
+DELETE FROM tabel WHERE condiție
+SELECT clasa, AVG(nota) FROM elevi GROUP BY clasa
+## Exemplu rezolvat
+Tabelul elevi(id, nume, clasa, nota). Vrem elevii din clasa a XII-a cu nota peste 9, în ordine alfabetică.
+SELECT nume, nota FROM elevi WHERE clasa = 12 AND nota > 9 ORDER BY nume;
+## Greșeli frecvente
+DELETE sau UPDATE fără WHERE afectează toate rândurile.
+Condițiile asupra grupurilor se pun în HAVING, nu în WHERE.
+Relația mulți la mulți cere un tabel de legătură.
+## Întrebări
+? Ce comandă citește date?
++ SELECT
+- INSERT
+- DELETE
+= INSERT adaugă, DELETE șterge.
+? Ce este cheia primară?
++ identifică unic un rând
+- prima coloană, mereu
+- o parolă
+= Nu poate avea valori duplicate.
+? Ce se întâmplă la DELETE FROM elevi fără WHERE?
++ se șterg toate rândurile
+- nu se șterge nimic
+- se șterge tabelul din schemă
+= Structura tabelului rămâne.
+? Ce funcție calculează media?
++ AVG
+- SUM
+- COUNT
+= COUNT numără rândurile.
+? Ce clauză filtrează grupurile?
++ HAVING
+- WHERE
+- ORDER BY
+= WHERE filtrează rândurile înainte de grupare.
+# Sisteme de numerație și reprezentarea datelor
+@cuvinte binar, hexazecimal, octal, bit, byte, octet, baza 2, baza 16, conversie, kilobyte, ASCII, Unicode, cod complementar
+## Pe scurt
+Calculatorul reprezintă datele în baza 2, cu cifrele 0 și 1. Un bit este o cifră binară, un octet are 8 biți. Trecerea din baza 10 în baza 2 se face prin împărțiri repetate la 2.
+## Definiții
+Baza 16 folosește cifrele 0-9 și A-F.
+Un octet (byte) poate reprezenta 256 de valori.
+ASCII și Unicode asociază caracterelor coduri numerice.
+## Formule
+1 octet = 8 biți
+1 KB = 1000 octeți; 1 KiB = 1024 octeți
+Valoarea în baza b: suma cifrelor înmulțite cu puterile lui b
+O cifră hexazecimală = 4 biți
+## Exemplu rezolvat
+13 în baza 2: 13/2 = 6 rest 1; 6/2 = 3 rest 0; 3/2 = 1 rest 1; 1/2 = 0 rest 1.
+Citim resturile de jos în sus: 1101. Verificare: 8 + 4 + 0 + 1 = 13.
+## Greșeli frecvente
+Citirea resturilor de sus în jos.
+Confundarea bitului cu octetul: 100 Mb/s înseamnă 12,5 MB/s.
+## Întrebări
+? Cât este 1010 din baza 2 în baza 10?
++ 10
+- 1010
+- 8
+= 8 + 2.
+? Câți biți are un octet?
++ 8
+- 2
+- 16
+= Poate reprezenta 256 de valori.
+? Ce valoare are cifra F în baza 16?
++ 15
+- 16
+- 10
+= A este 10, F este 15.
+? Cum se scrie 6 în baza 2?
++ 110
+- 101
+- 111
+= 4 + 2.
+? Câți megaocteți pe secundă are o conexiune de 80 Mb/s?
++ 10
+- 80
+- 640
+= Se împarte la 8.

@@ -1,0 +1,175 @@
+@materie Informatică
+@clasa X
+@capitol Structuri de date și subprograme
+# Tablouri unidimensionale (vectori)
+@cuvinte vector, tablou, maxim, minim, inserare, ștergere, parcurgere, sume parțiale, interclasare, frecvență, array
+## Pe scurt
+Un vector păstrează mai multe valori de același tip, la poziții consecutive. Elementele se accesează cu un indice, care în C++ începe de la 0. Cele mai folosite operații sunt parcurgerea, maximul, inserarea și ștergerea.
+## Definiții
+Vectorul de frecvență numără de câte ori apare fiecare valoare.
+Sumele parțiale: s[i] = a[1] + ... + a[i]; suma pe [st, dr] este s[dr] - s[st-1].
+Interclasarea unește doi vectori sortați într-unul sortat, în O(n + m).
+## Exemplu rezolvat
+Maximul unui vector:
+int mx = a[0];
+for (int i = 1; i < n; i++) if (a[i] > mx) mx = a[i];
+Pentru 3, 8, 5: mx = 3, apoi 8, rămâne 8.
+Ștergerea elementului de pe poziția p: for (i = p; i < n-1; i++) a[i] = a[i+1]; n--;
+## Greșeli frecvente
+Accesarea poziției a[n], când indicii merg de la 0 la n - 1.
+Inițializarea maximului cu 0 când toate valorile sunt negative.
+La inserare, mutarea elementelor se face de la dreapta la stânga.
+## Întrebări
+? Care este primul indice al unui vector în C++?
++ 0
+- 1
+- -1
+= Ultimul este n - 1.
+? Ce face un vector de frecvență?
++ numără aparițiile valorilor
+- sortează descrescător
+- calculează media
+= frecv[x]++ pentru fiecare x.
+? Ce complexitate are aflarea maximului?
++ O(n)
+- O(1)
+- O(n²)
+= Fiecare element este citit o dată.
+? s[5] = 20 și s[2] = 7. Cât este suma elementelor 3..5?
++ 13
+- 27
+- 20
+= s[5] - s[2].
+? Ce cere interclasarea?
++ vectori sortați
+- vectori de aceeași lungime
+- valori distincte
+= Se compară mereu primele elemente rămase.
+# Sortare și căutare binară
+@cuvinte bubble sort, sortare prin selecție, sortare prin inserție, quicksort, merge sort, căutare binară, complexitate, ordonare, sort, metoda bulelor
+## Pe scurt
+Sortarea așază elementele în ordine. Metodele simple, ca metoda bulelor, au complexitatea O(n²), iar cele rapide O(n log n). Căutarea binară găsește o valoare într-un vector sortat în O(log n) pași.
+## Definiții
+Metoda bulelor compară vecinii și îi schimbă dacă sunt în ordine greșită.
+Sortarea prin selecție pune pe fiecare poziție minimul rămas.
+Merge sort împarte în două, sortează și interclasează.
+Căutarea binară compară cu elementul din mijloc și păstrează jumătatea potrivită.
+## Exemplu rezolvat
+int st = 0, dr = n - 1, poz = -1;
+while (st <= dr) { int m = (st + dr) / 2;
+if (a[m] == x) { poz = m; break; }
+if (a[m] < x) st = m + 1; else dr = m - 1; }
+Pentru 1, 3, 5, 7, 9 și x = 7: mijlocul 5, apoi dreapta, găsit pe poziția 3.
+## Greșeli frecvente
+Aplicarea căutării binare pe un vector nesortat.
+Condiția st < dr în loc de st <= dr poate rata ultimul element.
+## Întrebări
+? Ce condiție cere căutarea binară?
++ vectorul să fie sortat
+- vectorul să aibă lungime pară
+- valorile să fie pozitive
+= Altfel nu știm în ce jumătate să căutăm.
+? Câți pași face cel mult căutarea binară în 1000 de elemente?
++ aproximativ 10
+- 1000
+- 500
+= 2¹⁰ = 1024.
+? Ce complexitate are metoda bulelor?
++ O(n²)
+- O(n)
+- O(log n)
+= Are două bucle, una în alta.
+? Ce metodă folosește interclasarea?
++ merge sort
+- bubble sort
+- selecția
+= Are O(n log n).
+? Ce funcție C++ sortează un vector?
++ sort
+- order
+- arrange
+= sort(a, a + n), din biblioteca algorithm.
+# Matrice (tablouri bidimensionale)
+@cuvinte tablou bidimensional, linii, coloane, diagonala principală, diagonala secundară, parcurgere, matrice pătratică
+## Pe scurt
+O matrice este un tabel cu linii și coloane. Elementul de pe linia i și coloana j este a[i][j]. Parcurgerea se face cu două bucle.
+## Definiții
+Diagonala principală a unei matrice pătratice: i == j.
+Diagonala secundară: i + j == n - 1 la indexare de la 0, i + j == n + 1 la indexare de la 1.
+Deasupra diagonalei principale: i < j; sub ea: i > j.
+## Exemplu rezolvat
+Suma diagonalei principale:
+int s = 0;
+for (int i = 0; i < n; i++) s += a[i][i];
+Pentru liniile (1,2,3), (4,5,6), (7,8,9): s = 1 + 5 + 9 = 15. Diagonala secundară: 3 + 5 + 7 = 15.
+## Greșeli frecvente
+Inversarea indicilor: întâi linia, apoi coloana.
+Folosirea formulei greșite pentru diagonala secundară când indicii încep de la 1.
+## Întrebări
+? Ce condiție au elementele de pe diagonala principală?
++ i == j
+- i + j == n
+- i < j
+= Linia și coloana au același număr.
+? Ce condiție are diagonala secundară, la indexare de la 0?
++ i + j == n - 1
+- i + j == n + 1
+- i == j
+= La indexare de la 1 este n + 1.
+? Câte elemente are o matrice cu 4 linii și 5 coloane?
++ 20
+- 9
+- 45
+= 4·5.
+? Unde se află elementele cu i > j?
++ sub diagonala principală
+- deasupra diagonalei principale
+- pe diagonală
+= Linia este mai mare decât coloana.
+? Câte bucle folosim de obicei la parcurgere?
++ două
+- una
+- patru
+= Una pentru linii și una pentru coloane.
+# Subprograme și recursivitate
+@cuvinte funcții, parametri, transmitere prin valoare, transmitere prin referință, void, return, recursiv, recursie, stivă, factorial, Fibonacci, variabile locale și globale
+## Pe scurt
+Un subprogram este o secvență de cod cu nume, care poate fi apelată de mai multe ori. Un subprogram recursiv se apelează pe sine și are nevoie de o condiție de oprire.
+## Definiții
+Parametrul transmis prin valoare este o copie; modificarea lui nu schimbă variabila originală.
+Parametrul transmis prin referință (int &x) modifică variabila originală.
+Funcția void nu întoarce valoare.
+Condiția de oprire este cazul care se rezolvă fără apel recursiv.
+## Exemplu rezolvat
+int f(int n) { if (n == 0) return 1; return n * f(n - 1); }
+f(4) = 4·f(3) = 4·3·f(2) = 4·3·2·f(1) = 4·3·2·1·f(0) = 24.
+## Greșeli frecvente
+Lipsa condiției de oprire produce depășirea stivei.
+Fibonacci scris recursiv simplu este foarte lent: refacem aceleași calcule.
+Uitarea lui & când vrem să modificăm parametrul.
+## Întrebări
+? Ce trebuie să aibă orice funcție recursivă?
++ o condiție de oprire
+- un vector
+- un parametru de tip char
+= Altfel apelurile nu se termină.
+? Ce face transmiterea prin referință?
++ permite modificarea variabilei originale
+- face o copie
+- șterge variabila
+= Se scrie cu & în C++.
+? Cât este f(3), dacă f(0) = 1 și f(n) = n·f(n-1)?
++ 6
+- 3
+- 9
+= Este 3!.
+? Ce tip are o funcție care nu întoarce valoare?
++ void
+- int
+- null
+= Ea doar execută instrucțiuni.
+? Unde se păstrează apelurile recursive?
++ pe stivă
+- pe disc
+- în fișierul sursă
+= Prea multe apeluri dau „stack overflow”.

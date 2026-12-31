@@ -92,6 +92,8 @@ public final class Cautare {
         var cuv = Text.cuvinte(q).filter { !Text.goale.contains($0) }
         if cuv.isEmpty { cuv = Text.cuvinte(q) }
         let n = Double(max(1, pachete.reduce(0) { $0 + $1.pasaje }))
+        // „pentru luni”, „de marți”: o zi anume, nu lunile anului
+        let norm = Text.cuvinte(q), zile = Set(zip(norm, norm.dropFirst()).filter { ["pentru", "pe", "de"].contains($0.0) && Text.zile.contains($0.1) }.map(\.1))
         var r: [Termen] = [], corecturi: [String: String] = [:], vazute = Set<String>()
         for w in cuv.prefix(16) {
             let forme = Text.variante(w)
@@ -99,7 +101,7 @@ public final class Cautare {
             var cu = forme.map { ($0, df($0)) }
             if !cu.contains(where: { $0.1 > 0 }), rude(forme[0], forme).isEmpty, let c = corecteaza(forme[0]) { cu = [(c, df(c))]; corecturi[w] = c }
             let total = cu.reduce(0) { $0 + $1.1 }
-            if Text.momente.contains(w) { r.append(Termen(forme: ["\u{1}"], idf: 0.75 * log(1 + n), df: 0, original: w)); continue }
+            if Text.momente.contains(w) || zile.contains(w) { r.append(Termen(forme: ["\u{1}"], idf: 0.75 * log(1 + n), df: 0, original: w)); continue }
             let ru = rude(forme[0], forme) + (Text.sinonime[forme[0]] ?? []).filter { !forme.contains($0) }.map { ($0, df($0)) }.filter { $0.1 > 0 }
             let tot = total + ru.reduce(0) { $0 + $1.1 }
             var idf = log(1 + (n - min(Double(tot), n) + 0.5) / (Double(tot) + 0.5))
@@ -176,6 +178,7 @@ public final class Cautare {
         let titluLista = Text.cuvinte(p.fisa.titlu).filter { !Text.goale.contains($0) }.map(Text.radacina)
         let titlu = Set(titluLista)
         let cap = Set(Text.cuvinte(p.titlu + " " + p.fisa.capitol + " " + p.fisa.cuvinte).map(Text.radacina))
+        let materie = Set(Text.cuvinte(p.fisa.materie).map(Text.radacina))
         var poz: [String: [Int]] = [:]
         let cautate = Set(termeni.flatMap { $0.forme + $0.rude })
         for (i, w) in corp.enumerated() where cautate.contains(w) { poz[w, default: []].append(i) }
@@ -198,7 +201,7 @@ public final class Cautare {
                 siguranta = 0.88
             }
             for i in aparitii { pozitii.append((i, k)) }
-            let prezent = !aparitii.isEmpty ? 1.0 : laTitlu ? 0.95 : laCap ? 0.88 : 0
+            let prezent = !aparitii.isEmpty ? 1.0 : laTitlu ? 0.95 : laCap ? 0.88 : t.forme.contains(where: materie.contains) ? 0.7 : 0
             acop += t.idf * prezent * siguranta
             let tf = Double(aparitii.count)
             putere += t.idf * (tf * 2.2 / (tf + 1.2 * (0.4 + 0.6 * lung / 130)))

@@ -1,0 +1,92 @@
+@materie Chimie
+@clasa XII
+@capitol Termochimie și cinetică
+# Termochimie: reacții exoterme și endoterme
+@cuvinte entalpie, legea lui Hess, căldură de reacție, putere calorică, exotermă, endotermă, combustibili, delta H
+## Pe scurt
+Reacțiile exoterme cedează căldură și au ΔH negativ. Reacțiile endoterme absorb căldură și au ΔH pozitiv. Legea lui Hess spune că efectul termic depinde doar de starea inițială și de cea finală.
+## Definiții
+Entalpia de reacție ΔH este căldura schimbată la presiune constantă.
+Puterea calorică este căldura degajată la arderea completă a unității de masă sau de volum de combustibil.
+## Formule
+ΔH = ΣΔHf produși - ΣΔHf reactanți
+Exotermă: ΔH < 0
+Endotermă: ΔH > 0
+Q = m·c·Δt
+## Exemplu rezolvat
+CH₄ + 2O₂ → CO₂ + 2H₂O(l). Entalpii de formare: CH₄ -74,8; CO₂ -393,5; H₂O(l) -285,8 kJ/mol.
+ΔH = (-393,5 - 571,6) - (-74,8) = -890,3 kJ/mol. Reacția este exotermă.
+## Greșeli frecvente
+Semnul: exoterm înseamnă ΔH negativ.
+Entalpia de formare a substanțelor simple în starea stabilă este 0.
+## Întrebări
+? Ce semn are ΔH la o reacție exotermă?
++ negativ
+- pozitiv
+- zero
+= Sistemul cedează căldură.
+? Ce fel de reacție este arderea?
++ exotermă
+- endotermă
+- neutră
+= Degajă căldură.
+? De ce depinde ΔH, după legea lui Hess?
++ de starea inițială și cea finală
+- de drumul reacției
+- de forma vasului
+= Etapele intermediare nu contează.
+? Ce entalpie de formare are O₂ în starea stabilă?
++ 0
+- -393,5
+- 100
+= Este o substanță simplă.
+? Ce fel de reacție absoarbe căldură?
++ endotermă
+- exotermă
+- de ardere
+= De exemplu descompunerea carbonatului de calciu.
+# Viteza de reacție și echilibrul chimic
+@cuvinte cinetică, catalizator, energie de activare, Le Châtelier, constanta de echilibru, legea vitezei, inhibitor, echilibru
+## Pe scurt
+Viteza de reacție arată cât de repede se consumă reactanții. Ea crește cu temperatura, concentrația, suprafața de contact și în prezența catalizatorilor. La echilibru, reacția directă și cea inversă au aceeași viteză.
+## Definiții
+Catalizatorul mărește viteza fără să se consume, micșorând energia de activare.
+Energia de activare este energia minimă necesară pentru ca reacția să înceapă.
+Principiul lui Le Châtelier: un sistem la echilibru se opune schimbării impuse din exterior.
+## Formule
+v = -Δc reactant/Δt
+Legea vitezei: v = k·[A]^m·[B]^n
+Kc = [C]^c·[D]^d/([A]^a·[B]^b)
+## Exemplu rezolvat
+N₂ + 3H₂ ⇌ 2NH₃, exotermă. Ce mărește cantitatea de amoniac?
+Presiunea mare: echilibrul merge spre mai puține molecule de gaz, de la 4 la 2.
+Temperatura mică favorizează amoniacul, dar reacția este lentă; de aceea se folosesc aproximativ 450 °C și un catalizator.
+## Greșeli frecvente
+Catalizatorul nu deplasează echilibrul, ci doar îl atinge mai repede.
+La echilibru reacțiile nu se opresc.
+## Întrebări
+? Ce face catalizatorul?
++ mărește viteza de reacție
+- se consumă total
+- deplasează echilibrul
+= Scade energia de activare.
+? Cum influențează temperatura viteza de reacție?
++ o crește
+- o scade
+- nu are efect
+= Moleculele se ciocnesc mai des și cu energie mai mare.
+? Ce este echilibrul chimic?
++ starea în care reacțiile directă și inversă au viteze egale
+- oprirea reacției
+- lipsa reactanților
+= Concentrațiile rămân constante.
+? N₂ + 3H₂ ⇌ 2NH₃. Ce efect are creșterea presiunii?
++ favorizează amoniacul
+- favorizează azotul
+- niciun efect
+= În dreapta sunt mai puține molecule de gaz.
+? De ce arde mai repede așchia decât buturuga?
++ are suprafață de contact mai mare
+- este mai grea
+- are alt combustibil
+= Mai multe molecule vin în contact cu oxigenul.

@@ -1,0 +1,248 @@
+@materie Fizică
+@clasa IX
+@capitol Mecanică și optică
+# Mișcarea rectilinie uniformă și uniform variată
+@cuvinte viteză, accelerație, cinematică, legea mișcării, legea vitezei, ecuația lui Galilei, cădere liberă, timp, distanță, km/h, m/s
+## Pe scurt
+La mișcarea uniformă viteza este constantă: d = v·t. La mișcarea uniform variată accelerația este constantă, iar viteza crește sau scade la fel de mult în fiecare secundă. Căderea liberă este o mișcare uniform accelerată, cu g ≈ 9,8 m/s².
+## Definiții
+Viteza este distanța parcursă în unitatea de timp; unitatea în SI este m/s.
+Accelerația este variația vitezei în unitatea de timp; unitatea este m/s².
+Punctul material este un model de corp căruia îi neglijăm dimensiunile.
+## Formule
+Mișcare uniformă: x = x0 + v·t
+Accelerația: a = Δv/Δt
+Legea vitezei: v = v0 + a·t
+Legea mișcării: x = x0 + v0·t + a·t²/2
+Ecuația lui Galilei: v² = v0² + 2a·d
+Transformare: 1 m/s = 3,6 km/h
+Cădere liberă din repaus: h = g·t²/2, v = √(2gh)
+## Exemplu rezolvat
+O mașină pornește din repaus cu a = 2 m/s². Ce viteză și ce distanță are după 5 s?
+v = 0 + 2·5 = 10 m/s, adică 36 km/h.
+d = 2·5²/2 = 25 m.
+## Greșeli frecvente
+Amestecarea unităților km/h și m/s.
+La frânare accelerația are semn opus vitezei.
+Viteza medie nu este media vitezelor, ci distanța totală împărțită la timpul total.
+## Întrebări
+? Cât face 72 km/h în m/s?
++ 20
+- 72
+- 259
+= 72/3,6 = 20.
+? Un corp merge cu 5 m/s timp de 8 s. Ce distanță parcurge?
++ 40 m
+- 13 m
+- 1,6 m
+= d = v·t.
+? Ce unitate are accelerația?
+- m/s
++ m/s²
+- N
+= Este variația vitezei pe secundă.
+? Un corp cade liber 2 s, g = 10 m/s². Ce viteză are?
++ 20 m/s
+- 10 m/s
+- 40 m/s
+= v = g·t.
+? Ce este constant la mișcarea uniform variată?
++ accelerația
+- viteza
+- poziția
+= Viteza variază uniform.
+# Principiile mecanicii: legile lui Newton
+@cuvinte forță, masă, inerție, acțiune și reacțiune, principiul inerției, principiul fundamental, greutate, newton, F = ma
+## Pe scurt
+Primul principiu: un corp rămâne în repaus sau în mișcare rectilinie uniformă dacă nu acționează o forță asupra lui. Al doilea: F = m·a. Al treilea: la orice acțiune apare o reacțiune egală și opusă.
+## Definiții
+Forța este mărimea care măsoară interacțiunea dintre corpuri; unitatea este newtonul (N).
+Masa măsoară inerția corpului; unitatea este kilogramul.
+Greutatea este forța cu care Pământul atrage corpul: G = m·g.
+Inerția este proprietatea corpului de a-și păstra starea de mișcare.
+## Formule
+F = m·a
+G = m·g
+Forța de frecare la alunecare: Ff = μ·N
+Forța elastică: Fe = k·Δl
+Pe plan înclinat: Gt = m·g·sin α, Gn = m·g·cos α
+## Exemplu rezolvat
+Un corp de 4 kg este tras cu 20 N pe orizontală, cu frecare de 8 N.
+Forța rezultantă: 20 - 8 = 12 N.
+a = 12/4 = 3 m/s².
+## Greșeli frecvente
+Masa se măsoară în kg, greutatea în N.
+Acțiunea și reacțiunea nu se anulează, pentru că acționează asupra unor corpuri diferite.
+Un corp care se mișcă uniform nu are nevoie de o forță rezultantă.
+## Întrebări
+? Care este formula principiului al doilea?
++ F = m·a
+- F = m·v
+- F = m/a
+= Forța este masa înmulțită cu accelerația.
+? Ce greutate are un corp de 5 kg, pentru g = 10 m/s²?
++ 50 N
+- 5 N
+- 0,5 N
+= G = m·g.
+? Ce este inerția?
++ tendința de a păstra starea de mișcare
+- o forță
+- o viteză
+= Se măsoară prin masă.
+? Cum sunt acțiunea și reacțiunea?
++ egale și opuse, pe corpuri diferite
+- egale, pe același corp
+- mereu zero
+= Este principiul al treilea.
+? O forță de 10 N dă unui corp a = 2 m/s². Ce masă are?
++ 5 kg
+- 20 kg
+- 12 kg
+= m = F/a.
+# Lucrul mecanic, puterea și energia
+@cuvinte energie cinetică, energie potențială, conservarea energiei, joule, watt, randament, energia mecanică
+## Pe scurt
+Lucrul mecanic este produsul dintre forță și deplasare, pe direcția forței. Energia cinetică este mv²/2, iar energia potențială gravitațională este mgh. Fără frecare, energia mecanică se conservă.
+## Definiții
+Lucrul mecanic arată transferul de energie prin acțiunea unei forțe; unitatea este joule (J).
+Puterea este lucrul mecanic făcut în unitatea de timp; unitatea este watt (W).
+Randamentul este raportul dintre lucrul util și cel consumat, mereu mai mic decât 1.
+## Formule
+L = F·d·cos α
+P = L/t = F·v
+Ec = m·v²/2
+Ep = m·g·h
+Ep elastică = k·x²/2
+Teorema energiei cinetice: ΔEc = L total
+Conservarea: Ec1 + Ep1 = Ec2 + Ep2
+## Exemplu rezolvat
+Un corp cade de la 5 m, fără frecare, g = 10 m/s². Ce viteză are jos?
+m·g·h = m·v²/2, deci v = √(2·10·5) = 10 m/s.
+Masa nu contează.
+## Greșeli frecvente
+Dacă forța este perpendiculară pe deplasare, lucrul ei este 0.
+La dublarea vitezei, energia cinetică crește de 4 ori, nu de 2.
+Kilowatt-ora este unitate de energie, nu de putere.
+## Întrebări
+? Ce energie cinetică are un corp de 2 kg cu viteza 3 m/s?
++ 9 J
+- 6 J
+- 18 J
+= 2·9/2.
+? Ce unitate are puterea?
+- joule
++ watt
+- newton
+= 1 W = 1 J/s.
+? Ce lucru face o forță de 10 N pe 4 m, pe direcția mișcării?
++ 40 J
+- 2,5 J
+- 14 J
+= L = F·d.
+? De câte ori crește energia cinetică la viteză dublă?
+- de 2 ori
++ de 4 ori
+- de 8 ori
+= Depinde de v².
+? Când se conservă energia mecanică?
++ când nu există frecare sau alte forțe neconservative
+- mereu
+- niciodată
+= Frecarea transformă energia în căldură.
+# Impulsul și ciocnirile
+@cuvinte impuls mecanic, conservarea impulsului, ciocnire plastică, ciocnire elastică, recul, p = mv
+## Pe scurt
+Impulsul este produsul dintre masă și viteză: p = m·v. Într-un sistem izolat impulsul total se conservă. La ciocnirea plastică corpurile rămân lipite, la cea elastică se conservă și energia cinetică.
+## Definiții
+Impulsul este o mărime vectorială, cu unitatea kg·m/s.
+Sistemul izolat este cel asupra căruia nu acționează forțe externe.
+Ciocnirea plastică este cea după care corpurile se mișcă împreună.
+Ciocnirea elastică este cea la care se conservă energia cinetică.
+## Formule
+p = m·v
+Teorema impulsului: F·Δt = Δp
+Conservarea: m1·v1 + m2·v2 = m1·v1' + m2·v2'
+Ciocnire plastică: v = (m1·v1 + m2·v2)/(m1 + m2)
+## Exemplu rezolvat
+Un vagon de 2 t cu 3 m/s lovește unul de 1 t, în repaus, și se cuplează.
+v = (2·3 + 0)/(2 + 1) = 2 m/s.
+## Greșeli frecvente
+Impulsul se adună vectorial: contează sensul vitezelor.
+La ciocnirea plastică nu se conservă energia cinetică, dar impulsul se conservă.
+## Întrebări
+? Ce impuls are un corp de 3 kg cu 4 m/s?
++ 12 kg·m/s
+- 7 kg·m/s
+- 24 kg·m/s
+= p = m·v.
+? Ce se conservă la orice ciocnire dintr-un sistem izolat?
++ impulsul
+- energia cinetică
+- viteza
+= Energia cinetică se conservă doar la cea elastică.
+? Ce se întâmplă la ciocnirea plastică?
++ corpurile rămân unite
+- corpurile se resping
+- masa dispare
+= Se mișcă apoi cu aceeași viteză.
+? Două corpuri egale, unul cu 6 m/s și unul în repaus, se ciocnesc plastic. Ce viteză au?
++ 3 m/s
+- 6 m/s
+- 12 m/s
+= Impulsul se împarte la masa dublă.
+? Ce unitate are impulsul?
++ kg·m/s
+- N
+- J
+= Este echivalentă și cu N·s.
+# Reflexia și refracția luminii
+@cuvinte optică geometrică, indice de refracție, legea lui Snell, oglindă, lentile, convergentă, divergentă, focar, dioptrie, convergență, reflexie totală, viteza luminii
+## Pe scurt
+La reflexie lumina se întoarce în același mediu, cu unghiul de reflexie egal cu cel de incidență. La refracție lumina trece în alt mediu și își schimbă direcția: n1·sin i = n2·sin r. Lentilele folosesc refracția ca să formeze imagini.
+## Definiții
+Indicele de refracție arată de câte ori lumina este mai lentă în mediu decât în vid: n = c/v.
+Reflexia totală apare la trecerea într-un mediu cu indice mai mic, peste un unghi limită.
+Lentila convergentă strânge razele, cea divergentă le împrăștie.
+Convergența C este inversul distanței focale; unitatea este dioptria.
+## Formule
+Reflexia: i = r
+Refracția: n1·sin i = n2·sin r
+n = c/v, c ≈ 3·10⁸ m/s
+Lentile subțiri: 1/x2 - 1/x1 = 1/f
+Mărirea: β = y2/y1 = x2/x1
+Convergența: C = 1/f
+Unghiul limită: sin l = n2/n1
+## Exemplu rezolvat
+O lentilă are distanța focală de 0,5 m. C = 1/0,5 = 2 dioptrii.
+Lumina în sticlă cu n = 1,5: v = 3·10⁸/1,5 = 2·10⁸ m/s.
+## Greșeli frecvente
+Distanța focală trebuie exprimată în metri pentru dioptrii.
+Unghiurile se măsoară față de normală, nu față de suprafață.
+La trecerea în alt mediu frecvența luminii nu se schimbă.
+## Întrebări
+? Cum este unghiul de reflexie față de cel de incidență?
++ egal
+- dublu
+- mai mic
+= Este legea reflexiei.
+? Ce convergență are o lentilă cu f = 0,25 m?
++ 4 dioptrii
+- 0,25 dioptrii
+- 2,5 dioptrii
+= C = 1/f.
+? Ce lentilă strânge razele paralele într-un focar?
++ convergentă
+- divergentă
+- niciuna
+= Se folosește de exemplu la lupă.
+? Ce viteză are lumina în vid?
++ aproximativ 300.000 km/s
+- aproximativ 340 m/s
+- 30.000 km/s
+= 340 m/s este viteza sunetului în aer.
+? Când apare reflexia totală?
++ la trecerea spre un mediu cu indice mai mic, peste unghiul limită
+- mereu în oglindă
+- doar în vid
+= Pe ea se bazează fibra optică.

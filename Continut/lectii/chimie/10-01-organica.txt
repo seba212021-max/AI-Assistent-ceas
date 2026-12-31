@@ -1,0 +1,146 @@
+@materie Chimie
+@clasa X
+@capitol Chimie organică
+# Alcani, alchene, alchine
+@cuvinte hidrocarburi, metan, etenă, acetilenă, izomerie, serie omoloagă, substituție, adiție, polimerizare, cracare, ardere, legătură dublă, legătură triplă, formula generală
+## Pe scurt
+Hidrocarburile conțin doar carbon și hidrogen. Alcanii au numai legături simple, alchenele au o legătură dublă, alchinele au o legătură triplă. Alcanii dau substituții, alchenele și alchinele dau adiții.
+## Definiții
+Seria omoloagă este șirul de compuși care diferă prin câte un grup CH₂.
+Izomerii au aceeași formulă moleculară și structuri diferite.
+Hidrocarbura saturată are doar legături simple.
+Polimerizarea este unirea multor molecule mici, monomeri, într-o moleculă uriașă, polimer.
+## Formule
+Alcani: CnH2n+2
+Alchene: CnH2n
+Alchine: CnH2n-2
+Arderea metanului: CH₄ + 2O₂ → CO₂ + 2H₂O
+Adiția la etenă: CH₂=CH₂ + H₂ → CH₃-CH₃
+Polimerizarea etenei: n CH₂=CH₂ → -(CH₂-CH₂)n-
+## Exemplu rezolvat
+Ce formulă are alcanul cu 5 atomi de carbon? C₅H₁₂, pentanul.
+Izomerii lui: n-pentan, izopentan (2-metilbutan), neopentan (2,2-dimetilpropan). În total 3.
+## Greșeli frecvente
+Carbonul formează mereu patru legături.
+Decolorarea apei de brom arată o legătură multiplă, nu un alcan.
+Regula lui Markovnikov: hidrogenul se leagă la carbonul cu mai mulți hidrogeni.
+## Întrebări
+? Care este formula generală a alcanilor?
++ CnH2n+2
+- CnH2n
+- CnH2n-2
+= CnH2n este pentru alchene.
+? Ce hidrocarbură este CH₄?
++ metan
+- etenă
+- propan
+= Este componenta principală a gazelor naturale.
+? Ce reacție este specifică alchenelor?
++ adiția
+- neutralizarea
+- hidroliza
+= Se desface legătura dublă.
+? Ce hidrocarbură decolorează apa de brom?
++ etena
+- etanul
+- metanul
+= Are legătură dublă.
+? Câți izomeri are C₄H₁₀?
++ 2
+- 1
+- 4
+= n-butan și izobutan.
+# Alcooli, acizi carboxilici și grăsimi
+@cuvinte etanol, metanol, acid acetic, grupă funcțională, hidroxil, carboxil, esterificare, săpun, trigliceride, fermentație, detergenți, ester, glicerol
+## Pe scurt
+Alcoolii conțin grupa -OH, acizii carboxilici conțin grupa -COOH. Un acid și un alcool formează un ester și apă. Grăsimile sunt esteri ai glicerolului cu acizi grași, iar din ele se obține săpunul.
+## Definiții
+Grupa funcțională este atomul sau grupul de atomi care dă proprietățile compusului.
+Etanolul, C₂H₅OH, este alcoolul din băuturi. Metanolul, CH₃OH, este foarte toxic.
+Acidul acetic, CH₃COOH, se găsește în oțet.
+Saponificarea este reacția unei grăsimi cu o bază tare, din care rezultă săpun și glicerol.
+## Formule
+Esterificare: CH₃COOH + C₂H₅OH ⇌ CH₃COOC₂H₅ + H₂O
+Fermentație alcoolică: C₆H₁₂O₆ → 2C₂H₅OH + 2CO₂
+Fermentație acetică: C₂H₅OH + O₂ → CH₃COOH + H₂O
+Arderea etanolului: C₂H₅OH + 3O₂ → 2CO₂ + 3H₂O
+## Exemplu rezolvat
+Câte grame de etanol (μ = 46) se obțin din 180 g de glucoză (μ = 180)?
+180 g = 1 mol de glucoză. Rezultă 2 moli de etanol, adică 92 g.
+## Greșeli frecvente
+Alcoolii conțin -OH, dar nu sunt baze.
+Metanolul nu se poate bea: produce orbire și moarte.
+## Întrebări
+? Ce grupă funcțională au alcoolii?
++ -OH
+- -COOH
+- -NH₂
+= -COOH este a acizilor carboxilici.
+? Ce acid se găsește în oțet?
++ acidul acetic
+- acidul citric
+- acidul clorhidric
+= Rezultă din fermentația acetică.
+? Ce rezultă dintr-un acid și un alcool?
++ ester și apă
+- sare și hidrogen
+- săpun
+= Reacția se numește esterificare.
+? Ce sunt grăsimile din punct de vedere chimic?
++ esteri ai glicerolului cu acizi grași
+- proteine
+- zaharuri
+= Se numesc și trigliceride.
+? Ce rezultă la saponificare, pe lângă săpun?
++ glicerol
+- etanol
+- metan
+= Saponificarea este hidroliza bazică a grăsimilor.
+# Zaharide și proteine
+@cuvinte glucoză, fructoză, zaharoză, amidon, celuloză, aminoacizi, legătură peptidică, denaturare, glucide, monozaharide, polizaharide
+## Pe scurt
+Zaharidele sunt surse de energie și materiale de structură. Glucoza și fructoza sunt monozaharide, zaharoza este dizaharidă, amidonul și celuloza sunt polizaharide. Proteinele sunt lanțuri de aminoacizi legați prin legături peptidice.
+## Definiții
+Monozaharida nu poate fi hidrolizată în zaharide mai simple.
+Amidonul este rezerva de energie a plantelor; se colorează în albastru cu iodul.
+Celuloza formează pereții celulelor vegetale.
+Aminoacidul conține grupele -NH₂ și -COOH.
+Denaturarea este pierderea structurii proteinei prin căldură, acizi sau alcool.
+## Formule
+Glucoza și fructoza: C₆H₁₂O₆
+Zaharoza: C₁₂H₂₂O₁₁
+Amidonul și celuloza: (C₆H₁₀O₅)n
+Hidroliza zaharozei: C₁₂H₂₂O₁₁ + H₂O → glucoză + fructoză
+## Exemplu rezolvat
+Cum recunoaștem amidonul? Punem o picătură de iod pe o felie de cartof.
+Apare culoarea albastru-închis, deci cartoful conține amidon.
+## Greșeli frecvente
+Glucoza și fructoza au aceeași formulă moleculară, dar structuri diferite.
+Omul nu poate digera celuloza, deși este formată tot din glucoză.
+Oul fiert nu mai revine la starea inițială: denaturarea lui este ireversibilă.
+## Întrebări
+? Cu ce se identifică amidonul?
++ cu iod
+- cu apă
+- cu turnesol
+= Apare culoarea albastră.
+? Din ce sunt formate proteinele?
++ din aminoacizi
+- din acizi grași
+- din monozaharide
+= Legați prin legături peptidice.
+? Ce formulă are glucoza?
++ C₆H₁₂O₆
+- C₁₂H₂₂O₁₁
+- CH₄
+= C₁₂H₂₂O₁₁ este zaharoza.
+? Care este o polizaharidă?
++ celuloza
+- glucoza
+- fructoza
+= Are mii de unități de glucoză.
+? Ce se întâmplă cu proteina la fierberea oului?
++ se denaturează
+- se dizolvă
+- se transformă în grăsime
+= Își pierde structura spațială.

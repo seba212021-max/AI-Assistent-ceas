@@ -1,0 +1,136 @@
+@materie Informatică
+@clasa XI
+@capitol Tehnici de programare și grafuri
+# Backtracking, Greedy, Divide et impera, programare dinamică
+@cuvinte metoda backtracking, generarea permutărilor, problema rucsacului, damele, metoda greedy, programare dinamică, recurență, tehnici de programare, combinatorică, subșir crescător
+## Pe scurt
+Backtracking construiește soluții pas cu pas și revine când nu mai poate continua. Greedy alege de fiecare dată ce pare mai bun pe moment. Divide et impera împarte problema în părți independente. Programarea dinamică păstrează rezultatele subproblemelor care se repetă.
+## Definiții
+Backtracking generează toate soluțiile; are de obicei complexitate exponențială.
+Greedy este rapid, dar corect doar pentru anumite probleme, de exemplu rucsacul fracționar.
+Divide et impera: exemple sunt căutarea binară, merge sort și quicksort.
+Programarea dinamică folosește o relație de recurență și un tablou cu rezultate.
+## Exemplu rezolvat
+Generarea permutărilor lui n:
+void bt(int k) { if (k > n) { afiseaza(); return; }
+for (int i = 1; i <= n; i++) if (!folosit[i]) { x[k] = i; folosit[i] = 1; bt(k + 1); folosit[i] = 0; } }
+Pentru n = 3 se obțin 6 permutări, prima fiind 1 2 3, ultima 3 2 1.
+## Greșeli frecvente
+La backtracking se uită eliberarea: folosit[i] = 0.
+Greedy nu dă mereu optimul: pentru monede de 1, 3 și 4, suma 6 se plătește optim 3 + 3, nu 4 + 1 + 1.
+## Întrebări
+? Ce tehnică generează toate soluțiile și revine când se blochează?
++ backtracking
+- greedy
+- divide et impera
+= Se mai numește căutare cu revenire.
+? Ce caracterizează Greedy?
++ alege optimul de moment
+- încearcă toate variantele
+- folosește recursivitate obligatoriu
+= Nu revine asupra alegerilor.
+? Ce păstrează programarea dinamică?
++ rezultatele subproblemelor
+- toate permutările
+- doar ultima valoare
+= Așa evită calculele repetate.
+? Câte permutări au 4 elemente?
++ 24
+- 16
+- 12
+= 4!.
+? Ce tehnică folosește merge sort?
++ divide et impera
+- greedy
+- backtracking
+= Împarte vectorul în două jumătăți.
+# Stive, cozi și liste
+@cuvinte stivă, coadă, LIFO, FIFO, listă înlănțuită, push, pop, structuri dinamice, nod, pointer
+## Pe scurt
+Stiva funcționează după regula ultimul intrat, primul ieșit (LIFO). Coada funcționează după regula primul intrat, primul ieșit (FIFO). Lista înlănțuită leagă nodurile prin adrese.
+## Definiții
+Stiva: push adaugă în vârf, pop scoate din vârf.
+Coada: push adaugă la sfârșit, pop scoate de la început.
+Lista simplu înlănțuită: fiecare nod are o informație și adresa nodului următor.
+## Exemplu rezolvat
+Punem 1, 2, 3 într-o stivă: scoaterile dau 3, 2, 1.
+Punem 1, 2, 3 într-o coadă: scoaterile dau 1, 2, 3.
+Verificarea parantezelor folosește o stivă: la deschidere push, la închidere pop.
+## Greșeli frecvente
+Confundarea LIFO cu FIFO.
+Scoaterea dintr-o structură goală.
+## Întrebări
+? Ce regulă are stiva?
++ ultimul intrat, primul ieșit
+- primul intrat, primul ieșit
+- ordine alfabetică
+= Este LIFO.
+? Ce structură folosește parcurgerea în lățime?
++ coada
+- stiva
+- matricea
+= Nodurile se prelucrează în ordinea descoperirii.
+? Punem A, B, C în coadă. Cine iese primul?
++ A
+- C
+- B
+= Coada este FIFO.
+? Ce structură ajută la verificarea parantezelor?
++ stiva
+- coada
+- vectorul de frecvență
+= Ultima deschisă trebuie închisă prima.
+? Ce conține un nod de listă simplă?
++ informația și adresa nodului următor
+- doar informația
+- doua informații
+= Ultimul nod are adresa nulă.
+# Grafuri și arbori
+@cuvinte graf neorientat, graf orientat, nod, muchie, arc, grad, lanț, ciclu, conex, arbore, matrice de adiacență, BFS, DFS, Dijkstra, eulerian, hamiltonian, Kruskal, Prim, parcurgere în adâncime
+## Pe scurt
+Un graf este format din noduri și muchii. Un arbore este un graf conex fără cicluri și are n - 1 muchii. Parcurgerile de bază sunt în lățime (BFS) și în adâncime (DFS).
+## Definiții
+Gradul unui nod este numărul de muchii care îl ating.
+Graful conex are lanț între oricare două noduri.
+Ciclul hamiltonian trece o singură dată prin fiecare nod; ciclul eulerian trece o singură dată prin fiecare muchie.
+Matricea de adiacență are a[i][j] = 1 dacă există muchia (i, j).
+Algoritmul lui Dijkstra află drumurile minime cu costuri pozitive.
+## Formule
+Suma gradelor = 2·m
+Graf complet: m = n(n - 1)/2
+Arbore: m = n - 1
+Număr de grafuri neorientate cu n noduri: 2^(n(n-1)/2)
+Eulerian: conex (fără noduri izolate) și toate gradele pare
+## Exemplu rezolvat
+Un graf neorientat are gradele 3, 2, 2, 1. Suma este 8, deci are 4 muchii.
+Un șir de grade 3, 1, 1 este imposibil: suma este impară.
+## Greșeli frecvente
+Suma gradelor nu poate fi impară.
+Un graf cu n - 1 muchii nu este obligatoriu arbore: trebuie să fie și conex.
+Dijkstra nu funcționează cu costuri negative.
+## Întrebări
+? Câte muchii are un arbore cu 10 noduri?
++ 9
+- 10
+- 45
+= n - 1.
+? Câte muchii are graful complet cu 5 noduri?
++ 10
+- 20
+- 5
+= 5·4/2.
+? Suma gradelor este 14. Câte muchii are graful neorientat?
++ 7
+- 14
+- 28
+= Fiecare muchie contribuie cu 2.
+? Ce condiție au gradele într-un graf eulerian?
++ toate sunt pare
+- toate sunt impare
+- sunt egale
+= Graful trebuie să fie și conex.
+? Ce algoritm află drumuri minime cu costuri pozitive?
++ Dijkstra
+- Kruskal
+- Euclid
+= Kruskal află arborele parțial de cost minim.

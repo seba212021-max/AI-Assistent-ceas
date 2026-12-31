@@ -1,0 +1,201 @@
+@materie Fizică
+@clasa X
+@capitol Termodinamică și electricitate
+# Gazul ideal și transformările lui
+@cuvinte termodinamică, presiune, volum, temperatură, legea Boyle-Mariotte, Gay-Lussac, Charles, izotermă, izobară, izocoră, ecuația de stare, Kelvin, mol, constanta gazelor
+## Pe scurt
+Starea unui gaz ideal este descrisă de presiune, volum și temperatură, legate prin p·V = ν·R·T. Transformarea izotermă are T constant, izobara are p constant, izocora are V constant.
+## Definiții
+Gazul ideal este un model în care moleculele nu interacționează decât prin ciocniri.
+Temperatura absolută se măsoară în kelvin: T = t + 273,15.
+Molul este cantitatea de substanță care conține 6,022·10²³ particule.
+## Formule
+p·V = ν·R·T, R ≈ 8,31 J/(mol·K)
+ν = m/μ
+Izotermă (Boyle-Mariotte): p1·V1 = p2·V2
+Izobară (Gay-Lussac): V1/T1 = V2/T2
+Izocoră (Charles): p1/T1 = p2/T2
+1 atm ≈ 101.325 Pa ≈ 10⁵ Pa
+## Exemplu rezolvat
+Un gaz ocupă 6 l la 2 atm. Îl comprimăm izoterm până la 3 l.
+p2 = p1·V1/V2 = 2·6/3 = 4 atm.
+## Greșeli frecvente
+Temperatura se pune în kelvin, nu în grade Celsius.
+De la 20 °C la 40 °C temperatura absolută nu se dublează.
+## Întrebări
+? Ce rămâne constant în transformarea izotermă?
++ temperatura
+- presiunea
+- volumul
+= „Izo” înseamnă egal, „term” înseamnă temperatură.
+? Cât este 27 °C în kelvin, aproximativ?
++ 300
+- 246
+- 27
+= 27 + 273 = 300.
+? Volumul se înjumătățește izoterm. Ce face presiunea?
++ se dublează
+- se înjumătățește
+- rămâne la fel
+= p·V este constant.
+? Care este ecuația de stare a gazului ideal?
++ pV = νRT
+- pT = νRV
+- p = νV
+= R este constanta universală a gazelor.
+? La volum constant, temperatura absolută se dublează. Ce face presiunea?
++ se dublează
+- scade la jumătate
+- rămâne constantă
+= p/T este constant.
+# Principiile termodinamicii și motoarele termice
+@cuvinte căldură, energie internă, lucru mecanic, ciclu Carnot, randament, motor Otto, motor Diesel, căldură specifică, adiabatică, calorimetrie, principiul întâi, principiul al doilea
+## Pe scurt
+Principiul întâi este conservarea energiei: ΔU = Q - L. Principiul al doilea spune că niciun motor termic nu poate transforma în lucru toată căldura primită. Randamentul maxim este cel al ciclului Carnot.
+## Definiții
+Energia internă U este energia totală a moleculelor corpului.
+Căldura Q este energia transferată datorită diferenței de temperatură.
+Căldura specifică este căldura necesară pentru a încălzi 1 kg cu 1 K.
+Transformarea adiabatică se face fără schimb de căldură.
+## Formule
+ΔU = Q - L
+Q = m·c·Δt
+L = p·ΔV, la presiune constantă
+Randamentul: η = L/Q1 = 1 - |Q2|/Q1
+Carnot: η = 1 - T2/T1
+Căldura latentă: Q = m·λ
+## Exemplu rezolvat
+Câtă căldură încălzește 2 kg de apă de la 20 °C la 70 °C? c = 4185 J/(kg·K).
+Q = 2·4185·50 = 418.500 J ≈ 418,5 kJ.
+## Greșeli frecvente
+La randamentul Carnot temperaturile sunt în kelvin.
+Căldura și temperatura nu sunt același lucru.
+Un gaz care se destinde face lucru pozitiv.
+## Întrebări
+? Care este principiul întâi al termodinamicii?
++ ΔU = Q - L
+- ΔU = Q·L
+- Q = 0
+= Exprimă conservarea energiei.
+? Un motor lucrează între 600 K și 300 K. Ce randament maxim are?
++ 50%
+- 100%
+- 30%
+= 1 - 300/600.
+? Ce transformare nu schimbă căldură cu exteriorul?
++ adiabatica
+- izoterma
+- izobara
+= Q = 0.
+? Un gaz primește 500 J și face un lucru de 200 J. Cât crește energia internă?
++ 300 J
+- 700 J
+- 200 J
+= ΔU = 500 - 200.
+? Poate un motor termic să aibă randament de 100%?
+- da
++ nu
+- doar dacă este nou
+= Este consecința principiului al doilea.
+# Curentul electric și legea lui Ohm
+@cuvinte intensitate, tensiune, rezistență, amper, volt, ohm, rezistivitate, circuit, serie, paralel, tensiune electromotoare, putere electrică, Joule, Kirchhoff, scurtcircuit
+## Pe scurt
+Curentul electric este mișcarea ordonată a purtătorilor de sarcină. Legea lui Ohm spune că I = U/R. La legarea în serie rezistențele se adună, la legarea în paralel se adună inversele lor.
+## Definiții
+Intensitatea I este sarcina care trece într-o secundă; unitatea este amperul (A).
+Tensiunea U este lucrul mecanic pe unitatea de sarcină; unitatea este voltul (V).
+Rezistența R arată cât se opune conductorul trecerii curentului; unitatea este ohmul (Ω).
+Tensiunea electromotoare E este tensiunea generată de sursă, r este rezistența internă.
+## Formule
+I = q/t
+Legea lui Ohm: I = U/R
+Circuit întreg: I = E/(R + r)
+R = ρ·l/S
+Serie: R = R1 + R2 + ...
+Paralel: 1/R = 1/R1 + 1/R2 + ...
+Puterea: P = U·I = R·I² = U²/R
+Legea lui Joule: W = R·I²·t
+Kirchhoff I: suma curenților care intră în nod = suma celor care ies
+Kirchhoff II: suma algebrică a t.e.m. = suma algebrică a căderilor de tensiune
+## Exemplu rezolvat
+Doi rezistori de 6 Ω și 3 Ω sunt legați în paralel la 12 V.
+1/R = 1/6 + 1/3 = 1/2, deci R = 2 Ω.
+I = 12/2 = 6 A. Puterea totală: 12·6 = 72 W.
+## Greșeli frecvente
+La paralel rezistența totală este mai mică decât cea mai mică dintre ele.
+Ampermetrul se leagă în serie, voltmetrul în paralel.
+## Întrebări
+? Ce curent trece printr-un rezistor de 10 Ω la 20 V?
++ 2 A
+- 200 A
+- 0,5 A
+= I = U/R.
+? Ce rezistență totală au 4 Ω și 6 Ω în serie?
++ 10 Ω
+- 2,4 Ω
+- 24 Ω
+= Se adună.
+? Ce rezistență au doi rezistori de 8 Ω în paralel?
+- 16 Ω
++ 4 Ω
+- 8 Ω
+= La două rezistențe egale, jumătate.
+? Ce putere are un bec prin care trec 0,5 A la 220 V?
++ 110 W
+- 440 W
+- 220 W
+= P = U·I.
+? Cum se leagă voltmetrul?
++ în paralel
+- în serie
+- nu contează
+= Măsoară tensiunea dintre două puncte.
+# Electromagnetism și inducție
+@cuvinte câmp magnetic, inducție electromagnetică, Faraday, Lenz, forța electromagnetică, forța Lorentz, transformator, curent alternativ, tesla, flux magnetic, bobină, generator
+## Pe scurt
+Un curent electric creează în jurul lui câmp magnetic. Invers, un flux magnetic variabil produce tensiune electrică: aceasta este inducția electromagnetică. Pe ea se bazează generatoarele și transformatoarele.
+## Definiții
+Inducția magnetică B descrie câmpul magnetic; unitatea este tesla (T).
+Fluxul magnetic este Φ = B·S·cos α; unitatea este weberul (Wb).
+Legea lui Lenz: curentul indus se opune cauzei care l-a produs.
+Curentul alternativ își schimbă periodic sensul; în rețeaua din România are 50 Hz și 230 V.
+## Formule
+Forța electromagnetică: F = B·I·l·sin α
+Forța Lorentz: f = q·v·B·sin α
+Faraday: e = -ΔΦ/Δt
+Câmpul unui fir lung: B = μ·I/(2π·r)
+Transformatorul: U1/U2 = N1/N2
+Valoarea efectivă: U = Umax/√2
+## Exemplu rezolvat
+Un transformator are 1000 de spire în primar și 50 în secundar. La 230 V:
+U2 = 230·50/1000 = 11,5 V. Este un transformator coborâtor.
+## Greșeli frecvente
+Transformatorul nu funcționează în curent continuu constant.
+Un flux magnetic constant nu produce tensiune indusă.
+230 V este valoarea efectivă, nu cea maximă.
+## Întrebări
+? Ce produce tensiunea indusă?
++ variația fluxului magnetic
+- un flux constant
+- temperatura
+= Este legea lui Faraday.
+? Ce spune legea lui Lenz?
++ curentul indus se opune cauzei lui
+- curentul este constant
+- câmpul magnetic dispare
+= De aici semnul minus din legea lui Faraday.
+? Ce unitate are inducția magnetică?
++ tesla
+- volt
+- henry
+= 1 T = 1 N/(A·m).
+? Ce frecvență are rețeaua electrică din România?
++ 50 Hz
+- 60 Hz
+- 230 Hz
+= 60 Hz se folosește de exemplu în SUA.
+? Ce face un transformator cu mai multe spire în secundar?
++ ridică tensiunea
+- coboară tensiunea
+- produce energie
+= Energia nu crește: curentul scade.
