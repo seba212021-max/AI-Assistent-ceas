@@ -260,6 +260,9 @@ public enum Calcul {
 
     /// Rezolvă întrebarea dacă e un calcul; altfel întoarce nil și urmează căutarea.
     public static func rezolva(_ intrebare: String) -> RezultatCalcul? {
+        // „un covor rotund cu diametrul de 2 m”: cerc
+        let plat = Text.faraDiacritice(intrebare).lowercased()
+        if plat.contains("rotund") || plat.contains("circular"), plat.contains("ari") || plat.contains("suprafat"), !plat.contains("cerc"), let d = gaseste(#"(diametru\w*|raza) (?:de |este |e )?([\d.,]+ ?(?:cm|dm|mm|km|m)?)\b"#, plat) { return Probleme.rezolva("aria cercului cu \(d[1]) de \(d[2])") }
         var t = Text.faraDiacritice(intrebare.replacingOccurrences(of: "²", with: "^2").replacingOccurrences(of: "³", with: "^3")).trimmingCharacters(in: .whitespacesAndNewlines)
         for (a, b) in [("×", "*"), ("·", "*"), ("⋅", "*"), ("÷", "/"), (":", "/"), ("−", "-"), ("–", "-"), ("²", "^2"), ("³", "^3"), ("**", "^"), ("?", " "), ("\"", " "), ("„", " "), ("”", " ")] { t = t.replacingOccurrences(of: a, with: b) }
         while t.hasSuffix(".") || t.hasSuffix(" ") { t.removeLast() }
@@ -269,6 +272,7 @@ public enum Calcul {
             t = String(t.dropFirst(p.count + 1)); break
         }
         t = t.trimmingCharacters(in: .whitespaces)
+        t = t.replacingOccurrences(of: #"(\d+) supra (\d+) (?=din )"#, with: "$1/$2 ", options: .regularExpression)
         // „3 sferturi din 80”, „două treimi din 90”, „jumătate din 7”, „3/4 din 80”
         if let g = gaseste(#"^(?:(o|un|doua|trei|patru|cinci|sase|sapte|opt|noua|\d+) )?(jumatate|jumatati|sfert|sferturi|treime|treimi|patrime|patrimi|cincime|cincimi|sesime|sesimi|septime|septimi|optime|optimi|zecime|zecimi) (?:din|de) (\d+(?:[.,]\d+)?)( ?(?:lei|ron|euro|km|m|cm|kg|g|l|ml|ore|minute|min|elevi|copii|pagini))?$"#, t) ?? gaseste(#"^()(\d+/\d+) din (\d+(?:[.,]\d+)?)( ?(?:lei|ron|euro|km|m|cm|kg|g|l|ml|ore|minute|min|elevi|copii|pagini))?$"#, t), let n = Double(g[3].replacingOccurrences(of: ",", with: ".")) {
             let numerale: [String: Double] = ["o": 1, "un": 1, "doua": 2, "trei": 3, "patru": 4, "cinci": 5, "sase": 6, "sapte": 7, "opt": 8, "noua": 9, "": 1]

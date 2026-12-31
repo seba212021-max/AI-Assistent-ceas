@@ -39,9 +39,13 @@ public enum Asamblare {
         x.corecturi = greseli; return .gasit(x, extras: e)
     }
     static func unaSingura(_ q: String, in c: Cautare) -> Raspuns {
-        if let r = Calcul.rezolva(q) ?? Probleme.rezolva(q) ?? Silogism.verifica(q) { return .calcul(r) }
+        if let r = Gramatica.verb(q) ?? Calcul.rezolva(q) ?? Probleme.rezolva(q) ?? Silogism.verifica(q) {
+            let n = Probleme.nefolosite(q, r); if n.isEmpty { return .calcul(r) }
+            return .mesaj("Nu sunt sigur că pot rezolva problema asta: nu am știut ce să fac cu \(n.joined(separator: " și ")). Împarte-o în pași mai scurți și întreabă-mă pe rând.", apropiate: [])
+        }
+        if let x = c.capitalaGresita(q) { return .gasit(Rezultat(gasite: [x.gasit], aproape: [], apropiate: [], corecturi: [:], termeni: []), extras: x.text) }
         // cuvinte: sinonime, plural, traduceri; „ce înseamnă X” întâi din lecții
-        if let x = Cautare.despreCuvant(q) {
+        if let x = Cautare.despreCuvant(q), !(x.cuvant.count > 1 && q.contains(x.cuvant.uppercased()) && x.cerere == .inteles) {
             if x.cerere != .inteles { if let y = c.traducere(q) { return .gasit(Rezultat(gasite: [y.gasit], aproape: [], apropiate: [], corecturi: [:], termeni: []), extras: y.text) }; if let y = c.cuvant(q) { return y } }
             else if !(c.definitie(q).map { $0.gasit.pasaj.fisa.tip == .lectie } ?? false), let y = c.cuvant(q) { return y }
         }
@@ -57,7 +61,8 @@ public enum Asamblare {
             r.gasite = Array(([x.gasit] + r.gasite.filter { $0.pasaj.id != x.gasit.pasaj.id }).prefix(5)); return .gasit(r, extras: x.text)
         }
         // o lecție care acoperă toată întrebarea rămâne prima, dacă articolul are doar o propoziție asemănătoare
-        if let x = c.atribut(q), x.sigur || !(r.gasite.first.map { $0.pasaj.fisa.tip != .articol && $0.acoperire >= 0.95 } ?? false) {
+        let unde = Atribut.potrivit(q)?.0.campuri.first == "Localizare"
+        if let x = c.atribut(q), x.sigur || unde || !(r.gasite.first.map { $0.pasaj.fisa.tip != .articol && $0.acoperire >= 0.95 } ?? false) {
             r.gasite = Array(([x.gasit] + r.gasite.filter { $0.pasaj.id != x.gasit.pasaj.id }).prefix(5))
             return .gasit(r, extras: x.text)
         }

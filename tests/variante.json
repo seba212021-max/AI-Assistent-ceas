@@ -1,0 +1,2651 @@
+[
+ {
+  "id": "P-1",
+  "grup": "V",
+  "materie": "bani",
+  "intrebare": "Un tricou s-a scumpit cu 25% și acum e 100 lei. Ce preț avea la început?",
+  "raspuns_asteptat": "80",
+  "sursa": "calcul sau fapt verificat"
+ },
+ {
+  "id": "P-2",
+  "grup": "V",
+  "materie": "bani",
+  "intrebare": "Lucrez 6 ore pe zi, 5 zile pe săptămână, cu 30 lei pe oră. Cât câștig pe săptămână?",
+  "raspuns_asteptat": "900",
+  "sursa": "calcul sau fapt verificat"
+ },
+ {
+  "id": "P-3",
+  "grup": "V",
+  "materie": "bani",
+  "intrebare": "Salariul de 4000 lei mi s-a mărit cu 10%, apoi cu încă 5%. Cât am acum?",
+  "raspuns_asteptat": "4620",
+  "sursa": "calcul sau fapt verificat"
+ },
+ {
+  "id": "P-4",
+  "grup": "V",
+  "materie": "bani",
+  "intrebare": "Schimb 1500 lei iar casa de schimb ia comision 2%. Cu cât rămân?",
+  "raspuns_asteptat": "1470",
+  "sursa": "calcul sau fapt verificat"
+ },
+ {
+  "id": "P-5",
+  "grup": "V",
+  "materie": "bani",
+  "intrebare": "Suntem 5 prieteni, nota e 340 lei și lăsăm 10% bacșiș. Cât dă fiecare?",
+  "raspuns_asteptat": "74,8/74.8",
+  "sursa": "calcul sau fapt verificat"
+ },
+ {
+  "id": "P-6",
+  "grup": "V",
+  "materie": "bani",
+  "intrebare": "Am 500 lei. Cheltui 35% pe haine și 80 lei pe mâncare. Cu cât rămân?",
+  "raspuns_asteptat": "245",
+  "sursa": "calcul sau fapt verificat"
+ },
+ {
+  "id": "P-7",
+  "grup": "V",
+  "materie": "bani",
+  "intrebare": "Un telefon de 2400 lei se plătește în 12 rate egale fără dobândă. Cât e rata?",
+  "raspuns_asteptat": "200",
+  "sursa": "calcul sau fapt verificat"
+ },
+ {
+  "id": "P-8",
+  "grup": "V",
+  "materie": "bani",
+  "intrebare": "Strâng 15 lei pe săptămână. Câți bani am într-un an?",
+  "raspuns_asteptat": "780",
+  "sursa": "calcul sau fapt verificat"
+ },
+ {
+  "id": "P-9",
+  "grup": "V",
+  "materie": "bani",
+  "intrebare": "Un abonament costă 45 lei pe lună. Cât plătesc într-un an și jumătate?",
+  "raspuns_asteptat": "810",
+  "sursa": "calcul sau fapt verificat"
+ },
+ {
+  "id": "P-10",
+  "grup": "V",
+  "materie": "bani",
+  "intrebare": "Cumpăr 2,5 kg de cartofi la 3,6 lei kilogramul. Cât plătesc?",
+  "raspuns_asteptat": "9",
+  "sursa": "calcul sau fapt verificat"
+ },
+ {
+  "id": "P-11",
+  "grup": "V",
+  "materie": "bani",
+  "intrebare": "Cât e TVA-ul de 19% dintr-un preț fără TVA de 250 lei?",
+  "raspuns_asteptat": "47,5/47.5",
+  "sursa": "calcul sau fapt verificat"
+ },
+ {
+  "id": "P-12",
+  "grup": "V",
+  "materie": "bani",
+  "intrebare": "Bunica împarte 600 lei la 3 nepoți în raport 1:2:3. Cât primește fiecare?",
+  "raspuns_asteptat": "100 & 200 & 300",
+  "sursa": "calcul sau fapt verificat"
+ },
+ {
+  "id": "P-13",
+  "grup": "V",
+  "materie": "drum",
+  "intrebare": "Merg pe jos cu 5 km/h. În cât timp fac 3,5 km?",
+  "raspuns_asteptat": "42 min/42 de min",
+  "sursa": "calcul sau fapt verificat"
+ },
+ {
+  "id": "P-14",
+  "grup": "V",
+  "materie": "drum",
+  "intrebare": "Am 240 km de condus cu 80 km/h și fac o pauză de 20 de minute. Cât durează?",
+  "raspuns_asteptat": "3 h 20/3 ore si 20",
+  "sursa": "calcul sau fapt verificat"
+ },
+ {
+  "id": "P-15",
+  "grup": "V",
+  "materie": "drum",
+  "intrebare": "Pleacă trenul la 7:40 și face 2 ore și 35 minute. La ce oră ajunge?",
+  "raspuns_asteptat": "10:15",
+  "sursa": "calcul sau fapt verificat"
+ },
+ {
+  "id": "P-16",
+  "grup": "V",
+  "materie": "drum",
+  "intrebare": "Trebuie să fiu la școală la 8:00 și fac 25 de minute. Când plec?",
+  "raspuns_asteptat": "7:35",
+  "sursa": "calcul sau fapt verificat"
+ },
+ {
+  "id": "P-17",
+  "grup": "V",
+  "materie": "drum",
+  "intrebare": "Mașina a consumat 21 de litri la 300 km. Ce consum are la suta de km?",
+  "raspuns_asteptat": "7",
+  "sursa": "calcul sau fapt verificat"
+ },
+ {
+  "id": "P-18",
+  "grup": "V",
+  "materie": "drum",
+  "intrebare": "Avionul a făcut 1800 km în 2 ore și jumătate. Ce viteză a avut?",
+  "raspuns_asteptat": "720",
+  "sursa": "calcul sau fapt verificat"
+ },
+ {
+  "id": "P-19",
+  "grup": "V",
+  "materie": "casă",
+  "intrebare": "Am o cameră de 4,5 m pe 3,2 m. Câți metri pătrați de parchet îmi trebuie?",
+  "raspuns_asteptat": "14,4/14.4",
+  "sursa": "calcul sau fapt verificat"
+ },
+ {
+  "id": "P-20",
+  "grup": "V",
+  "materie": "casă",
+  "intrebare": "Câte plăci de gresie de 30 cm pe 30 cm intră pe o podea de 3 m pe 2,7 m?",
+  "raspuns_asteptat": "90",
+  "sursa": "calcul sau fapt verificat"
+ },
+ {
+  "id": "P-21",
+  "grup": "V",
+  "materie": "casă",
+  "intrebare": "Vreau gard în jurul unei grădini de 12 m pe 9 m cu o poartă de 2 m. Câți metri de gard?",
+  "raspuns_asteptat": "40",
+  "sursa": "calcul sau fapt verificat"
+ },
+ {
+  "id": "P-22",
+  "grup": "V",
+  "materie": "casă",
+  "intrebare": "Un bec de 60 W stă aprins 5 ore pe zi. Câți kWh consumă în 30 de zile?",
+  "raspuns_asteptat": "9",
+  "sursa": "calcul sau fapt verificat"
+ },
+ {
+  "id": "P-23",
+  "grup": "V",
+  "materie": "casă",
+  "intrebare": "Un frigider consumă 0,8 kWh pe zi. Cât mă costă pe lună la 1,2 lei/kWh?",
+  "raspuns_asteptat": "28,8/28.8",
+  "sursa": "calcul sau fapt verificat"
+ },
+ {
+  "id": "P-24",
+  "grup": "V",
+  "materie": "casă",
+  "intrebare": "Bazinul are 5 m pe 3 m și 1,5 m adâncime. Câți litri încap?",
+  "raspuns_asteptat": "22500/22.500/22 500",
+  "sursa": "calcul sau fapt verificat"
+ },
+ {
+  "id": "P-25",
+  "grup": "V",
+  "materie": "rețete",
+  "intrebare": "Pentru 4 persoane pun 300 g de paste. Cât pun pentru 6?",
+  "raspuns_asteptat": "450",
+  "sursa": "calcul sau fapt verificat"
+ },
+ {
+  "id": "P-26",
+  "grup": "V",
+  "materie": "rețete",
+  "intrebare": "Rețeta cere 200 g făină și 3 ouă pentru 8 clătite. Cât îmi trebuie pentru 20 clătite?",
+  "raspuns_asteptat": "500 & 7,5/7.5/8",
+  "sursa": "calcul sau fapt verificat"
+ },
+ {
+  "id": "P-27",
+  "grup": "V",
+  "materie": "sănătate",
+  "intrebare": "Am 1,75 m și 70 kg. Ce indice de masă corporală am?",
+  "raspuns_asteptat": "22,9/22.9/22,86/22.86",
+  "sursa": "calcul sau fapt verificat"
+ },
+ {
+  "id": "P-28",
+  "grup": "V",
+  "materie": "sănătate",
+  "intrebare": "Iau câte o pastilă la fiecare 8 ore. Câte pastile iau în 7 zile?",
+  "raspuns_asteptat": "21",
+  "sursa": "calcul sau fapt verificat"
+ },
+ {
+  "id": "P-29",
+  "grup": "V",
+  "materie": "sănătate",
+  "intrebare": "Trebuie să beau 2 litri de apă. Am băut 3 pahare de 250 ml. Cât mai am de băut?",
+  "raspuns_asteptat": "1250/1,25/1.25",
+  "sursa": "calcul sau fapt verificat"
+ },
+ {
+  "id": "P-30",
+  "grup": "V",
+  "materie": "timp",
+  "intrebare": "Un film are 137 minute. Cât înseamnă în ore?",
+  "raspuns_asteptat": "2 h 17/2 ore si 17",
+  "sursa": "calcul sau fapt verificat"
+ },
+ {
+  "id": "P-31",
+  "grup": "V",
+  "materie": "timp",
+  "intrebare": "Cât timp trece de la 22:45 la 6:30?",
+  "raspuns_asteptat": "7 h 45/7 ore si 45",
+  "sursa": "calcul sau fapt verificat"
+ },
+ {
+  "id": "P-32",
+  "grup": "V",
+  "materie": "timp",
+  "intrebare": "Am dormit de la 23:20 la 7:05. Câte ore am dormit?",
+  "raspuns_asteptat": "7 h 45/7 ore si 45",
+  "sursa": "calcul sau fapt verificat"
+ },
+ {
+  "id": "P-33",
+  "grup": "V",
+  "materie": "timp",
+  "intrebare": "Câte minute sunt în 3 ore și un sfert?",
+  "raspuns_asteptat": "195",
+  "sursa": "calcul sau fapt verificat"
+ },
+ {
+  "id": "P-34",
+  "grup": "V",
+  "materie": "timp",
+  "intrebare": "Peste 45 de zile ce zi e, dacă azi e miercuri?",
+  "raspuns_asteptat": "sambata",
+  "sursa": "calcul sau fapt verificat"
+ },
+ {
+  "id": "P-35",
+  "grup": "V",
+  "materie": "medii",
+  "intrebare": "Am notele 7, 9, 8 și 10. Ce medie am?",
+  "raspuns_asteptat": "8,5/8.5",
+  "sursa": "calcul sau fapt verificat"
+ },
+ {
+  "id": "P-36",
+  "grup": "V",
+  "materie": "medii",
+  "intrebare": "Media mea la 4 note e 8. Ce notă îmi trebuie ca media să fie 8,4?",
+  "raspuns_asteptat": "10",
+  "sursa": "calcul sau fapt verificat"
+ },
+ {
+  "id": "P-37",
+  "grup": "V",
+  "materie": "consum",
+  "intrebare": "Pe contor scria 1250 și acum scrie 1430. Cât plătesc la 0,9 lei pe kWh?",
+  "raspuns_asteptat": "162",
+  "sursa": "calcul sau fapt verificat"
+ },
+ {
+  "id": "P-38",
+  "grup": "S",
+  "materie": "matematică",
+  "intrebare": "Rezolvă 2(x - 3) = 10",
+  "raspuns_asteptat": "8",
+  "sursa": "calcul sau fapt verificat"
+ },
+ {
+  "id": "P-39",
+  "grup": "S",
+  "materie": "matematică",
+  "intrebare": "Care sunt soluțiile ecuației x² - 7x + 12 = 0?",
+  "raspuns_asteptat": "3 & 4",
+  "sursa": "calcul sau fapt verificat"
+ },
+ {
+  "id": "P-40",
+  "grup": "S",
+  "materie": "matematică",
+  "intrebare": "Cât este suma primelor 20 de numere naturale nenule?",
+  "raspuns_asteptat": "210",
+  "sursa": "calcul sau fapt verificat"
+ },
+ {
+  "id": "P-41",
+  "grup": "S",
+  "materie": "matematică",
+  "intrebare": "Află al 10-lea termen al progresiei aritmetice cu a1=3 și r=4.",
+  "raspuns_asteptat": "39",
+  "sursa": "calcul sau fapt verificat"
+ },
+ {
+  "id": "P-42",
+  "grup": "S",
+  "materie": "matematică",
+  "intrebare": "Cât e suma 1 + 1/3 + 1/9 + ... la infinit?",
+  "raspuns_asteptat": "1,5/1.5/3⁄2",
+  "sursa": "calcul sau fapt verificat"
+ },
+ {
+  "id": "P-43",
+  "grup": "S",
+  "materie": "matematică",
+  "intrebare": "Câte numere de 3 cifre distincte pot forma cu cifrele 1, 2, 3, 4, 5?",
+  "raspuns_asteptat": "60",
+  "sursa": "calcul sau fapt verificat"
+ },
+ {
+  "id": "P-44",
+  "grup": "S",
+  "materie": "matematică",
+  "intrebare": "Derivata funcției x^3 - 2x",
+  "raspuns_asteptat": "3x²/3x^2",
+  "sursa": "calcul sau fapt verificat"
+ },
+ {
+  "id": "P-45",
+  "grup": "S",
+  "materie": "matematică",
+  "intrebare": "Transformă 3/8 în procente",
+  "raspuns_asteptat": "37,5/37.5",
+  "sursa": "calcul sau fapt verificat"
+ },
+ {
+  "id": "P-46",
+  "grup": "S",
+  "materie": "matematică",
+  "intrebare": "Simplifică 45/60",
+  "raspuns_asteptat": "3⁄4",
+  "sursa": "calcul sau fapt verificat"
+ },
+ {
+  "id": "P-47",
+  "grup": "S",
+  "materie": "matematică",
+  "intrebare": "Cât este f(3) dacă f(x) = 2x² - x + 1?",
+  "raspuns_asteptat": "16",
+  "sursa": "calcul sau fapt verificat"
+ },
+ {
+  "id": "P-48",
+  "grup": "S",
+  "materie": "matematică",
+  "intrebare": "Într-un sac sunt 4 bile roșii și 6 verzi. Care e probabilitatea să scot o bilă roșie?",
+  "raspuns_asteptat": "2⁄5/4⁄10/0,4/0.4/40",
+  "sursa": "calcul sau fapt verificat"
+ },
+ {
+  "id": "P-49",
+  "grup": "S",
+  "materie": "matematică",
+  "intrebare": "Aria unui cerc cu raza de 5 cm?",
+  "raspuns_asteptat": "78,5/78.5/78,54/78.54/25π",
+  "sursa": "calcul sau fapt verificat"
+ },
+ {
+  "id": "P-50",
+  "grup": "S",
+  "materie": "fizică",
+  "intrebare": "Un corp de 2 kg are accelerația 3 m/s². Ce forță acționează asupra lui?",
+  "raspuns_asteptat": "6",
+  "sursa": "calcul sau fapt verificat"
+ },
+ {
+  "id": "P-51",
+  "grup": "S",
+  "materie": "fizică",
+  "intrebare": "Ce energie cinetică are un corp de 4 kg cu viteza de 5 m/s?",
+  "raspuns_asteptat": "50",
+  "sursa": "calcul sau fapt verificat"
+ },
+ {
+  "id": "P-52",
+  "grup": "S",
+  "materie": "fizică",
+  "intrebare": "Câtă căldură trebuie ca să încălzesc 2 kg de apă de la 20 la 70 de grade?",
+  "raspuns_asteptat": "418/418000/418.000/418 000",
+  "sursa": "calcul sau fapt verificat"
+ },
+ {
+  "id": "P-53",
+  "grup": "S",
+  "materie": "fizică",
+  "intrebare": "Trei rezistoare de 2, 3 și 6 ohmi legate în paralel. Care e rezistența echivalentă?",
+  "raspuns_asteptat": "1",
+  "sursa": "calcul sau fapt verificat"
+ },
+ {
+  "id": "P-54",
+  "grup": "S",
+  "materie": "fizică",
+  "intrebare": "Cât fac 72 km/h în m/s?",
+  "raspuns_asteptat": "20",
+  "sursa": "calcul sau fapt verificat"
+ },
+ {
+  "id": "P-55",
+  "grup": "S",
+  "materie": "fizică",
+  "intrebare": "O bobină cu 230 V are 1,5 A. Ce putere are?",
+  "raspuns_asteptat": "345",
+  "sursa": "calcul sau fapt verificat"
+ },
+ {
+  "id": "P-56",
+  "grup": "S",
+  "materie": "chimie",
+  "intrebare": "Care e masa molară a NaOH?",
+  "raspuns_asteptat": "40",
+  "sursa": "calcul sau fapt verificat"
+ },
+ {
+  "id": "P-57",
+  "grup": "S",
+  "materie": "chimie",
+  "intrebare": "Câți moli sunt în 36 g de apă?",
+  "raspuns_asteptat": "2",
+  "sursa": "calcul sau fapt verificat"
+ },
+ {
+  "id": "P-58",
+  "grup": "S",
+  "materie": "chimie",
+  "intrebare": "Ce număr atomic are fierul?",
+  "raspuns_asteptat": "26",
+  "sursa": "calcul sau fapt verificat"
+ },
+ {
+  "id": "P-59",
+  "grup": "S",
+  "materie": "chimie",
+  "intrebare": "Repartizarea electronilor pe straturi la clor",
+  "raspuns_asteptat": "2 & 8 & 7",
+  "sursa": "calcul sau fapt verificat"
+ },
+ {
+  "id": "P-60",
+  "grup": "S",
+  "materie": "geografie",
+  "intrebare": "Care este capitala Norvegiei?",
+  "raspuns_asteptat": "oslo",
+  "sursa": "calcul sau fapt verificat"
+ },
+ {
+  "id": "P-61",
+  "grup": "S",
+  "materie": "geografie",
+  "intrebare": "Cu ce țări se învecinează Moldova?",
+  "raspuns_asteptat": "romania & ucraina",
+  "sursa": "calcul sau fapt verificat"
+ },
+ {
+  "id": "P-62",
+  "grup": "S",
+  "materie": "istorie",
+  "intrebare": "În ce an a început Primul Război Mondial?",
+  "raspuns_asteptat": "1914",
+  "sursa": "calcul sau fapt verificat"
+ },
+ {
+  "id": "P-63",
+  "grup": "S",
+  "materie": "istorie",
+  "intrebare": "Cine a fost primul domnitor al Principatelor Unite?",
+  "raspuns_asteptat": "cuza",
+  "sursa": "calcul sau fapt verificat"
+ },
+ {
+  "id": "P-64",
+  "grup": "S",
+  "materie": "biologie",
+  "intrebare": "Ce rol au globulele roșii?",
+  "raspuns_asteptat": "oxigen",
+  "sursa": "calcul sau fapt verificat"
+ },
+ {
+  "id": "P-65",
+  "grup": "S",
+  "materie": "română",
+  "intrebare": "La ce mod și timp este verbul din „am citit o carte”?",
+  "raspuns_asteptat": "indicativ & perfect compus",
+  "sursa": "calcul sau fapt verificat"
+ },
+ {
+  "id": "P-66",
+  "grup": "S",
+  "materie": "română",
+  "intrebare": "Ce timp are verbul „mergeam”?",
+  "raspuns_asteptat": "imperfect",
+  "sursa": "calcul sau fapt verificat"
+ },
+ {
+  "id": "P-67",
+  "grup": "S",
+  "materie": "română",
+  "intrebare": "Cine a scris „Moara cu noroc”?",
+  "raspuns_asteptat": "slavici",
+  "sursa": "calcul sau fapt verificat"
+ },
+ {
+  "id": "P-68",
+  "grup": "S",
+  "materie": "română",
+  "intrebare": "Care e pluralul de la „ou”?",
+  "raspuns_asteptat": "oua",
+  "sursa": "calcul sau fapt verificat"
+ },
+ {
+  "id": "P-69",
+  "grup": "S",
+  "materie": "informatică",
+  "intrebare": "Cât e 1011 din baza 2 în baza 10?",
+  "raspuns_asteptat": "11",
+  "sursa": "calcul sau fapt verificat"
+ },
+ {
+  "id": "P-70",
+  "grup": "D",
+  "materie": "bani",
+  "intrebare": "cat vine 15 la suta din 240",
+  "raspuns_asteptat": "36",
+  "sursa": "calcul sau fapt verificat"
+ },
+ {
+  "id": "P-71",
+  "grup": "D",
+  "materie": "matematică",
+  "intrebare": "cat e juma din 90",
+  "raspuns_asteptat": "45",
+  "sursa": "calcul sau fapt verificat"
+ },
+ {
+  "id": "P-72",
+  "grup": "D",
+  "materie": "matematică",
+  "intrebare": "calculeza 12*13",
+  "raspuns_asteptat": "156",
+  "sursa": "calcul sau fapt verificat"
+ },
+ {
+  "id": "P-73",
+  "grup": "D",
+  "materie": "matematică",
+  "intrebare": "ct fac 144 impartit la 12",
+  "raspuns_asteptat": "12",
+  "sursa": "calcul sau fapt verificat"
+ },
+ {
+  "id": "P-74",
+  "grup": "D",
+  "materie": "geografie",
+  "intrebare": "care i capitala frantei",
+  "raspuns_asteptat": "paris",
+  "sursa": "calcul sau fapt verificat"
+ },
+ {
+  "id": "P-75",
+  "grup": "D",
+  "materie": "geografie",
+  "intrebare": "cati locuitri are romania",
+  "raspuns_asteptat": "19/20/21/22",
+  "sursa": "calcul sau fapt verificat"
+ },
+ {
+  "id": "P-76",
+  "grup": "D",
+  "materie": "istorie",
+  "intrebare": "cand a murt mihai eminescu",
+  "raspuns_asteptat": "1889",
+  "sursa": "calcul sau fapt verificat"
+ },
+ {
+  "id": "P-77",
+  "grup": "D",
+  "materie": "istorie",
+  "intrebare": "cine o fost stefan cel mare",
+  "raspuns_asteptat": "domn/voievod",
+  "sursa": "calcul sau fapt verificat"
+ },
+ {
+  "id": "P-78",
+  "grup": "D",
+  "materie": "română",
+  "intrebare": "cn a scris luceafarul",
+  "raspuns_asteptat": "eminescu",
+  "sursa": "calcul sau fapt verificat"
+ },
+ {
+  "id": "P-79",
+  "grup": "D",
+  "materie": "chimie",
+  "intrebare": "formla sarii de bucatarie",
+  "raspuns_asteptat": "nacl",
+  "sursa": "calcul sau fapt verificat"
+ },
+ {
+  "id": "P-80",
+  "grup": "D",
+  "materie": "biologie",
+  "intrebare": "cte oase are omul",
+  "raspuns_asteptat": "206",
+  "sursa": "calcul sau fapt verificat"
+ },
+ {
+  "id": "P-81",
+  "grup": "D",
+  "materie": "fizică",
+  "intrebare": "ce i aia inertie",
+  "raspuns_asteptat": "repaus/miscare",
+  "sursa": "calcul sau fapt verificat"
+ },
+ {
+  "id": "P-82",
+  "grup": "D",
+  "materie": "geografie",
+  "intrebare": "cel mai lng fluviu din europa",
+  "raspuns_asteptat": "volga",
+  "sursa": "calcul sau fapt verificat"
+ },
+ {
+  "id": "P-83",
+  "grup": "D",
+  "materie": "timp",
+  "intrebare": "cate minute s in 2 ore jumate",
+  "raspuns_asteptat": "150",
+  "sursa": "calcul sau fapt verificat"
+ },
+ {
+  "id": "P-84",
+  "grup": "D",
+  "materie": "geografie",
+  "intrebare": "unde i muntele everest",
+  "raspuns_asteptat": "himalaya/nepal/tibet",
+  "sursa": "calcul sau fapt verificat"
+ },
+ {
+  "id": "P-85",
+  "grup": "C",
+  "materie": "bani",
+  "intrebare": "O pereche de pantofi costă 250 lei. Are reducere 30%. Cât plătesc? // dar dacă reducerea e 40%? // și cu 15%?",
+  "raspuns_asteptat": "175 // 150 // 212,5/212.5",
+  "sursa": "calcul sau fapt verificat",
+  "replici": [
+   "O pereche de pantofi costă 250 lei. Are reducere 30%. Cât plătesc?",
+   "dar dacă reducerea e 40%?",
+   "și cu 15%?"
+  ]
+ },
+ {
+  "id": "P-86",
+  "grup": "C",
+  "materie": "matematică",
+  "intrebare": "Cât e 12 la puterea 2? // dar 13 la puterea 2? // și diferența lor?",
+  "raspuns_asteptat": "144 // 169 // 25/-25",
+  "sursa": "calcul sau fapt verificat",
+  "replici": [
+   "Cât e 12 la puterea 2?",
+   "dar 13 la puterea 2?",
+   "și diferența lor?"
+  ]
+ },
+ {
+  "id": "P-87",
+  "grup": "C",
+  "materie": "drum",
+  "intrebare": "În cât timp fac 90 km cu 60 km/h? // dar cu 45 km/h? // și cu bicicleta, cu 15 km/h?",
+  "raspuns_asteptat": "1 h 30/1,5/1 ora si 30 // 2 // 6",
+  "sursa": "calcul sau fapt verificat",
+  "replici": [
+   "În cât timp fac 90 km cu 60 km/h?",
+   "dar cu 45 km/h?",
+   "și cu bicicleta, cu 15 km/h?"
+  ]
+ },
+ {
+  "id": "P-88",
+  "grup": "C",
+  "materie": "geografie",
+  "intrebare": "Care e capitala Italiei? // dar a Greciei? // ce populație are?",
+  "raspuns_asteptat": "roma // atena // *",
+  "sursa": "calcul sau fapt verificat",
+  "replici": [
+   "Care e capitala Italiei?",
+   "dar a Greciei?",
+   "ce populație are?"
+  ]
+ },
+ {
+  "id": "P-89",
+  "grup": "C",
+  "materie": "istorie",
+  "intrebare": "Cine a fost Mihai Viteazul? // când a murit? // unde?",
+  "raspuns_asteptat": "domn/voievod // 1601 // turda",
+  "sursa": "calcul sau fapt verificat",
+  "replici": [
+   "Cine a fost Mihai Viteazul?",
+   "când a murit?",
+   "unde?"
+  ]
+ },
+ {
+  "id": "P-90",
+  "grup": "C",
+  "materie": "personalități",
+  "intrebare": "Cine a descoperit penicilina? // când s-a născut? // la ce vârstă a murit?",
+  "raspuns_asteptat": "fleming // 1881 // 73/74",
+  "sursa": "calcul sau fapt verificat",
+  "replici": [
+   "Cine a descoperit penicilina?",
+   "când s-a născut?",
+   "la ce vârstă a murit?"
+  ]
+ },
+ {
+  "id": "P-91",
+  "grup": "C",
+  "materie": "biologie",
+  "intrebare": "Ce este mitoza? // dar meioza? // explică mai simplu",
+  "raspuns_asteptat": "diviziune/celul // diviziune/celul/gamet // *",
+  "sursa": "calcul sau fapt verificat",
+  "replici": [
+   "Ce este mitoza?",
+   "dar meioza?",
+   "explică mai simplu"
+  ]
+ },
+ {
+  "id": "P-92",
+  "grup": "C",
+  "materie": "chimie",
+  "intrebare": "Ce număr atomic are oxigenul? // dar azotul? // și carbonul?",
+  "raspuns_asteptat": "8 // 7 // 6",
+  "sursa": "calcul sau fapt verificat",
+  "replici": [
+   "Ce număr atomic are oxigenul?",
+   "dar azotul?",
+   "și carbonul?"
+  ]
+ },
+ {
+  "id": "P-93",
+  "grup": "C",
+  "materie": "matematică",
+  "intrebare": "Rezolvă x² - 5x + 6 = 0 // dar x² - 5x + 4 = 0? // care e suma soluțiilor?",
+  "raspuns_asteptat": "2 & 3 // 1 & 4 // 5",
+  "sursa": "calcul sau fapt verificat",
+  "replici": [
+   "Rezolvă x² - 5x + 6 = 0",
+   "dar x² - 5x + 4 = 0?",
+   "care e suma soluțiilor?"
+  ]
+ },
+ {
+  "id": "P-94",
+  "grup": "C",
+  "materie": "fizică",
+  "intrebare": "Ce forță are un corp de 3 kg cu accelerația de 2 m/s²? // dar dacă are 5 kg? // și cu accelerația 4 m/s²?",
+  "raspuns_asteptat": "6 // 10 // 20",
+  "sursa": "calcul sau fapt verificat",
+  "replici": [
+   "Ce forță are un corp de 3 kg cu accelerația de 2 m/s²?",
+   "dar dacă are 5 kg?",
+   "și cu accelerația 4 m/s²?"
+  ]
+ },
+ {
+  "id": "P-95",
+  "grup": "C",
+  "materie": "timp",
+  "intrebare": "Plec la 8:20 și fac 50 de minute. Când ajung? // dar dacă fac 75 de minute? // și dacă plec la 9:00?",
+  "raspuns_asteptat": "9:10 // 9:35 // 10:15",
+  "sursa": "calcul sau fapt verificat",
+  "replici": [
+   "Plec la 8:20 și fac 50 de minute. Când ajung?",
+   "dar dacă fac 75 de minute?",
+   "și dacă plec la 9:00?"
+  ]
+ },
+ {
+  "id": "P-96",
+  "grup": "C",
+  "materie": "rețete",
+  "intrebare": "Pentru 2 persoane pun 150 g de orez. Cât pun pentru 5? // dar pentru 8? // și pentru 3?",
+  "raspuns_asteptat": "375 // 600 // 225",
+  "sursa": "calcul sau fapt verificat",
+  "replici": [
+   "Pentru 2 persoane pun 150 g de orez. Cât pun pentru 5?",
+   "dar pentru 8?",
+   "și pentru 3?"
+  ]
+ },
+ {
+  "id": "P-97",
+  "grup": "C",
+  "materie": "geografie",
+  "intrebare": "Care e cel mai înalt munte din lume? // dar cel mai lung fluviu? // unde se află?",
+  "raspuns_asteptat": "everest // nil/amazon // africa/america",
+  "sursa": "calcul sau fapt verificat",
+  "replici": [
+   "Care e cel mai înalt munte din lume?",
+   "dar cel mai lung fluviu?",
+   "unde se află?"
+  ]
+ },
+ {
+  "id": "P-98",
+  "grup": "C",
+  "materie": "conversii",
+  "intrebare": "Câți metri are o milă? // dar un kilometru? // și un inch câți cm are?",
+  "raspuns_asteptat": "1609/1609,344 // 1000/1.000 // 2,54/2.54",
+  "sursa": "calcul sau fapt verificat",
+  "replici": [
+   "Câți metri are o milă?",
+   "dar un kilometru?",
+   "și un inch câți cm are?"
+  ]
+ },
+ {
+  "id": "P-99",
+  "grup": "C",
+  "materie": "matematică",
+  "intrebare": "Cât e 30% din 200? // dar din 500? // și 45%?",
+  "raspuns_asteptat": "60 // 150 // 225/90",
+  "sursa": "calcul sau fapt verificat",
+  "replici": [
+   "Cât e 30% din 200?",
+   "dar din 500?",
+   "și 45%?"
+  ]
+ },
+ {
+  "id": "P-201",
+  "grup": "S",
+  "materie": "biologie",
+  "intrebare": "Care este rolul clorofilei?",
+  "raspuns_asteptat": "lumin",
+  "sursa": "programa școlară"
+ },
+ {
+  "id": "P-202",
+  "grup": "S",
+  "materie": "biologie",
+  "intrebare": "Unde se produce bila?",
+  "raspuns_asteptat": "ficat",
+  "sursa": "programa școlară"
+ },
+ {
+  "id": "P-203",
+  "grup": "S",
+  "materie": "biologie",
+  "intrebare": "Câte perechi de cromozomi are omul?",
+  "raspuns_asteptat": "23",
+  "sursa": "programa școlară"
+ },
+ {
+  "id": "P-204",
+  "grup": "S",
+  "materie": "biologie",
+  "intrebare": "Ce este fotosinteza?",
+  "raspuns_asteptat": "lumin",
+  "sursa": "programa școlară"
+ },
+ {
+  "id": "P-205",
+  "grup": "S",
+  "materie": "biologie",
+  "intrebare": "Ce organ produce insulina?",
+  "raspuns_asteptat": "pancreas",
+  "sursa": "programa școlară"
+ },
+ {
+  "id": "P-206",
+  "grup": "S",
+  "materie": "biologie",
+  "intrebare": "Care sunt grupele de sânge?",
+  "raspuns_asteptat": "a & b & ab & 0/o",
+  "sursa": "programa școlară"
+ },
+ {
+  "id": "P-207",
+  "grup": "S",
+  "materie": "biologie",
+  "intrebare": "Ce este ADN-ul?",
+  "raspuns_asteptat": "dezoxiribonucleic/genetic",
+  "sursa": "programa școlară"
+ },
+ {
+  "id": "P-208",
+  "grup": "S",
+  "materie": "chimie",
+  "intrebare": "Ce este un izotop?",
+  "raspuns_asteptat": "neutroni/masa/masic/a diferit",
+  "sursa": "programa școlară"
+ },
+ {
+  "id": "P-209",
+  "grup": "S",
+  "materie": "chimie",
+  "intrebare": "Ce formulă are metanul?",
+  "raspuns_asteptat": "ch4",
+  "sursa": "programa școlară"
+ },
+ {
+  "id": "P-210",
+  "grup": "S",
+  "materie": "chimie",
+  "intrebare": "Ce pH are o soluție neutră?",
+  "raspuns_asteptat": "7",
+  "sursa": "programa școlară"
+ },
+ {
+  "id": "P-211",
+  "grup": "S",
+  "materie": "chimie",
+  "intrebare": "Ce se formează când un acid reacționează cu o bază?",
+  "raspuns_asteptat": "sare & apa",
+  "sursa": "programa școlară"
+ },
+ {
+  "id": "P-212",
+  "grup": "S",
+  "materie": "chimie",
+  "intrebare": "Care este simbolul chimic al aurului?",
+  "raspuns_asteptat": "au",
+  "sursa": "programa școlară"
+ },
+ {
+  "id": "P-213",
+  "grup": "S",
+  "materie": "chimie",
+  "intrebare": "Ce valență are carbonul?",
+  "raspuns_asteptat": "4/iv",
+  "sursa": "programa școlară"
+ },
+ {
+  "id": "P-214",
+  "grup": "S",
+  "materie": "fizică",
+  "intrebare": "Ce spune legea a doua a lui Newton?",
+  "raspuns_asteptat": "acceler/f = m",
+  "sursa": "programa școlară"
+ },
+ {
+  "id": "P-215",
+  "grup": "S",
+  "materie": "fizică",
+  "intrebare": "Care este unitatea de măsură pentru presiune?",
+  "raspuns_asteptat": "pascal/pa",
+  "sursa": "programa școlară"
+ },
+ {
+  "id": "P-216",
+  "grup": "S",
+  "materie": "fizică",
+  "intrebare": "Ce este forța de frecare?",
+  "raspuns_asteptat": "misc",
+  "sursa": "programa școlară"
+ },
+ {
+  "id": "P-217",
+  "grup": "S",
+  "materie": "fizică",
+  "intrebare": "Care este formula vitezei?",
+  "raspuns_asteptat": "s/t/δx",
+  "sursa": "programa școlară"
+ },
+ {
+  "id": "P-218",
+  "grup": "S",
+  "materie": "fizică",
+  "intrebare": "Ce viteză are sunetul în aer?",
+  "raspuns_asteptat": "340/343/331",
+  "sursa": "programa școlară"
+ },
+ {
+  "id": "P-219",
+  "grup": "S",
+  "materie": "fizică",
+  "intrebare": "Ce este efectul fotoelectric?",
+  "raspuns_asteptat": "electroni",
+  "sursa": "programa școlară"
+ },
+ {
+  "id": "P-220",
+  "grup": "S",
+  "materie": "istorie",
+  "intrebare": "Când a murit Ștefan cel Mare?",
+  "raspuns_asteptat": "1504",
+  "sursa": "programa școlară"
+ },
+ {
+  "id": "P-221",
+  "grup": "S",
+  "materie": "istorie",
+  "intrebare": "Cine a condus Dacia în războaiele cu Traian?",
+  "raspuns_asteptat": "decebal",
+  "sursa": "programa școlară"
+ },
+ {
+  "id": "P-222",
+  "grup": "S",
+  "materie": "istorie",
+  "intrebare": "În ce an a căzut Zidul Berlinului?",
+  "raspuns_asteptat": "1989",
+  "sursa": "programa școlară"
+ },
+ {
+  "id": "P-223",
+  "grup": "S",
+  "materie": "istorie",
+  "intrebare": "Când a avut loc Revoluția Franceză?",
+  "raspuns_asteptat": "1789",
+  "sursa": "programa școlară"
+ },
+ {
+  "id": "P-224",
+  "grup": "S",
+  "materie": "istorie",
+  "intrebare": "Când a intrat România în Uniunea Europeană?",
+  "raspuns_asteptat": "2007",
+  "sursa": "programa școlară"
+ },
+ {
+  "id": "P-225",
+  "grup": "S",
+  "materie": "istorie",
+  "intrebare": "Cine a fost ultimul rege al României?",
+  "raspuns_asteptat": "mihai",
+  "sursa": "programa școlară"
+ },
+ {
+  "id": "P-226",
+  "grup": "S",
+  "materie": "istorie",
+  "intrebare": "Ce s-a întâmplat la 1 Decembrie 1918?",
+  "raspuns_asteptat": "unire/unirea/alba iulia/transilvani",
+  "sursa": "programa școlară"
+ },
+ {
+  "id": "P-227",
+  "grup": "S",
+  "materie": "istorie",
+  "intrebare": "Când a fost Răscoala lui Tudor Vladimirescu?",
+  "raspuns_asteptat": "1821",
+  "sursa": "programa școlară"
+ },
+ {
+  "id": "P-228",
+  "grup": "S",
+  "materie": "geografie",
+  "intrebare": "Care este cel mai lung râu care curge doar în România?",
+  "raspuns_asteptat": "mures",
+  "sursa": "programa școlară"
+ },
+ {
+  "id": "P-229",
+  "grup": "S",
+  "materie": "geografie",
+  "intrebare": "Care este cel mai înalt vârf din România?",
+  "raspuns_asteptat": "moldoveanu & 2544/2.544/2 544",
+  "sursa": "programa școlară"
+ },
+ {
+  "id": "P-230",
+  "grup": "S",
+  "materie": "geografie",
+  "intrebare": "În ce mare se varsă Dunărea?",
+  "raspuns_asteptat": "neagra",
+  "sursa": "programa școlară"
+ },
+ {
+  "id": "P-231",
+  "grup": "S",
+  "materie": "geografie",
+  "intrebare": "Câte județe are România?",
+  "raspuns_asteptat": "41",
+  "sursa": "programa școlară"
+ },
+ {
+  "id": "P-232",
+  "grup": "S",
+  "materie": "geografie",
+  "intrebare": "Ce este un vulcan?",
+  "raspuns_asteptat": "magm/lav",
+  "sursa": "programa școlară"
+ },
+ {
+  "id": "P-233",
+  "grup": "S",
+  "materie": "geografie",
+  "intrebare": "Care este cel mai mare deșert din lume?",
+  "raspuns_asteptat": "sahara/antarctic",
+  "sursa": "programa școlară"
+ },
+ {
+  "id": "P-234",
+  "grup": "S",
+  "materie": "geografie",
+  "intrebare": "Ce continent are cei mai mulți locuitori?",
+  "raspuns_asteptat": "asia",
+  "sursa": "programa școlară"
+ },
+ {
+  "id": "P-235",
+  "grup": "S",
+  "materie": "română",
+  "intrebare": "Cine a scris „Enigma Otiliei”?",
+  "raspuns_asteptat": "calinescu",
+  "sursa": "programa școlară"
+ },
+ {
+  "id": "P-236",
+  "grup": "S",
+  "materie": "română",
+  "intrebare": "Ce este o metaforă?",
+  "raspuns_asteptat": "comparat/asem/figur",
+  "sursa": "programa școlară"
+ },
+ {
+  "id": "P-237",
+  "grup": "S",
+  "materie": "română",
+  "intrebare": "Ce este un verb?",
+  "raspuns_asteptat": "actiun",
+  "sursa": "programa școlară"
+ },
+ {
+  "id": "P-238",
+  "grup": "S",
+  "materie": "română",
+  "intrebare": "Cine este personajul principal din „Ion”?",
+  "raspuns_asteptat": "ion",
+  "sursa": "programa școlară"
+ },
+ {
+  "id": "P-239",
+  "grup": "S",
+  "materie": "română",
+  "intrebare": "Cărui curent literar îi aparține Eminescu?",
+  "raspuns_asteptat": "romantism",
+  "sursa": "programa școlară"
+ },
+ {
+  "id": "P-240",
+  "grup": "S",
+  "materie": "română",
+  "intrebare": "Care sunt părțile de propoziție principale?",
+  "raspuns_asteptat": "subiect & predicat",
+  "sursa": "programa școlară"
+ },
+ {
+  "id": "P-241",
+  "grup": "S",
+  "materie": "română",
+  "intrebare": "Ce specie literară este „Miorița”?",
+  "raspuns_asteptat": "balad",
+  "sursa": "programa școlară"
+ },
+ {
+  "id": "P-242",
+  "grup": "S",
+  "materie": "informatică",
+  "intrebare": "Ce este un algoritm?",
+  "raspuns_asteptat": "pasi/instruct/operat",
+  "sursa": "programa școlară"
+ },
+ {
+  "id": "P-243",
+  "grup": "S",
+  "materie": "informatică",
+  "intrebare": "Câți biți are un octet?",
+  "raspuns_asteptat": "8/opt",
+  "sursa": "programa școlară"
+ },
+ {
+  "id": "P-244",
+  "grup": "S",
+  "materie": "informatică",
+  "intrebare": "Ce face instrucțiunea while?",
+  "raspuns_asteptat": "repet/cat timp",
+  "sursa": "programa școlară"
+ },
+ {
+  "id": "P-245",
+  "grup": "S",
+  "materie": "informatică",
+  "intrebare": "Ce complexitate are căutarea binară?",
+  "raspuns_asteptat": "log",
+  "sursa": "programa școlară"
+ },
+ {
+  "id": "P-246",
+  "grup": "S",
+  "materie": "informatică",
+  "intrebare": "Ce înseamnă RAM?",
+  "raspuns_asteptat": "memor",
+  "sursa": "programa școlară"
+ },
+ {
+  "id": "P-247",
+  "grup": "S",
+  "materie": "matematică",
+  "intrebare": "Care este suma unghiurilor unui triunghi?",
+  "raspuns_asteptat": "180",
+  "sursa": "programa școlară"
+ },
+ {
+  "id": "P-248",
+  "grup": "S",
+  "materie": "matematică",
+  "intrebare": "Ce spune teorema lui Pitagora?",
+  "raspuns_asteptat": "ipotenuz",
+  "sursa": "programa școlară"
+ },
+ {
+  "id": "P-249",
+  "grup": "S",
+  "materie": "matematică",
+  "intrebare": "Ce este un număr prim?",
+  "raspuns_asteptat": "divizor/1 si",
+  "sursa": "programa școlară"
+ },
+ {
+  "id": "P-250",
+  "grup": "S",
+  "materie": "matematică",
+  "intrebare": "Care e formula volumului sferei?",
+  "raspuns_asteptat": "4πr/4/3",
+  "sursa": "programa școlară"
+ },
+ {
+  "id": "P-251",
+  "grup": "S",
+  "materie": "matematică",
+  "intrebare": "Cât este sin 30°?",
+  "raspuns_asteptat": "1⁄2/0,5/0.5",
+  "sursa": "programa școlară"
+ },
+ {
+  "id": "P-252",
+  "grup": "S",
+  "materie": "matematică",
+  "intrebare": "Care este derivata lui sin x?",
+  "raspuns_asteptat": "cos",
+  "sursa": "programa școlară"
+ },
+ {
+  "id": "P-253",
+  "grup": "S",
+  "materie": "matematică",
+  "intrebare": "Când este o funcție injectivă?",
+  "raspuns_asteptat": "difer/x1/x₁",
+  "sursa": "programa școlară"
+ },
+ {
+  "id": "P-254",
+  "grup": "S",
+  "materie": "economie",
+  "intrebare": "Ce este inflația?",
+  "raspuns_asteptat": "pretur",
+  "sursa": "programa școlară"
+ },
+ {
+  "id": "P-255",
+  "grup": "S",
+  "materie": "economie",
+  "intrebare": "Ce este șomajul?",
+  "raspuns_asteptat": "munc",
+  "sursa": "programa școlară"
+ },
+ {
+  "id": "P-256",
+  "grup": "S",
+  "materie": "psihologie",
+  "intrebare": "Ce este memoria?",
+  "raspuns_asteptat": "inform/pastr/encod",
+  "sursa": "programa școlară"
+ },
+ {
+  "id": "P-257",
+  "grup": "S",
+  "materie": "filosofie",
+  "intrebare": "Cine a spus „Cuget, deci exist”?",
+  "raspuns_asteptat": "descartes",
+  "sursa": "programa școlară"
+ },
+ {
+  "id": "P-258",
+  "grup": "S",
+  "materie": "logică",
+  "intrebare": "Ce este un silogism?",
+  "raspuns_asteptat": "premis/conclu",
+  "sursa": "programa școlară"
+ },
+ {
+  "id": "P-259",
+  "grup": "S",
+  "materie": "civică",
+  "intrebare": "Ce este democrația?",
+  "raspuns_asteptat": "popor/cetaten",
+  "sursa": "programa școlară"
+ },
+ {
+  "id": "P-260",
+  "grup": "S",
+  "materie": "civică",
+  "intrebare": "Câte camere are Parlamentul României?",
+  "raspuns_asteptat": "doua/2/senat",
+  "sursa": "programa școlară"
+ },
+ {
+  "id": "P-261",
+  "grup": "S",
+  "materie": "civică",
+  "intrebare": "De la ce vârstă pot vota în România?",
+  "raspuns_asteptat": "18",
+  "sursa": "programa școlară"
+ },
+ {
+  "id": "P-262",
+  "grup": "S",
+  "materie": "engleză",
+  "intrebare": "Care este trecutul de la „go”?",
+  "raspuns_asteptat": "went",
+  "sursa": "programa școlară"
+ },
+ {
+  "id": "P-263",
+  "grup": "S",
+  "materie": "engleză",
+  "intrebare": "Cum se spune „fereastră” în engleză?",
+  "raspuns_asteptat": "window",
+  "sursa": "programa școlară"
+ },
+ {
+  "id": "P-264",
+  "grup": "S",
+  "materie": "artă",
+  "intrebare": "Cine a pictat Mona Lisa?",
+  "raspuns_asteptat": "vinci",
+  "sursa": "programa școlară"
+ },
+ {
+  "id": "P-265",
+  "grup": "S",
+  "materie": "muzică",
+  "intrebare": "Cine a compus Simfonia a IX-a cu Oda bucuriei?",
+  "raspuns_asteptat": "beethoven",
+  "sursa": "programa școlară"
+ },
+ {
+  "id": "P-266",
+  "grup": "S",
+  "materie": "drept",
+  "intrebare": "La ce vârstă răspunde penal un minor?",
+  "raspuns_asteptat": "14/16",
+  "sursa": "programa școlară"
+ },
+ {
+  "id": "P-267",
+  "grup": "S",
+  "materie": "astronomie",
+  "intrebare": "Care este cea mai apropiată stea de Pământ?",
+  "raspuns_asteptat": "soare",
+  "sursa": "programa școlară"
+ },
+ {
+  "id": "P-268",
+  "grup": "S",
+  "materie": "astronomie",
+  "intrebare": "Cât îi ia Pământului să înconjoare Soarele?",
+  "raspuns_asteptat": "365/un an",
+  "sursa": "programa școlară"
+ },
+ {
+  "id": "P-269",
+  "grup": "S",
+  "materie": "tehnologie",
+  "intrebare": "Cine a inventat telefonul?",
+  "raspuns_asteptat": "bell/meucci",
+  "sursa": "programa școlară"
+ },
+ {
+  "id": "P-270",
+  "grup": "S",
+  "materie": "sport",
+  "intrebare": "Câți jucători are o echipă de fotbal pe teren?",
+  "raspuns_asteptat": "11",
+  "sursa": "programa școlară"
+ },
+ {
+  "id": "P-271",
+  "grup": "N",
+  "materie": "inventat",
+  "intrebare": "Cine a fost regele Marcu al II-lea al Dobrogei?",
+  "raspuns_asteptat": "-",
+  "sursa": "programa școlară"
+ },
+ {
+  "id": "P-272",
+  "grup": "N",
+  "materie": "inventat",
+  "intrebare": "Ce spune teorema lui Bălăcescu-Popa?",
+  "raspuns_asteptat": "-",
+  "sursa": "programa școlară"
+ },
+ {
+  "id": "P-273",
+  "grup": "N",
+  "materie": "personal",
+  "intrebare": "Ce notă am luat la mate ieri?",
+  "raspuns_asteptat": "-",
+  "sursa": "programa școlară"
+ },
+ {
+  "id": "P-274",
+  "grup": "N",
+  "materie": "actual",
+  "intrebare": "Cât costă azi un litru de benzină?",
+  "raspuns_asteptat": "-",
+  "sursa": "programa școlară"
+ },
+ {
+  "id": "P-275",
+  "grup": "N",
+  "materie": "inventat",
+  "intrebare": "Când a fost bătălia de la Zârnești din 1743?",
+  "raspuns_asteptat": "-",
+  "sursa": "programa școlară"
+ },
+ {
+  "id": "P-276",
+  "grup": "N",
+  "materie": "inventat",
+  "intrebare": "Cine a scris romanul „Umbrele din Făgărașul Pierdut”?",
+  "raspuns_asteptat": "-",
+  "sursa": "programa școlară"
+ },
+ {
+  "id": "P-301",
+  "grup": "V",
+  "materie": "bani",
+  "intrebare": "Benzina costă 7,2 lei litrul. Câți litri iau de 150 de lei?",
+  "raspuns_asteptat": "20,8/20.8/20,83/20.83",
+  "sursa": "calcul sau programa școlară"
+ },
+ {
+  "id": "P-302",
+  "grup": "V",
+  "materie": "bani",
+  "intrebare": "Am plătit 180 lei pentru 4 bilete. Cât a fost unul?",
+  "raspuns_asteptat": "45",
+  "sursa": "calcul sau programa școlară"
+ },
+ {
+  "id": "P-303",
+  "grup": "V",
+  "materie": "bani",
+  "intrebare": "Un produs de 80 lei e la reducere cu 25%, iar la casă mai primesc 10% reducere. Cât plătesc?",
+  "raspuns_asteptat": "54",
+  "sursa": "calcul sau programa școlară"
+ },
+ {
+  "id": "P-304",
+  "grup": "V",
+  "materie": "bani",
+  "intrebare": "Pun 2000 lei la bancă cu dobândă de 6% pe an. Cât am după 2 ani?",
+  "raspuns_asteptat": "2247,2/2247.2/2 247,2/2240",
+  "sursa": "calcul sau programa școlară"
+ },
+ {
+  "id": "P-305",
+  "grup": "V",
+  "materie": "bani",
+  "intrebare": "Un litru de ulei e 9 lei, iar sticla de 5 litri e 40 lei. Care e mai avantajoasă?",
+  "raspuns_asteptat": "5 l/sticla de 5/40/8",
+  "sursa": "calcul sau programa școlară"
+ },
+ {
+  "id": "P-306",
+  "grup": "V",
+  "materie": "bani",
+  "intrebare": "Câți bani îmi trebuie pentru 3 pâini a 4,5 lei și 2 iaurturi a 3,2 lei?",
+  "raspuns_asteptat": "19,9/19.9",
+  "sursa": "calcul sau programa școlară"
+ },
+ {
+  "id": "P-307",
+  "grup": "V",
+  "materie": "bani",
+  "intrebare": "Dau 50 de lei și am de plătit 37,60. Ce rest primesc?",
+  "raspuns_asteptat": "12,4/12.4",
+  "sursa": "calcul sau programa școlară"
+ },
+ {
+  "id": "P-308",
+  "grup": "V",
+  "materie": "bani",
+  "intrebare": "Chiria e 1800 lei, facturile 450 și mâncarea 900. Câți bani se duc pe lună?",
+  "raspuns_asteptat": "3150",
+  "sursa": "calcul sau programa școlară"
+ },
+ {
+  "id": "P-309",
+  "grup": "V",
+  "materie": "bani",
+  "intrebare": "Am strâns 1200 lei, adică 40% din cât îmi trebuie. Cât îmi trebuie în total?",
+  "raspuns_asteptat": "3000",
+  "sursa": "calcul sau programa școlară"
+ },
+ {
+  "id": "P-310",
+  "grup": "V",
+  "materie": "bani",
+  "intrebare": "Un curs costă 960 lei pentru 12 ședințe. Cât costă o ședință?",
+  "raspuns_asteptat": "80",
+  "sursa": "calcul sau programa școlară"
+ },
+ {
+  "id": "P-311",
+  "grup": "V",
+  "materie": "bani",
+  "intrebare": "Euro e 4,97 lei. Câți lei primesc pe 200 euro?",
+  "raspuns_asteptat": "994",
+  "sursa": "calcul sau programa școlară"
+ },
+ {
+  "id": "P-312",
+  "grup": "V",
+  "materie": "timp",
+  "intrebare": "Dorm 7 ore și jumătate pe noapte. Câte ore dorm într-o săptămână?",
+  "raspuns_asteptat": "52,5/52.5/52 h 30/52 de ore",
+  "sursa": "calcul sau programa școlară"
+ },
+ {
+  "id": "P-313",
+  "grup": "V",
+  "materie": "timp",
+  "intrebare": "Prăjitura stă 45 de minute la cuptor și am pus-o la 17:35. Când e gata?",
+  "raspuns_asteptat": "18:20",
+  "sursa": "calcul sau programa școlară"
+ },
+ {
+  "id": "P-314",
+  "grup": "V",
+  "materie": "timp",
+  "intrebare": "Câte zile sunt între 10 martie și 2 aprilie?",
+  "raspuns_asteptat": "23",
+  "sursa": "calcul sau programa școlară"
+ },
+ {
+  "id": "P-315",
+  "grup": "V",
+  "materie": "timp",
+  "intrebare": "Dacă m-am născut în 2009, câți ani fac în 2027?",
+  "raspuns_asteptat": "18",
+  "sursa": "calcul sau programa școlară"
+ },
+ {
+  "id": "P-316",
+  "grup": "V",
+  "materie": "timp",
+  "intrebare": "Am de citit 320 de pagini în 8 zile. Câte pagini pe zi?",
+  "raspuns_asteptat": "40",
+  "sursa": "calcul sau programa școlară"
+ },
+ {
+  "id": "P-317",
+  "grup": "V",
+  "materie": "drum",
+  "intrebare": "Orașul e la 150 km. Mașina consumă 6 litri la sută. Câtă benzină ard dus-întors?",
+  "raspuns_asteptat": "18",
+  "sursa": "calcul sau programa școlară"
+ },
+ {
+  "id": "P-318",
+  "grup": "V",
+  "materie": "drum",
+  "intrebare": "Pe hartă la scara 1:200000 am măsurat 4 cm. Cât e în realitate?",
+  "raspuns_asteptat": "8 km/8000 m/800000",
+  "sursa": "calcul sau programa școlară"
+ },
+ {
+  "id": "P-319",
+  "grup": "V",
+  "materie": "drum",
+  "intrebare": "Alerg 5 km în 27 de minute. Ce ritm am pe kilometru?",
+  "raspuns_asteptat": "5 min 24/5:24/5,4/5.4",
+  "sursa": "calcul sau programa școlară"
+ },
+ {
+  "id": "P-320",
+  "grup": "V",
+  "materie": "casă",
+  "intrebare": "O încăpere are 20 m² și un litru de vopsea ajunge la 10 m². Câți litri pentru două straturi?",
+  "raspuns_asteptat": "4",
+  "sursa": "calcul sau programa școlară"
+ },
+ {
+  "id": "P-321",
+  "grup": "V",
+  "materie": "casă",
+  "intrebare": "Cât cântărește apa dintr-un acvariu de 80 cm pe 35 cm pe 40 cm?",
+  "raspuns_asteptat": "112",
+  "sursa": "calcul sau programa școlară"
+ },
+ {
+  "id": "P-322",
+  "grup": "V",
+  "materie": "rețete",
+  "intrebare": "La 500 g făină pun 300 ml apă. Câtă apă pun la 750 g făină?",
+  "raspuns_asteptat": "450",
+  "sursa": "calcul sau programa școlară"
+ },
+ {
+  "id": "P-323",
+  "grup": "V",
+  "materie": "sănătate",
+  "intrebare": "Câte calorii ard în 40 de minute dacă ard 9 calorii pe minut?",
+  "raspuns_asteptat": "360",
+  "sursa": "calcul sau programa școlară"
+ },
+ {
+  "id": "P-324",
+  "grup": "V",
+  "materie": "medii",
+  "intrebare": "Am 7, 8 și 9 și media trebuie să fie 8,5. Ce notă îmi trebuie la a patra?",
+  "raspuns_asteptat": "10",
+  "sursa": "calcul sau programa școlară"
+ },
+ {
+  "id": "P-325",
+  "grup": "V",
+  "materie": "consum",
+  "intrebare": "Telefonul are 5000 mAh și consumă 400 mAh pe oră. Cât mă ține bateria?",
+  "raspuns_asteptat": "12,5/12.5/12 h 30",
+  "sursa": "calcul sau programa școlară"
+ },
+ {
+  "id": "P-326",
+  "grup": "D",
+  "materie": "matematică",
+  "intrebare": "cat e 3 supra 4 din 200",
+  "raspuns_asteptat": "150",
+  "sursa": "calcul sau programa școlară"
+ },
+ {
+  "id": "P-327",
+  "grup": "D",
+  "materie": "matematică",
+  "intrebare": "rdical din 81",
+  "raspuns_asteptat": "9",
+  "sursa": "calcul sau programa școlară"
+ },
+ {
+  "id": "P-328",
+  "grup": "D",
+  "materie": "matematică",
+  "intrebare": "cat fac 25 la suta din 60",
+  "raspuns_asteptat": "15",
+  "sursa": "calcul sau programa școlară"
+ },
+ {
+  "id": "P-329",
+  "grup": "D",
+  "materie": "matematică",
+  "intrebare": "suma ungiurilor in triungi",
+  "raspuns_asteptat": "180",
+  "sursa": "calcul sau programa școlară"
+ },
+ {
+  "id": "P-330",
+  "grup": "D",
+  "materie": "matematică",
+  "intrebare": "aria patratlui cu latura 6",
+  "raspuns_asteptat": "36",
+  "sursa": "calcul sau programa școlară"
+ },
+ {
+  "id": "P-331",
+  "grup": "D",
+  "materie": "istorie",
+  "intrebare": "cand a fst al doilea razboi mondal",
+  "raspuns_asteptat": "1939",
+  "sursa": "calcul sau programa școlară"
+ },
+ {
+  "id": "P-332",
+  "grup": "D",
+  "materie": "istorie",
+  "intrebare": "cine a unit principatele",
+  "raspuns_asteptat": "cuza",
+  "sursa": "calcul sau programa școlară"
+ },
+ {
+  "id": "P-333",
+  "grup": "D",
+  "materie": "geografie",
+  "intrebare": "cate judete ae romania",
+  "raspuns_asteptat": "41",
+  "sursa": "calcul sau programa școlară"
+ },
+ {
+  "id": "P-334",
+  "grup": "D",
+  "materie": "geografie",
+  "intrebare": "captala japoniei",
+  "raspuns_asteptat": "tokyo/tokio",
+  "sursa": "calcul sau programa școlară"
+ },
+ {
+  "id": "P-335",
+  "grup": "D",
+  "materie": "biologie",
+  "intrebare": "ce i ala un virus",
+  "raspuns_asteptat": "infect/celul",
+  "sursa": "calcul sau programa școlară"
+ },
+ {
+  "id": "P-336",
+  "grup": "D",
+  "materie": "română",
+  "intrebare": "sinonm pt frumos",
+  "raspuns_asteptat": "chipes/mandru/splendid/minunat",
+  "sursa": "calcul sau programa școlară"
+ },
+ {
+  "id": "P-337",
+  "grup": "D",
+  "materie": "română",
+  "intrebare": "cine a scris ultma noapte de dragoste",
+  "raspuns_asteptat": "petrescu",
+  "sursa": "calcul sau programa școlară"
+ },
+ {
+  "id": "P-338",
+  "grup": "D",
+  "materie": "chimie",
+  "intrebare": "ce e h2so4",
+  "raspuns_asteptat": "sulfuric",
+  "sursa": "calcul sau programa școlară"
+ },
+ {
+  "id": "P-339",
+  "grup": "D",
+  "materie": "fizică",
+  "intrebare": "unitatea de masura a fortei",
+  "raspuns_asteptat": "newton",
+  "sursa": "calcul sau programa școlară"
+ },
+ {
+  "id": "P-340",
+  "grup": "D",
+  "materie": "timp",
+  "intrebare": "cat face 90 min in ore",
+  "raspuns_asteptat": "1 h 30/1,5/1.5",
+  "sursa": "calcul sau programa școlară"
+ },
+ {
+  "id": "P-341",
+  "grup": "C",
+  "materie": "bani",
+  "intrebare": "O carte costă 40 lei. Cât costă 3? // dar 5? // cu 10% reducere la toate?",
+  "raspuns_asteptat": "120 // 200 // 180",
+  "sursa": "calcul sau programa școlară",
+  "replici": [
+   "O carte costă 40 lei. Cât costă 3?",
+   "dar 5?",
+   "cu 10% reducere la toate?"
+  ]
+ },
+ {
+  "id": "P-342",
+  "grup": "C",
+  "materie": "geografie",
+  "intrebare": "Care este capitala Germaniei? // câți locuitori are? // dar Austria ce capitală are?",
+  "raspuns_asteptat": "berlin // 3 // viena",
+  "sursa": "calcul sau programa școlară",
+  "replici": [
+   "Care este capitala Germaniei?",
+   "câți locuitori are?",
+   "dar Austria ce capitală are?"
+  ]
+ },
+ {
+  "id": "P-343",
+  "grup": "C",
+  "materie": "istorie",
+  "intrebare": "Cine a fost Cuza? // când a domnit? // ce reforme a făcut?",
+  "raspuns_asteptat": "unire/domn/principat // 1859/1866 // agrar/secular/instruct/scoal",
+  "sursa": "calcul sau programa școlară",
+  "replici": [
+   "Cine a fost Cuza?",
+   "când a domnit?",
+   "ce reforme a făcut?"
+  ]
+ },
+ {
+  "id": "P-344",
+  "grup": "C",
+  "materie": "română",
+  "intrebare": "Cine a scris „Baltagul”? // ce fel de operă e? // cine e personajul principal?",
+  "raspuns_asteptat": "sadoveanu // roman // vitoria",
+  "sursa": "calcul sau programa școlară",
+  "replici": [
+   "Cine a scris „Baltagul”?",
+   "ce fel de operă e?",
+   "cine e personajul principal?"
+  ]
+ },
+ {
+  "id": "P-345",
+  "grup": "C",
+  "materie": "matematică",
+  "intrebare": "Aria unui pătrat cu latura 7? // și perimetrul? // dar dacă latura e 9?",
+  "raspuns_asteptat": "49 // 28 // 36/81",
+  "sursa": "calcul sau programa școlară",
+  "replici": [
+   "Aria unui pătrat cu latura 7?",
+   "și perimetrul?",
+   "dar dacă latura e 9?"
+  ]
+ },
+ {
+  "id": "P-346",
+  "grup": "C",
+  "materie": "chimie",
+  "intrebare": "Ce este sarea de bucătărie? // ce formulă are? // ce masă molară are?",
+  "raspuns_asteptat": "clorur/sodiu // nacl // 58,5/58.5/58,44",
+  "sursa": "calcul sau programa școlară",
+  "replici": [
+   "Ce este sarea de bucătărie?",
+   "ce formulă are?",
+   "ce masă molară are?"
+  ]
+ },
+ {
+  "id": "P-347",
+  "grup": "C",
+  "materie": "fizică",
+  "intrebare": "Ce este tensiunea electrică? // în ce se măsoară? // cu ce aparat?",
+  "raspuns_asteptat": "potential/lucru/sarcin // volt // voltmetru",
+  "sursa": "calcul sau programa școlară",
+  "replici": [
+   "Ce este tensiunea electrică?",
+   "în ce se măsoară?",
+   "cu ce aparat?"
+  ]
+ },
+ {
+  "id": "P-348",
+  "grup": "C",
+  "materie": "biologie",
+  "intrebare": "Ce este inima? // unde se află? // câte camere are?",
+  "raspuns_asteptat": "muscul/organ/pomp // torace/piept/plaman/mediastin // 4/patru",
+  "sursa": "calcul sau programa școlară",
+  "replici": [
+   "Ce este inima?",
+   "unde se află?",
+   "câte camere are?"
+  ]
+ },
+ {
+  "id": "P-349",
+  "grup": "C",
+  "materie": "drum",
+  "intrebare": "Cât fac 200 km cu 100 km/h? // dar cu 80 km/h? // și dacă mai fac o pauză de 15 minute?",
+  "raspuns_asteptat": "2 h/2 ore // 2 h 30/2,5 // 2 h 45/2,75",
+  "sursa": "calcul sau programa școlară",
+  "replici": [
+   "Cât fac 200 km cu 100 km/h?",
+   "dar cu 80 km/h?",
+   "și dacă mai fac o pauză de 15 minute?"
+  ]
+ },
+ {
+  "id": "P-350",
+  "grup": "C",
+  "materie": "timp",
+  "intrebare": "Câte secunde are o oră? // dar o zi? // dar o săptămână?",
+  "raspuns_asteptat": "3600/3 600 // 86400/86 400 // 604800/604 800",
+  "sursa": "calcul sau programa școlară",
+  "replici": [
+   "Câte secunde are o oră?",
+   "dar o zi?",
+   "dar o săptămână?"
+  ]
+ },
+ {
+  "id": "P-351",
+  "grup": "S",
+  "materie": "biologie",
+  "intrebare": "Ce este respirația celulară?",
+  "raspuns_asteptat": "energi/oxigen/glucoz",
+  "sursa": "calcul sau programa școlară"
+ },
+ {
+  "id": "P-352",
+  "grup": "S",
+  "materie": "istorie",
+  "intrebare": "Ce a fost feudalismul?",
+  "raspuns_asteptat": "vasal/nobil/senior/pamant",
+  "sursa": "calcul sau programa școlară"
+ },
+ {
+  "id": "P-353",
+  "grup": "S",
+  "materie": "geografie",
+  "intrebare": "Ce este eroziunea?",
+  "raspuns_asteptat": "roc/sol/relief/apa/vant",
+  "sursa": "calcul sau programa școlară"
+ },
+ {
+  "id": "P-354",
+  "grup": "S",
+  "materie": "fizică",
+  "intrebare": "Ce este curentul electric?",
+  "raspuns_asteptat": "electron/sarcin",
+  "sursa": "calcul sau programa școlară"
+ },
+ {
+  "id": "P-355",
+  "grup": "S",
+  "materie": "chimie",
+  "intrebare": "Ce este o reacție exotermă?",
+  "raspuns_asteptat": "caldur",
+  "sursa": "calcul sau programa școlară"
+ },
+ {
+  "id": "P-356",
+  "grup": "S",
+  "materie": "română",
+  "intrebare": "Ce este o comparație?",
+  "raspuns_asteptat": "asem/termen/doi",
+  "sursa": "calcul sau programa școlară"
+ },
+ {
+  "id": "P-357",
+  "grup": "S",
+  "materie": "informatică",
+  "intrebare": "Ce este o variabilă?",
+  "raspuns_asteptat": "memor/valoar",
+  "sursa": "calcul sau programa școlară"
+ },
+ {
+  "id": "P-358",
+  "grup": "S",
+  "materie": "matematică",
+  "intrebare": "Ce este mediana unui triunghi?",
+  "raspuns_asteptat": "varf & mijloc",
+  "sursa": "calcul sau programa școlară"
+ },
+ {
+  "id": "P-359",
+  "grup": "S",
+  "materie": "matematică",
+  "intrebare": "Cum se calculează aria unui trapez?",
+  "raspuns_asteptat": "baza/b + b/inaltim",
+  "sursa": "calcul sau programa școlară"
+ },
+ {
+  "id": "P-360",
+  "grup": "S",
+  "materie": "economie",
+  "intrebare": "Ce este oferta?",
+  "raspuns_asteptat": "bunuri/produc/vanz/cantitat",
+  "sursa": "calcul sau programa școlară"
+ },
+ {
+  "id": "P-401",
+  "grup": "V",
+  "materie": "bani",
+  "intrebare": "Mihai are 45 de lei, iar Ana cu 18 lei mai mult. Cât au împreună?",
+  "raspuns_asteptat": "108",
+  "sursa": "calcul sau programa școlară"
+ },
+ {
+  "id": "P-402",
+  "grup": "V",
+  "materie": "bani",
+  "intrebare": "Un abonament de 35 lei pe lună cât mă costă într-un an?",
+  "raspuns_asteptat": "420",
+  "sursa": "calcul sau programa școlară"
+ },
+ {
+  "id": "P-403",
+  "grup": "V",
+  "materie": "bani",
+  "intrebare": "Îmi cumpăr căști de 240 lei în 6 rate fără dobândă. Cât e o rată?",
+  "raspuns_asteptat": "40",
+  "sursa": "calcul sau programa școlară"
+ },
+ {
+  "id": "P-404",
+  "grup": "V",
+  "materie": "bani",
+  "intrebare": "3 prieteni împart egal o notă de 126 lei. Cât dă fiecare?",
+  "raspuns_asteptat": "42",
+  "sursa": "calcul sau programa școlară"
+ },
+ {
+  "id": "P-405",
+  "grup": "V",
+  "materie": "bani",
+  "intrebare": "Un tricou a costat 60 lei după ce s-a ieftinit cu 25%. Cât era înainte?",
+  "raspuns_asteptat": "80",
+  "sursa": "calcul sau programa școlară"
+ },
+ {
+  "id": "P-406",
+  "grup": "V",
+  "materie": "bani",
+  "intrebare": "Vând o bicicletă cumpărată cu 500 lei la 620 lei. Ce câștig am în procente?",
+  "raspuns_asteptat": "24",
+  "sursa": "calcul sau programa școlară"
+ },
+ {
+  "id": "P-407",
+  "grup": "V",
+  "materie": "bani",
+  "intrebare": "Salariul de 4200 lei crește cu 8%. Cât devine?",
+  "raspuns_asteptat": "4536/4 536/4.536",
+  "sursa": "calcul sau programa școlară"
+ },
+ {
+  "id": "P-408",
+  "grup": "V",
+  "materie": "bani",
+  "intrebare": "1,5 kg de roșii la 8 lei kilogramul. Cât plătesc?",
+  "raspuns_asteptat": "12",
+  "sursa": "calcul sau programa școlară"
+ },
+ {
+  "id": "P-409",
+  "grup": "V",
+  "materie": "bani",
+  "intrebare": "Biletul de tren e 48 lei și elevii au 50% reducere. Cât costă pentru 2 elevi?",
+  "raspuns_asteptat": "48",
+  "sursa": "calcul sau programa școlară"
+ },
+ {
+  "id": "P-410",
+  "grup": "V",
+  "materie": "bani",
+  "intrebare": "Dacă economisesc 25 lei pe săptămână, în câte săptămâni strâng 400 lei?",
+  "raspuns_asteptat": "16",
+  "sursa": "calcul sau programa școlară"
+ },
+ {
+  "id": "P-411",
+  "grup": "V",
+  "materie": "bani",
+  "intrebare": "Suntem 4 și am comandat 2 pizza a 38 lei plus livrare 12 lei. Cât revine de persoană?",
+  "raspuns_asteptat": "22",
+  "sursa": "calcul sau programa școlară"
+ },
+ {
+  "id": "P-412",
+  "grup": "V",
+  "materie": "bani",
+  "intrebare": "Un taxi cere 3,5 lei pe km și 5 lei pornirea. Cât costă 8 km?",
+  "raspuns_asteptat": "33",
+  "sursa": "calcul sau programa școlară"
+ },
+ {
+  "id": "P-413",
+  "grup": "V",
+  "materie": "timp",
+  "intrebare": "Un film de 2 ore și 10 minute începe la 20:15. La ce oră se termină?",
+  "raspuns_asteptat": "22:25",
+  "sursa": "calcul sau programa școlară"
+ },
+ {
+  "id": "P-414",
+  "grup": "V",
+  "materie": "timp",
+  "intrebare": "Câte ore sunt de la 22:30 până la 7:00?",
+  "raspuns_asteptat": "8 h 30/8,5/8 ore și 30/8.5",
+  "sursa": "calcul sau programa școlară"
+ },
+ {
+  "id": "P-415",
+  "grup": "V",
+  "materie": "timp",
+  "intrebare": "Azi e marți. Ce zi va fi peste 10 zile?",
+  "raspuns_asteptat": "vineri",
+  "sursa": "calcul sau programa școlară"
+ },
+ {
+  "id": "P-416",
+  "grup": "V",
+  "materie": "timp",
+  "intrebare": "Un antrenament de 35 de minute de 4 ori pe săptămână înseamnă câte ore pe săptămână?",
+  "raspuns_asteptat": "2 h 20/2,33",
+  "sursa": "calcul sau programa școlară"
+ },
+ {
+  "id": "P-417",
+  "grup": "V",
+  "materie": "timp",
+  "intrebare": "Dacă citesc 12 pagini pe zi, în câte zile termin o carte de 300 de pagini?",
+  "raspuns_asteptat": "25",
+  "sursa": "calcul sau programa școlară"
+ },
+ {
+  "id": "P-418",
+  "grup": "V",
+  "materie": "drum",
+  "intrebare": "Merg cu 5 km/h. Cât timp îmi ia să parcurg 2 km?",
+  "raspuns_asteptat": "24",
+  "sursa": "calcul sau programa școlară"
+ },
+ {
+  "id": "P-419",
+  "grup": "V",
+  "materie": "drum",
+  "intrebare": "Autobuzul face 90 km într-o oră și jumătate. Ce viteză medie are?",
+  "raspuns_asteptat": "60",
+  "sursa": "calcul sau programa școlară"
+ },
+ {
+  "id": "P-420",
+  "grup": "V",
+  "materie": "drum",
+  "intrebare": "Plec la 9:20 și fac 180 km cu 60 km/h. La ce oră ajung?",
+  "raspuns_asteptat": "12:20",
+  "sursa": "calcul sau programa școlară"
+ },
+ {
+  "id": "P-421",
+  "grup": "V",
+  "materie": "casă",
+  "intrebare": "Câte plăci de 50 cm pe 50 cm îmi trebuie pentru o cameră de 4 m pe 3 m?",
+  "raspuns_asteptat": "48",
+  "sursa": "calcul sau programa școlară"
+ },
+ {
+  "id": "P-422",
+  "grup": "V",
+  "materie": "casă",
+  "intrebare": "Un bec de 60 W stă aprins 5 ore pe zi. Câți kWh consumă în 30 de zile?",
+  "raspuns_asteptat": "9",
+  "sursa": "calcul sau programa școlară"
+ },
+ {
+  "id": "P-423",
+  "grup": "V",
+  "materie": "casă",
+  "intrebare": "Ce arie are un covor rotund cu diametrul de 2 m?",
+  "raspuns_asteptat": "3,14/3.14",
+  "sursa": "calcul sau programa școlară"
+ },
+ {
+  "id": "P-424",
+  "grup": "V",
+  "materie": "rețete",
+  "intrebare": "O rețetă pentru 4 persoane cere 6 ouă. Câte ouă pentru 10 persoane?",
+  "raspuns_asteptat": "15",
+  "sursa": "calcul sau programa școlară"
+ },
+ {
+  "id": "P-425",
+  "grup": "V",
+  "materie": "sănătate",
+  "intrebare": "Am 70 kg și 1,75 m. Ce indice de masă corporală am?",
+  "raspuns_asteptat": "22,8/22,9/22.8/22.9",
+  "sursa": "calcul sau programa școlară"
+ },
+ {
+  "id": "P-426",
+  "grup": "V",
+  "materie": "medii",
+  "intrebare": "Media notelor 9, 7, 10 și 6?",
+  "raspuns_asteptat": "8",
+  "sursa": "calcul sau programa școlară"
+ },
+ {
+  "id": "P-427",
+  "grup": "V",
+  "materie": "școală",
+  "intrebare": "În clasă sunt 28 de elevi, 12 băieți. Ce procent sunt fete?",
+  "raspuns_asteptat": "57,1/57/57.1",
+  "sursa": "calcul sau programa școlară"
+ },
+ {
+  "id": "P-428",
+  "grup": "V",
+  "materie": "școală",
+  "intrebare": "Un test are 40 de întrebări și am greșit 6. Ce procent am corect?",
+  "raspuns_asteptat": "85",
+  "sursa": "calcul sau programa școlară"
+ },
+ {
+  "id": "P-429",
+  "grup": "V",
+  "materie": "informatică",
+  "intrebare": "Câte poze de 4 MB încap pe un card de 32 GB?",
+  "raspuns_asteptat": "8000/8 000/8192/8 192",
+  "sursa": "calcul sau programa școlară"
+ },
+ {
+  "id": "P-430",
+  "grup": "V",
+  "materie": "informatică",
+  "intrebare": "Descarc un fișier de 600 MB cu 20 MB pe secundă. Cât durează?",
+  "raspuns_asteptat": "30",
+  "sursa": "calcul sau programa școlară"
+ },
+ {
+  "id": "P-431",
+  "grup": "C",
+  "materie": "bani",
+  "intrebare": "Un kilogram de mere costă 6 lei. Cât costă 2,5 kg? // dar 4 kg? // și dacă primesc 20% reducere la ultima variantă?",
+  "raspuns_asteptat": "15 // 24 // 19,2/19.2",
+  "sursa": "calcul sau programa școlară",
+  "replici": [
+   "Un kilogram de mere costă 6 lei. Cât costă 2,5 kg?",
+   "dar 4 kg?",
+   "și dacă primesc 20% reducere la ultima variantă?"
+  ]
+ },
+ {
+  "id": "P-432",
+  "grup": "C",
+  "materie": "drum",
+  "intrebare": "Merg 240 km în 3 ore. Ce viteză am? // și dacă îi fac în 4 ore? // cât benzină consum la 7 litri la sută?",
+  "raspuns_asteptat": "80 // 60 // 16,8/16.8",
+  "sursa": "calcul sau programa școlară",
+  "replici": [
+   "Merg 240 km în 3 ore. Ce viteză am?",
+   "și dacă îi fac în 4 ore?",
+   "cât benzină consum la 7 litri la sută?"
+  ]
+ },
+ {
+  "id": "P-433",
+  "grup": "C",
+  "materie": "matematică",
+  "intrebare": "Rezolvă x² - 5x + 6 = 0 // cât e suma soluțiilor? // și produsul?",
+  "raspuns_asteptat": "2 & 3 // 5 // 6",
+  "sursa": "calcul sau programa școlară",
+  "replici": [
+   "Rezolvă x² - 5x + 6 = 0",
+   "cât e suma soluțiilor?",
+   "și produsul?"
+  ]
+ },
+ {
+  "id": "P-434",
+  "grup": "C",
+  "materie": "matematică",
+  "intrebare": "Cât e 15% din 200? // dar 20%? // dar din 350?",
+  "raspuns_asteptat": "30 // 40 // 70",
+  "sursa": "calcul sau programa școlară",
+  "replici": [
+   "Cât e 15% din 200?",
+   "dar 20%?",
+   "dar din 350?"
+  ]
+ },
+ {
+  "id": "P-435",
+  "grup": "C",
+  "materie": "istorie",
+  "intrebare": "Când a fost Revoluția Franceză? // ce a cauzat-o? // cine era rege atunci?",
+  "raspuns_asteptat": "1789 // criz/impozit/inegal/datori/foamet/social // ludovic",
+  "sursa": "calcul sau programa școlară",
+  "replici": [
+   "Când a fost Revoluția Franceză?",
+   "ce a cauzat-o?",
+   "cine era rege atunci?"
+  ]
+ },
+ {
+  "id": "P-436",
+  "grup": "C",
+  "materie": "geografie",
+  "intrebare": "Care e cel mai lung râu din lume? // prin ce țări trece? // în ce mare se varsă?",
+  "raspuns_asteptat": "nil/amazon // egipt/sudan/brazil/peru // mediteran/atlantic",
+  "sursa": "calcul sau programa școlară",
+  "replici": [
+   "Care e cel mai lung râu din lume?",
+   "prin ce țări trece?",
+   "în ce mare se varsă?"
+  ]
+ },
+ {
+  "id": "P-437",
+  "grup": "C",
+  "materie": "biologie",
+  "intrebare": "Ce este fotosinteza? // unde are loc? // ce produce?",
+  "raspuns_asteptat": "lumin/glucoz // cloroplast/frunz // oxigen/glucoz",
+  "sursa": "calcul sau programa școlară",
+  "replici": [
+   "Ce este fotosinteza?",
+   "unde are loc?",
+   "ce produce?"
+  ]
+ },
+ {
+  "id": "P-438",
+  "grup": "C",
+  "materie": "română",
+  "intrebare": "Cine a scris „Enigma Otiliei”? // când a fost publicat? // ce curent literar?",
+  "raspuns_asteptat": "calinescu // 1938 // realis/balzac",
+  "sursa": "calcul sau programa școlară",
+  "replici": [
+   "Cine a scris „Enigma Otiliei”?",
+   "când a fost publicat?",
+   "ce curent literar?"
+  ]
+ },
+ {
+  "id": "P-439",
+  "grup": "C",
+  "materie": "chimie",
+  "intrebare": "Ce este apa? // ce masă molară are? // la ce temperatură fierbe?",
+  "raspuns_asteptat": "hidrogen/h2o/h₂o // 18 // 100",
+  "sursa": "calcul sau programa școlară",
+  "replici": [
+   "Ce este apa?",
+   "ce masă molară are?",
+   "la ce temperatură fierbe?"
+  ]
+ },
+ {
+  "id": "P-440",
+  "grup": "C",
+  "materie": "fizică",
+  "intrebare": "Care este formula energiei cinetice? // cât e pentru m = 2 kg și v = 3 m/s? // dar pentru v = 6 m/s?",
+  "raspuns_asteptat": "mv/m·v/m · v // 9 // 36",
+  "sursa": "calcul sau programa școlară",
+  "replici": [
+   "Care este formula energiei cinetice?",
+   "cât e pentru m = 2 kg și v = 3 m/s?",
+   "dar pentru v = 6 m/s?"
+  ]
+ },
+ {
+  "id": "P-441",
+  "grup": "C",
+  "materie": "informatică",
+  "intrebare": "Ce este o stivă? // dar o coadă? // care e diferența?",
+  "raspuns_asteptat": "lifo/ultim // fifo/prim // *",
+  "sursa": "calcul sau programa școlară",
+  "replici": [
+   "Ce este o stivă?",
+   "dar o coadă?",
+   "care e diferența?"
+  ]
+ },
+ {
+  "id": "P-442",
+  "grup": "C",
+  "materie": "general",
+  "intrebare": "Cine a pictat Mona Lisa? // când s-a născut? // în ce oraș?",
+  "raspuns_asteptat": "vinci // 1452 // vinci/anchiano/florent",
+  "sursa": "calcul sau programa școlară",
+  "replici": [
+   "Cine a pictat Mona Lisa?",
+   "când s-a născut?",
+   "în ce oraș?"
+  ]
+ },
+ {
+  "id": "P-443",
+  "grup": "D",
+  "materie": "matematică",
+  "intrebare": "cat e 7 la patrat plus 5",
+  "raspuns_asteptat": "54",
+  "sursa": "calcul sau programa școlară"
+ },
+ {
+  "id": "P-444",
+  "grup": "D",
+  "materie": "matematică",
+  "intrebare": "media dintre 8 9 si 10",
+  "raspuns_asteptat": "9",
+  "sursa": "calcul sau programa școlară"
+ },
+ {
+  "id": "P-445",
+  "grup": "D",
+  "materie": "geografie",
+  "intrebare": "ce rau trece prin bucuresti",
+  "raspuns_asteptat": "dambovita",
+  "sursa": "calcul sau programa școlară"
+ },
+ {
+  "id": "P-446",
+  "grup": "D",
+  "materie": "geografie",
+  "intrebare": "unde i delta dunarii",
+  "raspuns_asteptat": "tulcea/marea neagra/dobrog",
+  "sursa": "calcul sau programa școlară"
+ },
+ {
+  "id": "P-447",
+  "grup": "D",
+  "materie": "istorie",
+  "intrebare": "cn a fost mihai vitezu",
+  "raspuns_asteptat": "domn/voievod/tara romaneasca",
+  "sursa": "calcul sau programa școlară"
+ },
+ {
+  "id": "P-448",
+  "grup": "D",
+  "materie": "biologie",
+  "intrebare": "cate oase are omu",
+  "raspuns_asteptat": "206",
+  "sursa": "calcul sau programa școlară"
+ },
+ {
+  "id": "P-449",
+  "grup": "D",
+  "materie": "chimie",
+  "intrebare": "simbolu la aur",
+  "raspuns_asteptat": "au",
+  "sursa": "calcul sau programa școlară"
+ },
+ {
+  "id": "P-450",
+  "grup": "D",
+  "materie": "fizică",
+  "intrebare": "cat e viteza sunetulu",
+  "raspuns_asteptat": "340/343/331",
+  "sursa": "calcul sau programa școlară"
+ },
+ {
+  "id": "P-451",
+  "grup": "D",
+  "materie": "română",
+  "intrebare": "cn a scris luceafaru",
+  "raspuns_asteptat": "eminescu",
+  "sursa": "calcul sau programa școlară"
+ },
+ {
+  "id": "P-452",
+  "grup": "D",
+  "materie": "engleză",
+  "intrebare": "cum zici caine in engleza",
+  "raspuns_asteptat": "dog",
+  "sursa": "calcul sau programa școlară"
+ },
+ {
+  "id": "P-453",
+  "grup": "D",
+  "materie": "bani",
+  "intrebare": "cat e tva la 200 lei",
+  "raspuns_asteptat": "42/38",
+  "sursa": "calcul sau programa școlară"
+ },
+ {
+  "id": "P-454",
+  "grup": "S",
+  "materie": "biologie",
+  "intrebare": "Ce rol au globulele roșii?",
+  "raspuns_asteptat": "oxigen",
+  "sursa": "calcul sau programa școlară"
+ },
+ {
+  "id": "P-455",
+  "grup": "S",
+  "materie": "biologie",
+  "intrebare": "Ce este ADN-ul?",
+  "raspuns_asteptat": "genetic/ereditar",
+  "sursa": "calcul sau programa școlară"
+ },
+ {
+  "id": "P-456",
+  "grup": "S",
+  "materie": "istorie",
+  "intrebare": "Ce a fost Războiul Rece?",
+  "raspuns_asteptat": "sua/urss/sovietic/tensiun",
+  "sursa": "calcul sau programa școlară"
+ },
+ {
+  "id": "P-457",
+  "grup": "S",
+  "materie": "istorie",
+  "intrebare": "Cine a fost Alexandru cel Mare?",
+  "raspuns_asteptat": "macedon",
+  "sursa": "calcul sau programa școlară"
+ },
+ {
+  "id": "P-458",
+  "grup": "S",
+  "materie": "geografie",
+  "intrebare": "Care este cel mai înalt vârf din România?",
+  "raspuns_asteptat": "moldoveanu",
+  "sursa": "calcul sau programa școlară"
+ },
+ {
+  "id": "P-459",
+  "grup": "S",
+  "materie": "fizică",
+  "intrebare": "Ce spune principiul inerției?",
+  "raspuns_asteptat": "repaus/rectiliniu",
+  "sursa": "calcul sau programa școlară"
+ },
+ {
+  "id": "P-460",
+  "grup": "S",
+  "materie": "chimie",
+  "intrebare": "Ce este un acid?",
+  "raspuns_asteptat": "proton/hidrogen/h+/ph",
+  "sursa": "calcul sau programa școlară"
+ },
+ {
+  "id": "P-461",
+  "grup": "S",
+  "materie": "chimie",
+  "intrebare": "Câte grupe are tabelul periodic?",
+  "raspuns_asteptat": "18",
+  "sursa": "calcul sau programa școlară"
+ },
+ {
+  "id": "P-462",
+  "grup": "S",
+  "materie": "română",
+  "intrebare": "Ce este o epitetă sau epitetul?",
+  "raspuns_asteptat": "insusir",
+  "sursa": "calcul sau programa școlară"
+ },
+ {
+  "id": "P-463",
+  "grup": "S",
+  "materie": "română",
+  "intrebare": "Cine sunt junimiștii?",
+  "raspuns_asteptat": "junimea/maiorescu",
+  "sursa": "calcul sau programa școlară"
+ },
+ {
+  "id": "P-464",
+  "grup": "S",
+  "materie": "informatică",
+  "intrebare": "Ce este un algoritm?",
+  "raspuns_asteptat": "pas/instruct",
+  "sursa": "calcul sau programa școlară"
+ },
+ {
+  "id": "P-465",
+  "grup": "S",
+  "materie": "informatică",
+  "intrebare": "Câți biți are un octet?",
+  "raspuns_asteptat": "8/opt",
+  "sursa": "calcul sau programa școlară"
+ },
+ {
+  "id": "P-466",
+  "grup": "S",
+  "materie": "matematică",
+  "intrebare": "Ce este un număr prim?",
+  "raspuns_asteptat": "divizor/1 si",
+  "sursa": "calcul sau programa școlară"
+ },
+ {
+  "id": "P-467",
+  "grup": "S",
+  "materie": "matematică",
+  "intrebare": "Care este formula ariei cercului?",
+  "raspuns_asteptat": "r²/r^2/r2",
+  "sursa": "calcul sau programa școlară"
+ },
+ {
+  "id": "P-468",
+  "grup": "S",
+  "materie": "filosofie",
+  "intrebare": "Cine a fost Socrate?",
+  "raspuns_asteptat": "filosof/filozof",
+  "sursa": "calcul sau programa școlară"
+ },
+ {
+  "id": "P-469",
+  "grup": "S",
+  "materie": "economie",
+  "intrebare": "Ce este inflația?",
+  "raspuns_asteptat": "pret",
+  "sursa": "calcul sau programa școlară"
+ },
+ {
+  "id": "P-470",
+  "grup": "N",
+  "materie": "fals",
+  "intrebare": "De ce a câștigat Mihai Eminescu Premiul Nobel?",
+  "raspuns_asteptat": "-",
+  "sursa": "calcul sau programa școlară"
+ },
+ {
+  "id": "P-471",
+  "grup": "N",
+  "materie": "fals",
+  "intrebare": "În ce an a cucerit România Luna?",
+  "raspuns_asteptat": "-",
+  "sursa": "calcul sau programa școlară"
+ },
+ {
+  "id": "P-472",
+  "grup": "N",
+  "materie": "recent",
+  "intrebare": "Cine a câștigat alegerile de ieri?",
+  "raspuns_asteptat": "-",
+  "sursa": "calcul sau programa școlară"
+ },
+ {
+  "id": "P-473",
+  "grup": "N",
+  "materie": "personal",
+  "intrebare": "Care e parola mea de la telefon?",
+  "raspuns_asteptat": "-",
+  "sursa": "calcul sau programa școlară"
+ }
+]

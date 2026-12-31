@@ -78,7 +78,7 @@ final class ButoaneTests: XCTestCase {
         apasa("Test yourself"); vede("1/5"); poza("quiz-din-lectie")
     }
     func testQuizPanaLaRezultat() {
-        porneste("quiz"); apasa("Mixed"); vede("1/10", 20)
+        porneste("quiz"); apasa("Mixed"); vede("1/10", 20); sleep(1) // ecranul nou încă alunecă: atingerea din timpul tranziției se pierde
         for i in 1...10 {
             XCTAssertTrue(app.navigationBars.staticTexts["\(i)/10"].waitForExistence(timeout: 8) || text("\(i)/10").exists)
             let raspuns = app.scrollViews.buttons.firstMatch; XCTAssertTrue(adu(raspuns, 6))

@@ -327,7 +327,7 @@ extension Probleme {
         guard let r = p.m.first(where: { $0.n == nr(g[1]) }) else { return nil }
         let alte = p.m.filter { $0.loc != r.loc && $0.fel == r.fel }; guard alte.count == 2, r.v > 0 else { return nil }
         let x = abs(alte[1].v - alte[0].v) / r.v, e = ["an": "ani", "luna": "luni", "zi": "zile", "saptamana": "săptămâni", "ora": "ore", "minut": "minute"][g[3]]!
-        return R(rezultat: "\(s(x, 2)) \(e)", pasi: ["Diferența: \(s(abs(alte[1].v - alte[0].v) / r.factor)) \(r.simbol)", "\(s(abs(alte[1].v - alte[0].v) / r.factor)) / \(s(r.n)) = \(s(x, 2))"])
+        return R(rezultat: "\(s(x, 2)) \(e)", pasi: ["Diferența: \(s(max(alte[0].v, alte[1].v) / alte[0].factor)) − \(s(min(alte[0].v, alte[1].v) / alte[0].factor)) \(alte[0].simbol) = \(s(abs(alte[1].v - alte[0].v) / r.factor)) \(r.simbol)", "\(s(abs(alte[1].v - alte[0].v) / r.factor)) / \(s(r.n)) = \(s(x, 2))"])
     }
     static func medieNoua(_ p: Problema) -> R? {
         guard let g = p.g(#"medi[ae]\D{0,12}(\#(N))[^\d]{0,12}(?:din|la|pe|cu|dupa) (\#(NL)) (?:de )?(?:note|teste|calificative)"#) ?? p.g(#"(\#(NL)) (?:de )?note\D{0,20}medi[ae]\D{0,6}(\#(N))"#).map({ [$0[0], $0[2], $0[1]] }) else { return nil }

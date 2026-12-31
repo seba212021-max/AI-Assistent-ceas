@@ -14,7 +14,7 @@ struct Atribut {
 
     static let toate: [Atribut] = [
         .init(cere: #"\bdensitat\w+( populatiei)?"#, campuri: ["Densitate"]),
-        .init(cere: #"\bpopulati\w+|\bcati (?:locuitori|oameni)( (?:are|traiesc|locuiesc|sunt))?|\bnumarul de locuitori"#, campuri: ["Populație", "Populație (estimare)"], alaturi: ["Recensământ"], propozitie: #"\d.*locuitori|populați.*\d{3}"#),
+        .init(cere: #"\bpopulati\w+|\bcati (?:locuitori|oameni)( (?:are|traiesc|locuiesc|sunt))?|\bnumarul de locuitori"#, campuri: ["Populație", "Populație (estimare)"], alaturi: ["Recensământ"], propozitie: #"\d[\d.,]* (?:de )?(?:(?:milioane|mii) (?:de )?)?(?:locuitori|oameni|persoane)|populați[^.]*?\d[\d,.]* (?:de )?(?:milioane|mii)|populați[^.]*?\d{1,3}(?:[. ]\d{3})+"#),
         .init(cere: #"\bsuprafat\w+|\bcat de (?:mare|intins\w*)\b"#, campuri: ["Suprafață (km²)", "Suprafață", "Diametru", "Rază"], propozitie: #"suprafaț.*\d"#),
         .init(cere: #"\b(?:la ce )?altitudin\w+|\bla ce inaltime\b"#, campuri: ["Altitudine (m)", "Înălțime"], propozitie: #"altitudin.*\d"#),
         .init(cere: #"\binaltime\w*|\bcat de inalt\w*"#, campuri: ["Înălțime", "Altitudine (m)"], propozitie: #"(?:înălțime|altitudine|înalt).*\d+.{0,12}\bm|\d+.{0,12}\bm.*(?:înălțime|înalt)"#),
@@ -23,7 +23,7 @@ struct Atribut {
         .init(cere: #"\b(?:de )?unde izvora\w+|\bizvorul\b"#, campuri: ["Izvor"], alaturi: ["Altitudinea izvorului (m)"], propozitie: #"izvor(?:ăște|ul|ește|asc)"#, inainte: ["raul"]),
         .init(cere: #"\b(?:in ce|unde) se varsa\b"#, campuri: ["Vărsare"], propozitie: #"se varsă|vărsare"#, inainte: ["raul"]),
         .init(cere: #"\bmoned\w+"#, campuri: ["Moneda"], propozitie: #"moned"#),
-        .init(cere: #"\bce limba (?:oficiala|se vorbeste)|\blimb\w+ oficial\w+"#, campuri: ["Limbi oficiale"], propozitie: #"limb[aăi]\w* oficial"#),
+        .init(cere: #"\b(?:in )?ce limb[ai] (?:oficial\w+|se vorbe\w+|vorbe\w+(?: oamenii| lumea)?)(?: acolo)?|\blimb\w+ oficial\w+"#, campuri: ["Limbi oficiale"], propozitie: #"limb[aăi]\w* oficial"#),
         .init(cere: #"\bcapital[ae]\b"#, campuri: ["Capitala"], propozitie: #"capital[aă]"#),
         .init(cere: #"\bimnul\b"#, campuri: ["Imn"]),
         .init(cere: Atribut.functie("presedint(?:e|ele)"), campuri: ["Președinte"], inainte: ["republica"]),
@@ -34,7 +34,7 @@ struct Atribut {
         .init(cere: #"\b(?:cand|in ce an|in ce data) (?:s-a|s a|a fost|e|este) nascut\w*|\bdata nasterii"#, campuri: ["Data nașterii"], alaturi: ["Locul nașterii"], propozitie: #"(?:\bn\. |născut).*\d{3,4}"#),
         .init(cere: #"\bunde a (?:murit|decedat)|\blocul (?:mortii|decesului)"#, campuri: ["Locul decesului"], propozitie: #"\bd\. |murit|decedat|încetat din viață"#),
         .init(cere: #"\b(?:cand|in ce an) a (?:murit|decedat)|\bdata (?:mortii|decesului)"#, campuri: ["Data decesului"], alaturi: ["Locul decesului"], propozitie: #"(?:\bd\. |a murit|decedat|încetat din viață|asasinat|ucis).*\d{3,4}|\d{4}.*(?:a murit|decedat|încetat din viață|asasinat|ucis)"#),
-        .init(cere: #"\b(?:cand|in ce ani|cat timp) a (?:domnit|condus)|\bdomni\w+"#, campuri: ["Domnie"], propozitie: #"domn(?:it|ie).*\d{3,4}"#),
+        .init(cere: #"\b(?:pana cand|de cand|cand|in ce ani|cat timp|cat) a (?:domnit|condus)|\bdomni\w+"#, campuri: ["Domnie"], propozitie: #"domn(?:it|ie).*\d{3,4}"#),
         .init(cere: #"\bcine (?:a|e|este) (?:regizat|regizor\w*)|\bregizorul\b"#, campuri: ["Regizor"], propozitie: #"regiz"#, feluri: ["film", "serial"]),
         .init(cere: #"\bcine (?:joaca|a jucat) in\b|\bactorii (?:din)?"#, campuri: ["Distribuție"], feluri: ["film", "serial"]),
         .init(cere: #"\bcine (?:a scris|e autorul|este autorul)|\bautorul\b"#, campuri: ["Autor"], propozitie: #"scris[aăe]? de|autor"#, feluri: ["roman", "carte", "piesa", "nuvela", "poezie"]),
@@ -54,6 +54,7 @@ struct Atribut {
         .init(cere: #"\braza\b"#, campuri: ["Rază"], propozitie: #"raz[aă].*\d.{0,14}\b(?:km|m)\b"#),
         .init(cere: #"\bcati sateliti( are)?"#, campuri: ["Sateliți"], propozitie: #"\d+.{0,20}(?:sateliți|luni)"#),
         .init(cere: #"\b(?:prima )?atestare\w*|\bcand a fost atestat\w*"#, campuri: ["Prima atestare"], propozitie: #"atest.*\d{3,4}"#),
+        .init(cere: #"^\W*(?:in ce (?:tara|continent|munti|judet|parte a lumii|ocean) |pe unde |unde )(?:e|este|se afla|se gaseste|e situat\w*|este situat\w*|vine|cade)\b"#, campuri: ["Localizare", "Țară", "Țara", "Județ", "Continent"], alaturi: ["Județ"], propozitie: #"\b(?:situat|se află|aflat|localizat|se găsește|se întinde|din (?:nord|sud|est|vest|centr)|munți)"#),
     ]
     /// Cuvinte care pot sta între însușire și subiect fără să facă parte din numele lui.
     static let trecatoare: Set<String> = ["are", "oraș", "oras", "orasul", "orasului", "tara", "tarii", "raul", "raului", "fluviul", "fluviului", "lacul", "lacului", "muntele", "varful", "varfului", "planeta", "planetei", "filmul", "filmului", "cartea", "cartii", "romanul", "romanului", "seria", "compania", "firma", "limbajul", "metalul", "elementul", "chimic", "chimica", "oficiala", "oficial", "totala", "total", "cate", "cat", "cum", "care", "ce", "la", "care", "km", "metri", "locuitori"]

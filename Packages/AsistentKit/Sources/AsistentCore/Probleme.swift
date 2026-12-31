@@ -30,6 +30,9 @@ public enum Probleme {
 
     struct Problema {
         let brut: String, t: String, m: [Marime]
+        /// Același enunț cu numerele scrise altfel (`normal`), pentru regulile din `cuvinte`.
+        init(_ t: String, brut: String) { self.init(t); self = Problema(brut: brut, t: self.t, m: m) }
+        private init(brut: String, t: String, m: [Marime]) { self.brut = brut; self.t = t; self.m = m }
         init(_ q: String) {
             brut = q.replacingOccurrences(of: "²", with: "^2").replacingOccurrences(of: "³", with: "^3").replacingOccurrences(of: "\u{00A0}", with: " ").replacingOccurrences(of: "\u{202F}", with: " ").replacingOccurrences(of: "−", with: "-")
             t = Text.faraDiacritice(brut).lowercased()
@@ -75,15 +78,34 @@ public enum Probleme {
         var r: [String] = []; if z > 0 { r.append(z == 1 ? "o zi" : "\(z) zile") }; if h > 0 { r.append("\(h) h") }; if m > 0 { r.append("\(m) min") }; if x > 0, z == 0, h == 0 { r.append("\(x) s") }
         return r.joined(separator: " ")
     }
+    /// Numerele cu unitate din problemă care nu apar nicăieri în rezolvare. O problemă rezolvată fără un procent sau un preț din enunț are, aproape sigur, rezultatul greșit.
+    static func nefolosite(_ q: String, _ r: RezultatCalcul) -> [String] {
+        let p = Problema(normal(Problema(q).t)); guard p.m.contains(where: { !$0.fel.isEmpty && $0.simbol != "" }), q.split(separator: " ").count > 6 else { return [] }
+        let t = ([r.rezultat] + r.pasi).joined(separator: " ").replacingOccurrences(of: "\u{202F}", with: " ").replacingOccurrences(of: "\u{00A0}", with: " ")
+        let re = try! NSRegularExpression(pattern: #"\d{1,3}(?:[. ]\d{3})+(?:,\d+)?(?!\d)|\d+(?:[.,]\d+)?"#)
+        var are: [Double] = []
+        for x in re.matches(in: t, range: NSRange(t.startIndex..., in: t)) { are.append(nr(String(t[Range(x.range, in: t)!]))) }
+        for z in t.components(separatedBy: " ") where z.contains("⁄") || z.contains("/") { let k = z.split(whereSeparator: { "/⁄".contains($0) }).map { nr(String($0)) }; if k.count == 2, k[1] != 0 { are.append(k[0] / k[1]) } }
+        // durate scrise „2 h 18 min”
+        for x in try! NSRegularExpression(pattern: #"(\d+) (?:h|min) (\d+) (?:min|s)\b"#).matches(in: t, range: NSRange(t.startIndex..., in: t)) { are.append(nr(String(t[Range(x.range(at: 1), in: t)!])) * 60 + nr(String(t[Range(x.range(at: 2), in: t)!]))) }
+        let scari: [Double] = [1, 100, 1000, 60, 3600, 3.6, 10, 1e6, 1e9, 24, 7, 12, 30, 2].flatMap { [$0, 1 / $0] }
+        return p.m.filter { x in
+            guard x.n.isFinite, x.n != 1, !x.fel.isEmpty else { return false }
+            var c = scari.map { x.n * $0 } + [x.n * x.n]; if x.fel == "procent" { c += [1 + x.v, 1 - x.v, 100 - x.n, 100 + x.n] }
+            return !c.contains { y in are.contains { abs($0 - y) <= 2e-3 * max(abs(y), 1e-9) } }
+        }.map { s($0.n) + ($0.simbol == "%" ? "%" : $0.simbol.isEmpty ? "" : " " + $0.simbol) }
+    }
     typealias R = RezultatCalcul
 
     public static func rezolva(_ q: String) -> RezultatCalcul? {
-        guard q.contains(where: \.isNumber) || q.contains("→") || q.contains("->") || q.contains("anagrame") || q.contains("izomeri") || q.contains(where: \.isUppercase) else { return nil }
-        let p = Problema(q)
-        if let r = scoala(p) ?? cotidian(p) { return r }
+        guard q.contains(where: \.isNumber) || q.contains("→") || q.contains("->") || q.contains("anagrame") || q.contains("izomeri") || q.contains(where: \.isUppercase) || Text.faraDiacritice(q).range(of: #"(?i)fahr|celsius|kelvin|molar|jumatat|sfert|treim|electron|cate zile|atomic|simbol|unitat|masoar|masuram|\binch|\btol\b|\bmil[ae]\b|\bcati (?:cm|km|m)\b"#, options: .regularExpression) != nil else { return nil }
+        // întâi regula care folosește toate numerele din enunț; dacă niciuna nu o face, prima găsită (iar `nefolosite` o oprește mai departe)
+        let p = Problema(q), n = Problema(normal(p.t), brut: p.brut); var rezerva: R?
+        func bun(_ r: R?) -> R? { guard let r else { return nil }; if nefolosite(q, r).isEmpty { return r }; rezerva = rezerva ?? r; return nil }
+        if let r = bun(cuvinte(n)) ?? bun(scoala(p)) ?? bun(cotidian(p)) { return r }
         for f in [ecuatieChimica, ph, stoechiometrie, gaze, incrucisare, legatDeX, adn, complement, numarare, zile, ore, rate, tva, dobanda, inflatie, elasticitate, bacsis, reduceri, vopsea, rotunde, drum, curent, descarcare, medie, harta,
-                  cadere, rezistente, carnot, optica, franare, foton, injumatatire, oscilatii, energie, mase, miscare, regulaDeTrei] { if let r = f(p) { return r } }
-        return nil
+                  cadere, rezistente, carnot, optica, franare, foton, injumatatire, oscilatii, energie, mase, miscare, regulaDeTrei] { if let r = bun(f(p)) { return r } }
+        return rezerva
     }
 
     // MARK: Bani
@@ -96,7 +118,13 @@ public enum Probleme {
         return R(rezultat: d >= 0 ? "\(bani(d, pret.simbol)) în plus" : "\(bani(-d, pret.simbol)) în minus", pasi: ["În rate: \(s(n)) · \(s(x)) = \(bani(tot, pret.simbol))", "\(s(tot)) − \(s(pret.v)) = \(bani(d, pret.simbol)), adică \(s(d / pret.v * 100, 1))% din preț"])
     }
     static func tva(_ p: Problema) -> R? {
-        guard p.are("tva"), let c = p.una("procent"), let x = p.una("bani") else { return nil }
+        guard p.are("\\btva"), let x = p.una("bani") else { return nil }
+        // fără cotă în întrebare: cea standard, spusă pe față
+        guard let c = p.una("procent") else {
+            guard p.m.count == 1, p.are(#"\bcat\b|\bce tva|^tva"#), !p.are("redus") else { return nil }
+            if p.are(#"includ|inclus|fara tva"#) { let f = x.v / 1.21; return R(rezultat: "TVA \(bani(x.v - f, x.simbol)), preț fără TVA \(bani(f, x.simbol))", pasi: ["Cu cota standard de 21%, în vigoare din august 2025: \(s(x.v)) / 1,21 = \(bani(f, x.simbol))"]) }
+            return R(rezultat: "\(bani(x.v * 0.21, x.simbol)) TVA, în total \(bani(x.v * 1.21, x.simbol))", pasi: ["Cota standard este 21%, în vigoare din august 2025.", "21% din \(s(x.v)) = \(bani(x.v * 0.21, x.simbol))"])
+        }
         let k = 1 + c.v
         if p.are(#"includ|inclus|cu tva\b.*(?:fara|cat e tva)|contine"#) && !p.are(#"fara tva.*cu tva"#) {
             let f = x.v / k; return R(rezultat: "\(bani(f, x.simbol)) fără TVA", pasi: ["Prețul cu TVA = preț fără TVA · \(s(k))", "\(s(x.v)) / \(s(k)) = \(bani(f, x.simbol)); TVA = \(bani(x.v - f, x.simbol))"])
@@ -129,8 +157,9 @@ public enum Probleme {
         let i = (p.t as NSString).range(of: "cerere").location; guard i != NSNotFound else { return nil }
         let pretPrimul = p.g(#"pret"#).map { _ in (p.t as NSString).range(of: "pret").location < i } ?? true
         let (pr, ce) = pretPrimul ? (c[0], c[1]) : (c[1], c[0])
-        let e = (semn(p, ce, dupa: pretPrimul ? pr.loc + 3 : 0) ?? -1) * ce.v / ((semn(p, pr, dupa: pretPrimul ? 0 : ce.loc + 3) ?? 1) * pr.v)
-        return R(rezultat: s(e), pasi: ["E = variația cererii / variația prețului = \(s(e))", abs(e) > 1 ? "|E| > 1: cererea este elastică." : abs(e) < 1 ? "|E| < 1: cererea este inelastică." : "|E| = 1: elasticitate unitară."])
+        func semnul(_ x: Marime) -> Double { x.loc == ce.loc ? semn(p, ce, dupa: pretPrimul ? pr.loc + 3 : 0) ?? -1 : semn(p, pr, dupa: pretPrimul ? 0 : ce.loc + 3) ?? 1 }
+        let e = semnul(ce) * ce.v / (semnul(pr) * pr.v)
+        return R(rezultat: s(e), pasi: ["E = variația cererii / variația prețului = \(s(semnul(ce) * ce.n))% / \(s(semnul(pr) * pr.n))% = \(s(e))", abs(e) > 1 ? "|E| > 1: cererea este elastică." : abs(e) < 1 ? "|E| < 1: cererea este inelastică." : "|E| = 1: elasticitate unitară."])
     }
     static func persoane(_ p: Problema) -> Double? { p.g(#"(\#(N)) (?:de )?(?:persoane|oameni|prieteni|colegi|insi|copii|elevi|amici)|(?:suntem|in|la) (\#(N))\b(?! ?(?:%|lei|la suta))"#).map { nr($0[1].isEmpty ? $0[2] : $0[1]) } }
     static func bacsis(_ p: Problema) -> R? {
@@ -165,7 +194,7 @@ public enum Probleme {
         guard p.are("pizza|rotund|diametr"), p.toate("bani").count == 2 else { return nil }
         let d = p.toate("lungime"), c = p.toate("bani"); guard d.count == 2 else { return nil }
         let r = p.are("raza"), a = d.map { .pi * pow($0.v * 100 / (r ? 1 : 2), 2) }, u = zip(c, a).map { $0.v / $1 * 100 }, b = u[0] <= u[1] ? 0 : 1
-        return R(rezultat: "Cea de \(s(d[b].n)) \(d[b].simbol) e mai avantajoasă", pasi: (0..<2).map { "\(s(d[$0].n)) \(d[$0].simbol): aria π·r² ≈ \(s(a[$0], 0)) cm², deci \(bani(u[$0], c[$0].simbol)) la 100 cm²" } + ["Aria crește cu pătratul diametrului: de \(s(max(a[0], a[1]) / min(a[0], a[1]), 2)) ori mai multă."])
+        return R(rezultat: "Cea de \(s(d[b].n)) \(d[b].simbol) e mai avantajoasă", pasi: (0..<2).map { "\(s(d[$0].n)) \(d[$0].simbol): aria π·r² ≈ \(s(a[$0], 0)) cm² cu \(bani(c[$0].v, c[$0].simbol)), deci \(bani(u[$0], c[$0].simbol)) la 100 cm²" } + ["Aria crește cu pătratul diametrului: de \(s(max(a[0], a[1]) / min(a[0], a[1]), 2)) ori mai multă."])
     }
     static func drum(_ p: Problema) -> R? {
         guard let c = p.una("consum"), let d = p.toate("lungime").first(where: { $0.simbol == "km" && !(($0.n == 100) && p.toate("lungime").count > 1) }) else { return nil }
@@ -322,13 +351,13 @@ public enum Probleme {
         guard p.are(#"franeaz|franare|se opreste|\bopreste|accelereaz|acceleratia|forta"#), let v = p.una("viteză") else { return nil }
         let m = p.una("masă"), d = p.una("lungime"), t = p.una("timp"), v2 = p.toate("viteză").dropFirst().first
         let v0 = v.v, vf = v2?.v ?? 0, a: Double, pas: String
-        if let d, d.v > 0 { a = (v0 * v0 - vf * vf) / 2 / d.v; pas = "a = \(vf == 0 ? "v²" : "(v₀² − v²)") / 2d = \(s(abs(a))) m/s²" } else if let t { a = (v0 - vf) / t.v; pas = "a = Δv / t = \(s(abs(a))) m/s²" } else { return nil }
+        if let d, d.v > 0 { a = (v0 * v0 - vf * vf) / 2 / d.v; pas = "a = \(vf == 0 ? "v²" : "(v₀² − v²)") / 2d = \(vf == 0 ? "\(s(v0))²" : "(\(s(v0))² − \(s(vf))²)") / (2 · \(s(d.v))) = \(s(abs(a))) m/s²" } else if let t { a = (v0 - vf) / t.v; pas = "a = Δv / t = \(s(abs(a))) m/s²" } else { return nil }
         guard let m else { return R(rezultat: "a = \(s(abs(a))) m/s²", pasi: [pas]) }
         return R(rezultat: "F = \(s(m.v * abs(a))) N", pasi: [pas, "F = m · a = \(s(m.v)) · \(s(abs(a))) = \(s(m.v * abs(a))) N"] + (a > 0 ? ["Forța este opusă mișcării."] : []))
     }
     static func foton(_ p: Problema) -> R? {
         guard p.are("foton|lungime\\w* de unda"), let l = p.una("lungime"), l.v < 1e-2, !p.are("vitez") else { return nil }
-        let e = 6.62607015e-34 * 299_792_458 / l.v, ev = e / 1.602176634e-19; return R(rezultat: "≈ \(s(ev, 2)) eV", pasi: ["E = h·c / λ, cu h = 6,626·10⁻³⁴ J·s și c = 3·10⁸ m/s", "E ≈ \(Calcul.scrie(e)) J; 1 eV = 1,602·10⁻¹⁹ J"])
+        let e = 6.62607015e-34 * 299_792_458 / l.v, ev = e / 1.602176634e-19; return R(rezultat: "≈ \(s(ev, 2)) eV", pasi: ["E = h·c / λ, cu λ = \(s(l.v * 1e9)) nm, h = 6,626·10⁻³⁴ J·s și c = 3·10⁸ m/s", "E ≈ \(Calcul.scrie(e)) J; 1 eV = 1,602·10⁻¹⁹ J"])
     }
     static func injumatatire(_ p: Problema) -> R? {
         guard p.are("injumatatir"), p.toate("timp").count == 2 else { return nil }
@@ -440,7 +469,7 @@ public enum Probleme {
         guard p.are("\\bgaz|volum|conditii normale|c\\.n"), let n = p.una("cantitate"), p.are("volum|cati litri") else { return nil }
         let cn = p.are("conditii normale|c\\.n"), T = p.una("grade").map { $0.n + 273.15 } ?? p.una("temperatură")?.n ?? 273.15, pr = p.una("presiune")?.v ?? 101325
         guard cn || p.una("grade") != nil || p.una("temperatură") != nil || p.una("presiune") != nil else { return nil }
-        let V = n.n * 8.314462618 * T / pr * 1000; return R(rezultat: "≈ \(s(V, 1)) l", pasi: ["V = n·R·T / p, cu T = \(s(T)) K și p = \(s(pr)) Pa"] + (abs(T - 273.15) < 0.2 && abs(pr - 101325) < 1 ? ["La 0 °C și 1 atm, un mol ocupă 22,4 l."] : []))
+        let V = n.n * 8.314462618 * T / pr * 1000; return R(rezultat: "≈ \(s(V, 1)) l", pasi: ["V = n·R·T / p, cu n = \(s(n.n)) mol, T = \(s(T)) K și p = \(s(pr)) Pa"] + (abs(T - 273.15) < 0.2 && abs(pr - 101325) < 1 ? ["La 0 °C și 1 atm, un mol ocupă 22,4 l."] : []))
     }
 
     // MARK: Biologie

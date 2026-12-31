@@ -190,7 +190,7 @@ public enum Text {
     /// Cuvinte cu același înțeles într-o întrebare.
     static let unitati: Set<String> = ["km", "kilometri", "m", "metri", "cm", "centimetri", "mm", "kg", "kilograme", "g", "grame", "l", "litri", "ml", "grade", "secunde", "minute", "newtoni", "n", "volti", "v", "amperi", "wati", "w"]
     /// Prescurtările din mesaje, scrise întreg înainte de orice altceva.
-    static let slang: [String: String] = ["primu": "primul", "ultimu": "ultimul", "cn": "cine", "cnd": "când", "cînd": "când", "cat'ii": "cât e", "calc": "calculează", "temp": "temperatură", "anu": "anul", "dif": "diferența", "def": "definiția", "mat": "matematică", "ist": "istorie", "geo": "geografie", "pr": "pentru", "ca-i": "că e", "ce-i": "ce e", "cine-i": "cine e", "care-i": "care e", "cum-i": "cum e", "unde-i": "unde e", "cat-i": "cât e", "cât-i": "cât e", "whats": "what is", "what's": "what is", "who's": "who is", "fst": "fost", "pt": "pentru", "ptr": "pentru", "ptc": "pentru că", "dc": "de ce", "k": "ca", "kre": "care", "cr": "care", "csf": "ce faci", "f": "foarte", "ff": "foarte", "bn": "bine", "tre": "trebuie", "tb": "trebuie", "vb": "vorbești", "nush": "nu știu", "nustiu": "nu știu", "cv": "ceva", "cnv": "cineva", "sal": "salut", "ms": "mulțumesc", "mersi": "mulțumesc", "dak": "dacă", "dk": "dacă", "cum": "cum", "inv": "învăț", "lb": "limba", "rom": "română", "cls": "clasa", "nr": "număr", "sec": "secolul", "ex": "exemplu"]
+    static let slang: [String: String] = ["juma": "jumătate", "calculeza": "calculează", "calculaza": "calculează", "ct": "cât", "cte": "câte", "cti": "câți", "cta": "câtă", "kile": "kg", "kilu": "kg", "kilul": "kg", "pers": "persoana", "pl": "plural", "sg": "singular", "feb": "februarie", "ian": "ianuarie", "apr": "aprilie", "sept": "septembrie", "oct": "octombrie", "ro": "România", "jumate": "jumătate", "probl": "problema", "mld": "miliarde", "mil": "milioane", "pop": "populația", "supr": "suprafața", "primu": "primul", "ultimu": "ultimul", "cn": "cine", "cnd": "când", "cînd": "când", "cat'ii": "cât e", "calc": "calculează", "temp": "temperatură", "anu": "anul", "dif": "diferența", "def": "definiția", "mat": "matematică", "ist": "istorie", "geo": "geografie", "pr": "pentru", "ca-i": "că e", "ce-i": "ce e", "cine-i": "cine e", "care-i": "care e", "cum-i": "cum e", "unde-i": "unde e", "cat-i": "cât e", "cât-i": "cât e", "whats": "what is", "what's": "what is", "who's": "who is", "fst": "fost", "pt": "pentru", "ptr": "pentru", "ptc": "pentru că", "dc": "de ce", "k": "ca", "kre": "care", "cr": "care", "csf": "ce faci", "f": "foarte", "ff": "foarte", "bn": "bine", "tre": "trebuie", "tb": "trebuie", "vb": "vorbești", "nush": "nu știu", "nustiu": "nu știu", "cv": "ceva", "cnv": "cineva", "sal": "salut", "ms": "mulțumesc", "mersi": "mulțumesc", "dak": "dacă", "dk": "dacă", "cum": "cum", "inv": "învăț", "lb": "limba", "rom": "română", "cls": "clasa", "nr": "număr", "sec": "secolul", "ex": "exemplu"]
     public static func desfaPrescurtari(_ q: String) -> String {
         guard q.split(separator: " ").count > 1, !q.contains("="), q.range(of: #"\d ?(?:k|f|ms|sec)\b"#, options: .regularExpression) == nil else { return q }
         return q.split(separator: " ", omittingEmptySubsequences: false).map { w in
@@ -202,6 +202,21 @@ public enum Text {
     /// Prescurtări, forme regionale și articole legate cu cratimă, aduse la scrierea obișnuită.
     public static func indreapta(_ q: String) -> String {
         var t = desfaPrescurtari(q)
+        // „ba, cât e…”, „vreau și eu să știu…”: vorbe de început, fără rost în întrebare
+        for _ in 0..<2 { t = t.replacingOccurrences(of: #"(?i)^\W*(?:ba|băi|bai|bă|bre|frate|coaie|boss|sefu|șefu|auzi|asculta|ascultă|vreau (?:și eu |si eu )?(?:să|sa) (?:știu|stiu|aflu)|(?:știi|stii|zi-mi|zi mi|spune-mi|spune mi) (?:și mie |si mie |cumva )?(?=(?:cât|cat|câte|cate|câți|cati|ce|cine|când|cand|unde|cum|care)\b)|zi (?:și mie|si mie)|deci|pai|păi|alo|salut|hei|hey),?\s+(?=\p{L}|\d)"#, with: "", options: .regularExpression) }
+        // „bunica zice papușoi, ce e ăla?”, „aria cercului formula?”
+        t = t.replacingOccurrences(of: #"(?i)^.{0,40}\b(?:zice|zic|zicea|spune|spun|spunea|zis|auzit|citit|scrie)\b (?:de |la |cuvântul |cuvantul |mereu |tot )*[„"]?(\p{L}{3,})[”"]?,?\.? (?:și |si )?ce (?:e|este|i|îi|ii|s|sunt|înseamnă|inseamna)(?: (?:ăla|ala|aia|asta|alea|ăștia))?\W*$"#, with: "ce înseamnă $1", options: .regularExpression)
+        t = t.replacingOccurrences(of: #"(?i)^(\p{L}[\p{L} ]{3,40}?),? (?:formula|formla|formula\?)\W*$"#, with: "formula $1", options: .regularExpression)
+        // „sunetulu”: ultima literă uitată
+        t = t.replacingOccurrences(of: #"\b(\p{L}{3,}ulu)\b"#, with: "$1i", options: .regularExpression)
+        // „h2so4”: formula scrisă cu litere mici
+        for (k, _) in Self.formule where k.contains(where: \.isNumber) && k.count > 2 && t.lowercased().contains(k.lowercased()) { t = t.replacingOccurrences(of: "(?i)(?<![\\p{L}\\d])" + k + "(?![\\p{L}\\d])", with: k, options: .regularExpression) }
+        // „intro zi”, „intrun an”, „sa nascut”: cratima uitată
+        t = t.replacingOccurrences(of: #"(?i)\b(într|intr|dintr|printr|pr[ie]ntr)(o|un)\b"#, with: "$1-$2", options: .regularExpression)
+        t = t.replacingOccurrences(of: #"(?i)\bsa (?!(?:ajut|caut|arat|uit|mut|salut|las|invit|ascult|port|pierd|cert|sărut|sarut|simt|văd|vad|aud|pot|scot|scut|iubesc|fie|vis|scris\w)\b)(?=(?:nascut|născut|intamplat|întâmplat|terminat|inceput|început|\p{L}{2,}(?:at|it|ut|ât|is|us|es|as|rs|ns|ps|pt|rt))\b)"#, with: "s-a ", options: .regularExpression)
+        t = t.replacingOccurrences(of: #"(?i)\bce (?:i|îi|ii|e) (?:ala|ăla|aia)\b"#, with: "ce este", options: .regularExpression).replacingOccurrences(of: #"(?i)\bce (?:s|îs|is|sunt) (?:alea|aia|ăia)\b"#, with: "ce sunt", options: .regularExpression)
+        t = t.replacingOccurrences(of: #"(?i)^(\W*(?:și |si |dar )?(?:unde|cine|cum|care)) (?:i|îi|ii) (?=\p{L}{3,})"#, with: "$1 este ", options: .regularExpression).replacingOccurrences(of: #"(?i)^(\W*(?:și |si |dar )?(?:unde|cine|cum|care)) (?:s|îs|is) (?=\p{L}{3,})"#, with: "$1 sunt ", options: .regularExpression)
+        t = t.replacingOccurrences(of: #"(?i)\b(secunde|minute|ore|zile|luni|ani|metri|grame|litri|cm|ml|bani|lei) (?:is|îs|îi|ii|s|i) (?=(?:in|în|intr|într|la|pe)\b)"#, with: "$1 sunt ", options: .regularExpression)
         // „ADN-ul”, „PIB-ului”, „GPS-ul”: terminația nu e un cuvânt
         t = t.replacingOccurrences(of: #"(?<![\p{L}-])(\p{Lu}[\p{Lu}\d]+|(?i:adn|arn|pib|gps|ong|atp|tva|imc|cpu|ram|html|sql|usb|dvd|led|laser|bullying|online|site|link|blog|mouse|show|weekend|smartphone))-?(?:ului|ul|urile|urilor|uri|ii|ei|u)(?![\p{L}])"#, with: "$1", options: .regularExpression)
         // „romania”, „bucuresti” scrise fără majusculă sunt tot nume proprii
@@ -261,6 +276,7 @@ public enum Text {
         func are(_ r: String) -> Bool { p.range(of: r, options: .regularExpression) != nil }
         let acum = !c.isDisjoint(with: momente) || !c.isDisjoint(with: zile) || deMoment(q)
         if are(#"\b(?:vremea|meteo|prognoza|ploua|ploaie|ninge|ninsoare|afara|soare|furtuna|temperatura|grade)\b"#), acum || c.contains("meteo") || c.contains("prognoza") { return "Merg fără internet, deci nu am date meteo." }
+        if acum, are(#"\b(?:meci\w*|partida|derbi\w*|etapa|finala|cursa|scorul?|castigat|alegerile)\b"#), !are(#"\b(?:am|meu|mea|mei|mele|nostru)\b"#) { return "Merg fără internet, deci nu știu ce se întâmplă acum." }
         if deMoment(q) || !c.isDisjoint(with: ["am", "meu", "mea", "mei", "mele"]) && acum { return "Nu știu lucruri despre tine sau despre ce faci." }
         if acum { return "Merg fără internet, deci nu știu ce se întâmplă acum." }
         return nil
@@ -285,6 +301,7 @@ public enum Text {
             || are(#"^cum (?:imi |mi )?(?:sterg|recuperez|dezactivez|resetez|deblochez|repar|desfund|scap de)\b|^(?:suna|trimite) |^pune (?:o |un )?(?:alarma|muzica|cronometru|temporizator)|\btrafic pe\b|\b(?:melodia|piesa|poza) asta$"#)
             || are(#"^cand (?:vine|ajunge|pleaca|trece) (?:curieru|autobuzu|trenu|tramvaiu|metrou|comanda|coletu|pachetu|salariu)|^cine (?:sta|locuieste|sade) (?:la|in|langa|deasupra)\b"#)
             || are(#"\b(?:anul|saptamana|luna|vara|iarna) (?:acesta|asta|aceasta|viitor|viitoare)\b"#)
+            || are(#"^(?:cu )?(?:cat|cine|ce scor|scorul|cum)\b.*\b(?:meci\w*|partida|derbi\w*|etapa|finala|cursa)\b.*\b(?:trecuta?|asta|de (?:luni|marti|miercuri|joi|vineri|sambata|duminica)|de (?:ieri|aseara))\b|\b(?:saptamana|luna) trecuta\b"#)
     }
     /// „Spune-mi cine a fost X”, „poți să-mi explici Y”: rugămintea nu face întrebarea personală.
     static func faraRugaminte(_ q: String) -> String {

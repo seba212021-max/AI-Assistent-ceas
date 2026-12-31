@@ -3,7 +3,7 @@ import Foundation
 /// Formulele de școală aplicate pe numerele din întrebare: geometrie, numărare, șiruri, fizică, chimie, informatică.
 extension Probleme {
     static func scoala(_ p: Problema) -> R? {
-        for f in [infinit, izomeri, aditie, grupeSange, program, submultimi, divizori, progresie, polinom, dreapta, matrice, modulComplex, bazaNumeratie, grafuri, forme, presiune, unde, mecanica, caldura, concentratie, element, compara] { if let r = f(p) { return r } }
+        for f in [infinit, unitateDe, izomeri, aditie, grupeSange, program, submultimi, divizori, progresie, polinom, dreapta, matrice, modulComplex, bazaNumeratie, grafuri, forme, presiune, unde, mecanica, caldura, concentratie, element, compara] { if let r = f(p) { return r } }
         return nil
     }
     /// „Cel mai mare număr natural/prim/par”: nu există, oricât de mare e unul, urmează altul.
@@ -204,7 +204,7 @@ extension Probleme {
     static func grafuri(_ p: Problema) -> R? {
         guard let n = p.g(#"(\d+) (?:de )?(?:noduri|varfuri)"#).map({ nr($0[1]) }), n >= 1 else { return nil }
         if p.are("complet"), p.are("graf"), p.are("muchii") { return R(rezultat: s(n * (n - 1) / 2), pasi: ["n(n − 1)/2 = \(s(n)) · \(s(n - 1)) / 2"]) }
-        if p.are("arbore"), p.are("cate muchii|numarul de muchii") { return R(rezultat: "\(s(n - 1)) muchii", pasi: ["Un arbore cu n noduri are n − 1 muchii."]) }
+        if p.are("arbore"), p.are("cate muchii|numarul de muchii") { return R(rezultat: "\(s(n - 1)) muchii", pasi: ["Un arbore cu n noduri are n − 1 muchii: \(s(n)) − 1 = \(s(n - 1))."]) }
         if p.are("cate grafuri neorientate"), n <= 20 { let m = n * (n - 1) / 2; return R(rezultat: "2\(Calcul.sus(Int(m)))" + (m <= 50 ? " = \(Calcul.scrie(pow(2, m)))" : ""), pasi: ["Fiecare dintre cele n(n − 1)/2 = \(s(m)) muchii poate să existe sau nu."]) }
         return nil
     }
@@ -266,6 +266,17 @@ extension Probleme {
         let inSolutie = p.are(#"\#(N) ?(?:g|kg|grame) (?:de )?solutie|solutie (?:de|cu masa) (?:de )?\#(N)"#), a = p.are(#"\#(N) ?(?:g|kg|grame) (?:de )?(?:apa|solutie)\D+\#(N)"#) ? (m[1].v, m[0].v) : (m[0].v, m[1].v)
         let ms = inSolutie ? a.1 : a.0 + a.1; guard ms > a.0 else { return nil }
         return R(rezultat: "\(s(a.0 / ms * 100, 2))%", pasi: [inSolutie ? "Masa soluției: \(s(ms * 1000)) g" : "Masa soluției: \(s(a.0 * 1000)) + \(s(a.1 * 1000)) = \(s(ms * 1000)) g", "c = md · 100 / ms = \(s(a.0 * 1000)) · 100 / \(s(ms * 1000))"])
+    }
+    /// Mărimile fizice cu unitatea lor din Sistemul Internațional și aparatul cu care se măsoară.
+    static let marimi: [(nume: String, scris: String, unitate: String, aparat: String)] = """
+    fort|Forța|newton (N), 1 N = 1 kg·m/s²|dinamometrul;greutat|Greutatea|newton (N)|dinamometrul;lucru|Lucrul mecanic|joule (J)|;energi|Energia|joule (J)|;caldur|Căldura|joule (J)|calorimetrul;puter|Puterea|watt (W), 1 W = 1 J/s|wattmetrul;presiun|Presiunea|pascal (Pa), 1 Pa = 1 N/m²|manometrul (la gaze și lichide) sau barometrul (la atmosferă);tensiun|Tensiunea electrică|volt (V)|voltmetrul, legat în paralel;intensitat|Intensitatea curentului electric|amper (A)|ampermetrul, legat în serie;rezisten|Rezistența electrică|ohm (Ω)|ohmmetrul;sarcin|Sarcina electrică|coulomb (C)|electrometrul;temperatur|Temperatura|kelvin (K), iar în viața de zi cu zi, gradul Celsius (°C)|termometrul;mas|Masa|kilogram (kg)|balanța;lungim|Lungimea|metru (m)|rigla sau ruleta;timp|Timpul|secundă (s)|ceasul sau cronometrul;durat|Durata|secundă (s)|cronometrul;vitez|Viteza|metru pe secundă (m/s)|vitezometrul;acceler|Accelerația|metru pe secundă la pătrat (m/s²)|accelerometrul;densitat|Densitatea|kilogram pe metru cub (kg/m³)|densimetrul (la lichide);volum|Volumul|metru cub (m³)|cilindrul gradat (la lichide);ari|Aria|metru pătrat (m²)|;suprafat|Suprafața|metru pătrat (m²)|;frecvent|Frecvența|hertz (Hz)|frecvențmetrul;perioad|Perioada|secundă (s)|cronometrul;capacitat|Capacitatea electrică|farad (F)|;flux|Fluxul magnetic|weber (Wb)|;inductant|Inductanța|henry (H)|;inductie|Inducția magnetică|tesla (T)|teslametrul;cantitatea de substant|Cantitatea de substanță|mol (mol)|;concentratia molar|Concentrația molară|mol pe litru (mol/l)|;impuls|Impulsul|kilogram-metru pe secundă (kg·m/s)|;moment|Momentul forței|newton-metru (N·m)|;radioactivit|Activitatea unei surse radioactive|becquerel (Bq)|contorul Geiger;convergent|Convergența unei lentile|dioptrie (δ)|;umiditat|Umiditatea aerului|procente (%)|higrometrul;sunet|Nivelul sunetului|decibel (dB)|sonometrul
+    """.split(separator: ";").map { r in let c = r.trimmingCharacters(in: .whitespacesAndNewlines).components(separatedBy: "|"); return c.count == 4 ? (c[0], c[1], c[2], c[3]) : nil }.reduce(into: []) { a, x in if let x { a.append(x) } }
+    static func unitateDe(_ p: Problema) -> R? {
+        guard !p.t.contains(where: \.isNumber), let g = p.g(#"\bunitat\w* de masura (?:a |al |pentru |la |din si a |in si a )?(?:lui )?(.+?)\W*$"#) ?? p.g(#"\bin ce (?:unitate |unitati )?(?:se )?(?:masoar\w*|exprim\w*)(?: este| e)? (.+?)\W*$"#) ?? p.g(#"\bcu ce (?:(?:aparat |instrument )(?:se )?(?:masoar\w* |masuram )?|(?:se )?(?:masoar\w*|masuram) )(.+?)\W*$"#) ?? p.g(#"\bce unitate de masura are (.+?)\W*$"#) else { return nil }
+        let w = " " + g[1].replacingOccurrences(of: #"\bin (?:si|sistemul international)\b"#, with: "", options: .regularExpression)
+        guard let m = marimi.filter({ w.contains(" " + $0.nume) }).max(by: { $0.nume.count < $1.nume.count }), w.split(separator: " ").count <= 4 else { return nil }
+        if p.are(#"\bcu ce\b"#) { return m.aparat.isEmpty ? nil : R(rezultat: "Cu \(m.aparat)", pasi: ["\(m.scris) se măsoară în \(m.unitate)."]) }
+        return R(rezultat: m.unitate.prefix(1).uppercased() + m.unitate.dropFirst(), pasi: ["\(m.scris) se măsoară în \(m.unitate)."] + (m.aparat.isEmpty ? [] : ["Aparatul: \(m.aparat)."]))
     }
     /// Simbolurile și numele elementelor, în ordinea numărului atomic.
     static let elemente: [(String, String)] = """

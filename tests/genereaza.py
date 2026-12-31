@@ -8,7 +8,7 @@ D = os.path.dirname(os.path.abspath(__file__))
 def simplu(s): return "".join(c for c in unicodedata.normalize("NFD", s.lower().replace("−", "-")) if not unicodedata.combining(c))
 def potrivit(cheie, text):
     """Toate grupurile (&) trebuie găsite; într-un grup ajunge o variantă (/). Fracțiile din cheie se scriu cu „⁄”."""
-    t = re.sub(r"(?<=\d)[ \u00a0\u202f](?=\d{3}(?!\d))", "", simplu(text)).translate(str.maketrans("₀₁₂₃₄₅₆₇₈₉", "0123456789"))
+    t = re.sub(r"(?<=\d)[ \u00a0\u202f](?=\d{3}(?!\d))", "", simplu(text)).replace("⁄", "/").translate(str.maketrans("₀₁₂₃₄₅₆₇₈₉", "0123456789"))
     t = re.sub(r"(,\d*?[1-9])0+(?!\d)", r"\1", t)   # „175,50 lei” = „175,5”
     def are(v):
         v = re.sub(r"(?<=\d) (?=\d{3}(?!\d))", "", simplu(v.strip())).replace("⁄", "/"); return v == "*" or (bool(re.search(r"(?<![\d.,])" + re.escape(v) + r"(?![\d]|[.,]\d)", t)) if re.fullmatch(r"[\d.,:/ ]+", v) else v in t)

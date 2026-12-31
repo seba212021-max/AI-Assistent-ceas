@@ -8,7 +8,7 @@ import collections, json, os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 from genereaza import potrivit
 D = os.path.dirname(os.path.abspath(__file__))
-T = {x["id"]: x for f in ("generate", "noi", "secrete") if os.path.exists(f"{D}/{f}.json") for x in json.load(open(f"{D}/{f}.json", encoding="utf8"))}
+T = {x["id"]: x for f in ("generate", "noi", "secrete", "lucru", "variante", "secrete2") if os.path.exists(f"{D}/{f}.json") for x in json.load(open(f"{D}/{f}.json", encoding="utf8"))}
 def nota(x):
     b, _, k = x["id"].partition("#"); t = T[b]; chei = t["raspuns_asteptat"].split(" // "); c = chei[int(k or 1) - 1] if len(chei) > 1 else chei[0]
     refuz, text = x["fel"] in ("nu știu", "mesaj"), x["ecran"] + "\n" + "\n".join(x.get("pasi") or [])

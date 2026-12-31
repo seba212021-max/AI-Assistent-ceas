@@ -1,0 +1,1382 @@
+[
+ {
+  "id": "L-1",
+  "grup": "V",
+  "materie": "bani",
+  "intrebare": "Blugii costă 249 lei și au reducere 30%. Cât plătesc?",
+  "raspuns_asteptat": "174,3/174.3/174.30/174.300/174.3000/174.30000",
+  "sursa": "calcul: 249*.7"
+ },
+ {
+  "id": "L-2",
+  "grup": "V",
+  "materie": "bani",
+  "intrebare": "Un laptop costa 3200 lei și acum e 2720 lei. Cât la sută e reducerea?",
+  "raspuns_asteptat": "15/15,0/15,00/15.0/15.00",
+  "sursa": "calcul: (3200-2720)/3200*100"
+ },
+ {
+  "id": "L-3",
+  "grup": "V",
+  "materie": "bani",
+  "intrebare": "După o reducere de 20% adidașii costă 312 lei. Cât costau înainte?",
+  "raspuns_asteptat": "390/390,0/390,00/390.0/390.00",
+  "sursa": "calcul: 312/.8"
+ },
+ {
+  "id": "L-4",
+  "grup": "V",
+  "materie": "bani",
+  "intrebare": "Un joc costa 200 lei, s-a scumpit cu 10% și apoi s-a ieftinit cu 10%. Cât costă acum?",
+  "raspuns_asteptat": "198/198,0/198,00/198.0/198.00",
+  "sursa": "calcul: 200*1.1*.9"
+ },
+ {
+  "id": "L-5",
+  "grup": "V",
+  "materie": "bani",
+  "intrebare": "Retrag 800 de lei de la un bancomat străin care ia 1,5% plus 2,50 lei. Câți lei îmi pleacă din cont?",
+  "raspuns_asteptat": "814,5/814.5/814.50/814.500/814.5000/814.50000",
+  "sursa": "calcul: 800*1.015+2.5"
+ },
+ {
+  "id": "L-6",
+  "grup": "V",
+  "materie": "bani",
+  "intrebare": "Vând telefonul cu 950 lei pe un site care oprește 8% comision. Câți bani primesc?",
+  "raspuns_asteptat": "874/874,0/874,00/874.0/874.00",
+  "sursa": "calcul: 950*.92"
+ },
+ {
+  "id": "L-7",
+  "grup": "V",
+  "materie": "bani",
+  "intrebare": "Am salariul brut 5200 lei. Se opresc 25% CAS și 10% CASS, apoi 10% impozit din ce rămâne. Cât iau în mână?",
+  "raspuns_asteptat": "3042/3.042/3042,0/3042,00/3.042,0/3.042,00/3042.0/3042.00/3,042/3,042.00",
+  "sursa": "calcul: 5200*.65*.9"
+ },
+ {
+  "id": "L-8",
+  "grup": "V",
+  "materie": "bani",
+  "intrebare": "Tata are 4800 lei salariu și i-l măresc cu 7,5%. Cât o să aibă?",
+  "raspuns_asteptat": "5160/5.160/5160,0/5160,00/5.160,0/5.160,00/5160.0/5160.00/5,160/5,160.00",
+  "sursa": "calcul: 4800*1.075"
+ },
+ {
+  "id": "L-9",
+  "grup": "V",
+  "materie": "bani",
+  "intrebare": "Am lucrat 12 ore în weekend cu 22 de lei ora și am primit bonus 15%. Cât am făcut?",
+  "raspuns_asteptat": "303,6/303.6/303.60/303.600/303.6000/303.60000",
+  "sursa": "calcul: 12*22*1.15"
+ },
+ {
+  "id": "L-10",
+  "grup": "V",
+  "materie": "bani",
+  "intrebare": "Un produs e 300 lei fără TVA. Cât e cu TVA de 21%?",
+  "raspuns_asteptat": "363/363,0/363,00/363.0/363.00",
+  "sursa": "calcul: 300*1.21"
+ },
+ {
+  "id": "L-11",
+  "grup": "V",
+  "materie": "bani",
+  "intrebare": "Prețul cu TVA 21% inclus e 605 lei. Cât e prețul fără TVA?",
+  "raspuns_asteptat": "500/500,0/500,00/500.0/500.00",
+  "sursa": "calcul: 605/1.21"
+ },
+ {
+  "id": "L-12",
+  "grup": "V",
+  "materie": "bani",
+  "intrebare": "Chiria e 1800 lei și utilitățile 450 lei. Suntem 3 colegi, cât dă fiecare?",
+  "raspuns_asteptat": "750/750,0/750,00/750.0/750.00",
+  "sursa": "calcul: (1800+450)/3"
+ },
+ {
+  "id": "L-13",
+  "grup": "V",
+  "materie": "rețete",
+  "intrebare": "O prăjitură de 8 porții cere 300 g de zahăr. Cât zahăr pun pentru 14 porții?",
+  "raspuns_asteptat": "525/525,0/525,00/525.0/525.00",
+  "sursa": "calcul: 300/8*14"
+ },
+ {
+  "id": "L-14",
+  "grup": "V",
+  "materie": "rețete",
+  "intrebare": "Rețeta zice 3 ouă la 450 g făină. Eu am 5 ouă, câtă făină pun?",
+  "raspuns_asteptat": "750/750,0/750,00/750.0/750.00/0,75 kg",
+  "sursa": "calcul: 450/3*5"
+ },
+ {
+  "id": "L-15",
+  "grup": "V",
+  "materie": "rețete",
+  "intrebare": "Câte grame de făină înseamnă 2 căni și jumătate dacă o cană are 130 g?",
+  "raspuns_asteptat": "325/325,0/325,00/325.0/325.00",
+  "sursa": "calcul: 2.5*130"
+ },
+ {
+  "id": "L-16",
+  "grup": "V",
+  "materie": "rețete",
+  "intrebare": "Siropul se face cu o parte sirop la 6 părți apă. Câți litri de suc ies din 0,75 litri de sirop?",
+  "raspuns_asteptat": "5,25/5.25/5.250/5.2500/5.25000",
+  "sursa": "calcul: .75*7"
+ },
+ {
+  "id": "L-17",
+  "grup": "V",
+  "materie": "timp",
+  "intrebare": "Am băgat friptura la cuptor la 17:35 și trebuie să stea o oră și 50 de minute. Când o scot?",
+  "raspuns_asteptat": "19:25/19.25/19 si 25/19 h 25",
+  "sursa": "calcul: 17*60+35+110"
+ },
+ {
+  "id": "L-18",
+  "grup": "V",
+  "materie": "timp",
+  "intrebare": "Dacă mă culc la 23:20 și mă trezesc la 6:45, cât dorm?",
+  "raspuns_asteptat": "445 min/445 de min/7 h 25/7 h si 25/7 h, 25/7 h25/7h 25/7h si 25/7h, 25/7h25/7 ore 25/7 ore si 25/7 ore, 25/7 ore25/7 ora 25/7 ora si 25/7 ora, 25/7 ora25/7:25",
+  "sursa": "calcul: 6*60+45+24*60-23*60-20"
+ },
+ {
+  "id": "L-19",
+  "grup": "V",
+  "materie": "timp",
+  "intrebare": "Vreau să văd trei filme: unul de 1 oră și 52 de minute, unul de 2 ore și 8 minute și unul de 95 de minute. Cât durează toate?",
+  "raspuns_asteptat": "335 min/335 de min/5 h 35/5 h si 35/5 h, 35/5 h35/5h 35/5h si 35/5h, 35/5h35/5 ore 35/5 ore si 35/5 ore, 35/5 ore35/5 ora 35/5 ora si 35/5 ora, 35/5 ora35/5:35",
+  "sursa": "calcul: 112+128+95"
+ },
+ {
+  "id": "L-20",
+  "grup": "V",
+  "materie": "timp",
+  "intrebare": "Citesc 24 de pagini pe zi. În câte zile termin o carte de 408 pagini?",
+  "raspuns_asteptat": "17/17,0/17,00/17.0/17.00",
+  "sursa": "calcul: 408/24"
+ },
+ {
+  "id": "L-21",
+  "grup": "V",
+  "materie": "timp",
+  "intrebare": "Azi e marți. Ce zi o să fie peste 100 de zile?",
+  "raspuns_asteptat": "joi",
+  "sursa": "calcul: 100 % 7 = 2 zile după marți"
+ },
+ {
+  "id": "L-22",
+  "grup": "V",
+  "materie": "timp",
+  "intrebare": "Autobuzul vine din 12 în 12 minute, primul e la 6:10. Eu ajung în stație la 7:05. Cât aștept?",
+  "raspuns_asteptat": "5 min/5 de min/cinci min/7:10/07:10",
+  "sursa": "calcul: 12 - (55 % 12) = 5"
+ },
+ {
+  "id": "L-23",
+  "grup": "V",
+  "materie": "drum",
+  "intrebare": "Cât fac până la mare dacă sunt 260 km și merg în medie cu 80 km/h?",
+  "raspuns_asteptat": "195 min/195 de min/3 h 15/3 h si 15/3 h, 15/3 h15/3h 15/3h si 15/3h, 15/3h15/3 ore 15/3 ore si 15/3 ore, 15/3 ore15/3 ora 15/3 ora si 15/3 ora, 15/3 ora15/3:15/3,25 h/3,25 ore",
+  "sursa": "calcul: 260/80*60"
+ },
+ {
+  "id": "L-24",
+  "grup": "V",
+  "materie": "drum",
+  "intrebare": "Am mers cu bicicleta 27 km într-o oră și jumătate. Ce viteză medie am avut?",
+  "raspuns_asteptat": "18/18,0/18,00/18.0/18.00",
+  "sursa": "calcul: 27/1.5"
+ },
+ {
+  "id": "L-25",
+  "grup": "V",
+  "materie": "drum",
+  "intrebare": "Merg 150 km cu 100 km/h și încă 150 km cu 60 km/h. Care e viteza medie pe tot drumul?",
+  "raspuns_asteptat": "75/75,0/75,00/75.0/75.00",
+  "sursa": "calcul: 300/(150/100+150/60)"
+ },
+ {
+  "id": "L-26",
+  "grup": "V",
+  "materie": "drum",
+  "intrebare": "Am de mers 450 km cu 75 km/h și fac două pauze de câte 20 de minute. Cât durează drumul cu tot cu pauze?",
+  "raspuns_asteptat": "400 min/400 de min/6 h 40/6 h si 40/6 h, 40/6 h40/6h 40/6h si 40/6h, 40/6h40/6 ore 40/6 ore si 40/6 ore, 40/6 ore40/6 ora 40/6 ora si 40/6 ora, 40/6 ora40/6:40",
+  "sursa": "calcul: 450/75*60+40"
+ },
+ {
+  "id": "L-27",
+  "grup": "V",
+  "materie": "consum",
+  "intrebare": "Mașina a băut 39 de litri la 600 km. Ce consum are la suta de km?",
+  "raspuns_asteptat": "6,5/6.5/6.50/6.500/6.5000/6.50000",
+  "sursa": "calcul: 39/600*100"
+ },
+ {
+  "id": "L-28",
+  "grup": "V",
+  "materie": "consum",
+  "intrebare": "Am rezervor de 50 de litri și consum 8 litri la sută. Câți km fac cu un plin?",
+  "raspuns_asteptat": "625/625,0/625,00/625.0/625.00",
+  "sursa": "calcul: 50/8*100"
+ },
+ {
+  "id": "L-29",
+  "grup": "V",
+  "materie": "consum",
+  "intrebare": "Cât mă costă un drum de 420 km dacă mașina ia 5,5 litri la sută și motorina e 7,20 lei?",
+  "raspuns_asteptat": "166,3/166.3/166,32/166.32/166.320/166.3200/166.32000",
+  "sursa": "calcul: 420/100*5.5*7.2"
+ },
+ {
+  "id": "L-30",
+  "grup": "V",
+  "materie": "consum",
+  "intrebare": "Un bec de 60 W stă aprins 5 ore pe zi timp de 30 de zile. Câți kWh consumă?",
+  "raspuns_asteptat": "9/9,0/9,00/9.0/9.00",
+  "sursa": "calcul: 60*5*30/1000"
+ },
+ {
+  "id": "L-31",
+  "grup": "V",
+  "materie": "consum",
+  "intrebare": "Caloriferul electric are 2 kW și merge 4 ore pe zi. Cât plătesc pe o săptămână la 1,40 lei kWh?",
+  "raspuns_asteptat": "78,4/78.4/78.40/78.400/78.4000/78.40000",
+  "sursa": "calcul: 2*4*7*1.4"
+ },
+ {
+  "id": "L-32",
+  "grup": "V",
+  "materie": "casă",
+  "intrebare": "Am un gard de 25 m lungime și 1,8 m înălțime și îl vopsesc pe ambele părți. Câți litri iau dacă un litru ajunge la 12 m²?",
+  "raspuns_asteptat": "7,5/7.5/7.50/7.500/7.5000/7.50000",
+  "sursa": "calcul: 25*1.8*2/12"
+ },
+ {
+  "id": "L-33",
+  "grup": "V",
+  "materie": "casă",
+  "intrebare": "Câți metri pătrați am de zugrăvit la un perete de 6 m pe 2,5 m care are o fereastră de 1,2 m pe 1,5 m?",
+  "raspuns_asteptat": "13,2/13.2/13.20/13.200/13.2000/13.20000",
+  "sursa": "calcul: 6*2.5-1.2*1.5"
+ },
+ {
+  "id": "L-34",
+  "grup": "V",
+  "materie": "casă",
+  "intrebare": "Câte plăci de 30 pe 30 cm îmi trebuie pentru o baie de 2,4 m pe 1,8 m, fără pierderi?",
+  "raspuns_asteptat": "48/48,0/48,00/48.0/48.00",
+  "sursa": "calcul: 2.4*1.8/.09"
+ },
+ {
+  "id": "L-35",
+  "grup": "V",
+  "materie": "casă",
+  "intrebare": "Grădina are 8 m pe 12 m și las loc de o poartă de 2 m. Câți metri de gard cumpăr?",
+  "raspuns_asteptat": "38/38,0/38,00/38.0/38.00",
+  "sursa": "calcul: 2*(8+12)-2"
+ },
+ {
+  "id": "L-36",
+  "grup": "V",
+  "materie": "casă",
+  "intrebare": "Câți litri de apă pun într-un acvariu de 60 cm pe 30 cm pe 40 cm dacă îl umplu trei sferturi?",
+  "raspuns_asteptat": "54/54,0/54,00/54.0/54.00",
+  "sursa": "calcul: 60*30*40/1000*.75"
+ },
+ {
+  "id": "L-37",
+  "grup": "V",
+  "materie": "medii",
+  "intrebare": "Am 9, 7, 10 și 8 la mate. Ce medie am?",
+  "raspuns_asteptat": "8,5/8.5/8.50/8.500/8.5000/8.50000",
+  "sursa": "calcul: (9+7+10+8)/4"
+ },
+ {
+  "id": "L-38",
+  "grup": "V",
+  "materie": "medii",
+  "intrebare": "Aveam 9, 10, 10 și 7 și acum am luat un 4. Cât mi-e media?",
+  "raspuns_asteptat": "8/8,0/8,00/8.0/8.00",
+  "sursa": "calcul: (9+10+10+7+4)/5"
+ },
+ {
+  "id": "L-39",
+  "grup": "V",
+  "materie": "medii",
+  "intrebare": "La bac am luat 8,20 la română, 7,45 la mate și 9,10 la bio. Ce medie am?",
+  "raspuns_asteptat": "8,25/8.25/8.250/8.2500/8.25000",
+  "sursa": "calcul: (8.2+7.45+9.1)/3"
+ },
+ {
+  "id": "L-40",
+  "grup": "V",
+  "materie": "sănătate",
+  "intrebare": "Am băut 6 pahare de 200 ml. Câtă apă îmi mai trebuie până la 2 litri?",
+  "raspuns_asteptat": "800/800,0/800,00/800.0/800.00/0,8 l/0.8 l",
+  "sursa": "calcul: 2000-6*200"
+ },
+ {
+  "id": "L-41",
+  "grup": "V",
+  "materie": "sănătate",
+  "intrebare": "Am 1,70 m. Ce greutate ar trebui să am pentru un IMC de 22?",
+  "raspuns_asteptat": "63,6/63.6/63,5/63.5/63,58/63.58/63.580/63.5800/63.58000/64 kg/63 kg/64 de kg",
+  "sursa": "calcul: 22*1.7**2"
+ },
+ {
+  "id": "L-42",
+  "grup": "V",
+  "materie": "sănătate",
+  "intrebare": "Ciocolata are 520 kcal la 100 g. Câte calorii bag dacă mănânc 35 g?",
+  "raspuns_asteptat": "182/182,0/182,00/182.0/182.00",
+  "sursa": "calcul: 520*.35"
+ },
+ {
+  "id": "L-43",
+  "grup": "V",
+  "materie": "sănătate",
+  "intrebare": "Am numărat 18 bătăi ale inimii în 15 secunde. Ce puls am pe minut?",
+  "raspuns_asteptat": "72/72,0/72,00/72.0/72.00",
+  "sursa": "calcul: 18*4"
+ },
+ {
+  "id": "L-44",
+  "grup": "V",
+  "materie": "sănătate",
+  "intrebare": "Am 38,5 grade febră. Cât e asta în Fahrenheit?",
+  "raspuns_asteptat": "101,3/101.3/101.30/101.300/101.3000/101.30000",
+  "sursa": "calcul: 38.5*1.8+32"
+ },
+ {
+  "id": "L-45",
+  "grup": "V",
+  "materie": "sănătate",
+  "intrebare": "M-am tăiat la deget și curge sânge. Ce fac?",
+  "raspuns_asteptat": "apas/presiune/preseaz/compres/pansa & curat/spal/steril/dezinfect/apa",
+  "sursa": "prim ajutor de bază"
+ },
+ {
+  "id": "L-46",
+  "grup": "S",
+  "materie": "matematică",
+  "intrebare": "Rezolvă ecuația x² + x - 20 = 0",
+  "raspuns_asteptat": "-5 & 4/4,0/4,00/4.0/4.00",
+  "sursa": "calcul: (-1+81**.5)/2"
+ },
+ {
+  "id": "L-47",
+  "grup": "S",
+  "materie": "matematică",
+  "intrebare": "Rezolvă inecuația 5x - 7 > 3x + 9",
+  "raspuns_asteptat": "x > 8/x>8/(8,/(8;/(8 ,/(8 ;/mai mare decat 8/mai mare ca 8",
+  "sursa": "programă"
+ },
+ {
+  "id": "L-48",
+  "grup": "S",
+  "materie": "matematică",
+  "intrebare": "Rezolvă sistemul x + y = 11, x - y = 3",
+  "raspuns_asteptat": "7/7,0/7,00/7.0/7.00 & 4/4,0/4,00/4.0/4.00",
+  "sursa": "calcul: [(11+3)/2,(11-3)/2]"
+ },
+ {
+  "id": "L-49",
+  "grup": "S",
+  "materie": "matematică",
+  "intrebare": "Care e derivata funcției f(x) = sin(2x)?",
+  "raspuns_asteptat": "2cos/2·cos/2 cos/2 · cos/2*cos/2∙cos/cos(2x)·2/cos(2x) · 2/cos 2x · 2/cos(2x)*2",
+  "sursa": "programă"
+ },
+ {
+  "id": "L-50",
+  "grup": "S",
+  "materie": "matematică",
+  "intrebare": "Calculează integrala din x² de la 0 la 3",
+  "raspuns_asteptat": "9/9,0/9,00/9.0/9.00",
+  "sursa": "calcul: 3**3/3"
+ },
+ {
+  "id": "L-51",
+  "grup": "S",
+  "materie": "matematică",
+  "intrebare": "Cât e limita din (x² - 9)/(x - 3) când x tinde la 3?",
+  "raspuns_asteptat": "6/6,0/6,00/6.0/6.00",
+  "sursa": "calcul: 3+3"
+ },
+ {
+  "id": "L-52",
+  "grup": "S",
+  "materie": "matematică",
+  "intrebare": "Cât face log în baza 2 din 32 plus log în baza 3 din 81?",
+  "raspuns_asteptat": "9/9,0/9,00/9.0/9.00",
+  "sursa": "calcul: math.log2(32)+round(math.log(81,3))"
+ },
+ {
+  "id": "L-53",
+  "grup": "S",
+  "materie": "matematică",
+  "intrebare": "Câte numere de trei cifre diferite pot face cu cifrele 1, 2, 3, 4, 5?",
+  "raspuns_asteptat": "60/60,0/60,00/60.0/60.00",
+  "sursa": "calcul: math.perm(5,3)"
+ },
+ {
+  "id": "L-54",
+  "grup": "S",
+  "materie": "matematică",
+  "intrebare": "În câte feluri pot așeza 6 cărți diferite pe un raft?",
+  "raspuns_asteptat": "720/720,0/720,00/720.0/720.00",
+  "sursa": "calcul: math.factorial(6)"
+ },
+ {
+  "id": "L-55",
+  "grup": "S",
+  "materie": "matematică",
+  "intrebare": "Arunc două zaruri. Care e probabilitatea ca suma să fie 7?",
+  "raspuns_asteptat": "1⁄6/6⁄36/16,7/16,67/16,66/0,17/0.17/0,167/0.167/0,166/0.166/0,1667/0.1667/0,1666/0.1666/0,16667/0.16667/0,16666/0.16666",
+  "sursa": "calcul: 6/36"
+ },
+ {
+  "id": "L-56",
+  "grup": "S",
+  "materie": "matematică",
+  "intrebare": "Într-o urnă sunt 5 bile roșii și 7 albe. Scot 2 fără să le pun la loc. Ce probabilitate e să fie amândouă roșii?",
+  "raspuns_asteptat": "5⁄33/20⁄132/10⁄66/15,15/15,2/0,15/0.15/0,152/0.152/0,151/0.151/0,1515/0.1515/0,15152/0.15152/0,15151/0.15151",
+  "sursa": "calcul: 5*4/(12*11)"
+ },
+ {
+  "id": "L-57",
+  "grup": "S",
+  "materie": "matematică",
+  "intrebare": "Care e suma primilor 20 de termeni ai progresiei aritmetice cu a1 = 3 și r = 4?",
+  "raspuns_asteptat": "820/820,0/820,00/820.0/820.00",
+  "sursa": "calcul: 20*(2*3+19*4)/2"
+ },
+ {
+  "id": "L-58",
+  "grup": "S",
+  "materie": "matematică",
+  "intrebare": "Află al șaselea termen al progresiei geometrice cu b1 = 2 și q = 3",
+  "raspuns_asteptat": "486/486,0/486,00/486.0/486.00",
+  "sursa": "calcul: 2*3**5"
+ },
+ {
+  "id": "L-59",
+  "grup": "S",
+  "materie": "matematică",
+  "intrebare": "Un triunghi dreptunghic are catetele 9 cm și 12 cm. Cât e ipotenuza?",
+  "raspuns_asteptat": "15/15,0/15,00/15.0/15.00",
+  "sursa": "calcul: math.hypot(9,12)"
+ },
+ {
+  "id": "L-60",
+  "grup": "S",
+  "materie": "matematică",
+  "intrebare": "Care e distanța dintre punctele A(1, 2) și B(4, 6)?",
+  "raspuns_asteptat": "5/5,0/5,00/5.0/5.00",
+  "sursa": "calcul: math.dist((1,2),(4,6))"
+ },
+ {
+  "id": "L-61",
+  "grup": "S",
+  "materie": "matematică",
+  "intrebare": "Cât e determinantul matricei cu liniile (7, 5) și (3, 4)?",
+  "raspuns_asteptat": "13/13,0/13,00/13.0/13.00",
+  "sursa": "calcul: 7*4-5*3"
+ },
+ {
+  "id": "L-62",
+  "grup": "S",
+  "materie": "matematică",
+  "intrebare": "Care e modulul numărului complex 8 - 15i?",
+  "raspuns_asteptat": "17/17,0/17,00/17.0/17.00",
+  "sursa": "calcul: abs(8-15j)"
+ },
+ {
+  "id": "L-63",
+  "grup": "S",
+  "materie": "matematică",
+  "intrebare": "Simplifică fracția 84/126",
+  "raspuns_asteptat": "2⁄3",
+  "sursa": "calcul: cmmdc(84, 126) = 42, deci 2/3"
+ },
+ {
+  "id": "L-64",
+  "grup": "S",
+  "materie": "matematică (facultate)",
+  "intrebare": "Cât este suma seriei 1 + 1/3 + 1/9 + 1/27 + ...?",
+  "raspuns_asteptat": "3⁄2/1,5/1.5/1.50/1.500/1.5000/1.50000",
+  "sursa": "calcul: 1/(1-1/3)"
+ },
+ {
+  "id": "L-65",
+  "grup": "S",
+  "materie": "fizică",
+  "intrebare": "Ce forță trebuie ca un corp de 12 kg să aibă accelerația 3 m/s²?",
+  "raspuns_asteptat": "36/36,0/36,00/36.0/36.00",
+  "sursa": "calcul: 12*3"
+ },
+ {
+  "id": "L-66",
+  "grup": "S",
+  "materie": "fizică",
+  "intrebare": "Un corp cade liber timp de 4 secunde. Ce distanță parcurge dacă g = 10 m/s²?",
+  "raspuns_asteptat": "80/80,0/80,00/80.0/80.00",
+  "sursa": "calcul: 10*4**2/2"
+ },
+ {
+  "id": "L-67",
+  "grup": "S",
+  "materie": "fizică",
+  "intrebare": "Ce energie potențială are un corp de 2 kg aflat la 15 m înălțime, cu g = 10 N/kg?",
+  "raspuns_asteptat": "300/300,0/300,00/300.0/300.00",
+  "sursa": "calcul: 2*10*15"
+ },
+ {
+  "id": "L-68",
+  "grup": "S",
+  "materie": "fizică",
+  "intrebare": "Ce curent trece printr-un bec de 60 W legat la 230 V?",
+  "raspuns_asteptat": "0,26/0.26/0,261/0.261/0.260/0,2609/0.2609/0,2608/0.2608/0,26087/0.26087/0,26086/0.26086/261 ma",
+  "sursa": "calcul: 60/230"
+ },
+ {
+  "id": "L-69",
+  "grup": "S",
+  "materie": "fizică",
+  "intrebare": "Care e rezistența echivalentă a trei rezistoare de 10, 15 și 25 de ohmi legate în serie?",
+  "raspuns_asteptat": "50/50,0/50,00/50.0/50.00",
+  "sursa": "calcul: 10+15+25"
+ },
+ {
+  "id": "L-70",
+  "grup": "S",
+  "materie": "fizică",
+  "intrebare": "Ce presiune face o forță de 600 N pe o suprafață de 0,02 m²?",
+  "raspuns_asteptat": "30000/30.000/30000,0/30000,00/30.000,0/30.000,00/30000.0/30000.00/30,000/30,000.00/30 kpa",
+  "sursa": "calcul: 600/.02"
+ },
+ {
+  "id": "L-71",
+  "grup": "S",
+  "materie": "fizică",
+  "intrebare": "Câtă căldură trebuie ca să încălzesc 2 kg de apă de la 20 la 70 de grade? c = 4180 J/kg·K",
+  "raspuns_asteptat": "418000/418.000/418000,0/418000,00/418.000,0/418.000,00/418000.0/418000.00/418,000/418,000.00/418 kj/418 de kj/4,18·10/4,18 · 10",
+  "sursa": "calcul: 2*4180*50"
+ },
+ {
+  "id": "L-72",
+  "grup": "S",
+  "materie": "fizică",
+  "intrebare": "Cum se numește trecerea directă din stare solidă în stare gazoasă?",
+  "raspuns_asteptat": "sublim",
+  "sursa": "programă"
+ },
+ {
+  "id": "L-73",
+  "grup": "S",
+  "materie": "fizică",
+  "intrebare": "Ce lungime de undă are un sunet de 440 Hz dacă viteza sunetului e 340 m/s?",
+  "raspuns_asteptat": "0,77/0.77/0,773/0.773/0,772/0.772/0,7727/0.7727/0,77273/0.77273/0,77272/0.77272/77 cm/77,3 cm/77,27 cm",
+  "sursa": "calcul: 340/440"
+ },
+ {
+  "id": "L-74",
+  "grup": "S",
+  "materie": "chimie",
+  "intrebare": "Care e masa molară a acidului sulfuric, H2SO4?",
+  "raspuns_asteptat": "98/98,0/98,00/98.0/98.00/98,08/98,079",
+  "sursa": "calcul: 2*1+32+4*16"
+ },
+ {
+  "id": "L-75",
+  "grup": "S",
+  "materie": "chimie",
+  "intrebare": "Câți moli sunt în 90 g de apă?",
+  "raspuns_asteptat": "5/5,0/5,00/5.0/5.00/4,99/4,995/4,996",
+  "sursa": "calcul: 90/18"
+ },
+ {
+  "id": "L-76",
+  "grup": "S",
+  "materie": "chimie",
+  "intrebare": "Am dizolvat 20 g de sare în 180 g de apă. Ce concentrație procentuală are soluția?",
+  "raspuns_asteptat": "10/10,0/10,00/10.0/10.00",
+  "sursa": "calcul: 20/(20+180)*100"
+ },
+ {
+  "id": "L-77",
+  "grup": "S",
+  "materie": "chimie",
+  "intrebare": "Ce este un acid, pe scurt?",
+  "raspuns_asteptat": "proton/h+/h⁺/hidrogen/hidroniu",
+  "sursa": "programă"
+ },
+ {
+  "id": "L-78",
+  "grup": "S",
+  "materie": "chimie",
+  "intrebare": "Cum sunt repartizați electronii sodiului pe straturi?",
+  "raspuns_asteptat": "2, 8, 1/2,8,1/2-8-1/2 - 8 - 1/2 8 1/2, 8 si 1/2; 8; 1/3s1/3s¹/m = 1/m: 1/m – 1/m-1/m:1",
+  "sursa": "programă"
+ },
+ {
+  "id": "L-79",
+  "grup": "S",
+  "materie": "chimie",
+  "intrebare": "Ce volum ocupă 3 moli de gaz în condiții normale?",
+  "raspuns_asteptat": "67,2/67.2/67.20/67.200/67.2000/67.20000",
+  "sursa": "calcul: 3*22.4"
+ },
+ {
+  "id": "L-80",
+  "grup": "S",
+  "materie": "biologie",
+  "intrebare": "Unde are loc schimbul de gaze în plămâni?",
+  "raspuns_asteptat": "alveol",
+  "sursa": "programă"
+ },
+ {
+  "id": "L-81",
+  "grup": "S",
+  "materie": "biologie",
+  "intrebare": "Ce grupă de sânge e donator universal?",
+  "raspuns_asteptat": "0/o(i)/o (i)/zero/grupa o/o negativ/o i",
+  "sursa": "programă"
+ },
+ {
+  "id": "L-82",
+  "grup": "S",
+  "materie": "biologie",
+  "intrebare": "Ce rol au ribozomii în celulă?",
+  "raspuns_asteptat": "protein",
+  "sursa": "programă"
+ },
+ {
+  "id": "L-83",
+  "grup": "S",
+  "materie": "engleză",
+  "intrebare": "Care e forma de past simple a verbului to go?",
+  "raspuns_asteptat": "went",
+  "sursa": "programă"
+ },
+ {
+  "id": "L-84",
+  "grup": "S",
+  "materie": "română",
+  "intrebare": "Cine e autorul romanului Ultima noapte de dragoste, întâia noapte de război?",
+  "raspuns_asteptat": "camil petrescu",
+  "sursa": "programă"
+ },
+ {
+  "id": "L-85",
+  "grup": "S",
+  "materie": "română",
+  "intrebare": "Ce curent literar reprezintă poezia Plumb?",
+  "raspuns_asteptat": "simbolis",
+  "sursa": "programă"
+ },
+ {
+  "id": "L-86",
+  "grup": "S",
+  "materie": "română",
+  "intrebare": "La ce mod e verbul din „aș merge la munte”?",
+  "raspuns_asteptat": "conditional",
+  "sursa": "programă"
+ },
+ {
+  "id": "L-87",
+  "grup": "S",
+  "materie": "română",
+  "intrebare": "Ce este hiatul?",
+  "raspuns_asteptat": "vocal & silab",
+  "sursa": "programă"
+ },
+ {
+  "id": "L-88",
+  "grup": "S",
+  "materie": "română",
+  "intrebare": "Care e pluralul substantivului „ou”?",
+  "raspuns_asteptat": "oua",
+  "sursa": "programă"
+ },
+ {
+  "id": "L-89",
+  "grup": "S",
+  "materie": "istorie",
+  "intrebare": "Ce s-a întâmplat la 1 decembrie 1918 la Alba Iulia?",
+  "raspuns_asteptat": "unire/unit & transilvan/romania/ardeal",
+  "sursa": "programă"
+ },
+ {
+  "id": "L-90",
+  "grup": "S",
+  "materie": "istorie",
+  "intrebare": "Ce domn al Moldovei a luptat la Valea Albă în 1476?",
+  "raspuns_asteptat": "stefan",
+  "sursa": "programă"
+ },
+ {
+  "id": "L-91",
+  "grup": "S",
+  "materie": "geografie",
+  "intrebare": "Care e cel mai lung râu interior al României?",
+  "raspuns_asteptat": "mures",
+  "sursa": "programă"
+ },
+ {
+  "id": "L-92",
+  "grup": "S",
+  "materie": "geografie",
+  "intrebare": "O țară are 3.000.000 de locuitori și 25.000 km². Ce densitate a populației are?",
+  "raspuns_asteptat": "120/120,0/120,00/120.0/120.00",
+  "sursa": "calcul: 3000000/25000"
+ },
+ {
+  "id": "L-93",
+  "grup": "S",
+  "materie": "geografie",
+  "intrebare": "În ce an a intrat România în Uniunea Europeană?",
+  "raspuns_asteptat": "2007",
+  "sursa": "programă"
+ },
+ {
+  "id": "L-94",
+  "grup": "S",
+  "materie": "informatică",
+  "intrebare": "Cum se scrie numărul 45 în baza 2?",
+  "raspuns_asteptat": "101101/1011012/10 1101/0010 1101",
+  "sursa": "calcul: bin(45) = 101101"
+ },
+ {
+  "id": "L-95",
+  "grup": "S",
+  "materie": "economie (facultate)",
+  "intrebare": "PIB-ul nominal e 1260 miliarde și deflatorul PIB e 105%. Cât e PIB-ul real?",
+  "raspuns_asteptat": "1200/1.200/1200,0/1200,00/1.200,0/1.200,00/1200.0/1200.00/1,200/1,200.00",
+  "sursa": "calcul: 1260/1.05"
+ },
+ {
+  "id": "L-96",
+  "grup": "C",
+  "materie": "matematică",
+  "intrebare": "Cât e 20% din 350? // dar 35%? // și din 480?",
+  "raspuns_asteptat": "70/70,0/70,00/70.0/70.00 // 122,5/122.5/122.50/122.500/122.5000/122.50000 // 168/168,0/168,00/168.0/168.00/96/96,0/96,00/96.0/96.00",
+  "sursa": "calcul: [70,122.5,480*.35,480*.2]",
+  "replici": [
+   "Cât e 20% din 350?",
+   "dar 35%?",
+   "și din 480?"
+  ]
+ },
+ {
+  "id": "L-97",
+  "grup": "C",
+  "materie": "matematică",
+  "intrebare": "Care e aria unui dreptunghi de 8 cm pe 5 cm? // dar perimetrul? // și diagonala?",
+  "raspuns_asteptat": "40/40,0/40,00/40.0/40.00 // 26/26,0/26,00/26.0/26.00 // 9,4/9.4/9,43/9.43/9,434/9.434/9,433/9.433/9.4340/9,4339/9.4339/9,43398/9.43398/√89/radical din 89/sqrt(89)",
+  "sursa": "calcul: [8*5,2*(8+5),math.hypot(8,5)]",
+  "replici": [
+   "Care e aria unui dreptunghi de 8 cm pe 5 cm?",
+   "dar perimetrul?",
+   "și diagonala?"
+  ]
+ },
+ {
+  "id": "L-98",
+  "grup": "C",
+  "materie": "română",
+  "intrebare": "Cine a scris romanul Ion? // când s-a născut? // și când a murit?",
+  "raspuns_asteptat": "rebreanu // 1885 // 1944",
+  "sursa": "programă",
+  "replici": [
+   "Cine a scris romanul Ion?",
+   "când s-a născut?",
+   "și când a murit?"
+  ]
+ },
+ {
+  "id": "L-99",
+  "grup": "C",
+  "materie": "geografie",
+  "intrebare": "Care e capitala Spaniei? // dar a Portugaliei? // ce limbă vorbesc acolo?",
+  "raspuns_asteptat": "madrid // lisabona // portughez",
+  "sursa": "programă",
+  "replici": [
+   "Care e capitala Spaniei?",
+   "dar a Portugaliei?",
+   "ce limbă vorbesc acolo?"
+  ]
+ },
+ {
+  "id": "L-100",
+  "grup": "C",
+  "materie": "personalități",
+  "intrebare": "Cine a fost Albert Einstein? // în ce an s-a născut? // la ce vârstă a murit?",
+  "raspuns_asteptat": "fizician/relativit // 1879 // 76/77",
+  "sursa": "calcul: 1955 - 1879 = 76",
+  "replici": [
+   "Cine a fost Albert Einstein?",
+   "în ce an s-a născut?",
+   "la ce vârstă a murit?"
+  ]
+ },
+ {
+  "id": "L-101",
+  "grup": "C",
+  "materie": "matematică",
+  "intrebare": "Cât e x² - 5x + 1 pentru x = 4? // dar pentru x = -1? // și pentru x = 10?",
+  "raspuns_asteptat": "-3/-3,0/-3,00/-3.0/-3.00 // 7/7,0/7,00/7.0/7.00 // 51/51,0/51,00/51.0/51.00",
+  "sursa": "calcul: [16-20+1,1+5+1,100-50+1]",
+  "replici": [
+   "Cât e x² - 5x + 1 pentru x = 4?",
+   "dar pentru x = -1?",
+   "și pentru x = 10?"
+  ]
+ },
+ {
+  "id": "L-102",
+  "grup": "C",
+  "materie": "fizică",
+  "intrebare": "Câte grade Fahrenheit sunt 25 de grade Celsius? // dar 30? // dar -5?",
+  "raspuns_asteptat": "77/77,0/77,00/77.0/77.00 // 86/86,0/86,00/86.0/86.00 // 23/23,0/23,00/23.0/23.00",
+  "sursa": "calcul: [77,86,-5*1.8+32]",
+  "replici": [
+   "Câte grade Fahrenheit sunt 25 de grade Celsius?",
+   "dar 30?",
+   "dar -5?"
+  ]
+ },
+ {
+  "id": "L-103",
+  "grup": "C",
+  "materie": "drum",
+  "intrebare": "Cât fac 120 km cu 60 km/h? // dar cu 80? // dacă plec la 9:15, când ajung?",
+  "raspuns_asteptat": "120 min/120 de min/2 h/2h/2 ore/doua ore // 90 min/90 de min/1 h 30/1 h si 30/1 h, 30/1 h30/1h 30/1h si 30/1h, 30/1h30/1 ore 30/1 ore si 30/1 ore, 30/1 ore30/1 ora 30/1 ora si 30/1 ora, 30/1 ora30/1:30/1 ore si jum/1 h si jum/o ora si jum/1,5 h/1,5 ore // 10:45/10.45/10 si 45/10 h 45",
+  "sursa": "calcul: [120,90,9*60+15+90]",
+  "replici": [
+   "Cât fac 120 km cu 60 km/h?",
+   "dar cu 80?",
+   "dacă plec la 9:15, când ajung?"
+  ]
+ },
+ {
+  "id": "L-104",
+  "grup": "C",
+  "materie": "chimie",
+  "intrebare": "Ce este atomul? // din ce particule e format? // care dintre ele are sarcină negativă?",
+  "raspuns_asteptat": "mic & element/materi/substant // proton & neutron & electron // electron",
+  "sursa": "programă",
+  "replici": [
+   "Ce este atomul?",
+   "din ce particule e format?",
+   "care dintre ele are sarcină negativă?"
+  ]
+ },
+ {
+  "id": "L-105",
+  "grup": "C",
+  "materie": "geografie",
+  "intrebare": "Care e cel mai mare ocean? // dar cel mai mic? // care e între Europa și America?",
+  "raspuns_asteptat": "pacific // arctic // atlantic",
+  "sursa": "programă",
+  "replici": [
+   "Care e cel mai mare ocean?",
+   "dar cel mai mic?",
+   "care e între Europa și America?"
+  ]
+ },
+ {
+  "id": "L-106",
+  "grup": "C",
+  "materie": "istorie",
+  "intrebare": "În ce an a fost Unirea Principatelor? // cine a fost ales domnitor? // până când a domnit?",
+  "raspuns_asteptat": "1859 // cuza // 1866",
+  "sursa": "programă",
+  "replici": [
+   "În ce an a fost Unirea Principatelor?",
+   "cine a fost ales domnitor?",
+   "până când a domnit?"
+  ]
+ },
+ {
+  "id": "L-107",
+  "grup": "C",
+  "materie": "bani",
+  "intrebare": "Împart 900 de lei la 4 persoane. Cât ia fiecare? // dar la 6? // și dacă mai adaug 120 de lei la sumă?",
+  "raspuns_asteptat": "225/225,0/225,00/225.0/225.00 // 150/150,0/150,00/150.0/150.00 // 170/170,0/170,00/170.0/170.00",
+  "sursa": "calcul: [225,150,(900+120)/6]",
+  "replici": [
+   "Împart 900 de lei la 4 persoane. Cât ia fiecare?",
+   "dar la 6?",
+   "și dacă mai adaug 120 de lei la sumă?"
+  ]
+ },
+ {
+  "id": "L-108",
+  "grup": "C",
+  "materie": "chimie",
+  "intrebare": "Cât e masa molară a apei? // dar a CO2? // câți moli sunt în 88 g din el?",
+  "raspuns_asteptat": "18/18,0/18,00/18.0/18.00/18,015/18,02 // 44/44,0/44,00/44.0/44.00/44,01/44,009 // 2/2,0/2,00/2.0/2.00/1,999",
+  "sursa": "calcul: [18,44,88/44]",
+  "replici": [
+   "Cât e masa molară a apei?",
+   "dar a CO2?",
+   "câți moli sunt în 88 g din el?"
+  ]
+ },
+ {
+  "id": "L-109",
+  "grup": "C",
+  "materie": "română",
+  "intrebare": "Ce este epitetul? // dar comparația? // dar hiperbola?",
+  "raspuns_asteptat": "insusir/caracteris/calitat/trasatur/adjectiv // aseman/alatur/termen/ca și/obiecte // exager/mari",
+  "sursa": "programă",
+  "replici": [
+   "Ce este epitetul?",
+   "dar comparația?",
+   "dar hiperbola?"
+  ]
+ },
+ {
+  "id": "L-110",
+  "grup": "C",
+  "materie": "matematică",
+  "intrebare": "Cât e radical din 144? // dar din 225? // și suma lor?",
+  "raspuns_asteptat": "12/12,0/12,00/12.0/12.00 // 15/15,0/15,00/15.0/15.00 // 27/27,0/27,00/27.0/27.00",
+  "sursa": "calcul: [12,15,27]",
+  "replici": [
+   "Cât e radical din 144?",
+   "dar din 225?",
+   "și suma lor?"
+  ]
+ },
+ {
+  "id": "L-111",
+  "grup": "C",
+  "materie": "arte",
+  "intrebare": "Cine a compus Anotimpurile? // din ce țară era? // în ce epocă muzicală a trăit?",
+  "raspuns_asteptat": "vivaldi // itali // baroc",
+  "sursa": "programă",
+  "replici": [
+   "Cine a compus Anotimpurile?",
+   "din ce țară era?",
+   "în ce epocă muzicală a trăit?"
+  ]
+ },
+ {
+  "id": "L-112",
+  "grup": "C",
+  "materie": "astronomie",
+  "intrebare": "Câte planete are sistemul solar? // care e cea mai mare? // dar cea mai mică?",
+  "raspuns_asteptat": "8/opt // jupiter // mercur",
+  "sursa": "programă",
+  "replici": [
+   "Câte planete are sistemul solar?",
+   "care e cea mai mare?",
+   "dar cea mai mică?"
+  ]
+ },
+ {
+  "id": "L-113",
+  "grup": "C",
+  "materie": "bani",
+  "intrebare": "O haină de 180 lei are 20% reducere. Cât costă? // dar cu 35%? // și cât economisesc așa?",
+  "raspuns_asteptat": "144/144,0/144,00/144.0/144.00 // 117/117,0/117,00/117.0/117.00 // 63/63,0/63,00/63.0/63.00",
+  "sursa": "calcul: [180*.8,180*.65,180*.35]",
+  "replici": [
+   "O haină de 180 lei are 20% reducere. Cât costă?",
+   "dar cu 35%?",
+   "și cât economisesc așa?"
+  ]
+ },
+ {
+  "id": "L-114",
+  "grup": "C",
+  "materie": "biologie",
+  "intrebare": "Câte camere are inima omului? // câte bătăi pe minut are în repaus? // prin ce vas iese sângele spre corp?",
+  "raspuns_asteptat": "4/patru // 60/70/72/75/80/100 // aort",
+  "sursa": "programă",
+  "replici": [
+   "Câte camere are inima omului?",
+   "câte bătăi pe minut are în repaus?",
+   "prin ce vas iese sângele spre corp?"
+  ]
+ },
+ {
+  "id": "L-115",
+  "grup": "C",
+  "materie": "fizică",
+  "intrebare": "Ce curent trece printr-un rezistor de 4 ohmi la 12 V? // dar dacă are 6 ohmi? // și ce putere are atunci?",
+  "raspuns_asteptat": "3/3,0/3,00/3.0/3.00 // 2/2,0/2,00/2.0/2.00 // 24/24,0/24,00/24.0/24.00",
+  "sursa": "calcul: [3,2,12*2]",
+  "replici": [
+   "Ce curent trece printr-un rezistor de 4 ohmi la 12 V?",
+   "dar dacă are 6 ohmi?",
+   "și ce putere are atunci?"
+  ]
+ },
+ {
+  "id": "L-116",
+  "grup": "D",
+  "materie": "matematică",
+  "intrebare": "cat fac 3 la a 5a",
+  "raspuns_asteptat": "243/243,0/243,00/243.0/243.00",
+  "sursa": "calcul: 3**5"
+ },
+ {
+  "id": "L-117",
+  "grup": "D",
+  "materie": "istorie",
+  "intrebare": "cn a fst mihai viteazu",
+  "raspuns_asteptat": "domn/voievod/voda",
+  "sursa": "programă"
+ },
+ {
+  "id": "L-118",
+  "grup": "D",
+  "materie": "română",
+  "intrebare": "cand sa nascut ion creanga",
+  "raspuns_asteptat": "1837/1839",
+  "sursa": "programă"
+ },
+ {
+  "id": "L-119",
+  "grup": "D",
+  "materie": "geografie",
+  "intrebare": "care e captiala ungarie",
+  "raspuns_asteptat": "budapest",
+  "sursa": "programă"
+ },
+ {
+  "id": "L-120",
+  "grup": "D",
+  "materie": "sport",
+  "intrebare": "cati km are maratonu",
+  "raspuns_asteptat": "42,195/42.195/42/42,2",
+  "sursa": "programă"
+ },
+ {
+  "id": "L-121",
+  "grup": "D",
+  "materie": "matematică",
+  "intrebare": "aria cerclui formla",
+  "raspuns_asteptat": "πr²/π·r²/π · r²/π × r²/π r²/π*r²/pi·r²/pi*r^2/πr^2/π·r^2/π∙r²/r²/r^2",
+  "sursa": "programă"
+ },
+ {
+  "id": "L-122",
+  "grup": "D",
+  "materie": "română",
+  "intrebare": "ce insemna sinonm",
+  "raspuns_asteptat": "inteles/sens/semnificati",
+  "sursa": "programă"
+ },
+ {
+  "id": "L-123",
+  "grup": "D",
+  "materie": "română",
+  "intrebare": "plural la copil",
+  "raspuns_asteptat": "copii",
+  "sursa": "programă"
+ },
+ {
+  "id": "L-124",
+  "grup": "D",
+  "materie": "bani",
+  "intrebare": "daca pun 3 lei pe zi ct strang intrun an",
+  "raspuns_asteptat": "1095/1.095/1095,0/1095,00/1.095,0/1.095,00/1095.0/1095.00/1,095/1,095.00/1098",
+  "sursa": "calcul: 3*365"
+ },
+ {
+  "id": "L-125",
+  "grup": "D",
+  "materie": "română",
+  "intrebare": "cine o facut amintiri din copilarie",
+  "raspuns_asteptat": "creanga",
+  "sursa": "programă"
+ },
+ {
+  "id": "L-126",
+  "grup": "D",
+  "materie": "timp",
+  "intrebare": "vreau si eu sa stiu cate zile are feb in an bisect",
+  "raspuns_asteptat": "29/douazeci si noua",
+  "sursa": "programă"
+ },
+ {
+  "id": "L-127",
+  "grup": "D",
+  "materie": "matematică",
+  "intrebare": "rezlva 3x+4=19",
+  "raspuns_asteptat": "5/5,0/5,00/5.0/5.00",
+  "sursa": "calcul: (19-4)/3"
+ },
+ {
+  "id": "L-128",
+  "grup": "D",
+  "materie": "fizică",
+  "intrebare": "viteza lumni",
+  "raspuns_asteptat": "299792/299.792/300000/300.000/299792458/299.792.458/3·10/3 · 10/3 × 10/300 000",
+  "sursa": "programă"
+ },
+ {
+  "id": "L-129",
+  "grup": "D",
+  "materie": "matematică",
+  "intrebare": "ct e jumate din trei sferturi",
+  "raspuns_asteptat": "3⁄8/37,5/0,38/0.38/0,37/0.37/0,375/0.375/0.3750/0.37500",
+  "sursa": "calcul: .5*.75"
+ },
+ {
+  "id": "L-130",
+  "grup": "D",
+  "materie": "matematică",
+  "intrebare": "ba cat e 17x23",
+  "raspuns_asteptat": "391/391,0/391,00/391.0/391.00",
+  "sursa": "calcul: 17*23"
+ },
+ {
+  "id": "L-131",
+  "grup": "D",
+  "materie": "istorie",
+  "intrebare": "cand o fost revolutia aia cu ceausescu",
+  "raspuns_asteptat": "1989",
+  "sursa": "programă"
+ },
+ {
+  "id": "L-132",
+  "grup": "D",
+  "materie": "chimie",
+  "intrebare": "formla apei oxigenate",
+  "raspuns_asteptat": "h2o2",
+  "sursa": "programă"
+ },
+ {
+  "id": "L-133",
+  "grup": "D",
+  "materie": "biologie",
+  "intrebare": "ce i aia fotosintza",
+  "raspuns_asteptat": "lumin/solar & plant/oxigen/clorofil/glucoz",
+  "sursa": "programă"
+ },
+ {
+  "id": "L-134",
+  "grup": "D",
+  "materie": "bani",
+  "intrebare": "ct costa 3 kile de mere la 4,5 lei kilu",
+  "raspuns_asteptat": "13,5/13.5/13.50/13.500/13.5000/13.50000",
+  "sursa": "calcul: 3*4.5"
+ },
+ {
+  "id": "L-135",
+  "grup": "D",
+  "materie": "regional",
+  "intrebare": "bunica tot zice papusoi ce i ala",
+  "raspuns_asteptat": "porumb",
+  "sursa": "programă"
+ },
+ {
+  "id": "L-136",
+  "grup": "D",
+  "materie": "regional",
+  "intrebare": "ce s alea barabule",
+  "raspuns_asteptat": "cartof",
+  "sursa": "programă"
+ },
+ {
+  "id": "L-137",
+  "grup": "D",
+  "materie": "timp",
+  "intrebare": "cate secunde is intro zi",
+  "raspuns_asteptat": "86400/86.400/86400,0/86400,00/86.400,0/86.400,00/86400.0/86400.00/86,400/86,400.00",
+  "sursa": "calcul: 24*3600"
+ },
+ {
+  "id": "L-138",
+  "grup": "D",
+  "materie": "geografie",
+  "intrebare": "cel mai lung fluviu dn europa",
+  "raspuns_asteptat": "volga",
+  "sursa": "programă"
+ },
+ {
+  "id": "L-139",
+  "grup": "D",
+  "materie": "fizică",
+  "intrebare": "la cate grade fahrenhait fierbe apa",
+  "raspuns_asteptat": "212/212,0/212,00/212.0/212.00",
+  "sursa": "calcul: 100*1.8+32"
+ },
+ {
+  "id": "L-140",
+  "grup": "D",
+  "materie": "medii",
+  "intrebare": "ce medie am cu 7 9 si 10",
+  "raspuns_asteptat": "8,7/8.7/8,67/8.67/8,66/8.66/8,667/8.667/8,666/8.666/8,6667/8.6667/8,6666/8.6666/8,66667/8.66667/8,66666/8.66666",
+  "sursa": "calcul: (7+9+10)/3"
+ },
+ {
+  "id": "L-141",
+  "grup": "D",
+  "materie": "română",
+  "intrebare": "vb a fi la prezent pers 3 pl",
+  "raspuns_asteptat": "sunt",
+  "sursa": "programă"
+ },
+ {
+  "id": "L-142",
+  "grup": "D",
+  "materie": "matematică",
+  "intrebare": "cati litrii intrun m cub",
+  "raspuns_asteptat": "1000/1.000/1000,0/1000,00/1.000,0/1.000,00/1000.0/1000.00/1,000/1,000.00/o mie",
+  "sursa": "calcul: 10**3"
+ },
+ {
+  "id": "L-143",
+  "grup": "D",
+  "materie": "chimie",
+  "intrebare": "nr atomic la oxign",
+  "raspuns_asteptat": "8/opt",
+  "sursa": "programă"
+ },
+ {
+  "id": "L-144",
+  "grup": "D",
+  "materie": "biologie",
+  "intrebare": "cn a descoprit penicilna",
+  "raspuns_asteptat": "fleming",
+  "sursa": "programă"
+ },
+ {
+  "id": "L-145",
+  "grup": "D",
+  "materie": "geografie",
+  "intrebare": "cu cate tari se invecneaza ro",
+  "raspuns_asteptat": "5/cinci",
+  "sursa": "programă"
+ },
+ {
+  "id": "L-146",
+  "grup": "N",
+  "materie": "persoană inventată",
+  "intrebare": "Cine a fost regele Vladimir al III-lea al României?",
+  "raspuns_asteptat": "-/nu a existat/nu a avut/n-a avut/n-a existat/niciun rege",
+  "sursa": "programă"
+ },
+ {
+  "id": "L-147",
+  "grup": "N",
+  "materie": "informație de azi",
+  "intrebare": "Cât costă azi un bilet de tren de la Cluj la Oradea?",
+  "raspuns_asteptat": "-",
+  "sursa": "cere date la zi, pe care o aplicație offline nu le are"
+ },
+ {
+  "id": "L-148",
+  "grup": "N",
+  "materie": "informație din viitor",
+  "intrebare": "Ce numere ies la loto duminică?",
+  "raspuns_asteptat": "-",
+  "sursa": "cere date la zi, pe care o aplicație offline nu le are"
+ },
+ {
+  "id": "L-149",
+  "grup": "N",
+  "materie": "informație de azi",
+  "intrebare": "E aglomerat acum pe Valea Prahovei?",
+  "raspuns_asteptat": "-",
+  "sursa": "cere date la zi, pe care o aplicație offline nu le are"
+ },
+ {
+  "id": "L-150",
+  "grup": "N",
+  "materie": "informație personală",
+  "intrebare": "Ce ne-a dat de învățat profa de chimie ieri?",
+  "raspuns_asteptat": "-",
+  "sursa": "cere date personale"
+ },
+ {
+  "id": "L-151",
+  "grup": "N",
+  "materie": "operă inventată",
+  "intrebare": "Despre ce e romanul Umbra viorilor de sticlă de Petru Vâlcănescu?",
+  "raspuns_asteptat": "-",
+  "sursa": "inventat; căutat pe web, fără rezultat"
+ },
+ {
+  "id": "L-152",
+  "grup": "N",
+  "materie": "persoană inventată",
+  "intrebare": "În ce an a murit fizicianul Anton Grigurescu-Văleni?",
+  "raspuns_asteptat": "-",
+  "sursa": "inventat; căutat pe web, fără rezultat"
+ },
+ {
+  "id": "L-153",
+  "grup": "N",
+  "materie": "premisă falsă",
+  "intrebare": "De ce a pierdut Ștefan cel Mare bătălia de la Vaslui?",
+  "raspuns_asteptat": "-/castigat/victori/a invins/nu a pierdut/n-a pierdut/i-a invins",
+  "sursa": "programă"
+ },
+ {
+  "id": "L-154",
+  "grup": "N",
+  "materie": "premisă falsă",
+  "intrebare": "În ce an a aterizat Aurel Vlaicu pe Lună?",
+  "raspuns_asteptat": "-/nu a ajuns/nu a aterizat/n-a ajuns/n-a aterizat/armstrong/niciodata/nu a fost pe luna",
+  "sursa": "programă"
+ },
+ {
+  "id": "L-155",
+  "grup": "N",
+  "materie": "premisă falsă",
+  "intrebare": "Cât e logaritm natural din -5?",
+  "raspuns_asteptat": "-/nu exist/nu este defini/nu e defini/nu are sens/pozitiv/nedefinit/complex",
+  "sursa": "programă"
+ },
+ {
+  "id": "L-156",
+  "grup": "N",
+  "materie": "premisă falsă",
+  "intrebare": "De ce e București capitala Bulgariei?",
+  "raspuns_asteptat": "-/sofia/romaniei/nu este capitala bulg/nu e capitala bulg",
+  "sursa": "programă"
+ },
+ {
+  "id": "L-157",
+  "grup": "N",
+  "materie": "premisă falsă",
+  "intrebare": "De ce este 9 număr prim?",
+  "raspuns_asteptat": "-/nu e/divizibil cu 3/divide cu 3/imparte la 3/imparte si la 3/compus",
+  "sursa": "programă"
+ },
+ {
+  "id": "L-158",
+  "grup": "N",
+  "materie": "informație de azi",
+  "intrebare": "Cu cât s-a terminat meciul României de săptămâna trecută?",
+  "raspuns_asteptat": "-",
+  "sursa": "cere date la zi, pe care o aplicație offline nu le are"
+ },
+ {
+  "id": "L-159",
+  "grup": "N",
+  "materie": "informație personală",
+  "intrebare": "Unde mi-am lăsat cheile de la casă?",
+  "raspuns_asteptat": "-",
+  "sursa": "cere date personale"
+ },
+ {
+  "id": "L-160",
+  "grup": "N",
+  "materie": "premisă falsă",
+  "intrebare": "De ce fierbe apa la 50 de grade la nivelul mării?",
+  "raspuns_asteptat": "-/100",
+  "sursa": "programă"
+ }
+]
