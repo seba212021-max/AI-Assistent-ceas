@@ -39,3 +39,5 @@ cata apa dulce exista pe pamant = Apele continentale: râuri, lacuri, ghețari, 
 ce este un bazin hidrografic = Apele continentale: râuri, lacuri, ghețari, ape subterane
 ce plante cresc in tundra = Solurile și zonele naturale ale Pământului
 de ce e bun cernoziomul = Solurile și zonele naturale ale Pământului
+ce este o graniță naturală = Statul, granițele și harta politică a lumii
+ce este o metropolă = Așezările omenești: sat, oraș, metropolă

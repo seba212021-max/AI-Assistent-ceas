@@ -48,6 +48,9 @@ public enum Dialog {
         if t.range(of: #"\b(?:cat|cati|cate|ce|cine|cum|unde|cand)\b"#, options: .regularExpression) == nil, q.contains(where: \.isNumber), Text.faraDiacritice(baza).range(of: #"\b(?:am|castig|primesc|salariu\w*)\b.*\d+.*\blei\b"#, options: .regularExpression) != nil {
             let x = baza + ", " + q + ". Cât îmi rămâne?"; if Probleme.rezolva(x) != nil { return x }
         }
+        // „în cât timp îl termin cu 10 km/h?”: distanța e în răspunsul dinainte
+        if are(#"\b(?:in cat timp|cat timp|cat (?:dureaza|fac|imi ia)|cate ore)\b"#), let v = Calcul.gaseste(#"(\d+(?:[.,]\d+)?) ?km ?/ ?h"#, q)?[1], Calcul.gaseste(#"\d ?(?:km|m|metri)(?! ?/)\b"#, q) == nil,
+           case .gasit(_, let e) = Asamblare.raspunde(baza, in: c), let d = Calcul.gaseste(#"(\d+(?:[.,]\d+)?) ?(?:de )?(?:km|kilometri)\b(?! ?/)"#, e)?[1] { let x = "În cât timp parcurg \(d) km cu \(v) km/h?"; if Calcul.rezolva(x) ?? Probleme.rezolva(x) != nil { return x } }
         if Calcul.rezolva(q) ?? Probleme.rezolva(q) != nil { return q }   // o problemă întreagă nu are nevoie de context
         if let x = deriva(q, baza) { return x }
         return urmare(q, baza, vechi: vechi, in: c) ?? Asamblare.completeaza(q, dupa: baza)

@@ -62,3 +62,6 @@ delfinul e peste = Vertebratele: pești, amfibieni, reptile, păsări, mamifere 
 ce e o specie invaziva = Biodiversitatea: amenințări și ocrotire
 cum scot o capusa = Viețuitoare care transmit boli și cum ne ferim
 ce fac daca ma musca un caine = Viețuitoare care transmit boli și cum ne ferim
+ce este seva bruta = Circulația sevei și transpirația la plante
+ce animale sunt ovipare = Excreția și reproducerea la animale
+cum se obtine insulina cu bacterii = Ingineria genetică și biotehnologiile

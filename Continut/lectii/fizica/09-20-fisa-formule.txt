@@ -1,0 +1,77 @@
+@materie Fizică
+@clasa IX
+@capitol Fișe de formule
+
+# Fișă de formule: mecanică, electricitate, căldură și unde
+@cuvinte viteză, accelerație, forță, energie cinetică, energie potențială, putere, presiune, densitate, lucru mecanic, impuls, legea lui Ohm, căldură, frecvență, lentilă, formule de fizică
+## Pe scurt
+Fișa adună formulele de bază din mecanică, electricitate, căldură și unde, cu unitățile din Sistemul Internațional. Înainte de calcul se transformă toate mărimile: kilometrii pe oră în metri pe secundă, gramele în kilograme.
+## Definiții
+Mărimea fizică are o valoare și o unitate. Unitățile fundamentale folosite aici sunt metrul, kilogramul, secunda, amperul și kelvinul; newtonul, joulul, wattul și voltul se obțin din ele.
+## Formule
+Viteza: v = d / t (m/s)
+Accelerația: a = Δv / Δt (m/s²)
+Distanța la mișcarea uniform accelerată: d = v₀t + at² / 2
+Legea a doua a lui Newton (forța): F = m · a (N)
+Greutatea: G = m · g (N)
+Forța elastică: F = k · Δl
+Forța de frecare: F_f = μ · N
+Densitatea: ρ = m / V (kg/m³)
+Presiunea: p = F / S (Pa)
+Presiunea hidrostatică: p = ρ · g · h
+Forța arhimedică: F_A = ρ · g · V
+Lucrul mecanic: L = F · d · cos α (J)
+Puterea mecanică: P = L / t (W)
+Energia cinetică: E_c = m · v² / 2 (J)
+Energia potențială gravitațională: E_p = m · g · h (J)
+Impulsul: p = m · v
+Legea lui Ohm: I = U / R
+Puterea electrică: P = U · I (W)
+Energia electrică: W = U · I · t (J)
+Rezistența echivalentă în serie: R = R₁ + R₂
+Rezistența echivalentă în paralel: 1/R = 1/R₁ + 1/R₂
+Căldura la încălzire: Q = m · c · ΔT (J)
+Căldura la topire: Q = m · λ (J)
+Ecuația gazului ideal: p · V = ν · R · T
+Frecvența: f = 1 / T (Hz)
+Lungimea de undă: λ = v / f
+Formula lentilelor: 1/f = 1/x₂ - 1/x₁
+## Exemplu rezolvat
+O mașină de 1000 kg merge cu 72 km/h. Aflăm energia cinetică.
+72 km/h = 20 m/s.
+E_c = 1000 · 20² / 2 = 200 000 J = 200 kJ.
+## Greșeli frecvente
+Viteza lăsată în km/h în formula energiei cinetice.
+Confundarea masei, în kilograme, cu greutatea, în newtoni.
+Adunarea rezistențelor legate în paralel ca și cum ar fi în serie.
+## Întrebări
+? Ce forță dă unui corp de 4 kg accelerația de 3 m/s²?
++ 12 N
+- 7 N
+- 0,75 N
+- 1,33 N
+= F = 4 · 3 = 12 N.
+? Un bec de 230 V este parcurs de 0,2 A. Ce putere are?
++ 46 W
+- 1150 W
+- 230,2 W
+- 23 W
+= P = 230 · 0,2 = 46 W.
+? Două rezistoare de 6 Ω legate în paralel au rezistența echivalentă
++ 3 Ω
+- 12 Ω
+- 6 Ω
+- 36 Ω
+= 1/R = 1/6 + 1/6 = 1/3.
+? Un corp de 2 kg se află la 5 m înălțime. Cât este energia potențială, cu g = 10 N/kg?
++ 100 J
+- 10 J
+- 50 J
+- 25 J
+= E_p = 2 · 10 · 5 = 100 J.
+? Ce lungime de undă are un sunet de 170 Hz, la viteza de 340 m/s?
++ 2 m
+- 0,5 m
+- 57 800 m
+- 510 m
+= λ = 340 / 170 = 2 m.

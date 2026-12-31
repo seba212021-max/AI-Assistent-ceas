@@ -1,0 +1,302 @@
+@materie Limba engleză
+@clasa V
+@capitol Vocabulary
+# Oameni, familie și corp: vocabular englez
+@cuvinte vocabular, cuvinte în engleză, traducere română engleză, people, family, body
+## Pe scurt
+Cuvinte de bază în engleză despre: oameni, familie și corp. Substantivele se învață cu a sau an când se pot număra: a cat, an apple.
+## Definiții
+Vocabularul este totalitatea cuvintelor unei limbi.
+Traducerea alege cuvântul potrivit cu sensul din propoziție, nu neapărat pe primul din dicționar.
+## Formule
+om = man, person; femeie = woman; copil = child; băiat = boy; fată = girl; mamă = mother; tată = father; frate = brother; soră = sister; bunic = grandfather; bunică = grandmother; fiu = son
+fiică = daughter; unchi = uncle; mătușă = aunt; văr = cousin; soț = husband; soție = wife; prieten = friend; vecin = neighbour; cap = head; păr = hair; față = face; ochi = eye
+ureche = ear; nas = nose; gură = mouth; dinte = tooth; limbă = tongue, language; gât = neck; mână = hand; braț = arm; deget = finger; picior = leg, foot; genunchi = knee; spate = back
+inimă = heart; sânge = blood; piele = skin
+## Exemplu rezolvat
+Învățăm trei cuvinte noi: om, vecin, piele.
+om se traduce man, person.
+vecin se traduce neighbour.
+piele se traduce skin.
+Le repetăm a doua zi fără listă, apoi peste o săptămână.
+## Greșeli frecvente
+Un cuvânt românesc poate avea două traduceri după sens; se alege după propoziție.
+Multe cuvinte asemănătoare au alt sens: library înseamnă bibliotecă, nu librărie.
+## Întrebări
+? Cum se traduce „băiat” în engleză?
++ boy
+- mother
+- sister
+= mother înseamnă mamă, iar sister înseamnă soră.
+? Cum se traduce „bunică” în engleză?
++ grandmother
+- daughter
+- cousin
+= daughter înseamnă fiică, iar cousin înseamnă văr.
+? Cum se traduce „soție” în engleză?
++ wife
+- neighbour
+- face
+= neighbour înseamnă vecin, iar face înseamnă față.
+? Cum se traduce „ureche” în engleză?
++ ear
+- mouth
+- neck
+= mouth înseamnă gură, iar neck înseamnă gât.
+? Cum se traduce „braț” în engleză?
++ arm
+- leg, foot
+- heart
+= leg, foot înseamnă picior, iar heart înseamnă inimă.
+@materie Limba engleză
+@clasa V
+@capitol Vocabulary
+# Casa, școala și obiectele: vocabular englez
+@cuvinte vocabular, cuvinte în engleză, traducere română engleză, house, school, objects
+## Pe scurt
+Cuvinte de bază în engleză despre: casa, școala și obiectele. Substantivele se învață cu a sau an când se pot număra: a cat, an apple.
+## Definiții
+Vocabularul este totalitatea cuvintelor unei limbi.
+Traducerea alege cuvântul potrivit cu sensul din propoziție, nu neapărat pe primul din dicționar.
+## Formule
+casă = house; apartament = flat, apartment; cameră = room; bucătărie = kitchen; baie = bathroom; ușă = door; fereastră = window; masă = table; scaun = chair; pat = bed; dulap = wardrobe; oglindă = mirror
+cheie = key; lampă = lamp; ceas = clock, watch; telefon = phone; calculator = computer; școală = school; clasă = class, classroom; elev = pupil, student; profesor = teacher; carte = book; caiet = notebook; pix = pen
+creion = pencil; gumă = eraser, rubber; riglă = ruler; ghiozdan = schoolbag; tablă = board; hârtie = paper; lecție = lesson; temă = homework; examen = exam; notă = mark, grade; cuvânt = word; întrebare = question
+răspuns = answer; greșeală = mistake; bibliotecă = library
+## Exemplu rezolvat
+Învățăm trei cuvinte noi: casă, elev, bibliotecă.
+casă se traduce house.
+elev se traduce pupil, student.
+bibliotecă se traduce library.
+Le repetăm a doua zi fără listă, apoi peste o săptămână.
+## Greșeli frecvente
+Un cuvânt românesc poate avea două traduceri după sens; se alege după propoziție.
+Multe cuvinte asemănătoare au alt sens: library înseamnă bibliotecă, nu librărie.
+## Întrebări
+? Cum se traduce „bucătărie” în engleză?
++ kitchen
+- door
+- chair
+= door înseamnă ușă, iar chair înseamnă scaun.
+? Cum se traduce „dulap” în engleză?
++ wardrobe
+- key
+- phone
+= key înseamnă cheie, iar phone înseamnă telefon.
+? Cum se traduce „școală” în engleză?
++ school
+- pupil, student
+- notebook
+= pupil, student înseamnă elev, iar notebook înseamnă caiet.
+? Cum se traduce „creion” în engleză?
++ pencil
+- ruler
+- paper
+= ruler înseamnă riglă, iar paper înseamnă hârtie.
+? Cum se traduce „temă” în engleză?
++ homework
+- mark, grade
+- answer
+= mark, grade înseamnă notă, iar answer înseamnă răspuns.
+@materie Limba engleză
+@clasa VI
+@capitol Vocabulary
+# Mâncare, haine și cumpărături: vocabular englez
+@cuvinte vocabular, cuvinte în engleză, traducere română engleză, food, clothes, shopping
+## Pe scurt
+Cuvinte de bază în engleză despre: mâncare, haine și cumpărături. Substantivele se învață cu a sau an când se pot număra: a cat, an apple.
+## Definiții
+Vocabularul este totalitatea cuvintelor unei limbi.
+Traducerea alege cuvântul potrivit cu sensul din propoziție, nu neapărat pe primul din dicționar.
+## Formule
+pâine = bread; apă = water; lapte = milk; ceai = tea; cafea = coffee; suc = juice; ou = egg; brânză = cheese; unt = butter; carne = meat; pui = chicken; pește = fish
+orez = rice; supă = soup; măr = apple; pară = pear; prună = plum; cireașă = cherry; căpșună = strawberry; portocală = orange; struguri = grapes; cartof = potato; roșie = tomato; ceapă = onion
+morcov = carrot; zahăr = sugar; sare = salt; miere = honey; prăjitură = cake; înghețată = ice cream; haine = clothes; cămașă = shirt; pantaloni = trousers; rochie = dress; fustă = skirt; palton = coat
+pantofi = shoes; șapcă = cap; pălărie = hat; ochelari = glasses; umbrelă = umbrella; bani = money; preț = price; magazin = shop, store; piață = market; cadou = present, gift
+## Exemplu rezolvat
+Învățăm trei cuvinte noi: pâine, ceapă, cadou.
+pâine se traduce bread.
+ceapă se traduce onion.
+cadou se traduce present, gift.
+Le repetăm a doua zi fără listă, apoi peste o săptămână.
+## Greșeli frecvente
+Un cuvânt românesc poate avea două traduceri după sens; se alege după propoziție.
+Multe cuvinte asemănătoare au alt sens: library înseamnă bibliotecă, nu librărie.
+## Întrebări
+? Cum se traduce „ceai” în engleză?
++ tea
+- juice
+- butter
+= juice înseamnă suc, iar butter înseamnă unt.
+? Cum se traduce „pui” în engleză?
++ chicken
+- rice
+- pear
+= rice înseamnă orez, iar pear înseamnă pară.
+? Cum se traduce „cireașă” în engleză?
++ cherry
+- orange
+- tomato
+= orange înseamnă portocală, iar tomato înseamnă roșie.
+? Cum se traduce „morcov” în engleză?
++ carrot
+- salt
+- ice cream
+= salt înseamnă sare, iar ice cream înseamnă înghețată.
+? Cum se traduce „cămașă” în engleză?
++ shirt
+- dress
+- shoes
+= dress înseamnă rochie, iar shoes înseamnă pantofi.
+@materie Limba engleză
+@clasa VI
+@capitol Vocabulary
+# Animale, natură și vreme: vocabular englez
+@cuvinte vocabular, cuvinte în engleză, traducere română engleză, animals, nature, weather
+## Pe scurt
+Cuvinte de bază în engleză despre: animale, natură și vreme. Substantivele se învață cu a sau an când se pot număra: a cat, an apple.
+## Definiții
+Vocabularul este totalitatea cuvintelor unei limbi.
+Traducerea alege cuvântul potrivit cu sensul din propoziție, nu neapărat pe primul din dicționar.
+## Formule
+animal = animal; câine = dog; pisică = cat; cal = horse; vacă = cow; porc = pig; oaie = sheep; capră = goat; iepure = rabbit; găină = hen; pasăre = bird; urs = bear
+lup = wolf; vulpe = fox; leu = lion; elefant = elephant; maimuță = monkey; șoarece = mouse; șarpe = snake; broască = frog; fluture = butterfly; albină = bee; copac = tree; floare = flower
+frunză = leaf; iarbă = grass; pădure = forest; munte = mountain; deal = hill; râu = river; lac = lake; mare = sea; plajă = beach; insulă = island; cer = sky; soare = sun
+lună = moon, month; stea = star; pământ = earth, ground; foc = fire; ploaie = rain; zăpadă = snow; vânt = wind; nor = cloud; vreme = weather; furtună = storm
+## Exemplu rezolvat
+Învățăm trei cuvinte noi: animal, floare, furtună.
+animal se traduce animal.
+floare se traduce flower.
+furtună se traduce storm.
+Le repetăm a doua zi fără listă, apoi peste o săptămână.
+## Greșeli frecvente
+Un cuvânt românesc poate avea două traduceri după sens; se alege după propoziție.
+Multe cuvinte asemănătoare au alt sens: library înseamnă bibliotecă, nu librărie.
+## Întrebări
+? Cum se traduce „cal” în engleză?
++ horse
+- pig
+- rabbit
+= pig înseamnă porc, iar rabbit înseamnă iepure.
+? Cum se traduce „pasăre” în engleză?
++ bird
+- wolf
+- elephant
+= wolf înseamnă lup, iar elephant înseamnă elefant.
+? Cum se traduce „șoarece” în engleză?
++ mouse
+- frog
+- tree
+= frog înseamnă broască, iar tree înseamnă copac.
+? Cum se traduce „frunză” în engleză?
++ leaf
+- forest
+- river
+= forest înseamnă pădure, iar river înseamnă râu.
+? Cum se traduce „mare” în engleză?
++ sea
+- island
+- moon, month
+= island înseamnă insulă, iar moon, month înseamnă lună.
+@materie Limba engleză
+@clasa VII
+@capitol Vocabulary
+# Timp, oraș și călătorii: vocabular englez
+@cuvinte vocabular, cuvinte în engleză, traducere română engleză, time, city, travel
+## Pe scurt
+Cuvinte de bază în engleză despre: timp, oraș și călătorii. Substantivele se învață cu a sau an când se pot număra: a cat, an apple.
+## Definiții
+Vocabularul este totalitatea cuvintelor unei limbi.
+Traducerea alege cuvântul potrivit cu sensul din propoziție, nu neapărat pe primul din dicționar.
+## Formule
+zi = day; noapte = night; dimineață = morning; seară = evening; oră = hour; minut = minute; săptămână = week; an = year; azi = today; ieri = yesterday; mâine = tomorrow; acum = now
+mereu = always; niciodată = never; primăvară = spring; vară = summer; toamnă = autumn, fall; iarnă = winter; oraș = city, town; sat = village; stradă = street; drum = road; pod = bridge; gară = train station
+aeroport = airport; spital = hospital; biserică = church; muzeu = museum; parc = park; poliție = police; mașină = car; autobuz = bus; tren = train; avion = plane; bicicletă = bicycle, bike; bilet = ticket
+hartă = map; călătorie = trip, journey; vacanță = holiday, vacation; țară = country; lume = world; stânga = left; dreapta = right; aproape = near; departe = far
+## Exemplu rezolvat
+Învățăm trei cuvinte noi: zi, pod, departe.
+zi se traduce day.
+pod se traduce bridge.
+departe se traduce far.
+Le repetăm a doua zi fără listă, apoi peste o săptămână.
+## Greșeli frecvente
+Un cuvânt românesc poate avea două traduceri după sens; se alege după propoziție.
+Multe cuvinte asemănătoare au alt sens: library înseamnă bibliotecă, nu librărie.
+## Întrebări
+? Cum se traduce „seară” în engleză?
++ evening
+- minute
+- today
+= minute înseamnă minut, iar today înseamnă azi.
+? Cum se traduce „mâine” în engleză?
++ tomorrow
+- always
+- summer
+= always înseamnă mereu, iar summer înseamnă vară.
+? Cum se traduce „iarnă” în engleză?
++ winter
+- village
+- bridge
+= village înseamnă sat, iar bridge înseamnă pod.
+? Cum se traduce „aeroport” în engleză?
++ airport
+- church
+- police
+= church înseamnă biserică, iar police înseamnă poliție.
+? Cum se traduce „autobuz” în engleză?
++ bus
+- plane
+- map
+= plane înseamnă avion, iar map înseamnă hartă.
+@materie Limba engleză
+@clasa VII
+@capitol Vocabulary
+# Verbe, însușiri și cuvinte de politețe: vocabular englez
+@cuvinte vocabular, cuvinte în engleză, traducere română engleză, verbs, adjectives, polite words
+## Pe scurt
+Cuvinte de bază în engleză despre: verbe, însușiri și cuvinte de politețe. Verbele se învață cu to: to read. După can, must și will, to dispare.
+## Definiții
+Vocabularul este totalitatea cuvintelor unei limbi.
+Traducerea alege cuvântul potrivit cu sensul din propoziție, nu neapărat pe primul din dicționar.
+## Formule
+a fi = to be; a avea = to have; a face = to do, to make; a merge = to go, to walk; a veni = to come; a vedea = to see; a auzi = to hear; a vorbi = to speak, to talk; a spune = to say, to tell; a citi = to read; a scrie = to write; a învăța = to learn
+a ști = to know; a înțelege = to understand; a întreba = to ask; a răspunde = to answer; a mânca = to eat; a bea = to drink; a dormi = to sleep; a alerga = to run; a înota = to swim; a cânta = to sing; a dansa = to dance; a juca = to play
+a lucra = to work; a cumpăra = to buy; a da = to give; a lua = to take; a iubi = to love; a vrea = to want; a putea = can, to be able to; a ajuta = to help; a deschide = to open; a închide = to close; a începe = to begin, to start; a termina = to finish
+mare = big, large; mic = small, little; bun = good; rău = bad; frumos = beautiful, handsome; urât = ugly; nou = new; vechi = old; tânăr = young; bătrân = old; lung = long; scurt = short
+ușor = easy, light; greu = difficult, heavy; rapid = fast; lent = slow; cald = warm, hot; rece = cold; fericit = happy; trist = sad; obosit = tired; bolnav = ill, sick; salut = hello, hi; bună ziua = good afternoon, hello
+bună seara = good evening; noapte bună = good night; la revedere = goodbye; mulțumesc = thank you; te rog = please; vă rog = please; scuze = sorry; da = yes; nu = no
+## Exemplu rezolvat
+Învățăm trei cuvinte noi: a fi, a începe, nu.
+a fi se traduce to be.
+a începe se traduce to begin, to start.
+nu se traduce no.
+Le repetăm a doua zi fără listă, apoi peste o săptămână.
+## Greșeli frecvente
+Un cuvânt românesc poate avea două traduceri după sens; se alege după propoziție.
+Multe cuvinte asemănătoare au alt sens: library înseamnă bibliotecă, nu librărie.
+## Întrebări
+? Cum se traduce „a merge” în engleză?
++ to go, to walk
+- to see
+- to say, to tell
+= to see înseamnă a vedea, iar to say, to tell înseamnă a spune.
+? Cum se traduce „a scrie” în engleză?
++ to write
+- to know
+- to answer
+= to know înseamnă a ști, iar to answer înseamnă a răspunde.
+? Cum se traduce „a bea” în engleză?
++ to drink
+- to run
+- to dance
+= to run înseamnă a alerga, iar to dance înseamnă a dansa.
+? Cum se traduce „a lucra” în engleză?
++ to work
+- to give
+- to want
+= to give înseamnă a da, iar to want înseamnă a vrea.
+? Cum se traduce „a ajuta” în engleză?
++ to help
+- to close
+- big, large
+= to close înseamnă a închide, iar big, large înseamnă mare.

@@ -10,12 +10,21 @@ public enum Raspuns: Sendable {
     case necunoscut(apropiate: [FisaDocument], corecturi: [String: String], motiv: String)
 }
 
+extension Raspuns {
+    var sigur: Bool { switch self { case .calcul, .gasit, .mesaj: true; default: false } }
+}
+
 public enum Stil: String, Sendable { case scurt, simplu, detalii }
 
 /// De la întrebare la răspuns, fără model. Modelul poate doar să reformuleze ce s-a găsit aici.
 public enum Asamblare {
     public static func raspunde(_ q: String, in c: Cautare) -> Raspuns {
-        let r = unaSingura(q, in: c)
+        var r = unaSingura(q, in: c)
+        // „ce e bullyingul și ce fac dacă pățește cineva”: două întrebări într-una; fiecare își are răspunsul
+        if !r.sigur, let g = Calcul.gaseste(#"(?i)^(.{8,}?)[,;]? (?:și|si) ((?:ce|cine|când|cand|unde|cum|de ce|cât|cat|câți|câte|cati|cate|care)\b.{5,})$"#, q) {
+            let a = unaSingura(g[1], in: c), b = unaSingura(completeaza(g[2], dupa: g[1]), in: c)
+            if case .gasit(var x, let e) = a { if case .gasit(let y, let f) = b, f != e { x.gasite = Array((x.gasite.prefix(1) + y.gasite.prefix(1) + x.gasite.dropFirst()).prefix(5)); r = .gasit(x, extras: e + "\n\n" + f) } else { r = .gasit(x, extras: e + "\n\nLa partea a doua a întrebării nu am un răspuns sigur.") } }
+        }
         // „descoprit”, „romna”: dacă nu s-a găsit nimic sigur, se încearcă o dată întrebarea cu literele îndreptate
         let greseli = switch r { case .aproape(let x, _): x.corecturi; case .necunoscut(_, let x, _): x; default: [String: String]() }
         guard !greseli.isEmpty else { return r }
@@ -26,7 +35,8 @@ public enum Asamblare {
     static func unaSingura(_ q: String, in c: Cautare) -> Raspuns {
         if let r = Calcul.rezolva(q) ?? Probleme.rezolva(q) ?? Silogism.verifica(q) { return .calcul(r) }
         var r = c.cauta(q)
-        if let x = c.definitie(q) ?? c.superlativ(q) ?? c.intaiul(q) ?? c.sectiune(q) ?? c.cerere(q) {
+        r.gasite.removeAll { !Cautare.quizPotrivit(q, $0.pasaj, r.ponderi) }; r.aproape.removeAll { !Cautare.quizPotrivit(q, $0.pasaj, r.ponderi) }
+        if let x = c.direct(q) {
             r.gasite = Array(([x.gasit] + r.gasite.filter { $0.pasaj.id != x.gasit.pasaj.id }).prefix(5)); return .gasit(r, extras: x.text)
         }
         // o lecție care acoperă toată întrebarea rămâne prima, dacă articolul are doar o propoziție asemănătoare
@@ -45,6 +55,19 @@ public enum Asamblare {
         if let x = c.propozitie(q, r), x.acoperire > 0.8, x.acoperire > x.prima + 0.12, !Cautare.perecheLipsa(q, x.gasit.pasaj) {
             r.gasite = [x.gasit] + r.gasite.filter { $0.pasaj.id != x.gasit.pasaj.id }; return .gasit(r, extras: x.text)
         }
+        // pasajul ales trebuie să vorbească despre întrebare într-un singur loc; altfel se ia altul sau se spune că nu e sigur
+        if let g = r.gasite.first, g.pasaj.fisa.tip != .lege, g.pasaj.fisa.materie != Urgente.materie, r.ponderi.count > 1 || Cautare.termenDefinit(q) != nil {
+            // „memoria de lucru”: cuvintele unui termen stau unul lângă altul
+            let termen = Cautare.termenDefinit(q).map { Text.cuvinte($0.termen).filter { !Text.goale.contains($0) }.count } ?? 0, n = (2...3).contains(termen) && r.ponderi.count <= 3 ? termen + 3 : nil
+            let cauza = Cautare.asteptat(q) == .cauza
+            func nota(_ x: Gasit) -> Double {
+                Cautare.strans(x.pasaj, r.ponderi, fereastra: n) - (["Exemplu rezolvat", "Greșeli frecvente"].contains(x.pasaj.titlu) ? 0.12 : 0) - (cauza && !Cautare.areRaspuns(x.pasaj.text, .cauza, q) ? 0.25 : 0)
+            }
+            let s = nota(g); var bun = (g, s)
+            if s < 0.62 { for x in r.larg where (x.pasaj.fisa.tip != .articol || g.pasaj.fisa.tip == .articol || s < 0.45) && x.pasaj.fisa.tip != .lege && x.scor >= 0.62 && !nuRaspunde(x) && Cautare.quizPotrivit(q, x.pasaj, r.ponderi) { let v = nota(x); if v > bun.1 + 0.1 { bun = (x, v) } } }
+            if bun.0.pasaj.id != g.pasaj.id { r.gasite = [bun.0] + r.gasite.filter { $0.pasaj.id != bun.0.pasaj.id }.prefix(4) }
+            if bun.1 < 0.55 { return .aproape(r, extras: complet(q, bun.0, in: c)) }
+        }
         if let g = r.gasite.first {
             if let m = Cautare.anacronism(q, g.pasaj) { return .mesaj(m, apropiate: r.apropiate) }
             if Cautare.perecheLipsa(q, g.pasaj) { return .aproape(r, extras: complet(q, g, in: c)) }
@@ -53,6 +76,21 @@ public enum Asamblare {
         if let g = r.gasite.first, let l = lipsaGrava(q, g) {
             if l.allSatisfy(\.isNumber), Text.faraDiacritice(q).range(of: #"\b(?:articolul|art\.?|legea) \#(l)\b"#, options: .regularExpression) != nil { return .necunoscut(apropiate: r.apropiate, corecturi: r.corecturi, motiv: "Nu găsesc „\(l)” în legile salvate aici.") }
             var x = r; x.gasite = r.gasite; return .aproape(x, extras: complet(q, g, in: c))
+        }
+        // „Cel mai mare oraș după București?”: textul care îl numește pe primul nu răspunde
+        if let x = Cautare.dupaPrimul(q) {
+            let d = c.cauta(x); if let g = d.gasite.first(where: { $0.pasaj.text.range(of: #"(?i)\b(?:al doilea|a doua)\b"#, options: .regularExpression) != nil }), let s = Text.propozitii(g.pasaj.text).first(where: { $0.range(of: #"(?i)\b(?:al doilea|a doua)\b"#, options: .regularExpression) != nil }), Cautare.strans(g.pasaj, d.ponderi) > 0.6 { return .gasit(d, extras: Cautare.cuTitlu(s, g.pasaj)) }
+            if let g = r.gasite.first { return .aproape(r, extras: complet(q, g, in: c)) }
+        }
+        // „câte luni are Mercur?”, „cine a descoperit America?”: un text fără număr sau fără niciun nume nu e un răspuns
+        if let g = r.gasite.first, g.pasaj.fisa.tip != .lege {
+            let e = complet(q, g, in: c), a = Cautare.asteptat(q), nr = Cautare.numarat(q)
+            // „telefonul cu aburi”: textul despre mașina cu abur nu spune nimic despre telefon
+            if Text.fapta(q) != nil, r.ponderi.contains(where: { w in w.pondere >= 0.25 && !Text.usoare.contains(w.original) && w.forme.isDisjoint(with: Text.cuvinte(e + " " + g.pasaj.fisa.titlu).map(Text.radacina)) }) { return .aproape(r, extras: e) }
+            if [.om, .an, .numar].contains(a), !Cautare.areRaspuns(e, a, q) || nr.map({ !Cautare.numara(e, $0) }) ?? false {
+                if let x = c.propozitie(q, r), x.acoperire > 0.62, !Cautare.perecheLipsa(q, x.gasit.pasaj) { r.gasite = [x.gasit] + r.gasite.filter { $0.pasaj.id != x.gasit.pasaj.id }; return .gasit(r, extras: x.text) }
+                return .aproape(r, extras: e)
+            }
         }
         guard let prim = r.gasite.first else {
             // la vreme sau la „ce am făcut ieri”, subiectele apropiate ar fi doar potriviri de cuvinte

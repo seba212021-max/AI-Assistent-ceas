@@ -1,0 +1,145 @@
+@materie Matematică
+@clasa IX
+@capitol Fișe de formule
+
+# Fișă de formule: geometrie plană și în spațiu
+@cuvinte arie, perimetru, volum, triunghi, pătrat, dreptunghi, trapez, romb, paralelogram, cerc, disc, sferă, cub, con, cilindru, piramidă, prismă, formulă, formule de geometrie
+## Pe scurt
+Fișa adună formulele de arii, perimetre și volume folosite din gimnaziu până la Bac. Lungimile se scriu toate în aceeași unitate înainte de calcul.
+## Definiții
+Aria măsoară suprafața și se exprimă în unități pătrate. Volumul măsoară spațiul ocupat și se exprimă în unități cubice. Înălțimea este distanța perpendiculară până la bază.
+## Formule
+Aria triunghiului: A = b · h / 2
+Aria triunghiului echilateral: A = l²√3 / 4
+Aria triunghiului cu două laturi și unghiul dintre ele: A = a · b · sin C / 2
+Aria pătratului: A = l²
+Diagonala pătratului: d = l√2
+Aria dreptunghiului: A = L · l
+Perimetrul dreptunghiului: P = 2(L + l)
+Aria paralelogramului: A = b · h
+Aria rombului: A = d₁ · d₂ / 2
+Aria trapezului: A = (B + b) · h / 2
+Aria cercului (a discului): A = πr²
+Lungimea cercului: L = 2πr
+Volumul cubului: V = l³
+Volumul paralelipipedului dreptunghic: V = a · b · c
+Volumul prismei: V = A_bazei · h
+Volumul piramidei: V = A_bazei · h / 3
+Volumul cilindrului: V = πr²h
+Volumul conului: V = πr²h / 3
+Volumul sferei: V = 4πr³ / 3
+Aria sferei: A = 4πr²
+## Exemplu rezolvat
+Un con are raza bazei 3 cm și înălțimea 4 cm. Aflăm volumul și generatoarea.
+V = π · 3² · 4 / 3 = 12π cm³.
+Generatoarea este ipotenuza triunghiului cu catetele 3 și 4: g = √(9 + 16) = 5 cm.
+## Greșeli frecvente
+Uitarea împărțirii la 3 la piramidă și la con.
+Folosirea diametrului în locul razei.
+Amestecarea centimetrilor cu metrii în același calcul.
+## Întrebări
+? Un trapez are bazele 8 și 4 și înălțimea 5. Ce arie are?
++ 30
+- 60
+- 160
+- 17
+= (8 + 4) · 5 / 2 = 30.
+? Un romb are diagonalele 6 și 10. Ce arie are?
++ 30
+- 60
+- 16
+- 32
+= 6 · 10 / 2 = 30.
+? O sferă are raza 3. Ce volum are?
++ 36π
+- 12π
+- 27π
+- 108π
+= 4π · 27 / 3 = 36π.
+? De câte ori crește volumul unui cub când latura se dublează?
++ De 8 ori
+- De 2 ori
+- De 4 ori
+- De 6 ori
+= (2l)³ = 8l³.
+? Un triunghi echilateral are latura 4. Ce arie are?
++ 4√3
+- 16√3
+- 8
+- 2√3
+= 16√3 / 4 = 4√3.
+
+# Fișă de formule: algebră, trigonometrie și analiză
+@cuvinte discriminant, delta, ecuația de gradul al doilea, progresie aritmetică, progresie geometrică, combinări, aranjamente, permutări, logaritm, sinus, cosinus, derivate, integrale, primitive, formule Bac matematică
+## Pe scurt
+Fișa adună formulele de algebră, trigonometrie și analiză cerute la profilul matematică-informatică. Fiecare formulă are condițiile ei: numitorul nenul, logaritmul dintr-un număr pozitiv, radicalul de ordin par dintr-un număr nenegativ.
+## Definiții
+O identitate este adevărată pentru toate valorile permise. Într-o progresie aritmetică diferența dintre termeni vecini este constantă; într-una geometrică este constant raportul lor.
+## Formule
+Discriminantul: Δ = b² - 4ac
+Soluțiile ecuației de gradul al doilea: x₁,₂ = (-b ± √Δ) / 2a
+Suma soluțiilor (Viète): x₁ + x₂ = -b/a
+Produsul soluțiilor (Viète): x₁ · x₂ = c/a
+Vârful parabolei: V(-b/2a, -Δ/4a), adică x = -b/2a și y = -Δ/4a
+Termenul general al progresiei aritmetice: aₙ = a₁ + (n - 1)r
+Suma progresiei aritmetice: Sₙ = (a₁ + aₙ) · n / 2
+Termenul general al progresiei geometrice: bₙ = b₁ · qⁿ⁻¹
+Suma progresiei geometrice: Sₙ = b₁(qⁿ - 1) / (q - 1), pentru q ≠ 1
+Permutările: Pₙ = n!
+Aranjamentele: A(n, k) = n! / (n - k)!
+Combinările: C(n, k) = n! / (k!(n - k)!)
+Logaritmul produsului: log(xy) = log x + log y
+Logaritmul câtului: log(x/y) = log x - log y
+Schimbarea bazei logaritmului: logₐ b = ln b / ln a
+Formula fundamentală a trigonometriei: sin²x + cos²x = 1
+Sinusul unghiului dublu: sin 2x = 2 sin x cos x
+Cosinusul unghiului dublu: cos 2x = cos²x - sin²x
+Teorema cosinusului: a² = b² + c² - 2bc cos A
+Teorema sinusurilor: a / sin A = b / sin B = c / sin C = 2R
+Distanța dintre două puncte: AB = √((x₂ - x₁)² + (y₂ - y₁)²)
+Panta dreptei: m = (y₂ - y₁) / (x₂ - x₁)
+Derivata puterii: (xⁿ)' = n · xⁿ⁻¹
+Derivata produsului: (fg)' = f'g + fg'
+Derivata câtului: (f/g)' = (f'g - fg') / g²
+Derivata funcției compuse: (f(u))' = f'(u) · u'
+Integrarea prin părți: ∫ f g' dx = f g - ∫ f' g dx
+Formula Leibniz-Newton: ∫ de la a la b din f(x) dx = F(b) - F(a)
+## Exemplu rezolvat
+Într-o progresie aritmetică a₁ = 5 și r = 3. Aflăm suma primilor 10 termeni.
+a₁₀ = 5 + 9 · 3 = 32.
+S₁₀ = (5 + 32) · 10 / 2 = 185.
+## Greșeli frecvente
+log(x + y) nu este log x + log y.
+La a_n se adună rația de n - 1 ori, nu de n ori.
+Derivata produsului nu este produsul derivatelor.
+## Întrebări
+? Câte grupe de 2 elevi se pot forma din 7?
++ 21
+- 42
+- 14
+- 49
+= C(7, 2) = 7 · 6 / 2 = 21.
+? Care este discriminantul ecuației 2x² - 3x + 1 = 0?
++ 1
+- 17
+- -1
+- 5
+= Δ = 9 - 8 = 1.
+? Derivata lui x · eˣ este
++ eˣ(1 + x)
+- eˣ
+- x · eˣ
+- 1 + eˣ
+= f'g + fg' = eˣ + x · eˣ.
+? Într-o progresie geometrică b₁ = 2 și q = 3. Cât este b₄?
++ 54
+- 18
+- 11
+- 162
+= 2 · 3³ = 54.
+? Dacă sin x = 3/5 și x este ascuțit, cât este sin 2x?
++ 24/25
+- 6/5
+- 7/25
+- 12/25
+= cos x = 4/5, deci sin 2x = 2 · 3/5 · 4/5 = 24/25.

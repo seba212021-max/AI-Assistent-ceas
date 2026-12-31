@@ -269,6 +269,14 @@ public enum Calcul {
             t = String(t.dropFirst(p.count + 1)); break
         }
         t = t.trimmingCharacters(in: .whitespaces)
+        // „3 sferturi din 80”, „două treimi din 90”, „jumătate din 7”, „3/4 din 80”
+        if let g = gaseste(#"^(?:(o|un|doua|trei|patru|cinci|sase|sapte|opt|noua|\d+) )?(jumatate|jumatati|sfert|sferturi|treime|treimi|patrime|patrimi|cincime|cincimi|sesime|sesimi|septime|septimi|optime|optimi|zecime|zecimi) (?:din|de) (\d+(?:[.,]\d+)?)( ?(?:lei|ron|euro|km|m|cm|kg|g|l|ml|ore|minute|min|elevi|copii|pagini))?$"#, t) ?? gaseste(#"^()(\d+/\d+) din (\d+(?:[.,]\d+)?)( ?(?:lei|ron|euro|km|m|cm|kg|g|l|ml|ore|minute|min|elevi|copii|pagini))?$"#, t), let n = Double(g[3].replacingOccurrences(of: ",", with: ".")) {
+            let numerale: [String: Double] = ["o": 1, "un": 1, "doua": 2, "trei": 3, "patru": 4, "cinci": 5, "sase": 6, "sapte": 7, "opt": 8, "noua": 9, "": 1]
+            let parti: [String: Double] = ["ju": 2, "sf": 4, "tr": 3, "pa": 4, "ci": 5, "op": 8, "ze": 10, "se": g[2].hasPrefix("ses") ? 6 : 7]
+            let f: [Double] = g[2].split(separator: "/").compactMap { Double($0) }
+            let a: Double = f.count == 2 ? f[0] : numerale[g[1]] ?? Double(g[1]) ?? 1, d: Double = f.count == 2 ? f[1] : parti[String(g[2].prefix(2))] ?? 1
+            if d != 0 { func s(_ x: Double) -> String { Probleme.s(x) }; return RezultatCalcul(rezultat: s(n * a / d) + g[4], pasi: ["\(s(n)) : \(s(d)) = \(s(n / d))", "\(s(n / d)) · \(s(a)) = \(s(n * a / d))"]) }
+        }
         // „radical din 2 cu 3 zecimale”
         if let z = gaseste(#"^(.+?),? (?:cu|la|rotunjit la) (\d) zecimale(?: exacte)?$"#, t), let k = Int(z[2]) {
             var c = Cititor(expresie(z[1])); if let v = try? c.suma().constanta { c.sari(); if c.c == nil { return RezultatCalcul(rezultat: "≈ " + String(format: "%.\(k)f", v.d).replacingOccurrences(of: ".", with: ","), pasi: ["\(frumos(expresie(z[1]))) = \(scrie(v.d, zecimale: 8))"]) } }
