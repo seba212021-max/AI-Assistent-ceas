@@ -12,9 +12,9 @@ xcodebuild -project App/Asistent.xcodeproj -scheme AsistentWatch -configuration 
 plutil -insert NSAppTransportSecurity -json '{"NSAllowsLocalNetworking":true}' "$DD/Build/Products/Release-watchsimulator/AsistentWatch.app/Info.plist"
 M=$(python3 -c "import json;print(sum(p['octeti'] for p in json.load(open('build/proba/manifest.json'))['pachete']))")
 python3 tests/server_date.py build/proba 8790 --rata $((M / 90)) > "$OUT/server.txt" & SRV=$!
-# din 10 în 10 secunde: ce face firul principal al aplicației; așa se vede unde stă, dacă se blochează
-mkdir -p "$OUT/fire"
-( set +e; while sleep 9; do P=$(pgrep -f 'AsistentWatch.app/AsistentWatch' | head -1); [ -n "$P" ] && sample "$P" 1 -mayDie 2>/dev/null | sed -n '/Call graph/,/Total number/p' | head -260 | cut -c1-260 > "$OUT/fire/$(date +%H%M%S).txt"; done ) & PRO=$!
+# FIRE=1, pentru depanare (oprește aplicația câte o clipă, deci nu e pornit de obicei): din 10 în 10 secunde, ce face firul principal al aplicației; așa se vede unde stă, dacă se blochează
+PRO=; if [ -n "${FIRE:-}" ]; then mkdir -p "$OUT/fire"
+( set +e; while sleep 9; do P=$(pgrep -f 'AsistentWatch.app/AsistentWatch' | head -1); [ -n "$P" ] && sample "$P" 1 -mayDie 2>/dev/null | sed -n '/Call graph/,/Total number/p' | head -260 | cut -c1-260 > "$OUT/fire/$(date +%H%M%S).txt"; done ) & PRO=$!; fi
 trap 'kill $SRV $PRO 2>/dev/null || true' EXIT
 xcrun simctl bootstatus "$W" -b >/dev/null
 set +e

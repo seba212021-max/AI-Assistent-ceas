@@ -18,6 +18,23 @@ class Goluri(unittest.TestCase):
         self.assertEqual(w.fara_coduri([{"titlu": "Date principale", "text": "Regizor: Q116028829.\nDistribuție: Q116455273, Polina Hromova."}])[0]["text"], "Distribuție: Polina Hromova.")
         self.assertEqual(w.fara_coduri([{"titlu": "", "text": "Avionul Q400 a zburat cu Q239652 la bord."}])[0]["text"], "Avionul Q400 a zburat cu … la bord.")
 
+class Legaturi(unittest.TestCase):
+    """Găsite la sondajul din pasaje: rămânea doar „en” în locul numelui, iar „este” dispărea."""
+    def test_nume_in_alta_limba(self):
+        for a, b in (("{{Ill|en|2=Clean Energy|3=Clean Energy}}", "Clean Energy"), ("{{Ill|en|Elta|Elta (river)}}", "Elta"), ("{{ill2|Wear OS|en}}", "Wear OS"), ("{{Interlanguage link|de|Schiefes Haus Ulm|3=Schiefes Haus Ulm}}", "Schiefes Haus Ulm"),
+                     ("{{Ill-wd|Q1457886|3=Spitalul Naval Bethesda}}", "Spitalul Naval Bethesda"), ("{{link-interwiki|lang=de|ro=Schilcher}}", "Schilcher"), ("Ea {{este}} poetă", "Ea este poetă"), ("{{nowrap|1=zece mii}}", "zece mii"), ("în {{F1|2012}} din {{SUA}}", "în 2012 din Statele Unite"), ("{{langx|de|Arbeiterpartei}}", "Arbeiterpartei")):
+            self.assertEqual(w.SABLON.sub(w.sablon, a), b, a)
+
+class Populatie(unittest.TestCase):
+    """18.831 de localități aveau „o populație de de locuitori”; găsit la al doilea sondaj din 100 de pasaje."""
+    def rand(self, t, dp=""): return w.fara_coduri([{"titlu": "", "text": t}] + ([{"titlu": "Date principale", "text": dp}] if dp else []))[0]["text"]
+    def test_din_caseta(self):
+        self.assertEqual(self.rand("X este o comună. În avea o populație de de locuitori.", "Recensământ: 2004.\nPopulație: 509."), "X este o comună. În 2004 avea o populație de 509 locuitori.")
+        self.assertEqual(self.rand("X este o comună, cu o populație de locuitori și o suprafață de 28,3 km².", "Populație: 1.972."), "X este o comună, cu o populație de 1.972 de locuitori și o suprafață de 28,3 km².")
+    def test_fara_numar(self):
+        for a, b in (("X este o comună. În avea o populație de de locuitori.", "X este o comună."), ("X este o comună, cu o populație de locuitori și o suprafață de 28,3 km².", "X este o comună, cu o suprafață de 28,3 km²."),
+                     ("X este în Spania, cu o suprafață de km² și o populație de locuitori.", "X este în Spania."), ("Făgăraș este un municipiu.\nAre o populație de locuitori.\nEste pe Olt.", "Făgăraș este un municipiu.\nEste pe Olt."), ("X are o suprafață de 5 km² și o populație de locuitori.", "X are o suprafață de 5 km².")): self.assertEqual(self.rand(a), b)
+
 class Viteza(unittest.TestCase):
     def test_legatura_neinchisa(self):
         """O listă lungă cu o legătură neînchisă a ținut extragerea blocată minute întregi."""

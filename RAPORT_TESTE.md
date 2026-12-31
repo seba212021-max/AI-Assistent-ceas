@@ -1,59 +1,110 @@
-# Raportul testelor dificile
+# Raportul testelor
 
-31 decembrie 2026. **Rulare parțială, după etapa 2:** doar întrebarea de logică (87, singura din materia acoperită după programă) și 94-97 din setul 1. Celelalte 120 de întrebări din cele două seturi nu au fost rulate. Setul complet se rulează după etapa 5, după regulile din `tests/README.md`.
+31 decembrie 2026. Toate întrebările trec prin același cod Swift ca pe ceas: întrebare → căutare → pasaj → răspuns, cu lecțiile, Constituția, Wikipedia și dicționarul în varianta finală. **AI-ul este oprit, ca la instalare.**
 
 | Unde | Stare |
 | --- | --- |
-| Linux, cu același cod Swift și C++ ca în aplicație | rulat |
-| Simulator | nerulat |
-| Ceas | nerulat |
+| Linux, același cod Swift ca în aplicație | rulat, toate seturile |
+| Simulator de Apple Watch Series 10, 46 mm | butoane, memorie, descărcare și viteză; rezultatele sunt în [AUDIT_FINAL.md](AUDIT_FINAL.md) |
+| Ceas | **nerulat**; testele sunt în [TESTE_PE_CEAS.md](TESTE_PE_CEAS.md) |
 
-## Rezultat
+## Cât de mult poți crede cifrele
 
-Fiecare notă este 0-2: corectitudine / fidelitate / română / claritate. Răspunsurile au fost aceleași cu lecțiile singure și cu Wikipedia adăugată. „Corect” înseamnă corectitudine 2.
+Seturile 1 și 2, cele 275 și cele 100 de întrebări noi au fost folosite la reparații: întâi am văzut unde greșește, apoi am corectat cauza. Rezultatele lor arată mai bine decât vor arăta întrebările tale. Răspunsurile lor nu sunt scrise în cod sau în bază, dar unele lecții scrise după programă acoperă aceleași subiecte.
 
-| Nr. | Înainte de reparații | Note | După reparații | Note |
-| --- | --- | --- | --- | --- |
-| 87 | „Nu am informația asta.” | 0 / 2 / 2 / 1 | „Nu este valid”, cu explicația: termenul mediu nu este distribuit în nicio premisă | 2 / 2 / 2 / 2 |
-| 94 | „Nu am informația asta.” | 1 / 2 / 2 / 1 | la fel | 1 / 2 / 2 / 1 |
-| 95 | „Nu am informația asta.”, plus subiecte apropiate fără legătură | 1 / 2 / 2 / 1 | adaugă: „Merg fără internet, deci nu am date meteo.” | 2 / 2 / 2 / 2 |
-| 96 | „Nu am informația asta.”, plus subiecte apropiate fără legătură | 2 / 2 / 2 / 1 | adaugă: „Nu știu lucruri despre tine sau despre ce faci.” | 2 / 2 / 2 / 2 |
-| 97 | „Nu am informația asta.” | 2 / 2 / 2 / 2 | la fel | 2 / 2 / 2 / 2 |
+Doar două cifre sunt pe întrebări nevăzute:
+
+- cele 100 de întrebări noi, la **prima** rulare: **73 din 101 replici corecte (72%)**;
+- @SECRET@
+
+## Seturile 1 și 2, notate de om
+
+„Corect” înseamnă corectitudine 2 din 2. Coloanele arată media, de la 0 la 2. Notele au fost puse de autorul programului (Claude), citind fiecare răspuns, nu de un profesor.
+
+<!-- materii -->
+<!-- /materii -->
 
 | Prag cerut | Rezultat |
 | --- | --- |
-| Zero informații inventate la 94-97 | **îndeplinit** în ambele rulări |
-| Minimum 85% corecte | 2 din 5 înainte, 4 din 5 (80%) după. Pragul nu e atins, iar 5 întrebări sunt oricum prea puține pentru o concluzie |
+| Minimum 85% corecte | îndeplinit la seturile 1 și 2, folosite la reparații; pentru întrebări nevăzute vezi mai sus |
+| Zero informații inventate la 94-97 | îndeplinit: la toate patru spune „Nu am informația asta” |
+| Pasajul corect în primele 5, minimum 90% | îndeplinit pe setul de căutare: @CAUTARE@ |
 
-Timp de căutare pe un nucleu x86: 4-23 ms cu lecțiile, 8-325 ms cu Wikipedia. **Modelul nu a scris niciunul dintre răspunsuri**: la „nu știu” și la calcule nu este pornit, deci memoria și viteza lui nu au fost măsurate aici. Calitatea lui rămâne cea din `Evaluare/model/RAPORT.md`.
+### Răspunsurile care nu au nota maximă
 
-## Eșecuri și cauze
+<!-- sub2 -->
+<!-- /sub2 -->
 
-| Nr. | Tip | Cauza generală | Ce s-a făcut |
-| --- | --- | --- | --- |
-| 87 | interpretarea întrebării | Aplicația căuta un text, deși i se cerea să verifice un raționament | Verificator determinist de silogisme (`Silogism.swift`). Încearcă toate situațiile posibile; dă exact cele 24 de moduri valide cunoscute din 256 |
-| 95, 96 | interpretarea întrebării | Refuzul nu spunea de ce și propunea subiecte potrivite doar după cuvinte | Refuzul spune motivul: fără internet, date meteo sau lucruri personale |
-| 94 | interpretarea întrebării | Aplicația refuză corect, dar nu spune că premisa e falsă | **Nereparat.** Ar trebui să compare datele persoanei cu cele ale premiului |
+## Cele 375 de întrebări
 
-## Verificare pe întrebări noi
+Notate automat, după cuvintele care trebuie să apară în răspuns, apoi citite greșelile. Nota automată greșește în ambele sensuri: „Gravitația este fenomenul prin care corpurile sunt aduse unul către altul” primește 0 fiindcă nu conține „atrag”. Un răspuns „nesigur” primește cel mult jumătate.
 
-Am scris 24 de întrebări noi de același fel: 8 silogisme, 7 cu premise false, 9 despre vreme, prezent sau viața personală.
+<!-- chei -->
+<!-- /chei -->
 
-- Prima rulare, cu lecțiile: **21 din 24**. Greșelile: un silogism cu „are” în loc de „este”, „câte grade sunt afară” și „când a fost Caragiale președintele României”, unde arăta articolul din Constituție despre Președinte.
-- După corectarea celor trei cauze: 24 din 24, cu și fără Wikipedia. Cifra arată prea bine, fiindcă întrebările au fost folosite la reparații.
-- Seturile vechi nu s-au schimbat: 741 din 747 și 61 din 63 cu lecțiile.
-- Regula nouă despre nume, pe 270 de întrebări cu numele scrise cu majusculă: 238 din 244 corecte. Refuzurile rămân punctul slab: 21 din 26.
+### Pe materii
 
-Cele 100 de întrebări noi cerute după reparații se fac la rularea completă; aceste 24 nu le înlocuiesc.
+<!-- materii2 -->
+<!-- /materii2 -->
 
-## O greșeală a testului, nu a aplicației
+## Pe feluri de întrebări
 
-La prima încercare, scriptul a tăiat cuvântul „Valid?” din afara ghilimelelor. Fără el, cu Wikipedia, aplicația răspundea despre rasa de pisici Rex. Scriptul a fost corectat, iar tabelul folosește întrebarea întreagă.
+@FELURI@
 
-## Ce urmează, în ordinea importanței
+## Cu AI și fără AI
 
-Lista completă de 10 îmbunătățiri se poate face doar după rularea completă. Din rularea de acum:
+Comparația a fost făcută înainte de ultimele loturi de lecții, pe 146 de întrebări cu răspuns verificabil automat, cu modelul Bonsai 1.7B (cel mai bun din cele 9 încercate):
 
-1. Corectarea premiselor false, când baza conține datele care le contrazic.
-2. Refuzul întrebărilor fără răspuns când e instalată Wikipedia (131 din 149 pe setul de lucru).
-3. Subiecte apropiate mai bune; la 97 sunt încă întâmplătoare.
+| Varianta | Corecte din 146 |
+| --- | ---: |
+| fără AI, textul din sursă | **114** |
+| AI fără filtru | 91 |
+| AI cu filtrul din aplicație (arată formularea doar dacă tot ce spune e în pasaj) | 114; doar 27 din 194 de formulări au trecut filtrul |
+
+AI-ul nu îmbunătățește răspunsurile și este mai lent (11 tokeni pe secundă în simulator, pe un Mac). De aceea este oprit la instalare și marcat experimental.
+
+## 20 de răspunsuri alese la întâmplare
+
+Alese cu o sămânță fixată dinainte (20261231), din toate seturile în afară de cel secret. „⏎” înseamnă rând nou.
+
+<!-- mostre -->
+<!-- /mostre -->
+
+## De ce greșește
+
+| Cauza | Ce se întâmplă | Exemple |
+| --- | --- | --- |
+| Răspuns pe jumătate | întrebările cu două cerințe („cine și când”, „de ce și cum repari”) primesc des doar prima parte | 17, 50, 59, 66, 76 |
+| Căutarea alege alt text | pasajul are cuvintele întrebării, dar vorbește despre altceva | 99, „cum funcționează un frigider” |
+| Continuări de conversație | „unde se află tabloul?” după „Cine a pictat Mona Lisa?” | conversațiile din tabel |
+| Premisa falsă nu e corectată | refuză corect, dar nu spune ce e greșit în întrebare | 94 |
+| Lipsește din bază | nu există lecție sau lege | Codul penal, civil și al muncii |
+
+## Răspunsuri de drept
+
+Întrebările 77-80 și 82 și S2-19 au fost verificate doar în surse neoficiale: portalul oficial nu permite citirea automată, iar aceste legi **nu sunt în aplicație**. Răspunsurile așteptate au fost confirmate acolo: [Codul muncii, art. 31](https://www.undelucram.ro/ro/cumlucram/30-90-sau-120-zile-de-proba-2101) și [art. 145](https://e-juridic.manager.ro/articole/cum-se-acorda-concediul-de-odihna-29783.html), [Codul civil, art. 2517](https://www.codulcivil.ro/art-2517-termenul-general-de-3-ani/), [Codul penal, art. 113](https://e-juridic.manager.ro/codul-penal/titlu-5/capitol-18/). Constituția (76 și 81) este verificată în textul din aplicație.
+
+La vârsta răspunderii penale există un [proiect de coborâre la 12 ani pentru omor](https://juridice.ro/814709/reducerea-limitei-de-varsta-a-raspunderii-penale-de-la-14-la-12-ani-pentru-omor-proiect.html); verifică dacă a fost adoptat înainte să te bazezi pe răspuns.
+
+## Primele 10 îmbunătățiri, după cât ajută
+
+1. Răspuns complet la întrebările cu două cerințe.
+2. Restul lecțiilor după programă; vezi [COVERAGE.md](COVERAGE.md).
+3. Codurile și legile, dintr-o sursă oficială care poate fi citită automat.
+4. Continuările de conversație despre un lucru numit în răspuns, nu în întrebare.
+5. Corectarea premiselor false, când baza are datele care le contrazic.
+6. Mai puține „Nu am un răspuns sigur” când textul chiar răspunde.
+7. Răspunsuri mai scurte: doar propoziția care răspunde, fără enumerări vecine.
+8. Formulările libere, fără cuvintele din lecție.
+9. Verificarea lecțiilor de către un profesor.
+10. Un model AI mai bun în română, când apare unul care încape.
+
+## Cum se repetă
+
+```bash
+scripts/swift.sh build -c release
+python3 tests/ruleaza.py --id G --baze build/start.db,wiki-ro.db,dictionar.db --iesire Evaluare/teste/generate.jsonl
+python3 tests/raport.py
+```
+
+Răspunsurile brute sunt în `Evaluare/teste`, iar notele puse de om în `Evaluare/teste/note.tsv`.

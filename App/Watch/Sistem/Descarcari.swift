@@ -72,10 +72,17 @@ final class Descarcari: NSObject {
 
     // MARK: Lista de date
 
+    private nonisolated static func aduLista(_ d: Depozit) async throws -> Manifest {
+        let a = await adresa
+        return try await cuLimita(25) {
+            let c = URLSessionConfiguration.ephemeral; c.timeoutIntervalForRequest = 20; c.requestCachePolicy = .reloadIgnoringLocalCacheData
+            return try await Descarcator(d, TransportURL(URLSession(configuration: c))).manifest(a)
+        }
+    }
     /// Aduce lista. Nu trimite nimic despre utilizator: e un fișier public, același pentru toți.
     func verifica() async throws -> [PachetLa] {
-        let c = URLSessionConfiguration.ephemeral; c.timeoutIntervalForRequest = 20; c.requestCachePolicy = .reloadIgnoringLocalCacheData
-        let m = try await Descarcator(depozit, TransportURL(URLSession(configuration: c))).manifest(Descarcari.adresa)
+        let m: Manifest
+        do { m = try await Descarcari.aduLista(depozit) } catch EroareDate.faraRaspuns { m = try await Descarcari.aduLista(depozit) }
         try JSONEncoder().encode(m).write(to: fisierManifest, options: .atomic)
         manifest = m
         if stare != .activ { depozit.curataDescarcari(pastreaza: Set(m.pachete.map(\.fisier))) }

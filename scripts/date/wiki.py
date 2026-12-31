@@ -59,9 +59,9 @@ def biografie(p):   # {{date biografice}} ia datele din Wikidata; parametrii scr
 
 def fara_coduri(s):
     """Codurile Wikidata fără etichetă („tradus de Q239652”) nu spun nimic: ies din liste, iar în propoziții rămân „…”."""
-    r = []
+    r = []; dp = dict(l.rstrip(".").split(": ", 1) for x in s if x.get("titlu") == "Date principale" for l in x["text"].split("\n") if ": " in l)
     for x in s:
-        t = x["text"]
+        t = x["text"] if x.get("titlu") == "Date principale" else populatie(x["text"], dp)
         if re.search(r"\bQ\d{5,}\b", t):
             if x.get("titlu") == "Date principale":
                 l = []
@@ -75,6 +75,20 @@ def fara_coduri(s):
         if x.get("titlu") != "Date principale": t = fara_goluri(t)
         if t.strip(): r.append({**x, "text": t})
     return r
+
+def populatie(t, dp):
+    """„În avea o populație de de locuitori.”: numerele vin din Wikidata la afișare. Se iau din caseta articolului; dacă nu sunt nici acolo, partea ruptă iese."""
+    if not re.search(r"populație de (?:de )?locuitori|suprafață de km²", t): return t
+    n, an, km = dp.get("Populație", ""), dp.get("Recensământ", ""), dp.get("Suprafață (km²)", "")
+    if re.fullmatch(r"[\d.]+", n):
+        k = int(n.replace(".", "")); loc = f"{n} {'' if 1 <= k % 100 <= 19 or k == 0 else 'de '}locuitori"
+        t = re.sub(r"\bÎn avea o populație de (?:de )?locuitori", f"În {an} avea o populație de {loc}" if re.fullmatch(r"\d{4}", an) else f"Are o populație de {loc}", t)
+        t = re.sub(r"populație de (?:de )?locuitori", f"populație de {loc}", t)
+    if re.fullmatch(r"[\d.,]+", km): t = t.replace("suprafață de km²", f"suprafață de {km} km²")
+    t = re.sub(r"\bÎn avea o populație de (?:de )?locuitori\.\s*", "", t); o = r"o (?:populație de (?:de )?locuitori|suprafață de km²)"
+    t = re.sub(rf"\bcu {o} și {o}", "cu", re.sub(rf"\bcu {o} și o\b", "cu o", re.sub(rf"(?<!cu) și {o}", "", t)))
+    t = re.sub(rf",? cu(?: {o})?(?=[.,])", "", t)
+    return "\n".join(y for y in (" ".join(p for p in re.split(r"(?<=[.!?…])\s+(?=[A-ZĂÂÎȘȚ])", l) if not re.search(o, p)).strip() for l in t.split("\n")) if y)
 
 GOL = re.compile(r"(?:^|[\s,(])(?:în|din|de|la|pe|cu|al|ale|prin|pentru|despre|către|spre|între|sub)\s*(?:[.,;)](?=\s|$)|$)")
 def fara_goluri(t):
@@ -93,14 +107,26 @@ def fara_goluri(t):
 
 def sablon(m):
     p = [x.strip() for x in m.group(1).split("|")]; n = p[0].lower().replace("_", " ")
-    if n == "date biografice": return biografie(p[1:])
-    a = [x for x in p[1:] if not re.match(r"^[a-zA-Z_0-9 ăâîșț-]{1,25}=", x)]
+    if n in ("date biografice", "dbio"): return biografie(p[1:])
+    poz, k = {}, 0   # parametrii după loc; „3=text” este chiar al treilea
+    for x in p[1:]:
+        z = re.match(r"^(\d{1,2})\s*=\s*(.*)$", x, re.S)
+        if z and 0 < int(z[1]) < 30: poz[int(z[1])] = z[2]
+        elif not re.match(r"^[a-zA-Z_0-9 ăâîșț-]{1,25}=", x): k += 1; poz[k] = x
+    a = [poz.get(i, "") for i in range(1, max(poz, default=0) + 1)]
     if n == "ill-wd":   # legătură spre un articol care nu există încă în română: textul dat sau eticheta din Wikidata
-        t = a[1] if len(a) > 1 and a[1] else ""; q = a[0][1:] if a and re.fullmatch(r"Q\d+", a[0]) else ""
+        t = a[2] if len(a) > 2 and a[2] else a[1] if len(a) > 1 and a[1] and not re.fullmatch(r"[a-z]{2,3}(-[a-z]+)?", a[1]) else ""; q = a[0][1:] if a and re.fullmatch(r"Q\d+", a[0]) else ""
         return t or (WD.get("cod", {}).get(q, "") if q else a[0] if a else "")
-    if n in ("nowrap", "nobr", "small", "mic", "big", "math", "mvar", "var", "smallcaps", "sc", "abbr", "abrev", "formatnum", "ill", "li", "sort", "nihongo", "unicode", "script", "transl", "transliterație", "ipa", "smaller", "larger", "center", "em", "strong", "nts") or n.startswith("formatnum:"):
+    if n in ("nowrap", "nobr", "small", "mic", "big", "math", "mvar", "var", "smallcaps", "sc", "abbr", "abrev", "formatnum", "li", "sort", "nihongo", "unicode", "script", "transl", "transliterație", "ipa", "smaller", "larger", "center", "em", "strong", "nts") or n.startswith("formatnum:"):
         return numar(n[10:]) if n.startswith("formatnum:") else (a[-1] if n in ("transl", "sort", "script") and a else a[0] if a else "")
-    if n in ("lang", "limbă", "lang-ro") or re.match(r"^(lang|limba|jez)-", n): return a[-1] if a else ""
+    if n in ("ill", "ill2", "interlanguage link", "link-interwiki"):   # {{ill|en|Clean Energy}}: limba, apoi numele; uneori invers
+        if n == "link-interwiki": return next((x.split("=", 1)[1].strip() for x in p[1:] if x.startswith("ro=")), "")
+        return next((x for x in a if x and x.lower() not in LIMBI and not re.fullmatch(r"[a-z]{2,3}(-[a-z]+)?", x)), "")
+    if n in ("f1", "clubfotbal"): return a[0] if a else ""   # {{F1|2012}}: sezonul
+    if n == "sua": return "United States" if ENGLEZA else "Statele Unite"
+    if n == ",": return ","
+    if n == "este": return "is" if ENGLEZA else "a fost" if WD.get("om", {}).get(PAGINA, ["", "", "", ""])[2] else "este"
+    if n in ("lang", "langx", "limbă", "lang-ro", "oc") or re.match(r"^(lang|limba|jez)-", n): return a[-1] if a else ""
     if n in ("convert", "conv", "convertește", "cvt", "conversie", "unitate", "unități", "unit", "val", "num", "dim"):
         if n == "val":
             z = dict(x.split("=", 1) for x in p[1:] if "=" in x); return ((numar(a[0]) if a else "") + (f"·10^{z['e'].strip()}" if "e" in z else "") + " " + z.get("u", z.get("ul", "")).strip()).strip()

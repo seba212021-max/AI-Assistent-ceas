@@ -41,13 +41,14 @@ public struct Parte: Codable, Sendable, Equatable {
 }
 
 public enum EroareDate: Error, Equatable, LocalizedError {
-    case spatiu(lipsesc: Int), corupt(String), retea(String), manifest(String), versiune(String)
+    case spatiu(lipsesc: Int), corupt(String), retea(String), manifest(String), versiune(String), faraRaspuns
     public var errorDescription: String? {
         switch self {
         case .spatiu(let n): "Not enough space on the watch. You need \(Marime.text(n)) more."
         case .corupt(let f): "The file \(f) arrived damaged. It will be downloaded again."
         case .retea(let m): "Connection interrupted. \(m)"
         case .manifest(let m): "The data list cannot be read. \(m)"
+        case .faraRaspuns: "Connection interrupted. The server did not answer in time. Try again."
         case .versiune(let n): "“\(n)” needs a newer version of the app. Install the latest build, then update again."
         }
     }
@@ -305,16 +306,22 @@ public struct TransportURL: Transport {
     public init(_ s: URLSession = .shared) { sesiune = s }
     public func adu(_ url: URL) async throws -> URL {
         let t = FileManager.default.temporaryDirectory.appendingPathComponent(UUID().uuidString)
-        #if os(Linux)
         let (d, r): (Data, URLResponse) = try await sesiune.data(from: url)
         try d.write(to: t)
-        #else
-        let (f, r) = try await sesiune.download(from: url)
-        try FileManager.default.moveItem(at: f, to: t)
-        #endif
         if let c = (r as? HTTPURLResponse)?.statusCode, c != 200 { try? FileManager.default.removeItem(at: t); throw EroareDate.retea("The server answered \(c).") }
         return t
     }
+}
+
+/// Rulează `f` în afara firului interfeței și renunță după `secunde`, chiar dacă `f` nu se mai întoarce niciodată.
+/// Prima cerere din viața unei instalări a rămas uneori fără răspuns și fără eroare; ecranul trebuie să spună ceva oricum.
+public func cuLimita<T: Sendable>(_ secunde: Double, _ f: @escaping @Sendable () async throws -> T) async throws -> T {
+    let (flux, gata) = AsyncThrowingStream<T, Error>.makeStream()
+    let t = Task.detached { do { gata.yield(try await f()); gata.finish() } catch { gata.finish(throwing: error) } }
+    let ceas = Task.detached { try await Task.sleep(nanoseconds: UInt64(secunde * 1e9)); gata.finish(throwing: EroareDate.faraRaspuns); t.cancel() }
+    defer { ceas.cancel() }
+    for try await x in flux { return x }
+    throw CancellationError()
 }
 
 public struct Descarcator: Sendable {

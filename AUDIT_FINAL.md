@@ -1,10 +1,157 @@
 # Audit final
 
-Pornit pe 31.12.2026. Punct de plecare: aplicația **nu** e gata, iar fiecare cerință se dovedește din nou.
+31.12.2026. Punctul de plecare: aplicația **nu** e gata, iar fiecare cerință se dovedește din nou.
 
-Stări folosite: **FUNCȚIONEAZĂ** (are dovadă), **PARȚIAL**, **LIPSEȘTE**, **SIMULAT**, **NETESTAT PE CEAS**.
+Stări: **FUNCȚIONEAZĂ** (are dovadă), **PARȚIAL**, **LIPSEȘTE**, **SIMULAT**, **NETESTAT PE CEAS**. „CI” înseamnă [rularea @CI@](https://github.com/seba212021-max/AI-Assistent-ceas/actions/runs/@CI@), pe codul `@SHA@`. „Simulator” înseamnă Apple Watch Series 10 (46 mm), pe un Mac, deci vitezele nu sunt cele de pe ceas.
 
-Progresul pe faze este la sfârșit, la „De unde se continuă”.
+> **Verdict: @VERDICT@** @MOTIV@
+
+## Cerințele, una câte una
+
+@NUMAR@
+
+### Aplicația și instalarea
+
+| Cerința | Starea | Dovada sau ce lipsește |
+| --- | --- | --- |
+| Repo public, build fără Mac | FUNCȚIONEAZĂ | CI: jobul `aplicatie`, clonare curată pe runner macOS 26; IPA construit de la zero |
+| Doar pentru ceas, arm64 | FUNCȚIONEAZĂ | `file AsistentWatch`: „Mach-O 64-bit arm64”; `UIDeviceFamily = 4` în `Info.plist` |
+| IPA mic, fără datele mari | FUNCȚIONEAZĂ | @IPA@ |
+| Bundle ID identic | FUNCȚIONEAZĂ | `ro.asistent.ceas` și `ro.asistent.ceas.watchkitapp` în build-25 și în build-ul final |
+| Fără entitlements plătite, cât mai puține extensii | FUNCȚIONEAZĂ | nicio extensie în IPA, niciun fișier de entitlements în `App/` |
+| Metoda de build și instalare din [LINK] | PARȚIAL | linkul nu a fost completat; am folosit metoda din `joc-dungeon` |
+| IPA instalabil pe ceas | NETESTAT PE CEAS | metoda din [INSTALARE.md](INSTALARE.md) (WatchBridge) nu a fost încercată pe ceasul tău, iar autorul ei nu spune dacă merge cu Apple ID gratuit |
+| Reînnoire la 7 zile cu un singur buton | NETESTAT PE CEAS | WatchBridge anunță reînnoire automată; neverificat |
+| Datele rămân după instalarea peste versiunea veche | PARȚIAL | trece `testReinstalare` (`DateTests.swift:181`) și repornirea în simulator; reinstalarea adevărată este testul 4 de pe ceas |
+
+### Răspunsuri
+
+| Cerința | Starea | Dovada sau ce lipsește |
+| --- | --- | --- |
+| Întrebare → normalizare → căutare → pasaj → răspuns și sursă | FUNCȚIONEAZĂ | `Raspuns.swift`, `Cautare.swift`; 500 de întrebări în [RAPORT_TESTE.md](RAPORT_TESTE.md) |
+| „Nu am informația asta” și subiecte apropiate | PARȚIAL | zero invenții la 94-97; pe seturile de lucru refuză corect @REFUZ@. În rest arată un text care nu răspunde, nu un fapt inventat |
+| Merge fără model | FUNCȚIONEAZĂ | așa pornește; toate testele de răspuns sunt făcute fără model |
+| Motor determinist de calcul | FUNCȚIONEAZĂ | `Calcul.swift`, `Analiza.swift`, `Probleme.swift`; 55 din 55 la problemele din viața reală |
+| Legi: text exact, sursă, data versiunii | PARȚIAL | Constituția: 156 de articole, republicarea din 2003, copie de pe Wikisource, necomparată cu Monitorul Oficial |
+| Fără diacritice, greșeli de scriere, forme flexionate | PARȚIAL | @DIFICILE@ la formulările dificile |
+| Întrebări de continuare | PARȚIAL | @CONV@ dintre replici |
+| „Explică mai simplu”, „Detalii”, „Vezi sursa” | FUNCȚIONEAZĂ | butoanele „Simpler”, „Details”, „View source”; `testRaspunsulSiButoaneleLui`, trecut în CI |
+| Minimum 500 de întrebări de test | FUNCȚIONEAZĂ | 125 + 375 cu răspuns verificat și 1.186 de căutare |
+| Pasajul corect în primele 5, minimum 90% | FUNCȚIONEAZĂ | @CAUTARE@; pe 120 de întrebări nevăzute 93% cu lecțiile și 91% cu Wikipedia |
+| Minimum 85% corecte | PARȚIAL | @PRAG@ |
+
+### Modelul AI
+
+| Cerința | Starea | Dovada sau ce lipsește |
+| --- | --- | --- |
+| llama.cpp pentru watchOS arm64, doar CPU, fără Metal, `mmap` | FUNCȚIONEAZĂ | `Native/CMakeLists.txt:14`, `Native/src/motor.cpp:89`; binarul din IPA conține codul `ggml-cpu` și nu are Metal; modelul generează în simulator |
+| Alegere pe minimum 150 de întrebări, licențe | FUNCȚIONEAZĂ | 9 modele, 228 de întrebări: [Evaluare/model/RAPORT.md](Evaluare/model/RAPORT.md). Ales: Bonsai 1.7B `Q1_0`, 248.302.272 octeți, Apache 2.0 |
+| Vârf sub 260 MB | NETESTAT PE CEAS | simulator: 153 MB memorie proprie, dar 591 MB cu fișierele mapate. Nu se știe care cifră contează la limita ceasului |
+| Token cu token, buton de oprire | FUNCȚIONEAZĂ | simulator: text în 32 de trepte, 12,9 tokeni/s; oprire în 64 ms |
+| Descărcare la avertisment de memorie sau supraîncălzire | PARȚIAL | memorie: descărcat în 38 ms, apoi răspunde din text (simulator). Supraîncălzirea nu se poate provoca în simulator |
+| AI-ul ajută | PARȚIAL | nu crește numărul de răspunsuri corecte (114 din 146 cu și fără); oprit la instalare |
+| Ecran Diagnostic | FUNCȚIONEAZĂ | `Personal.swift`, `struct Diagnostic`; `testSetariSiStergere` și captură |
+
+### Datele
+
+| Cerința | Starea | Dovada sau ce lipsește |
+| --- | --- | --- |
+| SQLite FTS5 comprimat, sub 20 GB | FUNCȚIONEAZĂ | `valideaza`: integritate „ok” la toate cele 4 baze; @TOTAL@ |
+| Clasele V-XII, toate materiile | PARȚIAL | @V-VIII@ la V-VIII și @IX-XII@ la IX-XII, estimat; vezi [COVERAGE.md](COVERAGE.md) |
+| Evaluarea Națională și Bacalaureat | PARȚIAL | lecții despre structura probelor și Bac mode pe profil; fără variante oficiale rezolvate |
+| Facultate, 10 domenii | PARȚIAL | @FAC@ |
+| Legislația: coduri, legea educației | LIPSEȘTE | doar Constituția, 156 din circa 6.300 de articole (2%). Portalul oficial interzice citirea automată |
+| Wikipedia în română, integral | PARȚIAL | @WIKI@ construite și validate, dar **nepublicate** |
+| Articole esențiale din Wikipedia în engleză | PARȚIAL | 999 de articole, construite, **nepublicate** |
+| Wikidata | PARȚIAL | date la 302.612 articole, în pachetul Wikipedia, **nepublicat** |
+| Minimum 5.000 de fapte cu sursă | FUNCȚIONEAZĂ | 5.724 în aplicație, fiecare cu linkul articolului |
+| Lecții originale cu toate părțile | FUNCȚIONEAZĂ | `asistent-tool verifica`: 765 de lecții, 0 incomplete. Niciuna nu a fost verificată de un profesor |
+| COVERAGE.md onest | FUNCȚIONEAZĂ | generat din lecții cu `scripts/coverage.py` |
+| Calitatea textului din Wikipedia | PARȚIAL | @SONDAJ@ |
+
+### Descărcare și actualizări
+
+| Cerința | Starea | Dovada sau ce lipsește |
+| --- | --- | --- |
+| **Datele în Releases** | **LIPSEȘTE** | `…/releases/download/date/manifest.json` răspunde 404. Nu pot publica eu; trebuie pornit workflow-ul `Date` |
+| Descărcare cu progres, pauză, reluare, SHA-256, spațiu, alegere | PARȚIAL | merge cu un server de probă: `testDescarcareDinButoane` și descărcarea din simulator (SHA-256 corect), 13 din 13 scenarii în `tests/descarcare_reala.py`; instalarea întreagă de @INSTALAT@. De la GitHub nu s-a putut încerca |
+| Internet pierdut la 10, 50, 99%, aplicație închisă, fișier corupt, spațiu puțin, versiune prea nouă | FUNCȚIONEAZĂ | `tests/descarcare_reala.py`: datele vechi rămân bune în fiecare caz |
+| Exclus din backup, mod avion | PARȚIAL | `Descarcare.swift:156`; `testModAvion`, `testActualizareFaraInternet`. Modul avion adevărat este testul 3 de pe ceas |
+| **Workflow la 5 zile** | **LIPSEȘTE** | scris (`date.yml`), dar **nu a rulat niciodată**: GitHub îl pornește doar de pe `main` |
+| Verificare la 5 zile, buton manual, dată, noutăți | PARȚIAL | `testRegulaCinciZile`, `testActualizareFaraInternet`; lista de noutăți nu are încă date publicate |
+| Instalare atomică | FUNCȚIONEAZĂ | `testActualizareStricataPastreazaVechea`, `testInchidereInTimpulLipirii` |
+| Întrebările nu părăsesc ceasul | FUNCȚIONEAZĂ | singurele adrese sunt lista de pachete (`Descarcari.swift:15`) și bucățile din ea; serverul de probă a primit doar antete obișnuite |
+
+### Scris, voce, funcții, aspect
+
+| Cerința | Starea | Dovada sau ce lipsește |
+| --- | --- | --- |
+| Tastatură, sugestii, Digital Crown | FUNCȚIONEAZĂ | `testScrisDeLaTastatura`, `testSugestiaDePeEcranulPrincipal`, `testRasfoireCuDigitalCrown` |
+| Mesajul că dictarea cere internet | FUNCȚIONEAZĂ | „Romanian dictation needs internet”, `Personal.swift:184` |
+| Citire cu voce ro-RO | NETESTAT PE CEAS | `Voce.swift`; butonul apare doar dacă ceasul are o voce română |
+| Recunoaștere vocală offline | LIPSEȘTE, cum permitea cerința | a picat testele: [Evaluare/voce/RAPORT.md](Evaluare/voce/RAPORT.md) |
+| Răsfoire materie > clasă > capitol > lecție | FUNCȚIONEAZĂ | `testRasfoireCuDigitalCrown` |
+| Quiz, flashcarduri cu repetiție, statistici | FUNCȚIONEAZĂ | `testQuizPanaLaRezultat`, `testCarduri`, `testRepetitie`, `testScadenteSiStatistici` |
+| Mod Bac, formule, cronologie, fapt al zilei | FUNCȚIONEAZĂ | `testFiecareDalaDeschideEcranulEi`, `testFaptNou` |
+| Favorite, istoric, căutare în istoric, ștergere | FUNCȚIONEAZĂ | `testRaspunsulSiButoaneleLui`, `testSetariSiStergere` |
+| Prima pornire | @PRIMA@ | `testPrimaPornire`, pe drumul adevărat, nu pe o scenă de probă |
+| Interfața în engleză, răspunsurile în română | FUNCȚIONEAZĂ | capturile din CI |
+| Orb cu 6 stări, Reduce Motion, text mare | FUNCȚIONEAZĂ | `Orb.swift:3` și `:46`; capturi pentru fiecare stare și 7 ecrane cu text mare |
+| 60 fps, vibrații, oprire cu ecranul stins | NETESTAT PE CEAS | testele 6 și 7 |
+
+## Măsurători din simulator
+
+| Ce | Rezultat |
+| --- | --- |
+| Pornire, până la baza deschisă | 0,86 s |
+| 50 de întrebări la rând | memorie de la 34 la 50 MB, stabilă după a 20-a; vârf 51 MB; cea mai lentă căutare 134 ms |
+| Cu modelul Bonsai | vârf 153 MB memorie proprie; 12,9 tokeni/s; 15,4 s pentru un răspuns întreg |
+
+Aceste măsurători sunt fără pachetul Wikipedia, care nu este publicat. Pe Linux, cu el, o căutare durează în medie @MS@ ms.
+
+## Apelurile de rețea
+
+| Ce | De ce |
+| --- | --- |
+| `github.com/…/releases/download/date/manifest.json` | lista pachetelor și a noutăților, la 5 zile sau la apăsarea butonului |
+| bucățile numite în listă | descărcarea pachetelor alese |
+
+## Câți GB pe ceas
+
+1 GB = 1.000.000.000 octeți. Măsurat pe fișierele construite, nu estimat.
+
+@MARIMI@
+
+## Ce era fals sau stricat și s-a reparat
+
+| Ce | Cum s-a văzut |
+| --- | --- |
+| Interfața îngheța la deschiderea unui răspuns sau a unei lecții | `testNuSeBlocheaza` |
+| „Start” de la prima pornire redeschidea ecranul | filmarea testului `testPrimaPornire` |
+| Construirea bazei Wikipedia se bloca (o listă cu o legătură neînchisă, apoi numele de familie) | ar fi oprit și workflow-ul `Date` |
+| În Wikipedia rămânea „en” în locul unor nume, iar „este” dispărea | sondajul din 100 de pasaje |
+| Fracțiile scurte din formule erau citite greșit (3/2 ca 32) | citire de om |
+| „Fără peroxizi” era tratat ca „cu peroxizi” | citirea celor 125 de răspunsuri |
+| Ecuații cu logaritmi, integrale, limite, probleme în cuvinte | seturile de întrebări |
+| Capturile foloseau o listă de pachete inventată | scoasă din cod; acum vine de la serverul de probă |
+| Statisticile nu aveau ecran propriu | adăugat, `Personal.swift` |
+
+**Nimic simulat în aplicație.** Scenele din `Demo.swift` pornesc doar cu argumentul `-ecran`, folosit la capturi, și deschid ecranele adevărate.
+
+## Auditul agentului separat
+
+@AGENT@
+
+## De unde se continuă
+
+1. Tu: aprobi mutarea pe `main`, apoi **Actions > Date > Run workflow**. Fără asta nu există descărcări și actualizări.
+2. Tu: cele 15 teste din [TESTE_PE_CEAS.md](TESTE_PE_CEAS.md).
+3. Tu: alegi de unde iau codurile și legile.
+4. Conținut: încă circa @LOTURI@ de loturi a câte 31 de lecții, în ordinea IX-XII, V-VIII, facultate.
+
+---
+
+# Istoric
 
 ## Faza 1: primele concluzii, scrise înainte de reparații
 

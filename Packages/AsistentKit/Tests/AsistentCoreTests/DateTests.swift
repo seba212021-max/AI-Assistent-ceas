@@ -169,6 +169,14 @@ final class DateTests: XCTestCase {
         XCTAssertNotNil(d.cale("biologie"))
     }
     /// Mod avion: fără rețea, datele instalate se deschid și se caută la fel.
+    /// Găsit în simulator: prima cerere a rămas fără răspuns, iar butonul „Update information” părea mort.
+    func testServerCareTace() async throws {
+        let t = Date()
+        do { _ = try await cuLimita(0.2) { () -> Int in Thread.sleep(forTimeInterval: 2); return 1 }; XCTFail("trebuia să renunțe") } catch { XCTAssertEqual(error as? EroareDate, .faraRaspuns) }
+        XCTAssertLessThan(Date().timeIntervalSince(t), 1.5)
+        let bun = try await cuLimita(5) { 7 }; XCTAssertEqual(bun, 7)
+        do { _ = try await cuLimita(5) { () -> Int in throw EroareDate.retea("x") }; XCTFail("trebuia eroarea lui") } catch { XCTAssertEqual(error as? EroareDate, .retea("x")) }
+    }
     func testModAvion() async throws {
         let s = ServerFals(), d = try depozit(), p = publica(try baza("1"), "1", pe: s)
         try await descarcator(d, s).aduce(p)

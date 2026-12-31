@@ -135,8 +135,8 @@ final class ButoaneTests: XCTestCase {
     }
     /// Fără internet sau fără server: un mesaj clar, iar aplicația merge mai departe.
     func testActualizareFaraInternet() {
-        porneste("date", ["-adresa", "http://127.0.0.1:9/manifest.json"]); apasa("Update information"); sleep(6); poza("fara-internet")
-        XCTAssertGreaterThan(textePeEcran.count, 3); inapoi(); vede("Ask")
+        porneste("date", ["-adresa", "http://127.0.0.1:9/manifest.json"]); apasa("Update information"); vede("Connection interrupted", 60); poza("fara-internet")
+        inapoi(); vede("Ask")
     }
     /// Cu serverul de probă pornit de scripts/butoane.sh: alegere, descărcare, pauză, reluare, instalare.
     func testDescarcareDinButoane() throws {
