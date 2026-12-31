@@ -1,0 +1,188 @@
+@materie Matematică
+@clasa XI
+@capitol Mate-info: algebră liniară și analiză
+# Permutări: compunere, inversiuni, semn
+@cuvinte permutare, S_n, compunerea permutărilor, inversiune, signatura, semnul permutării, permutare pară, impară, transpoziție, ciclu, permutare inversă, ordinul permutării, sigma, mate-info
+## Pe scurt
+O permutare de grad n este o funcție bijectivă de la {1, ..., n} la ea însăși. Se scrie pe două rânduri. Semnul ei, plus sau minus, depinde de numărul de inversiuni și apare în definiția determinantului.
+## Definiții
+Sₙ este mulțimea permutărilor de grad n; are n! elemente.
+Inversiunea este o pereche i < j cu σ(i) > σ(j).
+Permutarea este pară dacă are un număr par de inversiuni, impară altfel.
+Transpoziția schimbă doar două elemente și este mereu impară.
+## Formule
+Semnul: ε(σ) = (-1)^m(σ), cu m(σ) numărul de inversiuni
+ε(στ) = ε(σ) · ε(τ)
+Compunerea: (στ)(i) = σ(τ(i))
+Un ciclu de lungime k are semnul (-1)^(k-1)
+## Exemplu rezolvat
+σ = (1 2 3 4 / 3 1 4 2), adică σ(1) = 3, σ(2) = 1, σ(3) = 4, σ(4) = 2.
+Inversiuni: (3, 1), (3, 2), (4, 2): sunt 3, deci semnul este -1.
+Ca ciclu: 1 → 3 → 4 → 2 → 1, lungime 4, semn (-1)³ = -1. Se verifică.
+## Greșeli frecvente
+Compunerea se citește de la dreapta la stânga și nu este comutativă.
+Numără toate perechile, nu doar vecinii.
+## Întrebări
+? Câte permutări are S₄?
++ 24
+- 16
+- 4
+= 4! = 24.
+? Ce semn are o transpoziție?
++ -1
+- +1
+- 0
+= Este impară.
+? Câte inversiuni are permutarea identică?
++ 0
+- 1
+- n
+= Valorile sunt în ordine.
+? Produsul a două permutări impare este:
++ par
+- impar
+- nedefinit
+= (-1) · (-1) = 1.
+? σ(1) = 2, σ(2) = 3, σ(3) = 1. Ce semn are?
++ +1
+- -1
+- 0
+= Are 2 inversiuni.
+# Rangul unei matrice și compatibilitatea sistemelor
+@cuvinte rang, minor principal, minor caracteristic, Kronecker-Capelli, Rouché, metoda lui Gauss, eliminare, sistem compatibil, incompatibil, nedeterminat, necunoscute secundare, matrice extinsă, mate-info
+## Pe scurt
+Rangul este ordinul celui mai mare determinant nenul care se poate scoate din matrice. Un sistem are soluții exact când matricea sistemului și matricea extinsă au același rang.
+## Definiții
+Matricea extinsă are în plus coloana termenilor liberi.
+Minorul principal este minorul nenul care dă rangul.
+Compatibil determinat: o singură soluție; compatibil nedeterminat: o infinitate; incompatibil: niciuna.
+## Formule
+Kronecker-Capelli: sistemul este compatibil dacă și numai dacă rang A = rang Ā
+rang A = rang Ā = n, numărul de necunoscute: soluție unică
+rang A = rang Ā = r < n: n - r necunoscute secundare
+Rouché: compatibil dacă și numai dacă toți minorii caracteristici sunt zero
+## Exemplu rezolvat
+x + y + z = 3; x + 2y + 3z = 6; 2x + 3y + 4z = 9.
+A treia ecuație este suma primelor două. Rangul este 2, cu 3 necunoscute, deci o infinitate de soluții.
+Cu z = t: y = 3 - 2t, x = t.
+## Greșeli frecvente
+Dacă determinantul este zero, sistemul nu este neapărat incompatibil; verifică rangul.
+La Gauss, înmulțirea unei linii cu zero nu este permisă.
+## Întrebări
+? Când este compatibil un sistem?
++ când rang A = rang Ā
+- când det A = 0
+- când are multe ecuații
+= Este teorema Kronecker-Capelli.
+? rang A = 2, rang Ā = 3. Sistemul este:
++ incompatibil
+- compatibil determinat
+- compatibil nedeterminat
+= Rangurile diferă.
+? Care este rangul matricei nule?
++ 0
+- 1
+- n
+= Nu are niciun element nenul.
+? 4 necunoscute, rang 3, compatibil. Câte necunoscute secundare are?
++ 1
+- 3
+- 4
+= 4 - 3.
+? Ce rang are matricea cu liniile (1, 2) și (2, 4)?
++ 1
+- 2
+- 0
+= A doua linie este dublul primei.
+# Limite remarcabile și cazuri de nedeterminare
+@cuvinte limite fundamentale, sin x pe x, nedeterminare, 0/0, infinit minus infinit, 1 la infinit, zero ori infinit, ln(1+x)/x, a la x minus 1 pe x, e, factor comun forțat, expresie conjugată, mate-info, unu la infinit, 1 la puterea infinit
+## Pe scurt
+Când înlocuirea directă dă 0/0, ∞/∞, ∞ - ∞, 0·∞, 1^∞, 0^0 sau ∞^0, limita trebuie transformată. Limitele remarcabile rezolvă cele mai multe cazuri.
+## Definiții
+Nedeterminarea este o formă din care nu se poate citi direct limita.
+Factorul comun forțat scoate termenul cel mai mare de sub fracție sau din sumă.
+## Formule
+Când u → 0:
+sin u / u → 1; tg u / u → 1; arcsin u / u → 1; arctg u / u → 1
+(1 + u)^(1/u) → e
+ln(1 + u) / u → 1
+(aᵘ - 1) / u → ln a
+((1 + u)^r - 1) / u → r
+Pentru 1^∞: lim f^g = e^(lim (f - 1)·g)
+## Exemplu rezolvat
+lim x→0 sin 5x / (3x) = (5/3) · sin 5x / (5x) → 5/3.
+lim x→∞ (1 + 2/x)^(3x) = e^(lim (2/x) · 3x) = e⁶.
+lim x→∞ (√(x² + 4x) - x) = 4x / (√(x² + 4x) + x) → 4 / 2 = 2.
+## Greșeli frecvente
+1^∞ nu este egal cu 1.
+L'Hôpital se aplică doar la 0/0 sau ∞/∞ și derivezi separat sus și jos.
+## Întrebări
+? Cât este lim x→0 sin 3x / x?
++ 3
+- 1
+- 1/3
+= Se înmulțește și se împarte cu 3.
+? Cât este lim x→0 (eˣ - 1) / x?
++ 1
+- e
+- 0
+= ln e = 1.
+? Cât este lim x→∞ (1 + 1/x)^(2x)?
++ e²
+- 1
+- 2e
+= Exponentul tinde la 2.
+? Ce caz de nedeterminare are √(x² + 1) - x la +∞?
++ ∞ - ∞
+- 0/0
+- 1^∞
+= Se amplifică cu expresia conjugată.
+? Cât este lim x→0 ln(1 + 4x) / x?
++ 4
+- 1
+- 1/4
+= ln(1 + u) / u → 1, cu u = 4x.
+# Teoremele lui Fermat, Rolle și Lagrange
+@cuvinte Fermat, Rolle, Lagrange, șirul lui Rolle, teorema creșterilor finite, punct critic, număr de rădăcini, inegalități cu Lagrange, funcție Rolle, derivata zero, analiză, mate-info
+## Pe scurt
+Aceste teoreme leagă valorile unei funcții de derivata ei. Fermat: în interior, la extrem, derivata este zero. Rolle: între două valori egale există un punct cu derivata zero. Lagrange: există un punct unde tangenta este paralelă cu secanta.
+## Definiții
+Funcția Rolle pe [a, b]: continuă pe [a, b] și derivabilă pe (a, b).
+Șirul lui Rolle: semnele funcției la capete și în punctele critice arată câte rădăcini reale sunt.
+## Formule
+Rolle: f(a) = f(b) implică existența lui c în (a, b) cu f'(c) = 0
+Lagrange: există c în (a, b) cu f'(c) = (f(b) - f(a)) / (b - a)
+Consecință: f' = 0 pe un interval implică f constantă pe acel interval
+## Exemplu rezolvat
+Câte rădăcini reale are x³ - 3x + 1 = 0?
+f'(x) = 3x² - 3, cu punctele critice -1 și 1. f(-1) = 3, f(1) = -1.
+Șirul semnelor la -∞, -1, 1, +∞: -, +, -, +. Sunt trei schimbări, deci trei rădăcini reale.
+## Greșeli frecvente
+f'(c) = 0 nu înseamnă mereu extrem: la x³, în 0, nu este.
+|x| pe [-1, 1] are valori egale la capete, dar Rolle nu se aplică: nu este derivabilă în 0.
+## Întrebări
+? Ce condiție în plus are Rolle față de Lagrange?
++ f(a) = f(b)
+- f este pozitivă
+- f este pară
+= Lagrange este mai generală.
+? f(x) = x² pe [0, 2]. Ce c dă Lagrange?
++ 1
+- 2
+- 0
+= 2c = 4 / 2.
+? Ce spune teorema lui Fermat?
++ la un extrem interior derivata este zero, dacă există
+- orice punct critic este extrem
+- funcția este continuă
+= Reciproca nu este adevărată.
+? f' = 0 pe un interval. Atunci f este:
++ constantă
+- crescătoare
+- zero
+= Rezultă din teorema lui Lagrange.
+? La ce folosește șirul lui Rolle?
++ la numărarea rădăcinilor reale
+- la calculul ariei
+- la înmulțirea matricelor
+= Se urmăresc schimbările de semn.

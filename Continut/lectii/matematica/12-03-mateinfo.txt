@@ -1,0 +1,183 @@
+@materie Matematică
+@clasa XII
+@capitol Mate-info: grupuri, conice, integrale
+# Ordinul unui element, teorema lui Lagrange și morfisme
+@cuvinte ordinul elementului, grup finit, teorema lui Lagrange, subgrup generat, morfism de grupuri, izomorfism, grupul lui Klein, grup ciclic, Z_n, nucleu, transport de structură, mate-info
+## Pe scurt
+Ordinul unui element este cea mai mică putere pozitivă care dă elementul neutru. Într-un grup finit, ordinul oricărui element divide numărul de elemente. Un morfism este o funcție care respectă operațiile.
+## Definiții
+ord(x) este cel mai mic n ≥ 1 cu xⁿ = e.
+Morfism: f(x ∗ y) = f(x) ∘ f(y).
+Izomorfism: morfism bijectiv; cele două grupuri au aceeași structură.
+Grupul lui Klein are 4 elemente și fiecare element diferit de e are ordinul 2.
+## Formule
+Lagrange: ordinul unui subgrup divide ordinul grupului
+x^(ord G) = e, pentru orice x din G finit
+În (Zₙ, +): ord(k) = n / cmmdc(n, k)
+La morfism: f(e) = e' și f(x⁻¹) = f(x)⁻¹
+## Exemplu rezolvat
+Ordinul lui 4 în (Z₁₀, +): 10 / cmmdc(10, 4) = 10 / 2 = 5. Verificare: 4, 8, 2, 6, 0.
+f(x) = eˣ de la (R, +) la ((0, ∞), ·) este izomorfism: eˣ⁺ʸ = eˣ · eʸ și este bijectivă.
+## Greșeli frecvente
+Nu pentru orice divizor al ordinului grupului există neapărat un subgrup.
+Z₄ și grupul lui Klein au 4 elemente, dar nu sunt izomorfe: doar Z₄ are element de ordin 4.
+## Întrebări
+? Ce ordin are elementul neutru?
++ 1
+- 0
+- n
+= e¹ = e.
+? Ce ordin are 3 în (Z₁₂, +)?
++ 4
+- 3
+- 12
+= 12 / cmmdc(12, 3).
+? Un grup are 7 elemente. Ce ordin poate avea un element diferit de e?
++ 7
+- 2
+- 3
+= Trebuie să dividă 7, iar 7 este prim.
+? Ce este un izomorfism?
++ un morfism bijectiv
+- o funcție constantă
+- un subgrup
+= Păstrează structura.
+? Dacă f este morfism, f(e) este:
++ elementul neutru al celuilalt grup
+- mereu 0
+- mereu 1
+= Neutrul depinde de operație.
+# Conicele: cerc, elipsă, hiperbolă, parabolă
+@cuvinte cerc, elipsă, hiperbolă, parabolă, focar, semiaxe, excentricitate, directoare, asimptote, tangentă la conică, ecuația cercului, geometrie analitică, mate-info
+## Pe scurt
+Conicele sunt curbele obținute când un plan taie un con. În coordonate au ecuații de gradul al doilea. Elipsa are suma distanțelor la focare constantă, hiperbola diferența, parabola este la distanță egală de focar și de o dreaptă.
+## Definiții
+Focarele sunt puncte fixe care definesc conica.
+Excentricitatea e = c / a arată cât de turtită este curba: sub 1 la elipsă, peste 1 la hiperbolă.
+Directoarea este dreapta fixă din definiția parabolei.
+## Formule
+Cerc: (x - x₀)² + (y - y₀)² = r²
+Elipsă: x²/a² + y²/b² = 1, a > b, c² = a² - b²
+Hiperbolă: x²/a² - y²/b² = 1, c² = a² + b², asimptote y = ±(b/a)x
+Parabolă: y² = 2px, focar (p/2, 0), directoare x = -p/2
+Tangenta la elipsă în (x₀, y₀): x·x₀/a² + y·y₀/b² = 1
+## Exemplu rezolvat
+x²/25 + y²/9 = 1: a = 5, b = 3, c = √(25 - 9) = 4. Focarele sunt (-4, 0) și (4, 0); e = 0,8. Suma distanțelor de la orice punct la focare este 2a = 10.
+## Greșeli frecvente
+La elipsă c² = a² - b², la hiperbolă c² = a² + b².
+La x² + y² - 4x + 6y = 12 formează pătratele: centrul este (2, -3), raza este 5.
+## Întrebări
+? Ce rază are cercul x² + y² = 49?
++ 7
+- 49
+- 14
+= r² = 49.
+? Unde este focarul parabolei y² = 8x?
++ (2, 0)
+- (8, 0)
+- (4, 0)
+= 2p = 8, deci p/2 = 2.
+? Ce asimptote are x²/4 - y²/9 = 1?
++ y = ±(3/2)x
+- y = ±(2/3)x
+- nu are
+= b/a = 3/2.
+? Ce este constant la elipsă?
++ suma distanțelor la focare
+- diferența distanțelor la focare
+- produsul coordonatelor
+= Este 2a.
+? Care este excentricitatea cercului?
++ 0
+- 1
+- 2
+= Focarele coincid cu centrul.
+# Integrarea funcțiilor raționale și schimbarea de variabilă
+@cuvinte funcții raționale, descompunere în fracții simple, schimbare de variabilă, substituție, integrală nedefinită, arctg, ln, integrare, primitivele funcțiilor raționale, mate-info, 1 pe x pătrat plus a pătrat, 1/(x²+a²)
+## Pe scurt
+O fracție de polinoame se integrează descompunând-o în fracții simple, după ce ai făcut împărțirea, dacă gradul de sus este prea mare. Schimbarea de variabilă înlocuiește o expresie cu o literă și transformă și pe dx.
+## Definiții
+Fracțiile simple au la numitor puteri ale lui (x - a) sau ale unui trinom fără rădăcini reale.
+Schimbarea de variabilă: u = g(x), du = g'(x)dx; la integrala definită se schimbă și capetele.
+## Formule
+∫ 1/(x - a) dx = ln|x - a| + C
+∫ 1/(x² + a²) dx = (1/a) arctg(x/a) + C
+∫ 1/(x² - a²) dx = (1/(2a)) ln|(x - a)/(x + a)| + C
+∫ u'(x)/u(x) dx = ln|u(x)| + C
+## Exemplu rezolvat
+∫ 1/(x² - 5x + 6) dx. Numitorul este (x - 2)(x - 3).
+1/((x - 2)(x - 3)) = 1/(x - 3) - 1/(x - 2).
+Rezultatul: ln|(x - 3)/(x - 2)| + C.
+Schimbare de variabilă: ∫ de la 0 la 2 din x/(x² + 1) dx, cu u = x² + 1, devine (1/2)∫ de la 1 la 5 din du/u = (ln 5)/2.
+## Greșeli frecvente
+La integrala definită, după schimbare, folosește noile capete.
+Dacă gradul numărătorului este cel puțin egal cu al numitorului, împarte întâi polinoamele.
+## Întrebări
+? Cât este ∫ 1/(x + 4) dx?
++ ln|x + 4| + C
+- 1/(x + 4)² + C
+- arctg x + C
+= Forma 1/(x - a), cu a = -4.
+? Cât este ∫ 2x/(x² + 3) dx?
++ ln(x² + 3) + C
+- 2 ln x + C
+- arctg x + C
+= Este de forma u'/u.
+? Cât este ∫ 1/(x² + 9) dx?
++ (1/3) arctg(x/3) + C
+- arctg(9x) + C
+- ln(x² + 9) + C
+= a = 3.
+? u = 3x + 1. Cu ce se înlocuiește dx?
++ du/3
+- 3du
+- du
+= du = 3dx.
+? Ce faci întâi la x³/(x² - 1)?
++ împărțirea polinoamelor
+- derivarea
+- ridicarea la pătrat
+= Gradul de sus este mai mare.
+# Sume Riemann și teorema de medie
+@cuvinte sume Riemann, diviziune, limita unui șir cu integrale, teorema de medie, valoare medie, suma k/n, funcție integrabilă, limită de sumă, mate-info
+## Pe scurt
+Integrala definită este limita unor sume de arii de dreptunghiuri. De aceea limitele unor sume lungi se pot calcula ca integrale. Teorema de medie spune că aria sub grafic este egală cu a unui dreptunghi cu aceeași bază.
+## Definiții
+Diviziunea împarte intervalul [a, b] în bucăți.
+Suma Riemann adună valoarea funcției într-un punct din fiecare bucată, înmulțită cu lungimea bucății.
+## Formule
+lim n→∞ (1/n) · Σ f(k/n), k de la 1 la n = ∫ de la 0 la 1 din f(x) dx, pentru f continuă
+Teorema de medie: există c în [a, b] cu ∫ de la a la b din f = f(c) · (b - a)
+Valoarea medie: (1/(b - a)) · ∫ de la a la b din f
+## Exemplu rezolvat
+lim (1/(n+1) + 1/(n+2) + ... + 1/(2n)).
+Fiecare termen este (1/n) · 1/(1 + k/n). Limita este ∫ de la 0 la 1 din 1/(1 + x) dx = ln 2 ≈ 0,693.
+## Greșeli frecvente
+Trebuie scos factorul 1/n înainte de a recunoaște funcția.
+Termenul se scrie în funcție de k/n, nu de k.
+## Întrebări
+? Cât este lim (1/n) · Σ (k/n), k de la 1 la n?
++ 1/2
+- 1
+- 0
+= ∫ de la 0 la 1 din x dx.
+? Care este valoarea medie a lui f(x) = 2x pe [0, 3]?
++ 3
+- 9
+- 6
+= 9 / 3.
+? Cât este lim (1/n) · Σ (k/n)²?
++ 1/3
+- 1/2
+- 1
+= ∫ de la 0 la 1 din x² dx.
+? Ce spune teorema de medie?
++ integrala este f(c) ori lungimea intervalului
+- integrala este mereu zero
+- f are un maxim
+= Pentru f continuă.
+? Ce adună o sumă Riemann?
++ arii de dreptunghiuri
+- lungimi de cerc
+- volume de sfere
+= Aproximează aria de sub grafic.

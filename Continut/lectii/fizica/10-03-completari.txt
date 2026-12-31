@@ -2,7 +2,7 @@
 @clasa X
 @capitol Căldură și curent alternativ
 # Calorimetria și dilatarea corpurilor
-@cuvinte căldură specifică, capacitate calorică, calorimetru, căldură latentă, topire, vaporizare, dilatare, ecuația calorimetrică, amestec apă caldă și rece, temperatura finală, joule, calorie, coeficient de dilatare
+@cuvinte căldură specifică, capacitate calorică, calorimetru, căldură latentă, topire, vaporizare, dilatare, ecuația calorimetrică, amestec apă caldă și rece, temperatura finală, joule, calorie, coeficient de dilatare, șine de tren, șinele se dilată, pod
 ## Pe scurt
 Când două corpuri cu temperaturi diferite vin în contact, cel cald cedează căldură celui rece până ajung la aceeași temperatură. La topire și fierbere, corpul primește căldură, dar temperatura rămâne constantă. Cele mai multe corpuri se dilată la încălzire.
 ## Definiții

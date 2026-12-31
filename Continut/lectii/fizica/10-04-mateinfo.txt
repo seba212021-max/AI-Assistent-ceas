@@ -1,0 +1,280 @@
+@materie Fizică
+@clasa X
+@capitol Mate-info: structura substanței și electricitate
+# Structura discretă a substanței și agitația termică
+@cuvinte moleculă, mol, numărul lui Avogadro, masă molară, volum molar, cantitate de substanță, agitație termică, mișcare browniană, difuzie, număr de molecule, kilomol, energie cinetică medie, mate-info
+## Pe scurt
+Substanța este formată din particule foarte mici, aflate în mișcare continuă și dezordonată. Cu cât temperatura este mai mare, cu atât mișcarea este mai rapidă. Numărul de particule se măsoară în moli.
+## Definiții
+Molul conține 6,022 · 10²³ particule, numărul lui Avogadro.
+Masa molară este masa unui mol de substanță.
+Mișcarea browniană este mișcarea neregulată a unor particule mici, lovite de molecule.
+Difuzia este amestecarea de la sine a două substanțe.
+## Formule
+ν = m / μ = N / N_A = V / V_μ
+Volumul molar al gazelor la 0 °C și 1 atm: 22,4 L/mol
+Masa unei molecule: m₀ = μ / N_A
+Energia cinetică medie de translație: (3/2) k T, cu k = 1,38 · 10⁻²³ J/K
+## Exemplu rezolvat
+Câte molecule sunt în 36 g de apă (μ = 18 g/mol)?
+ν = 36 / 18 = 2 mol; N = 2 · 6,022 · 10²³ ≈ 1,2 · 10²⁴ molecule.
+## Greșeli frecvente
+Dacă masa este în grame, masa molară trebuie să fie în g/mol.
+Volumul molar de 22,4 L/mol este doar pentru gaze, la 0 °C și 1 atm.
+## Întrebări
+? Câți moli sunt în 64 g de oxigen O₂ (μ = 32 g/mol)?
++ 2
+- 32
+- 0,5
+= 64 / 32.
+? Ce dovedește mișcarea browniană?
++ mișcarea continuă a moleculelor
+- că lichidele sunt imobile
+- că gravitația lipsește
+= Moleculele lovesc neregulat particulele mici.
+? Ce arată masa molară?
++ masa unui mol de substanță
+- masa unei singure molecule
+- masa unui litru de gaz
+= Se măsoară în g/mol.
+? Ce se întâmplă cu agitația termică la încălzire?
++ crește
+- scade
+- rămâne la fel
+= Energia cinetică medie este proporțională cu T.
+? Când este difuzia mai rapidă?
++ la temperatură mai mare
+- la temperatură mai mică
+- nu depinde de temperatură
+= Moleculele se mișcă mai repede.
+# Tensiunea superficială și capilaritatea
+@cuvinte tensiune superficială, capilaritate, tub capilar, menisc, adeziune, coeziune, picătură, udare, balon de săpun, detergent, Jurin, insecte pe apă, mate-info, insectele umblă pe apă, stau pe apă, plutește
+## Pe scurt
+Suprafața unui lichid se comportă ca o membrană întinsă, pentru că moleculele de la margine sunt trase spre interior. În tuburi foarte subțiri, lichidul urcă sau coboară: acesta este fenomenul de capilaritate.
+## Definiții
+Coeziunea este atracția dintre moleculele aceluiași lichid; adeziunea este atracția dintre lichid și alt corp.
+Coeficientul de tensiune superficială σ se măsoară în N/m.
+Meniscul este suprafața curbată a lichidului lângă perete.
+## Formule
+F = σ · l, cu l lungimea conturului
+Legea lui Jurin: h = 2σ cos θ / (ρ g r)
+## Exemplu rezolvat
+Cât urcă apa într-un tub cu raza de 0,5 mm? σ = 0,073 N/m, udare perfectă, g = 10 N/kg.
+h = 2 · 0,073 / (1000 · 10 · 0,0005) = 0,146 / 5 = 0,0292 m, adică aproape 3 cm.
+## Greșeli frecvente
+În tubul mai subțire lichidul urcă mai mult, nu mai puțin.
+Mercurul nu udă sticla, deci coboară în tub.
+## Întrebări
+? Ce face apa într-un tub capilar din sticlă curată?
++ urcă
+- coboară
+- îngheață
+= Adeziunea la sticlă este mai puternică.
+? Raza tubului se înjumătățește. Înălțimea lichidului:
++ se dublează
+- se înjumătățește
+- rămâne aceeași
+= h este invers proporțional cu r.
+? În ce unitate se măsoară σ?
++ N/m
+- N/m²
+- J
+= Forță pe lungime.
+? Ce efect are detergentul asupra apei?
++ scade tensiunea superficială
+- o crește
+- o face solidă
+= Apa udă mai bine țesătura.
+? De ce sunt picăturile mici aproape sferice?
++ sfera are suprafața minimă la volum dat
+- din cauza culorii
+- din cauza vântului
+= Tensiunea superficială micșorează suprafața.
+# Legea lui Coulomb și câmpul electric
+@cuvinte sarcină electrică, electrostatică, Coulomb, câmp electric, intensitatea câmpului, linii de câmp, atracție, respingere, sarcină elementară, permitivitate, electrizare, conservarea sarcinii, mate-info
+## Pe scurt
+Sarcinile de același semn se resping, cele de semne diferite se atrag. Forța scade cu pătratul distanței. În jurul oricărei sarcini există un câmp electric, care acționează asupra altor sarcini.
+## Definiții
+Sarcina elementară: e = 1,6 · 10⁻¹⁹ C. Orice sarcină este un multiplu întreg al ei.
+Intensitatea câmpului electric este forța care acționează asupra unei sarcini de 1 C; unitatea este N/C sau V/m.
+Liniile de câmp pleacă de la sarcini pozitive și ajung la cele negative.
+## Formule
+F = k · |q₁ · q₂| / r², cu k = 9 · 10⁹ N·m²/C² în vid
+E = F / q
+E = k · |Q| / r², pentru o sarcină punctiformă
+q = n · e
+## Exemplu rezolvat
+Două sarcini de 2 μC și 3 μC sunt la 30 cm, în aer.
+F = 9 · 10⁹ · 2 · 10⁻⁶ · 3 · 10⁻⁶ / 0,09 = 0,054 / 0,09 = 0,6 N, forță de respingere.
+## Greșeli frecvente
+Distanța se transformă în metri și se ridică la pătrat.
+Cele două forțe sunt egale, chiar dacă sarcinile sunt diferite.
+## Întrebări
+? Distanța dintre sarcini se dublează. Forța:
++ scade de 4 ori
+- scade de 2 ori
+- crește de 4 ori
+= Depinde de 1/r².
+? Ce fac două sarcini negative?
++ se resping
+- se atrag
+- nu interacționează
+= Au același semn.
+? În ce unitate se măsoară intensitatea câmpului electric?
++ V/m
+- C
+- W
+= Este același lucru cu N/C.
+? Ce forță acționează asupra unei sarcini de 2 mC într-un câmp de 500 N/C?
++ 1 N
+- 250 N
+- 1000 N
+= F = qE = 0,002 · 500.
+? De unde pleacă liniile câmpului electric?
++ de la sarcinile pozitive
+- de la cele negative
+- din orice punct
+= Este sensul forței asupra unei sarcini pozitive.
+# Potențialul electric și condensatorul
+@cuvinte potențial electric, tensiune electrică, condensator, capacitate, farad, armături, dielectric, legare în serie, legare în paralel, energie electrică înmagazinată, lucru mecanic electric, defibrilator, mate-info
+## Pe scurt
+Potențialul arată câtă energie are o sarcină de 1 C într-un punct din câmp. Diferența de potențial este tensiunea. Condensatorul păstrează sarcini și energie între două armături.
+## Definiții
+Tensiunea dintre A și B: U = V_A - V_B, în volți.
+Capacitatea este raportul dintre sarcina de pe o armătură și tensiune; unitatea este faradul.
+Dielectricul este izolatorul dintre armături; el mărește capacitatea.
+## Formule
+L = q · U
+Câmp uniform: E = U / d
+V = k · Q / r
+C = Q / U
+Condensator plan: C = ε₀ · ε_r · S / d
+Paralel: C = C₁ + C₂; serie: 1/C = 1/C₁ + 1/C₂
+Energia: W = C · U² / 2
+## Exemplu rezolvat
+Condensatoare de 6 μF și 3 μF în serie, la 90 V.
+C = 6 · 3 / 9 = 2 μF; Q = 2 · 90 = 180 μC, aceeași pe fiecare.
+U₁ = 180 / 6 = 30 V; U₂ = 180 / 3 = 60 V. Suma este 90 V.
+## Greșeli frecvente
+La condensatoare regulile sunt invers decât la rezistoare: în paralel se adună capacitățile.
+Un condensator poate rămâne încărcat după oprirea aparatului: nu atinge bornele.
+## Întrebări
+? Două condensatoare de 4 μF în paralel fac:
++ 8 μF
+- 2 μF
+- 4 μF
+= Capacitățile se adună.
+? Ce energie are un condensator de 100 μF la 20 V?
++ 0,02 J
+- 0,2 J
+- 2 J
+= 10⁻⁴ · 400 / 2.
+? Ce se întâmplă cu C dacă apropii armăturile?
++ crește
+- scade
+- nu se schimbă
+= C este invers proporțională cu d.
+? Ce lucru mecanic se face la mutarea a 3 C sub 12 V?
++ 36 J
+- 4 J
+- 15 J
+= L = qU.
+? Ce este comun la condensatoarele legate în serie?
++ sarcina
+- tensiunea
+- capacitatea
+= Tensiunile se adună.
+# Legile lui Kirchhoff și gruparea generatoarelor
+@cuvinte Kirchhoff, nod, ochi de rețea, rețea electrică, gruparea rezistoarelor, serie, paralel, generatoare în serie, generatoare în paralel, tensiune electromotoare, rezistență internă, scurtcircuit, tensiune la borne, mate-info, bac fizică
+## Pe scurt
+Într-un nod, curenții care intră sunt egali în sumă cu cei care ies. Pe un ochi închis, suma tensiunilor electromotoare este egală cu suma căderilor de tensiune. Cu aceste două legi se rezolvă orice circuit.
+## Definiții
+Nodul este punctul în care se întâlnesc cel puțin trei conductoare.
+Ochiul este un contur închis din circuit.
+Tensiunea la borne este tensiunea pe care generatorul o dă circuitului exterior.
+## Formule
+Legea I: suma curenților care intră = suma curenților care ies
+Legea a II-a: ΣE = Σ I·R, cu semne după sensul ales
+Circuit simplu: I = E / (R + r); la borne: U = E - I·r
+Scurtcircuit: I = E / r
+Rezistoare: serie R = R₁ + R₂; paralel 1/R = 1/R₁ + 1/R₂
+n generatoare identice în serie: I = nE / (R + nr); în paralel: I = E / (R + r/n)
+## Exemplu rezolvat
+E = 12 V, r = 1 Ω, iar în exterior 6 Ω și 3 Ω în paralel.
+R = 6 · 3 / 9 = 2 Ω; I = 12 / (2 + 1) = 4 A; U = 12 - 4 · 1 = 8 V.
+Prin 6 Ω: 8 / 6 ≈ 1,33 A; prin 3 Ω: 8 / 3 ≈ 2,67 A. Suma este 4 A, cum cere legea I.
+## Greșeli frecvente
+Dacă un curent iese negativ, sensul real este invers celui ales; valoarea rămâne bună.
+Rezistența echivalentă în paralel este mai mică decât cea mai mică rezistență.
+## Întrebări
+? Într-un nod intră 5 A și 2 A și iese 3 A. Ce curent mai iese?
++ 4 A
+- 10 A
+- 1 A
+= 7 - 3.
+? Ce curent de scurtcircuit are E = 9 V, r = 0,5 Ω?
++ 18 A
+- 4,5 A
+- 9 A
+= E / r.
+? Două rezistoare de 10 Ω în paralel fac:
++ 5 Ω
+- 20 Ω
+- 10 Ω
+= R / 2.
+? Ce lege de conservare stă la baza legii I a lui Kirchhoff?
++ conservarea sarcinii electrice
+- conservarea impulsului
+- conservarea masei
+= Sarcina nu se adună în nod.
+? E = 6 V, r = 1 Ω, R = 5 Ω. Tensiunea la borne este:
++ 5 V
+- 6 V
+- 1 V
+= I = 1 A, U = 6 - 1.
+# Puterea electrică, randamentul și protecția la electrocutare
+@cuvinte energie electrică, putere electrică, kilowattoră, randament, transfer maxim de putere, efect Joule, siguranță, împământare, electrocutare, priză, disjunctor, bec, factură, mate-info, bac fizică
+## Pe scurt
+Un consumator transformă energia electrică în căldură, lumină sau mișcare. Puterea arată cât de repede face asta. Siguranțele, împământarea și protecția diferențială apără instalația și oamenii.
+## Definiții
+Kilowattora (kWh) este energia consumată de un aparat de 1 kW într-o oră: 3.600.000 J.
+Randamentul circuitului este partea din energie care ajunge în exterior.
+Siguranța întrerupe circuitul când curentul este prea mare.
+Împământarea duce curentul de defect în pământ, nu prin om.
+## Formule
+P = U · I = I² · R = U² / R
+W = P · t; Q = I² · R · t (efectul Joule)
+η = R / (R + r)
+Putere maximă în exterior: R = r, P = E² / (4r), cu η = 50%
+## Exemplu rezolvat
+Un fierbător de 2300 W la 230 V: I = 2300 / 230 = 10 A; R = 230 / 10 = 23 Ω.
+În 6 minute (0,1 h) consumă 2,3 · 0,1 = 0,23 kWh.
+## Greșeli frecvente
+Puterea maximă nu înseamnă randament maxim.
+Nu atinge aparate electrice cu mâinile ude și nu trage o persoană electrocutată cu mâna goală: întrerupe întâi curentul, apoi sună la 112.
+## Întrebări
+? Ce putere are un aparat cu U = 12 V și I = 2 A?
++ 24 W
+- 6 W
+- 14 W
+= P = UI.
+? Câtă energie consumă un bec de 10 W în 100 de ore?
++ 1 kWh
+- 10 kWh
+- 0,1 kWh
+= 1000 Wh.
+? Când este maximă puterea în circuitul exterior?
++ când R = r
+- când R = 0
+- când R este foarte mare
+= Atunci randamentul este 50%.
+? Ce face siguranța electrică?
++ întrerupe circuitul la curent prea mare
+- mărește tensiunea
+- produce energie
+= Previne supraîncălzirea și incendiul.
+? Curentul se dublează prin același rezistor. Căldura pe secundă:
++ crește de 4 ori
+- crește de 2 ori
+- rămâne la fel
+= P = I²R.

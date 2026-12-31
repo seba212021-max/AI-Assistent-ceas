@@ -1,0 +1,100 @@
+@materie Informatică
+@clasa XII
+@capitol Mate-info: obiecte și învățare automată
+# Programarea orientată pe obiecte: clase, moștenire
+@cuvinte POO, OOP, clasă, obiect, atribut, metodă, constructor, încapsulare, moștenire, polimorfism, private, public, self, __init__, virtual, mate-info
+## Pe scurt
+O clasă descrie un tip de obiecte: ce date au și ce pot face. Obiectul este un exemplar al clasei. Moștenirea permite unei clase să preia și să completeze o altă clasă.
+## Definiții
+Atributul este o dată a obiectului, metoda este o funcție a lui.
+Constructorul pregătește obiectul la creare.
+Încapsularea ascunde datele și permite modificarea lor doar prin metode.
+Polimorfismul înseamnă că aceeași metodă se comportă diferit în clase diferite.
+## Exemplu rezolvat
+În Python:
+class Cont:
+    def __init__(self, sold):
+        self.sold = sold
+    def depune(self, suma):
+        self.sold += suma
+class ContEconomii(Cont):
+    def dobanda(self, p):
+        self.sold += self.sold * p / 100
+c = ContEconomii(1000)
+c.depune(500)
+c.dobanda(4)
+print(c.sold)
+Afișează 1560.0. Metoda depune este moștenită din Cont.
+## Greșeli frecvente
+În Python, primul parametru al metodelor este self.
+În C++, membrii unei clase sunt private dacă nu scrii altceva; la struct sunt public.
+## Întrebări
+? Ce este un obiect?
++ un exemplar al unei clase
+- o funcție
+- un fișier
+= Clasa este modelul.
+? Ce face constructorul?
++ inițializează obiectul
+- șterge obiectul
+- compilează programul
+= În Python se numește __init__.
+? Ce este moștenirea?
++ o clasă preia atributele și metodele alteia
+- copierea unui fișier
+- o buclă
+= Clasa nouă poate adăuga altele.
+? Ce înseamnă încapsulare?
++ datele sunt ascunse și se schimbă prin metode
+- datele sunt publice
+- programul este arhivat
+= Protejează starea obiectului.
+? Cum sunt implicit membrii unei clase în C++?
++ private
+- public
+- globali
+= La struct sunt public.
+# Învățarea automată: date, model, antrenare
+@cuvinte învățare automată, machine learning, inteligență artificială, model, antrenare, testare, supraantrenare, overfitting, regresie, clasificare, k cei mai apropiați vecini, rețea neuronală, set de date, acuratețe, mate-info
+## Pe scurt
+La programarea obișnuită scrii regulile. La învățarea automată dai exemple, iar programul găsește singur o regulă. Modelul este bun doar dacă merge și pe date pe care nu le-a văzut.
+## Definiții
+Setul de antrenare este folosit la învățare, setul de test doar la verificare.
+Regresia prezice un număr, clasificarea prezice o categorie.
+Supraantrenarea: modelul reține exemplele, dar greșește pe date noi.
+Acuratețea este partea de răspunsuri corecte din total.
+## Formule
+Acuratețea = răspunsuri corecte / total
+Eroarea medie pătratică = media pătratelor diferențelor dintre valoarea prezisă și cea reală
+## Exemplu rezolvat
+Cel mai apropiat vecin: fructe descrise prin masă (g) și diametru (cm). Măr: (150, 7). Cireașă: (8, 2). Fruct nou: (120, 6).
+Distanța până la măr: √(30² + 1²) ≈ 30; până la cireașă: √(112² + 4²) ≈ 112. Răspuns: măr.
+## Greșeli frecvente
+Nu testa pe datele de antrenare: rezultatul arată mai bine decât este.
+Date greșite sau nedrepte duc la un model greșit sau nedrept.
+## Întrebări
+? Ce este supraantrenarea?
++ modelul merge bine doar pe exemplele învățate
+- modelul nu a fost pornit
+- calculatorul se încălzește
+= Nu generalizează.
+? Prezicerea prețului unei case este:
++ regresie
+- clasificare
+- sortare
+= Rezultatul este un număr.
+? La ce folosește setul de test?
++ la verificarea pe date noi
+- la învățare
+- la arhivare
+= Nu se folosește la antrenare.
+? 45 de răspunsuri corecte din 50. Acuratețea este:
++ 90%
+- 45%
+- 95%
+= 45 / 50.
+? Ce face metoda celui mai apropiat vecin?
++ dă eticheta exemplului cel mai asemănător
+- inventează o etichetă
+- sortează alfabetic
+= Asemănarea se măsoară prin distanță.

@@ -1,0 +1,47 @@
+@materie Informatică
+@clasa IX
+@capitol Mate-info: programe corecte
+# Testarea, depanarea și eficiența unui program
+@cuvinte testare, depanare, debug, bug, date de test, cazuri limită, eroare de sintaxă, eroare logică, eroare de execuție, depășire, overflow, long long, complexitate, timp de execuție, limită de timp, mate-info, olimpiadă, rezultat negativ, factorial prea mare, dă greșit
+## Pe scurt
+Un program este bun dacă dă rezultatul corect pentru orice date permise și se încadrează în timp. Testele alese bine includ cazuri obișnuite, cazuri limită și date mari.
+## Definiții
+Eroarea de sintaxă oprește compilarea; eroarea de execuție oprește programul; eroarea logică dă rezultat greșit.
+Cazul limită este la marginea datelor: n = 1, toate valorile egale, șir gol.
+Depășirea apare când rezultatul nu încape în tipul ales.
+## Formule
+int: până la circa 2,1 · 10⁹; long long: până la circa 9,2 · 10¹⁸
+Orientativ, circa 10⁸ operații simple pe secundă în C++
+O(n²) merge pentru n de câteva mii; O(n log n) merge pentru n de ordinul 10⁶
+## Exemplu rezolvat
+Factorialul în int: 12! = 479.001.600 încape, 13! = 6.227.020.800 nu încape. Cu long long merge până la 20!.
+Cum depanezi: găsește cel mai mic test greșit, afișează variabilele la fiecare pas, compară cu mersul pe hârtie, repară, apoi repetă toate testele.
+## Greșeli frecvente
+Un program care trece un test nu este automat corect.
+Schimbarea mai multor lucruri odată ascunde cauza.
+## Întrebări
+? Ce tip de eroare dă un rezultat greșit fără să oprească programul?
++ logică
+- de sintaxă
+- de compilare
+= Programul rulează, dar algoritmul greșește.
+? Ce este un caz limită pentru un vector?
++ n = 1
+- n = 57
+- valori pozitive oarecare
+= Este la marginea datelor permise.
+? De ce nu încape 13! în int?
++ depășește circa 2,1 miliarde
+- nu este număr întreg
+- este negativ
+= Se folosește long long.
+? Pentru n = 1.000.000, ce algoritm alegi?
++ O(n log n)
+- O(n²)
+- O(2ⁿ)
+= n² ar însemna 10¹² pași.
+? Ce faci după ce repari o greșeală?
++ rulezi din nou toate testele
+- ștergi testele
+- nimic
+= Reparația poate strica altceva.

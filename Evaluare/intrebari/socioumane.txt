@@ -32,3 +32,6 @@ conjugarea verbului etre = Le présent de l'indicatif
 passe compose cu etre = Le passé composé et l'imparfait
 articolul partitiv in franceza = L'article, le futur et les pronoms
 viitorul simplu in franceza = L'article, le futur et les pronoms
+diferenta dintre salariul brut si net = Salariul și piața muncii
+ce e pib ul = PIB, buget, taxe și rolul statului
+cum se calculeaza profitul unei firme = Firma, profitul și bursa

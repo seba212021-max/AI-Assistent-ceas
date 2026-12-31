@@ -22,9 +22,15 @@ o = ["# Acoperirea conținutului", "", "Fișier generat cu `scripts/coverage.py`
      "| Biologie | fiecare domeniu are o lecție; partea de specialitate este acoperită parțial |",
      "| Fizică | fiecare domeniu are o lecție; lipsesc lucrările de laborator |",
      "| Chimie | variația caracterului metalic este tratată doar pe scurt; gazul ideal este la fizică, clasa a X-a |",
-     "| Matematică | geometria analitică este la clasa a X-a; specialitatea nu a fost comparată |",
-     "| Limba și literatura română | memorialul de călătorie, poezia de dragoste din secolul al XVIII-lea, poezia istorică, schița |",
-     "| Informatică | nu a fost comparată complet |", "",
+     "| Matematică | geometria analitică este la clasa a X-a |",
+     "| Limba și literatura română | fiecare temă găsită ca lipsă la comparație are acum o lecție |",
+     "| Informatică | la mate-info, fiecare domeniu are o lecție, cu Python ca limbaj de bază |", "",
+     "**Profilul matematică-informatică, clasele IX-XII**, comparat cu [programa de matematică](https://www.edu.ro/cons_pub_programe_scolare_liceu) și cu proiecțiile curriculare de fizică și informatică, tot în varianta din consultare:", "",
+     "| Materie | Stare la mate-info |", "| --- | --- |",
+     "| Matematică, IX-XII | fiecare capitol are cel puțin o lecție; tratate doar pe scurt sau lipsă: repartiția Poisson, centrul de greutate al unei plăci |",
+     "| Informatică, IX | fiecare domeniu are o lecție |",
+     "| Informatică, X-XII | proiecția dă doar teme mari; există grafuri, arbori, metode de programare, criptare, SQL, obiecte și o introducere în învățarea automată; lipsește lucrul cu biblioteci de învățare automată |",
+     "| Fizică, X-XII | proiecția dă doar teme mari; fiecare domeniu are o lecție; lipsesc lucrările de laborator |", "",
      "Restul materiilor nu sunt complete. Clasa a IX-a are programe noi din anul școlar 2026-2027, iar lecțiile celorlalte materii urmează structura dinainte. Nicio lecție nu a fost verificată de un profesor.", "",
      "## Lecții pe materii și clase", "", "| Materie | " + " | ".join(ROM) + " |", "| --- |" + " ---: |" * len(ROM)]
 extra = [m for m in d if m not in MATERII]

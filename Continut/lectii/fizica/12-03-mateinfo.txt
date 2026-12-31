@@ -1,0 +1,98 @@
+@materie Fizică
+@clasa XII
+@capitol Mate-info: relativitate și radiații
+# Teoria relativității restrânse
+@cuvinte relativitate, Einstein, dilatarea timpului, contracția lungimilor, viteza luminii, factorul Lorentz, E = mc², energie de repaus, compunerea vitezelor, simultaneitate, postulate, Michelson, mate-info, depășirea vitezei luminii, mai repede ca lumina, călătorie, viteză maximă
+## Pe scurt
+Viteza luminii în vid este aceeași pentru toți observatorii inerțiali. De aici rezultă că timpul și lungimile depind de mișcarea observatorului. Efectele devin mari doar la viteze apropiate de cea a luminii.
+## Definiții
+Postulatul 1: legile fizicii sunt aceleași în toate sistemele inerțiale.
+Postulatul 2: viteza luminii în vid este aceeași în toate sistemele inerțiale.
+Timpul propriu este măsurat de ceasul aflat în repaus față de fenomen.
+Energia de repaus este energia pe care o are un corp doar pentru că are masă.
+## Formule
+γ = 1 / √(1 - v²/c²)
+Dilatarea timpului: Δt = γ · Δt₀
+Contracția lungimii: L = L₀ / γ
+Compunerea vitezelor: u = (u' + v) / (1 + u'v/c²)
+Energia de repaus: E₀ = m c²; energia totală: E = γ m c²
+Energia cinetică: E_c = (γ - 1) m c²
+E² = p²c² + m²c⁴
+## Exemplu rezolvat
+O navă are v = 0,8c. γ = 1 / √(1 - 0,64) = 1 / 0,6 ≈ 1,67.
+Pentru 3 ani la bord trec 3 / 0,6 = 5 ani pe Pământ.
+O navă lungă de 60 m, în repaus, este măsurată de pe Pământ ca având 60 · 0,6 = 36 m.
+## Greșeli frecvente
+Lungimea se scurtează doar pe direcția mișcării.
+Două viteze de 0,8c nu dau 1,6c, ci 1,6c / 1,64 ≈ 0,976c.
+## Întrebări
+? Ce viteză are lumina în vid pentru un observator care se mișcă rapid și uniform?
++ aceeași, c
+- mai mare
+- mai mică
+= Este al doilea postulat.
+? Cât este γ la v = 0,6c?
++ 1,25
+- 0,8
+- 1,6
+= 1 / √0,64.
+? Ce se întâmplă cu o lungime văzută din alt sistem, pe direcția mișcării?
++ se contractă
+- se dilată
+- nu se schimbă
+= L = L₀ / γ.
+? Ce energie de repaus are 1 g de substanță?
++ 9 · 10¹³ J
+- 9 · 10¹⁶ J
+- 3 · 10⁵ J
+= 0,001 · (3 · 10⁸)².
+? Poate un corp cu masă să atingă viteza luminii?
++ nu, i-ar trebui energie infinită
+- da, cu un motor puternic
+- da, în vid
+= γ tinde la infinit.
+# Efectele biologice ale radiațiilor și protecția
+@cuvinte radiații ionizante, doză absorbită, gray, sievert, doză echivalentă, alfa, beta, gamma, radioterapie, radiografie, protecție, ecranare, radon, iradiere, contaminare, dozimetru, mate-info, protejez, mă apăr, sievert
+## Pe scurt
+Radiațiile ionizante pot rupe legături din molecule, inclusiv din ADN. Efectul depinde de doză, de tipul radiației și de organ. Protecția se face prin timp scurt, distanță mare și ecranare.
+## Definiții
+Doza absorbită este energia primită de un kilogram de țesut; unitatea este gray: 1 Gy = 1 J/kg.
+Doza echivalentă ține cont de tipul radiației; unitatea este sievert.
+Iradierea este expunerea la o sursă; contaminarea înseamnă că substanța radioactivă a ajuns pe corp sau în corp.
+## Formule
+D = E / m
+H = w_R · D, cu w_R = 1 pentru raze X, beta și gamma și 20 pentru alfa
+Pentru o sursă mică: doza scade cu pătratul distanței
+## Exemplu rezolvat
+Un țesut de 0,5 kg primește 0,01 J de la radiații alfa.
+D = 0,01 / 0,5 = 0,02 Gy; H = 20 · 0,02 = 0,4 Sv.
+La distanță de 3 ori mai mare, doza de la o sursă mică este de 9 ori mai mică.
+## Greșeli frecvente
+O radiografie nu te face radioactiv.
+Particulele alfa sunt oprite de o foaie de hârtie, dar sunt periculoase dacă sursa este înghițită sau inhalată.
+## Întrebări
+? Ce oprește particulele alfa?
++ o foaie de hârtie
+- doar un perete de plumb
+- nimic
+= Au parcurs foarte scurt.
+? Care sunt cele trei reguli de protecție?
++ timp, distanță, ecranare
+- somn, apă, lumină
+- căldură, vid, sunet
+= Mai puțin timp, mai departe, cu un ecran potrivit.
+? În ce unitate se măsoară doza echivalentă?
++ sievert
+- volt
+- newton
+= Doza absorbită se măsoară în gray.
+? Distanța față de o sursă mică se dublează. Doza:
++ scade de 4 ori
+- scade de 2 ori
+- crește
+= Scade cu pătratul distanței.
+? Ce material se folosește des ca ecran pentru raze gamma?
++ plumbul
+- hârtia
+- bumbacul
+= Este dens și are număr atomic mare.

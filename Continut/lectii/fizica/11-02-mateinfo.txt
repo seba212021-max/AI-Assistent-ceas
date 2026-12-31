@@ -1,0 +1,140 @@
+@materie Fizică
+@clasa XI
+@capitol Mate-info: unde electromagnetice, optică, Pământ
+# Circuitul oscilant și undele electromagnetice
+@cuvinte circuit LC, circuit oscilant, Thomson, unde electromagnetice, spectru electromagnetic, unde radio, microunde, infraroșu, ultraviolet, raze X, gamma, antenă, frecvență, lungime de undă, Maxwell, Hertz, rezonanță, wifi, mate-info
+## Pe scurt
+Într-un circuit cu bobină și condensator, energia trece înainte și înapoi între câmpul electric și cel magnetic. O antenă poate trimite aceste oscilații în spațiu, ca unde electromagnetice. Lumina este și ea o undă electromagnetică.
+## Definiții
+Unda electromagnetică este formată din câmpuri electric și magnetic variabile, perpendiculare între ele și pe direcția de propagare.
+Rezonanța apare când frecvența sursei este egală cu frecvența proprie a circuitului.
+Spectrul, de la lungimi de undă mari la mici: unde radio, microunde, infraroșu, vizibil, ultraviolet, raze X, raze gamma.
+## Formule
+Formula lui Thomson: T = 2π√(LC)
+Frecvența: f = 1 / T = 1 / (2π√(LC))
+λ = c / f, cu c ≈ 3 · 10⁸ m/s în vid
+La rezonanță: ωL = 1 / (ωC)
+## Exemplu rezolvat
+Un post de radio emite pe 100 MHz.
+λ = 3 · 10⁸ / 10⁸ = 3 m.
+Circuit cu L = 1 mH și C = 1 nF: √(LC) = √(10⁻¹²) = 10⁻⁶ s; T ≈ 6,28 μs; f ≈ 159 kHz.
+## Greșeli frecvente
+Undele electromagnetice se propagă și în vid; sunetul nu.
+Frecvență mai mare înseamnă lungime de undă mai mică.
+## Întrebări
+? Ce viteză au undele electromagnetice în vid?
++ circa 300.000 km/s
+- 340 m/s
+- depinde de culoare
+= Aceeași ca lumina.
+? Care are lungimea de undă mai mare?
++ undele radio
+- razele X
+- lumina violetă
+= Sunt la capătul cu frecvențe mici.
+? Capacitatea crește de 4 ori. Perioada circuitului LC:
++ se dublează
+- crește de 4 ori
+- se înjumătățește
+= T depinde de √C.
+? Ce radiație folosește telecomanda televizorului, de obicei?
++ infraroșu
+- raze X
+- raze gamma
+= Ochiul nu o vede.
+? Ce lungime de undă are o undă de 3 GHz?
++ 10 cm
+- 1 m
+- 10 m
+= 3 · 10⁸ / 3 · 10⁹ = 0,1 m.
+# Lentile, oglinzi și instrumente optice
+@cuvinte lentilă convergentă, lentilă divergentă, distanță focală, convergență, dioptrie, formula lentilelor, mărire liniară, imagine reală, imagine virtuală, lupă, microscop, ochelari, miopie, hipermetropie, oglindă sferică, mate-info
+## Pe scurt
+Lentila convergentă strânge razele, cea divergentă le împrăștie. Poziția imaginii se află din formula lentilelor, iar mărimea ei din mărirea liniară. Ochelarii corectează vederea cu lentile potrivite.
+## Definiții
+Focarul este punctul în care se strâng razele venite paralel cu axa.
+Convergența se măsoară în dioptrii: C = 1/f, cu f în metri.
+Imaginea reală se poate prinde pe ecran; cea virtuală nu.
+Miopia se corectează cu lentile divergente, hipermetropia cu lentile convergente.
+## Formule
+1/x₂ - 1/x₁ = 1/f, cu x₁ negativ pentru un obiect real
+Mărirea liniară: β = y₂ / y₁ = x₂ / x₁
+Lentile subțiri alipite: C = C₁ + C₂
+Oglinzi sferice: 1/x₂ + 1/x₁ = 2/R = 1/f
+## Exemplu rezolvat
+Obiect la 30 cm de o lentilă cu f = 20 cm: x₁ = -30 cm.
+1/x₂ = 1/20 - 1/30 = 1/60, deci x₂ = 60 cm.
+β = 60 / (-30) = -2: imaginea este reală, răsturnată și de două ori mai mare.
+## Greșeli frecvente
+Semnul lui x₁ este negativ în convenția folosită la noi.
+Dioptriile se calculează cu distanța focală în metri, nu în centimetri.
+## Întrebări
+? Ce convergență are o lentilă cu f = 50 cm?
++ 2 dioptrii
+- 50 dioptrii
+- 0,5 dioptrii
+= 1 / 0,5.
+? Cu ce lentile se corectează miopia?
++ divergente
+- convergente
+- plane
+= Mută imaginea înapoi pe retină.
+? Ce înseamnă β = -1?
++ imagine răsturnată, la fel de mare
+- imagine dreaptă, mai mică
+- nicio imagine
+= Obiectul este la distanța 2f.
+? Unde pui obiectul ca lentila convergentă să fie lupă?
++ mai aproape decât focarul
+- la 2f
+- foarte departe
+= Imaginea este dreaptă, mărită și virtuală.
+? Două lentile alipite de +3 și -1 dioptrii fac:
++ +2 dioptrii
+- +4 dioptrii
+- -3 dioptrii
+= Convergențele se adună.
+# Fizica Pământului: cutremure, magnetism, atmosferă
+@cuvinte cutremur, seism, unde seismice, unde P, unde S, magnitudine, intensitate, Richter, Mercalli, epicentru, hipocentru, câmp magnetic terestru, Vrancea, efect de seră, presiune atmosferică, mate-info
+## Pe scurt
+Cutremurele eliberează energie, care se propagă prin unde seismice. Pământul are și un câmp magnetic, care orientează busola și ne apără de o parte din particulele venite de la Soare. Atmosfera păstrează căldura prin efectul de seră.
+## Definiții
+Hipocentrul este locul din adânc unde începe ruptura; epicentrul este punctul de la suprafață aflat deasupra lui.
+Undele P sunt longitudinale și ajung primele; undele S sunt transversale și nu trec prin lichide.
+Magnitudinea arată energia cutremurului; intensitatea arată efectele într-un loc.
+## Formule
+Distanța din întârzierea undelor: d = Δt · v_P · v_S / (v_P - v_S)
+O unitate de magnitudine în plus: energie de circa 32 de ori mai mare
+Presiunea unei coloane: p = ρ g h
+## Exemplu rezolvat
+Undele P au 8 km/s, undele S au 4,5 km/s, iar întârzierea este de 14 s.
+d = 14 · 8 · 4,5 / 3,5 = 504 / 3,5 = 144 km.
+## Greșeli frecvente
+Un cutremur are o singură magnitudine, dar intensități diferite de la un loc la altul.
+Cutremurele nu se pot prezice exact: ziua și ora nu pot fi cunoscute dinainte.
+## Întrebări
+? Ce unde seismice ajung primele?
++ undele P
+- undele S
+- undele de suprafață
+= Sunt cele mai rapide.
+? Ce unde nu trec prin lichide?
++ undele S
+- undele P
+- niciuna
+= Așa s-a aflat că nucleul extern este lichid.
+? Cum se numește punctul de la suprafață aflat deasupra rupturii?
++ epicentru
+- hipocentru
+- ecuator
+= Hipocentrul este în adânc.
+? Ce arată magnitudinea?
++ energia eliberată
+- numărul de clădiri avariate
+- durata exactă
+= Efectele sunt arătate de intensitate.
+? Ce orientează acul busolei?
++ câmpul magnetic al Pământului
+- gravitația
+- vântul
+= Acul este un mic magnet.

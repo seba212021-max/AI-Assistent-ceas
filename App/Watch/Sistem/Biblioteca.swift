@@ -37,7 +37,10 @@ actor Biblioteca {
     /// Amestec egal din mai multe materii; fără listă, din toată baza.
     func quiz(din m: [String], clase: [String] = [], limita: Int = 10) -> [IntrebareQuiz] {
         guard !m.isEmpty else { return quiz(nil, clase: clase, limita: limita) }
-        let r = m.flatMap { quiz($0, clase: clase, limita: (limita + m.count - 1) / m.count) }
+        let cate = (limita + m.count - 1) / m.count
+        var r = m.flatMap { quiz($0, clase: clase, limita: cate) }
+        // o materie numai de gimnaziu sau de facultate nu are nimic în clasele de liceu
+        if r.isEmpty { r = m.flatMap { quiz($0, limita: cate) } }
         return Array((r.isEmpty ? quiz(nil, limita: limita) : r).shuffled().prefix(limita))
     }
     func quizLectie(_ f: FisaDocument) -> [IntrebareQuiz] {

@@ -1,0 +1,236 @@
+@materie Matematică
+@clasa X
+@capitol Mate-info: numere complexe și probabilități
+# Forma trigonometrică a numerelor complexe
+@cuvinte forma trigonometrică, argument, modul, Moivre, rădăcini de ordin n, rădăcinile unității, ecuații binome, putere de număr complex, afix, planul complex, rotație, r(cos t + i sin t), mate-info
+## Pe scurt
+Un număr complex poate fi dat prin distanța față de origine și unghiul cu axa Ox. Sub forma trigonometrică, înmulțirea înseamnă înmulțirea modulelor și adunarea unghiurilor, iar puterile se calculează cu formula lui Moivre.
+## Definiții
+Modulul: r = |z| = √(a² + b²).
+Argumentul redus este unghiul din [0, 2π) făcut cu axa Ox.
+Rădăcinile de ordin n sunt n numere, vârfurile unui poligon regulat cu centrul în origine.
+## Formule
+z = r(cos t + i sin t), cu cos t = a / r și sin t = b / r
+z₁·z₂ = r₁r₂(cos(t₁ + t₂) + i sin(t₁ + t₂))
+z₁ / z₂ = (r₁ / r₂)(cos(t₁ - t₂) + i sin(t₁ - t₂))
+Moivre: zⁿ = rⁿ(cos nt + i sin nt)
+Rădăcini: ⁿ√r · (cos((t + 2kπ)/n) + i sin((t + 2kπ)/n)), k = 0, 1, ..., n - 1
+## Exemplu rezolvat
+(√3 + i)⁶: r = 2, t = π/6.
+Puterea: 2⁶(cos π + i sin π) = 64 · (-1) = -64.
+## Greșeli frecvente
+Verifică cadranul: tg t = b / a nu ajunge pentru a afla argumentul.
+O ecuație zⁿ = w, cu w diferit de zero, are n soluții, nu una.
+## Întrebări
+? Care este argumentul redus al lui i?
++ π/2
+- 0
+- π
+= Este pe axa Oy, în sus.
+? Câte soluții complexe are z⁵ = 32?
++ 5
+- 1
+- 2
+= Câte una pentru fiecare k de la 0 la 4.
+? Ce se întâmplă cu argumentele la înmulțire?
++ se adună
+- se înmulțesc
+- se scad
+= Modulele se înmulțesc.
+? Cât este modulul lui 3 - 4i?
++ 5
+- 7
+- 1
+= √(9 + 16).
+? Ce efect are înmulțirea cu i în planul complex?
++ rotație cu 90° în sens trigonometric
+- simetrie față de Ox
+- mărire de două ori
+= i are modulul 1 și argumentul π/2.
+# Numere complexe în geometrie
+@cuvinte afix, distanță în planul complex, centrul de greutate, mijloc, coliniaritate, perpendicularitate, triunghi echilateral, rotație, unghi, geometrie cu complexe, mate-info
+## Pe scurt
+Fiecare punct din plan are un afix, numărul complex corespunzător. Astfel distanțele devin module, iar unghiurile devin argumente. Multe probleme de geometrie se rezolvă prin calcul.
+## Definiții
+Afixul punctului M(a, b) este z = a + bi.
+Rotația cu unghiul t în jurul lui A duce M în M' cu z' - a = (z - a)(cos t + i sin t).
+## Formule
+Distanța: AB = |b - a|
+Mijlocul: (a + b) / 2
+Centrul de greutate: (a + b + c) / 3
+A, B, C coliniare: (c - a) / (b - a) este real
+AB perpendicular pe AC: (c - a) / (b - a) este pur imaginar
+## Exemplu rezolvat
+A(1 + i), B(4 + 2i), C(0 + 4i). Este unghiul A drept?
+b - a = 3 + i; c - a = -1 + 3i.
+(-1 + 3i) / (3 + i) = (-1 + 3i)(3 - i) / 10 = (0 + 10i) / 10 = i.
+Raportul este i: unghiul este de 90°, iar AB = AC.
+## Greșeli frecvente
+Mulțimea |z - a| = r este un cerc cu centrul în a, nu un disc.
+Ordinea contează la unghiuri: raportul inversat schimbă semnul argumentului.
+## Întrebări
+? Ce reprezintă |z - 2| = 3?
++ un cerc cu centrul în 2 și raza 3
+- o dreaptă
+- un punct
+= Punctele aflate la distanța 3 de afixul 2.
+? Care este afixul mijlocului dintre 2 + 4i și 6?
++ 4 + 2i
+- 8 + 4i
+- 4 + 4i
+= Se face media.
+? Raportul (c - a)/(b - a) este real. Punctele sunt:
++ coliniare
+- vârfuri de pătrat
+- pe un cerc
+= Unghiul este 0 sau π.
+? Cât este distanța dintre 1 și 1 + 5i?
++ 5
+- 6
+- √26
+= |5i| = 5.
+? Ce reprezintă |z - 1| = |z + 1|?
++ axa Oy
+- axa Ox
+- un cerc
+= Este mediatoarea segmentului dintre 1 și -1.
+# Probabilități condiționate și schema lui Bernoulli
+@cuvinte probabilitate condiționată, evenimente independente, formula probabilității totale, Bayes, schema lui Bernoulli, binomială, hipergeometrică, Poisson, bilă extrasă, fără întoarcere, cu întoarcere, urnă, mate-info
+## Pe scurt
+Probabilitatea condiționată arată șansa unui eveniment când știm că altul s-a întâmplat. Schema lui Bernoulli dă probabilitatea a exact k reușite în n încercări independente.
+## Definiții
+A și B sunt independente dacă P(A și B) = P(A) · P(B).
+P(A | B) este probabilitatea lui A, știind că B s-a produs.
+Extragerea cu întoarcere păstrează probabilitățile; cea fără întoarcere le schimbă.
+## Formule
+P(A | B) = P(A și B) / P(B)
+P(A sau B) = P(A) + P(B) - P(A și B)
+Probabilitatea totală: P(A) = P(B₁)P(A | B₁) + P(B₂)P(A | B₂) + ...
+Bayes: P(B | A) = P(A | B) · P(B) / P(A)
+Bernoulli: P(k) = C(n, k) · pᵏ · (1 - p)ⁿ⁻ᵏ
+Hipergeometrică: C(a, k) · C(b, n - k) / C(a + b, n)
+## Exemplu rezolvat
+Arunci o monedă de 5 ori. P(exact 3 steme) = C(5, 3) · (1/2)⁵ = 10 / 32 = 0,3125.
+O urnă are 4 bile albe și 6 negre. Extragi 2 fără întoarcere. P(ambele albe) = 4/10 · 3/9 = 2/15.
+## Greșeli frecvente
+Independent nu înseamnă incompatibil: două evenimente incompatibile, cu probabilități nenule, sunt dependente.
+P(A | B) și P(B | A) sunt, în general, diferite.
+## Întrebări
+? P(A și B) = 0,2, P(B) = 0,5. Cât este P(A | B)?
++ 0,4
+- 0,1
+- 0,7
+= 0,2 / 0,5.
+? P(A) = 0,5, P(B) = 0,4, independente. P(A și B) este:
++ 0,2
+- 0,9
+- 0,1
+= Produsul lor.
+? Arunci un zar de două ori. P(niciun 6) este:
++ 25/36
+- 1/36
+- 10/36
+= (5/6)².
+? Ce formulă dă exact k reușite în n încercări independente?
++ Bernoulli
+- Heron
+- Viète
+= C(n, k)pᵏ(1 - p)ⁿ⁻ᵏ.
+? Din 3 bile albe și 2 negre scoți 2 fără întoarcere. P(ambele negre) este:
++ 1/10
+- 4/25
+- 2/5
+= 2/5 · 1/4.
+# Statistică: medie, mediană, cuartile, abatere standard
+@cuvinte medie, mediană, mod, modul, cuartile, amplitudine, abatere standard, dispersie, varianță, boxplot, histogramă, frecvență relativă, frecvență cumulată, eșantion, sondaj, mate-info
+## Pe scurt
+Statistica rezumă un set de date prin câteva numere. Media și mediana arată centrul, iar amplitudinea și abaterea standard arată cât de împrăștiate sunt valorile.
+## Definiții
+Mediana este valoarea din mijloc, după ordonare; la un număr par de valori este media celor două din mijloc.
+Modul este valoarea care apare cel mai des.
+Cuartilele împart datele ordonate în patru părți egale ca număr.
+Eșantionul este partea din populație care este întrebată sau măsurată.
+## Formule
+Media: x̄ = (x₁ + ... + xₙ) / n
+Dispersia: σ² = ((x₁ - x̄)² + ... + (xₙ - x̄)²) / n
+Abaterea standard: σ = √(σ²)
+Amplitudinea: maxim - minim
+Frecvența relativă: frecvența absolută / n
+## Exemplu rezolvat
+Note: 4, 6, 7, 7, 8, 10. Media = 42 / 6 = 7. Mediana = (7 + 7) / 2 = 7. Modul = 7. Amplitudinea = 6.
+Dispersia = (9 + 1 + 0 + 0 + 1 + 9) / 6 = 20 / 6 ≈ 3,33; abaterea standard ≈ 1,83.
+## Greșeli frecvente
+Pentru mediană ordonează întâi datele.
+Un singur număr foarte mare schimbă mult media, dar puțin mediana.
+## Întrebări
+? Care este mediana setului 9, 1, 5?
++ 5
+- 1
+- 9
+= Ordonat: 1, 5, 9.
+? Ce valoare extremă schimbă cel mai mult?
++ media
+- mediana
+- modul
+= Media folosește toate valorile.
+? Media numerelor 2, 4, 6, 8 este:
++ 5
+- 4
+- 6
+= 20 / 4.
+? Ce arată abaterea standard?
++ împrăștierea față de medie
+- valoarea cea mai mare
+- numărul de date
+= Mică înseamnă date apropiate de medie.
+? Care este modul setului 1, 2, 2, 3?
++ 2
+- 3
+- 1
+= Apare de două ori.
+# Ecuații algebrice: bipătrate, reciproce, rădăcini raționale
+@cuvinte ecuație bipătrată, ecuație reciprocă, ecuație de grad superior, ecuație de gradul 4, ecuație de gradul 3, rădăcini raționale, rădăcini conjugate, substituție t = x + 1/x, t = x², polinom, mate-info
+## Pe scurt
+Ecuațiile de grad mai mare decât doi se reduc la ecuații mai simple. La cele bipătrate notezi t = x². La cele reciproce de grad 4 împarți la x² și notezi t = x + 1/x. La altele cauți întâi o rădăcină întreagă.
+## Definiții
+Ecuația bipătrată: ax⁴ + bx² + c = 0.
+Ecuația reciprocă are coeficienții egali depărtați de capete, de exemplu ax⁴ + bx³ + cx² + bx + a = 0.
+## Formule
+x² + 1/x² = t² - 2, cu t = x + 1/x
+Rădăcinile întregi ale unui polinom cu coeficienți întregi divid termenul liber
+Rădăcinile raționale p/q: p divide termenul liber, q divide coeficientul dominant
+Coeficienți reali: dacă a + bi este rădăcină, și a - bi este
+O ecuație reciprocă de grad impar are rădăcina -1
+## Exemplu rezolvat
+2x⁴ - 5x³ + 4x² - 5x + 2 = 0. Împărțim la x²: 2(x² + 1/x²) - 5(x + 1/x) + 4 = 0.
+2(t² - 2) - 5t + 4 = 0, adică 2t² - 5t = 0, cu t = 0 sau t = 5/2.
+t = 5/2: x = 2 sau x = 1/2. t = 0: x = i sau x = -i.
+## Greșeli frecvente
+La ecuația bipătrată, un t negativ nu dă soluții reale, dar dă soluții complexe.
+Înainte să împarți la x², verifică faptul că 0 nu este soluție.
+## Întrebări
+? Câte soluții reale are x⁴ - 5x² + 4 = 0?
++ 4
+- 2
+- 0
+= t = 1 și t = 4, deci x = ±1 și x = ±2.
+? Ce notație se folosește la ecuația reciprocă de grad 4?
++ t = x + 1/x
+- t = x²
+- t = x - 1
+= După împărțirea la x².
+? Ce rădăcini întregi poate avea x³ - 2x + 3 = 0?
++ ±1, ±3
+- ±2
+- orice număr întreg
+= Divizorii termenului liber.
+? Un polinom cu coeficienți reali are rădăcina 2 + i. Ce altă rădăcină are?
++ 2 - i
+- -2 + i
+- i
+= Rădăcinile complexe vin în perechi conjugate.
+? Câte soluții reale are x⁴ + 3x² + 2 = 0?
++ niciuna
+- două
+- patru
+= t = -1 și t = -2 sunt negative.

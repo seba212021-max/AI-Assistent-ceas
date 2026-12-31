@@ -1,0 +1,225 @@
+@materie Informatică
+@clasa XI
+@capitol Mate-info: metode de programare
+# Backtracking: permutări, combinări, submulțimi
+@cuvinte backtracking, generare, permutări, aranjamente, combinări, submulțimi, soluție parțială, condiții de continuare, back, recursiv, damele pe tabla de șah, produs cartezian, mate-info, bac informatică
+## Pe scurt
+Backtracking construiește soluția pas cu pas. La fiecare pas încearcă toate valorile, verifică dacă se mai poate continua și, când nu se poate, se întoarce la pasul anterior.
+## Definiții
+Soluția parțială este vectorul x[1..k] completat până acum.
+Condiția de continuare spune dacă x[k] se potrivește cu valorile dinainte.
+Tăierea ramurilor înseamnă să renunți devreme la variantele fără șanse.
+## Formule
+Permutări: x[k] de la 1 la n, diferit de cele anterioare; n! soluții
+Combinări de n luate câte p: x[k] de la x[k - 1] + 1 la n; se oprește la k = p
+Submulțimi: fiecare element este luat sau nu; 2ⁿ soluții
+## Exemplu rezolvat
+Permutările numerelor 1..n:
+#include <iostream>
+using namespace std;
+int n = 3, x[10]; bool folosit[10];
+void back(int k) {
+  if (k > n) {
+    for (int i = 1; i <= n; i++) cout << x[i];
+    cout << " ";
+    return;
+  }
+  for (int v = 1; v <= n; v++)
+    if (!folosit[v]) {
+      x[k] = v; folosit[v] = true;
+      back(k + 1);
+      folosit[v] = false;
+    }
+}
+int main() { back(1); }
+Afișează: 123 132 213 231 312 321
+## Greșeli frecvente
+Dacă nu anulezi marcajul după întoarcere, lipsesc soluții.
+Numărul de soluții crește foarte repede: metoda merge doar pentru n mic.
+## Întrebări
+? Câte permutări se generează pentru n = 4?
++ 24
+- 16
+- 8
+= 4!.
+? Ce faci după apelul recursiv?
++ anulezi alegerea făcută
+- oprești programul
+- sortezi vectorul
+= Astfel poți încerca altă valoare.
+? Câte submulțimi are o mulțime cu 5 elemente?
++ 32
+- 25
+- 120
+= 2⁵, cu tot cu mulțimea vidă.
+? După 1 3 5, care este următoarea combinare de 5 luate câte 3?
++ 1 4 5
+- 2 3 4
+- 1 5 3
+= Ordinea este lexicografică, cu valori crescătoare.
+? Când se oprește generarea combinărilor de n câte p?
++ când k ajunge la p
+- când k ajunge la n
+- când x[1] = 1
+= Soluția are p elemente.
+# Programare dinamică: rucsacul și subșirul crescător
+@cuvinte programare dinamică, PD, recurență, rucsac, knapsack, cel mai lung subșir crescător, subșir comun, optim, memoizare, stare, subprobleme, scări, mate-info, bac informatică
+## Pe scurt
+Programarea dinamică rezolvă o problemă mare din rezultate deja calculate pentru probleme mai mici. Păstrezi rezultatele într-un tablou, ca să nu le calculezi din nou.
+## Definiții
+Starea descrie o subproblemă, de exemplu „cel mai bun câștig cu greutatea cel mult g”.
+Recurența leagă o stare de stări mai mici.
+Memoizarea păstrează rezultatele unei funcții recursive.
+## Formule
+Subșir crescător maximal: L[i] = 1 + max L[j], pentru j < i și a[j] < a[i]
+Rucsac 0/1: d[g] = max(d[g], d[g - w] + v), cu g de la mare la mic
+## Exemplu rezolvat
+Rucsac cu capacitatea 10 și obiectele (greutate, valoare): (5, 10), (4, 40), (6, 30).
+#include <iostream>
+using namespace std;
+int main() {
+  int w[] = {5, 4, 6}, v[] = {10, 40, 30}, G = 10, d[11] = {0};
+  for (int i = 0; i < 3; i++)
+    for (int g = G; g >= w[i]; g--)
+      d[g] = max(d[g], d[g - w[i]] + v[i]);
+  cout << d[G];
+}
+Afișează 70: obiectele de 4 și 6.
+## Greșeli frecvente
+La rucsacul 0/1, dacă parcurgi g crescător, același obiect este luat de mai multe ori.
+Greedy după valoare / greutate nu dă mereu optimul la rucsacul 0/1.
+## Întrebări
+? Ce păstrează programarea dinamică?
++ rezultatele subproblemelor
+- toate permutările
+- doar ultimul element
+= Fiecare subproblemă se rezolvă o dată.
+? Cât este cel mai lung subșir crescător din 3, 1, 4, 2, 5?
++ 3
+- 2
+- 5
+= De exemplu 3, 4, 5.
+? De ce mergem cu g descrescător la rucsacul 0/1?
++ ca să folosim fiecare obiect cel mult o dată
+- ca să fie mai rapid
+- ca să sortăm
+= d[g - w] este încă din pasul anterior.
+? Urci scări câte 1 sau 2 trepte. În câte feluri urci 4 trepte?
++ 5
+- 4
+- 8
+= f(4) = f(3) + f(2) = 3 + 2.
+? Ce este recurența?
++ relația dintre o stare și stări mai mici
+- o buclă infinită
+- o eroare
+= Este baza metodei.
+# Parcurgerea grafurilor: BFS și DFS în cod
+@cuvinte graf, parcurgere în lățime, parcurgere în adâncime, BFS, DFS, listă de adiacență, coadă, stivă, componente conexe, distanță minimă în muchii, vizitat, labirint, mate-info, bac informatică
+## Pe scurt
+BFS vizitează nodurile în ordinea distanței față de start și folosește o coadă. DFS merge cât mai adânc, apoi se întoarce, și folosește recursivitatea sau o stivă. Ambele au timpul O(n + m) cu liste de adiacență.
+## Definiții
+Lista de adiacență păstrează pentru fiecare nod vecinii lui.
+Componenta conexă este un grup maximal de noduri între care există lanțuri.
+Vectorul vizitat împiedică trecerea de două ori prin același nod.
+## Exemplu rezolvat
+Distanțele, în muchii, de la nodul 1:
+#include <iostream>
+#include <vector>
+#include <queue>
+using namespace std;
+int main() {
+  int n = 5, m[][2] = {{1, 2}, {1, 3}, {2, 4}, {4, 5}};
+  vector<int> g[6], d(n + 1, -1);
+  for (auto &e : m) { g[e[0]].push_back(e[1]); g[e[1]].push_back(e[0]); }
+  queue<int> q; q.push(1); d[1] = 0;
+  while (!q.empty()) {
+    int x = q.front(); q.pop();
+    for (int y : g[x]) if (d[y] == -1) { d[y] = d[x] + 1; q.push(y); }
+  }
+  for (int i = 1; i <= n; i++) cout << d[i] << " ";
+}
+Afișează: 0 1 1 2 3
+DFS recursiv: void dfs(int x) { viz[x] = 1; for (int y : g[x]) if (!viz[y]) dfs(y); }
+## Greșeli frecvente
+Marchează nodul când îl pui în coadă, nu când îl scoți; altfel intră de mai multe ori.
+DFS nu garantează drumul cel mai scurt.
+## Întrebări
+? Ce structură folosește BFS?
++ coada
+- stiva
+- matricea inversă
+= Primul intrat este primul ieșit.
+? Cum afli câte componente conexe are un graf?
++ pornești o parcurgere din fiecare nod nevizitat
+- numeri muchiile
+- sortezi nodurile
+= Fiecare pornire înseamnă o componentă.
+? Ce complexitate are BFS cu liste de adiacență?
++ O(n + m)
+- O(n!)
+- O(log n)
+= Fiecare nod și muchie se prelucrează de un număr constant de ori.
+? Ce parcurgere dă distanța minimă în muchii?
++ BFS
+- DFS
+- niciuna
+= Vizitează pe niveluri.
+? De ce avem nevoie de vectorul vizitat?
++ ca să nu intrăm la infinit în cicluri
+- ca să sortăm
+- ca să economisim muchii
+= Grafurile pot avea cicluri.
+# Criptarea textelor: cifrul lui Cezar și Vigenère
+@cuvinte criptare, decriptare, cifru, Cezar, Caesar, Vigenère, cheie, substituție, transpoziție, text cifrat, criptografie, cheie publică, RSA, HTTPS, parolă, securitate, mate-info
+## Pe scurt
+Criptarea transformă un text într-o formă pe care o poate citi doar cine are cheia. Cifrul lui Cezar mută fiecare literă cu un număr fix de poziții. Este ușor de spart, dar arată ideea de bază.
+## Definiții
+Cheia este informația secretă folosită la criptare și decriptare.
+Criptarea simetrică folosește aceeași cheie în ambele sensuri; cea asimetrică are o cheie publică și una privată.
+Cifrul Vigenère folosește un cuvânt drept cheie, deci mutarea diferă de la o literă la alta.
+## Formule
+Cezar: c = (p + k) mod 26; decriptare: p = (c - k) mod 26, cu literele numerotate de la 0
+## Exemplu rezolvat
+Cifrul lui Cezar în Python:
+def cezar(text, k):
+    r = ""
+    for c in text:
+        if "a" <= c <= "z":
+            r += chr((ord(c) - 97 + k) % 26 + 97)
+        else:
+            r += c
+    return r
+x = cezar("zi buna", 3)
+print(x, "|", cezar(x, -3))
+Afișează:
+cl exqd | zi buna
+## Greșeli frecvente
+Fără mod 26, literele de la sfârșitul alfabetului ies din alfabet.
+Cifrul lui Cezar are doar 25 de chei utile, deci se sparge încercându-le pe toate. Nu îl folosi pentru date reale.
+## Întrebări
+? Cu cheia 2, în ce se transformă „y”?
++ a
+- w
+- z
+= După z se reia de la a.
+? Cum decriptezi un text cifrat cu Cezar, cheia 5?
++ muți literele cu 5 înapoi
+- muți literele cu 5 înainte
+- inversezi textul
+= Este operația inversă.
+? Ce are criptarea asimetrică?
++ o cheie publică și una privată
+- nicio cheie
+- o singură cheie, cunoscută de toți
+= Cheia privată rămâne secretă.
+? De ce este slab cifrul lui Cezar?
++ are foarte puține chei
+- este prea lent
+- merge doar pe hârtie
+= Se pot încerca toate.
+? Prin ce diferă Vigenère de Cezar?
++ mutarea depinde de literele unui cuvânt-cheie
+- nu are cheie
+- schimbă doar vocalele
+= Aceeași literă poate fi cifrată diferit.

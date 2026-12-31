@@ -1,0 +1,222 @@
+@materie Informatică
+@clasa X
+@capitol Mate-info: șiruri, fișiere, structuri
+# Șiruri de caractere în C++ și Python
+@cuvinte string, char, strlen, strcpy, strcat, strcmp, strtok, strchr, strstr, cin.getline, cod ASCII, vocale, palindrom, litere mari, cuvinte din text, șir de caractere, cstring, mate-info, bac informatică
+## Pe scurt
+Un text este un șir de caractere, iar fiecare caracter are un cod numeric. În C++ poți folosi tablouri de char, terminate cu caracterul nul, sau tipul string. În Python, textul este str și nu poate fi modificat pe loc.
+## Definiții
+Codul ASCII: 'A' este 65, 'a' este 97, '0' este 48.
+Caracterul nul '\0' marchează sfârșitul unui tablou de char.
+Palindromul se citește la fel în ambele sensuri.
+## Formule
+strlen(s): lungimea; strcpy(a, b): copiază b în a; strcat(a, b): lipește b la a
+strcmp(a, b): 0 dacă sunt egale; negativ dacă a este înainte de b
+strchr(s, c): adresa primei apariții a lui c sau 0; strstr(s, t): la fel, pentru un text
+strtok(s, " "): primul cuvânt; strtok(NULL, " "): următorul
+Literă mică în literă mare: c - 32 sau toupper(c)
+## Exemplu rezolvat
+Câte vocale are un text, în C++:
+#include <iostream>
+#include <cstring>
+using namespace std;
+int main() {
+  char s[101]; int nr = 0;
+  cin.getline(s, 101);
+  for (int i = 0; s[i]; i++)
+    if (strchr("aeiouAEIOU", s[i])) nr++;
+  cout << nr;
+}
+Pentru „Ana are mere” afișează 6.
+În Python: print(sum(c in "aeiouAEIOU" for c in input()))
+## Greșeli frecvente
+cin >> s se oprește la spațiu; pentru o propoziție folosește getline.
+Tablourile de char nu se compară cu ==, ci cu strcmp.
+Rezervă un loc în plus pentru '\0'.
+## Întrebări
+? Ce funcție dă lungimea unui tablou de char?
++ strlen
+- strcmp
+- strcat
+= Nu numără caracterul nul.
+? Ce valoare are 'a' - 'A'?
++ 32
+- 26
+- 1
+= 97 - 65.
+? Ce întoarce strcmp pentru două texte egale?
++ 0
+- 1
+- -1
+= Diferența dintre ele este zero.
+? Ce citește cin >> s din „ana are”?
++ ana
+- ana are
+- are
+= Se oprește la primul spațiu.
+? Cum transformi cifra c, de tip char, în număr?
++ c - '0'
+- c + '0'
+- c * 10
+= Codurile cifrelor sunt consecutive.
+# Fișiere text: citire și scriere
+@cuvinte fișier, ifstream, ofstream, fstream, fin, fout, open, close, bac.txt, citire până la sfârșitul fișierului, while fin, eof, with open, readlines, mate-info, bac informatică
+## Pe scurt
+Datele se pot citi dintr-un fișier și rezultatele se pot scrie în altul. La Bac, subiectul al treilea cere adesea să citești un șir din „bac.txt” și să alegi un algoritm eficient.
+## Definiții
+ifstream deschide un fișier pentru citire, ofstream pentru scriere.
+Un algoritm eficient ca memorie nu păstrează tot șirul, dacă nu este nevoie.
+Un algoritm eficient ca timp citește datele o singură dată, dacă se poate.
+## Exemplu rezolvat
+Cele mai mari două valori distincte din bac.txt, fără vector:
+#include <fstream>
+#include <iostream>
+using namespace std;
+int main() {
+  ifstream fin("bac.txt");
+  int x, m1 = -2000000000, m2 = -2000000000;
+  while (fin >> x) {
+    if (x > m1) { m2 = m1; m1 = x; }
+    else if (x < m1 && x > m2) m2 = x;
+  }
+  cout << m1 << " " << m2;
+}
+Pentru 4 9 2 9 7 afișează 9 7. Timpul este O(n), memoria O(1).
+În Python: with open("bac.txt") as f: v = [int(x) for x in f.read().split()]
+## Greșeli frecvente
+while (!fin.eof()) poate prelucra ultima valoare de două ori; scrie while (fin >> x).
+Fișierul trebuie să fie în același folder cu programul sau să dai calea completă.
+## Întrebări
+? Ce tip folosești pentru citire din fișier în C++?
++ ifstream
+- ofstream
+- cout
+= i vine de la input.
+? Cum citești corect până la sfârșit?
++ while (fin >> x)
+- while (true)
+- while (!fin.eof())
+= Condiția verifică dacă citirea a reușit.
+? Ce memorie folosește aflarea maximului dintr-un fișier?
++ O(1)
+- O(n)
+- O(n²)
+= Păstrezi doar maximul.
+? Ce face „with open” în Python?
++ închide singur fișierul la final
+- șterge fișierul
+- îl sortează
+= Chiar și când apare o eroare.
+? Ce se întâmplă când deschizi un fișier existent cu ofstream?
++ conținutul vechi se pierde
+- se adaugă la sfârșit
+- dă eroare mereu
+= Pentru adăugare se folosește ios::app.
+# Structuri (struct): date de tipuri diferite împreună
+@cuvinte struct, înregistrare, câmp, vector de structuri, sortare după criteriu, punct, elev, operatorul punct, tuplu, dicționar, dataclass, mate-info, bac informatică
+## Pe scurt
+O structură adună sub un singur nume mai multe date legate între ele, de exemplu numele și media unui elev. La un câmp ajungi cu punct: e.media.
+## Definiții
+Câmpul este o componentă a structurii.
+Vectorul de structuri păstrează multe înregistrări de același fel.
+Criteriul de sortare spune care înregistrare vine prima.
+## Exemplu rezolvat
+Elevii sortați descrescător după medie, iar la egalitate alfabetic:
+#include <iostream>
+#include <string>
+#include <algorithm>
+using namespace std;
+struct Elev { string nume; double media; };
+bool inainte(const Elev &a, const Elev &b) {
+  if (a.media != b.media) return a.media > b.media;
+  return a.nume < b.nume;
+}
+int main() {
+  Elev e[] = {{"Dan", 8.5}, {"Ana", 9.2}, {"Bogdan", 8.5}};
+  sort(e, e + 3, inainte);
+  for (int i = 0; i < 3; i++) cout << e[i].nume << " ";
+}
+Afișează: Ana Bogdan Dan
+## Greșeli frecvente
+După acolada de închidere a structurii se pune punct și virgulă.
+Funcția de comparare trebuie să întoarcă false pentru elemente egale.
+## Întrebări
+? Cum ajungi la câmpul media al variabilei e?
++ e.media
+- e[media]
+- media(e)
+= Se folosește punctul.
+? Ce păstrează o structură?
++ date de tipuri diferite, împreună
+- doar numere
+- doar texte
+= De exemplu nume și medie.
+? Ce lipsește des la definirea unui struct?
++ punctul și virgula de la final
+- parantezele pătrate
+- return
+= Definiția se termină cu };
+? Elev v[30] înseamnă:
++ un vector de 30 de elevi
+- un elev cu 30 de note
+- o funcție
+= Fiecare element are toate câmpurile.
+? Cu ce se poate înlocui un struct simplu în Python?
++ tuplu sau dicționar
+- while
+- import
+= Există și dataclass.
+# Secvențe dintr-un vector: sume parțiale, suma maximă, doi indici
+@cuvinte secvență, subsecvență, sume parțiale, suma maximă, Kadane, two pointers, doi indici, fereastră glisantă, cea mai lungă secvență, platou, eficient, O(n), mate-info, bac informatică
+## Pe scurt
+O secvență este formată din elemente aflate unul după altul. Multe probleme cu secvențe se rezolvă dintr-o singură trecere, în O(n), în loc să încerci toate perechile, în O(n²).
+## Definiții
+Secvența are elemente consecutive; subșirul poate sări peste elemente.
+Platoul este o secvență de valori egale.
+Fereastra glisantă mută împreună cele două capete ale secvenței.
+## Formule
+Suma pe [st, dr]: s[dr] - s[st - 1]
+Suma maximă care se termină în i: b[i] = max(a[i], b[i - 1] + a[i])
+## Exemplu rezolvat
+Suma maximă a unei secvențe:
+#include <iostream>
+using namespace std;
+int main() {
+  int a[] = {-2, 4, -1, 3, -5, 2}, n = 6;
+  int b = a[0], best = a[0];
+  for (int i = 1; i < n; i++) {
+    b = max(a[i], b + a[i]);
+    best = max(best, b);
+  }
+  cout << best;
+}
+Afișează 6: secvența 4, -1, 3.
+## Greșeli frecvente
+Nu porni maximul de la 0 dacă toate valorile pot fi negative.
+Nu confunda secvența cu subșirul.
+## Întrebări
+? Ce complexitate are metoda din exemplu?
++ O(n)
+- O(n²)
+- O(log n)
+= O singură trecere.
+? Care este o secvență a lui 5, 8, 2, 9?
++ 8, 2
+- 5, 2
+- 8, 9
+= Elementele trebuie să fie vecine.
+? Sumele parțiale sunt 3, 5, 9, 10. Cât este suma elementelor 2 și 3?
++ 6
+- 9
+- 14
+= s[3] - s[1] = 9 - 3.
+? Ce este un platou?
++ o secvență de valori egale
+- o secvență crescătoare
+- valoarea maximă
+= De exemplu 4, 4, 4.
+? Când folosești sume parțiale?
++ la multe întrebări despre suma pe intervale
+- la sortare
+- la citirea textului
+= Fiecare răspuns se dă în O(1).

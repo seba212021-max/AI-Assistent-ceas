@@ -1,0 +1,190 @@
+@materie Matematică
+@clasa IX
+@capitol Mate-info: trigonometrie și geometrie
+# Ecuații trigonometrice
+@cuvinte ecuație trigonometrică, sin x = a, cos x = a, tg x = a, arcsin, arccos, arctg, funcții trigonometrice inverse, soluții pe interval, a sin x + b cos x = c, perioadă, k pi, mate-info, sinus și cosinus egal cu un număr
+## Pe scurt
+O ecuație trigonometrică are de obicei o infinitate de soluții, pentru că sinusul, cosinusul și tangenta sunt periodice. Aduci ecuația la o formă de bază, scrii toate soluțiile cu k întreg, apoi le alegi pe cele din interval.
+## Definiții
+arcsin a este unghiul din [-π/2, π/2] cu sinusul a.
+arccos a este unghiul din [0, π] cu cosinusul a.
+arctg a este unghiul din (-π/2, π/2) cu tangenta a.
+## Formule
+sin x = a, |a| ≤ 1: x = (-1)^k · arcsin a + kπ
+cos x = a, |a| ≤ 1: x = ±arccos a + 2kπ
+tg x = a: x = arctg a + kπ
+sin f = sin g: f = g + 2kπ sau f = π - g + 2kπ
+cos f = cos g: f = ±g + 2kπ
+a sin x + b cos x = c: are soluții dacă a² + b² ≥ c²; se împarte la √(a² + b²)
+## Exemplu rezolvat
+sin x + √3 cos x = 1, pe [0, 2π).
+Împărțim la 2: (1/2) sin x + (√3/2) cos x = 1/2, adică sin(x + π/3) = 1/2.
+x + π/3 = π/6 + 2kπ sau x + π/3 = 5π/6 + 2kπ.
+Pe [0, 2π): x = 11π/6 și x = π/2.
+## Greșeli frecvente
+Când împarți la cos x sau la sin x poți pierde soluții; verifică separat cazul zero.
+Ridicarea la pătrat aduce soluții false; verifică la final.
+## Întrebări
+? Câte soluții are cos x = 2 în numere reale?
++ niciuna
+- una
+- o infinitate
+= Cosinusul este între -1 și 1.
+? Care sunt soluțiile ecuației tg x = 1?
++ π/4 + kπ
+- π/4 + 2kπ
+- π/2 + kπ
+= Tangenta are perioada π.
+? Cât este arccos(-1/2)?
++ 2π/3
+- -π/3
+- π/3
+= Rezultatul trebuie să fie în [0, π].
+? Când are soluții 3 sin x + 4 cos x = c?
++ când |c| ≤ 5
+- când |c| ≤ 7
+- mereu
+= √(9 + 16) = 5.
+? Ce soluții are sin x = 0?
++ kπ
+- 2kπ
+- π/2 + kπ
+= Sinusul se anulează la multiplii lui π.
+# Triunghiul: raze, arii, mediane, bisectoare
+@cuvinte raza cercului înscris, raza cercului circumscris, aria triunghiului, Heron, teorema bisectoarei, teorema medianei, relația lui Stewart, lungimea medianei, lungimea bisectoarei, semiperimetru, R și r, mate-info
+## Pe scurt
+Cunoscând laturile unui triunghi, poți afla aria, razele cercurilor înscris și circumscris, medianele și bisectoarele. Punctul de plecare este semiperimetrul p și formula lui Heron.
+## Definiții
+Semiperimetrul: p = (a + b + c) / 2.
+Raza r este a cercului înscris, tangent la laturi; R este a cercului circumscris, care trece prin vârfuri.
+Ceviana este segmentul care unește un vârf cu un punct de pe latura opusă.
+## Formule
+Heron: S = √(p(p - a)(p - b)(p - c))
+S = a·b·sin C / 2
+r = S / p
+R = abc / (4S)
+Mediana: m_a² = (2b² + 2c² - a²) / 4
+Teorema bisectoarei: BD / DC = AB / AC
+Stewart, cu D pe BC: AB²·DC + AC²·BD - AD²·BC = BD·DC·BC
+## Exemplu rezolvat
+Triunghiul cu laturile 13, 14, 15: p = 21.
+S = √(21 · 8 · 7 · 6) = √7056 = 84.
+r = 84 / 21 = 4; R = 13 · 14 · 15 / (4 · 84) = 2730 / 336 = 8,125.
+Mediana la latura de 14: m² = (2 · 169 + 2 · 225 - 196) / 4 = 148, deci m ≈ 12,17.
+## Greșeli frecvente
+În formula r = S / p, p este semiperimetrul, nu perimetrul.
+Bisectoarea împarte latura opusă în raportul laturilor alăturate, nu în două părți egale.
+## Întrebări
+? Un triunghi are S = 30 și p = 15. Cât este r?
++ 2
+- 4
+- 450
+= r = S / p.
+? Cât este R la triunghiul cu laturile 6, 8, 10?
++ 5
+- 10
+- 2
+= Este dreptunghic: R este jumătate din ipotenuză.
+? AB = 6, AC = 9, AD bisectoare. Cât este BD / DC?
++ 2/3
+- 3/2
+- 1
+= Este raportul AB / AC.
+? Ce calculează formula lui Heron?
++ aria, din cele trei laturi
+- perimetrul
+- unghiurile
+= Nu cere înălțimea.
+? Aria unui triunghi cu a = 4, b = 5 și C = 30° este:
++ 5
+- 10
+- 20
+= 4 · 5 · 0,5 / 2.
+# Teorema lui Menelaus și teorema lui Ceva
+@cuvinte Menelaus, Ceva, coliniaritate, concurență, transversală, ceviene, mediane concurente, puncte coliniare, drepte concurente, raport de segmente, centru de greutate, mate-info
+## Pe scurt
+Menelaus arată când trei puncte de pe laturile unui triunghi sunt coliniare. Ceva arată când trei ceviene trec prin același punct. În ambele se înmulțesc trei rapoarte, iar produsul trebuie să fie 1.
+## Definiții
+Transversala este o dreaptă care taie dreptele laturilor triunghiului.
+Ceviana unește un vârf cu un punct de pe latura opusă.
+Puncte coliniare: pe aceeași dreaptă. Drepte concurente: trec prin același punct.
+## Formule
+M pe BC, N pe CA, P pe AB:
+Menelaus: (MB / MC) · (NC / NA) · (PA / PB) = 1 dacă și numai dacă M, N, P sunt coliniare (unul sau trei puncte sunt pe prelungirile laturilor)
+Ceva: (MB / MC) · (NC / NA) · (PA / PB) = 1 dacă și numai dacă AM, BN, CP sunt concurente (punctele pe laturi)
+## Exemplu rezolvat
+Medianele sunt concurente? M, N, P sunt mijloace, deci fiecare raport este 1, iar produsul este 1. După reciproca lui Ceva, medianele trec prin același punct.
+## Greșeli frecvente
+Condiția numerică este aceeași; diferă poziția punctelor. La Menelaus măcar un punct este în afara laturii.
+Parcurge laturile într-un singur sens și scrie rapoartele în aceeași ordine.
+## Întrebări
+? Ce demonstrează reciproca teoremei lui Ceva?
++ concurența a trei ceviene
+- coliniaritatea a trei puncte
+- paralelismul
+= Dreptele trec prin același punct.
+? Ce demonstrează reciproca lui Menelaus?
++ coliniaritatea a trei puncte
+- concurența medianelor
+- egalitatea laturilor
+= Punctele sunt pe o transversală.
+? MB/MC = 2, NC/NA = 3. Cât trebuie să fie PA/PB pentru concurență?
++ 1/6
+- 6
+- 5
+= Produsul trebuie să fie 1.
+? Cât este fiecare raport când punctele sunt mijloace?
++ 1
+- 2
+- 1/2
+= Segmentele sunt egale.
+? Ce este o ceviană?
++ un segment de la un vârf la latura opusă
+- o latură
+- o tangentă la cerc
+= Mediana, înălțimea și bisectoarea sunt ceviene.
+# Sisteme cu ecuații de gradul al doilea
+@cuvinte sisteme simetrice, sisteme omogene, sumă și produs, dreaptă și parabolă, intersecție, substituție, x+y și xy, ecuația cu soluțiile date, sistem de gradul 2, mate-info, x la pătrat plus y la pătrat, x² + y²
+## Pe scurt
+Un sistem cu o ecuație de gradul întâi și una de gradul al doilea se rezolvă prin substituție. Un sistem simetric se rezolvă cu notațiile s = x + y și p = xy.
+## Definiții
+Sistemul simetric nu se schimbă dacă înlocuiești x cu y și y cu x.
+Sistemul omogen are toți termenii cu necunoscute de același grad; se împarte la y² și se notează t = x / y.
+## Formule
+x² + y² = s² - 2p
+x³ + y³ = s³ - 3sp
+x și y sunt soluțiile ecuației t² - st + p = 0
+Dreapta și parabola: Δ > 0 două puncte; Δ = 0 tangentă; Δ < 0 niciun punct
+## Exemplu rezolvat
+x + y = 7, x² + y² = 29.
+49 - 2p = 29, deci p = 10. Ecuația t² - 7t + 10 = 0 are soluțiile 2 și 5.
+Soluțiile: (2, 5) și (5, 2).
+## Greșeli frecvente
+Nu uita perechea inversată la sistemele simetrice.
+Trebuie s² - 4p ≥ 0 ca să existe soluții reale.
+## Întrebări
+? s = 5, p = 6. Care sunt numerele?
++ 2 și 3
+- 1 și 5
+- 1 și 6
+= t² - 5t + 6 = 0.
+? x + y = 4, xy = 5. Câte soluții reale are?
++ niciuna
+- una
+- două
+= 16 - 20 < 0.
+? Dreapta y = 1 și parabola y = x² + 1 au:
++ un punct comun
+- două puncte comune
+- niciun punct comun
+= x² = 0: dreapta este tangentă.
+? Cu ce este egal x² + y² în funcție de s și p?
++ s² - 2p
+- s² + 2p
+- s² - p
+= Din (x + y)².
+? Ce notație ajută la un sistem omogen?
++ t = x / y
+- s = x + y
+- t = x - y
+= După împărțirea la y².

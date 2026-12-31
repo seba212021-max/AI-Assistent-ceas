@@ -205,6 +205,18 @@ public enum Text {
         return nume.allSatisfy { n in t.contains(n) || t.contains { $0.prefix(4) == n.prefix(4) } }
     }
 
+    /// Verbul din „cine a inventat…”, ca rădăcină; nil dacă întrebarea nu cere autorul unei creații.
+    static func fapta(_ q: String) -> String? {
+        let c = cuvinte(q)
+        guard c.contains("cine"), let v = c.first(where: { ["inventat", "descoperit", "compus", "scris", "pictat", "sculptat"].contains($0) }) else { return nil }
+        return radacina(v)
+    }
+    /// „Cine a inventat X” cere fie verbul, fie un nume de om în pasaj; altfel pasajul doar vorbește despre X.
+    static func spuneCine(_ fapta: String, _ text: String) -> Bool {
+        if text.range(of: #"\p{Lu}[\p{Ll}.]+(?<!ul)(?: de| van| von| da)?[ -]\p{Lu}\p{Ll}{2,}"#, options: .regularExpression) != nil { return true }
+        return pomeneste([fapta], text)
+    }
+
     /// De ce nu poate exista răspunsul într-o bază offline. Se folosește doar când căutarea nu a găsit nimic.
     static func dinAfaraBazei(_ q: String) -> String? {
         let c = Set(cuvinte(q)), p = cuvinte(q).joined(separator: " ")

@@ -117,7 +117,9 @@ struct Setari: View {
         @Bindable var m = model
         List {
             Section { Toggle("Formulare cu AI (experimental)", isOn: $m.foloseste) } footer: { Text(model.caleModel == nil ? "Modelul nu e descărcat. Aplicația arată direct textul din sursă." : "Modelul mic greșește des. Oprit, aplicația arată direct textul din sursă, care e mai sigur.") }
-            Section { Picker("Profil", selection: $m.profil) { ForEach(Profil.allCases) { Text($0.nume).tag($0) } }.pickerStyle(.navigationLink) } footer: { Text("Alege ce materii apar primele, din ce se fac cardurile și ce probe are Modul Bac.") }
+            Section { Picker("Profil", selection: $m.profil) { ForEach(Profil.allCases) { Text($0.nume).tag($0) } }.pickerStyle(.navigationLink)
+                Picker("Clasa", selection: $m.clasa) { Text("Tot liceul").tag(""); ForEach(Profil.clase, id: \.self) { Text("A \($0)-a").tag($0) } }.pickerStyle(.navigationLink)
+            } footer: { Text("Profilul alege ce materii apar primele și ce probe are Modul Bac. Quizul și cardurile merg până la clasa ta.") }
             Toggle("Vibrații", isOn: $m.vibratii)
             Section { Label("Tastatura merge offline", systemImage: "keyboard"); Label("Dictarea în română cere internet", systemImage: "mic.slash") } footer: { Text("Dictarea aparține ceasului și trimite vocea la Apple. Fără internet, scrie sau alege din materii.") }
             NavigationLink(value: Destinatie.diagnostic) { Label("Diagnostic", systemImage: "waveform.path.ecg") }

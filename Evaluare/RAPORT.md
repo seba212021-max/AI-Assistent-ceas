@@ -1,6 +1,6 @@
 # Raport de evaluare
 
-Ultima actualizare: 31 decembrie 2026. Conținut măsurat: 421 de lecții (clasele V-XII și un început de facultate), Constituția (156 de articole) și, separat, același conținut împreună cu Wikipedia în română completă (540.013 articole, 2.142.125 de pasaje, 1,18 GB). Totul a rulat pe Linux, **nimic pe ceas**.
+Ultima actualizare: 31 decembrie 2026. Conținut măsurat: 467 de lecții (clasele V-XII și un început de facultate), Constituția (156 de articole) și, separat, același conținut împreună cu Wikipedia în română completă (540.013 articole, 2.142.125 de pasaje, 1,18 GB). Totul a rulat pe Linux, **nimic pe ceas**.
 
 ## Cât de bună este căutarea
 
@@ -35,17 +35,19 @@ Ce s-a schimbat: șabloanele Wikipedia cu numere și date nu se mai pierd la ext
 
 | Seturi | Întrebări | Doar lecțiile | Cu Wikipedia |
 | --- | ---: | ---: | ---: |
-| Pe materii, legislație și întrebări naturale (seturile 1-5 au intrat aici) | 847 | 836 (99%) | 831 (98%) |
-| Setul 6, după corecturi | 63 | 61 (97%) | 59 (94%) |
+| Pe materii, legislație și întrebări naturale (seturile 1-5 au intrat aici) | 978 | 966 (98%) | 960 (98%) |
+| Setul 6, după corecturi | 63 | 60 (95%) | 59 (94%) |
 | Cultură generală (`enciclopedie.txt`) | 60 | - | 53 (88%) |
 | O valoare anume (`infocasete.txt`), articolul corect | 25 | - | 25 (100%) |
-| Fără răspuns, refuzate corect | 174 | 171 (98%) | 154 (89%) |
+| Fără răspuns, refuzate corect | 174 | 170 (98%) | 154 (89%) |
 
 Când apare o lecție nouă care răspunde la o întrebare veche, titlul ei se adaugă la răspunsurile acceptate (ultima dată la două întrebări: rezistența în serie și felul cuvântului „repede”).
 
 La cele 100 de întrebări scrise pentru lecțiile noi de clasa a IX-a, prima rulare a dat 89 din 100 cu lecțiile și 87 din 100 cu Wikipedia. Întrebările au fost scrise de cine a scris și lecțiile, deci cifra este optimistă. După reparații au intrat în setul de lucru de mai sus.
 
-În total sunt 1.169 de întrebări: 995 cu răspuns (inclusiv calculele) și 174 fără. Cu pachetul în engleză adăugat, rezultatele rămân aceleași.
+La cele 131 de întrebări scrise pentru lecțiile următoare (matematică, informatică și fizică la mate-info, plus română, istorie, chimie și economie), prima rulare a dat 121 din 131 cu lecțiile. Aceeași observație: cifra este optimistă.
+
+În total sunt 1.300 de întrebări: 1.126 cu răspuns (inclusiv calculele) și 174 fără. Cu pachetul în engleză adăugat, rezultatele rămân aceleași.
 
 ## Ce a ajutat și ce nu
 

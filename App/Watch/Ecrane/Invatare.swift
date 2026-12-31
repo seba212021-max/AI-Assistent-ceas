@@ -10,7 +10,7 @@ struct AlegeQuiz: View {
     var body: some View {
         List {
             if bac { Text("\(model.profil.nume): 20 de întrebări din clasele IX-XII, cu nota la final.").font(.footnote).foregroundStyle(.secondary).listRowBackground(Color.clear) }
-            else { NavigationLink { Quiz(titlu: "Amestecat") { [d = model.profil.deExersat] in await $0.quiz(din: d) } } label: { Rand(titlu: "Amestecat", detaliu: model.profil == .toate ? "Din toate materiile" : "Profilul \(model.profil.nume)", simbol: "shuffle") } }
+            else { NavigationLink { Quiz(titlu: "Amestecat") { [d = model.profil.deExersat, c = model.deExersat] in await $0.quiz(din: d, clase: c) } } label: { Rand(titlu: "Amestecat", detaliu: model.profil == .toate ? "Din toate materiile" : "Profilul \(model.profil.nume)", simbol: "shuffle") } }
             if bac, !model.profil.probe.isEmpty {
                 ForEach(model.profil.probe, id: \.nume) { p in
                     Section(p.nume) { ForEach(p.materii.compactMap { n in m.first { $0.materie == n } }, id: \.materie) { rand($0) } }
@@ -21,7 +21,7 @@ struct AlegeQuiz: View {
     }
     private func rand(_ x: (materie: String, intrebari: Int)) -> some View {
         let t = Materie.pentru(x.materie), s = st.first { $0.materie == x.materie }
-        return NavigationLink { if bac { Quiz(titlu: x.materie, cuNota: true) { [claseBac] in await $0.quiz(x.materie, clase: claseBac, limita: 20) } } else { Quiz(titlu: x.materie) { await $0.quiz(x.materie) } } }
+        return NavigationLink { if bac { Quiz(titlu: x.materie, cuNota: true) { [claseBac] in await $0.quiz(x.materie, clase: claseBac, limita: 20) } } else { Quiz(titlu: x.materie) { [c = model.deExersat] in await $0.quiz(din: [x.materie], clase: c) } } }
             label: { Rand(titlu: x.materie, detaliu: s.map { "\(100 * $0.corecte / max(1, $0.total))% corecte din \($0.total)" } ?? "\(x.intrebari) întrebări", simbol: t.simbol, culoare: t.culoare) }
             .listRowBackground(RoundedRectangle(cornerRadius: 20).fill(t.culoare.opacity(0.12)))
     }
@@ -123,7 +123,7 @@ struct Carduri: View {
             guard !incarcat else { return }
             var r: [IntrebareQuiz] = []
             for id in (try? model.utilizator.scadente()) ?? [] { if let x = await model.biblioteca.quiz(id: id) { r.append(x) } }
-            if r.count < 10 { let noi = await model.biblioteca.quiz(din: model.profil.deExersat, limita: 10 - r.count); r += noi.filter { n in !r.contains { $0.id == n.id } } }
+            if r.count < 10 { let noi = await model.biblioteca.quiz(din: model.profil.deExersat, clase: model.deExersat, limita: 10 - r.count); r += noi.filter { n in !r.contains { $0.id == n.id } } }
             q = r; incarcat = true
         }
     }

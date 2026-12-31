@@ -26,6 +26,13 @@ public enum Profil: String, CaseIterable, Sendable, Identifiable {
     /// Materiile din care se iau cardurile noi și quizul amestecat.
     public var deExersat: [String] { Array(materii.prefix(4)) }
 
+    public static let clase = ["IX", "X", "XI", "XII"]
+    /// Clasele din care se exersează: de la a IX-a până la clasa aleasă. Gol înseamnă toate, și gimnaziul.
+    public func deExersat(pana clasa: String) -> [String] {
+        guard let i = Self.clase.firstIndex(of: clasa) else { return self == .toate ? [] : Self.clase }
+        return Array(Self.clase[...i])
+    }
+
     public struct Proba: Sendable, Equatable { public let nume: String, materii: [String] }
     /// Probele scrise de la Bacalaureat. Goală înseamnă că se arată toate materiile.
     public var probe: [Proba] {

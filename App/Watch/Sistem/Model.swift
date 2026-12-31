@@ -34,6 +34,9 @@ final class Model {
     var foloseste: Bool { didSet { UserDefaults.standard.set(foloseste, forKey: "folosesteModel"); if !foloseste { Task { await motor.elibereaza() } } } }
     /// Materiile profilului apar primele și dau cardurile, quizul amestecat și probele din Modul Bac.
     var profil: Profil { didSet { UserDefaults.standard.set(profil.rawValue, forKey: "profil") } }
+    /// Clasa aleasă; goală înseamnă tot liceul.
+    var clasa: String { didSet { UserDefaults.standard.set(clasa, forKey: "clasa") } }
+    var deExersat: [String] { profil.deExersat(pana: clasa) }
     var vibratii: Bool { didSet { UserDefaults.standard.set(vibratii, forKey: "vibratii") } }
 
     let depozit: Depozit
@@ -52,7 +55,7 @@ final class Model {
         // steagul rămâne ridicat doar dacă sistemul a închis aplicația cât lucra modelul
         let inchisa = u.bool(forKey: "modelInLucru")
         if inchisa { u.set(false, forKey: "modelInLucru"); u.set(false, forKey: "folosesteModel") }
-        foloseste = u.bool(forKey: "folosesteModel"); vibratii = u.bool(forKey: "vibratii"); profil = Profil(rawValue: u.string(forKey: "profil") ?? "") ?? .mateInfo
+        foloseste = u.bool(forKey: "folosesteModel"); vibratii = u.bool(forKey: "vibratii"); profil = Profil(rawValue: u.string(forKey: "profil") ?? "") ?? .mateInfo; clasa = u.string(forKey: "clasa") ?? ""
         let radacina = URL.applicationSupportDirectory.appending(path: "Asistent")
         // fără aceste două fișiere aplicația nu are ce arăta; un eșec aici înseamnă disc plin
         depozit = (try? Depozit(radacina: radacina)) ?? (try! Depozit(radacina: URL.temporaryDirectory.appending(path: "Asistent")))

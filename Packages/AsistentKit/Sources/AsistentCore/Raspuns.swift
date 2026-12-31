@@ -21,6 +21,7 @@ public enum Asamblare {
         // „Când a fost Caragiale președinte?”: un pasaj despre președinți care nu pomenește numele nu e un răspuns
         let nume = Text.numeProprii(q)
         if !nume.isEmpty { r.gasite.removeAll { g in !Text.pomeneste(nume, [g.pasaj.fisa.titlu, g.pasaj.titlu, g.pasaj.text, g.pasaj.fisa.cuvinte].joined(separator: " ")) } }
+        if let f = Text.fapta(q) { r.gasite.removeAll { !Text.spuneCine(f, $0.pasaj.fisa.titlu + "\n" + $0.pasaj.titlu + "\n" + $0.pasaj.text) } }
         guard let prim = r.gasite.first else {
             // la vreme sau la „ce am făcut ieri”, subiectele apropiate ar fi doar potriviri de cuvinte
             if let m = Text.dinAfaraBazei(q) { return .necunoscut(apropiate: [], corecturi: [:], motiv: m) }

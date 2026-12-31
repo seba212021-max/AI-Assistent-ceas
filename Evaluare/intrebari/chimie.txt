@@ -30,3 +30,5 @@ cum functioneaza o baterie = Pila Daniell, acumulatorul cu plumb și bateria lit
 ce acid e in bateria de masina = Pila Daniell, acumulatorul cu plumb și bateria litiu-ion
 cum calculez randamentul unei reactii = Calcule chimice: moli, puritate, randament
 cum transform gramele in moli = Calcule chimice: moli, puritate, randament
+formula benzenului = Arene: benzenul, toluenul, naftalina
+ce se obtine din petrol = Petrolul, gazul metan și combustibilii

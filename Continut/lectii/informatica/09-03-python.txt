@@ -1,0 +1,395 @@
+@materie Informatică
+@clasa IX
+@capitol Mate-info: programare în Python
+# Liste în Python: operatori și metode
+@cuvinte list, listă python, append, insert, pop, remove, index, count, sort, sorted, reverse, copy, in, not in, len, min, max, sum, felie, slice, stivă, coadă, concatenare, listă de frecvențe, mate-info
+## Pe scurt
+Lista din Python păstrează valori în ordine și se poate modifica. Primul element are indicele 0, iar ultimul indicele -1. Cu append și pop, lista poate fi folosită ca stivă.
+## Definiții
+Lista cu acces direct: ajungi la orice element prin indice.
+Stiva: ultimul intrat este primul ieșit. Coada: primul intrat este primul ieșit.
+Lista de frecvențe: elementul f[x] arată de câte ori apare x.
+## Formule
+v.append(x): adaugă la final; v.insert(i, x): inserează pe poziția i
+v.pop(i): scoate elementul de pe poziția i; v.remove(x): scoate prima apariție a lui x
+v.index(x): prima poziție a lui x; v.count(x): câte apariții are
+v.sort(): sortează lista; sorted(v): întoarce o listă nouă sortată
+a + b: lipește listele; [0] * 5: cinci zerouri; x in v: apartenență
+v[1:4]: elementele de la 1 la 3; v[::-1]: lista inversată
+## Exemplu rezolvat
+v = [4, 1, 7, 1]
+v.append(9)
+v.insert(0, 5)
+print(v, len(v), v.count(1), v.index(7))
+v.pop(2)
+print(sorted(v), v[-1], 7 in v)
+Afișează:
+[5, 4, 1, 7, 1, 9] 6 2 3
+[1, 4, 5, 7, 9] 9 True
+## Greșeli frecvente
+b = a nu copiază lista: ambele nume arată spre aceeași listă. Copia se face cu a.copy().
+v = v.sort() pierde lista, pentru că sort întoarce None.
+Nu șterge elemente din listă în timp ce o parcurgi cu for.
+## Întrebări
+? Ce face v.append(3)?
++ adaugă 3 la final
+- șterge 3
+- pune 3 pe prima poziție
+= Pentru altă poziție se folosește insert.
+? Ce valoare are [1, 2] + [3]?
++ [1, 2, 3]
+- [4, 5]
+- 6
+= Operatorul + lipește listele.
+? Ce element este v[-1]?
++ ultimul
+- primul
+- niciunul, dă eroare
+= Indicii negativi numără de la final.
+? Ce întoarce sorted(v)?
++ o listă nouă sortată
+- None
+- cel mai mic element
+= Lista v rămâne neschimbată.
+? Ce metodă scoate ultimul element?
++ pop
+- index
+- count
+= Fără argument, pop scoate ultimul element.
+# Cifre, divizori și baze de numerație în Python
+@cuvinte cifrele unui număr, ultima cifră, oglindit, suma cifrelor python, divizori, factori primi, Euclid, scăderi repetate, împărțiri repetate, baza 2, binar, transformare în altă bază, hexazecimal, bin, int, mate-info
+## Pe scurt
+Ultima cifră a unui număr este n % 10, iar restul numărului este n // 10. Repetând acești doi pași prelucrezi toate cifrele. Aceeași idee, cu alt împărțitor, transformă numărul în altă bază.
+## Definiții
+Baza de numerație spune câte cifre se folosesc: baza 2 are cifrele 0 și 1, baza 16 are 0-9 și A-F.
+Oglinditul unui număr are cifrele în ordine inversă.
+## Formule
+Ultima cifră: n % 10; fără ultima cifră: n // 10
+Adăugarea cifrei c la dreapta: n * 10 + c
+Trecerea din baza 10 în baza b: împarți repetat la b și citești resturile de la ultimul la primul
+Trecerea din baza b în baza 10: suma cifrelor înmulțite cu puterile lui b
+Euclid: cât timp b nu este 0, (a, b) devine (b, a % b)
+## Exemplu rezolvat
+n = 407
+s = 0
+ogl = 0
+while n > 0:
+    c = n % 10
+    s = s + c
+    ogl = ogl * 10 + c
+    n = n // 10
+print(s, ogl)
+a, b = 84, 30
+while b:
+    a, b = b, a % b
+print(a)
+x, t = 13, ""
+while x > 0:
+    t = str(x % 2) + t
+    x = x // 2
+print(t, int("1101", 2))
+Afișează:
+11 704
+6
+1101 13
+## Greșeli frecvente
+Pentru n = 0 bucla while nu se execută deloc; tratează separat cazul.
+Produsul cifrelor pornește de la 1, nu de la 0.
+## Întrebări
+? Cât este 572 % 10?
++ 2
+- 57
+- 5
+= Este ultima cifră.
+? Cât este 572 // 10?
++ 57
+- 2
+- 57.2
+= Se taie ultima cifră.
+? Cum se scrie 10 în baza 2?
++ 1010
+- 1100
+- 1001
+= 8 + 2.
+? Ce cifre se folosesc în baza 8?
++ 0-7
+- 0-8
+- 1-8
+= O bază b are cifrele de la 0 la b - 1.
+? Ce calculează algoritmul lui Euclid?
++ cel mai mare divizor comun
+- suma cifrelor
+- factorialul
+= Prin împărțiri sau scăderi repetate.
+# Sortări în Python: selecția minimului, bule, frecvențe
+@cuvinte sortare, metoda bulelor, bubble sort, selecția minimului, selection sort, sortare prin numărare, listă de frecvențe, interschimbare, complexitate, ordonare crescătoare, algoritm de sortare python, mate-info
+## Pe scurt
+Selecția minimului caută cel mai mic element rămas și îl pune la locul lui. Metoda bulelor schimbă vecinii aflați în ordine greșită. Sortarea cu listă de frecvențe numără aparițiile și merge doar pentru valori întregi mici.
+## Definiții
+Interschimbarea a două elemente în Python: v[i], v[j] = v[j], v[i].
+O trecere la metoda bulelor compară toate perechile de vecini.
+## Formule
+Selecția minimului: O(n²)
+Metoda bulelor: O(n²); dacă lista este deja sortată, O(n), cu oprire când nu s-a schimbat nimic
+Listă de frecvențe: O(n + M), cu M valoarea maximă
+## Exemplu rezolvat
+v = [5, 2, 9, 2]
+n = len(v)
+schimbat = True
+while schimbat:
+    schimbat = False
+    for i in range(n - 1):
+        if v[i] > v[i + 1]:
+            v[i], v[i + 1] = v[i + 1], v[i]
+            schimbat = True
+print(v)
+w = [3, 1, 3, 0]
+f = [0] * 10
+for x in w:
+    f[x] += 1
+r = []
+for x in range(10):
+    r = r + [x] * f[x]
+print(r)
+Afișează:
+[2, 2, 5, 9]
+[0, 1, 3, 3]
+Selecția minimului: pentru fiecare i, caută poziția p a minimului din v[i:], apoi schimbă v[i] cu v[p].
+## Greșeli frecvente
+La metoda bulelor, i merge până la n - 2, altfel v[i + 1] nu există.
+Sortarea prin numărare nu merge pentru numere reale.
+## Întrebări
+? Ce compară metoda bulelor?
++ elemente vecine
+- primul cu ultimul
+- indicii
+= Dacă sunt în ordine greșită, le schimbă.
+? Ce complexitate are selecția minimului?
++ O(n²)
+- O(n)
+- O(log n)
+= Pentru fiecare poziție caută minimul din rest.
+? Când este bună sortarea cu listă de frecvențe?
++ la numere naturale mici
+- la numere reale
+- la texte foarte lungi
+= Valoarea este folosită ca indice.
+? Cum schimbi a cu b în Python?
++ a, b = b, a
+- a = b = a
+- a == b
+= Nu este nevoie de o variabilă ajutătoare.
+? Când se oprește metoda bulelor?
++ când o trecere nu face nicio schimbare
+- după o singură trecere
+- când găsește minimul
+= Atunci lista este sortată.
+# Funcții (subprograme) în Python
+@cuvinte def, return, funcție python, subprogram, parametru, argument, variabilă locală, variabilă globală, apel, antet, corp, math, sqrt, abs, round, int, float, proiectare modulară, module, import, mate-info
+## Pe scurt
+O funcție este o bucată de program cu nume, care primește date și poate întoarce un rezultat. Împarte problema în părți mici, ușor de testat și de refolosit.
+## Definiții
+Antetul conține def, numele și parametrii; corpul este scris cu indentare.
+Parametrul este numele din antet; argumentul este valoarea dată la apel.
+Variabila locală există doar în funcție; cea globală este definită în afara ei.
+return trimite rezultatul și încheie funcția.
+## Formule
+abs(x): valoarea absolută; round(x, 2): rotunjire la 2 zecimale
+int(x): taie zecimalele; math.floor(x): partea întreagă
+math.sqrt(x): radicalul; len, min, max, sum: pentru liste
+## Exemplu rezolvat
+import math
+def prim(n):
+    if n < 2:
+        return False
+    for d in range(2, math.isqrt(n) + 1):
+        if n % d == 0:
+            return False
+    return True
+def cate_prime(a, b):
+    nr = 0
+    for x in range(a, b + 1):
+        if prim(x):
+            nr += 1
+    return nr
+print(prim(91), cate_prime(1, 20))
+print(int(-2.7), math.floor(-2.7), round(3.14159, 2))
+Afișează:
+False 8
+-2 -3 3.14
+## Greșeli frecvente
+O funcție fără return întoarce None.
+print în funcție doar afișează; nu întoarce valoarea.
+O listă primită ca parametru poate fi modificată de funcție, iar schimbarea se vede și în afara ei.
+## Întrebări
+? Ce cuvânt definește o funcție în Python?
++ def
+- func
+- return
+= Urmează numele și parametrii.
+? Ce întoarce o funcție fără return?
++ None
+- 0
+- eroare
+= None înseamnă lipsa unei valori.
+? Unde există o variabilă locală?
++ doar în funcția în care este creată
+- în tot programul
+- în toate fișierele
+= Dispare după terminarea apelului.
+? Cât este int(-2.7)?
++ -2
+- -3
+- 3
+= int taie zecimalele; math.floor dă -3.
+? def f(a, b): ... Câte argumente cere apelul?
++ două
+- unul
+- niciunul
+= Câte unul pentru fiecare parametru.
+# Fișiere text în Python
+@cuvinte open, read, readline, readlines, write, close, with, split, strip, citire din fișier python, scriere în fișier, mod r, w, a, TextIOWrapper, metodă, obiect, map, mate-info
+## Pe scurt
+Cu open deschizi un fișier și primești un obiect. Metodele lui citesc sau scriu text. Forma with închide singură fișierul.
+## Definiții
+Modurile de deschidere: "r" pentru citire, "w" pentru scriere de la zero, "a" pentru adăugare la final.
+Obiectul primit de la open are metodele read, readline, readlines, write și close.
+split() împarte un text în cuvinte; strip() taie spațiile și sfârșitul de rând de la capete.
+## Exemplu rezolvat
+with open("note.txt", "w") as f:
+    f.write("9 7 10\n")
+    f.write("8 6\n")
+with open("note.txt") as f:
+    linii = f.readlines()
+toate = []
+for l in linii:
+    toate += [int(x) for x in l.split()]
+print(len(linii), toate, sum(toate) / len(toate))
+Afișează:
+2 [9, 7, 10, 8, 6] 8.0
+## Greșeli frecvente
+Modul "w" șterge conținutul vechi al fișierului.
+Datele citite sunt text: transformă-le cu int sau float.
+write nu trece singur la rând nou; scrie "\n".
+## Întrebări
+? Ce mod adaugă la sfârșitul fișierului?
++ "a"
+- "w"
+- "r"
+= Vine de la append.
+? Ce întoarce "3 4 5".split()?
++ ["3", "4", "5"]
+- [3, 4, 5]
+- 12
+= Elementele sunt texte.
+? De ce folosim with?
++ fișierul se închide singur
+- programul merge mai repede
+- fișierul se șterge
+= Se închide chiar dacă apare o eroare.
+? Ce citește f.readline()?
++ un singur rând
+- tot fișierul
+- un singur caracter
+= read citește tot textul.
+? Ce tip au datele citite dintr-un fișier text?
++ str
+- int
+- list
+= Se convertesc după citire.
+# Interfețe grafice cu Tkinter
+@cuvinte tkinter, fereastră, buton, etichetă, casetă text, Tk, Label, Button, Entry, Text, Frame, Canvas, messagebox, pack, grid, place, get, mainloop, eveniment, command, interfață grafică, mate-info
+## Pe scurt
+Tkinter este biblioteca din Python pentru ferestre. Creezi fereastra, adaugi elemente, le așezi cu pack sau grid, apoi pornești bucla de evenimente cu mainloop.
+## Definiții
+Tk este fereastra principală; Label este o etichetă; Button este un buton; Entry este o casetă cu un singur rând; Text are mai multe rânduri.
+Frame grupează elemente; Canvas este o zonă de desen.
+Evenimentul este o acțiune a utilizatorului, de exemplu un clic.
+## Exemplu rezolvat
+O fereastră care calculează pătratul unui număr:
+import tkinter as tk
+from tkinter import messagebox
+def calculeaza():
+    x = int(casuta.get())
+    messagebox.showinfo("Rezultat", x * x)
+f = tk.Tk()
+f.title("Pătrat")
+tk.Label(f, text="Număr:").grid(row=0, column=0)
+casuta = tk.Entry(f)
+casuta.grid(row=0, column=1)
+tk.Button(f, text="Calculează", command=calculeaza).grid(row=1, column=1)
+f.mainloop()
+## Greșeli frecvente
+La command scrii numele funcției, fără paranteze; cu paranteze, funcția pornește imediat.
+Nu amesteca pack și grid în același container.
+get() întoarce text, deci trebuie convertit.
+## Întrebări
+? Ce face mainloop()?
++ așteaptă și tratează evenimentele
+- închide fereastra
+- desenează un cerc
+= Fără ea fereastra nu răspunde.
+? Ce element primește un rând de text de la utilizator?
++ Entry
+- Label
+- Button
+= Conținutul se citește cu get().
+? Cum legi o funcție de un buton?
++ command=functie
+- command=functie()
+- text=functie
+= Se dă numele, nu apelul.
+? Ce așază elementele pe rânduri și coloane?
++ grid
+- pack
+- get
+= Cu parametrii row și column.
+? Ce afișează messagebox.showinfo?
++ o fereastră cu un mesaj
+- un buton nou
+- un fișier
+= Are titlu și text.
+# Compilator, interpretor și reprezentarea algoritmilor
+@cuvinte compilator, interpretor, cod mașină, limbaj de nivel înalt, limbaj de nivel scăzut, asamblare, pseudocod, schemă logică, blocuri grafice, etapele realizării unui program, analiză, proiectare, implementare, validare, mate-info
+## Pe scurt
+Un algoritm poate fi descris în cuvinte, prin blocuri grafice, în pseudocod sau într-un limbaj de programare. Calculatorul execută doar cod mașină, de aceea programul este tradus de un compilator sau de un interpretor.
+## Definiții
+Compilatorul traduce tot programul înainte de rulare; C++ se compilează.
+Interpretorul execută programul pas cu pas; Python este interpretat.
+Limbajul de nivel înalt este apropiat de vorbire; cel de nivel scăzut este apropiat de procesor.
+Pseudocodul descrie pașii fără regulile stricte ale unui limbaj.
+## Exemplu rezolvat
+Etapele pentru „media notelor”:
+Analiză: date de intrare, notele; rezultat, media.
+Proiectare: adun notele, numără-le, împart.
+Implementare: scriu programul.
+Testare: 9 și 10 dau 9,5; o singură notă; nicio notă, caz care trebuie tratat separat.
+## Greșeli frecvente
+Nu începe direct cu codul: întâi stabilește datele de intrare și rezultatul.
+Nicio notă înseamnă împărțire la zero, dacă nu verifici.
+## Întrebări
+? Ce face un compilator?
++ traduce tot programul înainte de rulare
+- îl execută rând cu rând
+- desenează schema logică
+= Rezultatul este un program executabil.
+? Python este un limbaj:
++ interpretat, de nivel înalt
+- de asamblare
+- de nivel scăzut
+= Interpretorul execută programul.
+? Ce avantaj are pseudocodul?
++ arată ideea fără regulile stricte ale unui limbaj
+- rulează direct pe procesor
+- este mai rapid decât C++
+= Se poate traduce apoi în orice limbaj.
+? Care este prima etapă în realizarea unui program?
++ analiza problemei
+- depanarea
+- implementarea
+= Întâi afli ce se dă și ce se cere.
+? Ce execută direct procesorul?
++ cod mașină
+- pseudocod
+- scheme logice
+= Restul trebuie tradus.

@@ -2,7 +2,7 @@
 
 Fișier generat cu `scripts/coverage.py` din lecțiile care există cu adevărat.
 
-**Total: 421 de lecții** la clasele V-XII și facultate (introductiv). O lecție are explicație, definiții, un exemplu rezolvat, greșeli frecvente și 5 întrebări.
+**Total: 467 de lecții** la clasele V-XII și facultate (introductiv). O lecție are explicație, definiții, un exemplu rezolvat, greșeli frecvente și 5 întrebări.
 
 **Logica, clasa a IX-a, este singura materie acoperită complet după programă.** Lecțiile acoperă toate conținuturile, trunchi comun și specialitate, din [proiectul de programă din 2025](https://www.edu.ro/sites/default/files/_fi%C8%99iere/Minister/2025/programe_scolare_cons_pub/Logica_TC_CS_IX.pdf). Varianta aprobată prin Ordinul 6930/2025 nu a putut fi descărcată, deci nu a fost comparată.
 
@@ -16,9 +16,18 @@ La celelalte materii de clasa a IX-a, lecțiile au fost comparate cu [proiectele
 | Biologie | fiecare domeniu are o lecție; partea de specialitate este acoperită parțial |
 | Fizică | fiecare domeniu are o lecție; lipsesc lucrările de laborator |
 | Chimie | variația caracterului metalic este tratată doar pe scurt; gazul ideal este la fizică, clasa a X-a |
-| Matematică | geometria analitică este la clasa a X-a; specialitatea nu a fost comparată |
-| Limba și literatura română | memorialul de călătorie, poezia de dragoste din secolul al XVIII-lea, poezia istorică, schița |
-| Informatică | nu a fost comparată complet |
+| Matematică | geometria analitică este la clasa a X-a |
+| Limba și literatura română | fiecare temă găsită ca lipsă la comparație are acum o lecție |
+| Informatică | la mate-info, fiecare domeniu are o lecție, cu Python ca limbaj de bază |
+
+**Profilul matematică-informatică, clasele IX-XII**, comparat cu [programa de matematică](https://www.edu.ro/cons_pub_programe_scolare_liceu) și cu proiecțiile curriculare de fizică și informatică, tot în varianta din consultare:
+
+| Materie | Stare la mate-info |
+| --- | --- |
+| Matematică, IX-XII | fiecare capitol are cel puțin o lecție; tratate doar pe scurt sau lipsă: repartiția Poisson, centrul de greutate al unei plăci |
+| Informatică, IX | fiecare domeniu are o lecție |
+| Informatică, X-XII | proiecția dă doar teme mari; există grafuri, arbori, metode de programare, criptare, SQL, obiecte și o introducere în învățarea automată; lipsește lucrul cu biblioteci de învățare automată |
+| Fizică, X-XII | proiecția dă doar teme mari; fiecare domeniu are o lecție; lipsesc lucrările de laborator |
 
 Restul materiilor nu sunt complete. Clasa a IX-a are programe noi din anul școlar 2026-2027, iar lecțiile celorlalte materii urmează structura dinainte. Nicio lecție nu a fost verificată de un profesor.
 
@@ -27,11 +36,11 @@ Restul materiilor nu sunt complete. Clasa a IX-a are programe noi din anul școl
 | Materie | V | VI | VII | VIII | IX | X | XI | XII | Facultate |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | Limba și literatura română | 3 | 3 | 2 | 3 | 15 | 4 | 11 | 7 | lipsă |
-| Matematică | 5 | 4 | 5 | 4 | 20 | 11 | 8 | 6 | 3 |
-| Informatică | 2 | 2 | 2 | 2 | 4 | 4 | 3 | 2 | 3 |
+| Matematică | 5 | 4 | 5 | 4 | 24 | 16 | 12 | 10 | 3 |
+| Informatică | 2 | 2 | 2 | 2 | 12 | 8 | 7 | 4 | 3 |
 | Istorie | 2 | 2 | 2 | 3 | 17 | 5 | 4 | 14 | 3 |
 | Geografie | 2 | 2 | 3 | 2 | 12 | 2 | 3 | 5 | lipsă |
-| Fizică | lipsă | 3 | 2 | 2 | 12 | 7 | 4 | 2 | 3 |
+| Fizică | lipsă | 3 | 2 | 2 | 12 | 13 | 7 | 4 | 3 |
 | Chimie | lipsă | lipsă | 2 | 2 | 8 | 5 | 2 | 2 | 3 |
 | Biologie | 2 | 2 | 2 | 2 | 17 | 3 | 11 | 3 | 3 |
 | Limba engleză | 1 | 1 | 1 | 1 | 4 | 2 | 1 | 1 | lipsă |
@@ -114,14 +123,18 @@ Unele materii nu se predau în toate clasele (de exemplu Logica, doar în a IX-a
 | IX | Vectori și trigonometrie | Vectori în plan; Funcții trigonometrice și cercul trigonometric; Formule trigonometrice; Teorema sinusurilor și teorema cosinusului |
 | IX | Elemente de logică matematică | Propoziții, predicate și cuantificatori în matematică |
 | IX | Progresii | Dobânda simplă și dobânda compusă |
+| IX | Mate-info: trigonometrie și geometrie | Ecuații trigonometrice; Triunghiul: raze, arii, mediane, bisectoare; Teorema lui Menelaus și teorema lui Ceva; Sisteme cu ecuații de gradul al doilea |
 | X | Numere reale și complexe | Puteri și radicali; Logaritmi; Numere complexe |
 | X | Funcții și ecuații | Funcții injective, surjective și bijective; Funcția exponențială și funcția logaritmică; Ecuații exponențiale, logaritmice și iraționale |
 | X | Combinatorică și probabilități | Permutări, aranjamente, combinări; Binomul lui Newton; Probabilități și statistică; Procente, dobânzi și TVA |
 | X | Geometrie analitică | Dreapta în plan |
+| X | Mate-info: numere complexe și probabilități | Forma trigonometrică a numerelor complexe; Numere complexe în geometrie; Probabilități condiționate și schema lui Bernoulli; Statistică: medie, mediană, cuartile, abatere standard; Ecuații algebrice: bipătrate, reciproce, rădăcini raționale |
 | XI | Algebră liniară | Matrice; Determinanți; Matricea inversă și sisteme liniare |
 | XI | Analiză matematică | Limite de șiruri și numărul e; Limite de funcții și asimptote; Funcții continue; Derivata; Studiul funcțiilor cu ajutorul derivatelor |
+| XI | Mate-info: algebră liniară și analiză | Permutări: compunere, inversiuni, semn; Rangul unei matrice și compatibilitatea sistemelor; Limite remarcabile și cazuri de nedeterminare; Teoremele lui Fermat, Rolle și Lagrange |
 | XII | Structuri algebrice și polinoame | Legi de compoziție și grupuri; Inele și corpuri; Polinoame |
 | XII | Integrale | Primitive; Integrala definită; Aplicații ale integralei: arii și volume |
+| XII | Mate-info: grupuri, conice, integrale | Ordinul unui element, teorema lui Lagrange și morfisme; Conicele: cerc, elipsă, hiperbolă, parabolă; Integrarea funcțiilor raționale și schimbarea de variabilă; Sume Riemann și teorema de medie |
 | Facultate | Algebră liniară și analiză | Spații vectoriale, bază și dimensiune; Valori proprii și vectori proprii; Serii numerice și dezvoltarea Taylor |
 
 ### Informatică
@@ -136,9 +149,14 @@ Unele materii nu se predau în toate clasele (de exemplu Logica, doar în a IX-a
 | VIII | Pagini web și programare | Pagini web: HTML și CSS |
 | VIII | Programare | Primul program în Python și C++: citire, decizie, repetiție |
 | IX | Algoritmi și programare | Algoritmul și structurile de control; Divizibilitate: cmmdc, numere prime, cifre; Bazele limbajului C++; Bazele limbajului Python |
+| IX | Mate-info: programe corecte | Testarea, depanarea și eficiența unui program |
+| IX | Mate-info: programare în Python | Liste în Python: operatori și metode; Cifre, divizori și baze de numerație în Python; Sortări în Python: selecția minimului, bule, frecvențe; Funcții (subprograme) în Python; Fișiere text în Python; Interfețe grafice cu Tkinter; Compilator, interpretor și reprezentarea algoritmilor |
 | X | Structuri de date și subprograme | Tablouri unidimensionale (vectori); Sortare și căutare binară; Matrice (tablouri bidimensionale); Subprograme și recursivitate |
+| X | Mate-info: șiruri, fișiere, structuri | Șiruri de caractere în C++ și Python; Fișiere text: citire și scriere; Structuri (struct): date de tipuri diferite împreună; Secvențe dintr-un vector: sume parțiale, suma maximă, doi indici |
 | XI | Tehnici de programare și grafuri | Backtracking, Greedy, Divide et impera, programare dinamică; Stive, cozi și liste; Grafuri și arbori |
+| XI | Mate-info: metode de programare | Backtracking: permutări, combinări, submulțimi; Programare dinamică: rucsacul și subșirul crescător; Parcurgerea grafurilor: BFS și DFS în cod; Criptarea textelor: cifrul lui Cezar și Vigenère |
 | XII | Baze de date și sisteme | Baze de date și SQL; Sisteme de numerație și reprezentarea datelor |
+| XII | Mate-info: obiecte și învățare automată | Programarea orientată pe obiecte: clase, moștenire; Învățarea automată: date, model, antrenare |
 | Facultate | Algoritmi și sisteme | Complexitatea algoritmilor: notația O; Tabele de dispersie și arbori de căutare; Rețele: cum ajunge o pagină web la tine |
 
 ### Istorie
@@ -211,8 +229,11 @@ Unele materii nu se predau în toate clasele (de exemplu Logica, doar în a IX-a
 | X | Termodinamică și electricitate | Gazul ideal și transformările lui; Principiile termodinamicii și motoarele termice; Curentul electric și legea lui Ohm; Electromagnetism și inducție |
 | X | Căldură și curent alternativ | Calorimetria și dilatarea corpurilor; Curentul alternativ și transformatorul |
 | X | Optică | Interferența, difracția și polarizarea luminii |
+| X | Mate-info: structura substanței și electricitate | Structura discretă a substanței și agitația termică; Tensiunea superficială și capilaritatea; Legea lui Coulomb și câmpul electric; Potențialul electric și condensatorul; Legile lui Kirchhoff și gruparea generatoarelor; Puterea electrică, randamentul și protecția la electrocutare |
 | XI | Oscilații, unde și fizică modernă | Oscilații și pendul; Unde mecanice și sunetul; Efectul fotoelectric și fizica cuantică; Nucleul atomic și radioactivitatea |
+| XI | Mate-info: unde electromagnetice, optică, Pământ | Circuitul oscilant și undele electromagnetice; Lentile, oglinzi și instrumente optice; Fizica Pământului: cutremure, magnetism, atmosferă |
 | XII | Fizică modernă | Atomul lui Bohr și spectrele; Semiconductori: dioda, tranzistorul și LED-ul |
+| XII | Mate-info: relativitate și radiații | Teoria relativității restrânse; Efectele biologice ale radiațiilor și protecția |
 | Facultate | Fizică modernă, introducere | Relativitatea restrânsă |
 | Facultate | Electromagnetism și oscilații | Ecuațiile lui Maxwell; Oscilații amortizate, forțate și rezonanță |
 
