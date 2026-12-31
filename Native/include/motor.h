@@ -17,6 +17,7 @@ typedef struct {
     float   temperatura;  // 0 = mereu cel mai probabil token
     float   repetitie;    // penalizare pentru repetiții, 1 = fără
     bool    mmap;         // greutățile rămân în fișier; sistemul le poate scoate din memorie
+    bool    kv8;          // memoria conversației pe 8 biți în loc de 16: aproape jumătate din spațiu
 } motor_param;
 
 typedef struct {

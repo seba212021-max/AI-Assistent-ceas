@@ -47,6 +47,9 @@ final class Model {
         let u = UserDefaults.standard
         // AI-ul e oprit din start: textul original răspunde mai corect (Evaluare/model)
         u.register(defaults: ["folosesteModel": false, "vibratii": true])
+        // steagul rămâne ridicat doar dacă sistemul a închis aplicația cât lucra modelul
+        let inchisa = u.bool(forKey: "modelInLucru")
+        if inchisa { u.set(false, forKey: "modelInLucru"); u.set(false, forKey: "folosesteModel") }
         foloseste = u.bool(forKey: "folosesteModel"); vibratii = u.bool(forKey: "vibratii")
         let radacina = URL.applicationSupportDirectory.appending(path: "Asistent")
         // fără aceste două fișiere aplicația nu are ce arăta; un eșec aici înseamnă disc plin
@@ -55,9 +58,11 @@ final class Model {
         descarcari = Descarcari(depozit: depozit)
         descarcari.laInstalare = { [weak self] in Task { await self?.deschideDatele() } }
         urmaresteMemoria()
+        if inchisa { motivFaraAI = "Aplicația s-a închis data trecută cât lucra modelul, probabil din lipsă de memorie." }
     }
 
-    var caleModel: URL? { depozit.active.values.first { $0.fel == .model }.flatMap { a in depozit.active.first { $0.value == a }.flatMap { depozit.cale($0.key) } } }
+    /// Cu două modele instalate se alege mereu același, primul în ordine alfabetică.
+    var caleModel: URL? { depozit.active.filter { $0.value.fel == .model }.keys.sorted().first.flatMap { depozit.cale($0) } }
 
     func deschideDatele() async {
         let cai = depozit.active.filter { $0.value.fel != .model }.keys.sorted().compactMap { depozit.cale($0) }
@@ -139,7 +144,8 @@ final class Model {
         let original = schimburi.first { $0.id == id }?.text ?? ""
         do {
             pune(.gandeste); genereaza = true
-            defer { genereaza = false }
+            UserDefaults.standard.set(true, forKey: "modelInLucru")
+            defer { genereaza = false; UserDefaults.standard.set(false, forKey: "modelInLucru") }
             try await motor.incarca(u)
             var scris = ""
             for try await e in motor.genereaza(sistem: Asamblare.sistem, mesaj: Asamblare.mesaj(q, g, stil: stil), maxim: stil == .detalii ? 200 : 120) {

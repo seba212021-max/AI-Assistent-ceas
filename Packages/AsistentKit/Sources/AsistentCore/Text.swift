@@ -90,6 +90,7 @@ public enum Text {
         p("mar", "mare marea marii mari marile marilor")
         p("sang", "sange sangele sangelui"); p("ou", "ou oul oua ouale oului oualor")
         p("cap", "cap capul capului capete capetele"); p("rad", "raza raze razei razele razelor")
+        p("trafo", "transformator transformatorul transformatorului transformatoare transformatoarele transformatoarelor")   // nu e o transformare
         p("sar", "sare sarea saruri sarurile sarurilor sarii")
         for n in "drept raport port sport transport cost lant vant export import gest gust rost post venit profit front cont text punct aport vot stat regat impozit".split(separator: " ") {
             for f in ["", "ul", "ului", "uri", "urile", "urilor"] { r[n + f] = String(n) }
@@ -191,7 +192,7 @@ public enum Text {
         if are(#"\b(?:drept\w*|voie|concedi\w*|obligat\w*|nevoie|varsta minima)\b"#) { return false }
         return are(#"^(?:la |cu |de |pe |in |din )?(?:ce|cat|cata|cati|cate|unde|cand|care|cine)\b.*\bam\b"#)
             || are(#"\bma (?:cheama|numesc)\b|\bcine m a\b"#)
-            || are(#"\b(?:e|este|i) afara$"#)
+            || are(#"\b(?:e|este|i) afara$|^cum ajung (?:la|in|pana) "#)
             || are(#"\b(?:anul|saptamana|luna|vara|iarna) (?:acesta|asta|aceasta|viitor|viitoare)\b"#)
     }
     /// „Spune-mi cine a fost X”, „poți să-mi explici Y”: rugămintea nu face întrebarea personală.

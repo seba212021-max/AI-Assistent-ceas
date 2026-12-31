@@ -16,8 +16,16 @@ final class IntrebareTests: XCTestCase {
     }
 
     func testIntrebarileDeMoment() {
-        for q in ["câți bani am în cont", "ce mesaj am primit", "Cum mă cheamă?", "ce temperatură e afară", "cine câștigă alegerile anul viitor"] { XCTAssertTrue(Text.deMoment(q), q) }
+        for q in ["câți bani am în cont", "ce mesaj am primit", "Cum mă cheamă?", "ce temperatură e afară", "cine câștigă alegerile anul viitor", "cum ajung la gară"] { XCTAssertTrue(Text.deMoment(q), q) }
         for q in ["câte zile de concediu am pe an", "ce drepturi am la muncă", "de ce e frig afară iarna", "am 3 mere și mănânc unul", "ce este un amper", "când a murit Cuza"] { XCTAssertFalse(Text.deMoment(q), q) }
+    }
+
+    /// „nu” nu se caută, dar „nu respiră” cere primul ajutor, nu lecția despre plămâni.
+    func testUrgentele() throws {
+        let c = Cautare([])
+        for q in ["ce fac dacă cineva nu respiră", "nu mai respira"] { XCTAssertTrue(c.pregateste(q).termeni.contains { $0.original == "resuscitare" }, q) }
+        for q in ["cum respiră peștii", "respirația la om"] { XCTAssertFalse(c.pregateste(q).termeni.contains { $0.original == "resuscitare" }, q) }
+        XCTAssertNotEqual(Text.radacina("transformator"), Text.radacina("transformare"))
     }
 
     func testNumele() throws {

@@ -1,0 +1,51 @@
+@materie Limba engleză
+@clasa VI
+@capitol Grammar
+# Past simple: verbe regulate și neregulate
+@cuvinte trecutul în engleză, past simple, did, didn't, went, verbe neregulate, was were, ieri în engleză, irregular verbs, -ed, forma a doua
+## Pe scurt
+Past simple arată o acțiune încheiată, la un moment cunoscut din trecut. Verbele regulate primesc -ed. Cele neregulate au forma a doua, care se învață: go - went. Întrebarea și negația se fac cu did.
+## Definiții
+Verbul regulat formează trecutul cu -ed: play - played.
+Verbul neregulat are formă proprie: see - saw.
+Did este auxiliarul trecutului; după el verbul revine la forma de bază.
+## Formule
+Afirmativ: I worked; she went
+Negativ: I didn't work; she didn't go
+Întrebare: Did you work? Did she go?
+be: I/he/she/it was; you/we/they were
+go - went, have - had, do - did, see - saw, eat - ate, buy - bought, take - took, write - wrote
+## Exemplu rezolvat
+„Ieri am mers la școală, dar nu am mâncat.”
+Yesterday I went to school, but I didn't eat.
+Went este forma a doua; după didn't rămâne eat, nu ate.
+## Greșeli frecvente
+„I didn't went” este greșit: trecutul apare o singură dată, în didn't.
+Verbul be nu folosește did: Were you tired? nu „Did you be tired?”.
+Dublarea consoanei: stop - stopped, plan - planned. Study devine studied.
+## Întrebări
+? Trecutul lui „buy” este...
++ bought
+- buyed
+- brought
+= Brought vine de la bring.
+? She ___ to the cinema yesterday.
++ went
+- goed
+- goes
+= Go este neregulat.
+? Care este forma negativă corectă?
++ We didn't see him.
+- We didn't saw him.
+- We not saw him.
+= După didn't, verbul la forma de bază.
+? ___ they at home last night?
++ Were
+- Did
+- Was
+= Be la plural, trecut.
+? Trecutul lui „study” este...
++ studied
+- studyed
+- studed
+= y după consoană devine i.

@@ -1,0 +1,50 @@
+@materie Limba franceză
+@clasa VIII
+@capitol Grammaire
+# Les verbes en -er, -ir, -re et l'impératif
+@cuvinte conjugare franceză, verbe grupa 1, finir, vendre, imperativ franceză, parle, parlons, grupa a doua, aller faire, présent, verbe franceză terminații
+## Pe scurt
+Cele mai multe verbe franceze se termină în -er și se conjugă ca parler. Verbele ca finir primesc -iss- la plural. Imperativul folosește formele de tu, nous și vous, fără pronume.
+## Definiții
+Tema este partea verbului care rămâne după ce scoți terminația infinitivului.
+Grupa I: verbele în -er, în afară de aller. Grupa a II-a: verbele în -ir cu -iss-. Grupa a III-a: verbele neregulate.
+Imperativul exprimă un ordin, un sfat sau o rugăminte.
+## Formule
+parler: je parle, tu parles, il parle, nous parlons, vous parlez, ils parlent
+finir: je finis, tu finis, il finit, nous finissons, vous finissez, ils finissent
+vendre: je vends, tu vends, il vend, nous vendons, vous vendez, ils vendent
+Imperativ: Parle! Parlons! Parlez! Negativ: Ne parle pas!
+## Exemplu rezolvat
+„Alegem un film.” Verbul choisir se conjugă ca finir.
+choisir → tema chois-, la nous: choisissons. Nous choisissons un film.
+Imperativ: Choisis un film! (Alege un film!)
+## Greșeli frecvente
+La imperativ, verbele în -er pierd -s la tu: Parle!, nu „Parles!”.
+Terminația -ent de la ils nu se pronunță.
+Nous mangeons păstrează e, ca g să se citească la fel; nous commençons are ç.
+## Întrebări
+? Nous ___ (parler) français.
++ parlons
+- parlez
+- parlent
+= Terminația la nous este -ons.
+? Ils ___ (finir) les devoirs.
++ finissent
+- finent
+- finissons
+= Grupa a II-a are -iss- la plural.
+? Imperativul lui „écouter” la tu este...
++ Écoute!
+- Écoutes!
+- Écouter!
+= Verbele în -er pierd -s.
+? Nous ___ (manger) une pomme.
++ mangeons
+- mangons
+- mangez
+= Litera e păstrează sunetul.
+? Il ___ (vendre) sa voiture.
++ vend
+- vends
+- vende
+= La il nu are terminație.

@@ -1,0 +1,49 @@
+@materie Medicină
+@clasa Facultate
+@capitol Noțiuni de patologie
+# Diabetul, hipertensiunea și infarctul
+@cuvinte diabet, glicemie, insulină, hipertensiune, tensiune mare, infarct, AVC, accident vascular, colesterol, ateroscleroză, durere în piept, simptome infarct, factori de risc, zahăr în sânge
+## Pe scurt
+În diabet, zahărul din sânge este prea mare. Hipertensiunea este tensiunea prea mare în artere. Amândouă strică vasele și cresc riscul de infarct (o parte din mușchiul inimii rămâne fără sânge) și de accident vascular cerebral.
+## Definiții
+Diabetul de tip 1 apare când pancreasul nu mai produce insulină. În cel de tip 2, corpul răspunde slab la insulină.
+Ateroscleroza este îngustarea arterelor prin depuneri de grăsimi.
+Infarctul miocardic este moartea unei părți din mușchiul inimii, din lipsă de sânge.
+Accidentul vascular cerebral este oprirea circulației într-o zonă a creierului, prin cheag sau hemoragie.
+## Formule
+Glicemie pe nemâncate: normal sub 100 mg/dl; diabet de la 126 mg/dl, confirmat prin repetare
+Tensiune mare, măsurată la cabinet: de la 140/90 mmHg
+Semne de AVC: față căzută într-o parte, braț fără putere, vorbire neclară
+## Exemplu rezolvat
+Un om de 60 de ani are durere puternică în piept de 20 de minute, care merge spre brațul stâng, și transpirație rece.
+Sunt semne posibile de infarct. Se sună imediat la 112; nu se așteaptă să treacă și nu se conduce singur la spital.
+## Greșeli frecvente
+Hipertensiunea nu doare de obicei; de aceea tensiunea se măsoară.
+Diabetul nu vine doar „de la dulciuri”: contează moștenirea, greutatea și mișcarea, iar tipul 1 este o boală autoimună.
+Lecția explică noțiuni și nu înlocuiește medicul.
+## Întrebări
+? Ce lipsește în diabetul de tip 1?
++ insulina
+- adrenalina
+- calciul
+= Pancreasul nu o mai produce.
+? De la ce valoare se vorbește de hipertensiune, la cabinet?
++ 140/90 mmHg
+- 120/70 mmHg
+- 100/60 mmHg
+= Dacă valorile se repetă.
+? Ce faci la semne de infarct?
++ suni la 112
+- aștepți până a doua zi
+- faci sport
+= Fiecare minut contează.
+? Ce este ateroscleroza?
++ îngustarea arterelor prin depuneri
+- o infecție a plămânilor
+- lipsa fierului
+= Este cauza cea mai frecventă a infarctului.
+? Care este un semn de accident vascular cerebral?
++ fața căzută într-o parte
+- strănutul
+- unghiile fragile
+= Alături de slăbiciunea brațului și vorbirea neclară.

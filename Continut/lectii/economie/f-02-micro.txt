@@ -1,0 +1,49 @@
+@materie Economie
+@clasa Facultate
+@capitol Microeconomie, introducere
+# Elasticitatea cererii și costul marginal
+@cuvinte elasticitate, cerere elastică, cerere inelastică, cost marginal, venit marginal, maximizarea profitului, utilitate marginală, de ce scumpirea benzinei nu scade consumul, preț optim
+## Pe scurt
+Elasticitatea arată cât de tare reacționează cumpărătorii la schimbarea prețului. O firmă își mărește producția cât timp ultima unitate aduce mai mult decât costă: profitul este maxim când venitul marginal este egal cu costul marginal.
+## Definiții
+Cererea elastică are elasticitate mai mare decât 1, în valoare absolută: cantitatea reacționează puternic.
+Cererea inelastică are elasticitate mai mică decât 1: benzina sau medicamentele.
+Costul marginal este costul unei unități în plus.
+Utilitatea marginală este satisfacția adusă de încă o unitate consumată; de obicei scade.
+## Formule
+E = (variația % a cantității)/(variația % a prețului)
+Cost marginal = Δcost total/Δcantitate
+Profit maxim: venit marginal = cost marginal
+## Exemplu rezolvat
+Prețul biletului crește de la 20 la 22 lei (10%), iar vânzările scad de la 500 la 400 (20%).
+E = -20%/10% = -2. Cererea este elastică.
+Încasări: înainte 10.000 lei, după 8.800 lei. Scumpirea a redus încasările.
+## Greșeli frecvente
+Elasticitatea compară procente, nu valori absolute.
+Costul marginal nu este costul mediu: primul se referă doar la ultima unitate.
+## Întrebări
+? Prețul crește cu 5%, cantitatea scade cu 15%. Elasticitatea este...
++ -3
+- -0,33
+- -10
+= -15/5.
+? Care bun are de obicei cerere inelastică?
++ medicamentele esențiale
+- vacanțele de lux
+- o anumită marcă de suc
+= Nu au înlocuitori ușor de găsit.
+? Când este profitul maxim?
++ când venitul marginal este egal cu costul marginal
+- când prețul este cel mai mare
+- când costul total este zero
+= Dincolo de acest punct, fiecare unitate aduce pierdere.
+? 100 de unități costă 1.000 lei, 101 costă 1.008 lei. Costul marginal este...
++ 8 lei
+- 10 lei
+- 1.008 lei
+= 1.008 - 1.000.
+? Cererea este elastică și prețul crește. Încasările...
++ scad
+- cresc
+- rămân la fel
+= Cantitatea scade mai mult decât crește prețul.

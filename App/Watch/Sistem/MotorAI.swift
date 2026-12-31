@@ -26,7 +26,7 @@ final class MotorAI: @unchecked Sendable {
         try await withCheckedThrowingContinuation { c in coada.async { c.resume(with: Result(catching: f)) } }
     }
 
-    func incarca(_ u: URL, context: Int32 = 1024) async throws {
+    func incarca(_ u: URL, context: Int32 = 768) async throws {
         try await peCoada { [self] in
             if m != nil, cale == u { return }
             inchide()

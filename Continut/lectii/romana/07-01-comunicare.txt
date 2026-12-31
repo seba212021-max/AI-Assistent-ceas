@@ -1,0 +1,46 @@
+@materie Limba și literatura română
+@clasa VII
+@capitol Comunicare și redactare
+# Cum scriu un rezumat, o scrisoare și o descriere
+@cuvinte rezumat, scrisoare, descriere, compunere, cerere, e-mail, text narativ, plan de idei, idee principală, idei secundare, cum fac un rezumat, cum scriu o compunere, introducere cuprins încheiere
+## Pe scurt
+Rezumatul spune pe scurt, cu propriile cuvinte, doar faptele importante. Scrisoarea are dată, formulă de adresare, conținut, încheiere și semnătură. Descrierea prezintă un loc, un obiect sau o persoană prin trăsături.
+## Definiții
+Ideea principală exprimă, într-o propoziție, conținutul unui fragment.
+Planul simplu de idei este lista ideilor principale în ordine.
+Rezumatul este scris la persoana a III-a, fără dialog și fără păreri.
+Cererea este un text oficial prin care solicităm ceva unei instituții.
+## Exemplu rezolvat
+Text: „Ionuț a uitat umbrela. Pe drum l-a prins ploaia. Un vecin l-a luat cu mașina și a ajuns uscat la școală.”
+Idei: uitarea umbrelei; ploaia; ajutorul vecinului.
+Rezumat: Ionuț, surprins de ploaie fără umbrelă, ajunge la școală cu ajutorul unui vecin.
+## Greșeli frecvente
+În rezumat nu se copiază propoziții întregi și nu se păstrează dialogul.
+Într-o scrisoare oficială nu se scrie „Salut”, ci „Stimate domnule director”.
+Compunerea fără paragrafe pierde punctaj: introducerea, cuprinsul și încheierea se despart prin alineate.
+## Întrebări
+? La ce persoană se scrie rezumatul?
++ a III-a
+- I
+- a II-a
+= Povestește despre personaje, nu despre tine.
+? Ce nu apare într-un rezumat?
++ dialogul
+- faptele importante
+- personajele
+= Se trece în vorbire indirectă.
+? Cu ce începe o scrisoare?
++ cu data și formula de adresare
+- cu semnătura
+- cu încheierea
+= Semnătura vine la final.
+? Ce este ideea principală?
++ esențialul unui fragment, într-o propoziție
+- prima propoziție din text
+- titlul cărții
+= Din ideile principale se face planul.
+? Ce text folosești ca să ceri o adeverință?
++ o cerere
+- o descriere
+- un basm
+= Este un text oficial.

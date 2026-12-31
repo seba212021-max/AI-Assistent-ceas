@@ -1,0 +1,50 @@
+@materie Limba engleză
+@clasa X
+@capitol Vocabulary
+# Phrasal verbs și cuvinte înșelătoare
+@cuvinte phrasal verbs, false friends, prieteni falși, give up, look after, get up, turn off, eventually, actually, sensible, library, verbe cu particulă, expresii în engleză
+## Pe scurt
+Un phrasal verb este un verb urmat de o particulă care îi schimbă sensul: give înseamnă „a da”, dar give up înseamnă „a renunța”. Prietenii falși seamănă cu un cuvânt românesc, dar înseamnă altceva.
+## Definiții
+Particula este prepoziția sau adverbul care urmează verbul: up, off, after.
+Phrasal verbul separabil lasă obiectul la mijloc: turn the light off.
+Prietenul fals (false friend) are formă asemănătoare în două limbi, dar sens diferit.
+## Formule
+get up = a se ridica din pat; give up = a renunța; look after = a avea grijă de
+look for = a căuta; put off = a amâna; run out of = a rămâne fără
+actually = de fapt; eventually = în cele din urmă; sensible = rezonabil; sensitive = sensibil
+library = bibliotecă; bookshop = librărie; fabric = țesătură; factory = fabrică
+## Exemplu rezolvat
+Traducem: „We ran out of milk, so I put off the cake.”
+ran out of = am rămas fără; put off = am amânat.
+„Am rămas fără lapte, așa că am amânat prăjitura.”
+## Greșeli frecvente
+Cu pronume, obiectul stă obligatoriu la mijloc: turn it off, nu „turn off it”.
+Look after nu se separă: look after him.
+„Actual” din română se traduce current, nu actual.
+## Întrebări
+? Ce înseamnă „give up”?
++ a renunța
+- a da înapoi
+- a ridica
+= De exemplu, give up smoking.
+? Unde împrumuți cărți?
++ in a library
+- in a bookshop
+- in a factory
+= Library înseamnă bibliotecă.
+? Care formă este corectă?
++ Turn it off.
+- Turn off it.
+- Off turn it.
+= Pronumele stă între verb și particulă.
+? Ce înseamnă „eventually”?
++ în cele din urmă
+- eventual
+- niciodată
+= Este un prieten fals.
+? „She is sensitive” înseamnă...
++ este sensibilă
+- este rezonabilă
+- este senzațională
+= Sensible înseamnă rezonabil.

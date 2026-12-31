@@ -2,7 +2,7 @@
 
 Fișier generat cu `scripts/coverage.py` din lecțiile care există cu adevărat.
 
-**Total: 282 de lecții** la clasele V-XII și facultate (introductiv). O lecție are explicație, definiții, un exemplu rezolvat, greșeli frecvente și 5 întrebări.
+**Total: 294 de lecții** la clasele V-XII și facultate (introductiv). O lecție are explicație, definiții, un exemplu rezolvat, greșeli frecvente și 5 întrebări.
 
 **Nicio materie nu este marcată completă.** Lista capitolelor nu a fost încă comparată punct cu punct cu programele oficiale, iar lecțiile nu au fost verificate de un profesor.
 
@@ -10,24 +10,24 @@ Fișier generat cu `scripts/coverage.py` din lecțiile care există cu adevărat
 
 | Materie | V | VI | VII | VIII | IX | X | XI | XII | Facultate |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Limba și literatura română | 2 | 1 | 1 | 2 | 4 | 2 | 11 | 3 | lipsă |
+| Limba și literatura română | 2 | 1 | 2 | 2 | 4 | 2 | 11 | 3 | lipsă |
 | Matematică | 5 | 4 | 5 | 4 | 18 | 11 | 8 | 6 | 3 |
 | Informatică | 2 | 1 | 1 | 1 | 4 | 4 | 3 | 2 | 3 |
-| Istorie | 1 | 1 | 2 | 1 | 3 | 3 | 4 | 14 | 1 |
+| Istorie | 1 | 1 | 2 | 1 | 3 | 3 | 4 | 14 | 2 |
 | Geografie | 1 | 1 | 1 | 1 | 4 | 1 | 1 | 5 | lipsă |
 | Fizică | lipsă | 2 | 2 | 1 | 5 | 4 | 4 | 1 | 1 |
-| Chimie | lipsă | lipsă | 2 | 2 | 5 | 3 | 1 | 2 | 1 |
+| Chimie | lipsă | lipsă | 2 | 2 | 5 | 3 | 1 | 2 | 2 |
 | Biologie | 1 | 1 | 1 | 1 | 5 | 3 | 11 | 3 | 2 |
-| Limba engleză | 1 | lipsă | 1 | lipsă | 4 | lipsă | 1 | lipsă | lipsă |
-| Limba franceză | lipsă | 1 | lipsă | lipsă | 3 | lipsă | 1 | lipsă | lipsă |
+| Limba engleză | 1 | 1 | 1 | 1 | 4 | 1 | 1 | lipsă | lipsă |
+| Limba franceză | lipsă | 1 | lipsă | 1 | 3 | 1 | 1 | lipsă | lipsă |
 | Logică | lipsă | lipsă | lipsă | lipsă | 18 | lipsă | lipsă | lipsă | lipsă |
 | Psihologie | lipsă | lipsă | lipsă | lipsă | lipsă | 5 | lipsă | lipsă | 3 |
-| Economie | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă | 5 | lipsă | 2 |
+| Economie | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă | 5 | lipsă | 3 |
 | Filosofie | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă | 4 | lipsă |
 | Educație civică | lipsă | lipsă | 2 | 2 | lipsă | lipsă | lipsă | lipsă | lipsă |
 | Drept | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă | 3 |
-| Inginerie | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă | 3 |
-| Medicină | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă | 3 |
+| Inginerie | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă | 4 |
+| Medicină | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă | 5 |
 
 Unele materii nu se predau în toate clasele (de exemplu Logica, doar în a IX-a), deci „lipsă” nu înseamnă mereu o restanță.
 
@@ -54,6 +54,7 @@ Unele materii nu se predau în toate clasele (de exemplu Logica, doar în a IX-a
 | V | Gramatică | Substantivul: gen, număr, caz, articol; Verbul: moduri, timpuri, conjugări |
 | VI | Gramatică | Adjectivul, pronumele și numeralul |
 | VII | Gramatică | Părți de propoziție: subiect, predicat, atribut, complement |
+| VII | Comunicare și redactare | Cum scriu un rezumat, o scrisoare și o descriere |
 | VIII | Gramatică | Fraza: propoziții principale și subordonate |
 | VIII | Evaluarea Națională | Cum arată Evaluarea Națională la română |
 | IX | Noțiuni de teorie literară | Genurile literare: epic, liric, dramatic; Figurile de stil; Prozodie: rimă, ritm, măsură; Moduri de expunere și perspectiva narativă |
@@ -121,6 +122,7 @@ Unele materii nu se predau în toate clasele (de exemplu Logica, doar în a IX-a
 | XII | Statul român modern | Regimul fanariot și reformele din secolul al XVIII-lea; Revoluția de la 1848; Unirea din 1859 și domnia lui Cuza; Carol I, Constituția din 1866 și Independența; Marea Unire din 1918 |
 | XII | România în secolul XX | România interbelică; România în al Doilea Război Mondial; Regimul comunist în România; Revoluția din 1989 și România democratică |
 | Facultate | Metoda istoricului | Izvoarele istorice și critica lor |
+| Facultate | Teme de istorie modernă | Naționalismul și formarea statelor naționale |
 
 ### Geografie
 
@@ -159,6 +161,7 @@ Unele materii nu se predau în toate clasele (de exemplu Logica, doar în a IX-a
 | XI | Reacții în chimia organică | Izomeria și tipurile de reacții organice |
 | XII | Termochimie și cinetică | Termochimie: reacții exoterme și endoterme; Viteza de reacție și echilibrul chimic |
 | Facultate | Chimie generală | Orbitali, hibridizare și forma moleculelor |
+| Facultate | Chimie fizică | Energia liberă: când are loc o reacție de la sine |
 
 ### Biologie
 
@@ -181,8 +184,11 @@ Unele materii nu se predau în toate clasele (de exemplu Logica, doar în a IX-a
 | Clasa | Capitol | Lecții |
 | --- | --- | --- |
 | V | Basics | To be, to have și pronumele |
+| VI | Grammar | Past simple: verbe regulate și neregulate |
 | VII | Grammar | Comparația adjectivelor și verbele modale |
+| VIII | Grammar | Viitorul: will, going to, present continuous |
 | IX | Timpuri și structuri | Present simple și present continuous; Past simple și present perfect; If clauses: propozițiile condiționale; Passive voice și reported speech |
+| X | Vocabulary | Phrasal verbs și cuvinte înșelătoare |
 | XI | Advanced grammar and writing | Opinion essay și conectori |
 
 ### Limba franceză
@@ -190,7 +196,9 @@ Unele materii nu se predau în toate clasele (de exemplu Logica, doar în a IX-a
 | Clasa | Capitol | Lecții |
 | --- | --- | --- |
 | VI | Les bases | Être, avoir și prezentarea |
+| VIII | Grammaire | Les verbes en -er, -ir, -re et l'impératif |
 | IX | Timpuri și structuri | Le présent de l'indicatif; Le passé composé et l'imparfait; L'article, le futur et les pronoms |
+| X | Grammaire | Les pronoms relatifs et la comparaison |
 | XI | Grammaire | Le subjonctif et le conditionnel |
 
 ### Logică
@@ -216,6 +224,7 @@ Unele materii nu se predau în toate clasele (de exemplu Logica, doar în a IX-a
 | --- | --- | --- |
 | XI | Economie de piață | Nevoi, resurse și cost de oportunitate; Cererea, oferta și prețul de echilibru; Costuri, profit și productivitate; Concurența și formele pieței; Banii, inflația și șomajul |
 | Facultate | Macroeconomie, introducere | PIB, creștere economică și ciclul economic; Politica monetară și politica fiscală |
+| Facultate | Microeconomie, introducere | Elasticitatea cererii și costul marginal |
 
 ### Filosofie
 
@@ -241,9 +250,12 @@ Unele materii nu se predau în toate clasele (de exemplu Logica, doar în a IX-a
 | Clasa | Capitol | Lecții |
 | --- | --- | --- |
 | Facultate | Noțiuni introductive | Efort, deformație și legea lui Hooke; Circuite: divizorul de tensiune și circuitul RC; Sisteme de reglare automată |
+| Facultate | Materiale și energie | Metale, oțel, beton și motoare electrice |
 
 ### Medicină
 
 | Clasa | Capitol | Lecții |
 | --- | --- | --- |
 | Facultate | Noțiuni introductive | Homeostazia și semnele vitale; Bacterii, virusuri și antibiotice; Primul ajutor: resuscitare și hemoragii |
+| Facultate | Noțiuni de patologie | Diabetul, hipertensiunea și infarctul |
+| Facultate | Noțiuni de prim ajutor | Înecul cu mâncare, arsurile și leșinul |

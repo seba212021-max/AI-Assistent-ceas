@@ -6,6 +6,7 @@ După publicare, fișierele stau în [Releases, eticheta „date”](https://git
 
 | Pachet | Sursă | Licență | Modificări |
 | --- | --- | --- | --- |
+| Model Bonsai 1.7B (1 bit) | [prism-ml/Bonsai-1.7B-gguf](https://huggingface.co/prism-ml/Bonsai-1.7B-gguf) | [Apache 2.0](licente/Bonsai-Apache-2.0.txt), [notă](licente/Bonsai-NOTICE.txt) | niciuna, fișierul este doar tăiat în bucăți |
 | Model LFM2.5-350M (Q4_K_M) | [LiquidAI/LFM2.5-350M-GGUF](https://huggingface.co/LiquidAI/LFM2.5-350M-GGUF) | [LFM Open License 1.0](licente/LFM-Open-License-1.0.txt); folosirea comercială este permisă doar sub 10 milioane USD venit anual | niciuna, fișierul este doar tăiat în bucăți |
 | Lecții originale | acest proiect, `Continut/lectii` | CC BY-SA 4.0 | |
 | Wikipedia în română | [dumps.wikimedia.org/rowiki](https://dumps.wikimedia.org/rowiki/), articolele au adresa lor în aplicație | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.ro) | scoase tabelele, infocasetele, notele, galeriile și bibliografiile; formulele trecute în text simplu |

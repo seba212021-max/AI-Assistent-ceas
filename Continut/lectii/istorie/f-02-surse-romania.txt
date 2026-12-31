@@ -1,0 +1,51 @@
+@materie Istorie
+@clasa Facultate
+@capitol Teme de istorie modernă
+# Naționalismul și formarea statelor naționale
+@cuvinte națiune, naționalism, stat național, unificarea Italiei, unificarea Germaniei, Bismarck, Garibaldi, Cavour, 1871, primăvara popoarelor, autodeterminare, imperii multinaționale
+## Pe scurt
+În secolul al XIX-lea se răspândește ideea că fiecare națiune ar trebui să aibă propriul stat. Italia se unifică între 1859 și 1870, Germania în 1871, iar românii prin 1859 și 1918. Marile imperii multinaționale dispar după Primul Război Mondial.
+## Definiții
+Națiunea este o comunitate care se consideră unită prin limbă, istorie, cultură sau cetățenie comună.
+Naționalismul este ideologia care cere ca granițele politice să corespundă națiunii.
+Autodeterminarea este dreptul unui popor de a-și hotărî singur statutul politic.
+Realpolitik este politica bazată pe interese și forță, nu pe principii; termenul este asociat cu Otto von Bismarck.
+## Cronologie
+1848-1849: revoluții în mare parte din Europa
+1859: Unirea Principatelor Române
+1861: proclamarea Regatului Italiei
+1870: Roma este ocupată de Regatul Italiei
+1871: proclamarea Imperiului German, la Versailles
+1918: destrămarea Austro-Ungariei
+## Exemplu rezolvat
+Comparăm unificarea Germaniei cu cea a Principatelor Române.
+Germania: un stat puternic, Prusia, folosește războiul contra Danemarcei, Austriei și Franței. Principatele: fără armată puternică, folosesc diplomația și dubla alegere a lui Cuza. Rezultatul este asemănător, mijloacele diferă.
+## Greșeli frecvente
+Națiunea modernă nu este la fel de veche ca limba: conștiința națională de masă apare mai ales în secolele XVIII-XIX.
+Unificarea Italiei nu s-a încheiat în 1861; Roma a fost inclusă în 1870.
+## Întrebări
+? Când a fost proclamat Imperiul German?
++ 1871
+- 1861
+- 1918
+= La Versailles, după războiul cu Franța.
+? Cine a condus unificarea Germaniei?
++ Otto von Bismarck
+- Garibaldi
+- Metternich
+= Era prim-ministrul Prusiei.
+? Ce este autodeterminarea?
++ dreptul unui popor de a-și hotărî statutul politic
+- dreptul regelui de a decide singur
+- o formă de impozit
+= A fost invocată și în 1918.
+? Când a devenit Roma parte a Regatului Italiei?
++ 1870
+- 1861
+- 1848
+= A devenit apoi capitala.
+? Ce mijloc a folosit Unirea din 1859?
++ dubla alegere a lui Cuza
+- un război cu Austria
+- un referendum european
+= Diplomația a acceptat apoi faptul împlinit.

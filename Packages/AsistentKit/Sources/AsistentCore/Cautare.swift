@@ -105,6 +105,11 @@ public final class Cautare {
         let scriere = are(#"\b(?:scrie|scriu|corect)\b"#), parere = are(#"\bmai bun(?:[aăie])?\b"#)   // „cel mai bun telefon” cere o părere
         if scriere, are(#"\p{L}-\p{L}"#) { cuv.append("cratima") }
         if parere { cuv.append("bun") }
+        // „niciun sau nici un”, „se spune mi-ar place”: întrebări despre cum e corect, făcute numai din cuvinte de legătură
+        if are(#"^\W*(?:nici ?un|nici ?o)\W+(?:sau|ori)\b"#) { cuv = ["scrierea", "corecta", "niciun"] }
+        else if are(#"\bse (?:spune|zice)\b.*\bsau\b"#) { cuv += ["greseli", "exprimare"] }
+        // „cineva nu respiră”: „nu” nu se caută, dar aici schimbă tot; răspunsul trebuie să fie primul ajutor
+        if are(#"\bnu (?:mai )?(?:respir|are puls|isi revine|își revine)"#) { cuv += ["prim", "ajutor", "resuscitare"] }
         let n = Double(max(1, pachete.reduce(0) { $0 + $1.pasaje }))
         // „pentru luni”, „de marți”: o zi anume, nu lunile anului
         let norm = Text.cuvinte(q), zile = Set(zip(norm, norm.dropFirst()).filter { ["pentru", "pe", "de"].contains($0.0) && Text.zile.contains($0.1) }.map(\.1))

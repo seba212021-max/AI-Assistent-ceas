@@ -16,21 +16,26 @@ Aceste lucruri nu pot fi verificate în simulator. **Niciunul nu a fost făcut �
 | 8 | Aștepți 7 zile și reînnoiești | Favoritele și istoricul sunt încă acolo | |
 | 9 | Derulezi listele cu Digital Crown și privești orbul un minut | Mișcare fluidă, ceasul nu se încălzește | |
 | 10 | Cobori mâna, apoi o ridici | Animația s-a oprit și repornește | |
+| 11 | Cu o voce română instalată pe ceas, apeși **Ascultă** sub un răspuns | Răspunsul este citit în română. Fără voce română, butonul nu apare | |
 
-## După publicarea modelului
+## După publicarea modelelor
 
-| Nr. | Ce faci | Ce trebuie să vezi | Rezultat |
-| --- | --- | --- | --- |
-| 11 | **Diagnostic > Test de memorie** | Testul se termină. Vârful este sub 260 MB | |
-| 12 | Dacă aplicația se închide la test, o deschizi și revii în Diagnostic | Scrie la ce pas s-a oprit | |
-| 13 | Pui 10 întrebări la rând | Notezi viteza (tokeni/s) și starea termică | |
-| 14 | Apeși oprirea în timpul răspunsului | Textul se oprește imediat | |
+Sunt două, amândouă experimentale. Instalează întâi LFM2.5 350M (pentru el există o cifră de comparat: 267 MB pe Series 11), fă testul, șterge-l din **Date**, apoi repetă cu Bonsai 1.7B, care răspunde mai bine.
+
+| Nr. | Ce faci | Ce trebuie să vezi | LFM2.5 350M | Bonsai 1.7B |
+| --- | --- | --- | --- | --- |
+| 12 | **Diagnostic > Test de memorie** | Testul se termină. Vârful este sub 260 MB | | |
+| 13 | Dacă aplicația se închide la test, o deschizi și revii în Diagnostic | Scrie la ce pas s-a oprit | | |
+| 14 | Pornești „Formulare cu AI” și pui 10 întrebări la rând | Notezi viteza (tokeni/s) și starea termică | | |
+| 15 | Apeși oprirea în timpul răspunsului | Textul se oprește imediat | | |
+| 16 | Dacă aplicația se închide în timpul unui răspuns, o deschizi din nou | „Formulare cu AI” s-a oprit singură, iar Diagnostic spune de ce | | |
 
 ## După publicarea pachetelor mari
 
 | Nr. | Ce faci | Ce trebuie să vezi | Rezultat |
 | --- | --- | --- | --- |
-| 15 | Pornești descărcarea pe încărcător și lași ecranul stins | Continuă în fundal | |
-| 16 | Oprești Wi-Fi la jumătate, apoi îl pornești | Reia de unde a rămas | |
-| 17 | Instalezi din nou aplicația peste, după descărcare | Datele au rămas | |
-| 18 | Lași ceasul peste noapte după 5 zile de la ultima verificare | Data ultimei verificări s-a schimbat | |
+| 17 | Pornești descărcarea pe încărcător și lași ecranul stins | Continuă în fundal | |
+| 18 | Oprești Wi-Fi la jumătate, apoi îl pornești | Reia de unde a rămas | |
+| 19 | Instalezi din nou aplicația peste, după descărcare | Datele au rămas | |
+| 20 | Cu Wikipedia instalată, întrebi „cine a compus rapsodia română” | Notezi cât durează până apare răspunsul | |
+| 21 | Lași ceasul peste noapte după 5 zile de la ultima verificare | Data ultimei verificări s-a schimbat | |

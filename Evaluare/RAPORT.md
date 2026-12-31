@@ -1,6 +1,6 @@
 # Raport de evaluare
 
-Ultima actualizare: 31 decembrie 2026. Conținut măsurat: 282 de lecții (clasele V-XII și un început de facultate), Constituția (156 de articole) și, separat, același conținut împreună cu Wikipedia în română completă (532.098 de articole, 1.920.574 de pasaje). Totul a rulat pe Linux, **nimic pe ceas**.
+Ultima actualizare: 31 decembrie 2026. Conținut măsurat: 294 de lecții (clasele V-XII și un început de facultate), Constituția (156 de articole) și, separat, același conținut împreună cu Wikipedia în română completă (532.098 de articole, 1.920.574 de pasaje). Totul a rulat pe Linux, **nimic pe ceas**.
 
 ## Cât de bună este căutarea
 
@@ -18,7 +18,7 @@ Fiecare set a fost scris înainte de rulare; cifra este cea de la prima rulare, 
 | Set 4 (60 + 20), după vecini de sens și indexul de titluri | 48 (80%) | 54 (90%) | 14 din 20, cu Wikipedia 15 din 20 |
 | **Set 5 (60 + 25)**, cu 282 de lecții | **57 (95%)** | **57 (95%)** | 21 din 25, cu Wikipedia 20 din 25 |
 
-**Ținta de 90% este atinsă pe setul 5, dar setul are numai 60 de întrebări și sunt mai „școlare” decât cele din seturile 2-4**, deci pe întrebări vorbite rezultatul poate fi mai aproape de 80-90%. Cele trei greșeli au fost: combinările „6 din 49”, piramidele și „ce fac dacă cineva nu respiră”; au primit apoi vocabular (acum 59 din 60).
+**Ținta de 90% este atinsă pe setul 5, dar setul are numai 60 de întrebări și sunt mai „școlare” decât cele din seturile 2-4**, deci pe întrebări vorbite rezultatul poate fi mai aproape de 80-90%. Cele trei greșeli au fost: combinările „6 din 49”, piramidele și „ce fac dacă cineva nu respiră”; au primit apoi vocabular și o regulă pentru urgențe (acum 60 din 60).
 
 **Întrebările fără răspuns nu sunt refuzate destul de des (80-84%): aici ținta nu este atinsă.** Regula pentru „câți bani am în cont” sau „cine câștigă la anul” a fost scrisă în același timp cu setul 5; fără ea erau 18 din 25.
 
@@ -26,11 +26,11 @@ Fiecare set a fost scris înainte de rulare; cifra este cea de la prima rulare, 
 
 | Seturi | Întrebări | Doar lecțiile | Cu Wikipedia |
 | --- | ---: | ---: | ---: |
-| Pe materii, legislație și întrebări naturale (seturile 1-4 au intrat aici) | 681 | 672 (98%) | 669 (98%) |
+| Pe materii, legislație și întrebări naturale (seturile 1-4 au intrat aici) | 687 | 679 (98%) | 676 (98%) |
 | Cultură generală (`enciclopedie/`) | 60 | - | 50 (83%) |
-| Fără răspuns, refuzate corect | 124 | 120 (96%) | 103 (83%) |
+| Fără răspuns, refuzate corect | 124 | 119 (95%) | 103 (83%) |
 
-În total sunt 953 de întrebări: 804 cu răspuns (inclusiv 3 calcule din setul 5) și 149 fără.
+În total sunt 959 de întrebări: 810 cu răspuns (inclusiv 3 calcule din setul 5) și 149 fără.
 
 ## Ce a ajutat și ce nu
 

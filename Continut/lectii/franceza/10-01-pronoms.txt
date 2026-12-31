@@ -1,0 +1,49 @@
+@materie Limba franceză
+@clasa X
+@capitol Grammaire
+# Les pronoms relatifs et la comparaison
+@cuvinte qui que où dont, pronume relativ franceză, comparativ franceză, plus que, moins, aussi, meilleur, mieux, superlativ franceză, le plus
+## Pe scurt
+Pronumele relative leagă două propoziții: qui este subiect, que este obiect direct, où arată locul sau timpul, dont înlocuiește de + ceva. Comparația se face cu plus, moins, aussi ... que.
+## Definiții
+Antecedentul este cuvântul pe care îl înlocuiește pronumele relativ.
+Comparativul poate fi de superioritate (plus), de inferioritate (moins) sau de egalitate (aussi).
+Superlativul se formează cu le, la, les + plus sau moins.
+## Formule
+plus/moins/aussi + adjectiv + que
+bon → meilleur; bien → mieux; mauvais → pire sau plus mauvais
+le plus grand; la moins chère; le meilleur
+## Exemplu rezolvat
+J'ai un ami. Il habite à Lyon. → J'ai un ami qui habite à Lyon.
+J'ai lu un livre. Tu m'as donné le livre. → J'ai lu le livre que tu m'as donné.
+Je parle d'un film. → Le film dont je parle est nouveau.
+## Greșeli frecvente
+„Plus bon” este greșit; corect: meilleur.
+Que devine qu' înainte de vocală, dar qui nu se prescurtează niciodată.
+Meilleur este adjectiv, mieux este adverb: Elle chante mieux.
+## Întrebări
+? La fille ___ parle est ma sœur.
++ qui
+- que
+- dont
+= Este subiectul verbului parle.
+? Le gâteau ___ je mange est bon.
++ que
+- qui
+- où
+= Este obiect direct.
+? La ville ___ je suis né est petite.
++ où
+- qui
+- que
+= Arată locul.
+? Comparativul lui „bon” este...
++ meilleur
+- plus bon
+- mieux
+= Mieux vine de la bien.
+? Le livre ___ j'ai besoin est cher.
++ dont
+- que
+- où
+= Avoir besoin de cere dont.

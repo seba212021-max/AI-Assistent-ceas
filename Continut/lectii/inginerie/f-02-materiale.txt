@@ -1,0 +1,50 @@
+@materie Inginerie
+@clasa Facultate
+@capitol Materiale și energie
+# Metale, oțel, beton și motoare electrice
+@cuvinte oțel, fontă, beton armat, aliaj, motor electric, randament, de ce se pune fier în beton, material, rezistență, coroziune, transformator, generator, turație
+## Pe scurt
+Alegerea materialului depinde de solicitare, preț și mediu. Betonul rezistă bine la compresiune și slab la întindere, de aceea se armează cu oțel. Motorul electric transformă energia electrică în mișcare, cu randament mare.
+## Definiții
+Oțelul este un aliaj de fier cu cel mult aproximativ 2% carbon; fonta are mai mult.
+Betonul armat este beton cu bare de oțel, care preiau întinderea.
+Randamentul este raportul dintre puterea utilă și puterea consumată.
+Cuplul este momentul de rotație al unui motor.
+## Formule
+η = P utilă/P consumată
+P = M·ω; ω = 2π·n/60, cu n în rotații pe minut
+Turația sincronă: n = 60·f/p, f = frecvența, p = perechi de poli
+## Exemplu rezolvat
+Un motor consumă 5 kW și are randamentul 90%. Turația este 1.500 rot/min.
+P utilă = 0,9·5.000 = 4.500 W. ω = 2π·1.500/60 ≈ 157 rad/s.
+Cuplul: M = 4.500/157 ≈ 28,7 N·m.
+## Greșeli frecvente
+Un material dur nu este neapărat rezistent la șoc: sticla este dură, dar casantă.
+Randamentul nu poate depăși 100%.
+La 50 Hz, un motor cu 2 perechi de poli are turația sincronă 1.500 rot/min, nu 3.000.
+## Întrebări
+? De ce se pune oțel în beton?
++ preia eforturile de întindere
+- îl face mai ușor
+- îl colorează
+= Betonul rezistă slab la întindere.
+? Un motor consumă 2 kW și dă 1,6 kW. Randamentul este...
++ 80%
+- 125%
+- 40%
+= 1,6/2.
+? Ce este oțelul?
++ un aliaj de fier cu carbon
+- fier pur
+- un aliaj de cupru
+= Are cel mult aproximativ 2% carbon.
+? Turația sincronă la 50 Hz cu o pereche de poli este...
++ 3.000 rot/min
+- 1.500 rot/min
+- 50 rot/min
+= 60·50/1.
+? Ce proprietate are sticla?
++ este dură, dar casantă
+- este elastică
+- este un metal
+= Se rupe fără deformare vizibilă.

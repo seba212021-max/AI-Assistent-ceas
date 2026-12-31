@@ -1,0 +1,51 @@
+@materie Chimie
+@clasa Facultate
+@capitol Chimie fizică
+# Energia liberă: când are loc o reacție de la sine
+@cuvinte entropie, entalpie, Gibbs, energie liberă, spontan, delta G, dezordine, termodinamică chimică, reacție spontană, constantă de echilibru
+## Pe scurt
+O reacție are loc de la sine dacă energia liberă Gibbs scade. Contează căldura degajată (entalpia), creșterea dezordinii (entropia) și temperatura.
+## Definiții
+Entalpia (H) măsoară căldura schimbată la presiune constantă; ΔH negativ înseamnă reacție exotermă.
+Entropia (S) măsoară în câte feluri se poate distribui energia; crește, de exemplu, când se formează gaze.
+Energia liberă (G) este partea din energie care poate face lucru util.
+Reacția spontană are ΔG negativ; asta nu înseamnă că este și rapidă.
+## Formule
+ΔG = ΔH - T·ΔS, cu T în kelvini
+ΔG° = -R·T·ln K
+R = 8,314 J/(mol·K)
+La echilibru: ΔG = 0
+## Exemplu rezolvat
+O reacție are ΔH = 178 kJ/mol și ΔS = 0,161 kJ/(mol·K) (descompunerea calcarului).
+La 298 K: ΔG = 178 - 298·0,161 ≈ 130 kJ/mol, deci nu are loc.
+Devine spontană când T > 178/0,161 ≈ 1.106 K, adică aproximativ 830 °C.
+## Greșeli frecvente
+Temperatura se pune în kelvini, nu în grade Celsius.
+Spontan nu înseamnă rapid: diamantul se transformă spontan în grafit, dar extrem de lent.
+Unitățile lui ΔH și ΔS trebuie să fie aceleași: kJ cu kJ.
+## Întrebări
+? Când este o reacție spontană?
++ când ΔG < 0
+- când ΔG > 0
+- când ΔH > 0
+= La ΔG = 0 sistemul este în echilibru.
+? ΔH = -50 kJ, ΔS > 0. Reacția este spontană...
++ la orice temperatură
+- doar la temperatură mare
+- niciodată
+= Ambii termeni scad pe ΔG.
+? ΔH = 40 kJ, ΔS = 0,1 kJ/K. De la ce temperatură devine spontană?
++ peste 400 K
+- peste 4 K
+- sub 400 K
+= T = 40/0,1.
+? Ce se întâmplă cu entropia când apa se evaporă?
++ crește
+- scade
+- rămâne la fel
+= Moleculele din gaz au mai multă libertate.
+? Ce spune ΔG despre viteza reacției?
++ nimic
+- că este mare
+- că este mică
+= Viteza depinde de energia de activare.

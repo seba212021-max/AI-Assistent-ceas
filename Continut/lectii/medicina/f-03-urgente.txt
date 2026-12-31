@@ -1,0 +1,53 @@
+@materie Medicină
+@clasa Facultate
+@capitol Noțiuni de prim ajutor
+# Înecul cu mâncare, arsurile și leșinul
+@cuvinte se îneacă, înec cu mâncare, sufocare, corp străin, manevra Heimlich, lovituri între omoplați, copilul se îneacă, arsură, m-am ars, leșin, a leșinat, poziția laterală de siguranță, 112
+## Pe scurt
+Dacă cineva se îneacă și nu poate tuși sau vorbi: 5 lovituri între omoplați, apoi 5 apăsări abdominale, alternativ, și cineva sună la 112. Dacă își pierde cunoștința, începi compresiile. Informația este orientativă și nu înlocuiește un curs.
+## Definiții
+Obstrucția ușoară: persoana tușește și poate vorbi. O încurajezi să tușească, fără să o lovești.
+Obstrucția severă: persoana nu poate vorbi, respira sau tuși cu putere.
+Manevra Heimlich este apăsarea abdominală făcută din spate, deasupra buricului, spre interior și în sus.
+Poziția laterală de siguranță ține căile respiratorii libere la cineva inconștient, dar care respiră normal.
+## Formule
+Adult sau copil peste 1 an: 5 lovituri între omoplați + 5 apăsări abdominale
+Sugar sub 1 an: 5 lovituri pe spate + 5 apăsări pe piept; nu se apasă pe abdomen
+Arsură: apă curgătoare răcoroasă, cel puțin 10-20 de minute
+## Exemplu rezolvat
+La masă, un prieten duce mâinile la gât și nu poate vorbi.
+1. Îl întrebi: „Te-ai înecat?”. Dă din cap, nu poate vorbi: obstrucție severă.
+2. Îl apleci în față și dai 5 lovituri ferme între omoplați.
+3. Dacă nu iese, faci 5 apăsări abdominale, apoi repeți.
+4. Dacă devine inconștient: 112 și compresii toracice.
+După apăsări abdominale, persoana trebuie văzută de un medic.
+## Greșeli frecvente
+Nu bagi degetele la întâmplare în gură: poți împinge obiectul mai adânc.
+Pe arsură nu se pune gheață, ulei, pastă de dinți sau iaurt. Bășicile nu se sparg.
+Pe cel leșinat nu îl ridici în picioare și nu îi dai apă; îl lași întins și verifici dacă respiră.
+## Întrebări
+? O persoană tușește puternic după ce s-a înecat. Ce faci?
++ o încurajezi să tușească
+- îi dai imediat apă
+- faci compresii toracice
+= Tusea este cea mai bună apărare.
+? Nu poate vorbi și nu poate respira. Cu ce începi?
++ 5 lovituri între omoplați
+- un pahar cu apă
+- așteptarea
+= Apoi 5 apăsări abdominale, alternativ.
+? Ce nu faci la un sugar sub 1 an?
++ apăsări abdominale
+- lovituri pe spate
+- apel la 112
+= La sugar se apasă pe piept.
+? Ce pui pe o arsură proaspătă?
++ apă curgătoare răcoroasă
+- pastă de dinți
+- gheață
+= Cel puțin 10-20 de minute.
+? Persoana înecată își pierde cunoștința. Ce urmează?
++ 112 și compresii toracice
+- poziția în picioare
+- continui doar cu apă
+= Se tratează ca un stop cardiorespirator.

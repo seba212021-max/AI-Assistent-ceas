@@ -91,7 +91,7 @@ Nu omul devine rezistent la antibiotic, ci bacteria.
 - 2.000
 = Trei dublări: 500 · 8.
 # Primul ajutor: resuscitare și hemoragii
-@cuvinte 112, stop cardiac, RCP, compresii, masaj cardiac, defibrilator, DEA, sângerare, garou, leșin, înec cu mâncare, manevra Heimlich, accident, ce fac dacă nu respiră, prim ajutor, cineva nu respiră, nu respiră, nu are puls, leșinat, inconștient, a leșinat, sângerează, ce fac dacă
+@cuvinte 112, stop cardiac, RCP, compresii, masaj cardiac, defibrilator, DEA, sângerare, garou, leșin, accident, ce fac dacă nu respiră, prim ajutor, cineva nu respiră, nu respiră, nu are puls, leșinat, inconștient, a leșinat, sângerează, opresc o sângerare, rană, tăietură, m-am tăiat, curge sânge, ce fac dacă
 ## Pe scurt
 Dacă o persoană nu răspunde și nu respiră normal, suni la 112 și începi imediat compresiile toracice. Compresiile țin sângele în mișcare până vine ajutorul. Informația este orientativă și nu înlocuiește un curs de prim ajutor.
 ## Definiții
@@ -99,6 +99,7 @@ Stopul cardiac este oprirea circulației eficiente a sângelui.
 Resuscitarea cardiopulmonară înseamnă compresii toracice și, dacă știi să le faci, ventilații.
 Defibrilatorul automat (DEA) analizează ritmul inimii și spune cu voce ce trebuie făcut.
 Hemoragia este pierderea de sânge din vase.
+Cum oprești o sângerare: apeși direct și puternic pe rană cu un pansament sau o cârpă curată, fără să ridici mâna, și suni la 112 dacă sângele curge abundent. Garoul se pune doar pe braț sau picior, dacă apăsarea nu ajunge, și notezi ora.
 ## Formule
 Compresii la adult: 100-120 pe minut, adâncime 5-6 cm
 Cu ventilații: 30 de compresii, apoi 2 ventilații

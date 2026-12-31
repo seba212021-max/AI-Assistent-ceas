@@ -9,7 +9,7 @@ on:
       ce:
         description: Ce se publică
         type: choice
-        options: [tot, noutati, model, wikipedia]
+        options: [tot, noutati, model, wikipedia, engleza]
         default: tot
 concurrency: { group: date, cancel-in-progress: false }
 permissions:
@@ -21,18 +21,21 @@ jobs:
     if: inputs.ce == 'model' || inputs.ce == 'tot'
     runs-on: ubuntu-latest
     timeout-minutes: 30
-    env:
-      SURSA: https://huggingface.co/LiquidAI/LFM2.5-350M-GGUF/resolve/657e078c94084481950a2d555a941481f715536b/LFM2.5-350M-Q4_K_M.gguf
-      SUMA: 7e6f72643caafc9a68256686638c4d7916f2cec76d1df478d4c3ddcd95a6aed4
     steps:
       - uses: actions/checkout@v4
       - name: Descarcă și verifică
         run: |
-          curl -sSfL --retry 4 -o model.gguf "$SURSA"
-          echo "$SUMA  model.gguf" | sha256sum -c
+          H=https://huggingface.co
+          curl -sSfL --retry 4 -o bonsai.gguf $H/prism-ml/Bonsai-1.7B-gguf/resolve/210a9e99f79cb184909d49595906526eb2b3dd9a/Bonsai-1.7B-Q1_0.gguf
+          curl -sSfL --retry 4 -o lfm.gguf $H/LiquidAI/LFM2.5-350M-GGUF/resolve/657e078c94084481950a2d555a941481f715536b/LFM2.5-350M-Q4_K_M.gguf
+          printf '%s  %s\n' 3d7c6c90dd98717a203adb22d5eacd2581850e40aa5327e144b97766cae5f7e3 bonsai.gguf 7e6f72643caafc9a68256686638c4d7916f2cec76d1df478d4c3ddcd95a6aed4 lfm.gguf | sha256sum -c
       - name: Publică
         run: |
-          echo '{"pachete":[{"id":"model-lfm350","nume":"Model AI: LFM2.5 350M","fel":"model","versiune":"2026.12.31","descriere":"Experimental: greșește des. Licență: LFM Open License 1.0","recomandat":false,"fisier":"model.gguf"}]}' > p.json
+          cat > p.json <<'J'
+          {"pachete":[
+           {"id":"model-bonsai17","nume":"Model AI: Bonsai 1.7B","fel":"model","versiune":"2026.12.31","descriere":"Experimental, cel mai bun la teste. Poate cere prea multă memorie. Licență: Apache 2.0","recomandat":false,"fisier":"bonsai.gguf"},
+           {"id":"model-lfm350","nume":"Model AI: LFM2.5 350M","fel":"model","versiune":"2026.12.31","descriere":"Doar pentru testul de memorie: greșește des. Licență: LFM Open License 1.0","recomandat":false,"fisier":"lfm.gguf"}]}
+          J
           python3 scripts/date/publica.py p.json
   wikipedia:
     if: ${{ !cancelled() && (inputs.ce == 'wikipedia' || inputs.ce == 'tot') }}
@@ -57,9 +60,31 @@ jobs:
           ls -la wiki-ro.db
           printf '{"pachete":[{"id":"wiki-ro","nume":"Wikipedia în română","fel":"date","versiune":"%s","descriere":"Textul articolelor. CC BY-SA 4.0","recomandat":true,"fisier":"wiki-ro.db"}]}' "$DUMP" > p.json
           python3 scripts/date/publica.py p.json
+  engleza:
+    if: ${{ !cancelled() && (inputs.ce == 'engleza' || inputs.ce == 'tot') }}
+    needs: [model, wikipedia]
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - name: Ia articolele esențiale din dump, cu cereri parțiale
+        run: |
+          B=https://dumps.wikimedia.org/enwiki
+          D=$(curl -sSfL $B/ | grep -oE 'href="[0-9]{8}/' | grep -oE '[0-9]{8}' | sort -r | while read d; do curl -sSfL $B/$d/dumpstatus.json 2>/dev/null | python3 -c "import json,sys;sys.exit(json.load(sys.stdin)['jobs']['articlesmultistreamdump']['status']!='done')" 2>/dev/null && echo $d && break; done)
+          test -n "$D"; echo "DUMP=$D" >> "$GITHUB_ENV"
+          curl -sSfL --retry 4 -o index.txt.bz2 "$B/$D/enwiki-$D-pages-articles-multistream-index.txt.bz2"
+          python3 -I scripts/date/esentiale.py index.txt.bz2 en.xml.bz2 "$D"
+          python3 -I scripts/date/wiki.py en.xml.bz2 en.jsonl en "${D:0:4}-${D:4:2}-${D:6:2}" --procese 4
+      - name: Construiește baza
+        run: docker run --rm -v "$PWD":/r -w /r swift:6.2-noble sh -c 'apt-get update -qq && apt-get install -y -qq zlib1g-dev >/dev/null && swift run --package-path Packages/AsistentKit -c release asistent-tool pachet en.jsonl wiki-en.db wiki-en "Wikipedia în engleză, esențial" "$0" 0' "$DUMP"
+      - name: Publică
+        run: |
+          ls -la wiki-en.db
+          printf '{"pachete":[{"id":"wiki-en","nume":"Wikipedia în engleză, esențial","fel":"date","versiune":"%s","descriere":"Circa 1.000 de articole de bază, în engleză. CC BY-SA 4.0","recomandat":false,"fisier":"wiki-en.db"}]}' "$DUMP" > p.json
+          python3 scripts/date/publica.py p.json
   noutati:
     if: ${{ !cancelled() && (github.event_name == 'schedule' || inputs.ce == 'noutati' || inputs.ce == 'tot') }}
-    needs: [model, wikipedia]
+    needs: [model, wikipedia, engleza]
     runs-on: ubuntu-latest
     timeout-minutes: 60
     env: { DATE: "https://github.com/${{ github.repository }}/releases/download/date" }

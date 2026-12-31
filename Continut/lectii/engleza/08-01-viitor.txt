@@ -1,0 +1,50 @@
+@materie Limba engleză
+@clasa VIII
+@capitol Grammar
+# Viitorul: will, going to, present continuous
+@cuvinte viitor în engleză, will, going to, planuri, predicții, future, shall, mâine în engleză, won't
+## Pe scurt
+Will arată o decizie luată pe loc, o promisiune sau o părere despre viitor. Going to arată un plan sau ceva ce se vede că urmează. Present continuous arată o întâlnire deja aranjată.
+## Definiții
+Will not se prescurtează won't.
+Predicția este o presupunere despre viitor.
+Aranjamentul este un plan cu dată și oră stabilite.
+## Formule
+will + verb: I will help you
+am/is/are + going to + verb: I'm going to study medicine
+am/is/are + verb cu -ing + moment: I'm meeting Ana at five
+După when, if, as soon as se folosește prezentul: When she comes, I'll call you
+## Exemplu rezolvat
+„Uite ce nori! O să plouă.” - semn vizibil: Look at those clouds! It's going to rain.
+„Sună telefonul. Răspund eu.” - decizie pe loc: The phone is ringing. I'll answer it.
+„Mâine la 9 merg la dentist.” - aranjament: I'm seeing the dentist tomorrow at nine.
+## Greșeli frecvente
+„When I will arrive” este greșit; corect: When I arrive.
+„I will to go” este greșit: după will nu se pune to.
+Will nu primește -s la he, she, it.
+## Întrebări
+? Look out! You ___ fall!
++ are going to
+- will to
+- falls
+= Se vede că urmează.
+? I promise I ___ tell anyone.
++ won't
+- am not
+- don't will
+= Promisiunile cer will.
+? Forma scurtă pentru „will not” este...
++ won't
+- willn't
+- wan't
+= Este neregulată.
+? I'll phone you when I ___ home.
++ get
+- will get
+- got
+= După when, prezentul.
+? Ce exprimă „We're flying to Rome on Friday”?
++ un aranjament făcut
+- o părere
+- un obicei
+= Present continuous cu un moment din viitor.

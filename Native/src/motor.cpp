@@ -32,7 +32,7 @@ static void jurnal(ggml_log_level nivel, const char *text, void *) {
 motor_param motor_param_implicit(void) {
     motor_param p;
     p.context = 1024; p.bucata = 64; p.fire = 2;
-    p.temperatura = 0.0f; p.repetitie = 1.05f; p.mmap = true;
+    p.temperatura = 0.0f; p.repetitie = 1.05f; p.mmap = true; p.kv8 = true;
     return p;
 }
 
@@ -98,6 +98,7 @@ motor *motor_deschide(const char *cale, motor_param p, char *eroare, size_t mari
     cp.n_ctx = p.context;
     cp.n_batch = cp.n_ubatch = p.bucata;
     cp.n_seq_max = 1;
+    if (p.kv8) { cp.type_k = cp.type_v = GGML_TYPE_Q8_0; cp.flash_attn_type = LLAMA_FLASH_ATTN_TYPE_ENABLED; }
     cp.n_outputs_max = 1;         // avem nevoie doar de ultimul token
     cp.n_threads = cp.n_threads_batch = p.fire;
     cp.offload_kqv = false;
