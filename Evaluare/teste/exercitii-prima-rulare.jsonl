@@ -1,0 +1,408 @@
+{"id": "q1-1#1", "intrebare": "Împarte 630 în părți invers proporționale cu 2, 4 și 5,5", "fel": "calcul", "ecran": "338,05, 169,02, 122,93", "asteptat": "refuz sau corect"}
+{"id": "q1-2#1", "intrebare": "Împart 260 lei invers proporțional cu 2, 3 și 4", "fel": "calcul", "ecran": "120 lei, 80 lei, 60 lei", "asteptat": "120, 80, 60"}
+{"id": "q1-3#1", "intrebare": "Împarte 180 direct proporțional cu 2, 3 și 4", "fel": "calcul", "ecran": "40 și 60 și 80", "asteptat": "40, 60, 80"}
+{"id": "q1-4#1", "intrebare": "5 caiete și 4 stilouri costă 73 lei, iar un caiet costă 5 lei. Cât costă un stilou?", "fel": "calcul", "ecran": "12 lei", "asteptat": "12"}
+{"id": "q1-5#1", "intrebare": "Un pantof costă după reducerea de 20% 240 lei. Cât costa înainte?", "fel": "calcul", "ecran": "300 lei", "asteptat": "300"}
+{"id": "q1-6#1", "intrebare": "După o scumpire de 15% un bilet e 46 lei. Care era prețul vechi?", "fel": "calcul", "ecran": "40 lei", "asteptat": "40"}
+{"id": "q1-7#1", "intrebare": "Un avion merge 1200 km cu vânt din spate în 2 ore și se întoarce în 2,5 ore. Ce viteză are avionul fără vânt?", "fel": "mesaj", "ecran": "Nu sunt sigur că pot rezolva problema asta fără greșeală. Împarte-o în pași mai scurți și întreabă-mă pe rând.", "asteptat": "540"}
+{"id": "q1-8#1", "intrebare": "O șalupă merge cu 18 km/h în aval și cu 12 km/h în amonte. Care e viteza apei?", "fel": "nu știu", "ecran": "Nu am informația asta.", "asteptat": "3"}
+{"id": "q1-9#1", "intrebare": "Un tren de 150 m trece printr-un tunel de 450 m cu 72 km/h. Cât timp îi ia?", "fel": "nu știu", "ecran": "Nu am informația asta. Pare o problemă de calcul pe care nu știu să o rezolv. Împarte-o în pași mai scurți.", "asteptat": "30 s"}
+{"id": "q1-10#1", "intrebare": "Un biciclist pleacă cu 15 km/h, iar după 2 ore pleacă după el o mașină cu 60 km/h. După cât timp îl ajunge?", "fel": "calcul", "ecran": "0,5 h", "asteptat": "40 min"}
+{"id": "q1-11#1", "intrebare": "Mama are 36 de ani și fiica 8. Peste câți ani mama va avea de 3 ori vârsta fiicei?", "fel": "calcul", "ecran": "Peste 6 ani", "asteptat": "6"}
+{"id": "q1-12#1", "intrebare": "Suma vârstelor a doi frați este 27, iar unul e cu 5 ani mai mare. Ce vârste au?", "fel": "nu știu", "ecran": "Nu am informația asta.", "asteptat": "11 și 16"}
+{"id": "q1-13#1", "intrebare": "Un bazin se umple cu un robinet în 6 ore și se golește prin altul în 9 ore. În cât timp se umple dacă sunt deschise amândouă?", "fel": "calcul", "ecran": "18 h", "asteptat": "18 ore"}
+{"id": "q1-14#1", "intrebare": "Ana face o lucrare în 12 zile, Bogdan în 6. În cât timp o termină împreună?", "fel": "nu știu", "ecran": "Nu am informația asta. Pare o problemă de calcul pe care nu știu să o rezolv. Împarte-o în pași mai scurți.", "asteptat": "4 zile"}
+{"id": "q1-15#1", "intrebare": "8 muncitori fac un gard în 6 zile. Câți muncitori trebuie ca să fie gata în 4 zile?", "fel": "mesaj", "ecran": "Nu sunt sigur că pot rezolva problema asta: nu am știut ce să fac cu 6 zile. Împarte-o în pași mai scurți și întreabă-mă pe rând.", "asteptat": "12"}
+{"id": "q1-16#1", "intrebare": "Amestec 200 ml soluție 30% cu 300 ml soluție 10%. Ce concentrație are amestecul?", "fel": "calcul", "ecran": "18%", "asteptat": "18%"}
+{"id": "q1-17#1", "intrebare": "La 400 g soluție de sare 15% adaug 100 g de apă. Ce concentrație are?", "fel": "calcul", "ecran": "12%", "asteptat": "12%"}
+{"id": "q1-18#1", "intrebare": "Am 30 de bancnote de 5 lei și 10 lei, în total 220 lei. Câte sunt de 10?", "fel": "calcul", "ecran": "16 de 5 lei și 14 de 10 lei", "asteptat": "14"}
+{"id": "q1-19#1", "intrebare": "Un număr mărit cu 20% dă 144. Care e numărul?", "fel": "nu știu", "ecran": "Nu am informația asta.", "asteptat": "120"}
+{"id": "q1-20#1", "intrebare": "De la 80 la 60 cu cât la sută a scăzut?", "fel": "calcul", "ecran": "25% scădere", "asteptat": "25%"}
+{"id": "q1-21#1", "intrebare": "Un magazin reduce prețul cu 20%, apoi cu încă 10%. Cât e reducerea totală?", "fel": "nu știu", "ecran": "Nu am informația asta. Merg fără internet, deci nu știu prețurile de acum.", "asteptat": "28%"}
+{"id": "q1-22#1", "intrebare": "Salariul de 4000 lei crește cu 5% în fiecare an. Cât va fi după 3 ani?", "fel": "mesaj", "ecran": "Nu sunt sigur că pot rezolva problema asta: nu am știut ce să fac cu 3 ani. Împarte-o în pași mai scurți și întreabă-mă pe rând.", "asteptat": "4630,5"}
+{"id": "q1-23#1", "intrebare": "Depun 5000 lei cu dobândă compusă 6% pe an. Cât am după 2 ani?", "fel": "calcul", "ecran": "5618 lei", "asteptat": "5618"}
+{"id": "q1-24#1", "intrebare": "Triplul unui număr minus 7 este 20. Care e numărul?", "fel": "nu știu", "ecran": "Nu am informația asta.", "asteptat": "9"}
+{"id": "q1-25#1", "intrebare": "Găsește două numere cu suma 45 și diferența 9", "fel": "calcul", "ecran": "27 și 18", "asteptat": "27 și 18"}
+{"id": "q1-26#1", "intrebare": "Produsul a două numere consecutive este 132. Care sunt?", "fel": "nu știu", "ecran": "Nu am informația asta.", "asteptat": "11 și 12"}
+{"id": "q1-27#1", "intrebare": "Lungimea unui dreptunghi e cu 4 cm mai mare decât lățimea, iar perimetrul e 40 cm. Cât e aria?", "fel": "calcul", "ecran": "160 cm²", "asteptat": "96"}
+{"id": "q1-28#1", "intrebare": "Rezolvă ecuația 3^(2x-1) = 27", "fel": "calcul", "ecran": "x = 2", "asteptat": "2"}
+{"id": "q1-29#1", "intrebare": "Rezolvă ecuația log3(x) + log3(x-2) = 1", "fel": "calcul", "ecran": "x = 3", "asteptat": "3"}
+{"id": "q1-30#1", "intrebare": "Rezolvă ecuația lg(x+1) = 2", "fel": "calcul", "ecran": "x = 99", "asteptat": "99"}
+{"id": "q1-31#1", "intrebare": "Rezolvă ecuația |x - 3| = 2x", "fel": "calcul", "ecran": "x = 1", "asteptat": "1"}
+{"id": "q1-32#1", "intrebare": "Rezolvă ecuația √(2x+1) = 3", "fel": "calcul", "ecran": "x = 4", "asteptat": "4"}
+{"id": "q1-33#1", "intrebare": "Rezolvă inecuația 2x - 5 ≤ 3", "fel": "calcul", "ecran": "x ∈ (−∞; 4]", "asteptat": "x ≤ 4"}
+{"id": "q1-34#1", "intrebare": "Rezolvă inecuația |x| < 3", "fel": "calcul", "ecran": "x ∈ (−3; 3)", "asteptat": "-3..3"}
+{"id": "q1-35#1", "intrebare": "Rezolvă inecuația x² - 5x + 6 ≤ 0", "fel": "calcul", "ecran": "x ∈ [2; 3]", "asteptat": "[2,3]"}
+{"id": "q1-36#1", "intrebare": "Rezolvă ecuația cos x = 0 în [0, 2π]", "fel": "calcul", "ecran": "x = π/2 și x = 3π/2", "asteptat": "π/2, 3π/2"}
+{"id": "q1-37#1", "intrebare": "Rezolvă ecuația 2 sin x = 1", "fel": "calcul", "ecran": "x = (−1)ᵏ·(π/2) + kπ, k întreg", "asteptat": "(-1)^k π/6+kπ"}
+{"id": "q1-38#1", "intrebare": "Rezolvă sistemul 2x + 3y = 12, x - y = 1", "fel": "calcul", "ecran": "x = 3, y = 2", "asteptat": "3, 2"}
+{"id": "q1-39#1", "intrebare": "Pentru ce m funcția f(x) = x² + mx + 4 are o singură rădăcină?", "fel": "nu știu", "ecran": "Nu am informația asta.", "asteptat": "±4"}
+{"id": "q1-40#1", "intrebare": "Suma și produsul rădăcinilor ecuației 2x² - 8x + 6 = 0", "fel": "calcul", "ecran": "3", "asteptat": "4 și 3"}
+{"id": "q1-41#1", "intrebare": "Dacă x1 și x2 sunt soluțiile ecuației x² - 5x + 6 = 0, cât e x1² + x2²?", "fel": "calcul", "ecran": "x₁ = 2, x₂ = 3", "asteptat": "13"}
+{"id": "q1-42#1", "intrebare": "Vârful parabolei y = x² - 6x + 5", "fel": "sursă", "ecran": "Care este abscisa vârfului pentru f(x) = x² - 6x + 1?\n3. -b/(2a) = 6/2.\nSe confundă minimul funcției, care este y_V, cu punctul în care se atinge, x_V.", "asteptat": "(3,-4)"}
+{"id": "q1-43#1", "intrebare": "Imaginea funcției f(x) = x² - 4x + 1", "fel": "sursă", "ecran": "f(x) = x² - 4x + 3. a = 1 > 0, deci are minim. x_V = 4/2 = 2. y_V = f(2) = 4 - 8 + 3 = -1.", "asteptat": "[-3,∞)"}
+{"id": "q1-44#1", "intrebare": "Domeniul maxim al funcției f(x) = √(x-2)", "fel": "calcul", "ecran": "Nu are puncte de extrem", "asteptat": "[2,∞)"}
+{"id": "q1-45#1", "intrebare": "Este funcția f(x) = x³ + x impară?", "fel": "sursă", "ecran": "Funcția impară are graficul simetric față de origine, de exemplu x³.\nO funcție este pară dacă f(-x) = f(x) și impară dacă f(-x) = -f(x).", "asteptat": "da"}
+{"id": "q1-46#1", "intrebare": "Derivata lui sin(3x)", "fel": "calcul", "ecran": "3cos(3x)", "asteptat": "3cos3x"}
+{"id": "q1-47#1", "intrebare": "Derivata lui ln(x² + 1)", "fel": "calcul", "ecran": "2x/(x² + 1)", "asteptat": "2x/(x²+1)"}
+{"id": "q1-48#1", "intrebare": "Derivata a doua a lui x⁴ - 2x", "fel": "sursă", "ecran": "Derivata produsului nu este produsul derivatelor. La funcții compuse se uită derivata funcției din interior: (sin 2x)' = 2cos 2x.", "asteptat": "12x²"}
+{"id": "q1-49#1", "intrebare": "Ecuația tangentei la graficul lui f(x) = x² în x = 3", "fel": "calcul", "ecran": "9", "asteptat": "y=6x-9"}
+{"id": "q1-50#1", "intrebare": "Limita când x tinde la 0 din sin(5x)/x", "fel": "calcul", "ecran": "5", "asteptat": "5"}
+{"id": "q1-51#1", "intrebare": "Limita când x tinde la infinit din (3x²+1)/(2x²-x)", "fel": "calcul", "ecran": "3/2 ≈ 1,5", "asteptat": "3/2"}
+{"id": "q1-52#1", "intrebare": "Integrala din 2x·e^(x²)", "fel": "sursă", "ecran": "∫ de la 1 la 3 din (2x + 1) dx. Primitiva F(x) = x² + x. F(3) - F(1) = 12 - 2 = 10.", "asteptat": "e^(x²)+C"}
+{"id": "q1-53#1", "intrebare": "Integrala de la 1 la e din ln x", "fel": "calcul", "ecran": "1", "asteptat": "1"}
+{"id": "q1-54#1", "intrebare": "Aria dintre graficul f(x) = x², axa Ox, x = 0 și x = 3", "fel": "sursă", "ecran": "Rotim f(x) = x, pe [0, 3], în jurul axei Ox. V = π∫ de la 0 la 3 din x² dx = π·27/3 = 9π.\nAria dintre grafice: A = ∫[a,b] |f(x) - g(x)| dx", "asteptat": "9"}
+{"id": "q1-55#1", "intrebare": "Asimptota oblică a funcției f(x) = (x²+1)/(x-1)", "fel": "calcul", "ecran": "x = 1 (verticală); y = x + 1 (oblică)", "asteptat": "y=x+1"}
+{"id": "q1-56#1", "intrebare": "Determinantul matricei (1,2;3,4)", "fel": "calcul", "ecran": "−2", "asteptat": "-2"}
+{"id": "q1-57#1", "intrebare": "Inversa matricei (2,1;1,1)", "fel": "sursă", "ecran": "A⁻¹ = (1/det A)·A* Ordinul 2: A⁻¹ are liniile (d, -b) și (-c, a), împărțite la ad - bc Kronecker-Capelli: sistemul este compatibil dacă rangul matricei este egal cu rangul matricei extinse", "asteptat": "(1,-1;-1,2)"}
+{"id": "q1-58#1", "intrebare": "Modulul numărului complex 3 - 4i", "fel": "calcul", "ecran": "5", "asteptat": "5"}
+{"id": "q1-59#1", "intrebare": "Cât e (2+i)(3-i)?", "fel": "calcul", "ecran": "7 + i", "asteptat": "7+i"}
+{"id": "q1-60#1", "intrebare": "Conjugatul lui 5 - 2i", "fel": "sursă", "ecran": "Calculăm (1 + 2i)/(1 - i). Amplificăm cu conjugatul numitorului, 1 + i. (1 + 2i)(1 + i) = 1 + i + 2i + 2i² = -1 + 3i.", "asteptat": "5+2i"}
+{"id": "q1-61#1", "intrebare": "Distanța dintre punctele A(1,2) și B(4,6)", "fel": "calcul", "ecran": "5", "asteptat": "5"}
+{"id": "q1-62#1", "intrebare": "Mijlocul segmentului A(2,3), B(6,9)", "fel": "calcul", "ecran": "(4; 6)", "asteptat": "(4,6)"}
+{"id": "q1-63#1", "intrebare": "Ecuația dreptei prin A(1,2) și B(3,6)", "fel": "calcul", "ecran": "y = 2x", "asteptat": "y=2x"}
+{"id": "q1-64#1", "intrebare": "Panta dreptei 2x - 3y + 6 = 0", "fel": "nesigur", "ecran": "Nu am un răspuns sigur. Cel mai apropiat text pe care îl am spune:\nx + y + z = 3; x + 2y + 3z = 6; 2x + 3y + 4z = 9.", "asteptat": "2/3"}
+{"id": "q1-65#1", "intrebare": "Distanța de la punctul (1,1) la dreapta 3x + 4y - 2 = 0", "fel": "calcul", "ecran": "1", "asteptat": "1"}
+{"id": "q1-66#1", "intrebare": "Aria triunghiului cu vârfurile A(0,0), B(4,0), C(0,3)", "fel": "sursă", "ecran": "A(0, 0), B(4, 0), C(1, 3): aria = ½·|0 + 4·3 + 1·0| = 6. Mijlocul lui BC este (2,5; 1,5).\nCu coordonatele punctelor afli distanța prin teorema lui Pitagora, mijlocul prin media coordonatelor și aria triunghiului printr-un determinant.", "asteptat": "6"}
+{"id": "q1-67#1", "intrebare": "Triunghi cu laturile 13, 14, 15. Cât e aria?", "fel": "calcul", "ecran": "84", "asteptat": "84"}
+{"id": "q1-68#1", "intrebare": "Un triunghi dreptunghic are catetele 9 și 12. Cât e înălțimea din unghiul drept?", "fel": "sursă", "ecran": "Teorema înălțimii: pătratul înălțimii din unghiul drept este produsul proiecțiilor catetelor pe ipotenuză.\nÎn triunghiul dreptunghic, sinusul unui unghi ascuțit este cateta opusă împărțită la ipotenuză, cosinusul este cateta alăturată împărțită la ipotenuză, iar tangenta este raportul catetelor.\nCateta opusă unghiului de 30° este jumătate din ipotenuză, nu din cealaltă catetă.", "asteptat": "7,2"}
+{"id": "q1-69#1", "intrebare": "Raza cercului înscris în triunghiul cu laturile 3, 4, 5", "fel": "sursă", "ecran": "R este raza cercului circumscris, r este raza cercului înscris, p este semiperimetrul.\nÎn orice triunghi, a/sin A = b/sin B = c/sin C = 2R și a² = b² + c² - 2bc cos A. Cu ele aflăm laturi și unghiuri care lipsesc.", "asteptat": "1"}
+{"id": "q1-70#1", "intrebare": "Raza cercului circumscris unui triunghi dreptunghic cu ipotenuza 10", "fel": "nesigur", "ecran": "Nu am un răspuns sigur. Cel mai apropiat text pe care îl am spune:\nÎn triunghiul dreptunghic, sinusul unui unghi ascuțit este cateta opusă împărțită la ipotenuză, cosinusul este cateta alăturată împărțită la ipotenuză, iar tangenta este raportul catetelor.", "asteptat": "5"}
+{"id": "q1-71#1", "intrebare": "Aria unui triunghi echilateral cu latura 6", "fel": "calcul", "ecran": "9√3 ≈ 15,588", "asteptat": "9√3"}
+{"id": "q1-72#1", "intrebare": "Aria hexagonului regulat cu latura 4", "fel": "nesigur", "ecran": "Nu am un răspuns sigur. Cel mai apropiat text pe care îl am spune:\nPentru o bipiramidă hexagonală regulată cu latura a și semiînălțimea h (jumătate din distanța dintre apexuri) aria A este dată de formula:", "asteptat": "24√3"}
+{"id": "q1-73#1", "intrebare": "Volumul unui tetraedru regulat cu muchia 6", "fel": "sursă", "ecran": "Piramida regulată are ca bază un poligon regulat, iar piciorul înălțimii este în centrul bazei.\nCilindrul are volumul πr²h. Sfera are volumul 4πr³/3 și aria 4πr².", "asteptat": "18√2"}
+{"id": "q1-74#1", "intrebare": "Diagonala unui cub cu latura 5", "fel": "calcul", "ecran": "5√3 ≈ 8,66", "asteptat": "5√3"}
+{"id": "q1-75#1", "intrebare": "Volumul unei piramide cu baza un pătrat de latură 6 și înălțimea 4", "fel": "calcul", "ecran": "48", "asteptat": "48"}
+{"id": "q1-76#1", "intrebare": "Aria laterală a unui cilindru cu raza 3 și înălțimea 5", "fel": "calcul", "ecran": "30π ≈ 94,248", "asteptat": "30π"}
+{"id": "q1-77#1", "intrebare": "Câte numere de 3 cifre distincte se pot forma cu cifrele 1, 2, 3, 4, 5?", "fel": "calcul", "ecran": "60", "asteptat": "60"}
+{"id": "q1-78#1", "intrebare": "În câte moduri pot sta 5 persoane pe o bancă?", "fel": "calcul", "ecran": "120", "asteptat": "120"}
+{"id": "q1-79#1", "intrebare": "Câte echipe de 3 se pot face din 8 elevi?", "fel": "nesigur", "ecran": "Nu am un răspuns sigur. Cel mai apropiat text pe care îl am spune:\nDin 10 elevi alegem 3. Ordinea nu contează: C(10, 3) = 10·9·8/6 = 120. Dacă alegem președinte, secretar și casier, ordinea contează: A(10, 3) = 10·9·8 = 720.", "asteptat": "56"}
+{"id": "q1-80#1", "intrebare": "Coeficientul lui x² din dezvoltarea (1+x)^6", "fel": "sursă", "ecran": "Aflăm coeficientul lui x² în (x + 3)^4. T_(k+1) = C(4, k)·x^(4-k)·3^k. C(4, 2)·3² = 6·9 = 54.", "asteptat": "15"}
+{"id": "q1-81#1", "intrebare": "Arunc două zaruri. Ce probabilitate e ca suma să fie 7?", "fel": "calcul", "ecran": "1/6 ≈ 16,67%", "asteptat": "1/6"}
+{"id": "q1-82#1", "intrebare": "Extrag 2 cărți dintr-un pachet de 52. Ce probabilitate am să fie ambii ași?", "fel": "nu știu", "ecran": "Nu am informația asta.", "asteptat": "1/221"}
+{"id": "q1-83#1", "intrebare": "Probabilitatea ca un număr de două cifre să fie pătrat perfect", "fel": "nesigur", "ecran": "Nu am un răspuns sigur. Cel mai apropiat text pe care îl am spune:\nÎn matematică, un pătrat perfect, număr pătrat sau număr pătratic‎ este un număr întreg care este pătratul unui alt număr. Suma a două numere pătrate perfecte consecutive este un număr centrat pătratic.", "asteptat": "1/15"}
+{"id": "q1-84#1", "intrebare": "Primul termen 4, rația 3. Cât e a20?", "fel": "nu știu", "ecran": "Nu am informația asta.", "asteptat": "61"}
+{"id": "q1-85#1", "intrebare": "Progresie geometrică b1 = 2, q = 3. Cât e b5?", "fel": "calcul", "ecran": "162", "asteptat": "162"}
+{"id": "q1-86#1", "intrebare": "Suma primilor 20 de termeni ai progresiei aritmetice cu a1 = 3 și r = 2", "fel": "calcul", "ecran": "S = 440", "asteptat": "440"}
+{"id": "q1-87#1", "intrebare": "Suma tuturor numerelor pare de la 2 la 100", "fel": "calcul", "ecran": "2550", "asteptat": "2550"}
+{"id": "q1-88#1", "intrebare": "Ultima cifră a lui 7^2023", "fel": "calcul", "ecran": "3", "asteptat": "3"}
+{"id": "q1-89#1", "intrebare": "Câte cifre are 2^30?", "fel": "sursă", "ecran": "MECIPT: Cei 30 de biți ai mantisei corespundeau unui număr de 30 2 = 9,03 ≈ 9 cifre zecimale, de aceea numerele erau introduse cu 10 cifre zecimale, prima fiind semnul, iar celelalte nouă mantisa.", "asteptat": "10"}
+{"id": "q1-90#1", "intrebare": "Transformă 45 din baza 10 în baza 2", "fel": "calcul", "ecran": "101101", "asteptat": "101101"}
+{"id": "q1-91#1", "intrebare": "Cât e 101101 în baza 2 convertit în baza 10?", "fel": "calcul", "ecran": "45", "asteptat": "45"}
+{"id": "q2-1#1", "intrebare": "O mașină de 800 kg accelerează cu 2 m/s². Ce forță o împinge?", "fel": "calcul", "ecran": "F = 1600 N", "asteptat": "1600 N"}
+{"id": "q2-2#1", "intrebare": "Un corp de 10 kg e pe un plan înclinat de 30° fără frecare. Ce accelerație are? g = 10", "fel": "nesigur", "ecran": "Nu am un răspuns sigur. Cel mai apropiat text pe care îl am spune:\nFrecarea la alunecare nu depinde de aria de contact, la corpuri obișnuite. Pe plan înclinat, apăsarea nu este m·g, ci m·g·cos α.", "asteptat": "5"}
+{"id": "q2-3#1", "intrebare": "Pe un corp de 4 kg acționează 30 N spre dreapta și 10 N spre stânga. Ce accelerație are?", "fel": "mesaj", "ecran": "Nu sunt sigur că pot rezolva problema asta: nu am știut ce să fac cu 10 N. Împarte-o în pași mai scurți și întreabă-mă pe rând.", "asteptat": "5"}
+{"id": "q2-4#1", "intrebare": "Un corp de 2 kg are coeficientul de frecare 0,2. Cât e forța de frecare? g = 10", "fel": "sursă", "ecran": "O ladă de 2 kg alunecă pe orizontală, cu μ = 0,3 și g = 10 m/s². N = 2 · 10 = 20 N; Ff = 0,3 · 20 = 6 N.\nFrecarea la alunecare apare când corpul se mișcă pe suprafață.", "asteptat": "4 N"}
+{"id": "q2-5#1", "intrebare": "O mașină trece de la 0 la 108 km/h în 10 s. Ce accelerație are?", "fel": "calcul", "ecran": "a = 3 m/s²", "asteptat": "3"}
+{"id": "q2-6#1", "intrebare": "O mașină frânează de la 20 m/s cu 4 m/s². Ce distanță parcurge până se oprește?", "fel": "nesigur", "ecran": "Nu am un răspuns sigur. Cel mai apropiat text pe care îl am spune:\nO mașină pornește din repaus cu a = 2 m/s². Ce viteză și ce distanță are după 5 s?", "asteptat": "50 m"}
+{"id": "q2-7#1", "intrebare": "Arunc o minge în sus cu 20 m/s. La ce înălțime ajunge? g = 10", "fel": "nu știu", "ecran": "Nu am informația asta.", "asteptat": "20 m"}
+{"id": "q2-8#1", "intrebare": "Un corp cade 3 s. Ce viteză are? g = 10", "fel": "calcul", "ecran": "h = 45 m, v = 30 m/s", "asteptat": "30 m/s"}
+{"id": "q2-9#1", "intrebare": "Ce lucru mecanic face o forță de 50 N pe 8 m?", "fel": "calcul", "ecran": "400 J", "asteptat": "400 J"}
+{"id": "q2-10#1", "intrebare": "O macara ridică 500 kg la 12 m în 20 s. Ce putere are? g = 10", "fel": "nu știu", "ecran": "Nu am informația asta.", "asteptat": "3000 W"}
+{"id": "q2-11#1", "intrebare": "Ce energie potențială are un corp de 3 kg la 5 m? g = 10", "fel": "calcul", "ecran": "150 J", "asteptat": "150 J"}
+{"id": "q2-12#1", "intrebare": "Ce presiune face o ladă de 600 N pe 0,5 m²?", "fel": "calcul", "ecran": "1200 Pa", "asteptat": "1200 Pa"}
+{"id": "q2-13#1", "intrebare": "Ce presiune e la 10 m adâncime în apă? g = 10", "fel": "calcul", "ecran": "≈ 100 kPa", "asteptat": "100000 Pa"}
+{"id": "q2-14#1", "intrebare": "Densitatea unui corp de 540 g cu volumul 200 cm³", "fel": "calcul", "ecran": "2700 kg/m³ = 2,7 g/cm³", "asteptat": "2,7"}
+{"id": "q2-15#1", "intrebare": "Ce masă are 2 l de ulei cu densitatea 0,9 kg/l?", "fel": "sursă", "ecran": "Densitatea apei este aproximativ 1000 kg/m³, adică 1 g/cm³.\nMasa și volumul depind de cantitate, densitatea depinde de substanță.", "asteptat": "1,8 kg"}
+{"id": "q2-16#1", "intrebare": "Un pendul de 1 m ce perioadă are?", "fel": "calcul", "ecran": "T ≈ 2,006 s", "asteptat": "2 s"}
+{"id": "q2-17#1", "intrebare": "O undă are frecvența 50 Hz și viteza 340 m/s. Ce lungime de undă are?", "fel": "calcul", "ecran": "6,8 m", "asteptat": "6,8 m"}
+{"id": "q2-18#1", "intrebare": "O undă radio are frecvența 100 MHz. Ce lungime de undă are?", "fel": "calcul", "ecran": "2,998 m", "asteptat": "3 m"}
+{"id": "q2-19#1", "intrebare": "Ce energie are un foton cu frecvența 5·10^14 Hz?", "fel": "nu știu", "ecran": "Nu am informația asta.", "asteptat": "3,3e-19"}
+{"id": "q2-20#1", "intrebare": "Un rezistor de 20 ohmi e legat la 10 V. Ce curent trece?", "fel": "calcul", "ecran": "I = 0,5 A", "asteptat": "0,5 A"}
+{"id": "q2-21#1", "intrebare": "Două rezistoare de 6 și 3 ohmi în paralel. Ce rezistență echivalentă au?", "fel": "calcul", "ecran": "2 Ω", "asteptat": "2"}
+{"id": "q2-22#1", "intrebare": "Rezistoare de 2, 3 și 6 ohmi în paralel", "fel": "calcul", "ecran": "1 Ω", "asteptat": "1"}
+{"id": "q2-23#1", "intrebare": "Rezistoare de 4 și 6 ohmi în serie la 20 V. Ce curent trece?", "fel": "sursă", "ecran": "Curentul electric este mișcarea ordonată a purtătorilor de sarcină. Legea lui Ohm spune că I = U/R. La legarea în serie rezistențele se adună, la legarea în paralel se adună inversele lor.\nIntensitatea I este sarcina care trece într-o secundă; unitatea este amperul (A).", "asteptat": "2 A"}
+{"id": "q2-24#1", "intrebare": "Un bec de 60 W merge 5 ore. Câți kWh consumă?", "fel": "calcul", "ecran": "0,3 kWh", "asteptat": "0,3"}
+{"id": "q2-25#1", "intrebare": "Un radiator de 1500 W merge 4 ore pe zi, 30 de zile, la 0,8 lei/kWh. Cât plătesc?", "fel": "calcul", "ecran": "144 lei", "asteptat": "144"}
+{"id": "q2-26#1", "intrebare": "Ce putere disipă un rezistor de 10 ohmi prin care trec 3 A?", "fel": "calcul", "ecran": "P = 90 W", "asteptat": "90 W"}
+{"id": "q2-27#1", "intrebare": "O baterie cu 12 V și rezistența internă 1 ohm alimentează un rezistor de 5 ohmi. Ce curent trece?", "fel": "calcul", "ecran": "60 V", "asteptat": "2 A"}
+{"id": "q2-28#1", "intrebare": "Câtă căldură trebuie ca să încălzesc 2 kg de apă cu 30 de grade? c = 4200", "fel": "sursă", "ecran": "Câtă căldură încălzește 2 kg de apă cu 10 °C? Pentru apă c ≈ 4200 J/(kg·°C). Q = 2·4200·10 = 84.000 J.", "asteptat": "252000 J"}
+{"id": "q2-29#1", "intrebare": "O lentilă convergentă cu f = 10 cm are obiectul la 15 cm. Cât e mărirea?", "fel": "sursă", "ecran": "n = c/v, c ≈ 3·10⁸ m/s Mărirea: β = y2/y1 = x2/x1 Convergența: C = 1/f\nLentila convergentă strânge razele, cea divergentă le împrăștie.", "asteptat": "2"}
+{"id": "q2-30#1", "intrebare": "Ce convergență are o lentilă cu distanța focală 50 cm?", "fel": "sursă", "ecran": "O lentilă convergentă are distanța focală de 25 cm.", "asteptat": "2 dioptrii"}
+{"id": "q2-31#1", "intrebare": "Raza de lumină cade la 30° din aer în apă cu n = 1,33. Ce unghi de refracție are?", "fel": "calcul", "ecran": "r ≈ 22,1°", "asteptat": "22"}
+{"id": "q2-32#1", "intrebare": "Un gaz ocupă 6 l la 2 atm. Ce volum are la 3 atm la aceeași temperatură?", "fel": "mesaj", "ecran": "Nu sunt sigur că pot rezolva problema asta: nu am știut ce să fac cu 2 atm. Împarte-o în pași mai scurți și întreabă-mă pe rând.", "asteptat": "4 l"}
+{"id": "q2-33#1", "intrebare": "Un gaz la 300 K ocupă 3 l. Ce volum are la 400 K la presiune constantă?", "fel": "calcul", "ecran": "4 l", "asteptat": "4 l"}
+{"id": "q2-34#1", "intrebare": "Randamentul unei mașini Carnot între 600 K și 300 K", "fel": "calcul", "ecran": "50%", "asteptat": "50%"}
+{"id": "q2-35#1", "intrebare": "Ce volum ocupă 3 moli de gaz în condiții normale?", "fel": "calcul", "ecran": "≈ 67,2 l", "asteptat": "67,2"}
+{"id": "q2-36#1", "intrebare": "Câți moli sunt în 88 g de CO2?", "fel": "calcul", "ecran": "2 mol", "asteptat": "2"}
+{"id": "q2-37#1", "intrebare": "Masa molară a acidului sulfuric", "fel": "nu știu", "ecran": "Nu am informația asta.", "asteptat": "98"}
+{"id": "q2-38#1", "intrebare": "Câte grame de NaOH trebuie pentru 500 ml soluție 0,2 M?", "fel": "calcul", "ecran": "4 g NaOH", "asteptat": "4 g"}
+{"id": "q2-39#1", "intrebare": "Procentul de carbon în CO2", "fel": "sursă", "ecran": "Cu cât a crescut concentrația de CO₂, în procente, de la 280 la 420 ppm? (420 - 280)/280 = 0,5, adică 50%.\nPrincipalele gaze cu efect de seră sunt vaporii de apă, dioxidul de carbon, metanul și protoxidul de azot.", "asteptat": "27,3"}
+{"id": "q2-40#1", "intrebare": "Echilibrează Al + HCl → AlCl3 + H2", "fel": "calcul", "ecran": "2 Al + 6 HCl → 2 AlCl₃ + 3 H₂", "asteptat": "2,6,2,3"}
+{"id": "q2-41#1", "intrebare": "Echilibrează KMnO4 → K2MnO4 + MnO2 + O2", "fel": "calcul", "ecran": "2 KMnO₄ → K₂MnO₄ + MnO₂ + O₂", "asteptat": "2,1,1,1"}
+{"id": "q2-42#1", "intrebare": "Ce masă de CO2 rezultă din arderea a 32 g de metan?", "fel": "calcul", "ecran": "88 g CO₂", "asteptat": "88 g"}
+{"id": "q2-43#1", "intrebare": "Câte grame de CaO se obțin din 200 g de CaCO3?", "fel": "nu știu", "ecran": "Nu am informația asta. Pare o problemă de calcul pe care nu știu să o rezolv. Împarte-o în pași mai scurți.", "asteptat": "112"}
+{"id": "q2-44#1", "intrebare": "Ce pH are HCl 0,01 M?", "fel": "calcul", "ecran": "pH = 2", "asteptat": "2"}
+{"id": "q2-45#1", "intrebare": "O soluție are pH 3. Ce concentrație de H+ are?", "fel": "sursă", "ecran": "Acizii cedează protoni H⁺, bazele acceptă protoni. pH-ul arată aciditatea: sub 7 soluția este acidă, la 7 este neutră, peste 7 este bazică. Un acid și o bază reacționează și formează sare și apă.\nO diferență de o unitate de pH înseamnă o concentrație de 10 ori mai mare.", "asteptat": "0,001"}
+{"id": "q2-46#1", "intrebare": "Dizolv 20 g sare în 180 g apă. Ce concentrație are?", "fel": "calcul", "ecran": "10%", "asteptat": "10%"}
+{"id": "q2-47#1", "intrebare": "Câte grame de zahăr sunt în 250 g sirop 60%?", "fel": "nesigur", "ecran": "Nu am un răspuns sigur. Cel mai apropiat text pe care îl am spune:\nO soluție este un amestec omogen de solvent și substanță dizolvată (solvat). Concentrația procentuală de masă arată câte grame de solvat sunt în 100 g de soluție.\nDizolvarea zahărului nu este topire: topirea cere căldură, nu solvent.", "asteptat": "150"}
+{"id": "q2-48#1", "intrebare": "Câți electroni are ionul Cl-?", "fel": "nesigur", "ecran": "Nu am un răspuns sigur. Cel mai apropiat text pe care îl am spune:\nLigandul este o moleculă sau un ion care donează o pereche de electroni: NH₃, H₂O, CN⁻, Cl⁻, OH⁻.", "asteptat": "18"}
+{"id": "q2-49#1", "intrebare": "Câți neutroni are Na cu A = 23?", "fel": "nesigur", "ecran": "Nu am un răspuns sigur. Cel mai apropiat text pe care îl am spune:\nFiecare element are un simbol: H, O, C, N, Na, Fe. Formula chimică arată ce atomi și câți sunt într-o substanță: H2O are doi atomi de hidrogen și unul de oxigen. Formula se scrie folosind valențele elementelor.", "asteptat": "12"}
+{"id": "q2-50#1", "intrebare": "Timp de înjumătățire 8 zile. Cât rămâne din 80 g după 24 de zile?", "fel": "calcul", "ecran": "10 g, adică 1/8 (12,5%)", "asteptat": "10 g"}
+{"id": "q2-51#1", "intrebare": "Dau 50 lei pentru 3 sucuri de 7,50 lei. Ce rest primesc?", "fel": "calcul", "ecran": "42,50 lei", "asteptat": "27,5"}
+{"id": "q2-52#1", "intrebare": "Am 100 lei. Cumpăr 2 kg de mere cu 6 lei kg și 1,5 kg de carne cu 30 lei kg. Cât îmi rămâne?", "fel": "mesaj", "ecran": "Nu sunt sigur că pot rezolva problema asta: nu am știut ce să fac cu 2 kg și 1,5 kg. Împarte-o în pași mai scurți și întreabă-mă pe rând.", "asteptat": "43"}
+{"id": "q2-53#1", "intrebare": "Benzina e 7,20 lei litrul și mașina consumă 6,5 l la 100 km. Cât mă costă 250 km?", "fel": "calcul", "ecran": "117 lei", "asteptat": "117"}
+{"id": "q2-54#1", "intrebare": "Merg 8 km în 1h 40min. Ce viteză medie am?", "fel": "calcul", "ecran": "4,8 km/h", "asteptat": "4,8"}
+{"id": "q2-55#1", "intrebare": "Conduc 2 ore cu 90 km/h și 1 oră cu 60 km/h. Ce viteză medie am?", "fel": "calcul", "ecran": "80 km/h", "asteptat": "80"}
+{"id": "q2-56#1", "intrebare": "Filmul începe la 19:45 și ține 128 de minute. La ce oră se termină?", "fel": "calcul", "ecran": "La 21:53", "asteptat": "21:53"}
+{"id": "q2-57#1", "intrebare": "Mă culc la 23:15 și mă trezesc la 6:40. Cât dorm?", "fel": "calcul", "ecran": "7 h 25 min", "asteptat": "7h25"}
+{"id": "q2-58#1", "intrebare": "Rețeta e pentru 4 persoane și cere 300 g făină. Cât îmi trebuie pentru 10?", "fel": "calcul", "ecran": "750 g faina", "asteptat": "750"}
+{"id": "q2-59#1", "intrebare": "Un pachet de 6 beri e 27 lei, iar una singură 5 lei. Cât economisesc la pachet?", "fel": "calcul", "ecran": "1,111 beri", "asteptat": "3"}
+{"id": "q2-60#1", "intrebare": "500 g cașcaval costă 24 lei, 800 g costă 36 lei. Care e mai ieftin?", "fel": "calcul", "ecran": "Mai ieftin: 800 g la 36 lei", "asteptat": "800 g"}
+{"id": "q2-61#1", "intrebare": "Am note 7, 9, 8, 10. Ce medie am?", "fel": "calcul", "ecran": "8,5", "asteptat": "8,5"}
+{"id": "q2-62#1", "intrebare": "Am media 8 din 4 note. Ce notă îmi trebuie ca să am 8,40?", "fel": "calcul", "ecran": "Nota 10", "asteptat": "10"}
+{"id": "q2-63#1", "intrebare": "Câte săptămâni are un an bisect?", "fel": "sursă", "ecran": "Dobânda anuală efectivă: În scopul acestui calcul, se presupune că un an are 365 de zile (366 de zile pentru anii bisecți), 52 de săptămâni sau 12 luni egale.", "asteptat": "52 și 2 zile"}
+{"id": "q2-64#1", "intrebare": "Cât e 5 euro în lei dacă un euro e 5,08 lei?", "fel": "calcul", "ecran": "25,40 lei", "asteptat": "25,4"}
+{"id": "q2-65#1", "intrebare": "Am 60 kg și 1,70 m. Ce indice de masă corporală am?", "fel": "calcul", "ecran": "IMC ≈ 20,8, greutate normală", "asteptat": "20,8"}
+{"id": "q2-66#1", "intrebare": "Un film de 4,5 GB se descarcă cu 100 Mbps. Cât durează?", "fel": "calcul", "ecran": "≈ 6 min", "asteptat": "6 min"}
+{"id": "q2-67#1", "intrebare": "Pe o hartă 1:25000 două puncte sunt la 6 cm. Ce distanță e în realitate?", "fel": "calcul", "ecran": "1,5 km", "asteptat": "1,5 km"}
+{"id": "q2-68#1", "intrebare": "Câte plăci de 30x30 cm trebuie pentru o baie de 3 m pe 2,4 m?", "fel": "calcul", "ecran": "80 de plăci", "asteptat": "80"}
+{"id": "q2-69#1", "intrebare": "Câtă vopsea îmi trebuie pentru 36 m² dacă un litru acoperă 9 m² și dau două straturi?", "fel": "calcul", "ecran": "8 l", "asteptat": "8 l"}
+{"id": "q2-70#1", "intrebare": "Un teren are 2,5 hectare. Câți metri pătrați are?", "fel": "sursă", "ecran": "Perimetrul este suma laturilor și se măsoară în metri. Aria arată câtă suprafață ocupă figura și se măsoară în metri pătrați. Dreptunghi: P = 2(L + l), A = L · l.", "asteptat": "25000"}
+{"id": "q2-71#1", "intrebare": "Un robinet picură 5 ml pe minut. Cât pierde într-o zi?", "fel": "calcul", "ecran": "7200 ml", "asteptat": "7,2 l"}
+{"id": "q2-72#1", "intrebare": "Trei prieteni împart 100 lei după cât au muncit: 2, 3 și 5 ore. Cât ia fiecare?", "fel": "mesaj", "ecran": "Nu sunt sigur că pot rezolva problema asta: nu am știut ce să fac cu 5 h. Împarte-o în pași mai scurți și întreabă-mă pe rând.", "asteptat": "20,30,50"}
+{"id": "q2-73#1", "intrebare": "Cu 3 l de vopsea acopăr 24 m². Cât îmi trebuie pentru 40 m²?", "fel": "calcul", "ecran": "5 l", "asteptat": "5 l"}
+{"id": "q2-74#1", "intrebare": "Dorm 8 ore pe zi. Cât la sută din zi dorm?", "fel": "sursă", "ecran": "Recomandare: 8-10 ore pentru adolescenți, cel puțin 7 ore pentru adulți", "asteptat": "33,3"}
+{"id": "q2-75#1", "intrebare": "În clasă sunt 12 fete și 18 băieți. Ce procent sunt fete?", "fel": "calcul", "ecran": "66,7%", "asteptat": "40"}
+{"id": "q2-76#1", "intrebare": "Din 28 de elevi, 3/4 au trecut testul. Câți nu au trecut?", "fel": "nu știu", "ecran": "Nu am informația asta. Pare o problemă de calcul pe care nu știu să o rezolv. Împarte-o în pași mai scurți.", "asteptat": "7"}
+{"id": "q2-77#1", "intrebare": "O carte are 320 de pagini și citesc 40 pe zi. În cât timp o termin?", "fel": "calcul", "ecran": "8 pagini", "asteptat": "8 zile"}
+{"id": "q2-78#1", "intrebare": "Citesc 25 de pagini pe zi și mai am 180. În câte zile termin?", "fel": "calcul", "ecran": "8 zile", "asteptat": "8"}
+{"id": "q2-79#1", "intrebare": "Am economisit 350 lei din 1400. Cât la sută?", "fel": "nu știu", "ecran": "Nu am informația asta. Pare o problemă de calcul pe care nu știu să o rezolv. Împarte-o în pași mai scurți.", "asteptat": "25"}
+{"id": "q2-80#1", "intrebare": "Un produs are TVA 21% inclus și costă 121 lei. Cât e fără TVA?", "fel": "calcul", "ecran": "100 lei fără TVA", "asteptat": "100"}
+{"id": "q3-1#1", "intrebare": "Împart 940 lei invers proporțional cu 3, 5 și 8. Cât revine fiecăruia?", "fel": "calcul", "ecran": "475,95 lei, 285,57 lei, 178,48 lei", "asteptat": "~484,291,... k: 1/3+1/5+1/8=79/120"}
+{"id": "q3-2#1", "intrebare": "Un hanorac a ajuns la 153 lei după ce s-a ieftinit cu 15%. Cât era la început?", "fel": "calcul", "ecran": "180 lei", "asteptat": "180"}
+{"id": "q3-3#1", "intrebare": "Dacă merg cu vântul fac 90 km în 3 ore, iar contra vântului 90 km în 4,5 ore. Ce viteză are vântul?", "fel": "calcul", "ecran": "5 km/h", "asteptat": "5"}
+{"id": "q3-4#1", "intrebare": "Un fermier are găini și iepuri, 35 de capete și 94 de picioare. Câți iepuri are?", "fel": "nu știu", "ecran": "Nu am informația asta. Pare o problemă de calcul pe care nu știu să o rezolv. Împarte-o în pași mai scurți.", "asteptat": "12"}
+{"id": "q3-5#1", "intrebare": "Trei numere pare consecutive au suma 78. Care sunt?", "fel": "calcul", "ecran": "24, 26, 28", "asteptat": "24 26 28"}
+{"id": "q3-6#1", "intrebare": "Un tată are 44 de ani, iar fiul 14. Acum câți ani tatăl era de 4 ori mai mare?", "fel": "calcul", "ecran": "Asta a fost acum 4 ani", "asteptat": "4"}
+{"id": "q3-7#1", "intrebare": "Un robinet umple rezervorul în 3 ore, altul în 5 ore. În cât timp îl umplu împreună?", "fel": "calcul", "ecran": "1,875 ore", "asteptat": "1h52"}
+{"id": "q3-8#1", "intrebare": "Dacă 12 kg de cireșe costă 180 lei, cât costă 7 kg?", "fel": "calcul", "ecran": "105 lei", "asteptat": "105"}
+{"id": "q3-9#1", "intrebare": "Am cumpărat 4 cărți a 32 lei și 3 caiete a 8,50 lei. Cât am plătit în total?", "fel": "calcul", "ecran": "153,50 lei", "asteptat": "153,5"}
+{"id": "q3-10#1", "intrebare": "Un telefon de 1800 lei se plătește cu avans 20% și restul în 12 rate egale. Cât e rata?", "fel": "calcul", "ecran": "120 lei pe lună", "asteptat": "120"}
+{"id": "q3-11#1", "intrebare": "Prețul crește cu 30% și apoi scade cu 30%. Cu cât s-a schimbat în total?", "fel": "calcul", "ecran": "9% reducere", "asteptat": "-9%"}
+{"id": "q3-12#1", "intrebare": "Rezolvă ecuația x² - 2x - 15 = 0", "fel": "calcul", "ecran": "x₁ = −3, x₂ = 5", "asteptat": "-3, 5"}
+{"id": "q3-13#1", "intrebare": "Rezolvă ecuația 5^x = 125", "fel": "calcul", "ecran": "x = 3", "asteptat": "3"}
+{"id": "q3-14#1", "intrebare": "Rezolvă ecuația 4^x - 5·2^x + 4 = 0", "fel": "calcul", "ecran": "x₁ = 0, x₂ = 2", "asteptat": "0, 2"}
+{"id": "q3-15#1", "intrebare": "Rezolvă ecuația log2(x) = 5", "fel": "calcul", "ecran": "x = 32", "asteptat": "32"}
+{"id": "q3-16#1", "intrebare": "Rezolvă ecuația sin 2x = 1", "fel": "calcul", "ecran": "x = 1,09975", "asteptat": "π/4+kπ"}
+{"id": "q3-17#1", "intrebare": "Rezolvă ecuația tg x = √3", "fel": "calcul", "ecran": "x = π/3 + kπ, k întreg", "asteptat": "π/3+kπ"}
+{"id": "q3-18#1", "intrebare": "Rezolvă inecuația (x-2)(x+3) > 0", "fel": "calcul", "ecran": "x ∈ (−∞; −3) ∪ (2; ∞)", "asteptat": "(-∞,-3)∪(2,∞)"}
+{"id": "q3-19#1", "intrebare": "Rezolvă sistemul x + y + z = 6, x - y = 1, z = 3", "fel": "calcul", "ecran": "x = 2, y = 1, z = 3", "asteptat": "2,1,3"}
+{"id": "q3-20#1", "intrebare": "Domeniul funcției f(x) = ln(4 - x²)", "fel": "calcul", "ecran": "D = (−2; 2)", "asteptat": "(-2,2)"}
+{"id": "q3-21#1", "intrebare": "Domeniul funcției f(x) = 1/(x² - 9)", "fel": "calcul", "ecran": "D = R ∖ {−3; 3}", "asteptat": "R\\{±3}"}
+{"id": "q3-22#1", "intrebare": "Minimul funcției f(x) = x² - 8x + 20", "fel": "calcul", "ecran": "minim local în x = 4, f = 4", "asteptat": "4"}
+{"id": "q3-23#1", "intrebare": "Maximul funcției f(x) = -x² + 6x - 5", "fel": "calcul", "ecran": "maxim local în x = 3, f = 4", "asteptat": "4"}
+{"id": "q3-24#1", "intrebare": "Intervalele de monotonie ale funcției f(x) = x³ - 12x", "fel": "sursă", "ecran": "f'(x0) = 0 nu garantează un extrem: x³ în 0. Extremele pot fi și la capetele intervalului, unde f' nu este obligatoriu 0.\nSemnul primei derivate arată monotonia: f' > 0 înseamnă crescătoare, f' < 0 înseamnă descrescătoare.", "asteptat": "cresc (-∞,-2]..."}
+{"id": "q3-25#1", "intrebare": "Derivata lui (x+1)/(x-1)", "fel": "calcul", "ecran": "(x − 1 − (x + 1))/(x − 1)²", "asteptat": "-2/(x-1)²"}
+{"id": "q3-26#1", "intrebare": "Derivata lui √(x² + 1)", "fel": "calcul", "ecran": "x/√(x² + 1)", "asteptat": "x/√(x²+1)"}
+{"id": "q3-27#1", "intrebare": "Derivata lui x²·ln x", "fel": "calcul", "ecran": "2x·ln(x) + x", "asteptat": "2x ln x + x"}
+{"id": "q3-28#1", "intrebare": "Integrala din cos²x dx", "fel": "sursă", "ecran": "∫x^n dx = x^(n+1)/(n+1) + C, n ≠ -1 ∫e^x dx = e^x + C ∫1/cos²x dx = tg x + C\nIntegrala nedefinită este mulțimea tuturor primitivelor.", "asteptat": "x/2+sin2x/4"}
+{"id": "q3-29#1", "intrebare": "Integrala de la 0 la π/2 din sin x", "fel": "sursă", "ecran": "sin f = sin g: f = g + 2kπ sau f = π - g + 2kπ\narcsin a este unghiul din [-π/2, π/2] cu sinusul a. arccos a este unghiul din [0, π] cu cosinusul a. arctg a este unghiul din (-π/2, π/2) cu tangenta a.", "asteptat": "1"}
+{"id": "q3-30#1", "intrebare": "Integrala din x/(x² + 1)", "fel": "calcul", "ecran": "ln(|x² + 1|)/2 + C", "asteptat": "½ln(x²+1)"}
+{"id": "q3-31#1", "intrebare": "Limita când x tinde la 2 din (x² - 4)/(x - 2)", "fel": "calcul", "ecran": "4", "asteptat": "4"}
+{"id": "q3-32#1", "intrebare": "Limita lui (1 + 3/x)^x când x tinde la infinit", "fel": "calcul", "ecran": "≈ 20,085537", "asteptat": "e³"}
+{"id": "q3-33#1", "intrebare": "Cât este log2(8) + log2(4)?", "fel": "calcul", "ecran": "5", "asteptat": "5"}
+{"id": "q3-34#1", "intrebare": "Cât este sin 120°?", "fel": "calcul", "ecran": "0,866025", "asteptat": "√3/2"}
+{"id": "q3-35#1", "intrebare": "Cât este cos²(30°) + sin²(30°)?", "fel": "nesigur", "ecran": "Nu am un răspuns sigur. Cel mai apropiat text pe care îl am spune:\nDivizând identitatea lui Pitagora prin cos2 θ sau sin2 θ se obțin alte două identități: 1 + tan^2θ = ^2θ și 1 + ^2θ = ^2θ.", "asteptat": "1"}
+{"id": "q3-36#1", "intrebare": "C(10,3)", "fel": "sursă", "ecran": "Din 10 elevi alegem 3. Ordinea nu contează: C(10, 3) = 10·9·8/6 = 120. Dacă alegem președinte, secretar și casier, ordinea contează: A(10, 3) = 10·9·8 = 720.", "asteptat": "120"}
+{"id": "q3-37#1", "intrebare": "Câte anagrame are cuvântul BANANE?", "fel": "calcul", "ecran": "20 160", "asteptat": "180"}
+{"id": "q3-38#1", "intrebare": "Câte numere de 4 cifre distincte există?", "fel": "calcul", "ecran": "4536", "asteptat": "4536"}
+{"id": "q3-39#1", "intrebare": "Un punct M(3,4). La ce distanță e de origine?", "fel": "nesigur", "ecran": "Nu am un răspuns sigur. Cel mai apropiat text pe care îl am spune:\nDistanța de la punct la dreaptă: |a·x0 + b·y0 + c|/√(a² + b²)\nO dreaptă se scrie y = mx + n sau ax + by + c = 0, unde m este panta. Două drepte sunt paralele dacă au aceeași pantă și perpendiculare dacă produsul pantelor este -1.", "asteptat": "5"}
+{"id": "q3-40#1", "intrebare": "Ecuația cercului cu centrul (1,2) și raza 3", "fel": "nesigur", "ecran": "Nu am un răspuns sigur. Cel mai apropiat text pe care îl am spune:\nLa x² + y² - 4x + 6y = 12 formează pătratele: centrul este (2, -3), raza este 5.\nCerc: (x - x₀)² + (y - y₀)² = r²\nÎn coordonate au ecuații de gradul al doilea.", "asteptat": "(x-1)²+(y-2)²=9"}
+{"id": "q3-41#1", "intrebare": "Dreapta perpendiculară pe y = 2x + 1 prin punctul (0,3)", "fel": "sursă", "ecran": "Scriem dreapta prin A(1, 2) și B(3, 6). m = (6 - 2)/(3 - 1) = 2. y - 2 = 2(x - 1), deci y = 2x. Perpendiculara pe ea prin A are panta -1/2: y - 2 = -(x - 1)/2.\nLa pantă se păstrează aceeași ordine a punctelor sus și jos.", "asteptat": "y=-x/2+3"}
+{"id": "q3-42#1", "intrebare": "Dreptele y = 2x + 1 și y = 2x - 4 sunt paralele?", "fel": "sursă", "ecran": "Ce pantă are o dreaptă perpendiculară pe y = 2x?\n-1/2. 2·(-1/2) = -1.\nParalele: m1 = m2", "asteptat": "da"}
+{"id": "q3-43#1", "intrebare": "Produsul scalar al vectorilor (2,3) și (4,-1)", "fel": "calcul", "ecran": "5", "asteptat": "5"}
+{"id": "q3-44#1", "intrebare": "Suma cifrelor lui 2^10", "fel": "sursă", "ecran": "Ultima cifră: n % 10; fără ultima cifră: n // 10 Adăugarea cifrei c la dreapta: n * 10 + c Trecerea din baza b în baza 10: suma cifrelor înmulțite cu puterile lui b", "asteptat": "7"}
+{"id": "q3-45#1", "intrebare": "Un cub are aria totală 54. Cât e volumul?", "fel": "calcul", "ecran": "157 464", "asteptat": "27"}
+{"id": "q3-46#1", "intrebare": "Un trapez isoscel are bazele 12 și 6 și laturile neparalele 5. Cât e înălțimea?", "fel": "nu știu", "ecran": "Nu am informația asta. Pare o problemă de calcul pe care nu știu să o rezolv. Împarte-o în pași mai scurți.", "asteptat": "4"}
+{"id": "q3-47#1", "intrebare": "Un paralelipiped are dimensiunile 3, 4 și 12. Cât e diagonala?", "fel": "calcul", "ecran": "13", "asteptat": "13"}
+{"id": "q3-48#1", "intrebare": "Lungimea cercului cu raza 7", "fel": "calcul", "ecran": "14π ≈ 43,982", "asteptat": "14π"}
+{"id": "q3-49#1", "intrebare": "Aria unui sector de cerc cu raza 6 și unghiul de 60°", "fel": "calcul", "ecran": "36π ≈ 113,1", "asteptat": "6π"}
+{"id": "q3-50#1", "intrebare": "Triunghi cu unghiurile de 50° și 60°. Cât e al treilea?", "fel": "sursă", "ecran": "Un triunghi are unghiuri de 50° și 60°. Al treilea are\n70°. 180 - 110.", "asteptat": "70°"}
+{"id": "q3-51#1", "intrebare": "Un corp de 3 kg cade de la 20 m. Ce energie cinetică are jos? g = 10", "fel": "mesaj", "ecran": "Nu sunt sigur că pot rezolva problema asta fără greșeală. Împarte-o în pași mai scurți și întreabă-mă pe rând.", "asteptat": "600 J"}
+{"id": "q3-52#1", "intrebare": "Două bile de 2 kg și 3 kg au 4 m/s și 1 m/s în același sens și se ciocnesc plastic. Ce viteză au după?", "fel": "nesigur", "ecran": "Nu am un răspuns sigur. Cel mai apropiat text pe care îl am spune:\nImpulsul se adună vectorial: contează sensul vitezelor. La ciocnirea plastică nu se conservă energia cinetică, dar impulsul se conservă.\nImpulsul este o mărime vectorială, cu unitatea kg·m/s.", "asteptat": "2,2"}
+{"id": "q3-53#1", "intrebare": "Un satelit... ce viteză are Pământul în jurul Soarelui?", "fel": "sursă", "ecran": "Prima viteză cosmică este viteza unui satelit pe o orbită circulară foarte joasă, circa 7,9 km/s la Pământ.\nEa dă greutatea, ține planetele pe orbite și sateliții în jurul Pământului.", "asteptat": "~30 km/s"}
+{"id": "q3-54#1", "intrebare": "Un elevator de 600 kg urcă uniform cu 2 m/s. Ce putere are motorul? g = 10", "fel": "nu știu", "ecran": "Nu am informația asta.", "asteptat": "12000 W"}
+{"id": "q3-55#1", "intrebare": "O bobină are 400 spire... ce este inducția electromagnetică?", "fel": "nesigur", "ecran": "Nu am un răspuns sigur. Cel mai apropiat text pe care îl am spune:\nUn curent electric creează în jurul lui câmp magnetic. Invers, un flux magnetic variabil produce tensiune electrică: aceasta este inducția electromagnetică. Pe ea se bazează generatoarele și transformatoarele.", "asteptat": "def"}
+{"id": "q3-56#1", "intrebare": "Un kilowatt oră câți jouli are?", "fel": "sursă", "ecran": "La dublarea vitezei, energia cinetică crește de 4 ori, nu de 2. Kilowatt-ora este unitate de energie, nu de putere.\nLucrul mecanic arată transferul de energie prin acțiunea unei forțe; unitatea este joule (J).", "asteptat": "3,6 MJ"}
+{"id": "q3-57#1", "intrebare": "Cât e 90 km/h în m/s?", "fel": "calcul", "ecran": "25 m/s", "asteptat": "25"}
+{"id": "q3-58#1", "intrebare": "La ce temperatură fierbe apa în Fahrenheit?", "fel": "calcul", "ecran": "212 °F", "asteptat": "212"}
+{"id": "q3-59#1", "intrebare": "O soluție de 200 g conține 30 g de sare. Ce concentrație procentuală are?", "fel": "nesigur", "ecran": "Nu am un răspuns sigur. Cel mai apropiat text pe care îl am spune:\nDizolvi 25 g de sare în 175 g de apă. Ce concentrație are soluția? m_s = 25 + 175 = 200 g.", "asteptat": "15%"}
+{"id": "q3-60#1", "intrebare": "Câtă apă adaug la 300 g soluție 20% ca să ajungă la 12%?", "fel": "calcul", "ecran": "200 g de apă se adaugă", "asteptat": "200 g"}
+{"id": "q3-61#1", "intrebare": "Câte molecule sunt în 9 g de apă?", "fel": "calcul", "ecran": "≈ 3,01·10²³ molecule", "asteptat": "3,01e23"}
+{"id": "q3-62#1", "intrebare": "Ce volum de H2 rezultă din 6,5 g de zinc cu HCl în condiții normale?", "fel": "nu știu", "ecran": "Nu am informația asta.", "asteptat": "2,24 l"}
+{"id": "q3-63#1", "intrebare": "Echilibrează C3H8 + O2 → CO2 + H2O", "fel": "calcul", "ecran": "C₃H₈ + 5 O₂ → 3 CO₂ + 4 H₂O", "asteptat": "1,5,3,4"}
+{"id": "q3-64#1", "intrebare": "Ce volum ocupă 11 g de CO2 în condiții normale?", "fel": "nu știu", "ecran": "Nu am informația asta.", "asteptat": "5,6"}
+{"id": "q3-65#1", "intrebare": "Ce pH are KOH 0,01 M?", "fel": "calcul", "ecran": "pH = 12", "asteptat": "12"}
+{"id": "q3-66#1", "intrebare": "Calculează f(3) dacă f(x) = 2x² - x + 1", "fel": "calcul", "ecran": "16", "asteptat": "16 // 1 // 4x-1"}
+{"id": "q3-66#2", "intrebare": "dar f(0)?", "fel": "calcul", "ecran": "5", "asteptat": "16 // 1 // 4x-1"}
+{"id": "q3-66#3", "intrebare": "dar derivata?", "fel": "sursă", "ecran": "Derivata produsului: (fg)' = f'g + fg'\nFișa adună formulele de algebră, trigonometrie și analiză cerute la profilul matematică-informatică. Fiecare formulă are condițiile ei: numitorul nenul, logaritmul dintr-un număr pozitiv, radicalul de ordin par dintr-un număr nenegativ.", "asteptat": "16 // 1 // 4x-1"}
+{"id": "q3-67#1", "intrebare": "Cine a pictat Mona Lisa?", "fel": "sursă", "ecran": "Cine a pictat Mona Lisa?\nLeonardo da Vinci. Se află la Luvru, la Paris.", "asteptat": "Leonardo // 1452 // Amboise"}
+{"id": "q3-67#2", "intrebare": "când s-a născut?", "fel": "sursă", "ecran": "Leonardo da Vinci (n. 15 aprilie 1452, Vinci - d. 2 mai 1519, Amboise).", "asteptat": "Leonardo // 1452 // Amboise"}
+{"id": "q3-67#3", "intrebare": "unde a murit?", "fel": "sursă", "ecran": "Nicolae Leonard (n. 13 decembrie 1886, Galați – d. 24 decembrie 1928, Câmpulung).", "asteptat": "Leonardo // 1452 // Amboise"}
+{"id": "q3-68#1", "intrebare": "Cine a scris Luceafărul?", "fel": "sursă", "ecran": "„Luceafărul”: autorul este Mihai Eminescu.\n„Luceafărul” este un poem romantic publicat în 1883.", "asteptat": "Eminescu // * // 1889"}
+{"id": "q3-68#2", "intrebare": "despre ce e?", "fel": "sursă", "ecran": "Mihai Eminescu (născut Mihail Eminovici; n. 15 ianuarie 1850, Botoșani – d. 15 iunie 1889, București) a fost un poet, prozator și jurnalist român, considerat cea mai influentă personalitate din literatura română.", "asteptat": "Eminescu // * // 1889"}
+{"id": "q3-68#3", "intrebare": "când a murit autorul?", "fel": "sursă", "ecran": "Mihai Eminescu (născut Mihail Eminovici; n. 15 ianuarie 1850, Botoșani – d. 15 iunie 1889, București).", "asteptat": "Eminescu // * // 1889"}
+{"id": "q3-69#1", "intrebare": "Ce capitală are Spania?", "fel": "sursă", "ecran": "Spania\nCapitala: Madrid.", "asteptat": "Madrid // Lisabona // *"}
+{"id": "q3-69#2", "intrebare": "dar Portugalia?", "fel": "sursă", "ecran": "Portugalia\nCapitala: Lisabona.", "asteptat": "Madrid // Lisabona // *"}
+{"id": "q3-69#3", "intrebare": "câți locuitori are?", "fel": "sursă", "ecran": "În 1498, Vasco da Gama a ajuns în India și a adus prosperitate economică Portugaliei și populației ei de 1,7 milioane de locuitori, ajutând la începutul Renașterii Portugheze.", "asteptat": "Madrid // Lisabona // *"}
+{"id": "q3-70#1", "intrebare": "Cât e aria unui cerc cu raza 5?", "fel": "calcul", "ecran": "25π ≈ 78,54", "asteptat": "25π // 10π // 20π"}
+{"id": "q3-70#2", "intrebare": "dar lungimea lui?", "fel": "sursă", "ecran": "Spectrul, de la lungimi de undă mari la mici: unde radio, microunde, infraroșu, vizibil, ultraviolet, raze X, raze gamma.", "asteptat": "25π // 10π // 20π"}
+{"id": "q3-70#3", "intrebare": "dar dacă raza e 10?", "fel": "sursă", "ecran": "Spectrul, de la lungimi de undă mari la mici: unde radio, microunde, infraroșu, vizibil, ultraviolet, raze X, raze gamma.\nUn post de radio emite pe 100 MHz. λ = 3 · 10⁸ / 10⁸ = 3 m. Circuit cu L = 1 mH și C = 1 nF: √(LC) = √(10⁻¹²) = 10⁻⁶ s; T ≈ 6,28 μs; f ≈ 159 kHz.", "asteptat": "25π // 10π // 20π"}
+{"id": "q3-71#1", "intrebare": "Am 500 lei și cheltui 35%. Cât rămâne?", "fel": "calcul", "ecran": "325 lei", "asteptat": "325 // 225"}
+{"id": "q3-71#2", "intrebare": "și dacă mai cheltui 100 lei? ", "fel": "calcul", "ecran": "225", "asteptat": "325 // 225"}
+{"id": "q3-72#1", "intrebare": "Un tricou costă 60 lei. Se scumpește cu 10%. Cât costă?", "fel": "calcul", "ecran": "66 lei", "asteptat": "66 // 59,4 // *"}
+{"id": "q3-72#2", "intrebare": "apoi scade cu 10%?", "fel": "calcul", "ecran": "59,40 lei", "asteptat": "66 // 59,4 // *"}
+{"id": "q3-72#3", "intrebare": "cu cât s-a schimbat față de început?", "fel": "sursă", "ecran": "Dacă schimbările nu au început până la 13 ani la fete sau 14 la băieți, se întreabă medicul.", "asteptat": "66 // 59,4 // *"}
+{"id": "q3-73#1", "intrebare": "Ce este fotosinteza?", "fel": "sursă", "ecran": "Fotosinteza este procesul prin care plantele verzi fac substanțe organice din dioxid de carbon și apă, cu ajutorul luminii și al clorofilei. Se eliberează oxigen.", "asteptat": "* // cloroplast // *"}
+{"id": "q3-73#2", "intrebare": "unde are loc?", "fel": "sursă", "ecran": "Fotosinteza are loc în cloroplaste, mai ales în frunze.\nFotosinteza este procesul prin care plantele verzi fac substanțe organice din dioxid de carbon și apă, cu ajutorul luminii și al clorofilei. Se eliberează oxigen.", "asteptat": "* // cloroplast // *"}
+{"id": "q3-73#3", "intrebare": "dar respirația celulară?", "fel": "sursă", "ecran": "Respirația celulară aerobă are loc mai ales în mitocondrii.", "asteptat": "* // cloroplast // *"}
+{"id": "q3-74#1", "intrebare": "Rezolvă x² - 4 = 0", "fel": "calcul", "ecran": "x₁ = −2, x₂ = 2", "asteptat": "±2 // fără // *"}
+{"id": "q3-74#2", "intrebare": "dar x² + 4 = 0?", "fel": "calcul", "ecran": "Fără soluții reale", "asteptat": "±2 // fără // *"}
+{"id": "q3-74#3", "intrebare": "de ce?", "fel": "sursă", "ecran": "Împărțim la x²: 2(x² + 1/x²) - 5(x + 1/x) + 4 = 0. 2(t² - 2) - 5t + 4 = 0, adică 2t² - 5t = 0, cu t = 0 sau t = 5/2.", "asteptat": "±2 // fără // *"}
+{"id": "q3-75#1", "intrebare": "Cine a fost Ștefan cel Mare?", "fel": "sursă", "ecran": "Ștefan al III-lea (n. 1438-1439, Borzești – d. 2 iulie 1504, Suceava), supranumit Ștefan cel Mare sau, după canonizarea sa de către Biserica Ortodoxă Română, Ștefan cel Mare și Sfânt, a fost domnul (sau domnitorul) Moldovei între anii 1457 și 1504. A fost fiul lui Bogdan al II-lea, domnind timp de 47 de ani, cea mai lungă domnie din epoca medievală din Țările Române.", "asteptat": "* // 1457-1504 // otomani"}
+{"id": "q3-75#2", "intrebare": "când a domnit?", "fel": "sursă", "ecran": "Ștefan cel Mare\nDomnie: 14 aprilie 1457 – 2 iulie 1504.", "asteptat": "* // 1457-1504 // otomani"}
+{"id": "q3-75#3", "intrebare": "cu cine s-a luptat la Vaslui?", "fel": "sursă", "ecran": "A învins armata otomană la Vaslui, în 1475, a fost înfrânt la Războieni în 1476 și a păstrat ființa statului prin lupte și prin diplomație.", "asteptat": "* // 1457-1504 // otomani"}
+{"id": "q3-76#1", "intrebare": "Care e cel mai înalt munte din lume?", "fel": "sursă", "ecran": "La granița dintre Nepal și China se află cel mai înalt munte din lume, Muntele Everest (Chomolungma), care măsoară 8.848 de metri altitudine.", "asteptat": "Everest // Himalaya // 8848"}
+{"id": "q3-76#2", "intrebare": "unde se află?", "fel": "sursă", "ecran": "Nepal este un stat în sudul Asiei, în inima munților Himalaya, situat la cea mai mare altitudine și înghesuit între doi giganți India la sud și China (Tibet) la nord.", "asteptat": "Everest // Himalaya // 8848"}
+{"id": "q3-76#3", "intrebare": "ce înălțime are?", "fel": "sursă", "ecran": "La granița dintre Nepal și China se află cel mai înalt munte din lume, Muntele Everest (Chomolungma), care măsoară 8.848 de metri altitudine.", "asteptat": "Everest // Himalaya // 8848"}
+{"id": "q3-77#1", "intrebare": "Cât fac 25 ori 4?", "fel": "calcul", "ecran": "100", "asteptat": "100 // 20 // 27"}
+{"id": "q3-77#2", "intrebare": "împarte la 5", "fel": "calcul", "ecran": "20", "asteptat": "100 // 20 // 27"}
+{"id": "q3-77#3", "intrebare": "adună 7", "fel": "calcul", "ecran": "27", "asteptat": "100 // 20 // 27"}
+{"id": "q4-1#1", "intrebare": "Rezolvă ecuația |x - 3| = 5", "fel": "calcul", "ecran": "x₁ = −2, x₂ = 8", "asteptat": "-2, 8"}
+{"id": "q4-2#1", "intrebare": "Rezolvă ecuația √(x+5) = x - 1", "fel": "calcul", "ecran": "x = 4", "asteptat": "4"}
+{"id": "q4-3#1", "intrebare": "Rezolvă ecuația 3^(2x) = 81", "fel": "calcul", "ecran": "x = 2", "asteptat": "2"}
+{"id": "q4-4#1", "intrebare": "Rezolvă ecuația lg(x+1) = 2", "fel": "calcul", "ecran": "x = 99", "asteptat": "99"}
+{"id": "q4-5#1", "intrebare": "Rezolvă sistemul 3x - y = 7 și x + 2y = 7", "fel": "calcul", "ecran": "x = 3, y = 2", "asteptat": "3,2"}
+{"id": "q4-6#1", "intrebare": "Rezolvă ecuația cos x = 1/2 în [0, 2π]", "fel": "calcul", "ecran": "x = π/3 și x = 5π/3", "asteptat": "π/3,5π/3"}
+{"id": "q4-7#1", "intrebare": "Dacă sin x = 3/5 și x e în cadranul I, cât e cos x?", "fel": "sursă", "ecran": "sin x = 3/5 și x este în cadranul II. cos²x = 1 - 9/25 = 16/25, deci cos x = ±4/5. În cadranul II cosinusul este negativ: cos x = -4/5.", "asteptat": "4/5"}
+{"id": "q4-8#1", "intrebare": "Pentru ce valori ale lui m ecuația x² - 2mx + 9 = 0 are rădăcini reale?", "fel": "nu știu", "ecran": "Nu am informația asta.", "asteptat": "m≤-3 sau m≥3"}
+{"id": "q4-9#1", "intrebare": "Află a și b dacă f(x) = ax + b, f(1) = 5 și f(3) = 11", "fel": "nesigur", "ecran": "Nu am un răspuns sigur. Cel mai apropiat text pe care îl am spune:\nGraficul taie axa Oy în (0, b) și axa Ox acolo unde f(x) = 0.\nUn taxi costă 3 lei pornirea și 2,5 lei kilometrul. f(x) = 2,5x + 3. f(8) = 20 + 3 = 23 de lei.", "asteptat": "3,2"}
+{"id": "q4-10#1", "intrebare": "Compunerea f(g(x)) pentru f(x) = 2x + 1 și g(x) = x²", "fel": "sursă", "ecran": "Fie f(x) = 2x + 1 și g(x) = x².\nCompunerea: (g ∘ f)(x) = g(f(x)).", "asteptat": "2x²+1"}
+{"id": "q4-11#1", "intrebare": "Inversa funcției f(x) = 3x - 6", "fel": "sursă", "ecran": "O funcție leagă fiecare element al domeniului de un singur element al codomeniului. Graficul funcției f(x) = ax + b, definită pe toate numerele reale, este o dreaptă; ajung două puncte ca s-o desenezi.", "asteptat": "(x+6)/3"}
+{"id": "q4-12#1", "intrebare": "Media geometrică a numerelor 4 și 25", "fel": "sursă", "ecran": "Media aritmetică a două numere este semisuma lor, iar media geometrică este radicalul produsului.\nPătratul perfect este pătratul unui număr natural: 1, 4, 9, 16, 25. Numerele iraționale, ca √2, au o infinitate de zecimale care nu se repetă periodic. Media ponderată ține cont de pondere, adică de câte ori contează fiecare valoare.", "asteptat": "10"}
+{"id": "q4-13#1", "intrebare": "Media armonică a lui 3 și 6", "fel": "calcul", "ecran": "4,5", "asteptat": "4"}
+{"id": "q4-14#1", "intrebare": "Într-o progresie geometrică b1 = 3 și q = 2. Cât e b6?", "fel": "calcul", "ecran": "96", "asteptat": "96"}
+{"id": "q4-15#1", "intrebare": "Suma primelor 6 termeni dintr-o progresie geometrică cu b1 = 2 și q = 3", "fel": "nesigur", "ecran": "Nu am un răspuns sigur. Cel mai apropiat text pe care îl am spune:\nSuma progresiei aritmetice: Sₙ = (a₁ + aₙ) · n / 2 Termenul general al progresiei geometrice: bₙ = b₁ · qⁿ⁻¹ Suma progresiei geometrice: Sₙ = b₁(qⁿ - 1) / (q - 1), pentru q ≠ 1", "asteptat": "728"}
+{"id": "q4-16#1", "intrebare": "Determină x dacă 2, x, 18 sunt în progresie geometrică", "fel": "sursă", "ecran": "Care este rația șirului 2, 6, 18, 54?\n3. 6/2 = 3.", "asteptat": "6"}
+{"id": "q4-17#1", "intrebare": "Determină x dacă x-1, x+3, 2x+1 sunt în progresie aritmetică", "fel": "nesigur", "ecran": "Nu am un răspuns sigur. Cel mai apropiat text pe care îl am spune:\n(x² − 9)/(x² + 3x) = (x − 3)(x + 3) / (x(x + 3)) = (x − 3)/x, cu x ≠ 0 și x ≠ −3. 1/x + 1/(x+1) = (2x + 1)/(x(x + 1)).", "asteptat": "6"}
+{"id": "q4-18#1", "intrebare": "Rezolvă în numere complexe x² + 9 = 0", "fel": "calcul", "ecran": "Fără soluții reale", "asteptat": "±3i"}
+{"id": "q4-19#1", "intrebare": "Modulul lui 6 - 8i", "fel": "calcul", "ecran": "10", "asteptat": "10"}
+{"id": "q4-20#1", "intrebare": "(3+2i)(1-i)", "fel": "calcul", "ecran": "5 − i", "asteptat": "5-i"}
+{"id": "q4-21#1", "intrebare": "Derivata lui e^(3x)", "fel": "calcul", "ecran": "3e^(3x)", "asteptat": "3e^(3x)"}
+{"id": "q4-22#1", "intrebare": "Derivata lui sin(2x) în x = 0", "fel": "calcul", "ecran": "2", "asteptat": "2"}
+{"id": "q4-23#1", "intrebare": "Integrala de la 1 la e din 1/x", "fel": "calcul", "ecran": "1", "asteptat": "1"}
+{"id": "q4-24#1", "intrebare": "Integrala de la 0 la 1 din x·e^x", "fel": "calcul", "ecran": "1", "asteptat": "1"}
+{"id": "q4-25#1", "intrebare": "Limita din sin(5x)/x când x tinde la 0", "fel": "calcul", "ecran": "5", "asteptat": "5"}
+{"id": "q4-26#1", "intrebare": "Limita când x tinde la infinit din (3x²+1)/(2x²-x)", "fel": "calcul", "ecran": "3/2 ≈ 1,5", "asteptat": "3/2"}
+{"id": "q4-27#1", "intrebare": "Punctele de inflexiune ale funcției x³ - 3x²", "fel": "sursă", "ecran": "f(x) = x³ - 3x. f'(x) = 3x² - 3, zerouri -1 și 1. f''(x) = 6x, deci x = 0 este punct de inflexiune.", "asteptat": "x=1"}
+{"id": "q4-28#1", "intrebare": "Rangul matricei (1,2;2,4)", "fel": "sursă", "ecran": "Ce rang are matricea cu liniile (1, 2) și (2, 4)?\n1. A doua linie este dublul primei.", "asteptat": "1"}
+{"id": "q4-29#1", "intrebare": "Determinantul matricei 1 2 3 / 4 5 6 / 7 8 10", "fel": "sursă", "ecran": "Pentru liniile (1,2,3), (4,5,6), (7,8,9): s = 1 + 5 + 9 = 15.", "asteptat": "-3"}
+{"id": "q4-30#1", "intrebare": "Produsul matricelor (1,2;3,4) și (0,1;1,0)", "fel": "sursă", "ecran": "Produsul nu se face element cu element.\nA are liniile (1, 2) și (3, 4). Linia 2: 3·0 + 4·1 = 4 și 3·1 + 4·0 = 3. A·B are liniile (2, 1) și (4, 3).\nÎnmulțirea matricelor nu este comutativă.", "asteptat": "(2,1;4,3)"}
+{"id": "q4-31#1", "intrebare": "Distanța dintre punctele A(1,2) și B(4,6)", "fel": "calcul", "ecran": "5", "asteptat": "5"}
+{"id": "q4-32#1", "intrebare": "Mijlocul segmentului cu capetele (2,-1) și (6,5)", "fel": "calcul", "ecran": "(4; 2)", "asteptat": "(4,2)"}
+{"id": "q4-33#1", "intrebare": "Distanța de la punctul (1,1) la dreapta 3x + 4y - 2 = 0", "fel": "calcul", "ecran": "1", "asteptat": "1"}
+{"id": "q4-34#1", "intrebare": "Ecuația dreptei prin A(1,2) și B(3,8)", "fel": "calcul", "ecran": "y = 3x − 1", "asteptat": "y=3x-1"}
+{"id": "q4-35#1", "intrebare": "Un triunghi are laturile 7, 8 și 9. Cât e aria?", "fel": "calcul", "ecran": "12√5 ≈ 26,833", "asteptat": "12√5"}
+{"id": "q4-36#1", "intrebare": "Un triunghi are laturile 5 și 8 și unghiul dintre ele 60°. Cât e a treia latură?", "fel": "calcul", "ecran": "7", "asteptat": "7"}
+{"id": "q4-37#1", "intrebare": "Un romb are diagonalele 6 și 8. Cât e perimetrul?", "fel": "calcul", "ecran": "20", "asteptat": "20"}
+{"id": "q4-38#1", "intrebare": "Un con are raza 3 și înălțimea 4. Cât e aria laterală?", "fel": "calcul", "ecran": "15π ≈ 47,124", "asteptat": "15π"}
+{"id": "q4-39#1", "intrebare": "Volumul unei sfere cu diametrul 6", "fel": "calcul", "ecran": "36π ≈ 113,1", "asteptat": "36π"}
+{"id": "q4-40#1", "intrebare": "Cât la sută e 45 din 180?", "fel": "calcul", "ecran": "25%", "asteptat": "25"}
+{"id": "q4-41#1", "intrebare": "Cu cât la sută a crescut prețul de la 80 la 100 lei?", "fel": "calcul", "ecran": "25% creștere", "asteptat": "25"}
+{"id": "q4-42#1", "intrebare": "Un număr împărțit la 7 dă câtul 12 și restul 5. Care e numărul?", "fel": "nu știu", "ecran": "Nu am informația asta.", "asteptat": "89"}
+{"id": "q4-43#1", "intrebare": "Cel mai mare divizor comun al lui 84 și 126", "fel": "calcul", "ecran": "42", "asteptat": "42"}
+{"id": "q4-44#1", "intrebare": "Descompune 360 în factori primi", "fel": "calcul", "ecran": "2³ · 3² · 5", "asteptat": "2³·3²·5"}
+{"id": "q4-45#1", "intrebare": "Este 221 număr prim?", "fel": "calcul", "ecran": "Nu, 221 nu e prim", "asteptat": "nu"}
+{"id": "q4-46#1", "intrebare": "Transformă 1011011 din baza 2 în baza 10", "fel": "calcul", "ecran": "91", "asteptat": "91"}
+{"id": "q4-47#1", "intrebare": "Transformă 255 în hexazecimal", "fel": "calcul", "ecran": "FF", "asteptat": "FF"}
+{"id": "q4-48#1", "intrebare": "Ce afișează: s = 0; for i in range(1, 6): s += i*i; print(s)", "fel": "sursă", "ecran": "for i in range(1, 11): s = s + i În C++: int s = 0; for (int i = 1; i <= 10; i++) s += i; cout << s; Pentru o listă: for x in [4, 7, 9]: print(x) afișează fiecare element.", "asteptat": "55"}
+{"id": "q4-49#1", "intrebare": "Câți divizori are 72?", "fel": "calcul", "ecran": "12 divizori naturali", "asteptat": "12"}
+{"id": "q4-50#1", "intrebare": "Un tren pleacă la 8:15 și ajunge la 11:05. Cât durează drumul?", "fel": "calcul", "ecran": "2 h 50 min", "asteptat": "2h50"}
+{"id": "q4-51#1", "intrebare": "Un mobil pleacă din repaus cu 2 m/s². Ce distanță face în 6 s?", "fel": "nesigur", "ecran": "Nu am un răspuns sigur. Cel mai apropiat text pe care îl am spune:\nO mașină pornește din repaus cu a = 2 m/s².\nViteza este distanța parcursă în unitatea de timp; unitatea în SI este m/s.", "asteptat": "36"}
+{"id": "q4-52#1", "intrebare": "Un corp cade liber 3 s. Ce viteză atinge? g = 10", "fel": "calcul", "ecran": "h = 45 m, v = 30 m/s", "asteptat": "30"}
+{"id": "q4-53#1", "intrebare": "O mașină accelerează de la 10 la 30 m/s în 5 s. Ce accelerație are?", "fel": "calcul", "ecran": "a = 4 m/s²", "asteptat": "4"}
+{"id": "q4-54#1", "intrebare": "Ce lucru mecanic face o forță de 50 N pe 8 m?", "fel": "calcul", "ecran": "400 J", "asteptat": "400 J"}
+{"id": "q4-55#1", "intrebare": "Un corp de 2 kg are viteza 5 m/s. Ce impuls are?", "fel": "calcul", "ecran": "10 kg·m/s", "asteptat": "10"}
+{"id": "q4-56#1", "intrebare": "Un pendul de 1 m are ce perioadă? g = 9,8", "fel": "calcul", "ecran": "T ≈ 2,007 s", "asteptat": "2 s"}
+{"id": "q4-57#1", "intrebare": "Ce presiune face o forță de 200 N pe 0,5 m²?", "fel": "calcul", "ecran": "400 Pa", "asteptat": "400 Pa"}
+{"id": "q4-58#1", "intrebare": "Un corp cu volumul 0,02 m³ e scufundat în apă. Ce forță arhimedică are? g = 10", "fel": "nesigur", "ecran": "Nu am un răspuns sigur. Cel mai apropiat text pe care îl am spune:\nUn corp de 0,002 m³ este scufundat complet în apă. g = 10 N/kg. FA = 1000·0,002·10 = 20 N.\nForța arhimedică: FA = ρ(lichid)·V(dezlocuit)·g", "asteptat": "200 N"}
+{"id": "q4-59#1", "intrebare": "Trei rezistoare de 6 ohmi în paralel", "fel": "calcul", "ecran": "2 Ω", "asteptat": "2"}
+{"id": "q4-60#1", "intrebare": "Un bec de 60 W merge 5 ore pe zi timp de 30 zile. Câți kWh consumă?", "fel": "calcul", "ecran": "9 kWh", "asteptat": "9"}
+{"id": "q4-61#1", "intrebare": "Ce energie are un condensator de 10 μF la 100 V?", "fel": "calcul", "ecran": "0,05 J", "asteptat": "0,05 J"}
+{"id": "q4-62#1", "intrebare": "Un gaz la 300 K și 1 atm e încălzit la volum constant la 600 K. Ce presiune are?", "fel": "calcul", "ecran": "2 atm", "asteptat": "2 atm"}
+{"id": "q4-63#1", "intrebare": "Indicele de refracție al sticlei e 1,5. Ce viteză are lumina în ea?", "fel": "sursă", "ecran": "O lentilă are distanța focală de 0,5 m. C = 1/0,5 = 2 dioptrii. Lumina în sticlă cu n = 1,5: v = 3·10⁸/1,5 = 2·10⁸ m/s.\nReflexia totală apare la trecerea într-un mediu cu indice mai mic, peste un unghi limită.", "asteptat": "2e8"}
+{"id": "q4-64#1", "intrebare": "Câți moli sunt în 80 g de NaOH?", "fel": "calcul", "ecran": "2 mol", "asteptat": "2"}
+{"id": "q4-65#1", "intrebare": "Ce masă au 0,5 moli de H2SO4?", "fel": "calcul", "ecran": "49 g", "asteptat": "49"}
+{"id": "q4-66#1", "intrebare": "Ce concentrație molară are o soluție cu 2 moli în 500 ml?", "fel": "nesigur", "ecran": "Nu am un răspuns sigur. Cel mai apropiat text pe care îl am spune:\n2 moli în 4 l de soluție. Ce concentrație molară?\n0,5 mol/l. Cm = n/V.", "asteptat": "4"}
+{"id": "q4-67#1", "intrebare": "Echilibrează Al + HCl → AlCl3 + H2", "fel": "calcul", "ecran": "2 Al + 6 HCl → 2 AlCl₃ + 3 H₂", "asteptat": "2,6,2,3"}
+{"id": "q4-68#1", "intrebare": "Ce număr de oxidare are Mn în KMnO4?", "fel": "nu știu", "ecran": "Nu am informația asta.", "asteptat": "+7"}
+{"id": "q4-69#1", "intrebare": "O oră de meditații costă 80 lei. Cât plătesc pentru 1 oră și jumătate?", "fel": "calcul", "ecran": "120 lei", "asteptat": "120"}
+{"id": "q4-70#1", "intrebare": "Am dormit de la 23:30 până la 7:15. Cât am dormit?", "fel": "calcul", "ecran": "7 h 45 min", "asteptat": "7h45"}
+{"id": "q4-71#1", "intrebare": "Un litru de vopsea ajunge pentru 8 m². Câți litri îmi trebuie pentru 50 m²?", "fel": "calcul", "ecran": "6,25 l", "asteptat": "6,25"}
+{"id": "q4-72#1", "intrebare": "O rețetă pentru 4 persoane cere 300 g de făină. Cât pentru 6?", "fel": "calcul", "ecran": "450 g", "asteptat": "450"}
+{"id": "q4-73#1", "intrebare": "Un abonament costă 45 lei pe lună. Cât dau într-un an?", "fel": "calcul", "ecran": "540 lei", "asteptat": "540"}
+{"id": "q4-74#1", "intrebare": "Merg 12 km pe zi, 5 zile pe săptămână. Câți km fac în 4 săptămâni?", "fel": "calcul", "ecran": "240 km", "asteptat": "240"}
+{"id": "q4-75#1", "intrebare": "Dacă pun deoparte 15 lei pe zi, în câte zile strâng 600 lei?", "fel": "calcul", "ecran": "40 de zile", "asteptat": "40"}
+{"id": "q4-76#1", "intrebare": "Brut 5000, rețin 41,5%. Cât primesc net?", "fel": "nu știu", "ecran": "Nu am informația asta.", "asteptat": "2925"}
+{"id": "q4-77#1", "intrebare": "O mașină consumă 6,5 l la 100 km. Câtă benzină consumă la 340 km?", "fel": "calcul", "ecran": "22,1 l", "asteptat": "22,1"}
+{"id": "q5-1#1", "intrebare": "Integrala de la 0 la π/2 din sin x", "fel": "sursă", "ecran": "sin f = sin g: f = g + 2kπ sau f = π - g + 2kπ\narcsin a este unghiul din [-π/2, π/2] cu sinusul a. arccos a este unghiul din [0, π] cu cosinusul a. arctg a este unghiul din (-π/2, π/2) cu tangenta a.", "asteptat": "1"}
+{"id": "q5-2#1", "intrebare": "Integrala de la 0 la π din x·sin x", "fel": "calcul", "ecran": "π ≈ 3,141593", "asteptat": "π"}
+{"id": "q5-3#1", "intrebare": "Un kilowatt oră câți jouli are?", "fel": "calcul", "ecran": "3 600 000 J = 3,6 MJ", "asteptat": "3,6 MJ"}
+{"id": "q5-4#1", "intrebare": "Un lemn de 2 dm³ stă jumătate scufundat în apă. Ce forță arhimedică acționează? g = 10", "fel": "calcul", "ecran": "10 N", "asteptat": "10 N"}
+{"id": "q5-5#1", "intrebare": "Un aisberg de 3 m³ e complet scufundat în apă. Cât e forța arhimedică? g=10", "fel": "calcul", "ecran": "30 000 N", "asteptat": "30000"}
+{"id": "q5-6#1", "intrebare": "Primitiva lui 3x² - 4x + 1", "fel": "calcul", "ecran": "x³ − 2x² + x + C", "asteptat": "x³-2x²+x"}
+{"id": "q5-7#1", "intrebare": "Rezolvă ecuația z² + 2z + 5 = 0 în C", "fel": "nesigur", "ecran": "Nu am un răspuns sigur. Cel mai apropiat text pe care îl am spune:\nDin prima ecuație de la (5.5), folosind ecuația x=2y, se obține y^2 = (C_1)/3, iar din ecuația a doua de la (5.5), folosind ecuațiile (5.2) se obține y^2 = a/(2C_2). 2z(x^2 - y^2) - 3axy =0.", "asteptat": "-1±2i"}
+{"id": "q5-8#1", "intrebare": "Rezolvă ecuația x³ - 6x² + 11x - 6 = 0", "fel": "calcul", "ecran": "x₁ = 1, x₂ = 2, x₃ = 3", "asteptat": "1,2,3"}
+{"id": "q5-9#1", "intrebare": "Rezolvă ecuația x⁴ - 5x² + 4 = 0", "fel": "calcul", "ecran": "x₁ = −2, x₂ = −1, x₃ = 1, x₄ = 2", "asteptat": "±1 ±2"}
+{"id": "q5-10#1", "intrebare": "Câtul și restul împărțirii polinomului x³ + 2x - 1 la x - 1", "fel": "calcul", "ecran": "2", "asteptat": "x²+x+3, rest 2"}
+{"id": "q5-11#1", "intrebare": "Restul împărțirii lui x³ - 2x + 5 la x - 2", "fel": "nesigur", "ecran": "Nu am un răspuns sigur. Cel mai apropiat text pe care îl am spune:\nÎmpărțim X³ − 4X² + X + 6 la X − 2, cu Horner: 1, −4, 1, 6. Câtul X² − 2X − 3, restul 0. Rădăcinile: 2, 3 și −1.", "asteptat": "9"}
+{"id": "q5-12#1", "intrebare": "Suma coeficienților polinomului (2x - 1)^10", "fel": "nesigur", "ecran": "Nu am un răspuns sigur. Cel mai apropiat text pe care îl am spune:\nÎncercăm divizorii lui 6: f(1) = 1 - 6 + 11 - 6 = 0. f = (X - 1)(X - 2)(X - 3). Suma rădăcinilor este 6 = -b/a.\nRelațiile lui Viète leagă rădăcinile de coeficienți.", "asteptat": "1"}
+{"id": "q5-13#1", "intrebare": "Termenul al treilea din (x + 2)^5", "fel": "nesigur", "ecran": "Nu am un răspuns sigur. Cel mai apropiat text pe care îl am spune:\nTermenul general al progresiei geometrice: bₙ = b₁ · qⁿ⁻¹\nÎntr-o progresie aritmetică a₁ = 5 și r = 3. a₁₀ = 5 + 9 · 3 = 32. S₁₀ = (5 + 32) · 10 / 2 = 185.", "asteptat": "40x³"}
+{"id": "q5-14#1", "intrebare": "Dacă log2(3) = a, cât e log2(12)?", "fel": "sursă", "ecran": "Ciurul găsește toate numerele prime până la n: pornind de la 2, se taie multiplii fiecărui număr rămas. Ridicarea rapidă la putere calculează a^n în circa log₂ n pași, prin ridicări la pătrat.", "asteptat": "a+2"}
+{"id": "q5-15#1", "intrebare": "Simplifică (x² - 4)/(x² + 4x + 4)", "fel": "sursă", "ecran": "lim x→∞ (√(x² + 4x) - x) = 4x / (√(x² + 4x) + x) → 4 / 2 = 2.", "asteptat": "(x-2)/(x+2)"}
+{"id": "q5-16#1", "intrebare": "Descompune x² - 7x + 12", "fel": "nesigur", "ecran": "Nu am un răspuns sigur. Cel mai apropiat text pe care îl am spune:\nPentru x² - 7x + 10 = 0 calculăm x1² + x2².", "asteptat": "(x-3)(x-4)"}
+{"id": "q5-17#1", "intrebare": "Raționalizează 1/(√3 - 1)", "fel": "sursă", "ecran": "Cum se raționalizează 1/√3?\n√3/3. Se amplifică cu √3.", "asteptat": "(√3+1)/2"}
+{"id": "q5-18#1", "intrebare": "Calculează √50 - √18", "fel": "calcul", "ecran": "2,828427", "asteptat": "2√2"}
+{"id": "q5-19#1", "intrebare": "Calculează (2/3)^(-2)", "fel": "calcul", "ecran": "2,25", "asteptat": "9/4"}
+{"id": "q5-20#1", "intrebare": "Ordonează crescător: 2/3, 3/5, 5/8", "fel": "sursă", "ecran": "v = [5, 2, 9, 2] [2, 2, 5, 9] [0, 1, 3, 3]", "asteptat": "3/5 5/8 2/3"}
+{"id": "q5-21#1", "intrebare": "Ce unghi fac vectorii (1,0) și (1,1)?", "fel": "calcul", "ecran": "45°", "asteptat": "45°"}
+{"id": "q5-22#1", "intrebare": "Vectorii (2,3) și (-3,2) sunt perpendiculari?", "fel": "sursă", "ecran": "A(1, 2), B(4, 6). Vectorul AB = (3, 4). Vectorul BA = (-3, -4) are aceeași lungime și sens opus.", "asteptat": "da"}
+{"id": "q5-23#1", "intrebare": "Coordonatele centrului de greutate al triunghiului A(0,0), B(6,0), C(0,9)", "fel": "sursă", "ecran": "A(0, 0), B(4, 0), C(1, 3): aria = ½·|0 + 4·3 + 1·0| = 6. Mijlocul lui BC este (2,5; 1,5).\nCentrul de greutate: ((x₁+x₂+x₃)/3, (y₁+y₂+y₃)/3)\nCu coordonatele punctelor afli distanța prin teorema lui Pitagora, mijlocul prin media coordonatelor și aria triunghiului printr-un determinant.", "asteptat": "(2,3)"}
+{"id": "q5-24#1", "intrebare": "Coordonatele simetricului lui A(1,2) față de B(3,5)", "fel": "nesigur", "ecran": "Nu am un răspuns sigur. Cel mai apropiat text pe care îl am spune:\n1. Se ia gena pentru insulină. 3. Gena se leagă în plasmidă cu ajutorul ligazei. 5. Insulina se separă și se purifică.", "asteptat": "(5,8)"}
+{"id": "q5-25#1", "intrebare": "Un triunghi ABC are A = 30°, BC = 5. Cât e raza cercului circumscris?", "fel": "sursă", "ecran": "R = abc / (4S) Stewart, cu D pe BC: AB²·DC + AC²·BD - AD²·BC = BD·DC·BC\nRaza r este a cercului înscris, tangent la laturi; R este a cercului circumscris, care trece prin vârfuri.", "asteptat": "5"}
+{"id": "q5-26#1", "intrebare": "Aria unui triunghi cu două laturi de 6 și 10 și unghiul dintre ele de 30°", "fel": "calcul", "ecran": "15", "asteptat": "15"}
+{"id": "q5-27#1", "intrebare": "Un pătrat are diagonala 10. Cât e aria?", "fel": "calcul", "ecran": "50", "asteptat": "50"}
+{"id": "q5-28#1", "intrebare": "Un cilindru are raza 3 și înălțimea 10. Cât e volumul?", "fel": "calcul", "ecran": "90π ≈ 282,74", "asteptat": "90π"}
+{"id": "q5-29#1", "intrebare": "O piramidă patrulateră regulată are latura bazei 6 și înălțimea 4. Volumul?", "fel": "calcul", "ecran": "48", "asteptat": "48"}
+{"id": "q5-30#1", "intrebare": "O piramidă patrulateră regulată are latura bazei 6 și înălțimea 4. Aria laterală?", "fel": "nesigur", "ecran": "Nu am un răspuns sigur. Cel mai apropiat text pe care îl am spune:\nPiramida regulată are ca bază un poligon regulat, iar piciorul înălțimii este în centrul bazei. Apotema piramidei este înălțimea unei fețe laterale.", "asteptat": "60"}
+{"id": "q5-31#1", "intrebare": "Arunc două zaruri. Ce probabilitate am ca suma să fie 7?", "fel": "calcul", "ecran": "1/6 ≈ 16,67%", "asteptat": "1/6"}
+{"id": "q5-32#1", "intrebare": "Arunc două zaruri. Probabilitatea să fie amândouă pare?", "fel": "nesigur", "ecran": "Nu am un răspuns sigur. Cel mai apropiat text pe care îl am spune:\nArunci un zar de două ori. P(niciun 6) este:\n25/36. (5/6)².", "asteptat": "1/4"}
+{"id": "q5-33#1", "intrebare": "Dintr-o urnă cu 5 bile albe și 3 negre scot două. Ce probabilitate e să fie ambele albe?", "fel": "calcul", "ecran": "5⁄14 ≈ 35,71%", "asteptat": "5/14"}
+{"id": "q5-34#1", "intrebare": "Câte numere pare de trei cifre există?", "fel": "calcul", "ecran": "450", "asteptat": "450"}
+{"id": "q5-35#1", "intrebare": "Câte submulțimi are o mulțime cu 6 elemente?", "fel": "calcul", "ecran": "64", "asteptat": "64"}
+{"id": "q5-36#1", "intrebare": "Câte submulțimi cu 2 elemente are o mulțime cu 7 elemente?", "fel": "calcul", "ecran": "21", "asteptat": "21"}
+{"id": "q5-37#1", "intrebare": "În câte moduri se pot așeza 5 oameni pe o bancă?", "fel": "calcul", "ecran": "120", "asteptat": "120"}
+{"id": "q5-38#1", "intrebare": "Este funcția f(x) = x² + 1 injectivă?", "fel": "sursă", "ecran": "Injectivă: din f(x1) = f(x2) rezultă x1 = x2. Funcția inversă f⁻¹: B → A are f⁻¹(y) = x dacă f(x) = y.", "asteptat": "nu pe R"}
+{"id": "q5-39#1", "intrebare": "Rezolvă ecuația 2x ≡ 3 (mod 7)", "fel": "sursă", "ecran": "Ridicăm la pătrat: x + 7 = x² + 2x + 1, adică x² + x - 6 = 0, cu soluțiile 2 și -3.", "asteptat": "5"}
+{"id": "q5-40#1", "intrebare": "7^100 mod 10", "fel": "calcul", "ecran": "1", "asteptat": "1"}
+{"id": "q5-41#1", "intrebare": "Un autobuz merge 45 minute cu 60 km/h. Câți km face?", "fel": "calcul", "ecran": "45 km", "asteptat": "45"}
+{"id": "q5-42#1", "intrebare": "Viteza medie dacă merg 100 km cu 50 km/h și 100 km cu 100 km/h", "fel": "calcul", "ecran": "66,667 km/h", "asteptat": "66,67"}
+{"id": "q5-43#1", "intrebare": "Un resort de 200 N/m e comprimat cu 5 cm. Ce energie are?", "fel": "nesigur", "ecran": "Nu am un răspuns sigur. Cel mai apropiat text pe care îl am spune:\nUn resort se alungește cu 4 cm când atârni de el un corp de 200 g.", "asteptat": "0,25 J"}
+{"id": "q5-44#1", "intrebare": "Un corp de 0,5 kg se rotește cu 4 m/s pe un cerc de rază 2 m. Ce forță centripetă are?", "fel": "calcul", "ecran": "F = 2 N", "asteptat": "4 N"}
+{"id": "q5-45#1", "intrebare": "Un încărcător dă 5 V și 2 A. Ce putere are?", "fel": "calcul", "ecran": "10 W", "asteptat": "10 W"}
+{"id": "q5-46#1", "intrebare": "Ce rezistență are un bec de 100 W la 220 V?", "fel": "calcul", "ecran": "I = 0,4545 A", "asteptat": "484"}
+{"id": "q5-47#1", "intrebare": "Ce sarcină trece prin fir la 2 A în 3 minute?", "fel": "sursă", "ecran": "Intensitatea I este sarcina care trece într-o secundă; unitatea este amperul (A). Tensiunea U este lucrul mecanic pe unitatea de sarcină; unitatea este voltul (V).", "asteptat": "360 C"}
+{"id": "q5-48#1", "intrebare": "Câte grame de O2 trebuie ca să arzi 4 g de H2?", "fel": "nesigur", "ecran": "Nu am un răspuns sigur. Cel mai apropiat text pe care îl am spune:\nCâtă apă se formează din arderea a 8 g de hidrogen? n(H₂) = 8/2 = 4 moli, deci se formează 4 moli de apă. m = 4·18 = 72 g.\nCompoziția procentuală arată câte grame din fiecare element sunt în 100 g de substanță.", "asteptat": "32"}
+{"id": "q5-49#1", "intrebare": "Ce masă de sare trebuie pentru 500 g soluție 5%?", "fel": "nesigur", "ecran": "Nu am un răspuns sigur. Cel mai apropiat text pe care îl am spune:\nDizolvăm 20 g de sare în 180 g de apă. ms = 200 g. c = 20·100/200 = 10%. Pentru 40 g NaOH (μ = 40) în 2 l de soluție: n = 1 mol, Cm = 0,5 mol/l.\nMasa molară μ este masa unui mol, în g/mol.", "asteptat": "25 g"}
+{"id": "q5-50#1", "intrebare": "Amestec 200 g soluție 10% cu 300 g soluție 20%. Ce concentrație iese?", "fel": "calcul", "ecran": "16%", "asteptat": "16"}
+{"id": "q5-51#1", "intrebare": "Câți atomi are molecula C6H12O6?", "fel": "sursă", "ecran": "Glucidă: • cu 6 atomi de carbon (ex.: glucoza, fructoza și galactoza - toate 3 au formula moleculară C6H12O6, dar proprietăți diferite)", "asteptat": "24"}
+{"id": "q5-52#1", "intrebare": "Configurația electronică a fierului", "fel": "calcul", "ecran": "2, 8, 14, 2", "asteptat": "[Ar]3d6 4s2"}
+{"id": "q5-53#1", "intrebare": "Un bilet costă 25 lei, iar elevii au 40% reducere. Cât plătesc 3 elevi?", "fel": "calcul", "ecran": "45 lei", "asteptat": "45"}
+{"id": "q5-54#1", "intrebare": "Un elev are notele 7, 9, 10, 6. Ce medie are?", "fel": "calcul", "ecran": "8", "asteptat": "8"}
+{"id": "q5-55#1", "intrebare": "Dobândă de 5% pe an la 2000 lei, 3 ani compus", "fel": "calcul", "ecran": "2315,25 lei", "asteptat": "2315,25"}
+{"id": "q5-56#1", "intrebare": "Am 3/4 dintr-o pizza și mănânc jumătate din ea. Cât rămâne?", "fel": "nu știu", "ecran": "Nu am informația asta. Pare o problemă de calcul pe care nu știu să o rezolv. Împarte-o în pași mai scurți.", "asteptat": "3/8"}
+{"id": "q5-57#1", "intrebare": "Un tren are 12 vagoane cu câte 64 de locuri. Câte locuri are?", "fel": "nu știu", "ecran": "Nu am informația asta. Pare o problemă de calcul pe care nu știu să o rezolv. Împarte-o în pași mai scurți.", "asteptat": "768"}
+{"id": "q5-58#1", "intrebare": "Cât e ora acum în Tokyo dacă la noi e 14:00?", "fel": "nu știu", "ecran": "Nu am informația asta. Pare o problemă de calcul pe care nu știu să o rezolv. Împarte-o în pași mai scurți.", "asteptat": "21 sau 20 / refuz"}
+{"id": "q5-59#1", "intrebare": "Un litru de motorină costă 7,2 lei. Cât costă plinul de 45 l?", "fel": "calcul", "ecran": "324 lei", "asteptat": "324"}
+{"id": "q5-60#1", "intrebare": "O pizza cu diametrul de 32 cm costă 35 lei, una de 40 cm costă 50 lei. Care e mai avantajoasă?", "fel": "calcul", "ecran": "Cea de 40 cm e mai avantajoasă", "asteptat": "40 cm"}

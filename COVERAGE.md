@@ -128,7 +128,7 @@ Unele materii nu se predau în toate clasele (de exemplu Logica, doar în a IX-a
 
 | Parte | Stare |
 | --- | --- |
-| Facultate, introductiv | început: 65 de lecții la 11 domenii, câte două până la șapte pe domeniu |
+| Facultate, introductiv | început: 65 de lecții la 11 materii (cele 10 domenii cerute), între 3 și 8 pe materie |
 | Legislație: Constituția | toate cele 156 de articole (republicarea din 2003), copie de pe Wikisource, necomparată cu Monitorul Oficial |
 | Legislație: Codul civil, penal, de procedură, al muncii, rutier, fiscal, legile educației | lipsesc: portalul oficial legislatie.just.ro nu permite accesul automat |
 | Wikipedia în română, integral | extrasă (541.653 de articole din 01.12.2026; 9.349 pagini fără text au fost sărite); pachetul nu este publicat încă |

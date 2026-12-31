@@ -13,7 +13,7 @@ Dacă unul nu iese, trimite ce scrie în ultima coloană. Poza o faci apăsând 
 | 3 | Pornești modul avion, închizi aplicația de tot, o redeschizi și scrii fără diacritice „ce este mitoza”, apoi „cine a castigat meciul de aseara” | La prima, răspuns cu sursă. La a doua, „Nu am informația asta” | Întrebarea și poza răspunsului |
 | 4 | Pui o lecție la favorite. Instalezi același IPA peste. Repeți după 7 zile, la reînnoire | Favoritele și istoricul sunt tot acolo, fără descărcare nouă | Ziua, mesajul din program și poza ecranului de favorite |
 | 5 | Pui 20 de întrebări la rând, de pe ecranul de sugestii sau scrise. Notezi memoria „Used” din Diagnostic înainte și după, bateria și cât aștepți la prima și la ultima | Aplicația nu se închide, ceasul nu se încinge, memoria nu crește de la un răspuns la altul | Cele patru cifre și a câta întrebare a oprit-o |
-| 6 | Derulezi o listă lungă cu Digital Crown și privești orbul un minut. Cobori mâna și o ridici | Mișcare fluidă. Animația se oprește și repornește | O filmare scurtă cu telefonul |
+| 6 | Derulezi o listă lungă cu Digital Crown și privești orbul un minut. Pui o întrebare. Cobori mâna și o ridici | Mișcare fluidă. Ceasul vibrează ușor când vine răspunsul. Animația se oprește și repornește | O filmare scurtă cu telefonul |
 | 7 | Pui o întrebare și cobori mâna imediat. O ridici după 2 minute | Răspunsul și conversația sunt acolo | Poza ecranului |
 | 8 | Cu o voce română instalată pe ceas, apeși **Listen** sub un răspuns | Se aude în română. Fără voce română, butonul nu apare | Numele vocii și ce s-a auzit |
 

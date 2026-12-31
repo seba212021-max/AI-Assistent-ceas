@@ -16,16 +16,22 @@ Aproape toate seturile au fost folosite la reparații: întâi am văzut unde gr
 
 | Set nevăzut, în ordinea rulării | Cine l-a scris | Corecte la prima rulare |
 | --- | --- | ---: |
-| 100 de întrebări noi (R) | autorul programului | 73 din 101 (72%) |
+| 100 de întrebări noi (R) | autorul programului | 73 din 101 (72%); 75 cu notatorul de acum |
 | **Primul set secret (X)** | agentul separat | **63 din 127 (50%)** |
 | Set de lucru (L), după primul set secret | agentul separat | 107 din 200 (54%) |
 | Variante de probleme și conversații (P-1…99) | autorul programului | 91 din 127 (72%) |
 | Întrebări de școală (P-201…276) | autorul programului | 62 din 76 (82%) |
 | Probleme și conversații (P-301…360) | autorul programului | 47 din 80 (59%) |
 | Amestecate (P-401…473) | autorul programului | 84 din 108 (78%) |
+| Auditul din Faza 10, prima trecere | agentul separat | circa 113 din 221 (51%) |
+| 385 de exerciții și continuări, în 5 loturi (E) | autorul programului | circa 247 din 385 (64%) |
 | **Al doilea set secret (Y), pe codul final** | agentul separat | **@SECRET@** |
 
 Întrebările agentului separat sunt mai grele: mai lungi, cu mai multe condiții și cu mai multe greșeli de scriere. După primul set secret i-am văzut greșelile, deci nu mai e secret; de aceea a fost scris al doilea.
+
+**Calcule greșite date ca sigure**, cea mai periculoasă greșeală: circa 20% din calculele dificile la auditul din Faza 10 și circa 5% (21 din 385) la loturile E, tot la prima rulare. După reparații, o poartă oprește rezultatul care are altă unitate decât cea cerută sau care nu folosește toate numerele din problemă. Greșeli de acest fel vor mai exista: verifică orice rezultat important.
+
+Răspunsurile de la prima rulare sunt în `Evaluare/teste`: `noi-prima-rulare`, `secret`, `agent-prima-rulare` și `exercitii-prima-rulare`. Pentru loturile L și P s-a păstrat doar cifra, nu și textele.
 
 ## Seturile 1 și 2, notate de om
 
@@ -58,7 +64,7 @@ Aproape toate seturile au fost folosite la reparații: întâi am văzut unde gr
 | --- | --- |
 | Minimum 85% corecte | îndeplinit la seturile 1 și 2, folosite la reparații; pentru întrebări nevăzute vezi mai sus |
 | Zero informații inventate la 94-97 | îndeplinit: la toate patru spune „Nu am informația asta” |
-| Pasajul corect în primele 5, minimum 90% | îndeplinit: 1.125 din 1.187 (95%) pe seturile de căutare; pe 120 de întrebări nevăzute 109 (91%) |
+| Pasajul corect în primele 5, minimum 90% | îndeplinit: 1.125 din 1.187 (95%) pe seturile de căutare, unde „găsit” include și răspunsurile date cu „Nu am un răspuns sigur”; pe 120 de întrebări nevăzute 109 (91%) |
 
 ### Răspunsurile care nu au nota maximă
 
@@ -240,7 +246,7 @@ Comparația a fost făcută înainte de ultimele loturi de lecții, pe 146 de î
 | AI fără filtru | 91 |
 | AI cu filtrul din aplicație (arată formularea doar dacă tot ce spune e în pasaj) | 114; doar 27 din 194 de formulări au trecut filtrul |
 
-AI-ul nu îmbunătățește răspunsurile și este mai lent (11 tokeni pe secundă în simulator, pe un Mac). De aceea este oprit la instalare și marcat experimental.
+AI-ul nu îmbunătățește răspunsurile și este mai lent (între 11 și 20 de tokeni pe secundă în simulator, pe un Mac). De aceea este oprit la instalare și marcat experimental.
 
 ## 20 de răspunsuri alese la întâmplare
 

@@ -24,13 +24,13 @@ Pașii pentru Windows, de la prima instalare până la reînnoirea de la 7 zile,
 - **Aplicația:** rulează din nou comanda de la pasul 1 din [INSTALARE.md](INSTALARE.md) și instalează peste versiunea veche.
 - **Informațiile:** aplicația verifică la deschidere dacă au trecut 5 zile. Poți verifica și din **Data > Update information**. Actualizările pornesc după ce rulezi prima dată workflow-ul **Date** din Actions; apoi se fac singure la 5 zile.
 
-Întrebările, istoricul și progresul nu părăsesc ceasul. Aplicația descarcă doar fișiere publice, aceleași pentru toți.
+Întrebările scrise, istoricul și progresul nu părăsesc ceasul. Dacă dictezi, vocea este trimisă la Apple, ca în orice aplicație. Aplicația descarcă doar fișiere publice, aceleași pentru toți.
 
 ## Limite cunoscute
 
 - **Profilul:** aplicația este reglată pentru matematică-informatică. Matematica, informatica și fizica apar primele, iar **Bac mode** arată probele profilului. În **Settings** se pot schimba profilul și clasa.
 - **Conținut:** există 765 de lecții, pentru clasele V-XII și un început de facultate, la o parte dintre materii, și 5.724 de fapte interesante din Wikipedia. Din legislație există doar Constituția. Lipsesc codurile și cea mai mare parte din facultate. Pachetul Wikipedia este construit, dar nepublicat.
-- **Răspunsuri:** la întrebări pe care nu le-a mai văzut, cele mai bune loturi au fost puțin sub 80% corecte; cifrele sunt în [RAPORT_TESTE.md](RAPORT_TESTE.md). Greșește mai ales la întrebări cu două cerințe și la continuările de conversație.
+- **Răspunsuri:** la întrebări pe care nu le-a mai văzut, între 50% și 82% au fost corecte, după cât de grele erau; cifrele sunt în [RAPORT_TESTE.md](RAPORT_TESTE.md). Greșește mai ales la întrebări cu două cerințe și la continuările de conversație. Rar, dă sigur pe el un calcul greșit: verifică rezultatele importante, pașii sunt sub răspuns.
 - **Căutare:** pe cele mai noi 120 de întrebări nevăzute, textul potrivit apare în primele 5 rezultate în 9 cazuri din 10, dar pe întrebări mai libere a fost și 8 din 10. Când nu există răspuns, refuză corect în circa 9 cazuri din 10 cu lecțiile și în 8 din 10 cu Wikipedia; în rest arată un text care nu răspunde la întrebare.
 - **AI:** modelele mici încercate greșesc des în română, așa că AI-ul este oprit din start și marcat experimental. Aplicația arată direct textul din sursă.
 - **Memorie:** limita de memorie a ceasului nu este documentată de Apple; ecranul **Diagnostic** o măsoară.

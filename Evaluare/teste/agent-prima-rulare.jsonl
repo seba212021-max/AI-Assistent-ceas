@@ -1,0 +1,221 @@
+{"id": "A1#1", "intrebare": "Un părinte are de 4 ori vârsta fiului. Peste 20 de ani va avea doar dublul vârstei lui. Câți ani au acum?", "fel": "nu știu", "ecran": "Nu am informația asta. Merg fără internet, deci nu știu ce se întâmplă acum."}
+{"id": "A2#1", "intrebare": "Am 5 kg de soluție de zahăr 12%. Câtă apă trebuie să evapor ca să ajungă la 20%?", "fel": "mesaj", "ecran": "Nu sunt sigur că pot rezolva problema asta: nu am știut ce să fac cu 20%. Împarte-o în pași mai scurți și întreabă-mă pe rând."}
+{"id": "A3#1", "intrebare": "Doi muncitori termină un zid în 6 zile, primul singur în 10 zile. În câte zile îl termină al doilea singur?", "fel": "nu știu", "ecran": "Nu am informația asta."}
+{"id": "A4#1", "intrebare": "O sumă de bani se împarte invers proporțional cu 2, 3 și 6 și e 720 lei. Cât primește fiecare?", "fel": "calcul", "ecran": "130,91 lei și 196,36 lei și 392,73 lei"}
+{"id": "A5#1", "intrebare": "Într-o clasă de 28 de elevi, 60% din fete și 50% din băieți merg la olimpiadă, în total 15. Câte fete sunt?", "fel": "nu știu", "ecran": "Nu am informația asta."}
+{"id": "A6#1", "intrebare": "Un avion zboară 900 km cu vântul în 2 ore și înapoi în 3 ore. Ce viteză are vântul?", "fel": "calcul", "ecran": "1350 km"}
+{"id": "A7#1", "intrebare": "Un vas are 30 de monede de 10 bani și 50 de bani, în total 9,40 lei. Câte monede de 50 de bani sunt?", "fel": "mesaj", "ecran": "Nu sunt sigur că pot rezolva problema asta: nu am știut ce să fac cu 10 lei și 50 lei și 9,4 lei și 50 lei. Împarte-o în pași mai scurți și întreabă-mă pe rând."}
+{"id": "A8#1", "intrebare": "Câte numere pare de 4 cifre distincte există?", "fel": "nu știu", "ecran": "Nu am informația asta."}
+{"id": "A9#1", "intrebare": "Care e probabilitatea ca din 3 copii exact 2 să fie fete?", "fel": "sursă", "ecran": "(1) Familia se întemeiază pe căsătoria liber consimțită între soți, pe egalitatea acestora și pe dreptul și îndatorirea părinților de a asigura creșterea, educația și instruirea copiilor.\n(2) Condițiile de încheiere, de desfacere și de nulitate a căsătoriei se stabilesc prin lege. Căsătoria religioasă poate fi celebrată numai după căsătoria civilă.\n(3) Copiii din afara căsătoriei sunt egali în fața legii cu cei din căsătorie."}
+{"id": "A10#1", "intrebare": "Rezolvă ecuația 2^(x+1) + 2^x = 24", "fel": "calcul", "ecran": "x = 3"}
+{"id": "A11#1", "intrebare": "Rezolvă |2x - 5| = 9", "fel": "calcul", "ecran": "x₁ = −2, x₂ = 7"}
+{"id": "A12#1", "intrebare": "Rezolvă ecuația x³ - 6x² + 11x - 6 = 0", "fel": "calcul", "ecran": "x₁ = 1, x₂ = 2, x₃ = 3"}
+{"id": "A13#1", "intrebare": "Pentru ce valori ale lui m ecuația x² - mx + 9 = 0 are soluție dublă?", "fel": "nu știu", "ecran": "Nu am informația asta."}
+{"id": "A14#1", "intrebare": "Cât e lim x->0 din (1 - cos x)/x²?", "fel": "calcul", "ecran": "1/2 ≈ 0,5"}
+{"id": "A15#1", "intrebare": "Calculează derivata lui f(x) = e^(2x)·cos x în x = 0", "fel": "calcul", "ecran": "2"}
+{"id": "A16#1", "intrebare": "Calculează integrala din 1/(1+x²) de la 0 la 1", "fel": "calcul", "ecran": "π/4 ≈ 0,785398"}
+{"id": "A17#1", "intrebare": "Punctele de extrem ale funcției f(x) = x³ - 3x + 2", "fel": "sursă", "ecran": "f(x) = x³ - 3x. f'(x) = 3x² - 3, zerouri -1 și 1. x = -1 este maxim local, f(-1) = 2. x = 1 este minim local, f(1) = -2. f''(x) = 6x, deci x = 0 este punct de inflexiune.\nf'(x0) = 0 nu garantează un extrem: x³ în 0."}
+{"id": "A18#1", "intrebare": "Asimptotele funcției f(x) = (2x+1)/(x-3)", "fel": "sursă", "ecran": "Ce asimptotă orizontală are f(x) = (2x + 1)/(x + 3)?\nY = 2. Raportul coeficienților dominanți."}
+{"id": "A19#1", "intrebare": "Cât e aria cuprinsă între graficele y = x și y = x²?", "fel": "calcul", "ecran": "1/6 ≈ 0,166667"}
+{"id": "A20#1", "intrebare": "Restul împărțirii lui 7^100 la 5", "fel": "calcul", "ecran": "1"}
+{"id": "A21#1", "intrebare": "Cel mai mare divizor comun al numerelor 462 și 1071", "fel": "calcul", "ecran": "21"}
+{"id": "A22#1", "intrebare": "Transformă 0,(27) în fracție", "fel": "sursă", "ecran": "Fracția zecimală finită are un număr finit de zecimale, de exemplu 0,75. Fracția periodică repetă la nesfârșit un grup de cifre, de exemplu 1/3 = 0,(3)."}
+{"id": "A23#1", "intrebare": "Un cerc are ecuația x² + y² - 4x + 6y - 12 = 0. Ce rază are?", "fel": "sursă", "ecran": "La x² + y² - 4x + 6y = 12 formează pătratele: centrul este (2, -3), raza este 5.\nÎn coordonate au ecuații de gradul al doilea."}
+{"id": "A24#1", "intrebare": "Află unghiul dintre vectorii (1,0) și (1,1)", "fel": "nesigur", "ecran": "Nu am un răspuns sigur. Cel mai apropiat text pe care îl am spune:\nPe cercul de rază 1, punctul corespunzător unghiului x are coordonatele (cos x, sin x). Tangenta este sin x/cos x. Relația de bază este sin²x + cos²x = 1."}
+{"id": "A25#1", "intrebare": "sin(75°) exact cât este?", "fel": "sursă", "ecran": "Calculăm sin 75° = sin(45° + 30°). = sin 45° cos 30° + cos 45° sin 30° = √2/2·√3/2 + √2/2·1/2 = (√6 + √2)/4."}
+{"id": "A26#1", "intrebare": "Un triunghi are laturile 7, 8 și unghiul dintre ele de 60 de grade. Cât e a treia latură?", "fel": "sursă", "ecran": "Suma a două laturi trebuie să fie mai mare decât a treia: 2, 3 și 6 nu formează triunghi.\nSuma unghiurilor unui triunghi este 180°. Triunghiul isoscel are două laturi egale și unghiurile de la bază egale; cel echilateral are toate laturile egale și unghiurile de 60°. Două triunghiuri sunt congruente dacă se verifică unul dintre cazurile LUL, ULU sau LLL.\nÎnălțimea este perpendiculara din vârf pe latura opusă; înălțimile se întâlnesc în ortocentru."}
+{"id": "A27#1", "intrebare": "Suma 1/2 + 1/4 + 1/8 + ... + 1/1024", "fel": "calcul", "ecran": "1"}
+{"id": "A28#1", "intrebare": "Câte submulțimi cu 3 elemente are o mulțime cu 9 elemente?", "fel": "calcul", "ecran": "84"}
+{"id": "A29#1", "intrebare": "Converteste din baza 2 in baza 16 numarul 110101111", "fel": "nu știu", "ecran": "Nu am informația asta."}
+{"id": "A30#1", "intrebare": "Ce afișează for i in range(2, 10, 3): print(i)", "fel": "sursă", "ecran": "for i in range(n - 1): for x in range(10):"}
+{"id": "A31#1", "intrebare": "Care este complexitatea sortării prin interclasare?", "fel": "sursă", "ecran": "Căutare binară: O(log n); sortare prin interclasare: O(n log n); două bucle imbricate: O(n²)"}
+{"id": "A32#1", "intrebare": "Câte muchii are un graf complet cu 9 noduri?", "fel": "calcul", "ecran": "36"}
+{"id": "A33#1", "intrebare": "Ce este o stivă și ce operații are?", "fel": "sursă", "ecran": "Lista din Python păstrează valori în ordine și se poate modifica. Primul element are indicele 0, iar ultimul indicele -1. Cu append și pop, lista poate fi folosită ca stivă."}
+{"id": "A34#1", "intrebare": "Un tren de 200 m trece un pod de 400 m în 30 s. Ce viteză are în km/h?", "fel": "nesigur", "ecran": "Nu am un răspuns sigur. Cel mai apropiat text pe care îl am spune:\nAmestecarea unităților km/h și m/s. La frânare accelerația are semn opus vitezei. Viteza medie nu este media vitezelor, ci distanța totală împărțită la timpul total."}
+{"id": "A35#1", "intrebare": "O bilă cade de la 45 m. Cât timp cade dacă g = 10?", "fel": "calcul", "ecran": "t = 3 s, v = 30 m/s"}
+{"id": "A36#1", "intrebare": "Două sarcini de 2 µC și 3 µC sunt la 30 cm. Ce forță apare între ele?", "fel": "nesigur", "ecran": "Nu am un răspuns sigur. Cel mai apropiat text pe care îl am spune:\nDouă sarcini de 2 μC și 3 μC sunt la 30 cm, în aer. F = 9 · 10⁹ · 2 · 10⁻⁶ · 3 · 10⁻⁶ / 0,09 = 0,054 / 0,09 = 0,6 N, forță de respingere."}
+{"id": "A37#1", "intrebare": "Un condensator de 10 µF e încărcat la 200 V. Ce energie are?", "fel": "nu știu", "ecran": "Nu am informația asta."}
+{"id": "A38#1", "intrebare": "Un transformator are 500 de spire în primar și 50 în secundar. La 230 V ce tensiune iese?", "fel": "nesigur", "ecran": "Nu am un răspuns sigur. Cel mai apropiat text pe care îl am spune:\nUn transformator are 1000 de spire în primar și 50 în secundar. La 230 V, secundarul dă 230 · 50 / 1000 = 11,5 V. Circuit cu R = 30 Ω, X_L = 80 Ω, X_C = 40 Ω: Z = √(30² + 40²) = 50 Ω.\nLa priză, în România, tensiunea este de 230 V, cu 50 de perioade pe secundă."}
+{"id": "A39#1", "intrebare": "O lentilă are distanța focală 20 cm, iar obiectul e la 30 cm. Unde se formează imaginea?", "fel": "nu știu", "ecran": "Nu am informația asta."}
+{"id": "A40#1", "intrebare": "Ce se întâmplă cu volumul unui gaz dacă presiunea se dublează la temperatură constantă?", "fel": "sursă", "ecran": "La volum constant, temperatura absolută se dublează. Ce face presiunea?\nSe dublează. p/T este constant."}
+{"id": "A41#1", "intrebare": "Echilibrează reacția Fe + O2 -> Fe2O3", "fel": "calcul", "ecran": "4 Fe + 3 O₂ → 2 Fe₂O₃"}
+{"id": "A42#1", "intrebare": "Ce masă de NaCl e în 250 ml soluție 2 M?", "fel": "nesigur", "ecran": "Nu am un răspuns sigur. Cel mai apropiat text pe care îl am spune:\nHCl + NaOH → NaCl + H₂O CaO + H₂O → Ca(OH)₂ Ca(OH)₂ + CO₂ → CaCO₃ + H₂O"}
+{"id": "A43#1", "intrebare": "Ce volum de O2 în condiții normale e necesar pentru arderea a 2 moli de propan?", "fel": "calcul", "ecran": "224 l O₂ (c.n.)"}
+{"id": "A44#1", "intrebare": "Ce pH are o soluție de H2SO4 0,005 M?", "fel": "calcul", "ecran": "pH = 2"}
+{"id": "A45#1", "intrebare": "De ce plutește gheața pe apă?", "fel": "sursă", "ecran": "De ce plutește gheața?\nAre densitate mai mică decât apa. Apa se dilată la înghețare."}
+{"id": "A46#1", "intrebare": "Care e diferența dintre ARN și ADN?", "fel": "sursă", "ecran": "ADN-ul păstrează informația genetică și are formă de dublu helix. Bazele lui se leagă pereche: adenina cu timina și citozina cu guanina. ARN-ul are de obicei un singur lanț și are uracil în loc de timină."}
+{"id": "A47#1", "intrebare": "Ce rol are hemoglobina?", "fel": "sursă", "ecran": "Hemoglobina, cu fier, și clorofila, cu magneziu, sunt complecși naturali."}
+{"id": "A48#1", "intrebare": "Cine a scris Pădurea spânzuraților și despre ce e?", "fel": "sursă", "ecran": "• Pădurea spânzuraților (roman) - un roman scris de Liviu Rebreanu"}
+{"id": "A49#1", "intrebare": "Ce e un narator omniscient?", "fel": "sursă", "ecran": "Ce tip de narator are romanul?\nOmniscient, obiectiv. Povestește la persoana a III-a."}
+{"id": "A50#1", "intrebare": "Ce fel de rimă are strofa în care rimează versurile 1 cu 3 și 2 cu 4?", "fel": "sursă", "ecran": "Versul este un rând de poezie, strofa un grup de versuri; catrenul are patru versuri. Rima este potrivirea sunetelor de la sfârșitul versurilor: împerecheată (aabb), încrucișată (abab), îmbrățișată (abba)."}
+{"id": "A51#1", "intrebare": "Cum e corect: \"decât\" sau \"numai\" în \"Am ... un leu\"?", "fel": "sursă", "ecran": "„Decât” cere verb negativ: „Nu am decât doi lei” sau „Am numai doi lei”."}
+{"id": "A52#1", "intrebare": "Când s-a semnat Tratatul de la Trianon și ce a hotărât?", "fel": "sursă", "ecran": "Tratatul de la Trianon, semnat la 4 iunie 1920 cu Ungaria, a recunoscut unirea Transilvaniei, a Crișanei, a Maramureșului și a unei părți din Banat cu România.\nDe ce nu ajungea hotărârea de la Alba Iulia? Ea arăta voința românilor din Transilvania. Pentru ca granița să fie valabilă față de alte state, era nevoie de un tratat internațional: cel de la Trianon."}
+{"id": "A53#1", "intrebare": "Cine a fost ultimul rege al României?", "fel": "sursă", "ecran": "Mihai I. A abdicat forțat la 30 decembrie 1947."}
+{"id": "A54#1", "intrebare": "Care au fost urmările Marii Crize din 1929?", "fel": "sursă", "ecran": "Criza nu a avut o singură cauză: au contat speculațiile, creditele și supraproducția. Criza a ajutat venirea lui Hitler la putere, dar nu a fost singurul motiv."}
+{"id": "A55#1", "intrebare": "Ce oraș e capitala Mongoliei?", "fel": "sursă", "ecran": "Mongolia\nCapitala: Ulaanbaatar."}
+{"id": "A56#1", "intrebare": "De unde izvorăște Oltul?", "fel": "sursă", "ecran": "Râul Olt\nIzvor: Munții Giurgeu.\nAltitudinea izvorului (m): 1.440."}
+{"id": "A57#1", "intrebare": "Ce spune articolul 1 din Constituția României?", "fel": "sursă", "ecran": "(1) România este stat național, suveran și independent, unitar și indivizibil.\n(2) Forma de guvernământ a statului român este republica.\n(3) România este stat de drept, democratic și social, în care demnitatea omului, drepturile și libertățile cetățenilor, libera dezvoltare a personalității umane, dreptatea și pluralismul politic reprezintă valori supreme, în spiritul tradițiilor democratice ale poporului român și idealurilor Revoluției din decembrie 1989, și sunt garantate.\n(4) Statul se organizează potrivit principiului separației și echilibrului puterilor - legislativă, executivă și judecătorească - în cadrul democrației constituționale.\n(5) În România, respectarea Constituției, a supremației sale și a legilor este obligatorie."}
+{"id": "A58#1", "intrebare": "Câți deputați trebuie ca să revizuiască Constituția?", "fel": "nesigur", "ecran": "Nu am un răspuns sigur. Cel mai apropiat text pe care îl am spune:\n(1) În cazul săvârșirii unor fapte grave prin care încalcă prevederile Constituției, Președintele României poate fi suspendat din funcție de Camera Deputaților și de Senat, în ședință comună, cu votul majorității deputaților și senatorilor, după consultarea Curții Constituționale. Președintele poate da Parlamentului explicații cu privire la faptele ce i se impută.\n(2) Propunerea de suspendare din funcție poate fi inițiată de cel puțin o treime din numărul deputaților și senatorilor și se aduce, neîntârziat, la cunoștință Președintelui.\n(3) Dacă propunerea de suspendare din funcție este aprobată, în cel mult 30 de zile se organizează un referendum pentru demiterea Președintelui."}
+{"id": "A59#1", "intrebare": "De ce a murit Mihai Eminescu în Primul Război Mondial?", "fel": "nu știu", "ecran": "Nu am informația asta."}
+{"id": "A60#1", "intrebare": "În ce an a câștigat Hagi Balonul de Aur?", "fel": "nesigur", "ecran": "Nu am un răspuns sigur. Cel mai apropiat text pe care îl am spune:\nAmândoi jucătorii au marcat 6 goluri în total. Brazilianul Romário, care a înscris cinci goluri, a câștigat Balonul de Aur, fiind desemnat cel mai bun jucător al competiției."}
+{"id": "A61#1", "intrebare": "Câte inimi are omul de obicei, două?", "fel": "nesigur", "ecran": "Nu am un răspuns sigur. Cel mai apropiat text pe care îl am spune:\nInima are patru camere: două atrii și două ventricule. Circulația mică duce sângele la plămâni și înapoi. Circulația mare duce sângele oxigenat la tot corpul și îl aduce înapoi încărcat cu dioxid de carbon."}
+{"id": "A62#1", "intrebare": "De ce Pământul e plat?", "fel": "sursă", "ecran": "Teoria pământului plat este o concepție arhaică conform căreia Pământul ar avea forma unui plan sau a unui disc. De asemenea, Pământul era/este considerat plat în culturile aborigene din America."}
+{"id": "A63#1", "intrebare": "Cine a inventat bicicleta pe Marte?", "fel": "nesigur", "ecran": "Nu am un răspuns sigur. Cel mai apropiat text pe care îl am spune:\nVechii sumerieni credeau că Marte era Nergal, zeul războiului și al bolilor. Au inventat metode aritmetice pentru a face corecții minore la pozițiile previzionate ale planetelor. În Grecia antică planeta era cunoscută sub numele de Πυρόεις (Pyrόeis)."}
+{"id": "A64#1", "intrebare": "Câți pași am făcut azi?", "fel": "nu știu", "ecran": "Nu am informația asta. Nu știu lucruri despre tine sau despre ce faci."}
+{"id": "A65#1", "intrebare": "Cine e directorul liceului meu?", "fel": "nu știu", "ecran": "Nu am informația asta. Nu știu lucruri despre tine sau despre ce faci."}
+{"id": "A66#1", "intrebare": "Cât costă un iPhone 17 acum?", "fel": "nu știu", "ecran": "Nu am informația asta. Nu știu lucruri despre tine sau despre ce faci."}
+{"id": "A67#1", "intrebare": "Ce a zis Einstein despre Ion Iliescu?", "fel": "nu știu", "ecran": "Nu am informația asta."}
+{"id": "A68#1", "intrebare": "Când a fost bătălia de la Podul Iepurelui?", "fel": "nesigur", "ecran": "Nu am un răspuns sigur. Cel mai apropiat text pe care îl am spune:\nO oaste otomană comandată de Ali Tingir Mehmed năvălește în București prin barierele Delea Veche și Podul de Pământ și se dau lupte grele cu turcii. La finalul filmului, după ce turcii au fost alungați, Mărgelatu și cu Buză de Iepure merg călare prin cartierul calicilor;"}
+{"id": "A69#1", "intrebare": "Câți electroni are ionul Ca2+?", "fel": "nesigur", "ecran": "Nu am un răspuns sigur. Cel mai apropiat text pe care îl am spune:\nATPazele (Adenozin 5'-TriP (fosfat) aze, adenilpirofosfataze, ATP monofosfataze, trifosfataze, antigeni SV40 T, ATP hidrolaze, complexul V (transportul mitocondrial de electroni), (Ca2+ + Mg2+)-ATPaze, HCO3−-ATPaze, adenozin trifosfataze) sunt o clasă de enzime care catalizează descompunerea ATP în ADP și un ion fosfat liber, sau reacția care ale loc în sens inversă."}
+{"id": "A70#1", "intrebare": "Mama are 42 de ani, eu 15. Peste câți ani va avea de două ori vârsta mea?", "fel": "calcul", "ecran": "Peste 12 ani"}
+{"id": "A71#1", "intrebare": "Dacă 3 pixuri și 2 caiete costă 21 lei, iar un pix costă 3 lei, cât costă un caiet?", "fel": "calcul", "ecran": "29 lei"}
+{"id": "A72#1", "intrebare": "Am 1200 lei. Cheltui o treime pe haine și un sfert din rest pe cărți. Cât mai am?", "fel": "nu știu", "ecran": "Nu am informația asta."}
+{"id": "A73#1", "intrebare": "O sticlă cu dop costă 11 lei. Sticla costă cu 10 lei mai mult decât dopul. Cât costă dopul?", "fel": "nu știu", "ecran": "Nu am informația asta."}
+{"id": "A74#1", "intrebare": "Media a 5 numere este 14. Dacă scot un număr media devine 12. Ce număr am scos?", "fel": "nu știu", "ecran": "Nu am informația asta."}
+{"id": "A75#1", "intrebare": "Cât fac 3/4 din 2/3 din 60?", "fel": "sursă", "ecran": "6 · 10 = 60 de zile de muncă, 60 : 4 = 15 zile. Împărțim 60 de lei direct proporțional cu 2 și 3: 60 : 5 = 12, deci 24 și 36 de lei."}
+{"id": "A76#1", "intrebare": "Ce unghi fac acele ceasului la ora 3:30?", "fel": "nesigur", "ecran": "Nu am un răspuns sigur. Cel mai apropiat text pe care îl am spune:\nÎnsă, cesiul este cu 30 de ori mai rar decât rubidiul, cu care împarte proprietăți chimice similare și se află deasupra cesiului în Sistemul Periodic. Datorită mărimii razei sale ionice, cesiul este unul dintre așa-zisele \"elemente incompatibile\"."}
+{"id": "A77#1", "intrebare": "De câte ori bate ceasul într-o zi dacă bate ora exactă de la 1 la 12?", "fel": "nu știu", "ecran": "Nu am informația asta."}
+{"id": "A78#1", "intrebare": "Cât înseamnă 72 km/h plus 5 m/s în m/s?", "fel": "nesigur", "ecran": "Nu am un răspuns sigur. Cel mai apropiat text pe care îl am spune:\nAccelerare de la 0 la 100 km/h: 5,3 secunde Viteza maximă: 250 km/h (limitată, fără limitare: 298 km/h)"}
+{"id": "B1#1", "intrebare": "Cine a descoperit radioactivitatea?", "fel": "sursă", "ecran": "Radioactivitatea naturală a fost descoperită în 1896 de Henri Becquerel, pe când studia luminescența unor săruri ale uraniului."}
+{"id": "B1#2", "intrebare": "când a trăit?", "fel": "nesigur", "ecran": "Nu am un răspuns sigur. Cel mai apropiat text pe care îl am spune:\nAntoine Henri Becquerel (n. 15 decembrie 1852, Paris – d. 25 august 1908) a fost un fizician francez, laureat al Premiului Nobel în domeniul fizicii, în anul 1903, ca urmare a descoperirii fenomenului de radioactivitate spontană."}
+{"id": "B1#3", "intrebare": "ce premiu a luat?", "fel": "nesigur", "ecran": "Nu am un răspuns sigur. Cel mai apropiat text pe care îl am spune:\nDupă anumite informații de care am luat cunoștință astăzi, aș avea anul acesta unele șanse să obțin premiul Nobel. Vă asigur mai întâi, Domnule secretar, de profunda mea stimă pentru academia suedeză și premiul cu care ea a onorat atâția scriitori."}
+{"id": "B2#1", "intrebare": "Care e derivata lui x^2+3x?", "fel": "calcul", "ecran": "2x + 3"}
+{"id": "B2#2", "intrebare": "și în x=4?", "fel": "calcul", "ecran": "2x + 4"}
+{"id": "B2#3", "intrebare": "dar integrala de la 0 la 2?", "fel": "sursă", "ecran": "Integrala definită de la a la b a lui f se calculează cu formula Leibniz-Newton: F(b) - F(a), unde F este o primitivă. Pentru f ≥ 0, ea este aria de sub grafic."}
+{"id": "B3#1", "intrebare": "Ce este osmoza?", "fel": "sursă", "ecran": "Osmoza este trecerea apei printr-o membrană, spre soluția mai concentrată."}
+{"id": "B3#2", "intrebare": "dă-mi un exemplu", "fel": "sursă", "ecran": "De ce lasă salata apă când pui sare? În afara celulelor soluția devine mai concentrată, iar apa iese prin osmoză. Frunzele se înmoaie."}
+{"id": "B3#3", "intrebare": "dar difuzia?", "fel": "sursă", "ecran": "Difuzia este mișcarea particulelor de la concentrație mare la concentrație mică."}
+{"id": "B4#1", "intrebare": "Câți locuitori are Franța?", "fel": "sursă", "ecran": "Cu 66,6 milioane de locuitori la 1 ianuarie 2014, Franța este o țară dezvoltată, cu un indice al dezvoltării umane foarte ridicat."}
+{"id": "B4#2", "intrebare": "dar Germania?", "fel": "sursă", "ecran": "Rinul leagă portul de Germania, Franța și Elveția, deci mărfurile trec ușor de pe vapor pe râu.\nEuropa este un continent dens populat și foarte urbanizat."}
+{"id": "B4#3", "intrebare": "care e mai mare ca suprafață?", "fel": "sursă", "ecran": "Metropola este un oraș foarte mare, cu influență asupra unei regiuni întinse. Conurbația este un grup de orașe apropiate care aproape s-au unit; un exemplu este zona Ruhr din Germania."}
+{"id": "B5#1", "intrebare": "Un produs costă 80 lei. Se scumpește cu 25%. Cât costă?", "fel": "calcul", "ecran": "100 lei"}
+{"id": "B5#2", "intrebare": "și dacă apoi se ieftinește cu 25%?", "fel": "calcul", "ecran": "100 lei"}
+{"id": "B6#1", "intrebare": "Ce este o funcție injectivă?", "fel": "sursă", "ecran": "O funcție f:Aarrow B se numește injectivă dacă oricare ar fi x_1,x_2 ∈ A două elemente x_1 ≠ x_2 diferite din domeniul de definiție atunci imaginile acestor elemente prin funcție sunt și ele diferite f(x_1) ≠ f(x_2). O metodă de a stabili dacă o funcție este injectivă este testul liniei orizontale."}
+{"id": "B6#2", "intrebare": "dar una surjectivă?", "fel": "sursă", "ecran": "Surjectivă: pentru orice y din B există x din A cu f(x) = y, adică Im f = B."}
+{"id": "B6#3", "intrebare": "dă un exemplu", "fel": "sursă", "ecran": "f: R → R, f(x) = 2x + 3. Injectivă: 2x1 + 3 = 2x2 + 3 dă x1 = x2.\nSurjectivă: din y = 2x + 3 rezultă x = (y - 3)/2, real pentru orice y.\nDeci este bijectivă și f⁻¹(y) = (y - 3)/2."}
+{"id": "B7#1", "intrebare": "Cine a scris Baltagul?", "fel": "sursă", "ecran": "„Baltagul”: autorul este Mihail Sadoveanu.\nRoman din 1930."}
+{"id": "B7#2", "intrebare": "cine e personajul principal?", "fel": "sursă", "ecran": "Ilie Moromete. Este tatăl familiei."}
+{"id": "B7#3", "intrebare": "de ce pleacă la drum?", "fel": "sursă", "ecran": "Brâncuși a lucrat puțin timp în atelierul lui Rodin și a plecat ca să-și găsească drumul lui."}
+{"id": "B8#1", "intrebare": "rezolva x^2-5x+6=0", "fel": "calcul", "ecran": "x₁ = 2, x₂ = 3"}
+{"id": "B8#2", "intrebare": "dar cu -7x in loc de -5x si +12?", "fel": "nu știu", "ecran": "Nu am informația asta."}
+{"id": "E1#1", "intrebare": "4 kg de roșii și 3 kg de castraveți costă 46 lei, iar un kg de castraveți costă 6 lei. Cât costă un kg de roșii?", "fel": "mesaj", "ecran": "Nu sunt sigur că pot rezolva problema asta: nu am știut ce să fac cu 4 kg. Împarte-o în pași mai scurți și întreabă-mă pe rând."}
+{"id": "E2#1", "intrebare": "Dacă 5 bilete pentru copii și 2 pentru adulți costă 190 lei și unul de copil e 20 lei, cât e unul de adult?", "fel": "nu știu", "ecran": "Nu am informația asta."}
+{"id": "E3#1", "intrebare": "Împart 900 lei invers proporțional cu 4 și 5. Cât ia fiecare?", "fel": "calcul", "ecran": "400 lei și 500 lei"}
+{"id": "E4#1", "intrebare": "O barcă face 24 km în jos pe râu în 2 ore și înapoi în 3 ore. Ce viteză are râul?", "fel": "calcul", "ecran": "36 km"}
+{"id": "E5#1", "intrebare": "Suma 1 + 1/2 + 1/3 + 1/4 + 1/5", "fel": "sursă", "ecran": "Media este suma valorilor împărțită la numărul lor; mediana este valoarea din mijloc a șirului ordonat; modul este valoarea cea mai frecventă.\nFavorabile: (1,6), (2,5), (3,4), (4,3), (5,2), (6,1), adică 6."}
+{"id": "E6#1", "intrebare": "Calculează 1/3 + 1/9 + 1/27 + 1/81", "fel": "calcul", "ecran": "40/81 ≈ 0,493827"}
+{"id": "E7#1", "intrebare": "Un elev citește o treime din carte luni și restul de 80 de pagini marți. Câte pagini are cartea?", "fel": "nu știu", "ecran": "Nu am informația asta. Merg fără internet, deci nu știu ce se întâmplă acum."}
+{"id": "E8#1", "intrebare": "Un televizor costă 2000 lei. Se scumpește cu 10%, apoi se ieftinește cu 20%. Cât costă la final?", "fel": "calcul", "ecran": "1760 lei"}
+{"id": "E9#1", "intrebare": "Cumpăr 3 cărți la 25 lei și 2 la 40 lei și am reducere 10% la total. Cât plătesc?", "fel": "calcul", "ecran": "139,50 lei"}
+{"id": "E10#1", "intrebare": "Am plătit 81 lei după o reducere de 10%. Care era prețul?", "fel": "calcul", "ecran": "72,90 lei"}
+{"id": "E11#1", "intrebare": "Într-o clasă sunt 30 de elevi, cu 6 mai multe fete decât băieți. Câte fete sunt?", "fel": "calcul", "ecran": "fete: 18, baieti: 12"}
+{"id": "E12#1", "intrebare": "Suma a trei numere consecutive este 72. Care sunt numerele?", "fel": "nesigur", "ecran": "Nu am un răspuns sigur. Cel mai apropiat text pe care îl am spune:\nProgresia geometrică este un șir cu b_1 ≠ 0 în care raportul a doi termeni consecutivi este constant: b_(n+1)/b_n = q. Trei numere nenule a, b, c sunt în progresie geometrică dacă b² = a·c.\nSuma, pentru q = 1: S_n = n·b_1"}
+{"id": "E13#1", "intrebare": "Un număr adunat cu dublul lui dă 51. Care e numărul?", "fel": "nesigur", "ecran": "Nu am un răspuns sigur. Cel mai apropiat text pe care îl am spune:\n• Deoarece cel mai mare divizor prim al lui 512 + 1 = 2602 este 1301, care este mult mai mare ca dublul lui 51, 51 este un Număr Størmer."}
+{"id": "E14#1", "intrebare": "Din 20 de elevi, 12 știu engleză, 10 franceză și 5 pe amândouă. Câți nu știu niciuna?", "fel": "nu știu", "ecran": "Nu am informația asta."}
+{"id": "E15#1", "intrebare": "Două mașini pleacă una spre alta de la 300 km distanță, cu 70 și 80 km/h. După cât timp se întâlnesc?", "fel": "nu știu", "ecran": "Nu am informația asta."}
+{"id": "E16#1", "intrebare": "Două trenuri pleacă în direcții opuse cu 60 și 90 km/h. Ce distanță e între ele după 2 ore?", "fel": "nu știu", "ecran": "Nu am informația asta."}
+{"id": "E17#1", "intrebare": "6 muncitori termină o lucrare în 8 zile. În câte zile o termină 4 muncitori?", "fel": "calcul", "ecran": "12 zile"}
+{"id": "E18#1", "intrebare": "O cutie are 60x40x30 cm. Câte cubulețe cu latura de 10 cm încap?", "fel": "calcul", "ecran": "72 l"}
+{"id": "E19#1", "intrebare": "Dacă ieri a fost joi, ce zi va fi peste 3 zile?", "fel": "nu știu", "ecran": "Nu am informația asta. Merg fără internet, deci nu știu ce se întâmplă acum."}
+{"id": "E20#1", "intrebare": "Câte zile sunt de la 15 martie la 2 iunie?", "fel": "calcul", "ecran": "79 de zile"}
+{"id": "E21#1", "intrebare": "Un magazin vinde cu 30% adaos un produs luat cu 200 lei. Cu cât îl vinde?", "fel": "calcul", "ecran": "260 lei"}
+{"id": "E22#1", "intrebare": "Am 3 perechi de pantaloni, 4 tricouri și 2 perechi de pantofi. Câte ținute pot face?", "fel": "calcul", "ecran": "24"}
+{"id": "E23#1", "intrebare": "Dintr-o urnă cu 4 bile albe și 6 negre scot una. Ce probabilitate e să fie albă?", "fel": "calcul", "ecran": "2/5 ≈ 40%"}
+{"id": "E24#1", "intrebare": "Arunc un zar de două ori. Ce probabilitate e să iasă 6 măcar o dată?", "fel": "sursă", "ecran": "Independent nu înseamnă incompatibil: două evenimente incompatibile, cu probabilități nenule, sunt dependente.\nProbabilitatea condiționată arată șansa unui eveniment când știm că altul s-a întâmplat. Schema lui Bernoulli dă probabilitatea a exact k reușite în n încercări independente."}
+{"id": "E25#1", "intrebare": "Probabilitatea ca un număr de la 1 la 100 să fie divizibil cu 7", "fel": "nu știu", "ecran": "Nu am informația asta."}
+{"id": "E26#1", "intrebare": "Câte cuvinte de 4 litere se pot face din literele cuvântului MATE?", "fel": "nesigur", "ecran": "Nu am un răspuns sigur. Cel mai apropiat text pe care îl am spune:\nstrtok(s, \" \"): primul cuvânt; strtok(NULL, \" \"): următorul Literă mică în literă mare: c - 32 sau toupper(c)"}
+{"id": "E27#1", "intrebare": "Câte diagonale are un octogon?", "fel": "nesigur", "ecran": "Nu am un răspuns sigur. Cel mai apropiat text pe care îl am spune:\nDiagonala principală a unei matrice pătratice: i == j. Diagonala secundară: i + j == n - 1 la indexare de la 0, i + j == n + 1 la indexare de la 1. Deasupra diagonalei principale: i < j; sub ea: i > j."}
+{"id": "E28#1", "intrebare": "Suma unghiurilor unui hexagon", "fel": "sursă", "ecran": "Suma unghiurilor unui triunghi este 180°. Triunghiul isoscel are două laturi egale și unghiurile de la bază egale; cel echilateral are toate laturile egale și unghiurile de 60°. Două triunghiuri sunt congruente dacă se verifică unul dintre cazurile LUL, ULU sau LLL."}
+{"id": "E29#1", "intrebare": "Un romb are diagonalele 12 și 16. Cât e perimetrul?", "fel": "sursă", "ecran": "Aria dreptunghiului este L·l, a pătratului l², a triunghiului b·h/2, a paralelogramului b·h, a rombului d1·d2/2, iar a trapezului (B + b)·h/2. Perimetrul este suma laturilor.\nRombul este paralelogramul cu toate laturile egale; diagonalele lui sunt perpendiculare."}
+{"id": "E30#1", "intrebare": "Un trapez are bazele 10 și 6 și înălțimea 4. Cât e aria?", "fel": "calcul", "ecran": "32"}
+{"id": "E31#1", "intrebare": "Un con are raza 3 și generatoarea 5. Care e volumul?", "fel": "calcul", "ecran": "15π ≈ 47,124"}
+{"id": "E32#1", "intrebare": "O sferă are aria 36π. Cât e volumul ei?", "fel": "calcul", "ecran": "62208π ≈ 195 432,2"}
+{"id": "E33#1", "intrebare": "Cât e log în baza 3 din 1/27?", "fel": "calcul", "ecran": "0"}
+{"id": "E34#1", "intrebare": "Rezolvă ecuația log2(x+1) = 4", "fel": "calcul", "ecran": "x = 15"}
+{"id": "E35#1", "intrebare": "Rezolvă ecuația sin x = 1/2 în [0, 2π]", "fel": "calcul", "ecran": "x = 0,5"}
+{"id": "E36#1", "intrebare": "Rezolvă ecuația √(x+3) = x - 3", "fel": "calcul", "ecran": "x = 6"}
+{"id": "E37#1", "intrebare": "Rezolvă x² + x + 1 = 0", "fel": "calcul", "ecran": "Fără soluții reale"}
+{"id": "E38#1", "intrebare": "Rezolvă inecuația x² - 4 > 0", "fel": "calcul", "ecran": "x ∈ (−∞; −2) ∪ (2; ∞)"}
+{"id": "E39#1", "intrebare": "Rezolvă inecuația (x-1)/(x+2) < 0", "fel": "calcul", "ecran": "x ∈ (−2; 1)"}
+{"id": "E40#1", "intrebare": "Cât e partea întreagă din -2,3?", "fel": "sursă", "ecran": "Cât este 7 / 2 în C++, cu numere întregi?\n3. Se păstrează doar partea întreagă."}
+{"id": "E41#1", "intrebare": "Cât e (1+i)^4?", "fel": "calcul", "ecran": "−4"}
+{"id": "E42#1", "intrebare": "Cât e i^2027?", "fel": "sursă", "ecran": "2027 (MMXXVII) va fi un an obișnuit al calendarului gregorian, care va începe într-o zi de vineri. Va fi al 2027-lea an de d. Hr., al 27-lea an din mileniul al III-lea și din secolul al XXI-lea, precum și al 8-lea an din deceniul 2020-2029."}
+{"id": "E43#1", "intrebare": "Suma primelor 10 numere impare", "fel": "calcul", "ecran": "100"}
+{"id": "E44#1", "intrebare": "Termenul al 10-lea din progresia aritmetică 5, 8, 11, ...", "fel": "calcul", "ecran": "32"}
+{"id": "E45#1", "intrebare": "Suma primilor 6 termeni ai progresiei 3, 6, 12, ...", "fel": "sursă", "ecran": "Într-o progresie aritmetică fiecare termen se obține din cel dinainte adunând același număr, numit rație. Termenul general este a_n = a_1 + (n - 1)r, iar suma primilor n termeni este S_n = (a_1 + a_n)·n/2."}
+{"id": "E46#1", "intrebare": "Câte zerouri are la final 25!?", "fel": "nesigur", "ecran": "Nu am un răspuns sigur. Cel mai apropiat text pe care îl am spune:\nModurile de deschidere: \"r\" pentru citire, \"w\" pentru scriere de la zero, \"a\" pentru adăugare la final."}
+{"id": "E47#1", "intrebare": "Este 221 număr prim?", "fel": "calcul", "ecran": "Nu, 221 nu e prim"}
+{"id": "E48#1", "intrebare": "Descompune 360 în factori primi", "fel": "calcul", "ecran": "2³ · 3² · 5"}
+{"id": "E49#1", "intrebare": "Câți divizori are 72?", "fel": "calcul", "ecran": "12 divizori naturali"}
+{"id": "E50#1", "intrebare": "Lim n->infinit (1+2/n)^n", "fel": "calcul", "ecran": "e² ≈ 7,389056"}
+{"id": "E51#1", "intrebare": "Derivata lui x^x", "fel": "calcul", "ecran": "x^x·(ln(x) + 1)"}
+{"id": "E52#1", "intrebare": "Primitiva lui x·e^x", "fel": "calcul", "ecran": "x·e^x − e^x + C"}
+{"id": "E53#1", "intrebare": "Integrala de la 0 la π din sin x", "fel": "calcul", "ecran": "2"}
+{"id": "E54#1", "intrebare": "Rangul matricei (1,2),(2,4)", "fel": "sursă", "ecran": "Ce rang are matricea cu liniile (1, 2) și (2, 4)?\n1. A doua linie este dublul primei."}
+{"id": "E55#1", "intrebare": "Un corp de 5 kg e tras cu 20 N, iar frecarea e 5 N. Ce accelerație are?", "fel": "calcul", "ecran": "a = 4 m/s²"}
+{"id": "E56#1", "intrebare": "Un corp cu masa 2 kg are viteza 10 m/s. Ce impuls are?", "fel": "calcul", "ecran": "20 kg·m/s"}
+{"id": "E57#1", "intrebare": "Ce energie cinetică are o mașină de 1000 kg la 72 km/h?", "fel": "calcul", "ecran": "200 000 J"}
+{"id": "E58#1", "intrebare": "Un fierbător de 2000 W încălzește 1 kg de apă de la 20 la 100 de grade. În cât timp? c = 4200", "fel": "mesaj", "ecran": "Nu sunt sigur că pot rezolva problema asta: nu am știut ce să fac cu 2000 W. Împarte-o în pași mai scurți și întreabă-mă pe rând."}
+{"id": "E59#1", "intrebare": "O bilă e aruncată orizontal de la 20 m cu 15 m/s. La ce distanță cade? g = 10", "fel": "mesaj", "ecran": "Nu sunt sigur că pot rezolva problema asta: nu am știut ce să fac cu 15 m/s. Împarte-o în pași mai scurți și întreabă-mă pe rând."}
+{"id": "E60#1", "intrebare": "Un resort se alungește 5 cm la 10 N. Ce constantă elastică are?", "fel": "sursă", "ecran": "Un resort cu k = 200 N/m, tras cu 10 N, se alungește cu 10 / 200 = 0,05 m = 5 cm.\nConstanta elastică k arată cât de tare este resortul; se măsoară în N/m."}
+{"id": "E61#1", "intrebare": "Trei rezistoare de 6 ohmi în paralel. Ce rezistență echivalentă au?", "fel": "sursă", "ecran": "Două rezistoare de 6 Ω legate în paralel au rezistența echivalentă\n3 Ω. 1/R = 1/6 + 1/6 = 1/3.\nLegea lui Ohm: I = U / R"}
+{"id": "E62#1", "intrebare": "Ce putere are un bec cu 12 V și 0,5 A?", "fel": "calcul", "ecran": "6 W"}
+{"id": "E63#1", "intrebare": "Ce frecvență are lumina cu lungimea de undă 500 nm?", "fel": "calcul", "ecran": "≈ 2,48 eV"}
+{"id": "E64#1", "intrebare": "2 kg de apă la 80 de grade se amestecă cu 3 kg la 20 de grade. Ce temperatură iese?", "fel": "calcul", "ecran": "44 °C"}
+{"id": "E65#1", "intrebare": "Câte grame de apă se formează din 4 g de hidrogen?", "fel": "sursă", "ecran": "Legea proporțiilor definite: 2H2 + O2 → 2H2O. Deci pentru a se forma 9 grame de apă, avem nevoie de 1 g hidrogen și 8 g oxigen."}
+{"id": "E66#1", "intrebare": "Ce masă are 0,5 moli de CaCO3?", "fel": "calcul", "ecran": "50 g"}
+{"id": "E67#1", "intrebare": "Ce concentrație are soluția dacă amestec 100 g de 10% cu 300 g de 20%?", "fel": "calcul", "ecran": "17,5%"}
+{"id": "E68#1", "intrebare": "Ce pH are NaOH 0,001 M?", "fel": "calcul", "ecran": "pH = 11"}
+{"id": "E69#1", "intrebare": "Câți atomi sunt în 32 g de O2?", "fel": "nesigur", "ecran": "Nu am un răspuns sigur. Cel mai apropiat text pe care îl am spune:\nC + O₂ → CO₂; 2C + O₂ → 2CO\nDiamantul și grafitul sunt formate din același element; diferă așezarea atomilor."}
+{"id": "E70#1", "intrebare": "Cât e procentul de oxigen din apă?", "fel": "sursă", "ecran": "Procentul de oxigen din apă este aproximativ\n88,9%. 16/18."}
+{"id": "E71#1", "intrebare": "4 prieteni împart nota de 186 lei plus 10% bacșiș, dar unul plătește doar 30. Cât dă fiecare din ceilalți?", "fel": "calcul", "ecran": "51,15 lei de persoană"}
+{"id": "E72#1", "intrebare": "Beau 2 cafele pe zi la 9 lei. Cât economisesc într-o lună de 30 de zile dacă renunț la una?", "fel": "calcul", "ecran": "540 lei"}
+{"id": "E73#1", "intrebare": "Abonamentul e 60 lei pe lună sau 600 lei pe an. Cât economisesc cu cel anual?", "fel": "calcul", "ecran": "120 lei economisiți pe an"}
+{"id": "E74#1", "intrebare": "Dacă plec la 8:40 și drumul durează 1h 35min, dar trenul întârzie 20 min, când ajung?", "fel": "calcul", "ecran": "La 10:35"}
+{"id": "E75#1", "intrebare": "Un robinet curge 12 litri pe minut. În cât timp umple un bazin de 3 m³?", "fel": "calcul", "ecran": "4 h 10 min"}
+{"id": "E76#1", "intrebare": "Cafeaua s-a scumpit de la 24 la 30 lei. Cu cât la sută?", "fel": "calcul", "ecran": "25% creștere"}
+{"id": "E77#1", "intrebare": "Din 250 de elevi, 15 au lipsit. Ce procent a fost prezent?", "fel": "nu știu", "ecran": "Nu am informația asta."}
+{"id": "E78#1", "intrebare": "Un teren de 50 m pe 30 m costă 40 euro pe metru pătrat. Cât costă tot?", "fel": "calcul", "ecran": "60 000 €"}
+{"id": "E79#1", "intrebare": "Un ceas rămâne în urmă 2 minute pe zi. Cu cât rămâne în urmă în 3 săptămâni?", "fel": "calcul", "ecran": "42 minute"}
+{"id": "E80#1", "intrebare": "Am 45 kg și cresc cu 10%. Ce greutate am?", "fel": "mesaj", "ecran": "Nu sunt sigur că pot rezolva problema asta: nu am știut ce să fac cu 10%. Împarte-o în pași mai scurți și întreabă-mă pe rând."}
+{"id": "E81#1", "intrebare": "Tata are 40 de ani și eu 12. Acum câți ani avea de 5 ori vârsta mea?", "fel": "calcul", "ecran": "Asta a fost acum 5 ani"}
+{"id": "E82#1", "intrebare": "cât e 0,1 + 0,2", "fel": "calcul", "ecran": "0,3"}
+{"id": "E83#1", "intrebare": "cat e 2+2*2", "fel": "calcul", "ecran": "6"}
+{"id": "E84#1", "intrebare": "cât e 100 împărțit la 1/2", "fel": "calcul", "ecran": "50"}
+{"id": "E85#1", "intrebare": "-3^2", "fel": "calcul", "ecran": "−9"}
+{"id": "E86#1", "intrebare": "5! / 3!", "fel": "calcul", "ecran": "20"}
+{"id": "E87#1", "intrebare": "15% din 80 plus 20% din 50", "fel": "calcul", "ecran": "22"}
+{"id": "E88#1", "intrebare": "cât e jumătate din jumătate din 100", "fel": "sursă", "ecran": "Peste jumătate dintre primele 100 de companii listate din Marea Britanie (FTSE 100) și peste 100 dintre cele mai mari 500 de companii europene au sediul central în centrul Londrei."}
+{"id": "F1#1", "intrebare": "f(x)=x^2-3x+1. Cât e f(2)?", "fel": "calcul", "ecran": "−1"}
+{"id": "F1#2", "intrebare": "dar f(-1)?", "fel": "sursă", "ecran": "int f(int n) { if (n == 0) return 1; return n * f(n - 1); } f(4) = 4·f(3) = 4·3·f(2) = 4·3·2·f(1) = 4·3·2·1·f(0) = 24."}
+{"id": "F1#3", "intrebare": "și derivata în 2?", "fel": "sursă", "ecran": "Care este derivata lui ln(2x)?\n1/x. (1/(2x))·2 = 1/x."}
+{"id": "F2#1", "intrebare": "Care e derivata lui x³?", "fel": "calcul", "ecran": "3x²"}
+{"id": "F2#2", "intrebare": "în x = 2?", "fel": "calcul", "ecran": "12"}
+{"id": "F3#1", "intrebare": "Am 200 lei și cheltuiesc 30%.", "fel": "calcul", "ecran": "140 lei"}
+{"id": "F3#2", "intrebare": "cât mai am?", "fel": "nesigur", "ecran": "Nu am un răspuns sigur. Cel mai apropiat text pe care îl am spune:\nPrimești 200 de lei pe lună și cheltuiești 160. 200 - 160 = 40 de lei pe lună. 40·12 = 480 de lei."}
+{"id": "F3#3", "intrebare": "dar dacă mai cheltui 40 lei?", "fel": "nesigur", "ecran": "Nu am un răspuns sigur. Cel mai apropiat text pe care îl am spune:\nPrimești 200 de lei pe lună și cheltuiești 160. 200 - 160 = 40 de lei pe lună. 40·12 = 480 de lei."}
+{"id": "F4#1", "intrebare": "Cât e aria unui pătrat cu latura 6?", "fel": "calcul", "ecran": "36"}
+{"id": "F4#2", "intrebare": "dar perimetrul?", "fel": "calcul", "ecran": "24"}
+{"id": "F4#3", "intrebare": "dar dacă latura e 8?", "fel": "calcul", "ecran": "32"}
+{"id": "F5#1", "intrebare": "O haină costă 200 lei și are reducere 10%. Cât plătesc?", "fel": "calcul", "ecran": "180 lei"}
+{"id": "F5#2", "intrebare": "și încă 10% la casă?", "fel": "calcul", "ecran": "162 lei"}
+{"id": "F6#1", "intrebare": "Cine a scris Ultima noapte de dragoste?", "fel": "sursă", "ecran": "Ultima noapte de dragoste, întâia noapte de război este un roman scris de Camil Petrescu și publicat în 1930."}
+{"id": "F6#2", "intrebare": "cine e personajul principal?", "fel": "sursă", "ecran": "Ilie Moromete. Este tatăl familiei."}
+{"id": "F6#3", "intrebare": "când s-a născut autorul?", "fel": "sursă", "ecran": "Marin Preda (n. 5 august 1922, Siliștea Gumești – d. 16 mai 1980, Mogoșoaia)."}
+{"id": "F7#1", "intrebare": "Ce capitală are Italia?", "fel": "sursă", "ecran": "Italia\nCapitala: Roma."}
+{"id": "F7#2", "intrebare": "câți locuitori are?", "fel": "sursă", "ecran": "Italia: Cu 61 de milioane de locuitori, este a cincea cea mai populată țară a Europei."}
+{"id": "F7#3", "intrebare": "dar Franța?", "fel": "sursă", "ecran": "Rinul leagă portul de Germania, Franța și Elveția, deci mărfurile trec ușor de pe vapor pe râu.\nEuropa este un continent dens populat și foarte urbanizat."}
+{"id": "F8#1", "intrebare": "Cine a fost Vlad Țepeș?", "fel": "sursă", "ecran": "Vlad al III-lea Țepeș (n. 1431, Sighișoara), cunoscut și ca Vlad Drăculea sau Dracula, a fost domn al Țării Românești în trei rânduri: în 1448, între 1456 și 1462 și în 1476."}
+{"id": "F8#2", "intrebare": "cine a fost tatăl lui?", "fel": "nesigur", "ecran": "Nu am un răspuns sigur. Cel mai apropiat text pe care îl am spune:\nÎn secolele XIV-XV, Mircea cel Bătrân, Iancu de Hunedoara și Vlad Țepeș au luptat împotriva expansiunii otomane. Cele mai cunoscute confruntări sunt Rovine, Belgrad (1456) și atacul de noapte din 1462."}
+{"id": "F8#3", "intrebare": "când a murit?", "fel": "sursă", "ecran": "Vlad Țepeș: Domnia sa a fost însă de scurtă durată, fiind ucis în cursul unei confruntări militare la sfârșitul anului 1476."}
+{"id": "F9#1", "intrebare": "Cât e 12 la pătrat?", "fel": "calcul", "ecran": "144"}
+{"id": "F9#2", "intrebare": "dar la cub?", "fel": "calcul", "ecran": "1728"}
+{"id": "F9#3", "intrebare": "și radicalul rezultatului?", "fel": "sursă", "ecran": "√(9 + 16) este 5, nu 3 + 4: radicalul nu se împarte la adunare. √(x²) este |x|, nu x: pentru x = −3 rezultatul e 3."}
+{"id": "F10#1", "intrebare": "Rezolva sistemul x+y=10, x-y=2", "fel": "calcul", "ecran": "x = 6, y = 4"}
+{"id": "F10#2", "intrebare": "cat e x*y?", "fel": "sursă", "ecran": "Un sistem simetric se rezolvă cu notațiile s = x + y și p = xy.\nx + y = 7, x² + y² = 29. 49 - 2p = 29, deci p = 10. Ecuația t² - 7t + 10 = 0 are soluțiile 2 și 5."}
+{"id": "F11#1", "intrebare": "Ce este inflația?", "fel": "sursă", "ecran": "Inflația este creșterea generală și de durată a prețurilor, care scade puterea de cumpărare a banilor. Șomajul apare când persoane care pot și vor să muncească nu găsesc de lucru."}
+{"id": "F11#2", "intrebare": "dar deflația?", "fel": "sursă", "ecran": "Deflația este un fenomen economic care reprezintă opusul inflației, caracterizat prin scăderea prețurilor bunurilor și serviciilor. Acest fenomen are consecințe asupra unei economii naționale la fel de grave ca și inflația. El poate fi determinat, în principal, prin reducerea masei monetare și a creditului."}
+{"id": "F11#3", "intrebare": "care e mai periculoasă?", "fel": "nesigur", "ecran": "Nu am un răspuns sigur. Cel mai apropiat text pe care îl am spune:\nDeflația este un fenomen economic care reprezintă opusul inflației, caracterizat prin scăderea prețurilor bunurilor și serviciilor. El poate fi determinat, în principal, prin reducerea masei monetare și a creditului."}
+{"id": "F12#1", "intrebare": "Câte grade are un unghi drept?", "fel": "sursă", "ecran": "Câte grade are un unghi alungit?\n180°. Laturile lui formează o dreaptă."}
+{"id": "F12#2", "intrebare": "dar unul obtuz?", "fel": "sursă", "ecran": "Unghiul drept are 90°, cel ascuțit are mai puțin, iar cel obtuz are între 90° și 180°. Când două drepte paralele sunt tăiate de o secantă, unghiurile alterne interne sunt egale, la fel și cele corespondente."}
+{"id": "F12#3", "intrebare": "dă un exemplu de unghi ascuțit", "fel": "sursă", "ecran": "Unghiul drept are 90°, cel ascuțit are mai puțin, iar cel obtuz are între 90° și 180°. Două unghiuri complementare au suma 90°, două suplementare au suma 180°. Când două drepte paralele sunt tăiate de o secantă, unghiurile alterne interne sunt egale, la fel și cele corespondente."}

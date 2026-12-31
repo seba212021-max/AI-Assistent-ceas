@@ -18,11 +18,11 @@ Stări: **FUNCȚIONEAZĂ** (are dovadă), **PARȚIAL**, **LIPSEȘTE**, **SIMULAT
 | Doar pentru ceas, arm64 | FUNCȚIONEAZĂ | `file AsistentWatch`: „Mach-O 64-bit arm64”; `UIDeviceFamily = 4` în `Info.plist` |
 | IPA mic, fără datele mari | FUNCȚIONEAZĂ | @IPA@ |
 | Bundle ID identic | FUNCȚIONEAZĂ | `ro.asistent.ceas` și `ro.asistent.ceas.watchkitapp` în build-25 și în build-ul final |
-| Fără entitlements plătite, cât mai puține extensii | FUNCȚIONEAZĂ | nicio extensie în IPA, niciun fișier de entitlements în `App/` |
+| Fără entitlements plătite, cât mai puține extensii | FUNCȚIONEAZĂ | nicio extensie în IPA, doar aplicația de ceas și o mică aplicație-gazdă pentru iPhone, cerută de instalare; niciun fișier de entitlements în `App/` |
 | Metoda de build și instalare din [LINK] | PARȚIAL | linkul nu a fost completat; am folosit metoda din `joc-dungeon` |
 | IPA instalabil pe ceas | NETESTAT PE CEAS | metoda din [INSTALARE.md](INSTALARE.md) (WatchBridge) nu a fost încercată pe ceasul tău, iar autorul ei nu spune dacă merge cu Apple ID gratuit |
 | Reînnoire la 7 zile cu un singur buton | NETESTAT PE CEAS | WatchBridge anunță reînnoire automată; neverificat |
-| Datele rămân după instalarea peste versiunea veche | PARȚIAL | trece `testReinstalare` (`DateTests.swift:181`) și repornirea în simulator; reinstalarea adevărată este testul 4 de pe ceas |
+| Datele rămân după instalarea peste versiunea veche | PARȚIAL | trece `testReinstalare` (`DateTests.swift:189`) și repornirea în simulator; reinstalarea adevărată este testul 4 de pe ceas |
 
 ### Răspunsuri
 
@@ -31,13 +31,13 @@ Stări: **FUNCȚIONEAZĂ** (are dovadă), **PARȚIAL**, **LIPSEȘTE**, **SIMULAT
 | Întrebare → normalizare → căutare → pasaj → răspuns și sursă | FUNCȚIONEAZĂ | `Raspuns.swift`, `Cautare.swift`; toate seturile din [RAPORT_TESTE.md](RAPORT_TESTE.md) |
 | „Nu am informația asta” și subiecte apropiate | PARȚIAL | zero invenții la 94-97; pe seturile de lucru refuză corect 46 din 61, iar la alte 12 spune „Nu am un răspuns sigur”. La 3 arată un text care nu răspunde (de exemplu câte luni are Mercur), nu un fapt inventat |
 | Merge fără model | FUNCȚIONEAZĂ | așa pornește; toate testele de răspuns sunt făcute fără model |
-| Motor determinist de calcul | FUNCȚIONEAZĂ | `Calcul.swift`, `Analiza.swift`, `Probleme.swift`; 191 din 192 la problemele din viața reală, pe seturi de lucru; la prima rulare a loturilor noi între 60% și 80% |
+| Motor determinist de calcul | PARȚIAL | `Calcul.swift`, `Analiza.swift`, `Probleme.swift`, `Liceu.swift`, `Exercitii.swift`; 372 de exerciții verificate în `testLoturile`; 191 din 192 la problemele din viața reală, pe seturi de lucru. La prima rulare a loturilor noi: între 45% și 80%, iar circa 5% din răspunsuri au fost calcule greșite date ca sigure |
 | Legi: text exact, sursă, data versiunii | PARȚIAL | Constituția: 156 de articole, republicarea din 2003, copie de pe Wikisource, necomparată cu Monitorul Oficial |
 | Fără diacritice, greșeli de scriere, forme flexionate | PARȚIAL | 95 din 108 la formulările dificile (seturi de lucru) |
 | Întrebări de continuare | PARȚIAL | 222 din 249 de replici (seturi de lucru) |
 | „Explică mai simplu”, „Detalii”, „Vezi sursa” | FUNCȚIONEAZĂ | butoanele „Simpler”, „Details”, „View source”; `testRaspunsulSiButoaneleLui`, trecut în CI |
 | Minimum 500 de întrebări de test | FUNCȚIONEAZĂ | 125 + 375 cerute, 568 scrise pentru reparații și 1.359 de căutare |
-| Pasajul corect în primele 5, minimum 90% | FUNCȚIONEAZĂ | 1.125 din 1.187 (95%) cu Wikipedia, pe seturi de lucru; pe 120 de întrebări nevăzute 93% cu lecțiile și 91% cu Wikipedia ([Evaluare/RAPORT.md](Evaluare/RAPORT.md)) |
+| Pasajul corect în primele 5, minimum 90% | FUNCȚIONEAZĂ | 1.125 din 1.187 (95%) cu Wikipedia, pe seturi de lucru; pe 120 de întrebări nevăzute 93% cu lecțiile și 91% cu Wikipedia, măsurate când existau 282, respectiv 304 lecții („găsit” include și „Nu am un răspuns sigur”) ([Evaluare/RAPORT.md](Evaluare/RAPORT.md)) |
 | Minimum 85% corecte | PARȚIAL | @PRAG@ |
 
 ### Modelul AI
@@ -80,7 +80,7 @@ Stări: **FUNCȚIONEAZĂ** (are dovadă), **PARȚIAL**, **LIPSEȘTE**, **SIMULAT
 | **Workflow la 5 zile** | **LIPSEȘTE** | scris (`date.yml`), dar **nu a rulat niciodată**: GitHub îl pornește doar de pe `main` |
 | Verificare la 5 zile, buton manual, dată, noutăți | PARȚIAL | `testRegulaCinciZile`, `testActualizareFaraInternet`; lista de noutăți nu are încă date publicate |
 | Instalare atomică | FUNCȚIONEAZĂ | `testActualizareStricataPastreazaVechea`, `testInchidereInTimpulLipirii` |
-| Întrebările nu părăsesc ceasul | FUNCȚIONEAZĂ | singurele adrese sunt lista de pachete (`Descarcari.swift:15`) și bucățile din ea; serverul de probă a primit doar antete obișnuite |
+| Întrebările nu părăsesc ceasul | FUNCȚIONEAZĂ | singura excepție: dictarea, unde ceasul trimite vocea la Apple. Singurele adrese sunt lista de pachete (`Descarcari.swift:15`) și bucățile din ea; serverul de probă a primit doar antete obișnuite |
 
 ### Scris, voce, funcții, aspect
 
@@ -100,6 +100,8 @@ Stări: **FUNCȚIONEAZĂ** (are dovadă), **PARȚIAL**, **LIPSEȘTE**, **SIMULAT
 | 60 fps, vibrații, oprire cu ecranul stins | NETESTAT PE CEAS | testele 6 și 7 |
 
 ## Măsurători din simulator
+
+Din [rularea 53024660622](https://github.com/seba212021-max/AI-Assistent-ceas/actions/runs/53024660622). La alte rulări, pe mașini diferite, viteza modelului a fost între 11 și 20 de tokeni pe secundă, iar pornirea între 0,54 și 0,86 s.
 
 | Ce | Rezultat |
 | --- | --- |
@@ -135,6 +137,9 @@ Aceste măsurători sunt fără pachetul Wikipedia, care nu este publicat. Pe Li
 | Ecuații cu logaritmi, integrale, limite, probleme în cuvinte | seturile de întrebări |
 | Capturile foloseau o listă de pachete inventată | scoasă din cod; acum vine de la serverul de probă |
 | Statisticile nu aveau ecran propriu | adăugat, `Personal.swift` |
+| „Try again” după lipsă de spațiu nu făcea nimic, erorile de descărcare dispăreau, pauza se pierdea la repornire | agentul separat; `testDescarcareDinButoane` |
+| După **Stop**, textul AI neverificat rămânea pe ecran | agentul separat |
+| Calcule greșite date ca sigure (alt fel de mărime, condiții ignorate) | agentul separat și 5 loturi noi; `testPoarta`, `testLoturile` |
 
 **Nimic simulat în aplicație.** Scenele din `Demo.swift` pornesc doar cu argumentul `-ecran`, folosit la capturi, și deschid ecranele adevărate.
 
