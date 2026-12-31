@@ -102,7 +102,7 @@ struct Carduri: View {
                             Text(intors ? "Răspuns" : x.fisa.titlu).font(.caption2.weight(.semibold)).foregroundStyle(c)
                             Text(intors ? x.intrebare.variante[x.intrebare.corect] : x.intrebare.text).font(.system(.body, design: .rounded, weight: .semibold)).multilineTextAlignment(.leading)
                             if intors, !x.intrebare.explicatie.isEmpty { Text(x.intrebare.explicatie).font(.footnote).foregroundStyle(.secondary).multilineTextAlignment(.leading) }
-                            if !intors { Text("Atinge ca să întorci").font(.caption2).foregroundStyle(.tertiary) }
+                            if !intors { Text("Atinge ca să întorci").font(.caption2).foregroundStyle(.secondary) }
                         }
                         .frame(maxWidth: .infinity, minHeight: 110, alignment: .leading).padding(14)
                         .background(RoundedRectangle(cornerRadius: 24, style: .continuous).fill(LinearGradient(colors: [c.opacity(0.30), c.opacity(0.10)], startPoint: .topLeading, endPoint: .bottomTrailing)))
