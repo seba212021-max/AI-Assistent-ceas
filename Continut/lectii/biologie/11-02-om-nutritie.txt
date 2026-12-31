@@ -97,8 +97,8 @@ Leucocitele apără organismul. Trombocitele ajută la oprirea sângerării.
 Antigenul este substanța străină recunoscută de organism. Anticorpul este proteina care se leagă de antigen.
 Vaccinul conține microbi slăbiți, inactivați sau părți din ei și antrenează imunitatea.
 ## Formule
-Grupa 0: poate dona hematii la toate grupele
-Grupa AB: poate primi hematii de la toate grupele
+Grupa 0, donator universal: poate dona hematii la toate grupele
+Grupa AB, primitor universal: poate primi hematii de la toate grupele
 Rh negativ primește doar sânge Rh negativ
 ## Exemplu rezolvat
 Un pacient are grupa A. De la cine poate primi hematii?

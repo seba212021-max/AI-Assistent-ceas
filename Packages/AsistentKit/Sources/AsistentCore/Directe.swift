@@ -224,7 +224,7 @@ extension Cautare {
 
     /// Răspunsurile scurte, cele mai exacte întâi.
     func direct(_ q: String) -> (gasit: Gasit, text: String)? {
-        for f in [traducere, autorul, viata, durata, inAnul, citat, alegere, procedeu, rolul, definitie, deosebire, superlativ, intaiul, sectiune, cerere] as [(String) -> (gasit: Gasit, text: String)?] { if let x = f(q) { return x } }
+        for f in [traducere, autorul, viata, durata, inAnul, citat, forma, datele, alegere, procedeu, rolul, definitie, deosebire, superlativ, intaiul, sectiune, cerere] as [(String) -> (gasit: Gasit, text: String)?] { if let x = f(q) { return x } }
         return nil
     }
     /// „Cum se calculează media aritmetică?”: lecția care are chiar subiectul în titlu sau printre cuvintele-cheie, nu una care îl pomenește.
@@ -291,6 +291,52 @@ extension Cautare {
         let a = Text.cuvinte(g[1]).filter { !Text.goale.contains($0) }.map(Text.radacina), b = Text.cuvinte(g[2]).filter { !Text.goale.contains($0) }.map(Text.radacina)
         guard !a.isEmpty, !b.isEmpty, a != b else { return nil }
         return fataInFata(a, b)
+    }
+    /// „Datele dublei alegeri”, „ordinea unirilor din 1918”: rândurile potrivite dintr-o cronologie.
+    func datele(_ q: String) -> (gasit: Gasit, text: String)? {
+        let t = Text.cuvinte(Text.faraRugaminte(q)).joined(separator: " ")
+        guard let g = Calcul.gaseste(#"^(?:in ce ani (?:au fost |au avut loc |s au )?|care (?:sunt|au fost) (?:datele|anii|etapele|ordinea) |(?:datele|anii|ordinea|cronologia|etapele)(?: si (?:datele|anii|ordinea))? )(.+)$"#, t) else { return nil }
+        let x = Text.cuvinte(g[1]).filter { !Text.goale.contains($0) && !["lui", "ale", "datele", "anii"].contains($0) }.map { Set(Text.variante($0) + [Text.radacina($0)]) }; guard x.count >= 2 else { return nil }
+        var bun: (Double, Pasaj, String)?
+        for p in pachete where !p.enciclopedie {
+            try? p.sql.ruleaza("SELECT rowid FROM pasaj WHERE titlu = 'Cronologie'") { r in
+                guard let y = try? p.pasaj(r.int(0)), !p.ascunse.contains(y.fisa.doc) else { return true }
+                let rand = y.text.split(separator: "\n").map { l in (String(l), x.filter { !$0.isDisjoint(with: Text.cuvinte(String(l)).map(Text.radacina)) }.count) }
+                guard let m = rand.map(\.1).max(), m > 0 else { return true }
+                let l = rand.filter { $0.1 * 2 >= m && $0.1 > 0 }.map(\.0), tot = Set(Text.cuvinte(y.fisa.titlu + " " + l.joined(separator: " ")).map(Text.radacina))
+                let n = Double(x.filter { !$0.isDisjoint(with: tot) }.count) / Double(x.count) + 0.05 * Double(min(l.count, 4)) + 0.1 * Double(m); if n > (bun?.0 ?? 0.8) { bun = (n, y, l.prefix(6).joined(separator: "\n")) }
+                return true
+            }
+        }
+        return bun.map { (Gasit(pasaj: $0.1, scor: 1.2, acoperire: 1), $0.2) }
+    }
+    /// „Corect: „care am citit-o” sau „pe care am citit-o”?”: ce spun lecțiile de română despre cuvintele prin care se deosebesc variantele.
+    func forma(_ q: String) -> (gasit: Gasit, text: String)? {
+        guard let g = Calcul.gaseste(#"[„"“«]([^„”"“»]{1,60})[”"“»],? (?:sau|ori) [„"“«]([^„”"“»]{1,60})[”"“»]"#, q) else { return nil }
+        let a = Text.cuvinte(g[1]), b = Text.cuvinte(g[2]); guard a != b, !a.isEmpty, !b.isEmpty else { return nil }
+        var i = 0; while i < min(a.count, b.count), a[i] == b[i] { i += 1 }
+        var j = 0; while j < min(a.count, b.count) - i, a[a.count - 1 - j] == b[b.count - 1 - j] { j += 1 }
+        /// Cuvintele diferite, cu unul dinainte și unul de după, dacă sunt.
+        func bucati(_ w: [String]) -> [String] {
+            let de = max(0, i - 1), pana = min(w.count, w.count - j + 1), z = w.count - j
+            return [(de, pana), (de, z), (i, pana), (i, z)].filter { $0.0 < $0.1 }.map { w[$0.0..<$0.1].joined(separator: " ") }
+        }
+        let A = bucati(a), B = bucati(b); var bun: (Double, Pasaj, String)?
+        for p in pachete where !p.enciclopedie {
+            try? p.sql.ruleaza("SELECT p.rowid FROM pasaj p JOIN document d ON d.id = p.doc WHERE d.materie = 'Limba și literatura română' AND d.tip = 'lectie'") { r in
+                guard let y = try? p.pasaj(r.int(0)), y.titlu != "Exemplu rezolvat", !p.ascunse.contains(y.fisa.doc) else { return true }
+                for l in y.nr >= Pachet.nrIntrebari ? [y.text] : y.text.split(separator: "\n").flatMap({ Text.propozitii(String($0)) }) {
+                    let citate = Probleme.toateGrupurile(#"„([^”]+)”"#, l).map { " " + Text.cuvinte($0[1]).joined(separator: " ") + " " }; guard !citate.isEmpty else { continue }
+                    func cat(_ x: [String]) -> Double { Double(x.filter { v in citate.contains { $0.contains(" " + v + " ") } }.map { $0.split(separator: " ").count }.max() ?? 0) }
+                    let vecine = Double(Set(A[0].split(separator: " ") + B[0].split(separator: " ")).filter { v in citate.contains { $0.contains(" " + v + " ") } }.count)
+                    let m = cat(A), n = cat(B); guard max(m, n) >= 2 || min(m, n) >= 1 else { continue }
+                    let nota = m + n + 0.8 * vecine + (min(m, n) > 0 ? 1 : 0) + (l.range(of: #"(?i)corect|greșit|se scrie|se spune|se folose|nu „"#, options: .regularExpression) != nil ? 1 : 0) + (y.nr < Pachet.nrIntrebari ? 0.2 : 0) - Double(l.count) / 1000
+                    if nota > (bun?.0 ?? 2.5) { bun = (nota, y, l) }
+                }
+                return true
+            }
+        }
+        return bun.map { (Gasit(pasaj: $0.1, scor: 1.2, acoperire: 1), $0.2) }
     }
     /// „Cine era regele României în 1935?”: rândul „Nume: 1930-1940” dintr-o lecție, dacă anul cade înăuntru.
     func inAnul(_ q: String) -> (gasit: Gasit, text: String)? {
@@ -547,7 +593,8 @@ extension Cautare {
 
     /// „Care este cel mai adânc lac din lume?”: propoziția trebuie să spună chiar „cel mai adânc lac”, nu doar să vorbească despre lacuri.
     func superlativ(_ q: String) -> (gasit: Gasit, text: String)? {
-        let t = Text.cuvinte(q).joined(separator: " ")
+        // „cel mai înalt vârf din România, altitudinea și masivul?”: subiectul e înaintea virgulei
+        let t = Text.cuvinte(q.components(separatedBy: ", ")[0]).joined(separator: " ")
         guard let g = Calcul.gaseste(#"\b(?:cel|cea|cei|cele) mai ([a-z]{3,}) ([a-z]{3,})(?: ([a-z]{4,}))??(?: (?:din|de pe|de la|a|al|ale|ai|in)(?: toata| intreaga)? ([a-z ]{3,}?))?(?: (?:este|e|dupa .+))?$"#, t), !t.contains(" dupa ") else { return nil }
         let adj = Set(Text.variante(g[1]) + (Text.sinonime[Text.radacina(g[1])] ?? [])), subst = Text.radacina(g[2]), loc = Text.cuvinte(g[4]).filter { !Text.goale.contains($0) }.map(Text.radacina)
         guard !Text.goale.contains(g[1]), !Text.usoare.contains(g[2]) else { return nil }

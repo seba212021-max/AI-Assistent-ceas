@@ -22,6 +22,10 @@ public enum Asamblare {
         var r = unaSingura(q, in: c)
         // „ce e bullyingul și ce fac dacă pățește cineva”: două întrebări într-una; fiecare își are răspunsul
         if !r.sigur, let g = Calcul.gaseste(#"(?i)^(.{8,}?)[,;]? (?:și|si) ((?:ce|cine|când|cand|unde|cum|de ce|cât|cat|câți|câte|cati|cate|care)\b.{5,})$"#, q) {
+            // „de ce e lent X și cum îl repari?”: „îl” trimite la prima parte, deci amândouă se caută în aceeași lecție
+            if Text.cuvinte(g[2]).contains(where: { ["il", "o", "le", "ii", "l", "i"].contains($0) }), case .gasit(let x, let e) = unaSingura(g[1], in: c), let y = x.gasite.first {
+                let tot = complet(q, y, in: c); return .gasit(x, extras: tot.count > e.count ? tot : e)
+            }
             let a = unaSingura(g[1], in: c), b = unaSingura(completeaza(g[2], dupa: g[1]), in: c)
             if case .gasit(var x, let e) = a { if case .gasit(let y, let f) = b, f != e { x.gasite = Array((x.gasite.prefix(1) + y.gasite.prefix(1) + x.gasite.dropFirst()).prefix(5)); r = .gasit(x, extras: e + "\n\n" + f) } else { r = .gasit(x, extras: e + "\n\nLa partea a doua a întrebării nu am un răspuns sigur.") } }
         }
@@ -216,7 +220,7 @@ public enum Asamblare {
             var n = Double(r.intersection(caut).count) - 0.35 * Double(r.intersection(caut).intersection(titlu).count)
             if vreaNumar, s.contains(where: \.isNumber) { n += 0.8 }
             if i == 0 { n += 0.6 }
-            if vreaLista, s.filter({ $0 == "," }).count + (s.contains(" și ") ? 1 : 0) >= 2 { n += 1.2 }
+            if vreaLista, s.range(of: #"[^,.;:()]{3,45}, [^,.;:()]{3,45},? și [^,.;:()]{3,}"#, options: .regularExpression) != nil { n += 1.2 }
             n -= Double(s.count) / 900
             note.append((i, n)); potriviri.append(r.intersection(caut).count)
         }
