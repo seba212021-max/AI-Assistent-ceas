@@ -86,6 +86,7 @@ extension Cautare {
                     let prop = Text.propozitii(pas.text); guard let s = prop.first, s.count > 25, s.range(of: #"se poate referi|poate însemna|pot însemna|poate să însemne|se pot referi|poate desemna|următoarele sensuri|\bse referă la:"#, options: .regularExpression) == nil else { continue }
                     if s.range(of: #"\b(?:este|sunt|e|era|erau|a fost|au fost|reprezintă|înseamnă|constă|desemnează|numește)\b"#, options: .regularExpression) == nil { continue }
                     if let materie, Dialog.materia(Text.cuvinte(pas.fisa.titlu).joined(separator: " ")) != nil, pas.fisa.materie == materie { return gata(pas, s) }
+                    if cine, Self.eOpera(s) { continue }   // „cine e primul om pe Lună” nu cere romanul cu titlul ăsta
                     var t = s; for u in prop.dropFirst().prefix(2) where t.count + u.count < 380 { t += " " + u }
                     return gata(pas, t)
                 }
@@ -94,6 +95,9 @@ extension Cautare {
         }
         return cine ? articol() ?? lectie() : lectie() ?? articol()
     }
+
+    /// Propoziția spune că subiectul ei este o carte, un film, un cântec.
+    static func eOpera(_ s: String) -> Bool { s.range(of: #"\b(?:este|e|a fost|sunt) (?:un|o|al \w+|a \w+|titlul)\b[^.]{0,30}\b(?:roman|romanul|film|filmul|album|albumul|cântec|cântecul|serial|serialul|joc video|carte|nuvelă|single|poezie|melodie|documentar)\b"#, options: .regularExpression) != nil }
 
     /// Ce fel de răspuns cere întrebarea: un om, un an, un număr sau nimic anume.
     enum Asteptat { case om, an, numar, cauza, orice }
@@ -120,6 +124,8 @@ extension Cautare {
     /// O întrebare de quiz răspunde doar la aproape aceeași întrebare: „Câți autozomi are o celulă?” nu răspunde la „câți cromozomi are?”.
     static func quizPotrivit(_ q: String, _ p: Pasaj, _ ponderi: [(forme: Set<String>, pondere: Double, original: String)]) -> Bool {
         guard p.nr >= Pachet.nrIntrebari, !ponderi.isEmpty else { return true }
+        // „Cu ce țară NU se învecinează…” nu răspunde la „cu cine se învecinează”
+        if p.text.prefix(while: { $0 != "\n" }).contains(" NU "), !Text.cuvinte(q).contains("nu") { return false }
         let rand = p.text.split(separator: "\n", maxSplits: 1).map(String.init), ale = Set(Text.cuvinte(rand[0]).filter { !Text.goale.contains($0) && !Text.usoare.contains($0) }.map(Text.radacina))
         // „care sunt planetele?” cere lista, nu câte sunt
         if rand.count == 2, Text.cuvinte(q).starts(with: ["care", "sunt"]), !(rand[1].components(separatedBy: ". ")[0]).contains(","), numarat(rand[0]) != nil { return false }
@@ -224,7 +230,7 @@ extension Cautare {
 
     /// Răspunsurile scurte, cele mai exacte întâi.
     func direct(_ q: String) -> (gasit: Gasit, text: String)? {
-        for f in [traducere, autorul, viata, durata, inAnul, citat, forma, datele, alegere, procedeu, rolul, definitie, deosebire, superlativ, intaiul, sectiune, cerere] as [(String) -> (gasit: Gasit, text: String)?] { if let x = f(q) { return x } }
+        for f in [traducere, subordonata, autorul, viata, durata, inAnul, citat, forma, datele, alegere, procedeu, rolul, definitie, deosebire, superlativ, intaiul, sectiune, cerere] as [(String) -> (gasit: Gasit, text: String)?] { if let x = f(q) { return x } }
         return nil
     }
     /// „Cum se calculează media aritmetică?”: lecția care are chiar subiectul în titlu sau printre cuvintele-cheie, nu una care îl pomenește.
@@ -292,18 +298,42 @@ extension Cautare {
         guard !a.isEmpty, !b.isEmpty, a != b else { return nil }
         return fataInFata(a, b)
     }
+    /// „Ce subordonată este în „E clar că vine”?”: felul se vede din regentă și din cuvântul de legătură. Fără un tipar sigur, nimic.
+    func subordonata(_ q: String) -> (gasit: Gasit, text: String)? {
+        guard Text.faraDiacritice(q).contains("subordonat"), let g = Calcul.gaseste(#"[„"“«]([^„”"“»]{6,120})[”"“»]"#, q) else { return nil }
+        let t = Text.cuvinte(g[1]).joined(separator: " ")
+        guard let m = Calcul.gaseste(#"^(.+?) (pentru ca|deoarece|fiindca|intrucat|din cauza ca|ca sa|inainte sa|dupa ce|pana cand|pana ce|in timp ce|desi|chiar daca|cu toate ca|care|caruia|careia|pe care|cand|unde|cum|daca|sa|ca) (.+)$"#, t) else { return nil }
+        let r = m[1], leg = m[2]; func are(_ x: String) -> Bool { r.range(of: x, options: .regularExpression) != nil }
+        let (fel, dece): (String, String)
+        if ["pentru ca", "deoarece", "fiindca", "intrucat", "din cauza ca"].contains(leg) { (fel, dece) = ("circumstanțială de cauză", "arată cauza (din ce cauză?)") }
+        else if leg == "ca sa" { (fel, dece) = ("circumstanțială de scop (finală)", "arată scopul (cu ce scop?)") }
+        else if ["desi", "chiar daca", "cu toate ca"].contains(leg) { (fel, dece) = ("circumstanțială concesivă", "arată o piedică ce nu a împiedicat acțiunea") }
+        else if ["inainte sa", "dupa ce", "pana cand", "pana ce", "in timp ce"].contains(leg) { (fel, dece) = ("circumstanțială de timp", "răspunde la „când?”") }
+        else if are(#"^(?:nu )?(?:(?:e|este|era|ar fi|a fost|va fi) (?:foarte |mai |atat de )?(?:bine|rau|clar|important|necesar|nevoie|posibil|imposibil|usor|greu|adevarat|sigur|evident|util|frumos|normal|firesc|interzis|recomandat|obligatoriu|pacat|esential|vital|ciudat|limpede|bun)|trebuie|trebuia|se (?:pare|cuvine|cade|stie|spune|zice|poate|intampla|vede|crede|aude)|ajunge|rezulta|conteaza|merita|imi place|ii place|iti place|ma mira|ma bucura)$"#) { (fel, dece) = ("subiectivă", "regenta „\(r)” nu are subiect, iar subordonata îi ține locul (ce \(r)?)") }
+        else if are(#"^(?!nu ?$)\w+(?: \w+){0,4} (?:e|este|era|a fost|va fi|ramane|devine|pare)$"#) { (fel, dece) = ("predicativă", "stă după verbul copulativ și arată ce este subiectul") }
+        else if ["care", "pe care", "caruia", "careia"].contains(leg), !are(#"\b(?:stiu|spune|intreb|intreaba|aflu|vad|nu stie)$"#) { (fel, dece) = ("atributivă", "determină substantivul dinainte (care? ce fel de?)") }
+        else if ["ca", "sa", "daca"].contains(leg), are(#"\b(?:stiu|stie|stii|spune|spun|spui|zice|zic|crede|cred|vad|vede|aud|aude|vreau|vrea|vor|doresc|doreste|afla|aflu|intreaba|intreb|intelege|inteleg|a (?:spus|zis|aflat|inteles|vazut|auzit|crezut|vrut)|am (?:spus|zis|aflat|inteles|vazut|auzit|crezut|vrut)|poate|pot|sper|spera|promite|promit|invat|invata)$"#) { (fel, dece) = ("completivă directă", "răspunde la „ce?” pe lângă un verb care are subiect") }
+        else if ["sa", "ca", "daca"].contains(leg), are(#"\b(?:ma|te|se|ne|va) (?:gandesc|gandeste|tem|teme|bucur|bucura|mir|mira|bazez|bazeaza|apuc|apuca|pregatesc|pregateste)$"#) { (fel, dece) = ("completivă indirectă", "răspunde la „la ce?”, „de ce?”, „despre ce?”") }
+        else if leg == "cand" { (fel, dece) = ("circumstanțială de timp", "răspunde la „când?”") } else if leg == "unde" { (fel, dece) = ("circumstanțială de loc", "răspunde la „unde?”") } else { return nil }
+        for p in pachete where !p.enciclopedie { var d: Int?; try? p.sql.ruleaza("SELECT id FROM document WHERE titlu LIKE 'Felurile subordonatelor%'") { d = $0.int(0); return false }
+            if let d, let y = (try? p.pasaje(doc: d))?.first { return (Gasit(pasaj: y, scor: 1.2, acoperire: 1), "Subordonată \(fel): „\(leg) \(m[3])”. Motivul: \(dece).") } }
+        return nil
+    }
     /// „Datele dublei alegeri”, „ordinea unirilor din 1918”: rândurile potrivite dintr-o cronologie.
     func datele(_ q: String) -> (gasit: Gasit, text: String)? {
         let t = Text.cuvinte(Text.faraRugaminte(q)).joined(separator: " ")
-        guard let g = Calcul.gaseste(#"^(?:in ce ani (?:au fost |au avut loc |s au )?|care (?:sunt|au fost) (?:datele|anii|etapele|ordinea) |(?:datele|anii|ordinea|cronologia|etapele)(?: si (?:datele|anii|ordinea))? )(.+)$"#, t) else { return nil }
-        let x = Text.cuvinte(g[1]).filter { !Text.goale.contains($0) && !["lui", "ale", "datele", "anii"].contains($0) }.map { Set(Text.variante($0) + [Text.radacina($0)]) }; guard x.count >= 2 else { return nil }
+        // „ce teritorii a pierdut România în 1940?”: anul are mai multe rânduri în cronologia unei lecții
+        let peAn = Calcul.gaseste(#"^ce ([a-z]+(?:i|e) .+ (?:in|din) (?:anul )?\d{4})$"#, t)
+        guard let g = peAn ?? Calcul.gaseste(#"^(?:in ce ani (?:au fost |au avut loc |s au )?|care (?:sunt|au fost) (?:datele|anii|etapele|ordinea) |(?:datele|anii|ordinea|cronologia|etapele)(?: si (?:datele|anii|ordinea))? )(.+)$"#, t) else { return nil }
+        let cuv = Text.cuvinte(g[1]).filter { !Text.goale.contains($0) && !["lui", "ale", "datele", "anii"].contains($0) }, x = cuv.map { Set(Text.variante($0) + [Text.radacina($0)]) }; guard x.count >= 2 else { return nil }
         var bun: (Double, Pasaj, String)?
         for p in pachete where !p.enciclopedie {
             try? p.sql.ruleaza("SELECT rowid FROM pasaj WHERE titlu = 'Cronologie'") { r in
                 guard let y = try? p.pasaj(r.int(0)), !p.ascunse.contains(y.fisa.doc) else { return true }
                 let rand = y.text.split(separator: "\n").map { l in (String(l), x.filter { !$0.isDisjoint(with: Text.cuvinte(String(l)).map(Text.radacina)) }.count) }
-                guard let m = rand.map(\.1).max(), m > 0 else { return true }
+                guard let m = rand.map(\.1).max(), m > 0, peAn == nil || m > 1 && rand.filter({ $0.1 == m }).count > 1 else { return true }
                 let l = rand.filter { $0.1 * 2 >= m && $0.1 > 0 }.map(\.0), tot = Set(Text.cuvinte(y.fisa.titlu + " " + l.joined(separator: " ")).map(Text.radacina))
+                if peAn == nil, zip(cuv, x).contains(where: { $0.count > 4 && !["primul", "primului", "doilea", "doua", "ultimul", "celui"].contains($0) && $1.isDisjoint(with: tot) }) { return true }
                 let n = Double(x.filter { !$0.isDisjoint(with: tot) }.count) / Double(x.count) + 0.05 * Double(min(l.count, 4)) + 0.1 * Double(m); if n > (bun?.0 ?? 0.8) { bun = (n, y, l.prefix(6).joined(separator: "\n")) }
                 return true
             }
@@ -392,6 +422,22 @@ extension Cautare {
         let a = Text.cuvinte(g[1]).filter { !Text.goale.contains($0) }.map(Text.radacina), b = Text.cuvinte(g[2]).filter { !Text.goale.contains($0) }.map(Text.radacina); guard !a.isEmpty, !b.isEmpty else { return nil }
         if let x = fataInFata(a, b) { return x }
         guard let u = definitie("ce este " + g[1]), let v = definitie("ce este " + g[2]), u.gasit.pasaj.fisa.tip == .lectie || v.gasit.pasaj.fisa.tip == .lectie else { return nil }
+        // „stiva” din informatică și „coada” din biologie nu se compară: amândouă din aceeași materie
+        let mu = u.gasit.pasaj.fisa, mv = v.gasit.pasaj.fisa
+        if mu.materie != mv.materie, mu.tip != .articol || mv.tip != .articol {
+            func aici(_ x: [String], _ m: String) -> (Pasaj, String)? {
+                for p in pachete where !p.enciclopedie { var bun: (Pasaj, String)?
+                    try? p.sql.ruleaza("SELECT rowid FROM cauta WHERE cauta MATCH ? ORDER BY bm25(cauta, 6.0, 3.0, 1.0) LIMIT 60", [.text(x.map { "\"\($0)\"" }.joined(separator: " AND "))]) { r in
+                        guard let y = try? p.pasaj(r.int(0)), y.fisa.materie == m, y.nr < Pachet.nrIntrebari, y.titlu != "Exemplu rezolvat" else { return true }
+                        for s in y.text.split(separator: "\n").flatMap({ Text.propozitii(String($0)) }) where Text.cuvinte(s).prefix(x.count).map(Text.radacina) == x { bun = (y, s); return false }
+                        return true }
+                    if let bun { return bun } }
+                return nil
+            }
+            if mu.tip != .articol, let y = aici(b, mu.materie) { return (u.gasit, u.text + "\n" + y.1) }
+            if mv.tip != .articol, let y = aici(a, mv.materie) { return (v.gasit, y.1 + "\n" + v.text) }
+            return nil
+        }
         return (u.gasit, u.text + "\n" + v.text)
     }
     /// „Cine a descoperit X?”: propoziția trebuie să lege un nume de om chiar de verb și de lucrul cerut.
@@ -583,6 +629,8 @@ extension Cautare {
                     guard let i = w.indices.first(where: { w[$0].hasPrefix(g[1]) && w[$0].count <= g[1].count + 4 && $0 + 1 < w.count && (sf.contains(r[$0 + 1]) || $0 + 2 < w.count && sf.contains(r[$0 + 2])) }) else { continue }
                     guard loc.allSatisfy({ x in r[(i + 1)...].prefix(9).contains { $0.prefix(5) == x.prefix(5) } }) else { continue }
                     let incepe = !titlu.isEmpty && r.prefix(10).contains(titlu[0]); if cine, !incepe, !Cautare.areRaspuns(s, .om, q) { continue }
+                    // „Primii oameni în Lună este un roman”: cine întreabă de un om nu întreabă de o carte cu acel titlu
+                    if cine, Self.eOpera(s) { continue }
                     let n = (incepe ? 1 : 0) + (pas.nr == 0 ? 0.5 : 0) + (pas.fisa.tip == .lectie ? 0.7 : 0) - Double(s.count) / 600 - Double(i) / 50
                     if n > (bun?.0 ?? -1) { bun = (n, pas, s) }
                 }

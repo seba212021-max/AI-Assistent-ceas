@@ -87,8 +87,8 @@ public enum Dialog {
         let r = Asamblare.raspunde(baza, in: c); guard case .gasit(let g, let extras) = r, let p = g.gasite.first?.pasaj else { return nil }
         // „Cine a scris…” → subiectul care urmează e omul din răspuns
         let e = p.nr >= Pachet.nrIntrebari ? extras.split(separator: "\n").dropFirst().joined(separator: "\n") : extras   // la quiz contează răspunsul, nu întrebarea
-        if Text.cuvinte(baza).first == "cine", Cautare.termenDefinit(baza) == nil || omul { let nq = Set(Text.cuvinte(baza).map(Text.radacina))
-            for m in Probleme.toateGrupurile(#"\p{Lu}[\p{Ll}.]+(?: (?:de|van|da|von|al|cel))?(?:[ -]\p{Lu}\p{Ll}+)+"#, (p.fisa.tip == .articol ? "" : p.fisa.titlu + "\n") + e) where Set(Text.cuvinte(m[0]).map(Text.radacina)).isDisjoint(with: nq) { return m[0] }
+        if Text.cuvinte(baza).first == "cine", Cautare.termenDefinit(baza) == nil || omul || tb.range(of: #"\b(?:primul|prima|ultimul|ultima|cel mai|cea mai)\b"#, options: .regularExpression) != nil { let nq = Set(Text.cuvinte(baza).map(Text.radacina))
+            for m in Probleme.toateGrupurile(#"\p{Lu}[\p{Ll}.]+(?: (?:de|van|da|von|al|cel))?(?:[ -]\p{Lu}(?:\p{Ll}+|[IVX]*\b))+"#, (p.fisa.tip == .articol ? "" : p.fisa.titlu + "\n") + e) where Set(Text.cuvinte(m[0]).map(Text.radacina)).isDisjoint(with: nq) { return m[0] }
         }
         if let d = Cautare.termenDefinit(baza) { return p.fisa.tip == .articol ? titluCurat(p) : d.termen }
         if p.fisa.tip == .articol { return titluCurat(p) }

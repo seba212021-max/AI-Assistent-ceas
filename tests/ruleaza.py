@@ -6,8 +6,8 @@ Notele se dau separat, citind răspunsurile; aici nu se compară nimic cu răspu
 import argparse, json, os, re, resource, shutil, subprocess, sys
 RAD = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 p = argparse.ArgumentParser(); [p.add_argument("--" + x) for x in ("baze", "motor", "model", "iesire")]; p.add_argument("--id", required=True); a = p.parse_args()
-toate = {str(x["id"]): x for f in ("intrebari_dificile", "intrebari_dificile_2", "generate", "secrete") if os.path.exists(f"{RAD}/tests/{f}.json") for x in json.load(open(f"{RAD}/tests/{f}.json", encoding="utf8"))}
-if a.id in ("G", "X"): a.id = ",".join(i for i in toate if i.startswith(a.id + "-"))   # tot setul generat sau cel secret
+toate = {str(x["id"]): x for f in ("intrebari_dificile", "intrebari_dificile_2", "generate", "noi", "secrete") if os.path.exists(f"{RAD}/tests/{f}.json") for x in json.load(open(f"{RAD}/tests/{f}.json", encoding="utf8"))}
+if a.id in ("G", "R", "X"): a.id = ",".join(i for i in toate if i.startswith(a.id + "-"))   # tot setul generat sau cel secret
 ales = []
 for b in a.id.split(","):
     m = re.fullmatch(r"(\d+)-(\d+)", b); ales += [str(i) for i in range(int(m[1]), int(m[2]) + 1)] if m else [b]

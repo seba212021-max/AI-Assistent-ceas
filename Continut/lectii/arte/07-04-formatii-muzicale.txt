@@ -1,0 +1,44 @@
+@materie Muzică
+@clasa VII
+@capitol Formații și genuri
+# Formații muzicale: cvartet, trio, cor, orchestră
+@cuvinte duet, trio, cvartet, cvintet, cvartet de coarde, vioară, violă, violoncel, contrabas, pian, cor, sopran, alto, tenor, bas, orchestră simfonică, orchestră de cameră, fanfară, muzică de cameră, dirijor, taraf, solist, câte instrumente
+## Pe scurt
+Muzica de cameră este cântată de puțini interpreți. Cvartetul de coarde are două viori, o violă și un violoncel. Trioul cu pian are pian, vioară și violoncel. Orchestra simfonică are zeci de instrumentiști, conduși de dirijor.
+## Definiții
+Duetul are doi interpreți, trioul trei, cvartetul patru, cvintetul cinci.
+Corul mixt are patru voci: sopran, alto, tenor și bas.
+Fanfara are instrumente de suflat și de percuție.
+Taraful este formația tradițională românească, de obicei cu vioară, țambal, contrabas sau acordeon.
+## Exemplu rezolvat
+Câți muzicieni sunt într-un cvintet cu pian?
+Cinci: un pianist și un cvartet de coarde.
+## Greșeli frecvente
+Contrabasul nu face parte din cvartetul de coarde obișnuit.
+Viola este puțin mai mare decât vioara și are sunet mai grav; nu este același instrument.
+## Întrebări
+? Ce instrument din cvartetul de coarde are sunetul cel mai grav?
++ violoncelul
+- viola
+- vioara
+= Este și cel mai mare dintre ele.
+? Câte viori are un cvartet de coarde?
++ două
+- una
+- patru
+= Vioara întâi și vioara a doua.
+? Care voce de femeie este cea mai înaltă?
++ sopran
+- alto
+- mezzosopran
+= Alto este vocea gravă.
+? Ce instrumente are o fanfară?
++ de suflat și de percuție
+- numai de coarde
+- numai pian
+= Se poate cânta și în mers.
+? Cine conduce orchestra?
++ dirijorul
+- solistul
+- compozitorul
+= Dă tempoul și intrările.

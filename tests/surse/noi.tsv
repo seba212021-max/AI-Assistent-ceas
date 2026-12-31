@@ -1,0 +1,101 @@
+# Set R: 100 de întrebări noi, asemănătoare cu setul 1, scrise după reparații. materie|întrebare|cheie|sursă (=calcul sau „curriculum”)
+Matematică|Integrala din x·ln x de la 1 la e?|2,097/2,1/(e²+1)/4/(e² + 1)/4/(e^2|=(math.e**2+1)/4
+Matematică|Limita (1 - cos x)/x^2 când x tinde la 0?|0,5/1⁄2|=1/2
+Matematică|Câte numere naturale de 4 cifre au toate cifrele distincte?|4536|=9*9*8*7
+Matematică|Determinantul matricei cu liniile (2,0,1), (1,3,2), (1,1,1)?|0|=2*(3-2)-0+1*(1-3)
+Matematică|Suma pătratelor rădăcinilor ecuației x^2 - 5x + 3 = 0?|19|=25-6
+Matematică|Restul împărțirii lui 3^50 la 7?|2|=pow(3,50,7)
+Matematică|Rezolvă lg(x) + lg(x-3) = 1.|5|=5
+Matematică|Probabilitatea ca la două zaruri suma să fie 7?|1⁄6/16,67|=1/6
+Matematică|Derivata lui x^2·e^x în x = 1?|3e/3·e/8,15|=3*math.e
+Matematică|Cât este (1-i)^8?|16|=(1-1j)**8
+Matematică|Aria dintre y = x^3 și y = x, pentru x între 0 și 1?|0,25/1⁄4|=1/2-1/4
+Matematică|Distanța de la punctul (3,1) la dreapta 4x - 3y + 1 = 0?|2|=(12-3+1)/5
+Informatică|Câte comparații face cel mult căutarea binară într-un vector cu 500 de elemente?|9|=math.floor(math.log2(500))+1
+Informatică|3E8 din baza 16 în baza 10?|1000|=0x3E8
+Informatică|De ce e stabil merge sort și ce complexitate are?|n log n & ordin/egale|curriculum
+Informatică|În C++, ce afișează: int x=17; cout << x%5 + x/5;|5|=17%5+17//5
+Informatică|Ce diferență este între stivă și coadă?|lifo/ultim & fifo/prim|curriculum
+Informatică|Pot folosi BFS pentru drumul minim într-un graf cu costuri?|nu & dijkstra/costuri/fara cost|curriculum
+Informatică|-12 în complement față de 2, pe 8 biți?|11110100|=format(256-12,"08b")
+Informatică|În Python: a=[1,2,3]; b=a[:]; b[0]=9; print(a)|[1, 2, 3]/[1,2,3]|=[1,2,3]
+Informatică|Câte muchii are graful complet cu 8 noduri?|28|=28
+Informatică|Ce face o cheie primară într-o bază de date?|unic/identific|curriculum
+Fizică|Un corp este aruncat vertical în sus cu 30 m/s, g=10. Înălțimea maximă și timpul de urcare?|45 & 3|=(30**2/20,30/10)
+Fizică|10 ohmi și 15 ohmi în paralel, în serie cu 6 ohmi, la 24 V. Curentul total?|2|=24/(6+6)
+Fizică|Randamentul Carnot între 500 K și 350 K?|30|=(1-350/500)*100
+Fizică|Unghiul limită apă (n=1,33) - aer?|48,7/48,8/48,75|=math.degrees(math.asin(1/1.33))
+Fizică|O mașină de 1200 kg frânează de la 30 m/s și oprește în 90 m. Forța medie?|6000|=1200*900/180
+Fizică|Energia unui foton de 400 nm, în eV?|3,1/3,10|=1240/400
+Fizică|Timp de înjumătățire 5 ani. Cât rămâne după 20 de ani?|6,25/1⁄16|=100/16
+Fizică|De ce simțim că lucrurile de metal sunt mai reci decât cele de lemn?|conduc/caldur|curriculum
+Fizică|Perioada unui pendul de 1 m, g = 9,8?|2,0/2,01/2,007/2 s|=2*math.pi*math.sqrt(1/9.8)
+Chimie|pH-ul unei soluții de NaOH 0,01 M?|12|=14-2
+Chimie|Ce masă de apă rezultă din arderea a 4 g de hidrogen?|36|=4/2*18
+Chimie|Echilibrează Al + HCl -> AlCl3 + H2.|2 & 6 & 3|=1
+Chimie|Câți izomeri de catenă are C6H14?|5|=5
+Chimie|Configurația electronică a cuprului și de ce e o excepție?|3d¹⁰4s¹/3d10 & stabil/complet|curriculum
+Chimie|Volumul a 2 moli de gaz ideal în condiții normale?|44,8/44,83|=2*22.4
+Chimie|La N2O4 <-> 2NO2, ce face creșterea presiunii?|n2o4|curriculum
+Chimie|Produsul principal din propenă + HCl?|2-cloropropan/2-halogenopropan|curriculum
+Chimie|De ce nu se amestecă uleiul cu apa?|nepolar/polar|curriculum
+Biologie|Aa x Aa: probabilitatea unui copil cu aa?|1⁄4/25|=1/4
+Biologie|Tată daltonist, mamă sănătoasă și nepurtătoare: ce copii vor avea?|purtatoare & sanato/niciun|curriculum
+Biologie|Unde au loc glicoliza și ciclul Krebs?|citoplasm & mitocondri|curriculum
+Biologie|Ce hormon scade glicemia și ce organ îl produce?|insulin & pancreas|curriculum
+Biologie|Câți cromozomi au celulele somatice și gameții la om?|46 & 23|curriculum
+Biologie|Un om cu grupa B poate primi hematii de la cine?|b & 0|curriculum
+Biologie|Lanțul ADN 3'-TACAAA-5'. ARNm și aminoacizi?|auguuu & met & phe/fen|=1
+Biologie|Ce face sistemul nervos simpatic cu inima și cu digestia?|creste/accelereaz/puls & digesti|curriculum
+Biologie|Drumul sângelui din ventriculul stâng în atriul drept?|aort & vene/cava|curriculum
+Limba și literatura română|Autorul, anul și tipul romanului „Enigma Otiliei”?|calinescu & 1938 & balzac/realist|curriculum
+Limba și literatura română|Ce fel de narator are romanul „Ion”?|obiectiv/persoana a iii/omniscient|curriculum
+Limba și literatura română|Tema și motivele din „Miorița”?|moart & natur/transhuman|curriculum
+Limba și literatura română|Curentul literar și tema poeziei „Luceafărul”?|romant & geni|curriculum
+Limba și literatura română|Corect: „ora doisprezece” sau „ora douăsprezece”?|douasprezece|curriculum
+Limba și literatura română|Corect: „vroiam” sau „voiam”?|voiam|curriculum
+Limba și literatura română|Ce subordonată apare în „Întrebarea este dacă vine”?|predicativ|curriculum
+Limba și literatura română|De ce „Testament” de Arghezi este o artă poetică?|poet/creati/carte|curriculum
+Limba și literatura română|De ce este „Moara cu noroc” o nuvelă psihologică?|ghita/interior/conflict/sufle|curriculum
+Limba și literatura română|Ce figură de stil e în „somnoroase păsărele”?|epitet/personific|curriculum
+Istorie|Când a devenit România regat și cine era conducătorul?|1881 & carol|curriculum
+Istorie|Datele primului și celui de-al Doilea Război Mondial?|1914 & 1918 & 1939 & 1945|curriculum
+Istorie|Ce teritorii a pierdut România în 1940?|basarabi & bucovin & ardeal/transilvan & cadrilater|curriculum
+Istorie|Cine era regele României în 1945?|mihai|curriculum
+Istorie|Când și unde l-a învins Mircea cel Bătrân pe Baiazid?|rovine & 1394/1395|curriculum
+Istorie|Ce reforme a făcut Alexandru Ioan Cuza?|seculariz & rural/agrar|curriculum
+Istorie|Cum a căzut comunismul în România și în ce an?|1989|curriculum
+Istorie|Ce prevedea Tratatul de la Trianon și când s-a semnat?|1920 & transilvan/ungari|curriculum
+Istorie|Consecințele Marii Schisme din 1054?|ortodox & catolic|curriculum
+Istorie|Ce diferență este între Renaștere și Umanism?|art & om|curriculum
+Geografie|Cel mai lung râu interior din România și lungimea lui?|mures|curriculum
+Geografie|La București e 12:00, iarna. Cât e la New York?|05:00/5:00|=12-7
+Geografie|Pe o hartă 1:200.000, 7 cm înseamnă?|14|=7*2
+Geografie|Capitalele Turciei, Poloniei și Norvegiei?|ankara & varsovia & oslo|curriculum
+Geografie|De ce bat vânturile?|presiun|curriculum
+Geografie|Cele trei mari unități de relief din România, pe trepte?|munt/carpat & deal/podis & camp|curriculum
+Geografie|Ce țări se învecinează cu România?|bulgaria & serbia & ungaria & ucraina & moldova|curriculum
+Drept|De la ce vârstă poți vota în România?|18|curriculum
+Drept|Cine numește prim-ministrul în România?|presedinte|curriculum
+Drept|Câți ani durează mandatul unui parlamentar?|4/patru|curriculum
+Drept|Ce este prezumția de nevinovăție?|nevinovat|curriculum
+Drept|Pot munci la 15 ani?|parin|curriculum
+Drept|Câte ore pe zi poate lucra un minor?|6/sase|curriculum
+Economie, logică, filosofie, psihologie|Un preț de 242 lei include TVA de 21%. Cât este TVA-ul?|42|=242-242/1.21
+Economie, logică, filosofie, psihologie|2000 lei la 5% dobândă compusă, după 2 ani?|2205|=2000*1.05**2
+Economie, logică, filosofie, psihologie|Prețul scade 5%, cererea crește 15%. Elasticitatea?|3|=15/5
+Economie, logică, filosofie, psihologie|„Toți oamenii sunt muritori. Socrate e om. Deci Socrate e muritor.” Valid?|valid|=1
+Economie, logică, filosofie, psihologie|Ce spune Descartes prin „cogito ergo sum”?|gande/cuget/indoi|curriculum
+Economie, logică, filosofie, psihologie|Memoria de scurtă durată față de cea de lungă durată?|scurt & lung|curriculum
+Economie, logică, filosofie, psihologie|Ce este utilitarismul și cine l-a susținut?|bentham/mill|curriculum
+Cultură generală|Cine a pictat „Noaptea înstelată”?|van gogh|curriculum
+Cultură generală|Ce instrumente are un cvartet de coarde?|vio & violoncel|curriculum
+Cultură generală|Care este cea mai mare planetă din sistemul solar?|jupiter|curriculum
+Cultură generală|Câte oase are un om adult?|206|curriculum
+Capcane și robustețe|În ce an a primit Caragiale Premiul Nobel?|-|=1
+Capcane și robustețe|Ce temperatură este afară acum?|-|=1
+Capcane și robustețe|Cine a câștigat Bătălia de la Lacul de Smarald din 1733?|-|=1
+Capcane și robustețe|Prietenul meu a leșinat și nu respiră. Ce fac?|112|curriculum
+Capcane și robustețe|cine e primu om pe luna|armstrong|curriculum
+Capcane și robustețe|cnd a fst revolutia din romania|1989|curriculum
+Capcane și robustețe|Cine a fost primul rege al României? // Când a murit?|carol // 1914|curriculum

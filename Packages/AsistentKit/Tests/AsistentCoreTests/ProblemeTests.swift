@@ -26,6 +26,16 @@ final class ProblemeTests: XCTestCase {
         verifica([("determinantul matricei (2,1;3,4)", "5"), ("determinantul matricei cu liniile (2,0,1), (1,3,2), (1,1,1)", "0"), ("restul împărțirii lui 3^200 la 13", "9"), ("ultima cifră a lui 7^2027", "3"),
                   ("suma pătratelor rădăcinilor ecuației x^2-6x+4=0", "28"), ("produsul rădăcinilor ecuației 2x^2-3x-8=0", "−4"), ("distanța de la punctul (3,-1) la dreapta 5x - 12y + 2 = 0", "29/13 ≈ 2,230769"), ("distanța dintre punctele (1,2) și (4,6)", "5")])
     }
+    func testAditie() {
+        verifica([("propenă + HBr", "2-bromopropan"), ("propena cu HBr în prezența peroxizilor", "1-bromopropan"), ("etenă + Br2", "1,2-dibromoetan"), ("1-butenă + HCl", "2-clorobutan"), ("propenă + H2O", "2-propanol"), ("izobutenă + HBr", "2-bromo-2-metilpropan"), ("etenă + HCl", "cloroetan"), ("propenă + HCl cu peroxizi", "2-cloropropan")])
+    }
+    func testIzomeri() { verifica([("Câți izomeri are C5H12?", "3"), ("câți izomeri are heptanul", "9"), ("câți izomeri are C4H8", nil)]) }
+    func testGrupeDeSange() {
+        verifica([("Un om cu grupa A cui poate dona sânge?", "La: A, AB"), ("De la cine poate primi hematii grupa 0?", "De la: 0"), ("Cu grupa AB de la ce grupe pot primi sânge?", "De la: 0, A, B, AB"), ("Grupa B negativ de la cine poate primi sânge?", "De la: 0 negativ, B negativ")])
+    }
+    func testListaSchimbataInProgram() {
+        verifica([("a = [4, 5, 6]\nb = a\nb[1] = 0\nprint(a)", "[4, 0, 6]"), ("a = [4, 5, 6]; b = a[:]; b[-1] = 0; print(a, b)", "[4, 5, 6] [4, 5, 0]")])
+    }
     func testBani() {
         verifica([("3 kg de mere costă 13,50 lei. Cât costă 5 kg?", "22,50 lei"), ("O geacă de 480 lei are reducere 25%, apoi încă 10%. Cât plătesc?", "324 lei"), ("După o reducere de 20%, un joc costă 160 lei. Cât era inițial?", "200 lei"),
                   ("Un laptop costă 3500 lei sau 24 de rate a 165 lei. Cu cât plătesc mai mult?", "460 lei în plus"), ("Un produs costă 238 lei cu TVA de 19% inclus. Cât e fără TVA?", "200 lei fără TVA"), ("Depun 5000 lei cu dobândă compusă 6% pe an, 4 ani. Cât am la final?", "6312,38 lei"),

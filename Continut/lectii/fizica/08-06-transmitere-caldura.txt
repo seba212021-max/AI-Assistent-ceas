@@ -1,0 +1,44 @@
+@materie Fizică
+@clasa VIII
+@capitol Fenomene termice
+# Conducția, convecția și radiația: cum trece căldura
+@cuvinte conducție termică, convecție, radiație termică, conductor termic, izolator termic, lingură de metal, cratiță, calorifer, termos, vată minerală, polistiren, metal rece, lemn, simțim, senzație de rece, căldura trece, geam dublu, haine groase
+## Pe scurt
+Căldura trece de la corpul cald la cel rece prin conducție (din aproape în aproape, în solide), convecție (curenți de lichid sau gaz) și radiație (unde, și prin vid). Metalul pare mai rece decât lemnul la aceeași temperatură, pentru că este conductor termic bun și ia repede căldura mâinii.
+## Definiții
+Conducția este trecerea căldurii printr-un corp fără ca materia lui să se deplaseze.
+Convecția este transportul căldurii de către un lichid sau un gaz care se mișcă: aerul cald urcă, cel rece coboară.
+Radiația termică este căldura purtată de unde electromagnetice; așa ne încălzește Soarele, prin spațiul gol.
+Conductor termic bun: metalele. Izolator termic: lemnul, plasticul, lâna, aerul care stă pe loc.
+## Exemplu rezolvat
+De ce ține termosul ceaiul cald?
+Între pereții lui dubli este vid, deci nu există conducție și convecție. Suprafața argintie întoarce radiația. Dopul oprește aerul cald.
+## Greșeli frecvente
+Mâna simte cât de repede pierde căldură, nu temperatura obiectului.
+Haina nu produce căldură; aerul prins în ea oprește căldura corpului să plece.
+## Întrebări
+? De ce au tigăile mâner de lemn sau de plastic?
++ sunt izolatori termici
+- sunt mai ușoare
+- conduc bine căldura
+= Căldura ajunge greu la mână.
+? Cum ajunge căldura Soarelui pe Pământ?
++ prin radiație
+- prin conducție
+- prin convecție
+= În vid nu este materie care să o transporte.
+? De ce se pune caloriferul jos?
++ aerul cald urcă și se formează curenți
+- arată mai bine
+- aerul cald coboară
+= Este convecție.
+? Ce izolează într-un geam dublu?
++ stratul de aer sau de gaz
+- vopseaua ramei
+- grosimea perdelei
+= Gazul care stă pe loc conduce slab căldura.
+? Pe o bancă de metal iarna simți mai frig decât pe una de lemn, fiindcă metalul
++ conduce mai bine căldura
+- are temperatura mai mică
+- produce frig
+= Amândouă au temperatura aerului.

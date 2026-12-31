@@ -64,6 +64,12 @@ public enum Asamblare {
             r.gasite.removeAll { !bun($0) }; r.aproape.removeAll { !bun($0) }
             if r.gasite.isEmpty { return .necunoscut(apropiate: r.apropiate.filter { $0.materie == Urgente.materie }, corecturi: r.corecturi, motiv: "Nu am un sfat sigur pentru asta. Spune-i unui părinte sau întreabă medicul ori farmacistul; dacă e grav, sună la 112.") }
         }
+        // „pot munci la 15 ani?”: vârsta se poate ignora la căutare, dar un text care o pomenește răspunde mai bine
+        func nuStrain(_ x: Gasit) -> Bool { let t = Set(Text.cuvinte(x.pasaj.text + " " + x.pasaj.fisa.titlu).map(Text.radacina)); return r.ponderi.contains { !$0.forme.isDisjoint(with: t) } }
+        if let v = Calcul.gaseste(#"\b(?:la|de|are|am) (\d{1,2}) (?:de )?ani\b"#, Text.faraDiacritice(q)), let g = r.gasite.first, g.pasaj.fisa.tip != .lege, g.pasaj.text.range(of: "\\b\(v[1])\\b", options: .regularExpression) == nil,
+           let x = (r.gasite + r.larg).first(where: { $0.pasaj.fisa.tip == .lectie && $0.scor >= 0.5 && $0.pasaj.text.range(of: "\\b\(v[1]) (?:de )?(?:ani|și)", options: .regularExpression) != nil && nuStrain($0) }) {
+            r.gasite = [x] + r.gasite.filter { $0.pasaj.id != x.pasaj.id }.prefix(4)
+        }
         // un quiz din aceeași lecție despre altceva („merge sort” la o întrebare despre „quicksort”): rezumatul, dacă îl are
         if let g = r.gasite.first, g.pasaj.fisa.tip == .lectie, g.pasaj.nr >= Pachet.nrIntrebari, let w = r.ponderi.max(by: { $0.pondere < $1.pondere }), w.forme.isDisjoint(with: Text.cuvinte(g.pasaj.text).map(Text.radacina)),
            let y = c.document(g.pasaj).first(where: { $0.titlu == "Pe scurt" && !w.forme.isDisjoint(with: Text.cuvinte($0.text).map(Text.radacina)) }) {
@@ -157,7 +163,7 @@ public enum Asamblare {
         let titlu = Set(Text.cuvinte(p.fisa.titlu).map(Text.radacina)), nq = " " + Text.cuvinte(q).joined(separator: " ") + " "
         var cer: [Set<String>] = []
         for w in Text.cuvinte(q) where !Text.goale.contains(w) && !w.allSatisfy({ $0.isNumber }) {
-            let f = Set(Text.variante(w)).union(Text.sinonime[Text.radacina(w)] ?? []); if f.isDisjoint(with: titlu) { cer.append(f) }
+            let f = Set(Text.variante(w)).union(Text.sinonime[Text.radacina(w)] ?? []); if f.isDisjoint(with: titlu) || nq.contains(" si ") && f.isDisjoint(with: Text.cuvinte(prim).map(Text.radacina)) { cer.append(f) }
         }
         func acopera(_ s: String) -> Set<Int> { let r = Set(Text.cuvinte(s).map(Text.radacina)); return Set(cer.indices.filter { !cer[$0].isDisjoint(with: r) }) }
         let vreaNumar = [" cand ", " an ", " anul ", " anii ", " data ", " datele ", " cat ", " cati ", " cate ", " altitudinea "].contains(where: nq.contains)

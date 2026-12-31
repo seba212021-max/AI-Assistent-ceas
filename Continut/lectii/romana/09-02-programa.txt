@@ -309,3 +309,88 @@ Un conspect care copiază tot textul nu mai ajută la învățat.
 - umilirea celuilalt
 - să vorbești cel mai mult
 = Fiecare parte câștigă ceva.
+# „Miorița”: tema, motivele și sensul baladei
+@cuvinte Miorița, baladă populară, tema Mioriței, motive, ciobanul moldovean, vrâncean, ungurean, testamentul ciobanului, alegoria moarte-nuntă, măicuța bătrână, transhumanță, Vasile Alecsandri, oaia năzdrăvană, complot
+## Pe scurt
+„Miorița” este o baladă populară publicată de Vasile Alecsandri în 1850. Tema este atitudinea omului în fața morții, în legătură cu natura. Motivele principale sunt transhumanța, complotul celor doi ciobani, oaia năzdrăvană, testamentul ciobanului, alegoria moarte-nuntă și măicuța bătrână.
+## Definiții
+Alegoria moarte-nuntă prezintă moartea ca pe o nuntă cu „o mândră crăiasă, a lumii mireasă”; martorii sunt soarele și luna.
+Testamentul cuprinde ultimele dorințe: să fie îngropat aproape de oi și să i se pună la cap fluierele.
+Transhumanța este mutarea turmelor între munte și câmpie, după anotimp.
+Balada este o specie epică în versuri, cu întâmplări deosebite și personaje puține.
+## Exemplu rezolvat
+De ce spune ciobanul oilor că s-a însurat?
+Ca să le ocrotească, și pe ele, și pe mama lui, de adevăr. Moartea devine în povestea lui o sărbătoare la care ia parte toată natura.
+## Greșeli frecvente
+Balada nu spune că ciobanul a fost omorât; totul este la condițional: „și de-a fi să mor”.
+Ciobanul nu este neapărat resemnat: unii critici văd aici dragoste de viață și liniște, nu renunțare.
+## Întrebări
+? Cine a publicat „Miorița” prima dată?
++ Vasile Alecsandri
+- Mihai Eminescu
+- Ion Creangă
+= A publicat-o în 1850.
+? Ce este alegoria moarte-nuntă?
++ prezentarea morții ca o nuntă
+- o nuntă adevărată la stână
+- un complot
+= Mireasa este „a lumii mireasă”, adică moartea.
+? Cine îl anunță pe cioban de primejdie?
++ oaia năzdrăvană
+- măicuța bătrână
+- un vecin
+= Este un element fabulos.
+? Ce specie literară este „Miorița”?
++ baladă
+- basm
+- fabulă
+= Este epică și în versuri.
+? Ce roman pornește de la „Miorița”?
++ „Baltagul”
+- „Ion”
+- „Moara cu noroc”
+= Sadoveanu reia motivul ciobanului ucis pentru turmă.
+# Forme corecte și greșite care apar des
+@cuvinte corect sau greșit, cum se scrie, cum se spune, vroiam, voiam, douăsprezece, doisprezece, nicio, nici o, niciun, deseară, diseară, repercusiune, serviciu, ora, maxim, optim, datorită, scrisul corect, DOOM, greșeli frecvente
+## Pe scurt
+Multe greșeli vin din amestecul a două forme. Se spune „voiam” sau „vream”, nu „vroiam”. Numeralul se acordă în gen: „doisprezece băieți”, „douăsprezece fete”, „ora douăsprezece”. Se scrie „nicio” și „niciun” într-un cuvânt, după DOOM.
+## Definiții
+Acordul numeralului: „doi, doisprezece” la masculin, „două, douăsprezece” la feminin și la neutru plural: „două scaune”.
+„Nici o” se scrie separat doar când „nici” înseamnă „nici măcar” sau când se numără: „nici o oră, nici două”.
+„Maxim”, „optim”, „minim” nu au grad de comparație: greșit „cel mai optim”, corect „optim”.
+„Mi-ar plăcea”, nu „mi-ar place”; „va plăcea”, nu „va place”.
+„Repercusiune”, nu „repercursiune”; „oprobriu”, nu „oprobiu”; „juriu”, nu „juri”.
+„Să aibă”, nu „să aibe”; „să știe” și „să scrie” se termină în „e”.
+## Exemplu rezolvat
+Corectăm: „La ora doisprezece vroiam să plec, dar n-aveam nici un ban.”
+„Ora” este feminin: „ora douăsprezece”. „Vroiam” devine „voiam”. „Nici un ban” se scrie „niciun ban”.
+Rezultat: „La ora douăsprezece voiam să plec, dar n-aveam niciun ban.”
+## Greșeli frecvente
+„Decât” cere verb negativ: „Nu am decât doi lei” sau „Am numai doi lei”.
+„Care” complement direct cere „pe”: „filmul pe care l-am văzut”.
+## Întrebări
+? Cum este corect?
++ voiam
+- vroiam
+- vroieam
+= „Vroiam” amestecă „voiam” și „vream”.
+? Cum este corect?
++ ora douăsprezece
+- ora doisprezece
+- ora doișpe
+= „Ora” este de genul feminin.
+? Cum este corect?
++ mi-ar plăcea
+- mi-ar place
+- mi-ar plăcia
+= Infinitivul este „a plăcea”.
+? Cum este corect?
++ să aibă
+- să aibe
+- să aibi
+= La persoana a III-a, conjunctivul este „să aibă”.
+? Ce este greșit la „cel mai optim”?
++ „optim” nu are grad de comparație
+- lipsește un subiect
+- este o cacofonie
+= Înseamnă deja „cel mai bun”.

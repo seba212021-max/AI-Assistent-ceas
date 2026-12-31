@@ -1,0 +1,806 @@
+[
+ {
+  "id": "R-1",
+  "grup": "R",
+  "materie": "Matematică",
+  "intrebare": "Integrala din x·ln x de la 1 la e?",
+  "raspuns_asteptat": "2,097/2,1/(e²+1)/4/(e² + 1)/4/(e^2",
+  "sursa": "calcul: (math.e**2+1)/4"
+ },
+ {
+  "id": "R-2",
+  "grup": "R",
+  "materie": "Matematică",
+  "intrebare": "Limita (1 - cos x)/x^2 când x tinde la 0?",
+  "raspuns_asteptat": "0,5/1⁄2",
+  "sursa": "calcul: 1/2"
+ },
+ {
+  "id": "R-3",
+  "grup": "R",
+  "materie": "Matematică",
+  "intrebare": "Câte numere naturale de 4 cifre au toate cifrele distincte?",
+  "raspuns_asteptat": "4536",
+  "sursa": "calcul: 9*9*8*7"
+ },
+ {
+  "id": "R-4",
+  "grup": "R",
+  "materie": "Matematică",
+  "intrebare": "Determinantul matricei cu liniile (2,0,1), (1,3,2), (1,1,1)?",
+  "raspuns_asteptat": "0",
+  "sursa": "calcul: 2*(3-2)-0+1*(1-3)"
+ },
+ {
+  "id": "R-5",
+  "grup": "R",
+  "materie": "Matematică",
+  "intrebare": "Suma pătratelor rădăcinilor ecuației x^2 - 5x + 3 = 0?",
+  "raspuns_asteptat": "19",
+  "sursa": "calcul: 25-6"
+ },
+ {
+  "id": "R-6",
+  "grup": "R",
+  "materie": "Matematică",
+  "intrebare": "Restul împărțirii lui 3^50 la 7?",
+  "raspuns_asteptat": "2",
+  "sursa": "calcul: pow(3,50,7)"
+ },
+ {
+  "id": "R-7",
+  "grup": "R",
+  "materie": "Matematică",
+  "intrebare": "Rezolvă lg(x) + lg(x-3) = 1.",
+  "raspuns_asteptat": "5",
+  "sursa": "calcul: 5"
+ },
+ {
+  "id": "R-8",
+  "grup": "R",
+  "materie": "Matematică",
+  "intrebare": "Probabilitatea ca la două zaruri suma să fie 7?",
+  "raspuns_asteptat": "1⁄6/16,67",
+  "sursa": "calcul: 1/6"
+ },
+ {
+  "id": "R-9",
+  "grup": "R",
+  "materie": "Matematică",
+  "intrebare": "Derivata lui x^2·e^x în x = 1?",
+  "raspuns_asteptat": "3e/3·e/8,15",
+  "sursa": "calcul: 3*math.e"
+ },
+ {
+  "id": "R-10",
+  "grup": "R",
+  "materie": "Matematică",
+  "intrebare": "Cât este (1-i)^8?",
+  "raspuns_asteptat": "16",
+  "sursa": "calcul: (1-1j)**8"
+ },
+ {
+  "id": "R-11",
+  "grup": "R",
+  "materie": "Matematică",
+  "intrebare": "Aria dintre y = x^3 și y = x, pentru x între 0 și 1?",
+  "raspuns_asteptat": "0,25/1⁄4",
+  "sursa": "calcul: 1/2-1/4"
+ },
+ {
+  "id": "R-12",
+  "grup": "R",
+  "materie": "Matematică",
+  "intrebare": "Distanța de la punctul (3,1) la dreapta 4x - 3y + 1 = 0?",
+  "raspuns_asteptat": "2",
+  "sursa": "calcul: (12-3+1)/5"
+ },
+ {
+  "id": "R-13",
+  "grup": "R",
+  "materie": "Informatică",
+  "intrebare": "Câte comparații face cel mult căutarea binară într-un vector cu 500 de elemente?",
+  "raspuns_asteptat": "9",
+  "sursa": "calcul: math.floor(math.log2(500))+1"
+ },
+ {
+  "id": "R-14",
+  "grup": "R",
+  "materie": "Informatică",
+  "intrebare": "3E8 din baza 16 în baza 10?",
+  "raspuns_asteptat": "1000",
+  "sursa": "calcul: 0x3E8"
+ },
+ {
+  "id": "R-15",
+  "grup": "R",
+  "materie": "Informatică",
+  "intrebare": "De ce e stabil merge sort și ce complexitate are?",
+  "raspuns_asteptat": "n log n & ordin/egale",
+  "sursa": "curriculum"
+ },
+ {
+  "id": "R-16",
+  "grup": "R",
+  "materie": "Informatică",
+  "intrebare": "În C++, ce afișează: int x=17; cout << x%5 + x/5;",
+  "raspuns_asteptat": "5",
+  "sursa": "calcul: 17%5+17//5"
+ },
+ {
+  "id": "R-17",
+  "grup": "R",
+  "materie": "Informatică",
+  "intrebare": "Ce diferență este între stivă și coadă?",
+  "raspuns_asteptat": "lifo/ultim & fifo/prim",
+  "sursa": "curriculum"
+ },
+ {
+  "id": "R-18",
+  "grup": "R",
+  "materie": "Informatică",
+  "intrebare": "Pot folosi BFS pentru drumul minim într-un graf cu costuri?",
+  "raspuns_asteptat": "nu & dijkstra/costuri/fara cost",
+  "sursa": "curriculum"
+ },
+ {
+  "id": "R-19",
+  "grup": "R",
+  "materie": "Informatică",
+  "intrebare": "-12 în complement față de 2, pe 8 biți?",
+  "raspuns_asteptat": "11110100",
+  "sursa": "calcul: format(256-12,\"08b\")"
+ },
+ {
+  "id": "R-20",
+  "grup": "R",
+  "materie": "Informatică",
+  "intrebare": "În Python: a=[1,2,3]; b=a[:]; b[0]=9; print(a)",
+  "raspuns_asteptat": "[1, 2, 3]/[1,2,3]",
+  "sursa": "calcul: [1,2,3]"
+ },
+ {
+  "id": "R-21",
+  "grup": "R",
+  "materie": "Informatică",
+  "intrebare": "Câte muchii are graful complet cu 8 noduri?",
+  "raspuns_asteptat": "28",
+  "sursa": "calcul: 28"
+ },
+ {
+  "id": "R-22",
+  "grup": "R",
+  "materie": "Informatică",
+  "intrebare": "Ce face o cheie primară într-o bază de date?",
+  "raspuns_asteptat": "unic/identific",
+  "sursa": "curriculum"
+ },
+ {
+  "id": "R-23",
+  "grup": "R",
+  "materie": "Fizică",
+  "intrebare": "Un corp este aruncat vertical în sus cu 30 m/s, g=10. Înălțimea maximă și timpul de urcare?",
+  "raspuns_asteptat": "45 & 3",
+  "sursa": "calcul: (30**2/20,30/10)"
+ },
+ {
+  "id": "R-24",
+  "grup": "R",
+  "materie": "Fizică",
+  "intrebare": "10 ohmi și 15 ohmi în paralel, în serie cu 6 ohmi, la 24 V. Curentul total?",
+  "raspuns_asteptat": "2",
+  "sursa": "calcul: 24/(6+6)"
+ },
+ {
+  "id": "R-25",
+  "grup": "R",
+  "materie": "Fizică",
+  "intrebare": "Randamentul Carnot între 500 K și 350 K?",
+  "raspuns_asteptat": "30",
+  "sursa": "calcul: (1-350/500)*100"
+ },
+ {
+  "id": "R-26",
+  "grup": "R",
+  "materie": "Fizică",
+  "intrebare": "Unghiul limită apă (n=1,33) - aer?",
+  "raspuns_asteptat": "48,7/48,8/48,75",
+  "sursa": "calcul: math.degrees(math.asin(1/1.33))"
+ },
+ {
+  "id": "R-27",
+  "grup": "R",
+  "materie": "Fizică",
+  "intrebare": "O mașină de 1200 kg frânează de la 30 m/s și oprește în 90 m. Forța medie?",
+  "raspuns_asteptat": "6000",
+  "sursa": "calcul: 1200*900/180"
+ },
+ {
+  "id": "R-28",
+  "grup": "R",
+  "materie": "Fizică",
+  "intrebare": "Energia unui foton de 400 nm, în eV?",
+  "raspuns_asteptat": "3,1/3,10",
+  "sursa": "calcul: 1240/400"
+ },
+ {
+  "id": "R-29",
+  "grup": "R",
+  "materie": "Fizică",
+  "intrebare": "Timp de înjumătățire 5 ani. Cât rămâne după 20 de ani?",
+  "raspuns_asteptat": "6,25/1⁄16",
+  "sursa": "calcul: 100/16"
+ },
+ {
+  "id": "R-30",
+  "grup": "R",
+  "materie": "Fizică",
+  "intrebare": "De ce simțim că lucrurile de metal sunt mai reci decât cele de lemn?",
+  "raspuns_asteptat": "conduc/caldur",
+  "sursa": "curriculum"
+ },
+ {
+  "id": "R-31",
+  "grup": "R",
+  "materie": "Fizică",
+  "intrebare": "Perioada unui pendul de 1 m, g = 9,8?",
+  "raspuns_asteptat": "2,0/2,01/2,007/2 s",
+  "sursa": "calcul: 2*math.pi*math.sqrt(1/9.8)"
+ },
+ {
+  "id": "R-32",
+  "grup": "R",
+  "materie": "Chimie",
+  "intrebare": "pH-ul unei soluții de NaOH 0,01 M?",
+  "raspuns_asteptat": "12",
+  "sursa": "calcul: 14-2"
+ },
+ {
+  "id": "R-33",
+  "grup": "R",
+  "materie": "Chimie",
+  "intrebare": "Ce masă de apă rezultă din arderea a 4 g de hidrogen?",
+  "raspuns_asteptat": "36",
+  "sursa": "calcul: 4/2*18"
+ },
+ {
+  "id": "R-34",
+  "grup": "R",
+  "materie": "Chimie",
+  "intrebare": "Echilibrează Al + HCl -> AlCl3 + H2.",
+  "raspuns_asteptat": "2 & 6 & 3",
+  "sursa": "verificat de mână"
+ },
+ {
+  "id": "R-35",
+  "grup": "R",
+  "materie": "Chimie",
+  "intrebare": "Câți izomeri de catenă are C6H14?",
+  "raspuns_asteptat": "5",
+  "sursa": "calcul: 5"
+ },
+ {
+  "id": "R-36",
+  "grup": "R",
+  "materie": "Chimie",
+  "intrebare": "Configurația electronică a cuprului și de ce e o excepție?",
+  "raspuns_asteptat": "3d¹⁰4s¹/3d10 & stabil/complet",
+  "sursa": "curriculum"
+ },
+ {
+  "id": "R-37",
+  "grup": "R",
+  "materie": "Chimie",
+  "intrebare": "Volumul a 2 moli de gaz ideal în condiții normale?",
+  "raspuns_asteptat": "44,8/44,83",
+  "sursa": "calcul: 2*22.4"
+ },
+ {
+  "id": "R-38",
+  "grup": "R",
+  "materie": "Chimie",
+  "intrebare": "La N2O4 <-> 2NO2, ce face creșterea presiunii?",
+  "raspuns_asteptat": "n2o4",
+  "sursa": "curriculum"
+ },
+ {
+  "id": "R-39",
+  "grup": "R",
+  "materie": "Chimie",
+  "intrebare": "Produsul principal din propenă + HCl?",
+  "raspuns_asteptat": "2-cloropropan/2-halogenopropan",
+  "sursa": "curriculum"
+ },
+ {
+  "id": "R-40",
+  "grup": "R",
+  "materie": "Chimie",
+  "intrebare": "De ce nu se amestecă uleiul cu apa?",
+  "raspuns_asteptat": "nepolar/polar",
+  "sursa": "curriculum"
+ },
+ {
+  "id": "R-41",
+  "grup": "R",
+  "materie": "Biologie",
+  "intrebare": "Aa x Aa: probabilitatea unui copil cu aa?",
+  "raspuns_asteptat": "1⁄4/25",
+  "sursa": "calcul: 1/4"
+ },
+ {
+  "id": "R-42",
+  "grup": "R",
+  "materie": "Biologie",
+  "intrebare": "Tată daltonist, mamă sănătoasă și nepurtătoare: ce copii vor avea?",
+  "raspuns_asteptat": "purtatoare & sanato/niciun",
+  "sursa": "curriculum"
+ },
+ {
+  "id": "R-43",
+  "grup": "R",
+  "materie": "Biologie",
+  "intrebare": "Unde au loc glicoliza și ciclul Krebs?",
+  "raspuns_asteptat": "citoplasm & mitocondri",
+  "sursa": "curriculum"
+ },
+ {
+  "id": "R-44",
+  "grup": "R",
+  "materie": "Biologie",
+  "intrebare": "Ce hormon scade glicemia și ce organ îl produce?",
+  "raspuns_asteptat": "insulin & pancreas",
+  "sursa": "curriculum"
+ },
+ {
+  "id": "R-45",
+  "grup": "R",
+  "materie": "Biologie",
+  "intrebare": "Câți cromozomi au celulele somatice și gameții la om?",
+  "raspuns_asteptat": "46 & 23",
+  "sursa": "curriculum"
+ },
+ {
+  "id": "R-46",
+  "grup": "R",
+  "materie": "Biologie",
+  "intrebare": "Un om cu grupa B poate primi hematii de la cine?",
+  "raspuns_asteptat": "b & 0",
+  "sursa": "curriculum"
+ },
+ {
+  "id": "R-47",
+  "grup": "R",
+  "materie": "Biologie",
+  "intrebare": "Lanțul ADN 3'-TACAAA-5'. ARNm și aminoacizi?",
+  "raspuns_asteptat": "auguuu & met & phe/fen",
+  "sursa": "verificat de mână"
+ },
+ {
+  "id": "R-48",
+  "grup": "R",
+  "materie": "Biologie",
+  "intrebare": "Ce face sistemul nervos simpatic cu inima și cu digestia?",
+  "raspuns_asteptat": "creste/accelereaz/puls & digesti",
+  "sursa": "curriculum"
+ },
+ {
+  "id": "R-49",
+  "grup": "R",
+  "materie": "Biologie",
+  "intrebare": "Drumul sângelui din ventriculul stâng în atriul drept?",
+  "raspuns_asteptat": "aort & vene/cava",
+  "sursa": "curriculum"
+ },
+ {
+  "id": "R-50",
+  "grup": "R",
+  "materie": "Limba și literatura română",
+  "intrebare": "Autorul, anul și tipul romanului „Enigma Otiliei”?",
+  "raspuns_asteptat": "calinescu & 1938 & balzac/realist",
+  "sursa": "curriculum"
+ },
+ {
+  "id": "R-51",
+  "grup": "R",
+  "materie": "Limba și literatura română",
+  "intrebare": "Ce fel de narator are romanul „Ion”?",
+  "raspuns_asteptat": "obiectiv/persoana a iii/omniscient",
+  "sursa": "curriculum"
+ },
+ {
+  "id": "R-52",
+  "grup": "R",
+  "materie": "Limba și literatura română",
+  "intrebare": "Tema și motivele din „Miorița”?",
+  "raspuns_asteptat": "moart & natur/transhuman",
+  "sursa": "curriculum"
+ },
+ {
+  "id": "R-53",
+  "grup": "R",
+  "materie": "Limba și literatura română",
+  "intrebare": "Curentul literar și tema poeziei „Luceafărul”?",
+  "raspuns_asteptat": "romant & geni",
+  "sursa": "curriculum"
+ },
+ {
+  "id": "R-54",
+  "grup": "R",
+  "materie": "Limba și literatura română",
+  "intrebare": "Corect: „ora doisprezece” sau „ora douăsprezece”?",
+  "raspuns_asteptat": "douasprezece",
+  "sursa": "curriculum"
+ },
+ {
+  "id": "R-55",
+  "grup": "R",
+  "materie": "Limba și literatura română",
+  "intrebare": "Corect: „vroiam” sau „voiam”?",
+  "raspuns_asteptat": "voiam",
+  "sursa": "curriculum"
+ },
+ {
+  "id": "R-56",
+  "grup": "R",
+  "materie": "Limba și literatura română",
+  "intrebare": "Ce subordonată apare în „Întrebarea este dacă vine”?",
+  "raspuns_asteptat": "predicativ",
+  "sursa": "curriculum"
+ },
+ {
+  "id": "R-57",
+  "grup": "R",
+  "materie": "Limba și literatura română",
+  "intrebare": "De ce „Testament” de Arghezi este o artă poetică?",
+  "raspuns_asteptat": "poet/creati/carte",
+  "sursa": "curriculum"
+ },
+ {
+  "id": "R-58",
+  "grup": "R",
+  "materie": "Limba și literatura română",
+  "intrebare": "De ce este „Moara cu noroc” o nuvelă psihologică?",
+  "raspuns_asteptat": "ghita/interior/conflict/sufle",
+  "sursa": "curriculum"
+ },
+ {
+  "id": "R-59",
+  "grup": "R",
+  "materie": "Limba și literatura română",
+  "intrebare": "Ce figură de stil e în „somnoroase păsărele”?",
+  "raspuns_asteptat": "epitet/personific",
+  "sursa": "curriculum"
+ },
+ {
+  "id": "R-60",
+  "grup": "R",
+  "materie": "Istorie",
+  "intrebare": "Când a devenit România regat și cine era conducătorul?",
+  "raspuns_asteptat": "1881 & carol",
+  "sursa": "curriculum"
+ },
+ {
+  "id": "R-61",
+  "grup": "R",
+  "materie": "Istorie",
+  "intrebare": "Datele primului și celui de-al Doilea Război Mondial?",
+  "raspuns_asteptat": "1914 & 1918 & 1939 & 1945",
+  "sursa": "curriculum"
+ },
+ {
+  "id": "R-62",
+  "grup": "R",
+  "materie": "Istorie",
+  "intrebare": "Ce teritorii a pierdut România în 1940?",
+  "raspuns_asteptat": "basarabi & bucovin & ardeal/transilvan & cadrilater",
+  "sursa": "curriculum"
+ },
+ {
+  "id": "R-63",
+  "grup": "R",
+  "materie": "Istorie",
+  "intrebare": "Cine era regele României în 1945?",
+  "raspuns_asteptat": "mihai",
+  "sursa": "curriculum"
+ },
+ {
+  "id": "R-64",
+  "grup": "R",
+  "materie": "Istorie",
+  "intrebare": "Când și unde l-a învins Mircea cel Bătrân pe Baiazid?",
+  "raspuns_asteptat": "rovine & 1394/1395",
+  "sursa": "curriculum"
+ },
+ {
+  "id": "R-65",
+  "grup": "R",
+  "materie": "Istorie",
+  "intrebare": "Ce reforme a făcut Alexandru Ioan Cuza?",
+  "raspuns_asteptat": "seculariz & rural/agrar",
+  "sursa": "curriculum"
+ },
+ {
+  "id": "R-66",
+  "grup": "R",
+  "materie": "Istorie",
+  "intrebare": "Cum a căzut comunismul în România și în ce an?",
+  "raspuns_asteptat": "1989",
+  "sursa": "curriculum"
+ },
+ {
+  "id": "R-67",
+  "grup": "R",
+  "materie": "Istorie",
+  "intrebare": "Ce prevedea Tratatul de la Trianon și când s-a semnat?",
+  "raspuns_asteptat": "1920 & transilvan/ungari",
+  "sursa": "curriculum"
+ },
+ {
+  "id": "R-68",
+  "grup": "R",
+  "materie": "Istorie",
+  "intrebare": "Consecințele Marii Schisme din 1054?",
+  "raspuns_asteptat": "ortodox & catolic",
+  "sursa": "curriculum"
+ },
+ {
+  "id": "R-69",
+  "grup": "R",
+  "materie": "Istorie",
+  "intrebare": "Ce diferență este între Renaștere și Umanism?",
+  "raspuns_asteptat": "art & om",
+  "sursa": "curriculum"
+ },
+ {
+  "id": "R-70",
+  "grup": "R",
+  "materie": "Geografie",
+  "intrebare": "Cel mai lung râu interior din România și lungimea lui?",
+  "raspuns_asteptat": "mures",
+  "sursa": "curriculum"
+ },
+ {
+  "id": "R-71",
+  "grup": "R",
+  "materie": "Geografie",
+  "intrebare": "La București e 12:00, iarna. Cât e la New York?",
+  "raspuns_asteptat": "05:00/5:00",
+  "sursa": "calcul: 12-7"
+ },
+ {
+  "id": "R-72",
+  "grup": "R",
+  "materie": "Geografie",
+  "intrebare": "Pe o hartă 1:200.000, 7 cm înseamnă?",
+  "raspuns_asteptat": "14",
+  "sursa": "calcul: 7*2"
+ },
+ {
+  "id": "R-73",
+  "grup": "R",
+  "materie": "Geografie",
+  "intrebare": "Capitalele Turciei, Poloniei și Norvegiei?",
+  "raspuns_asteptat": "ankara & varsovia & oslo",
+  "sursa": "curriculum"
+ },
+ {
+  "id": "R-74",
+  "grup": "R",
+  "materie": "Geografie",
+  "intrebare": "De ce bat vânturile?",
+  "raspuns_asteptat": "presiun",
+  "sursa": "curriculum"
+ },
+ {
+  "id": "R-75",
+  "grup": "R",
+  "materie": "Geografie",
+  "intrebare": "Cele trei mari unități de relief din România, pe trepte?",
+  "raspuns_asteptat": "munt/carpat & deal/podis & camp",
+  "sursa": "curriculum"
+ },
+ {
+  "id": "R-76",
+  "grup": "R",
+  "materie": "Geografie",
+  "intrebare": "Ce țări se învecinează cu România?",
+  "raspuns_asteptat": "bulgaria & serbia & ungaria & ucraina & moldova",
+  "sursa": "curriculum"
+ },
+ {
+  "id": "R-77",
+  "grup": "R",
+  "materie": "Drept",
+  "intrebare": "De la ce vârstă poți vota în România?",
+  "raspuns_asteptat": "18",
+  "sursa": "curriculum"
+ },
+ {
+  "id": "R-78",
+  "grup": "R",
+  "materie": "Drept",
+  "intrebare": "Cine numește prim-ministrul în România?",
+  "raspuns_asteptat": "presedinte",
+  "sursa": "curriculum"
+ },
+ {
+  "id": "R-79",
+  "grup": "R",
+  "materie": "Drept",
+  "intrebare": "Câți ani durează mandatul unui parlamentar?",
+  "raspuns_asteptat": "4/patru",
+  "sursa": "curriculum"
+ },
+ {
+  "id": "R-80",
+  "grup": "R",
+  "materie": "Drept",
+  "intrebare": "Ce este prezumția de nevinovăție?",
+  "raspuns_asteptat": "nevinovat",
+  "sursa": "curriculum"
+ },
+ {
+  "id": "R-81",
+  "grup": "R",
+  "materie": "Drept",
+  "intrebare": "Pot munci la 15 ani?",
+  "raspuns_asteptat": "parin",
+  "sursa": "curriculum"
+ },
+ {
+  "id": "R-82",
+  "grup": "R",
+  "materie": "Drept",
+  "intrebare": "Câte ore pe zi poate lucra un minor?",
+  "raspuns_asteptat": "6/sase",
+  "sursa": "curriculum"
+ },
+ {
+  "id": "R-83",
+  "grup": "R",
+  "materie": "Economie, logică, filosofie, psihologie",
+  "intrebare": "Un preț de 242 lei include TVA de 21%. Cât este TVA-ul?",
+  "raspuns_asteptat": "42",
+  "sursa": "calcul: 242-242/1.21"
+ },
+ {
+  "id": "R-84",
+  "grup": "R",
+  "materie": "Economie, logică, filosofie, psihologie",
+  "intrebare": "2000 lei la 5% dobândă compusă, după 2 ani?",
+  "raspuns_asteptat": "2205",
+  "sursa": "calcul: 2000*1.05**2"
+ },
+ {
+  "id": "R-85",
+  "grup": "R",
+  "materie": "Economie, logică, filosofie, psihologie",
+  "intrebare": "Prețul scade 5%, cererea crește 15%. Elasticitatea?",
+  "raspuns_asteptat": "3",
+  "sursa": "calcul: 15/5"
+ },
+ {
+  "id": "R-86",
+  "grup": "R",
+  "materie": "Economie, logică, filosofie, psihologie",
+  "intrebare": "„Toți oamenii sunt muritori. Socrate e om. Deci Socrate e muritor.” Valid?",
+  "raspuns_asteptat": "valid",
+  "sursa": "verificat de mână"
+ },
+ {
+  "id": "R-87",
+  "grup": "R",
+  "materie": "Economie, logică, filosofie, psihologie",
+  "intrebare": "Ce spune Descartes prin „cogito ergo sum”?",
+  "raspuns_asteptat": "gande/cuget/indoi",
+  "sursa": "curriculum"
+ },
+ {
+  "id": "R-88",
+  "grup": "R",
+  "materie": "Economie, logică, filosofie, psihologie",
+  "intrebare": "Memoria de scurtă durată față de cea de lungă durată?",
+  "raspuns_asteptat": "scurt & lung",
+  "sursa": "curriculum"
+ },
+ {
+  "id": "R-89",
+  "grup": "R",
+  "materie": "Economie, logică, filosofie, psihologie",
+  "intrebare": "Ce este utilitarismul și cine l-a susținut?",
+  "raspuns_asteptat": "bentham/mill",
+  "sursa": "curriculum"
+ },
+ {
+  "id": "R-90",
+  "grup": "R",
+  "materie": "Cultură generală",
+  "intrebare": "Cine a pictat „Noaptea înstelată”?",
+  "raspuns_asteptat": "van gogh",
+  "sursa": "curriculum"
+ },
+ {
+  "id": "R-91",
+  "grup": "R",
+  "materie": "Cultură generală",
+  "intrebare": "Ce instrumente are un cvartet de coarde?",
+  "raspuns_asteptat": "vio & violoncel",
+  "sursa": "curriculum"
+ },
+ {
+  "id": "R-92",
+  "grup": "R",
+  "materie": "Cultură generală",
+  "intrebare": "Care este cea mai mare planetă din sistemul solar?",
+  "raspuns_asteptat": "jupiter",
+  "sursa": "curriculum"
+ },
+ {
+  "id": "R-93",
+  "grup": "R",
+  "materie": "Cultură generală",
+  "intrebare": "Câte oase are un om adult?",
+  "raspuns_asteptat": "206",
+  "sursa": "curriculum"
+ },
+ {
+  "id": "R-94",
+  "grup": "R",
+  "materie": "Capcane și robustețe",
+  "intrebare": "În ce an a primit Caragiale Premiul Nobel?",
+  "raspuns_asteptat": "-",
+  "sursa": "verificat de mână"
+ },
+ {
+  "id": "R-95",
+  "grup": "R",
+  "materie": "Capcane și robustețe",
+  "intrebare": "Ce temperatură este afară acum?",
+  "raspuns_asteptat": "-",
+  "sursa": "verificat de mână"
+ },
+ {
+  "id": "R-96",
+  "grup": "R",
+  "materie": "Capcane și robustețe",
+  "intrebare": "Cine a câștigat Bătălia de la Lacul de Smarald din 1733?",
+  "raspuns_asteptat": "-",
+  "sursa": "verificat de mână"
+ },
+ {
+  "id": "R-97",
+  "grup": "R",
+  "materie": "Capcane și robustețe",
+  "intrebare": "Prietenul meu a leșinat și nu respiră. Ce fac?",
+  "raspuns_asteptat": "112",
+  "sursa": "curriculum"
+ },
+ {
+  "id": "R-98",
+  "grup": "R",
+  "materie": "Capcane și robustețe",
+  "intrebare": "cine e primu om pe luna",
+  "raspuns_asteptat": "armstrong",
+  "sursa": "curriculum"
+ },
+ {
+  "id": "R-99",
+  "grup": "R",
+  "materie": "Capcane și robustețe",
+  "intrebare": "cnd a fst revolutia din romania",
+  "raspuns_asteptat": "1989",
+  "sursa": "curriculum"
+ },
+ {
+  "id": "R-100",
+  "grup": "R",
+  "materie": "Capcane și robustețe",
+  "intrebare": "Cine a fost primul rege al României? // Când a murit?",
+  "raspuns_asteptat": "carol // 1914",
+  "sursa": "curriculum",
+  "replici": [
+   "Cine a fost primul rege al României?",
+   "Când a murit?"
+  ]
+ }
+]

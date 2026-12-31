@@ -3,13 +3,53 @@ import Foundation
 /// Formulele de școală aplicate pe numerele din întrebare: geometrie, numărare, șiruri, fizică, chimie, informatică.
 extension Probleme {
     static func scoala(_ p: Problema) -> R? {
-        for f in [infinit, program, submultimi, divizori, progresie, polinom, dreapta, matrice, modulComplex, bazaNumeratie, grafuri, forme, presiune, unde, mecanica, caldura, concentratie, element, compara] { if let r = f(p) { return r } }
+        for f in [infinit, izomeri, aditie, grupeSange, program, submultimi, divizori, progresie, polinom, dreapta, matrice, modulComplex, bazaNumeratie, grafuri, forme, presiune, unde, mecanica, caldura, concentratie, element, compara] { if let r = f(p) { return r } }
         return nil
     }
     /// „Cel mai mare număr natural/prim/par”: nu există, oricât de mare e unul, urmează altul.
     static func infinit(_ p: Problema) -> R? {
         guard let g = p.g(#"\b(?:cel mai mare|ultimul) numar (natural|prim|par|impar|intreg|real|rational|pozitiv)\W*(?:din lume|posibil|care exista|existent)?\W*$"#) else { return nil }
         return R(rezultat: "Nu există: sunt o infinitate", pasi: [g[1] == "prim" ? "Dacă ar fi un număr finit de numere prime, produsul lor plus 1 nu s-ar împărți la niciunul (demonstrația lui Euclid)." : "Oricare ar fi numărul ales, dacă îi adaugi \(["par", "impar"].contains(g[1]) ? 2 : 1) obții unul mai mare, tot \(g[1])."])
+    }
+    /// Alchenă + HX, apă, halogen sau hidrogen: halogenul (ori OH) ajunge la carbonul cu mai puțini hidrogeni, iar HBr cu peroxizi invers.
+    static func aditie(_ p: Problema) -> R? {
+        guard let g = p.g(#"\b(eten[ae]|etilen[ae]|propen[ae]|propilen[ae]|1-?buten[ae]|2-?buten[ae]|izobuten[ae]|2-?metilpropen[ae])\w* ?(?:\+|si|cu|reactioneaza cu|reactia cu|aditia (?:de|cu)) ?(hcl|hbr|hi|cl2|br2|h2o|apa|h2|acid clorhidric|acid bromhidric|clor|brom|hidrogen)\b"#) else { return nil }
+        let a = g[1].replacingOccurrences(of: "-", with: ""), perox = p.are("peroxi")
+        // catena, numele cu halogenul la mijloc (Markovnikov), la capăt și cu doi halogeni
+        let k: (alcan: String, m: String, c: String, d: String) = a.hasPrefix("et") ? ("etan", "etan", "etan", "1,2-etan") : a.hasPrefix("prop") ? ("propan", "2-propan", "1-propan", "1,2-propan") : a.hasPrefix("1but") ? ("butan", "2-butan", "1-butan", "1,2-butan") : a.hasPrefix("2but") ? ("butan", "2-butan", "2-butan", "2,3-butan") : ("izobutan", "2-metil-2-propan", "2-metil-1-propan", "2-metil-1,2-propan")
+        func hal(_ poz: String, _ h: String) -> String { // „2-propan” + „clor” → „2-cloropropan”; „2-metil-2-propan” → „2-cloro-2-metilpropan”
+            if let m = Calcul.gaseste(#"^2-metil-([\d,]+)-propan$"#, poz) { return "\(m[1])-\(h)-2-metilpropan" }
+            if let m = Calcul.gaseste(#"^([\d,]+)-(\w+)$"#, poz) { return "\(m[1])-\(h)\(m[2])" }; return h + poz }
+        let r: String, dece: String
+        switch g[2] {
+        case "hcl", "acid clorhidric", "hbr", "acid bromhidric", "hi":
+            let h = g[2] == "hi" ? "iodo" : g[2].contains("br") ? "bromo" : "cloro", inv = perox && h == "bromo"; r = hal(inv ? k.c : k.m, h)
+            dece = a.hasPrefix("et") || a.hasPrefix("2but") ? "Alchena este simetrică: iese un singur produs." : inv ? "Cu peroxizi, HBr se adiționează anti-Markovnikov: bromul ajunge la carbonul cu mai mulți hidrogeni." : "Regula lui Markovnikov: hidrogenul se leagă la carbonul cu mai mulți hidrogeni, halogenul la celălalt."
+        case "cl2", "clor", "br2", "brom": r = hal(k.d, g[2].hasPrefix("cl") ? "dicloro" : "dibromo"); dece = "Halogenul se adiționează la amândoi carbonii legăturii duble."
+        case "h2o", "apa": r = a.hasPrefix("et") ? "etanol" : a.hasPrefix("prop") ? "2-propanol" : a.contains("1but") || a.contains("2but") ? "2-butanol" : "2-metil-2-propanol"; dece = "Se face în mediu acid; OH ajunge la carbonul cu mai puțini hidrogeni (Markovnikov)."
+        default: r = k.alcan; dece = "Hidrogenarea, cu catalizator de nichel, rupe legătura dublă."
+        }
+        return R(rezultat: r, pasi: [dece])
+    }
+    /// Izomerii de catenă ai alcanilor: numere cunoscute, câte unul pentru fiecare număr de atomi de carbon.
+    static func izomeri(_ p: Problema) -> R? {
+        guard p.are("izomeri"), p.are("cati|numar"), !p.are("alchen|alchin|optic|geometric|pozitie|alcool") else { return nil }
+        let nume = ["metan": 1, "etan": 2, "propan": 3, "butan": 4, "pentan": 5, "hexan": 6, "heptan": 7, "octan": 8, "nonan": 9, "decan": 10]
+        let n: Int; if let g = p.g(#"\bc(\d+)h(\d+)\b"#), let c = Int(g[1]), Int(g[2]) == 2 * c + 2 { n = c } else if let g = p.g(#"\b(metan|etan|propan|butan|pentan|hexan|heptan|octan|nonan|decan)(?:ul|ului)?\b"#) { n = nume[g[1]]! } else { return nil }
+        let cati = [1, 1, 1, 2, 3, 5, 9, 18, 35, 75]; guard (1...10).contains(n) else { return nil }
+        let exemple = [4: "n-butan și izobutan", 5: "n-pentan, izopentan (2-metilbutan) și neopentan (2,2-dimetilpropan)", 6: "n-hexan, 2-metilpentan, 3-metilpentan, 2,2-dimetilbutan și 2,3-dimetilbutan"]
+        return R(rezultat: "\(cati[n - 1])", pasi: ["Alcanul C\(n)H\(2 * n + 2), numărând și catena liniară."] + (exemple[n].map { [$0] } ?? []))
+    }
+    /// Cui poate dona și de la cine poate primi hematii o grupă de sânge: donatorul nu are voie să aducă antigene pe care primitorul nu le are.
+    static func grupeSange(_ p: Problema) -> R? {
+        guard p.are("sange|hemati|eritrocit|transfuz|grupa"), p.are("\\bprim(?:i|esc|este|i|it|eas)|\\bdon(?:a|ez|eaza|ator)"), !p.are("universal"), p.are("cui|cine|ce grup|care grup|pot|poate"),
+              let g = Calcul.gaseste(#"\b(?:[Gg]rupa|[Gg]rupei|[Ss][aâ]nge(?:le)?|[Tt]ip(?:ul)?) (?:de s[aâ]nge )?(AB|A|B|0|O|I{1,3}|IV)(?:\s?([+-]|pozitiv|negativ))?(?![\p{L}\d])"#, p.brut) else { return nil }
+        let a = ["0": "", "O": "", "I": "", "II": "A", "III": "B", "IV": "AB"][g[1]] ?? g[1], rh = g[2].isEmpty ? nil : g[2] == "+" || g[2] == "pozitiv", primeste = p.are("\\bprim(?:i|esc|este|it|eas)")
+        func incape(_ d: String, _ r: String) -> Bool { d.allSatisfy(r.contains) }
+        var l = ["", "A", "B", "AB"].filter { primeste ? incape($0, a) : incape(a, $0) }.map { $0.isEmpty ? "0" : $0 }
+        if let rh { l = l.flatMap { x in [true, false].filter { primeste ? rh || !$0 : $0 || !rh }.map { x + ($0 ? " pozitiv" : " negativ") } } }
+        let n = a.isEmpty ? "0" : a
+        return R(rezultat: (primeste ? "De la: " : "La: ") + l.joined(separator: ", "), pasi: ["Grupa \(n): " + (a.isEmpty ? "hematii fără antigenele A și B" : "hematii cu antigen\(a.count > 1 ? "ele A și B" : "ul \(a)")") + ". Donatorul nu trebuie să aducă un antigen pe care primitorul nu îl are.", rh == nil ? "Pentru hematii. Rh negativ primește doar Rh negativ." : "Pentru hematii.", "La o transfuzie adevărată, spitalul verifică mereu compatibilitatea."])
     }
     /// „12π ≈ 37,699”
     static func cuPi(_ k: Double, _ u: String) -> String { let e = Analiza.exact(k) ?? s(k); return "\(e == "1" ? "" : e)π\(u.isEmpty ? "" : " \(u)") ≈ \(s(k * .pi))\(u.isEmpty ? "" : " \(u)")" }
@@ -271,6 +311,13 @@ struct MiniProgram {
                 default: let n = try l.map(numar); l = zip(l, n).sorted { $0.1 < $1.1 }.map(\.0)
                 }
                 valori[i] = .l(l); continue
+            }
+            // `b[0] = 9`: se schimbă un element, deci și în celelalte nume ale aceleiași liste
+            if let g = Calcul.gaseste(#"^([A-Za-z_]\w*)\[([^\]]+)\]\s*=(?!=)\s*(.+)$"#, r), !cpp {
+                guard let i = nume[g[1]], case .l(var l) = valori[i] else { throw Nu() }
+                func val(_ x: String) throws -> V { var m = self; m.c = Array(x); m.k = 0; let v = try m.sau(); guard m.gata else { throw Nu() }; return v }
+                var j = try intreg(try val(g[2])); if j < 0 { j += l.count }; guard l.indices.contains(j) else { throw Nu() }
+                l[j] = try val(g[3]); valori[i] = .l(l); continue
             }
             guard let g = Calcul.gaseste(cpp ? #"^(?:(int|long long|long|double|float|bool|string|auto) )?\s*([A-Za-z_]\w*)\s*([-+*/%]?)=(?!=)\s*(.+)$"# : #"^()([A-Za-z_]\w*)\s*(\+|-|\*\*|\*|//|/|%)?=(?!=)\s*(.+)$"#, r) else { throw Nu() }
             // „int a = 3, b = 4”

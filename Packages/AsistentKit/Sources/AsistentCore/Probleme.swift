@@ -78,7 +78,7 @@ public enum Probleme {
     typealias R = RezultatCalcul
 
     public static func rezolva(_ q: String) -> RezultatCalcul? {
-        guard q.contains(where: \.isNumber) || q.contains("→") || q.contains("->") || q.contains("anagrame") || q.contains(where: \.isUppercase) else { return nil }
+        guard q.contains(where: \.isNumber) || q.contains("→") || q.contains("->") || q.contains("anagrame") || q.contains("izomeri") || q.contains(where: \.isUppercase) else { return nil }
         let p = Problema(q)
         if let r = scoala(p) ?? cotidian(p) { return r }
         for f in [ecuatieChimica, ph, stoechiometrie, gaze, incrucisare, legatDeX, adn, complement, numarare, zile, ore, rate, tva, dobanda, inflatie, elasticitate, bacsis, reduceri, vopsea, rotunde, drum, curent, descarcare, medie, harta,

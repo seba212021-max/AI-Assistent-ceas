@@ -1,0 +1,45 @@
+@materie Chimie
+@clasa IX
+@capitol Soluții
+# Solubilitatea: substanțe polare și nepolare
+@cuvinte solubilitate, solubil, insolubil, polar, nepolar, moleculă polară, apă, ulei, benzină, grăsime, iod, se amestecă, nu se amestecă, nemiscibile, miscibile, săpun, detergent, legături de hidrogen, solvent, dizolvă, saturată
+## Pe scurt
+Asemănătorul se dizolvă în asemănător. Apa are molecule polare și dizolvă sărurile, zahărul și alcoolul. Uleiul are molecule nepolare: apa și uleiul nu se amestecă, fiindcă moleculele de apă se atrag mult mai puternic între ele. Uleiul plutește, având densitatea mai mică.
+## Definiții
+Molecula polară are o parte ușor pozitivă și una ușor negativă; exemple: H₂O, HCl, NH₃.
+Molecula nepolară are sarcina împărțită uniform; exemple: H₂, O₂, CO₂, CH₄, uleiul, benzina.
+Lichidele miscibile se amestecă în orice proporție, ca apa cu alcoolul; cele nemiscibile formează straturi.
+Solubilitatea este masa maximă de substanță dizolvată în 100 g de solvent, la o anumită temperatură.
+## Exemplu rezolvat
+Cum curăță săpunul o farfurie grasă?
+Molecula de săpun are un capăt polar, care trage spre apă, și o coadă nepolară, care intră în grăsime. Săpunul înconjoară picătura de grăsime și apa o duce cu ea.
+## Greșeli frecvente
+Uleiul nu plutește pentru că e „gras”, ci pentru că are densitatea mai mică decât apa.
+CO₂ are legături polare, dar molecula întreagă este nepolară, fiind liniară și simetrică.
+La gaze, solubilitatea scade când crește temperatura.
+## Întrebări
+? În ce se dizolvă iodul mai bine?
++ în benzină
+- în apă
+- în ambele la fel
+= Iodul este nepolar, ca benzina.
+? Ce pereche de lichide este miscibilă?
++ apă și alcool etilic
+- apă și ulei
+- apă și benzină
+= Amândouă sunt polare și formează legături de hidrogen.
+? Care moleculă este nepolară?
++ CH₄
+- H₂O
+- NH₃
+= Este simetrică, tetraedrică.
+? De ce iese gazul dintr-un suc cald?
++ gazele se dizolvă mai puțin la cald
+- sucul îngheață
+- crește presiunea
+= Solubilitatea gazelor scade cu temperatura.
+? Ce are săpunul la capătul care trage spre apă?
++ o parte polară
+- o parte nepolară
+- un metal liber
+= Este grupa ionică.

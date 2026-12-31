@@ -4,7 +4,7 @@
 # Contractul de muncă: probă, concediu, program, demisie
 @cuvinte Codul muncii, contract individual de muncă, perioadă de probă, concediu de odihnă, 20 de zile, zile lucrătoare, 90 de zile, 120 de zile, preaviz, demisie, concediere, ore suplimentare, 40 de ore, angajat, angajator, salariat, funcție de conducere, funcție de execuție
 ## Pe scurt
-Contractul de muncă se încheie în scris, de regulă pe durată nedeterminată. Concediul de odihnă este de cel puțin 20 de zile lucrătoare pe an. Perioada de probă este de cel mult 90 de zile calendaristice pentru funcții de execuție și 120 pentru funcții de conducere.
+Contractul de muncă se încheie în scris, de regulă pe durată nedeterminată. Concediul de odihnă este de cel puțin 20 de zile lucrătoare pe an. Perioada de probă este de cel mult 90 de zile calendaristice pentru funcții de execuție și 120 pentru funcții de conducere. Se poate munci de la 16 ani, iar la 15 ani numai cu acordul părinților.
 ## Definiții
 Perioada de probă verifică dacă angajatul se potrivește postului; în timpul ei, oricare parte poate încheia contractul printr-o notificare scrisă, fără preaviz.
 Preavizul este timpul dintre anunț și plecare. La demisie: cel mult 20 de zile lucrătoare la execuție și 45 la conducere.
