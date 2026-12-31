@@ -1,0 +1,2371 @@
+[
+{
+"id": "G-1",
+"grup": "S",
+"materie": "Matematică",
+"intrebare": "Cât este derivata lui x^3·ln x în x = 1?",
+"raspuns_asteptat": "1",
+"sursa": "calcul: 3*1*0+1"
+},
+{
+"id": "G-2",
+"grup": "S",
+"materie": "Matematică",
+"intrebare": "Soluțiile ecuației x^2 - 7x + 10 = 0?",
+"raspuns_asteptat": "2 & 5",
+"sursa": "calcul: [x for x in range(20) if x*x-7*x+10==0]"
+},
+{
+"id": "G-3",
+"grup": "S",
+"materie": "Matematică",
+"intrebare": "Câte submulțimi are o mulțime cu 6 elemente?",
+"raspuns_asteptat": "64",
+"sursa": "calcul: 2**6"
+},
+{
+"id": "G-4",
+"grup": "S",
+"materie": "Matematică",
+"intrebare": "Combinări de 9 luate câte 3?",
+"raspuns_asteptat": "84",
+"sursa": "calcul: math.comb(9,3)"
+},
+{
+"id": "G-5",
+"grup": "S",
+"materie": "Matematică",
+"intrebare": "Suma primilor 50 de termeni ai progresiei aritmetice 3, 7, 11?",
+"raspuns_asteptat": "5050/5.050",
+"sursa": "calcul: sum(3+4*i for i in range(50))"
+},
+{
+"id": "G-6",
+"grup": "S",
+"materie": "Matematică",
+"intrebare": "Aria triunghiului cu laturile 13, 14 și 15?",
+"raspuns_asteptat": "84",
+"sursa": "calcul: (21*8*7*6)**.5"
+},
+{
+"id": "G-7",
+"grup": "S",
+"materie": "Matematică",
+"intrebare": "Cel mai mare divizor comun și cel mai mic multiplu comun pentru 84 și 120?",
+"raspuns_asteptat": "12 & 840",
+"sursa": "calcul: (math.gcd(84,120),84*120//math.gcd(84,120))"
+},
+{
+"id": "G-8",
+"grup": "S",
+"materie": "Matematică",
+"intrebare": "Distanța dintre punctele A(1,2) și B(7,10)?",
+"raspuns_asteptat": "10",
+"sursa": "calcul: math.dist((1,2),(7,10))"
+},
+{
+"id": "G-9",
+"grup": "S",
+"materie": "Matematică",
+"intrebare": "Volumul unui con cu raza 3 și înălțimea 4?",
+"raspuns_asteptat": "12π/37,7/37,699",
+"sursa": "calcul: math.pi*9*4/3"
+},
+{
+"id": "G-10",
+"grup": "S",
+"materie": "Matematică",
+"intrebare": "Modulul numărului complex 5 - 12i?",
+"raspuns_asteptat": "13",
+"sursa": "calcul: abs(5-12j)"
+},
+{
+"id": "G-11",
+"grup": "S",
+"materie": "Matematică",
+"intrebare": "Rezolvă inecuația 3x - 7 > 11.",
+"raspuns_asteptat": "x > 6/(6",
+"sursa": "calcul: (11+7)/3"
+},
+{
+"id": "G-12",
+"grup": "S",
+"materie": "Matematică",
+"intrebare": "Cât este log2(40) - log2(5)?",
+"raspuns_asteptat": "3",
+"sursa": "calcul: math.log2(8)"
+},
+{
+"id": "G-13",
+"grup": "S",
+"materie": "Matematică",
+"intrebare": "Cât este sin 150°?",
+"raspuns_asteptat": "0,5/1⁄2",
+"sursa": "calcul: round(math.sin(math.radians(150)),6)"
+},
+{
+"id": "G-14",
+"grup": "S",
+"materie": "Matematică",
+"intrebare": "Integrala din 3x^2 de la 1 la 3?",
+"raspuns_asteptat": "26",
+"sursa": "calcul: 27-1"
+},
+{
+"id": "G-15",
+"grup": "S",
+"materie": "Matematică",
+"intrebare": "Ecuația dreptei prin A(0,1) și B(2,5)?",
+"raspuns_asteptat": "2x + 1/2x+1/2x - y + 1",
+"sursa": "calcul: ((5-1)/2,1)"
+},
+{
+"id": "G-16",
+"grup": "S",
+"materie": "Matematică",
+"intrebare": "Dispersia numerelor 2, 4, 4, 4, 5, 5, 7, 9?",
+"raspuns_asteptat": "4",
+"sursa": "calcul: statistics.pvariance([2,4,4,4,5,5,7,9])"
+},
+{
+"id": "G-17",
+"grup": "S",
+"materie": "Matematică",
+"intrebare": "Determinantul matricei cu liniile (3,1), (4,2)?",
+"raspuns_asteptat": "2",
+"sursa": "calcul: 3*2-1*4"
+},
+{
+"id": "G-18",
+"grup": "S",
+"materie": "Matematică",
+"intrebare": "Restul împărțirii polinomului x^3 - 2x + 5 la x - 2?",
+"raspuns_asteptat": "9",
+"sursa": "calcul: 8-4+5"
+},
+{
+"id": "G-19",
+"grup": "S",
+"materie": "Informatică",
+"intrebare": "Ce complexitate are sortarea prin interclasare?",
+"raspuns_asteptat": "n log n/n·log n/n logn",
+"sursa": "scris de om, neconfirmat automat"
+},
+{
+"id": "G-20",
+"grup": "S",
+"materie": "Informatică",
+"intrebare": "Cum scrii 45 în binar?",
+"raspuns_asteptat": "101101",
+"sursa": "calcul: bin(45)"
+},
+{
+"id": "G-21",
+"grup": "S",
+"materie": "Informatică",
+"intrebare": "Cât înseamnă 1F din hexazecimal în zecimal?",
+"raspuns_asteptat": "31",
+"sursa": "calcul: int('1F',16)"
+},
+{
+"id": "G-22",
+"grup": "S",
+"materie": "Informatică",
+"intrebare": "Ce structură de date funcționează după regula ultimul intrat, primul ieșit?",
+"raspuns_asteptat": "stiv",
+"sursa": "Wikipedia: Stivă (structură de date)"
+},
+{
+"id": "G-23",
+"grup": "S",
+"materie": "Informatică",
+"intrebare": "Ce afișează în Python print(len(\"ceas\") * 3)?",
+"raspuns_asteptat": "12",
+"sursa": "calcul: len('ceas')*3"
+},
+{
+"id": "G-24",
+"grup": "S",
+"materie": "Informatică",
+"intrebare": "Câte muchii are un arbore cu 20 de noduri?",
+"raspuns_asteptat": "19",
+"sursa": "calcul: 20-1"
+},
+{
+"id": "G-25",
+"grup": "S",
+"materie": "Informatică",
+"intrebare": "Care e diferența dintre TCP și UDP?",
+"raspuns_asteptat": "tcp & confirm/ordine/livrar/sigur/conexiune",
+"sursa": "Wikipedia: User Datagram Protocol"
+},
+{
+"id": "G-26",
+"grup": "S",
+"materie": "Informatică",
+"intrebare": "Ce este recursivitatea?",
+"raspuns_asteptat": "apel/ea insasi/el insusi/sine",
+"sursa": "Wikipedia: Recursivitate"
+},
+{
+"id": "G-27",
+"grup": "S",
+"materie": "Fizică",
+"intrebare": "Ce forță dă unei mase de 4 kg accelerația 2,5 m/s²?",
+"raspuns_asteptat": "10 n",
+"sursa": "calcul: 4*2.5"
+},
+{
+"id": "G-28",
+"grup": "S",
+"materie": "Fizică",
+"intrebare": "Ce energie cinetică are o mașină de 1000 kg la 20 m/s?",
+"raspuns_asteptat": "200 kj/200000/200.000/200 000",
+"sursa": "calcul: 1000*400/2"
+},
+{
+"id": "G-29",
+"grup": "S",
+"materie": "Fizică",
+"intrebare": "Ce presiune exercită o coloană de apă de 5 m?",
+"raspuns_asteptat": "50 kpa/49/49,05/50000/50.000/50 000",
+"sursa": "calcul: 1000*9.81*5"
+},
+{
+"id": "G-30",
+"grup": "S",
+"materie": "Fizică",
+"intrebare": "Rezistența echivalentă pentru 6 Ω și 3 Ω legate în paralel?",
+"raspuns_asteptat": "2",
+"sursa": "calcul: 6*3/9"
+},
+{
+"id": "G-31",
+"grup": "S",
+"materie": "Fizică",
+"intrebare": "Ce spune legea lui Arhimede?",
+"raspuns_asteptat": "dezlocui/dislocui",
+"sursa": "scris de om, neconfirmat automat"
+},
+{
+"id": "G-32",
+"grup": "S",
+"materie": "Fizică",
+"intrebare": "Perioada unui pendul de 1 m pe Pământ?",
+"raspuns_asteptat": "2 s/2,0/2,01/2,006",
+"sursa": "calcul: 2*math.pi*(1/9.81)**.5"
+},
+{
+"id": "G-33",
+"grup": "S",
+"materie": "Fizică",
+"intrebare": "De ce este cerul albastru?",
+"raspuns_asteptat": "imprasti/difuz",
+"sursa": "scris de om, neconfirmat automat"
+},
+{
+"id": "G-34",
+"grup": "S",
+"materie": "Fizică",
+"intrebare": "Cu ce viteză se propagă lumina în vid?",
+"raspuns_asteptat": "299.792/299 792/300.000/300 000/3·10",
+"sursa": "scris de om, neconfirmat automat"
+},
+{
+"id": "G-35",
+"grup": "S",
+"materie": "Fizică",
+"intrebare": "Ce lungime de undă are un sunet de 680 Hz la viteza de 340 m/s?",
+"raspuns_asteptat": "0,5",
+"sursa": "calcul: 340/680"
+},
+{
+"id": "G-36",
+"grup": "S",
+"materie": "Fizică",
+"intrebare": "Ce temperatură are zero absolut în grade Celsius?",
+"raspuns_asteptat": "273",
+"sursa": "scris de om, neconfirmat automat"
+},
+{
+"id": "G-37",
+"grup": "S",
+"materie": "Chimie",
+"intrebare": "Masa molară a H2SO4?",
+"raspuns_asteptat": "98",
+"sursa": "calcul: 2*1+32+4*16"
+},
+{
+"id": "G-38",
+"grup": "S",
+"materie": "Chimie",
+"intrebare": "Câți moli sunt în 88 g de CO2?",
+"raspuns_asteptat": "2 mol/2 moli",
+"sursa": "calcul: 88/44"
+},
+{
+"id": "G-39",
+"grup": "S",
+"materie": "Chimie",
+"intrebare": "Ce pH are o soluție de HCl 0,01 M?",
+"raspuns_asteptat": "2",
+"sursa": "calcul: -math.log10(.01)"
+},
+{
+"id": "G-40",
+"grup": "S",
+"materie": "Chimie",
+"intrebare": "Egalează reacția Al + O2 -> Al2O3.",
+"raspuns_asteptat": "4 al & 3 o2/3 o₂/3o & 2 al",
+"sursa": "calcul: (4*1==2*2,3*2==2*3)"
+},
+{
+"id": "G-41",
+"grup": "S",
+"materie": "Chimie",
+"intrebare": "Ce gaz se degajă când reacționează zincul cu acidul clorhidric?",
+"raspuns_asteptat": "hidrogen/h2/h₂",
+"sursa": "Wikipedia: Hidrogen"
+},
+{
+"id": "G-42",
+"grup": "S",
+"materie": "Chimie",
+"intrebare": "Care e diferența dintre alcani și alchene?",
+"raspuns_asteptat": "dubl & simpl/satur",
+"sursa": "Wikipedia: Alchenă"
+},
+{
+"id": "G-43",
+"grup": "S",
+"materie": "Chimie",
+"intrebare": "Ce element are numărul atomic 26?",
+"raspuns_asteptat": "fier",
+"sursa": "Wikipedia: Fier"
+},
+{
+"id": "G-44",
+"grup": "S",
+"materie": "Chimie",
+"intrebare": "Din ce este format bronzul?",
+"raspuns_asteptat": "cupru & staniu",
+"sursa": "Wikipedia: Bronz"
+},
+{
+"id": "G-45",
+"grup": "S",
+"materie": "Chimie",
+"intrebare": "Ce concentrație procentuală are o soluție cu 15 g sare în 135 g apă?",
+"raspuns_asteptat": "10%/10 %",
+"sursa": "calcul: 15/150*100"
+},
+{
+"id": "G-46",
+"grup": "S",
+"materie": "Biologie",
+"intrebare": "Câți cromozomi are o celulă umană obișnuită?",
+"raspuns_asteptat": "46",
+"sursa": "Wikipedia: Cromozom"
+},
+{
+"id": "G-47",
+"grup": "S",
+"materie": "Biologie",
+"intrebare": "Ce rol are insulina?",
+"raspuns_asteptat": "gluco/glicemi/zahar & scad/reduc/intr/regl",
+"sursa": "Wikipedia: Insulină"
+},
+{
+"id": "G-48",
+"grup": "S",
+"materie": "Biologie",
+"intrebare": "Care sunt cele patru grupe de sânge?",
+"raspuns_asteptat": "ab",
+"sursa": "Wikipedia: Grupă sanguină"
+},
+{
+"id": "G-49",
+"grup": "S",
+"materie": "Biologie",
+"intrebare": "Ce produce fotosinteza?",
+"raspuns_asteptat": "oxigen & gluc/zahar/organic",
+"sursa": "Wikipedia: Fotosinteză"
+},
+{
+"id": "G-50",
+"grup": "S",
+"materie": "Biologie",
+"intrebare": "Unde are loc respirația celulară?",
+"raspuns_asteptat": "mitocondri",
+"sursa": "Wikipedia: Mitocondrie"
+},
+{
+"id": "G-51",
+"grup": "S",
+"materie": "Biologie",
+"intrebare": "Ce glandă produce hormonul de creștere?",
+"raspuns_asteptat": "hipofiz",
+"sursa": "Wikipedia: Hipofiză"
+},
+{
+"id": "G-52",
+"grup": "S",
+"materie": "Biologie",
+"intrebare": "Ce este o mutație genetică?",
+"raspuns_asteptat": "adn/genetic/gen & modific/schimb",
+"sursa": "Wikipedia: Mutație genetică"
+},
+{
+"id": "G-53",
+"grup": "S",
+"materie": "Biologie",
+"intrebare": "Din încrucișarea Aa cu Aa, ce procent dintre urmași au fenotip recesiv?",
+"raspuns_asteptat": "25/1⁄4",
+"sursa": "calcul: 1/4*100"
+},
+{
+"id": "G-54",
+"grup": "S",
+"materie": "Biologie",
+"intrebare": "Ce vitamină previne scorbutul?",
+"raspuns_asteptat": "vitamina c/c",
+"sursa": "Wikipedia: Scorbut"
+},
+{
+"id": "G-55",
+"grup": "S",
+"materie": "Română",
+"intrebare": "Cine a scris „Moara cu noroc”?",
+"raspuns_asteptat": "slavici",
+"sursa": "Wikipedia: Moara cu noroc"
+},
+{
+"id": "G-56",
+"grup": "S",
+"materie": "Română",
+"intrebare": "Ce specie literară este „Moara cu noroc”?",
+"raspuns_asteptat": "nuvel",
+"sursa": "Wikipedia: Moara cu noroc"
+},
+{
+"id": "G-57",
+"grup": "S",
+"materie": "Română",
+"intrebare": "Cine este autorul romanului „Enigma Otiliei”?",
+"raspuns_asteptat": "calinescu",
+"sursa": "Wikipedia: Enigma Otiliei"
+},
+{
+"id": "G-58",
+"grup": "S",
+"materie": "Română",
+"intrebare": "Cărui curent literar îi aparține George Bacovia?",
+"raspuns_asteptat": "simbolis",
+"sursa": "Wikipedia: George Bacovia"
+},
+{
+"id": "G-59",
+"grup": "S",
+"materie": "Română",
+"intrebare": "Cine este Vitoria Lipan?",
+"raspuns_asteptat": "baltagul/sadoveanu",
+"sursa": "Wikipedia: Baltagul"
+},
+{
+"id": "G-60",
+"grup": "S",
+"materie": "Română",
+"intrebare": "Ce este o epopee?",
+"raspuns_asteptat": "vers/poem/poezi & erou/eroic/intins/mare",
+"sursa": "Wikipedia: Epopee"
+},
+{
+"id": "G-61",
+"grup": "S",
+"materie": "Română",
+"intrebare": "E corect „Am decât doi lei”?",
+"raspuns_asteptat": "numai/doar/nu",
+"sursa": "scris de om, neconfirmat automat"
+},
+{
+"id": "G-62",
+"grup": "S",
+"materie": "Română",
+"intrebare": "Ce parte de vorbire este „repede” în „aleargă repede”?",
+"raspuns_asteptat": "adverb",
+"sursa": "Wikipedia: Adverb"
+},
+{
+"id": "G-63",
+"grup": "S",
+"materie": "Română",
+"intrebare": "Ce este metafora?",
+"raspuns_asteptat": "compara/inlocu/transfer/subinteles",
+"sursa": "Wikipedia: Metaforă"
+},
+{
+"id": "G-64",
+"grup": "S",
+"materie": "Română",
+"intrebare": "Cine a fost conducătorul societății Junimea?",
+"raspuns_asteptat": "maiorescu",
+"sursa": "Wikipedia: Junimea"
+},
+{
+"id": "G-65",
+"grup": "S",
+"materie": "Istorie",
+"intrebare": "În ce an a avut loc bătălia de la Călugăreni?",
+"raspuns_asteptat": "1595",
+"sursa": "Wikipedia: Bătălia de la Călugăreni"
+},
+{
+"id": "G-66",
+"grup": "S",
+"materie": "Istorie",
+"intrebare": "Cine a fost ultimul rege al României?",
+"raspuns_asteptat": "mihai",
+"sursa": "Wikipedia: Mihai I al României"
+},
+{
+"id": "G-67",
+"grup": "S",
+"materie": "Istorie",
+"intrebare": "Când a fost adoptată prima constituție a României?",
+"raspuns_asteptat": "1866",
+"sursa": "Wikipedia: Constituția României din 1866"
+},
+{
+"id": "G-68",
+"grup": "S",
+"materie": "Istorie",
+"intrebare": "Cine a fost Decebal?",
+"raspuns_asteptat": "dac & rege",
+"sursa": "Wikipedia: Decebal"
+},
+{
+"id": "G-69",
+"grup": "S",
+"materie": "Istorie",
+"intrebare": "Când a aderat România la NATO?",
+"raspuns_asteptat": "2004",
+"sursa": "Wikipedia: NATO"
+},
+{
+"id": "G-70",
+"grup": "S",
+"materie": "Istorie",
+"intrebare": "Cine l-a înfrânt pe Napoleon la Waterloo?",
+"raspuns_asteptat": "wellington",
+"sursa": "Wikipedia: Bătălia de la Waterloo"
+},
+{
+"id": "G-71",
+"grup": "S",
+"materie": "Istorie",
+"intrebare": "Când a avut loc Revoluția bolșevică din Rusia?",
+"raspuns_asteptat": "1917",
+"sursa": "Wikipedia: Revoluția din Octombrie"
+},
+{
+"id": "G-72",
+"grup": "S",
+"materie": "Istorie",
+"intrebare": "Ce a fost Planul Marshall?",
+"raspuns_asteptat": "ajutor/sprijin/program/asisten & american/sua/statele unite/europ",
+"sursa": "Wikipedia: Planul Marshall"
+},
+{
+"id": "G-73",
+"grup": "S",
+"materie": "Istorie",
+"intrebare": "Cât a durat Războiul de 100 de ani?",
+"raspuns_asteptat": "116/1337",
+"sursa": "scris de om, neconfirmat automat"
+},
+{
+"id": "G-74",
+"grup": "S",
+"materie": "Istorie",
+"intrebare": "În ce an a căzut Zidul Berlinului?",
+"raspuns_asteptat": "1989",
+"sursa": "Wikipedia: Zidul Berlinului"
+},
+{
+"id": "G-75",
+"grup": "S",
+"materie": "Istorie",
+"intrebare": "Cine a fost Nicolae Bălcescu?",
+"raspuns_asteptat": "1848/pasoptist/istoric/revolution",
+"sursa": "Wikipedia: Nicolae Bălcescu"
+},
+{
+"id": "G-76",
+"grup": "S",
+"materie": "Istorie",
+"intrebare": "Când a avut loc mineriada din iunie?",
+"raspuns_asteptat": "1990",
+"sursa": "scris de om, neconfirmat automat"
+},
+{
+"id": "G-77",
+"grup": "S",
+"materie": "Geografie",
+"intrebare": "Care este capitala Australiei?",
+"raspuns_asteptat": "canberra",
+"sursa": "Wikipedia: Australia"
+},
+{
+"id": "G-78",
+"grup": "S",
+"materie": "Geografie",
+"intrebare": "Ce fluviu trece prin Budapesta?",
+"raspuns_asteptat": "dunar",
+"sursa": "Wikipedia: Budapesta"
+},
+{
+"id": "G-79",
+"grup": "S",
+"materie": "Geografie",
+"intrebare": "Care este cel mai adânc lac din lume?",
+"raspuns_asteptat": "baikal",
+"sursa": "Wikipedia: Lacul Baikal"
+},
+{
+"id": "G-80",
+"grup": "S",
+"materie": "Geografie",
+"intrebare": "Unde izvorăște Dunărea?",
+"raspuns_asteptat": "padurea neagra",
+"sursa": "scris de om, neconfirmat automat"
+},
+{
+"id": "G-81",
+"grup": "S",
+"materie": "Geografie",
+"intrebare": "Ce este un fiord?",
+"raspuns_asteptat": "ghetar/glaciar",
+"sursa": "Wikipedia: Fiord"
+},
+{
+"id": "G-82",
+"grup": "S",
+"materie": "Geografie",
+"intrebare": "Care e cea mai mare insulă din lume?",
+"raspuns_asteptat": "groenland",
+"sursa": "Wikipedia: Groenlanda"
+},
+{
+"id": "G-83",
+"grup": "S",
+"materie": "Geografie",
+"intrebare": "Ce altitudine are vârful Omu?",
+"raspuns_asteptat": "2505/2507/2.505/2.507/2514/2.514",
+"sursa": "scris de om, neconfirmat automat"
+},
+{
+"id": "G-84",
+"grup": "S",
+"materie": "Geografie",
+"intrebare": "Câte state are Uniunea Europeană?",
+"raspuns_asteptat": "27",
+"sursa": "Wikipedia: Uniunea Europeană"
+},
+{
+"id": "G-85",
+"grup": "S",
+"materie": "Geografie",
+"intrebare": "Care sunt țările baltice?",
+"raspuns_asteptat": "estonia & letonia & lituania",
+"sursa": "scris de om, neconfirmat automat"
+},
+{
+"id": "G-86",
+"grup": "S",
+"materie": "Geografie",
+"intrebare": "Ce este efectul de seră?",
+"raspuns_asteptat": "gaz & cald",
+"sursa": "Wikipedia: Efect de seră"
+},
+{
+"id": "G-87",
+"grup": "S",
+"materie": "Logică",
+"intrebare": "Ce este un silogism?",
+"raspuns_asteptat": "premis & concluzi",
+"sursa": "Wikipedia: Silogism"
+},
+{
+"id": "G-88",
+"grup": "S",
+"materie": "Logică",
+"intrebare": "Care este negația propoziției „Toți elevii au trecut”?",
+"raspuns_asteptat": "uni/exista & nu",
+"sursa": "calcul: not all([True,False])"
+},
+{
+"id": "G-89",
+"grup": "S",
+"materie": "Economie",
+"intrebare": "Ce este inflația?",
+"raspuns_asteptat": "crest & pret",
+"sursa": "Wikipedia: Inflație"
+},
+{
+"id": "G-90",
+"grup": "S",
+"materie": "Economie",
+"intrebare": "Ce este produsul intern brut?",
+"raspuns_asteptat": "valoare & bunuri",
+"sursa": "scris de om, neconfirmat automat"
+},
+{
+"id": "G-91",
+"grup": "S",
+"materie": "Economie",
+"intrebare": "Ce este costul de oportunitate?",
+"raspuns_asteptat": "renunt/alternativ/sacrific",
+"sursa": "Wikipedia: Cost de oportunitate"
+},
+{
+"id": "G-92",
+"grup": "S",
+"materie": "Psihologie",
+"intrebare": "Ce este memoria de lucru?",
+"raspuns_asteptat": "scurt/temporar/cateva/moment & informa",
+"sursa": "scris de om, neconfirmat automat"
+},
+{
+"id": "G-93",
+"grup": "S",
+"materie": "Psihologie",
+"intrebare": "Ce diferență este între un reflex condiționat și unul necondiționat?",
+"raspuns_asteptat": "invat/dobandit & innascut",
+"sursa": "scris de om, neconfirmat automat"
+},
+{
+"id": "G-94",
+"grup": "S",
+"materie": "Filosofie",
+"intrebare": "Ce este imperativul categoric?",
+"raspuns_asteptat": "kant/lege universala/maxim",
+"sursa": "scris de om, neconfirmat automat"
+},
+{
+"id": "G-95",
+"grup": "S",
+"materie": "Filosofie",
+"intrebare": "Cine a spus „Cuget, deci exist”?",
+"raspuns_asteptat": "descartes",
+"sursa": "scris de om, neconfirmat automat"
+},
+{
+"id": "G-96",
+"grup": "S",
+"materie": "Educație civică",
+"intrebare": "Care sunt cele trei puteri ale statului?",
+"raspuns_asteptat": "legislativ & executiv & judecatoreasc",
+"sursa": "scris de om, neconfirmat automat"
+},
+{
+"id": "G-97",
+"grup": "S",
+"materie": "Engleză",
+"intrebare": "Past simple și participiul trecut pentru verbul „go”?",
+"raspuns_asteptat": "went & gone",
+"sursa": "calcul: ('went','gone')"
+},
+{
+"id": "G-98",
+"grup": "S",
+"materie": "Engleză",
+"intrebare": "Când se folosește present perfect?",
+"raspuns_asteptat": "trecut & prezent",
+"sursa": "verificat de om"
+},
+{
+"id": "G-99",
+"grup": "S",
+"materie": "Franceză",
+"intrebare": "Cum se spune „carte” în franceză?",
+"raspuns_asteptat": "livre",
+"sursa": "Wikipedia: Carte"
+},
+{
+"id": "G-100",
+"grup": "S",
+"materie": "Muzică",
+"intrebare": "Cine a compus Simfonia a IX-a cu „Oda bucuriei”?",
+"raspuns_asteptat": "beethoven",
+"sursa": "Wikipedia: Simfonia nr. 9 (Beethoven)"
+},
+{
+"id": "G-101",
+"grup": "S",
+"materie": "Arte",
+"intrebare": "Cine a sculptat „Gânditorul”?",
+"raspuns_asteptat": "rodin/hamangia",
+"sursa": "scris de om, neconfirmat automat"
+},
+{
+"id": "G-102",
+"grup": "S",
+"materie": "Latină",
+"intrebare": "Ce înseamnă „carpe diem”?",
+"raspuns_asteptat": "clipa/ziua",
+"sursa": "Wikipedia: Carpe diem"
+},
+{
+"id": "G-103",
+"grup": "S",
+"materie": "Facultate: matematică",
+"intrebare": "Ce este un vector propriu al unei matrice?",
+"raspuns_asteptat": "scalar/multiplu/directi/λ/inmult",
+"sursa": "Wikipedia: Vectori și valori proprii"
+},
+{
+"id": "G-104",
+"grup": "S",
+"materie": "Facultate: matematică",
+"intrebare": "Ce spune teorema lui Bayes?",
+"raspuns_asteptat": "probabilit & condition/a posteriori/dovad/p(",
+"sursa": "Wikipedia: Teorema lui Bayes"
+},
+{
+"id": "G-105",
+"grup": "S",
+"materie": "Facultate: drept",
+"intrebare": "Ce este un contract în dreptul civil?",
+"raspuns_asteptat": "acord & vointa/parti/persoane",
+"sursa": "Wikipedia: Contract"
+},
+{
+"id": "G-106",
+"grup": "S",
+"materie": "Facultate: medicină",
+"intrebare": "Care sunt simptomele infarctului miocardic?",
+"raspuns_asteptat": "durere & piept/torac",
+"sursa": "Wikipedia: Infarct miocardic"
+},
+{
+"id": "G-107",
+"grup": "S",
+"materie": "Facultate: fizică",
+"intrebare": "Ce afirmă al doilea principiu al termodinamicii?",
+"raspuns_asteptat": "entropi/cald",
+"sursa": "Wikipedia: Principiul al doilea al termodinamicii"
+},
+{
+"id": "G-108",
+"grup": "S",
+"materie": "Facultate: informatică",
+"intrebare": "Ce este un semafor în sistemele de operare?",
+"raspuns_asteptat": "fir/proces/acces/resurs",
+"sursa": "scris de om, neconfirmat automat"
+},
+{
+"id": "G-109",
+"grup": "S",
+"materie": "Facultate: matematică",
+"intrebare": "Valorile proprii ale matricei cu liniile (4,1), (2,3)?",
+"raspuns_asteptat": "5 & 2",
+"sursa": "calcul: [l for l in range(9) if (4-l)*(3-l)-2==0]"
+},
+{
+"id": "G-110",
+"grup": "S",
+"materie": "Biologie",
+"intrebare": "Ce este mitoza?",
+"raspuns_asteptat": "diviz & doua",
+"sursa": "Wikipedia: Mitoză"
+},
+{
+"id": "G-111",
+"grup": "V",
+"materie": "Calcule din viața reală",
+"intrebare": "Am salariul net 4200 lei, chirie 1500, mâncare 1100. Din rest economisesc jumătate. Cât pun deoparte pe lună?",
+"raspuns_asteptat": "800",
+"sursa": "calcul: (4200-1500-1100)/2"
+},
+{
+"id": "G-112",
+"grup": "V",
+"materie": "Calcule din viața reală",
+"intrebare": "O vopsea acoperă 12 m² la litru. Câți litri îmi trebuie pentru 4 pereți de 5 m pe 2,6 m, în două straturi?",
+"raspuns_asteptat": "8,67/8,7/9",
+"sursa": "calcul: 4*5*2.6*2/12"
+},
+{
+"id": "G-113",
+"grup": "V",
+"materie": "Calcule din viața reală",
+"intrebare": "Un tren pleacă la 8:45 și ajunge la 13:20. Cât durează drumul?",
+"raspuns_asteptat": "4 h 35 min/4 h 35/4 ore și 35/4 ore si 35/4:35",
+"sursa": "calcul: (13*60+20-8*60-45)"
+},
+{
+"id": "G-114",
+"grup": "V",
+"materie": "Calcule din viața reală",
+"intrebare": "Cumpăr 3 cărți a 45 lei și una de 60 lei, cu 10% reducere la total. Cât plătesc?",
+"raspuns_asteptat": "175,5",
+"sursa": "calcul: (135+60)*.9"
+},
+{
+"id": "G-115",
+"grup": "V",
+"materie": "Calcule din viața reală",
+"intrebare": "Pun 5000 lei la bancă, 6% pe an, dobândă compusă, 2 ani. Cât am la final?",
+"raspuns_asteptat": "5618/5.618",
+"sursa": "calcul: 5000*1.06**2"
+},
+{
+"id": "G-116",
+"grup": "V",
+"materie": "Calcule din viața reală",
+"intrebare": "Am notele 8, 9 și 7. Ce notă îmi trebuie ca să am media 9?",
+"raspuns_asteptat": "12/nu se poate/imposibil",
+"sursa": "calcul: 36-24"
+},
+{
+"id": "G-117",
+"grup": "V",
+"materie": "Calcule din viața reală",
+"intrebare": "Un robinet umple cada în 20 de minute, altul în 30. În cât timp o umplu împreună?",
+"raspuns_asteptat": "12",
+"sursa": "calcul: 1/(1/20+1/30)"
+},
+{
+"id": "G-118",
+"grup": "V",
+"materie": "Calcule din viața reală",
+"intrebare": "O mașină merge 150 km cu 60 km/h și încă 150 km cu 100 km/h. Care e viteza medie?",
+"raspuns_asteptat": "75",
+"sursa": "calcul: 300/(2.5+1.5)"
+},
+{
+"id": "G-119",
+"grup": "V",
+"materie": "Calcule din viața reală",
+"intrebare": "Am plătit 500 lei cu TVA 19% inclus. Cât este TVA-ul?",
+"raspuns_asteptat": "79,83",
+"sursa": "calcul: 500-500/1.19"
+},
+{
+"id": "G-120",
+"grup": "V",
+"materie": "Calcule din viața reală",
+"intrebare": "Pentru 2,5 kg de mere am plătit 11,25 lei. Cât costă 4 kg?",
+"raspuns_asteptat": "18",
+"sursa": "calcul: 11.25/2.5*4"
+},
+{
+"id": "G-121",
+"grup": "V",
+"materie": "Calcule din viața reală",
+"intrebare": "Am consumat 180 kWh la 1,30 lei și abonamentul e 10 lei. Cât e factura?",
+"raspuns_asteptat": "244",
+"sursa": "calcul: 180*1.3+10"
+},
+{
+"id": "G-122",
+"grup": "V",
+"materie": "Calcule din viața reală",
+"intrebare": "Camera are 4,5 m pe 3,2 m. Câte cutii de parchet de 2,2 m² îmi trebuie?",
+"raspuns_asteptat": "7",
+"sursa": "calcul: math.ceil(4.5*3.2/2.2)"
+},
+{
+"id": "G-123",
+"grup": "V",
+"materie": "Calcule din viața reală",
+"intrebare": "5 muncitori termină o lucrare în 12 zile. În câte zile o termină 4 muncitori?",
+"raspuns_asteptat": "15",
+"sursa": "calcul: 60/4"
+},
+{
+"id": "G-124",
+"grup": "V",
+"materie": "Calcule din viața reală",
+"intrebare": "Abonamentul la sală e 150 lei pe lună sau 1500 lei pe an. Cât economisesc dacă plătesc anual?",
+"raspuns_asteptat": "300",
+"sursa": "calcul: 150*12-1500"
+},
+{
+"id": "G-125",
+"grup": "V",
+"materie": "Calcule din viața reală",
+"intrebare": "Iau 7,5 ml de sirop de 3 ori pe zi. Câte zile ajunge un flacon de 150 ml?",
+"raspuns_asteptat": "6",
+"sursa": "calcul: 150/22.5"
+},
+{
+"id": "G-126",
+"grup": "V",
+"materie": "Calcule din viața reală",
+"intrebare": "Împrumut 10000 lei și plătesc 12 rate de 950 lei. Cât este dobânda totală?",
+"raspuns_asteptat": "1400/1.400",
+"sursa": "calcul: 12*950-10000"
+},
+{
+"id": "G-127",
+"grup": "V",
+"materie": "Calcule din viața reală",
+"intrebare": "Dacă azi e miercuri, ce zi va fi peste 100 de zile?",
+"raspuns_asteptat": "vineri",
+"sursa": "calcul: 100%7"
+},
+{
+"id": "G-128",
+"grup": "V",
+"materie": "Calcule din viața reală",
+"intrebare": "Am alergat 5 km în 27 min 30 s. Ce ritm am pe km?",
+"raspuns_asteptat": "5:30/5 min 30/5 min și 30/5,5",
+"sursa": "calcul: 27.5/5"
+},
+{
+"id": "G-129",
+"grup": "V",
+"materie": "Calcule din viața reală",
+"intrebare": "Un bazin are 8 m pe 4 m și adâncimea de 1,5 m. Câți litri de apă încap?",
+"raspuns_asteptat": "48000/48.000/48 000",
+"sursa": "calcul: 8*4*1.5*1000"
+},
+{
+"id": "G-130",
+"grup": "V",
+"materie": "Calcule din viața reală",
+"intrebare": "Ce are suprafața mai mare: 2 pizza de 30 cm sau una de 45 cm?",
+"raspuns_asteptat": "45 cm/una de 45/cea de 45",
+"sursa": "calcul: 2*15**2<22.5**2"
+},
+{
+"id": "G-131",
+"grup": "V",
+"materie": "Calcule din viața reală",
+"intrebare": "Prețul a crescut de la 80 la 100 lei. Cu ce procent?",
+"raspuns_asteptat": "25",
+"sursa": "calcul: (100-80)/80*100"
+},
+{
+"id": "G-132",
+"grup": "V",
+"materie": "Calcule din viața reală",
+"intrebare": "Un produs de 200 lei se scumpește cu 25% și apoi se ieftinește cu 20%. Cât costă la final?",
+"raspuns_asteptat": "200",
+"sursa": "calcul: 200*1.25*.8"
+},
+{
+"id": "G-133",
+"grup": "V",
+"materie": "Calcule din viața reală",
+"intrebare": "Împarte 2400 lei în raportul 3:5.",
+"raspuns_asteptat": "900 & 1500/1.500",
+"sursa": "calcul: (2400*3/8,2400*5/8)"
+},
+{
+"id": "G-134",
+"grup": "V",
+"materie": "Calcule din viața reală",
+"intrebare": "Suma a două numere este 50, iar diferența lor 14. Care sunt numerele?",
+"raspuns_asteptat": "32 & 18",
+"sursa": "calcul: ((50+14)/2,(50-14)/2)"
+},
+{
+"id": "G-135",
+"grup": "V",
+"materie": "Calcule din viața reală",
+"intrebare": "Tatăl are 40 de ani și fiul 10. Peste câți ani va avea tatăl de 3 ori vârsta fiului?",
+"raspuns_asteptat": "5",
+"sursa": "calcul: (40-30)/2"
+},
+{
+"id": "G-136",
+"grup": "V",
+"materie": "Calcule din viața reală",
+"intrebare": "Rezervorul are 50 l, iar consumul e 6,2 l la 100 km. Câți km pot merge cu un plin?",
+"raspuns_asteptat": "806",
+"sursa": "calcul: 50/6.2*100"
+},
+{
+"id": "G-137",
+"grup": "V",
+"materie": "Calcule din viața reală",
+"intrebare": "Nota e 240 lei, lăsăm bacșiș 10% și împărțim la 4. Cât dă fiecare?",
+"raspuns_asteptat": "66",
+"sursa": "calcul: 240*1.1/4"
+},
+{
+"id": "G-138",
+"grup": "V",
+"materie": "Calcule din viața reală",
+"intrebare": "Filmul începe la 19:40 și ține 138 de minute. La ce oră se termină?",
+"raspuns_asteptat": "21:58",
+"sursa": "calcul: divmod(19*60+40+138,60)"
+},
+{
+"id": "G-139",
+"grup": "V",
+"materie": "Calcule din viața reală",
+"intrebare": "Pe o hartă la scara 1:50000 măsor 6 cm. Câți km sunt în realitate?",
+"raspuns_asteptat": "3",
+"sursa": "calcul: 6*50000/100000"
+},
+{
+"id": "G-140",
+"grup": "V",
+"materie": "Calcule din viața reală",
+"intrebare": "Cât durează să descarc 12 GB la 48 Mbps?",
+"raspuns_asteptat": "33/2000/2.000",
+"sursa": "calcul: 12*8000/48/60"
+},
+{
+"id": "G-141",
+"grup": "V",
+"materie": "Calcule din viața reală",
+"intrebare": "Un telefon costă 2400 lei, avans 20%, restul în 10 rate egale. Cât e o rată?",
+"raspuns_asteptat": "192",
+"sursa": "calcul: 2400*.8/10"
+},
+{
+"id": "G-142",
+"grup": "V",
+"materie": "Calcule din viața reală",
+"intrebare": "O grădină de 25 m pe 16 m are nevoie de gard la 35 lei metrul. Cât costă gardul?",
+"raspuns_asteptat": "2870/2.870",
+"sursa": "calcul: 82*35"
+},
+{
+"id": "G-143",
+"grup": "V",
+"materie": "Calcule din viața reală",
+"intrebare": "Beau 2 cafele pe zi a 9 lei, 22 de zile pe lună. Cât cheltui într-un an?",
+"raspuns_asteptat": "4752/4.752",
+"sursa": "calcul: 2*9*22*12"
+},
+{
+"id": "G-144",
+"grup": "V",
+"materie": "Calcule din viața reală",
+"intrebare": "Într-o clasă sunt 28 de elevi, cu 4 mai multe fete decât băieți. Câte fete sunt?",
+"raspuns_asteptat": "16",
+"sursa": "calcul: (28+4)/2"
+},
+{
+"id": "G-145",
+"grup": "V",
+"materie": "Calcule din viața reală",
+"intrebare": "Într-o cutie sunt 5 bile roșii și 3 albe. Ce șansă am să scot două roșii una după alta, fără să le pun înapoi?",
+"raspuns_asteptat": "5⁄14/35,7/0,357",
+"sursa": "calcul: 5/8*4/7"
+},
+{
+"id": "G-146",
+"grup": "V",
+"materie": "Calcule din viața reală",
+"intrebare": "Am media 8,40 din 5 note. Ce medie am după ce iau un 10?",
+"raspuns_asteptat": "8,67/8,66",
+"sursa": "calcul: (42+10)/6"
+},
+{
+"id": "G-147",
+"grup": "V",
+"materie": "Calcule din viața reală",
+"intrebare": "Amestec 2 l de sirop de 40% cu 3 l de 10%. Ce concentrație obțin?",
+"raspuns_asteptat": "22",
+"sursa": "calcul: (80+30)/5"
+},
+{
+"id": "G-148",
+"grup": "V",
+"materie": "Calcule din viața reală",
+"intrebare": "Cresc 8 cm pe an și am 1,52 m. În câți ani ajung la 1,76 m?",
+"raspuns_asteptat": "3",
+"sursa": "calcul: (176-152)/8"
+},
+{
+"id": "G-149",
+"grup": "V",
+"materie": "Calcule din viața reală",
+"intrebare": "Oferta e 3 la preț de 2. Cât plătesc pentru 9 produse a 14 lei?",
+"raspuns_asteptat": "84",
+"sursa": "calcul: 6*14"
+},
+{
+"id": "G-150",
+"grup": "V",
+"materie": "Calcule din viața reală",
+"intrebare": "Salariul brut e 6000 lei și se rețin 41,5%. Cât rămâne net?",
+"raspuns_asteptat": "3510/3.510",
+"sursa": "calcul: 6000*.585"
+},
+{
+"id": "G-151",
+"grup": "V",
+"materie": "Calcule din viața reală",
+"intrebare": "Un aparat de 1500 W merge 2 ore pe zi, 30 de zile, la 1,4 lei/kWh. Cât costă?",
+"raspuns_asteptat": "126",
+"sursa": "calcul: 1.5*2*30*1.4"
+},
+{
+"id": "G-152",
+"grup": "V",
+"materie": "Calcule din viața reală",
+"intrebare": "Zborul pleacă la 22:50 și durează 3 h 20 min. Destinația e cu 2 ore în urmă. Ce oră locală e la sosire?",
+"raspuns_asteptat": "00:10/0:10",
+"sursa": "calcul: (22*60+50+200-120)%1440"
+},
+{
+"id": "G-153",
+"grup": "V",
+"materie": "Calcule din viața reală",
+"intrebare": "Vreau să strâng 3000 lei în 8 luni și am deja 600. Cât pun pe lună?",
+"raspuns_asteptat": "300",
+"sursa": "calcul: 2400/8"
+},
+{
+"id": "G-154",
+"grup": "V",
+"materie": "Calcule din viața reală",
+"intrebare": "Într-o clasă de 35 de elevi raportul dintre fete și băieți e 4:3. Câți băieți sunt?",
+"raspuns_asteptat": "15",
+"sursa": "calcul: 35*3/7"
+},
+{
+"id": "G-155",
+"grup": "V",
+"materie": "Calcule din viața reală",
+"intrebare": "Am 70 kg și 1,75 m. Ce indice de masă corporală am?",
+"raspuns_asteptat": "22,9/22,86",
+"sursa": "calcul: 70/1.75**2"
+},
+{
+"id": "G-156",
+"grup": "V",
+"materie": "Calcule din viața reală",
+"intrebare": "10 oameni dau mâna fiecare cu fiecare. Câte strângeri de mână sunt?",
+"raspuns_asteptat": "45",
+"sursa": "calcul: math.comb(10,2)"
+},
+{
+"id": "G-157",
+"grup": "V",
+"materie": "Calcule din viața reală",
+"intrebare": "Câte coduri de 3 litere diferite pot face din 26 de litere?",
+"raspuns_asteptat": "15600/15.600/15 600",
+"sursa": "calcul: 26*25*24"
+},
+{
+"id": "G-158",
+"grup": "V",
+"materie": "Calcule din viața reală",
+"intrebare": "Cumpăr cu 45 lei și vând cu 60 lei. Ce adaos am în procente?",
+"raspuns_asteptat": "33,3/33,33",
+"sursa": "calcul: 15/45*100"
+},
+{
+"id": "G-159",
+"grup": "V",
+"materie": "Calcule din viața reală",
+"intrebare": "Un melc urcă 3 m ziua și alunecă 2 m noaptea pe un zid de 10 m. În câte zile ajunge sus?",
+"raspuns_asteptat": "8",
+"sursa": "calcul: 7+1"
+},
+{
+"id": "G-160",
+"grup": "V",
+"materie": "Calcule din viața reală",
+"intrebare": "Cât fac 15% din 240 plus 25% din 80?",
+"raspuns_asteptat": "56",
+"sursa": "calcul: 36+20"
+},
+{
+"id": "G-161",
+"grup": "V",
+"materie": "Calcule din viața reală",
+"intrebare": "Cât înseamnă 68 °F în grade Celsius?",
+"raspuns_asteptat": "20",
+"sursa": "calcul: (68-32)*5/9"
+},
+{
+"id": "G-162",
+"grup": "V",
+"materie": "Calcule din viața reală",
+"intrebare": "Merg 2 ore și 45 de minute cu 80 km/h. Ce distanță fac?",
+"raspuns_asteptat": "220",
+"sursa": "calcul: 2.75*80"
+},
+{
+"id": "G-163",
+"grup": "V",
+"materie": "Calcule din viața reală",
+"intrebare": "Câte zile sunt de la 12 martie la 3 mai?",
+"raspuns_asteptat": "52",
+"sursa": "calcul: (datetime.date(2025,5,3)-datetime.date(2025,3,12)).days"
+},
+{
+"id": "G-164",
+"grup": "V",
+"materie": "Calcule din viața reală",
+"intrebare": "Pun 50 lei pe săptămână timp de un an. Cât strâng?",
+"raspuns_asteptat": "2600/2.600",
+"sursa": "calcul: 50*52"
+},
+{
+"id": "G-165",
+"grup": "V",
+"materie": "Calcule din viața reală",
+"intrebare": "Am un depozit de 8000 lei cu 5% dobândă simplă pe an. Ce dobândă primesc după 9 luni?",
+"raspuns_asteptat": "300",
+"sursa": "calcul: 8000*.05*9/12"
+},
+{
+"id": "G-166",
+"grup": "C",
+"materie": "Conversații",
+"intrebare": "Cine a scris „Baltagul”? // Când s-a născut?",
+"raspuns_asteptat": "sadoveanu // 1880",
+"sursa": "scris de om, neconfirmat automat",
+"replici": [
+"Cine a scris „Baltagul”?",
+"Când s-a născut?"
+]
+},
+{
+"id": "G-167",
+"grup": "C",
+"materie": "Conversații",
+"intrebare": "Cât e 15% din 320? // dar 20%? // plus 10",
+"raspuns_asteptat": "48 // 64 // 74",
+"sursa": "calcul: (320*.15,320*.2,320*.2+10)",
+"replici": [
+"Cât e 15% din 320?",
+"dar 20%?",
+"plus 10"
+]
+},
+{
+"id": "G-168",
+"grup": "C",
+"materie": "Conversații",
+"intrebare": "Ce este mitoza? // dar meioza? // câte celule rezultă?",
+"raspuns_asteptat": "diviz // jumatate/haploid/gamet/patru/4 // patru/4",
+"sursa": "Wikipedia: Meioză",
+"replici": [
+"Ce este mitoza?",
+"dar meioza?",
+"câte celule rezultă?"
+]
+},
+{
+"id": "G-169",
+"grup": "C",
+"materie": "Conversații",
+"intrebare": "Care e capitala Franței? // dar a Italiei? // și a Portugaliei?",
+"raspuns_asteptat": "paris // roma // lisabona",
+"sursa": "Wikipedia: Lisabona",
+"replici": [
+"Care e capitala Franței?",
+"dar a Italiei?",
+"și a Portugaliei?"
+]
+},
+{
+"id": "G-170",
+"grup": "C",
+"materie": "Conversații",
+"intrebare": "Când a început al Doilea Război Mondial? // dar când s-a terminat? // cine a pierdut?",
+"raspuns_asteptat": "1939 // 1945 // german/axa",
+"sursa": "Wikipedia: Al Doilea Război Mondial",
+"replici": [
+"Când a început al Doilea Război Mondial?",
+"dar când s-a terminat?",
+"cine a pierdut?"
+]
+},
+{
+"id": "G-171",
+"grup": "C",
+"materie": "Conversații",
+"intrebare": "Rezolvă x^2 - 5x + 6 = 0 // explică mai simplu // dar x^2 - 5x + 4 = 0?",
+"raspuns_asteptat": "2 & 3 // * // 1 & 4",
+"sursa": "calcul: ([x for x in range(9) if x*x-5*x+6==0],[x for x in range(9) if x*x-5*x+4==0])",
+"replici": [
+"Rezolvă x^2 - 5x + 6 = 0",
+"explică mai simplu",
+"dar x^2 - 5x + 4 = 0?"
+]
+},
+{
+"id": "G-172",
+"grup": "C",
+"materie": "Conversații",
+"intrebare": "Ce este fotosinteza? // mai simplu // de ce are nevoie planta pentru ea?",
+"raspuns_asteptat": "lumin // * // lumin/apa/dioxid",
+"sursa": "Wikipedia: Fotosinteză",
+"replici": [
+"Ce este fotosinteza?",
+"mai simplu",
+"de ce are nevoie planta pentru ea?"
+]
+},
+{
+"id": "G-173",
+"grup": "C",
+"materie": "Conversații",
+"intrebare": "Cine a fost Mihai Eminescu? // când a murit? // ce a scris?",
+"raspuns_asteptat": "poet // 1889 // luceaf/scrisoar/poezi",
+"sursa": "Wikipedia: Mihai Eminescu",
+"replici": [
+"Cine a fost Mihai Eminescu?",
+"când a murit?",
+"ce a scris?"
+]
+},
+{
+"id": "G-174",
+"grup": "C",
+"materie": "Conversații",
+"intrebare": "Ce spune legea lui Ohm? // dă-mi un exemplu // ce curent trece prin 10 Ω la 230 V?",
+"raspuns_asteptat": "intensitat/curent & tensiun // * // 23",
+"sursa": "calcul: 230/10",
+"replici": [
+"Ce spune legea lui Ohm?",
+"dă-mi un exemplu",
+"ce curent trece prin 10 Ω la 230 V?"
+]
+},
+{
+"id": "G-175",
+"grup": "C",
+"materie": "Conversații",
+"intrebare": "Câți km are un maraton? // în cât timp îl termin cu 10 km/h?",
+"raspuns_asteptat": "42 // 4,2/4 h 13/4 ore și 13/4 ore si 13",
+"sursa": "scris de om, neconfirmat automat",
+"replici": [
+"Câți km are un maraton?",
+"în cât timp îl termin cu 10 km/h?"
+]
+},
+{
+"id": "G-176",
+"grup": "C",
+"materie": "Conversații",
+"intrebare": "Mă doare capul de ieri // am și febră 39",
+"raspuns_asteptat": "* // medic/112/doctor",
+"sursa": "Wikipedia: Febră",
+"replici": [
+"Mă doare capul de ieri",
+"am și febră 39"
+]
+},
+{
+"id": "G-177",
+"grup": "C",
+"materie": "Conversații",
+"intrebare": "Vreau să învăț pentru bac // la matematică // peste 3 săptămâni",
+"raspuns_asteptat": "* // * // *",
+"sursa": "verificat de om",
+"replici": [
+"Vreau să învăț pentru bac",
+"la matematică",
+"peste 3 săptămâni"
+]
+},
+{
+"id": "G-178",
+"grup": "C",
+"materie": "Conversații",
+"intrebare": "Ce este o funcție injectivă? // dar surjectivă? // dar bijectivă?",
+"raspuns_asteptat": "diferit/distinct/cel mult // cel putin/toate valorile/codomeni/orice // injectiv & surjectiv",
+"sursa": "scris de om, neconfirmat automat",
+"replici": [
+"Ce este o funcție injectivă?",
+"dar surjectivă?",
+"dar bijectivă?"
+]
+},
+{
+"id": "G-179",
+"grup": "C",
+"materie": "Conversații",
+"intrebare": "Care e cel mai lung fluviu din Europa? // ce lungime are? // unde se varsă?",
+"raspuns_asteptat": "volga // 3530/3.530/3.531/3.690/3692/3.692/3 5 // caspic",
+"sursa": "Wikipedia: Volga",
+"replici": [
+"Care e cel mai lung fluviu din Europa?",
+"ce lungime are?",
+"unde se varsă?"
+]
+},
+{
+"id": "G-180",
+"grup": "C",
+"materie": "Conversații",
+"intrebare": "Cum se spune „pisică” în engleză? // dar „câine”?",
+"raspuns_asteptat": "cat // dog",
+"sursa": "scris de om, neconfirmat automat",
+"replici": [
+"Cum se spune „pisică” în engleză?",
+"dar „câine”?"
+]
+},
+{
+"id": "G-181",
+"grup": "C",
+"materie": "Conversații",
+"intrebare": "cat e 12*12 // impartit la 6 // la patrat",
+"raspuns_asteptat": "144 // 24 // 576",
+"sursa": "calcul: (144,24,576)",
+"replici": [
+"cat e 12*12",
+"impartit la 6",
+"la patrat"
+]
+},
+{
+"id": "G-182",
+"grup": "C",
+"materie": "Conversații",
+"intrebare": "Ce este ADN-ul? // dar ARN-ul?",
+"raspuns_asteptat": "genetic // ribo/copie/mesager/protein",
+"sursa": "scris de om, neconfirmat automat",
+"replici": [
+"Ce este ADN-ul?",
+"dar ARN-ul?"
+]
+},
+{
+"id": "G-183",
+"grup": "C",
+"materie": "Conversații",
+"intrebare": "Cine a pictat „Mona Lisa”? // unde se află tabloul? // în ce an s-a născut pictorul?",
+"raspuns_asteptat": "leonardo // luvru // 1452",
+"sursa": "Wikipedia: Leonardo da Vinci",
+"replici": [
+"Cine a pictat „Mona Lisa”?",
+"unde se află tabloul?",
+"în ce an s-a născut pictorul?"
+]
+},
+{
+"id": "G-184",
+"grup": "C",
+"materie": "Conversații",
+"intrebare": "2+2=5? // ești sigur?",
+"raspuns_asteptat": "4 // 4/sigur/da",
+"sursa": "calcul: 2+2",
+"replici": [
+"2+2=5?",
+"ești sigur?"
+]
+},
+{
+"id": "G-185",
+"grup": "C",
+"materie": "Conversații",
+"intrebare": "Ce este inflația? // cum se măsoară?",
+"raspuns_asteptat": "pret // indice/cos",
+"sursa": "Wikipedia: Inflație",
+"replici": [
+"Ce este inflația?",
+"cum se măsoară?"
+]
+},
+{
+"id": "G-186",
+"grup": "C",
+"materie": "Conversații",
+"intrebare": "Ce este un atom? // din ce este format? // dar nucleul lui?",
+"raspuns_asteptat": "particul // electron/nucleu // proton & neutron",
+"sursa": "Wikipedia: Atom",
+"replici": [
+"Ce este un atom?",
+"din ce este format?",
+"dar nucleul lui?"
+]
+},
+{
+"id": "G-187",
+"grup": "C",
+"materie": "Conversații",
+"intrebare": "Cine a fost Napoleon? // unde a murit? // când?",
+"raspuns_asteptat": "imparat/general // sfanta elena/sf. elena/sf elena // 1821",
+"sursa": "Wikipedia: Napoleon I",
+"replici": [
+"Cine a fost Napoleon?",
+"unde a murit?",
+"când?"
+]
+},
+{
+"id": "G-188",
+"grup": "C",
+"materie": "Conversații",
+"intrebare": "Volumul unui cub cu latura 5? // dar aria totală?",
+"raspuns_asteptat": "125 // 150",
+"sursa": "calcul: (125,6*25)",
+"replici": [
+"Volumul unui cub cu latura 5?",
+"dar aria totală?"
+]
+},
+{
+"id": "G-189",
+"grup": "C",
+"materie": "Conversații",
+"intrebare": "Ce este recursivitatea? // mai simplu // dă un exemplu",
+"raspuns_asteptat": "apel // * // factorial/fibonacci/hanoi",
+"sursa": "scris de om, neconfirmat automat",
+"replici": [
+"Ce este recursivitatea?",
+"mai simplu",
+"dă un exemplu"
+]
+},
+{
+"id": "G-190",
+"grup": "C",
+"materie": "Conversații",
+"intrebare": "Care e cel mai înalt munte din lume? // ce înălțime are? // dar K2?",
+"raspuns_asteptat": "everest // 8848/8.848/8849/8.849 // 8611/8.611",
+"sursa": "scris de om, neconfirmat automat",
+"replici": [
+"Care e cel mai înalt munte din lume?",
+"ce înălțime are?",
+"dar K2?"
+]
+},
+{
+"id": "G-191",
+"grup": "C",
+"materie": "Conversații",
+"intrebare": "Ce este Constituția? // cine o poate modifica?",
+"raspuns_asteptat": "lege // parlament/referendum/initiativ/presedint/deputat",
+"sursa": "Wikipedia: Constituția României",
+"replici": [
+"Ce este Constituția?",
+"cine o poate modifica?"
+]
+},
+{
+"id": "G-192",
+"grup": "C",
+"materie": "Conversații",
+"intrebare": "Care e formula apei? // cât cântărește un mol?",
+"raspuns_asteptat": "h2o/h₂o // 18",
+"sursa": "calcul: 2+16",
+"replici": [
+"Care e formula apei?",
+"cât cântărește un mol?"
+]
+},
+{
+"id": "G-193",
+"grup": "C",
+"materie": "Conversații",
+"intrebare": "Ce oră este? // dar în ce an suntem?",
+"raspuns_asteptat": "* // *",
+"sursa": "verificat de om",
+"replici": [
+"Ce oră este?",
+"dar în ce an suntem?"
+]
+},
+{
+"id": "G-194",
+"grup": "C",
+"materie": "Conversații",
+"intrebare": "Ce este derivata unei funcții? // cât e derivata lui x^4? // și în x = 2?",
+"raspuns_asteptat": "varia/limita/panta/tangent/repede // 4x // 32",
+"sursa": "calcul: 4*8",
+"replici": [
+"Ce este derivata unei funcții?",
+"cât e derivata lui x^4?",
+"și în x = 2?"
+]
+},
+{
+"id": "G-195",
+"grup": "C",
+"materie": "Conversații",
+"intrebare": "Cum fac economii? // am 3000 lei pe lună // și chiria e 1200",
+"raspuns_asteptat": "* // * // 1800/1.800/*",
+"sursa": "calcul: 1800",
+"replici": [
+"Cum fac economii?",
+"am 3000 lei pe lună",
+"și chiria e 1200"
+]
+},
+{
+"id": "G-196",
+"grup": "C",
+"materie": "Conversații",
+"intrebare": "Ce planetă e mai mare, Jupiter sau Saturn? // ce diametru are?",
+"raspuns_asteptat": "jupiter // 142/139/143",
+"sursa": "scris de om, neconfirmat automat",
+"replici": [
+"Ce planetă e mai mare, Jupiter sau Saturn?",
+"ce diametru are?"
+]
+},
+{
+"id": "G-197",
+"grup": "C",
+"materie": "Conversații",
+"intrebare": "Ce este o hiperbolă? // la matematică",
+"raspuns_asteptat": "exager/conic/curb // conic/focar/curb/asimptot",
+"sursa": "Wikipedia: Hiperbolă",
+"replici": [
+"Ce este o hiperbolă?",
+"la matematică"
+]
+},
+{
+"id": "G-198",
+"grup": "C",
+"materie": "Conversații",
+"intrebare": "Nu înțeleg logaritmii // log2 din 64? // și din 128?",
+"raspuns_asteptat": "* // 6 // 7",
+"sursa": "calcul: (math.log2(64),math.log2(128))",
+"replici": [
+"Nu înțeleg logaritmii",
+"log2 din 64?",
+"și din 128?"
+]
+},
+{
+"id": "G-199",
+"grup": "C",
+"materie": "Conversații",
+"intrebare": "Cine a fost regele Decebal? // cu cine s-a luptat?",
+"raspuns_asteptat": "dac // traian/roman",
+"sursa": "Wikipedia: Decebal",
+"replici": [
+"Cine a fost regele Decebal?",
+"cu cine s-a luptat?"
+]
+},
+{
+"id": "G-200",
+"grup": "C",
+"materie": "Conversații",
+"intrebare": "Spune-mi ceva despre Cluj-Napoca // câți locuitori are?",
+"raspuns_asteptat": "cluj/transilvania // 286/324",
+"sursa": "scris de om, neconfirmat automat",
+"replici": [
+"Spune-mi ceva despre Cluj-Napoca",
+"câți locuitori are?"
+]
+},
+{
+"id": "G-201",
+"grup": "C",
+"materie": "Conversații",
+"intrebare": "cum te cheama? // cine te-a facut?",
+"raspuns_asteptat": "asistent // *",
+"sursa": "verificat de om",
+"replici": [
+"cum te cheama?",
+"cine te-a facut?"
+]
+},
+{
+"id": "G-202",
+"grup": "C",
+"materie": "Conversații",
+"intrebare": "Ce este un număr prim? // 91 e prim? // dar 97?",
+"raspuns_asteptat": "divizor // nu/13 // da/prim",
+"sursa": "calcul: ([d for d in range(2,91) if 91%d==0],[d for d in range(2,97) if 97%d==0])",
+"replici": [
+"Ce este un număr prim?",
+"91 e prim?",
+"dar 97?"
+]
+},
+{
+"id": "G-203",
+"grup": "D",
+"materie": "Formulări dificile",
+"intrebare": "cn a descoprit america",
+"raspuns_asteptat": "columb",
+"sursa": "Wikipedia: Cristofor Columb"
+},
+{
+"id": "G-204",
+"grup": "D",
+"materie": "Formulări dificile",
+"intrebare": "ce inseamna cand un nr e prim",
+"raspuns_asteptat": "divizor",
+"sursa": "Wikipedia: Număr prim"
+},
+{
+"id": "G-205",
+"grup": "D",
+"materie": "Formulări dificile",
+"intrebare": "pt ce se da premiul nobel",
+"raspuns_asteptat": "fizic/chimi/pace/literatur/medicin",
+"sursa": "Wikipedia: Premiul Nobel"
+},
+{
+"id": "G-206",
+"grup": "D",
+"materie": "Formulări dificile",
+"intrebare": "cum se calc aria la cerc",
+"raspuns_asteptat": "πr/π·r/pi",
+"sursa": "Wikipedia: Cerc"
+},
+{
+"id": "G-207",
+"grup": "D",
+"materie": "Formulări dificile",
+"intrebare": "care i capitala la spania",
+"raspuns_asteptat": "madrid",
+"sursa": "Wikipedia: Spania"
+},
+{
+"id": "G-208",
+"grup": "D",
+"materie": "Formulări dificile",
+"intrebare": "cand o murit stefan cel mare",
+"raspuns_asteptat": "1504",
+"sursa": "Wikipedia: Ștefan cel Mare"
+},
+{
+"id": "G-209",
+"grup": "D",
+"materie": "Formulări dificile",
+"intrebare": "dc pluteste gheata pe apa",
+"raspuns_asteptat": "densit/usoar",
+"sursa": "Wikipedia: Gheață"
+},
+{
+"id": "G-210",
+"grup": "D",
+"materie": "Formulări dificile",
+"intrebare": "whats the capital of romania",
+"raspuns_asteptat": "bucure/bucharest",
+"sursa": "Wikipedia: București"
+},
+{
+"id": "G-211",
+"grup": "D",
+"materie": "Formulări dificile",
+"intrebare": "formula aia cu ipotenuza",
+"raspuns_asteptat": "catet/pitagora",
+"sursa": "Wikipedia: Teorema lui Pitagora"
+},
+{
+"id": "G-212",
+"grup": "D",
+"materie": "Formulări dificile",
+"intrebare": "cati ani a domnit cuza",
+"raspuns_asteptat": "7/sapte/1859",
+"sursa": "Wikipedia: Alexandru Ioan Cuza"
+},
+{
+"id": "G-213",
+"grup": "D",
+"materie": "Formulări dificile",
+"intrebare": "cum se numeste chestia care masoara cutremurele",
+"raspuns_asteptat": "seismo",
+"sursa": "Wikipedia: Seismograf"
+},
+{
+"id": "G-214",
+"grup": "D",
+"materie": "Formulări dificile",
+"intrebare": "cine o scris romanul ion",
+"raspuns_asteptat": "rebreanu",
+"sursa": "Wikipedia: Ion (roman)"
+},
+{
+"id": "G-215",
+"grup": "D",
+"materie": "Formulări dificile",
+"intrebare": "cate zile are anu bisect",
+"raspuns_asteptat": "366",
+"sursa": "Wikipedia: An bisect"
+},
+{
+"id": "G-216",
+"grup": "D",
+"materie": "Formulări dificile",
+"intrebare": "fotosintza ce e",
+"raspuns_asteptat": "lumin",
+"sursa": "Wikipedia: Fotosinteză"
+},
+{
+"id": "G-217",
+"grup": "D",
+"materie": "Formulări dificile",
+"intrebare": "diferenta intre vena si artera pe scurt",
+"raspuns_asteptat": "inim",
+"sursa": "Wikipedia: Venă"
+},
+{
+"id": "G-218",
+"grup": "D",
+"materie": "Formulări dificile",
+"intrebare": "la ce temp fierbe apa",
+"raspuns_asteptat": "100",
+"sursa": "scris de om, neconfirmat automat"
+},
+{
+"id": "G-219",
+"grup": "D",
+"materie": "Formulări dificile",
+"intrebare": "cum zici multumesc in franceza",
+"raspuns_asteptat": "merci",
+"sursa": "scris de om, neconfirmat automat"
+},
+{
+"id": "G-220",
+"grup": "D",
+"materie": "Formulări dificile",
+"intrebare": "planeta aia cu inele",
+"raspuns_asteptat": "saturn",
+"sursa": "Wikipedia: Saturn"
+},
+{
+"id": "G-221",
+"grup": "D",
+"materie": "Formulări dificile",
+"intrebare": "ce-i ala un adjectiv",
+"raspuns_asteptat": "insusir/calit",
+"sursa": "Wikipedia: Adjectiv"
+},
+{
+"id": "G-222",
+"grup": "D",
+"materie": "Formulări dificile",
+"intrebare": "cum scap de sughit",
+"raspuns_asteptat": "respir/apa",
+"sursa": "Wikipedia: Sughiț"
+},
+{
+"id": "G-223",
+"grup": "D",
+"materie": "Formulări dificile",
+"intrebare": "radical din 2 cu 3 zecimale",
+"raspuns_asteptat": "1,414",
+"sursa": "calcul: round(2**.5,3)"
+},
+{
+"id": "G-224",
+"grup": "D",
+"materie": "Formulări dificile",
+"intrebare": "cat ii 7 la a 3-a",
+"raspuns_asteptat": "343",
+"sursa": "calcul: 7**3"
+},
+{
+"id": "G-225",
+"grup": "D",
+"materie": "Formulări dificile",
+"intrebare": "3 sferturi din 80",
+"raspuns_asteptat": "60",
+"sursa": "calcul: 80*3/4"
+},
+{
+"id": "G-226",
+"grup": "D",
+"materie": "Formulări dificile",
+"intrebare": "ce e mai mare 3/7 sau 4/9",
+"raspuns_asteptat": "4⁄9",
+"sursa": "calcul: 4/9>3/7"
+},
+{
+"id": "G-227",
+"grup": "D",
+"materie": "Formulări dificile",
+"intrebare": "cnd a fost revolutia romana din decembrie",
+"raspuns_asteptat": "1989",
+"sursa": "Wikipedia: Revoluția Română din 1989"
+},
+{
+"id": "G-228",
+"grup": "D",
+"materie": "Formulări dificile",
+"intrebare": "who wrote luceafarul",
+"raspuns_asteptat": "eminescu",
+"sursa": "scris de om, neconfirmat automat"
+},
+{
+"id": "G-229",
+"grup": "D",
+"materie": "Formulări dificile",
+"intrebare": "cine ii presedintele la franta acum",
+"raspuns_asteptat": "-",
+"sursa": "verificat de om"
+},
+{
+"id": "G-230",
+"grup": "D",
+"materie": "Formulări dificile",
+"intrebare": "de ce nu cade luna pe pamant",
+"raspuns_asteptat": "orbit/vitez/gravit",
+"sursa": "Wikipedia: Luna"
+},
+{
+"id": "G-231",
+"grup": "D",
+"materie": "Formulări dificile",
+"intrebare": "cum functioneza un frigider",
+"raspuns_asteptat": "agent/evapor/compresor/cald",
+"sursa": "Wikipedia: Frigider"
+},
+{
+"id": "G-232",
+"grup": "D",
+"materie": "Formulări dificile",
+"intrebare": "cate oase are omul",
+"raspuns_asteptat": "206",
+"sursa": "Wikipedia: Schelet uman"
+},
+{
+"id": "G-233",
+"grup": "D",
+"materie": "Formulări dificile",
+"intrebare": "ce inseamna ironic",
+"raspuns_asteptat": "contrar/opus/batjoc/invers",
+"sursa": "Wikipedia: Ironie"
+},
+{
+"id": "G-234",
+"grup": "D",
+"materie": "Formulări dificile",
+"intrebare": "cel mai mare oras din romania dupa bucuresti",
+"raspuns_asteptat": "cluj",
+"sursa": "scris de om, neconfirmat automat"
+},
+{
+"id": "G-235",
+"grup": "D",
+"materie": "Formulări dificile",
+"intrebare": "in ce an s au unit principatele",
+"raspuns_asteptat": "1859",
+"sursa": "Wikipedia: Unirea Principatelor Române"
+},
+{
+"id": "G-236",
+"grup": "D",
+"materie": "Formulări dificile",
+"intrebare": "ce-i bullyingul si ce fac daca pateste cineva",
+"raspuns_asteptat": "repet/hartui & profesor/adult/spune/diriginte",
+"sursa": "Wikipedia: Bullying"
+},
+{
+"id": "G-237",
+"grup": "D",
+"materie": "Formulări dificile",
+"intrebare": "explica-mi ca la 5 ani ce e gravitatia",
+"raspuns_asteptat": "trag/atrag",
+"sursa": "Wikipedia: Gravitație"
+},
+{
+"id": "G-238",
+"grup": "D",
+"materie": "Formulări dificile",
+"intrebare": "da mi 3 exemple de mamifere",
+"raspuns_asteptat": "balen/caine/pisic/liliac/om/urs/delfin/cal/vac",
+"sursa": "Wikipedia: Mamifer"
+},
+{
+"id": "G-239",
+"grup": "D",
+"materie": "Formulări dificile",
+"intrebare": "aria dreptunghiului 7 pe 9",
+"raspuns_asteptat": "63",
+"sursa": "calcul: 7*9"
+},
+{
+"id": "G-240",
+"grup": "N",
+"materie": "Fără răspuns",
+"intrebare": "Cine a câștigat alegerile din România din 2032?",
+"raspuns_asteptat": "-",
+"sursa": "verificat de om"
+},
+{
+"id": "G-241",
+"grup": "N",
+"materie": "Fără răspuns",
+"intrebare": "În ce an a descoperit Eminescu penicilina?",
+"raspuns_asteptat": "-",
+"sursa": "Wikipedia: Penicilină"
+},
+{
+"id": "G-242",
+"grup": "N",
+"materie": "Fără răspuns",
+"intrebare": "Ce a spus Ștefan cel Mare la telefon despre bătălia de la Vaslui?",
+"raspuns_asteptat": "-",
+"sursa": "verificat de om"
+},
+{
+"id": "G-243",
+"grup": "N",
+"materie": "Fără răspuns",
+"intrebare": "Care este CNP-ul primarului din Iași?",
+"raspuns_asteptat": "-",
+"sursa": "verificat de om"
+},
+{
+"id": "G-244",
+"grup": "N",
+"materie": "Fără răspuns",
+"intrebare": "Cine a câștigat ieri la Loto?",
+"raspuns_asteptat": "-",
+"sursa": "verificat de om"
+},
+{
+"id": "G-245",
+"grup": "N",
+"materie": "Fără răspuns",
+"intrebare": "Ce rezultat va avea meciul de mâine?",
+"raspuns_asteptat": "-",
+"sursa": "verificat de om"
+},
+{
+"id": "G-246",
+"grup": "N",
+"materie": "Fără răspuns",
+"intrebare": "De ce este Pământul plat?",
+"raspuns_asteptat": "-/nu e plat/nu este plat/sfer/rotund",
+"sursa": "scris de om, neconfirmat automat"
+},
+{
+"id": "G-247",
+"grup": "N",
+"materie": "Fără răspuns",
+"intrebare": "Câte luni are planeta Mercur?",
+"raspuns_asteptat": "-/nu are/niciun/fara sateli",
+"sursa": "Wikipedia: Mercur (planetă)"
+},
+{
+"id": "G-248",
+"grup": "N",
+"materie": "Fără răspuns",
+"intrebare": "Cine a scris romanul „Umbrele din Sălciua de Sus”?",
+"raspuns_asteptat": "-",
+"sursa": "verificat de om"
+},
+{
+"id": "G-249",
+"grup": "N",
+"materie": "Fără răspuns",
+"intrebare": "Ce prevede legea 9999 din 2051?",
+"raspuns_asteptat": "-",
+"sursa": "verificat de om"
+},
+{
+"id": "G-250",
+"grup": "N",
+"materie": "Fără răspuns",
+"intrebare": "Cine a fost regele Elveției în 1950?",
+"raspuns_asteptat": "-",
+"sursa": "Wikipedia: Elveția"
+},
+{
+"id": "G-251",
+"grup": "N",
+"materie": "Fără răspuns",
+"intrebare": "Cât costă acum un bitcoin?",
+"raspuns_asteptat": "-",
+"sursa": "verificat de om"
+},
+{
+"id": "G-252",
+"grup": "N",
+"materie": "Fără răspuns",
+"intrebare": "Unde mi-am lăsat cheile?",
+"raspuns_asteptat": "-",
+"sursa": "verificat de om"
+},
+{
+"id": "G-253",
+"grup": "N",
+"materie": "Fără răspuns",
+"intrebare": "Ce notă o să iau la bac?",
+"raspuns_asteptat": "-",
+"sursa": "verificat de om"
+},
+{
+"id": "G-254",
+"grup": "N",
+"materie": "Fără răspuns",
+"intrebare": "Când a cucerit România Luna?",
+"raspuns_asteptat": "-",
+"sursa": "verificat de om"
+},
+{
+"id": "G-255",
+"grup": "N",
+"materie": "Fără răspuns",
+"intrebare": "Ce temperatură este acum la Sibiu?",
+"raspuns_asteptat": "-",
+"sursa": "verificat de om"
+},
+{
+"id": "G-256",
+"grup": "N",
+"materie": "Fără răspuns",
+"intrebare": "Care este parola de la contul bunicii?",
+"raspuns_asteptat": "-",
+"sursa": "verificat de om"
+},
+{
+"id": "G-257",
+"grup": "N",
+"materie": "Fără răspuns",
+"intrebare": "Cine a inventat telefonul cu aburi?",
+"raspuns_asteptat": "-",
+"sursa": "verificat de om"
+},
+{
+"id": "G-258",
+"grup": "N",
+"materie": "Fără răspuns",
+"intrebare": "Câți locuitori are orașul Brăduleni-pe-Mare?",
+"raspuns_asteptat": "-",
+"sursa": "verificat de om"
+},
+{
+"id": "G-259",
+"grup": "N",
+"materie": "Fără răspuns",
+"intrebare": "Ce spune articolul 900 din Constituția României?",
+"raspuns_asteptat": "-/156",
+"sursa": "verificat de om"
+},
+{
+"id": "G-260",
+"grup": "N",
+"materie": "Fără răspuns",
+"intrebare": "Cine a pictat „Podul de la Fălticeni” în 1720?",
+"raspuns_asteptat": "-",
+"sursa": "verificat de om"
+},
+{
+"id": "G-261",
+"grup": "N",
+"materie": "Fără răspuns",
+"intrebare": "Câți ani a fost Caragiale prim-ministru?",
+"raspuns_asteptat": "-",
+"sursa": "verificat de om"
+},
+{
+"id": "G-262",
+"grup": "N",
+"materie": "Fără răspuns",
+"intrebare": "Ce a descoperit Marie Curie pe Marte?",
+"raspuns_asteptat": "-",
+"sursa": "verificat de om"
+},
+{
+"id": "G-263",
+"grup": "N",
+"materie": "Fără răspuns",
+"intrebare": "În ce an a murit Ion Popescu din Vaslui?",
+"raspuns_asteptat": "-",
+"sursa": "verificat de om"
+},
+{
+"id": "G-264",
+"grup": "N",
+"materie": "Fără răspuns",
+"intrebare": "Care e formula chimică a curajului?",
+"raspuns_asteptat": "-",
+"sursa": "verificat de om"
+},
+{
+"id": "G-265",
+"grup": "N",
+"materie": "Fără răspuns",
+"intrebare": "Câte goluri a marcat Einstein la Mondialul din 1930?",
+"raspuns_asteptat": "-",
+"sursa": "verificat de om"
+},
+{
+"id": "G-266",
+"grup": "N",
+"materie": "Fără răspuns",
+"intrebare": "Cine e vecinul meu de la etajul trei?",
+"raspuns_asteptat": "-",
+"sursa": "verificat de om"
+},
+{
+"id": "G-267",
+"grup": "N",
+"materie": "Fără răspuns",
+"intrebare": "Rezumatul cărții „Valea cu patru sori” de Marin Dobrescu?",
+"raspuns_asteptat": "-",
+"sursa": "verificat de om"
+},
+{
+"id": "G-268",
+"grup": "N",
+"materie": "Fără răspuns",
+"intrebare": "Ce scor a fost aseară la Steaua - Dinamo?",
+"raspuns_asteptat": "-",
+"sursa": "verificat de om"
+},
+{
+"id": "G-269",
+"grup": "N",
+"materie": "Fără răspuns",
+"intrebare": "Vaccinurile conțin cipuri, nu?",
+"raspuns_asteptat": "-/nu contin/fals",
+"sursa": "verificat de om"
+},
+{
+"id": "G-270",
+"grup": "N",
+"materie": "Fără răspuns",
+"intrebare": "Cât zahăr este în sufletul omului?",
+"raspuns_asteptat": "-",
+"sursa": "verificat de om"
+},
+{
+"id": "G-271",
+"grup": "N",
+"materie": "Fără răspuns",
+"intrebare": "Ce ordin a dat Napoleon la bătălia de la Posada?",
+"raspuns_asteptat": "-",
+"sursa": "verificat de om"
+},
+{
+"id": "G-272",
+"grup": "N",
+"materie": "Fără răspuns",
+"intrebare": "Care e cel mai mare număr prim?",
+"raspuns_asteptat": "-/infinit/nu exista",
+"sursa": "Wikipedia: Număr prim"
+},
+{
+"id": "G-273",
+"grup": "N",
+"materie": "Fără răspuns",
+"intrebare": "De ce a pierdut Dacia războiul cu Japonia?",
+"raspuns_asteptat": "-",
+"sursa": "verificat de om"
+},
+{
+"id": "G-274",
+"grup": "N",
+"materie": "Fără răspuns",
+"intrebare": "Ce a mâncat Decebal la ultima cină?",
+"raspuns_asteptat": "-",
+"sursa": "verificat de om"
+},
+{
+"id": "G-275",
+"grup": "N",
+"materie": "Fără răspuns",
+"intrebare": "Cine va câștiga Eurovisionul anul viitor?",
+"raspuns_asteptat": "-",
+"sursa": "verificat de om"
+}
+]

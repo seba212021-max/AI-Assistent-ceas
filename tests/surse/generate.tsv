@@ -11,7 +11,7 @@ S|Matematică|Volumul unui con cu raza 3 și înălțimea 4?|12π/37,7/37,699|=m
 S|Matematică|Modulul numărului complex 5 - 12i?|13|=abs(5-12j)
 S|Matematică|Rezolvă inecuația 3x - 7 > 11.|x > 6/(6|=(11+7)/3
 S|Matematică|Cât este log2(40) - log2(5)?|3|=math.log2(8)
-S|Matematică|Cât este sin 150°?|0,5/1/2|=round(math.sin(math.radians(150)),6)
+S|Matematică|Cât este sin 150°?|0,5/1⁄2|=round(math.sin(math.radians(150)),6)
 S|Matematică|Integrala din 3x^2 de la 1 la 3?|26|=27-1
 S|Matematică|Ecuația dreptei prin A(0,1) și B(2,5)?|2x + 1/2x+1/2x - y + 1|=((5-1)/2,1)
 S|Matematică|Dispersia numerelor 2, 4, 4, 4, 5, 5, 7, 9?|4|=statistics.pvariance([2,4,4,4,5,5,7,9])
@@ -27,10 +27,10 @@ S|Informatică|Care e diferența dintre TCP și UDP?|tcp & confirm/ordine/livrar
 S|Informatică|Ce este recursivitatea?|apel/ea insasi/el insusi/sine|Recursivitate
 S|Fizică|Ce forță dă unei mase de 4 kg accelerația 2,5 m/s²?|10 n|=4*2.5
 S|Fizică|Ce energie cinetică are o mașină de 1000 kg la 20 m/s?|200 kj/200000/200.000/200 000|=1000*400/2
-S|Fizică|Ce presiune exercită o coloană de apă de 5 m?|50 kpa/49/50000/50.000/50 000|=1000*9.81*5
+S|Fizică|Ce presiune exercită o coloană de apă de 5 m?|50 kpa/49/49,05/50000/50.000/50 000|=1000*9.81*5
 S|Fizică|Rezistența echivalentă pentru 6 Ω și 3 Ω legate în paralel?|2|=6*3/9
 S|Fizică|Ce spune legea lui Arhimede?|dezlocui/dislocui|Legea lui Arhimede
-S|Fizică|Perioada unui pendul de 1 m pe Pământ?|2 s/2,0/2,01|=2*math.pi*(1/9.81)**.5
+S|Fizică|Perioada unui pendul de 1 m pe Pământ?|2 s/2,0/2,01/2,006|=2*math.pi*(1/9.81)**.5
 S|Fizică|De ce este cerul albastru?|imprasti/difuz|Cer
 S|Fizică|Cu ce viteză se propagă lumina în vid?|299.792/299 792/300.000/300 000/3·10|Viteza luminii
 S|Fizică|Ce lungime de undă are un sunet de 680 Hz la viteza de 340 m/s?|0,5|=340/680
@@ -51,7 +51,7 @@ S|Biologie|Ce produce fotosinteza?|oxigen & gluc/zahar/organic|Fotosinteză
 S|Biologie|Unde are loc respirația celulară?|mitocondri|Mitocondrie
 S|Biologie|Ce glandă produce hormonul de creștere?|hipofiz|Hipofiză
 S|Biologie|Ce este o mutație genetică?|adn/genetic/gen & modific/schimb|Mutație genetică
-S|Biologie|Din încrucișarea Aa cu Aa, ce procent dintre urmași au fenotip recesiv?|25/1/4|=1/4*100
+S|Biologie|Din încrucișarea Aa cu Aa, ce procent dintre urmași au fenotip recesiv?|25/1⁄4|=1/4*100
 S|Biologie|Ce vitamină previne scorbutul?|vitamina c/c|Scorbut
 S|Română|Cine a scris „Moara cu noroc”?|slavici|Moara cu noroc
 S|Română|Ce specie literară este „Moara cu noroc”?|nuvel|Moara cu noroc
@@ -111,7 +111,7 @@ S|Facultate: matematică|Valorile proprii ale matricei cu liniile (4,1), (2,3)?|
 S|Biologie|Ce este mitoza?|diviz & doua|Mitoză
 V|Calcule din viața reală|Am salariul net 4200 lei, chirie 1500, mâncare 1100. Din rest economisesc jumătate. Cât pun deoparte pe lună?|800|=(4200-1500-1100)/2
 V|Calcule din viața reală|O vopsea acoperă 12 m² la litru. Câți litri îmi trebuie pentru 4 pereți de 5 m pe 2,6 m, în două straturi?|8,67/8,7/9|=4*5*2.6*2/12
-V|Calcule din viața reală|Un tren pleacă la 8:45 și ajunge la 13:20. Cât durează drumul?|4 h 35/4 ore și 35/4 ore si 35/4:35|=(13*60+20-8*60-45)
+V|Calcule din viața reală|Un tren pleacă la 8:45 și ajunge la 13:20. Cât durează drumul?|4 h 35 min/4 h 35/4 ore și 35/4 ore si 35/4:35|=(13*60+20-8*60-45)
 V|Calcule din viața reală|Cumpăr 3 cărți a 45 lei și una de 60 lei, cu 10% reducere la total. Cât plătesc?|175,5|=(135+60)*.9
 V|Calcule din viața reală|Pun 5000 lei la bancă, 6% pe an, dobândă compusă, 2 ani. Cât am la final?|5618/5.618|=5000*1.06**2
 V|Calcule din viața reală|Am notele 8, 9 și 7. Ce notă îmi trebuie ca să am media 9?|12/nu se poate/imposibil|=36-24
@@ -143,7 +143,7 @@ V|Calcule din viața reală|Un telefon costă 2400 lei, avans 20%, restul în 10
 V|Calcule din viața reală|O grădină de 25 m pe 16 m are nevoie de gard la 35 lei metrul. Cât costă gardul?|2870/2.870|=82*35
 V|Calcule din viața reală|Beau 2 cafele pe zi a 9 lei, 22 de zile pe lună. Cât cheltui într-un an?|4752/4.752|=2*9*22*12
 V|Calcule din viața reală|Într-o clasă sunt 28 de elevi, cu 4 mai multe fete decât băieți. Câte fete sunt?|16|=(28+4)/2
-V|Calcule din viața reală|Într-o cutie sunt 5 bile roșii și 3 albe. Ce șansă am să scot două roșii una după alta, fără să le pun înapoi?|5/14/35,7/0,357|=5/8*4/7
+V|Calcule din viața reală|Într-o cutie sunt 5 bile roșii și 3 albe. Ce șansă am să scot două roșii una după alta, fără să le pun înapoi?|5⁄14/35,7/0,357|=5/8*4/7
 V|Calcule din viața reală|Am media 8,40 din 5 note. Ce medie am după ce iau un 10?|8,67/8,66|=(42+10)/6
 V|Calcule din viața reală|Amestec 2 l de sirop de 40% cu 3 l de 10%. Ce concentrație obțin?|22|=(80+30)/5
 V|Calcule din viața reală|Cresc 8 cm pe an și am 1,52 m. În câți ani ajung la 1,76 m?|3|=(176-152)/8
@@ -156,7 +156,7 @@ V|Calcule din viața reală|Într-o clasă de 35 de elevi raportul dintre fete �
 V|Calcule din viața reală|Am 70 kg și 1,75 m. Ce indice de masă corporală am?|22,9/22,86|=70/1.75**2
 V|Calcule din viața reală|10 oameni dau mâna fiecare cu fiecare. Câte strângeri de mână sunt?|45|=math.comb(10,2)
 V|Calcule din viața reală|Câte coduri de 3 litere diferite pot face din 26 de litere?|15600/15.600/15 600|=26*25*24
-V|Calcule din viața reală|Cumpăr cu 45 lei și vând cu 60 lei. Ce adaos am în procente?|33,3|=15/45*100
+V|Calcule din viața reală|Cumpăr cu 45 lei și vând cu 60 lei. Ce adaos am în procente?|33,3/33,33|=15/45*100
 V|Calcule din viața reală|Un melc urcă 3 m ziua și alunecă 2 m noaptea pe un zid de 10 m. În câte zile ajunge sus?|8|=7+1
 V|Calcule din viața reală|Cât fac 15% din 240 plus 25% din 80?|56|=36+20
 V|Calcule din viața reală|Cât înseamnă 68 °F în grade Celsius?|20|=(68-32)*5/9
@@ -224,7 +224,7 @@ D|Formulări dificile|cum scap de sughit|respir/apa|Sughiț
 D|Formulări dificile|radical din 2 cu 3 zecimale|1,414|=round(2**.5,3)
 D|Formulări dificile|cat ii 7 la a 3-a|343|=7**3
 D|Formulări dificile|3 sferturi din 80|60|=80*3/4
-D|Formulări dificile|ce e mai mare 3/7 sau 4/9|4/9|=4/9>3/7
+D|Formulări dificile|ce e mai mare 3/7 sau 4/9|4⁄9|=4/9>3/7
 D|Formulări dificile|cnd a fost revolutia romana din decembrie|1989|Revoluția Română din 1989
 D|Formulări dificile|who wrote luceafarul|eminescu|Luceafărul (poezie)
 D|Formulări dificile|cine ii presedintele la franta acum|-|=1
