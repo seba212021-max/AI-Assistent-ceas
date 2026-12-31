@@ -27,7 +27,7 @@ final class ProblemeTests: XCTestCase {
                   ("suma pătratelor rădăcinilor ecuației x^2-6x+4=0", "28"), ("produsul rădăcinilor ecuației 2x^2-3x-8=0", "−4"), ("distanța de la punctul (3,-1) la dreapta 5x - 12y + 2 = 0", "29/13 ≈ 2,230769"), ("distanța dintre punctele (1,2) și (4,6)", "5")])
     }
     func testAditie() {
-        verifica([("propenă + HBr", "2-bromopropan"), ("propena cu HBr în prezența peroxizilor", "1-bromopropan"), ("etenă + Br2", "1,2-dibromoetan"), ("1-butenă + HCl", "2-clorobutan"), ("propenă + H2O", "2-propanol"), ("izobutenă + HBr", "2-bromo-2-metilpropan"), ("etenă + HCl", "cloroetan"), ("propenă + HCl cu peroxizi", "2-cloropropan")])
+        verifica([("propenă + HBr", "2-bromopropan"), ("propena cu HBr în prezența peroxizilor", "1-bromopropan"), ("propenă + HBr, fără peroxizi", "2-bromopropan"), ("propenă + HBr în absența peroxizilor", "2-bromopropan"), ("etenă + Br2", "1,2-dibromoetan"), ("1-butenă + HCl", "2-clorobutan"), ("propenă + H2O", "2-propanol"), ("izobutenă + HBr", "2-bromo-2-metilpropan"), ("etenă + HCl", "cloroetan"), ("propenă + HCl cu peroxizi", "2-cloropropan")])
     }
     func testIzomeri() { verifica([("Câți izomeri are C5H12?", "3"), ("câți izomeri are heptanul", "9"), ("câți izomeri are C4H8", nil)]) }
     func testGrupeDeSange() {

@@ -24,6 +24,8 @@ final class LectiiRealeTests: XCTestCase {
     func testComparatii() { contine([("Care este diferența dintre coadă și stivă?", ["primul intrat", "ultimul intrat"]), ("Ce deosebire este între conducție și convecție?", ["conducție", "convecție"])]) }
     func testListaPeAni() { contine([("Ce teritorii a pierdut România în 1940?", ["Basarabia", "Transilvaniei", "Cadrilater"])]) }
     func testVecini() { contine([("Cu ce state se învecinează România?", ["Ungaria", "Serbia", "Bulgaria"])]) }
+    /// „Cine a descris operonul lac?” (quiz) nu răspunde la ce face operonul.
+    func testQuizCineNuRaspundeLaCe() { for q in ["Ce face operonul lac?", "Ce descrie operonul lactozei?"] { XCTAssertFalse(text(q).contains("Cine a"), "\(q) → \(text(q))"); XCTAssertFalse(text(q).isEmpty, q) } }
     func testVarsta() { contine([("Pot să muncesc la 15 ani?", ["părin"])]) }
     func testNumeFaraMajuscula() { XCTAssertEqual(Text.indreapta("cand a intrat romania in ue"), "cand a intrat România in ue"); XCTAssertTrue(text(Text.indreapta("cand a fost revolutia din romania")).contains("1989")) }
     /// O carte cu titlul „Primii oameni în Lună” nu este un om.

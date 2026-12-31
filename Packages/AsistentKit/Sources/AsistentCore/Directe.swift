@@ -132,6 +132,8 @@ extension Cautare {
         if let a = numarat(q) { if let b = numarat(rand[0]) { return !a.isDisjoint(with: b) }; let mele = ponderi.reduce(into: Set<String>()) { $0.formUnion($1.forme) }; return numara(p.text, a) && ale.filter(mele.contains).count * 2 >= ale.count }
         guard !ale.isEmpty else { return false }
         let mele = ponderi.reduce(into: Set<String>()) { $0.formUnion($1.forme) }, titlu = Set(Text.cuvinte(p.fisa.titlu).map(Text.radacina))
+        // „Cine a formulat imperativul?” nu răspunde la „ce cere imperativul?”
+        if Text.cuvinte(rand[0]).first == "cine", Set(Text.cuvinte(q)).isDisjoint(with: ["cine", "cui", "autor", "autorul", "care"]), !ale.isSubset(of: mele) { return false }
         let comune = Double(ale.filter { mele.contains($0) || titlu.contains($0) }.count) / Double(ale.count)
         let acoperit = ponderi.reduce(0.0) { $0 + ($1.forme.isDisjoint(with: ale) ? 0 : $1.pondere) }
         let tot = Set(Text.cuvinte(p.text).map(Text.radacina)).union(titlu)

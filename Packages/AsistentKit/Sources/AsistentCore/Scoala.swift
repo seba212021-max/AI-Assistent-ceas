@@ -14,7 +14,7 @@ extension Probleme {
     /// Alchenă + HX, apă, halogen sau hidrogen: halogenul (ori OH) ajunge la carbonul cu mai puțini hidrogeni, iar HBr cu peroxizi invers.
     static func aditie(_ p: Problema) -> R? {
         guard let g = p.g(#"\b(eten[ae]|etilen[ae]|propen[ae]|propilen[ae]|1-?buten[ae]|2-?buten[ae]|izobuten[ae]|2-?metilpropen[ae])\w* ?(?:\+|si|cu|reactioneaza cu|reactia cu|aditia (?:de|cu)) ?(hcl|hbr|hi|cl2|br2|h2o|apa|h2|acid clorhidric|acid bromhidric|clor|brom|hidrogen)\b"#) else { return nil }
-        let a = g[1].replacingOccurrences(of: "-", with: ""), perox = p.are("peroxi")
+        let a = g[1].replacingOccurrences(of: "-", with: ""), perox = p.are("peroxi") && !p.are(#"\b(?:fara|nu|lipsa|absenta|lipseste|lipsesc)\b(?: \w+){0,2} peroxi"#)
         // catena, numele cu halogenul la mijloc (Markovnikov), la capăt și cu doi halogeni
         let k: (alcan: String, m: String, c: String, d: String) = a.hasPrefix("et") ? ("etan", "etan", "etan", "1,2-etan") : a.hasPrefix("prop") ? ("propan", "2-propan", "1-propan", "1,2-propan") : a.hasPrefix("1but") ? ("butan", "2-butan", "1-butan", "1,2-butan") : a.hasPrefix("2but") ? ("butan", "2-butan", "2-butan", "2,3-butan") : ("izobutan", "2-metil-2-propan", "2-metil-1-propan", "2-metil-1,2-propan")
         func hal(_ poz: String, _ h: String) -> String { // „2-propan” + „clor” → „2-cloropropan”; „2-metil-2-propan” → „2-cloro-2-metilpropan”
