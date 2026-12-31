@@ -1,0 +1,197 @@
+import Foundation
+
+/// Prelucrarea textului românesc. Același cod pregătește și indexul, și întrebarea,
+/// deci diacriticele și formele flexionate se potrivesc fără reguli în două locuri.
+public enum Text {
+    // MARK: Diacritice
+
+    @inline(__always)
+    static func plat(_ s: Unicode.Scalar) -> Unicode.Scalar? {
+        switch s.value {
+        case 0x41...0x5A: return Unicode.Scalar(s.value + 32)
+        case 0x61...0x7A, 0x30...0x39: return s
+        case 0x103, 0x102, 0xE2, 0xC2, 0xE0, 0xC0, 0xE1, 0xC1, 0xE4, 0xC4, 0xE3, 0xC3, 0xE5, 0xC5, 0x101, 0x105: return "a"
+        case 0xEE, 0xCE, 0xED, 0xCD, 0xEC, 0xCC, 0xEF, 0xCF, 0x12B: return "i"
+        case 0x219, 0x218, 0x15F, 0x15E, 0x161, 0x160, 0x15B: return "s"
+        case 0x21B, 0x21A, 0x163, 0x162, 0x165: return "t"
+        case 0xE9, 0xC9, 0xE8, 0xC8, 0xEA, 0xCA, 0xEB, 0xCB, 0x119, 0x11B, 0x113: return "e"
+        case 0xF3, 0xD3, 0xF2, 0xD2, 0xF4, 0xD4, 0xF6, 0xD6, 0xF5, 0xD5, 0x151, 0x150, 0xF8: return "o"
+        case 0xFA, 0xDA, 0xF9, 0xD9, 0xFB, 0xDB, 0xFC, 0xDC, 0x171, 0x16B: return "u"
+        case 0xE7, 0xC7, 0x10D, 0x10C, 0x107: return "c"
+        case 0xF1, 0xD1, 0x144: return "n"
+        case 0x17E, 0x17D, 0x17C, 0x17A: return "z"
+        case 0xFD, 0xDD: return "y"
+        case 0x142, 0x141: return "l"
+        case 0x2080...0x2089: return Unicode.Scalar(s.value - 0x2080 + 0x30)   // H₂O → h2o
+        case 0xB2: return "2"
+        case 0xB3: return "3"
+        case 0xB9: return "1"
+        default: return nil
+        }
+    }
+
+    /// Litere mici, fără diacritice; restul caracterelor rămân.
+    public static func faraDiacritice(_ s: String) -> String {
+        var r = String.UnicodeScalarView()
+        for u in s.precomposedStringWithCanonicalMapping.unicodeScalars { r.append(plat(u) ?? u) }
+        return String(r).lowercased()
+    }
+
+    // MARK: Cuvinte
+
+    /// Cuvintele textului, fără diacritice, în ordinea lor.
+    public static func cuvinte(_ s: String) -> [String] {
+        var r: [String] = []
+        var cur = String.UnicodeScalarView()
+        func gata() { if !cur.isEmpty { r.append(String(cur)); cur = String.UnicodeScalarView() } }
+        let u = Array(s.precomposedStringWithCanonicalMapping.unicodeScalars)
+        var i = 0
+        while i < u.count {
+            let c = u[i]
+            if let p = plat(c) { cur.append(p) }
+            else if (c == "+" || c == "#"), cur.count == 1, cur.first == "c", i + 1 <= u.count {   // C++, C#
+                if c == "+", i + 1 < u.count, u[i + 1] == "+" { cur.append(contentsOf: "pp".unicodeScalars); i += 1; gata() }
+                else if c == "#" { cur.append(contentsOf: "sharp".unicodeScalars); gata() }
+                else { gata() }
+            }
+            else if c.value == 0xAD { }                              // cratimă opțională
+            else if c.value > 0x7F, c.properties.isAlphabetic {      // greacă, chirilică
+                cur.append(contentsOf: String(c).lowercased().unicodeScalars)
+            }
+            else { gata() }
+            i += 1
+        }
+        gata()
+        return r
+    }
+
+    /// Cuvinte fără greutate într-o întrebare.
+    public static let goale: Set<String> = Set("""
+    a ai al ale am ar are as asa asta astea ati atat atunci au avea avem aveti avut aia ala alt alta alte altii azi ba ca cam care carei caror carora caruia cat cata cate cati ce cea ceea cei cel cele celor \
+    cere ceva chiar ci cine cineva cu cui cum cumva da daca dar dau de deci deja deoarece desi despre din dintr dintre doar dupa e ea ei el ele era erau este esti eu face fac faci facut fara fi fie fiind fiecare fost \
+    iar ii il imi in inca insa intr intre isi iti iata la le li lor lui l m ma mai mea mei mele meu mi mie mod multa multe multi mult ne nici nimic niste noi nostru noastra nu o ori orice \
+    pana parca pe pentru peste poate pot poti prea prin printr printre putea s sa sale sau se si sunt sub suntem sunteti ta tale tau te ti tot toata toate toti totusi tu un una unde unei unele uneia unii unor unui unul \
+    va vei veti vom vor voi vrea vreau vreo vrei v x i d n zi zice zici spune spuneti explica explicami arata aratami descrie defineste definitie inseamna numeste numesc numeau intelege intelegi stii stiu afla rog mersi salut buna \
+    care anume oare exact simplu pascurt scurt detalii exemplu aia aceasta acest acesta acestea acestei acestui aceste acestia acel acela acele acelea acolo aici cand folosit folosesc foloseste functioneaza reprezinta intrebare raspunde ajuta
+    """.split(whereSeparator: { $0 == " " || $0 == "\n" }).map(String.init))
+
+    // MARK: Rădăcina cuvântului
+
+    static let exceptii: [String: String] = {
+        var r: [String: String] = [:]
+        func p(_ rad: String, _ forme: String) { for f in forme.split(separator: " ") { r[String(f)] = rad } }
+        p("om", "om omul omului oameni oamenii oamenilor")
+        p("stel", "stea steaua stele stelei stelele stelelor")
+        p("calcul", "calcul"); p("vehicul", "vehicul"); p("modul", "modul"); p("triunghi", "triunghi triunghiul triunghiului triunghiuri triunghiurile triunghiurilor")
+        p("mas", "masa mese masei mesele meselor mase masele maselor")
+        p("fat", "fata fete fetei fetele fetelor")
+        p("baiat", "baiat baiatul baieti baietii baiatului baietilor")
+        p("tar", "tara tari tarii tarile tarilor")
+        p("mar", "mare marea marii mari marile marilor")
+        p("sang", "sange sangele sangelui"); p("ou", "ou oul oua ouale oului oualor")
+        p("cap", "cap capul capului capete capetele"); p("rad", "raza raze razei razele razelor")
+        p("sar", "sare sarea saruri sarurile sarurilor sarii")
+        for n in "drept raport port sport transport cost lant vant export import gest gust rost post venit profit front cont text punct aport vot stat regat impozit".split(separator: " ") {
+            for f in ["", "ul", "ului", "uri", "urile", "urilor"] { r[n + f] = String(n) }
+        }
+        return r
+    }()
+
+    @inline(__always) static func vocala(_ b: UInt8) -> Bool { b == 97 || b == 101 || b == 105 || b == 111 || b == 117 }
+
+    /// Reduce un cuvânt (deja fără diacritice) la o rădăcină stabilă.
+    public static func radacina(_ w: String) -> String {
+        if let e = exceptii[w] { return e }
+        var b = Array(w.utf8)
+        guard b.count > 3, b.allSatisfy({ $0 >= 97 && $0 <= 122 }) else {
+            if b.count == 3, let u = b.last, vocala(u), !vocala(b[1]), b.allSatisfy({ $0 >= 97 && $0 <= 122 }) { return String(w.dropLast()) }
+            return w
+        }
+        func are(_ s: StaticString, _ minim: Int) -> Bool {
+            let n = s.utf8CodeUnitCount
+            guard b.count - n >= minim else { return false }
+            return s.withUTF8Buffer { p in
+                let start = b.count - n
+                for i in 0..<n where b[start + i] != p[i] { return false }
+                return true
+            }
+        }
+        // 1. articol hotărât și plural
+        if are("urilor", 3) { b.removeLast(are("turilor", 3) ? 4 : 6) }
+        else if are("urile", 3) { b.removeLast(are("turile", 3) ? 3 : 5) }
+        else if are("ului", 2) { b.removeLast(4) }
+        else if are("uri", 3) { b.removeLast(are("turi", 3) ? 1 : 3) }
+        else if are("ilor", 2) || are("elor", 2) || are("alor", 2) { b.removeLast(3) }
+        else if are("elui", 2) || are("alui", 3) { b.removeLast(3) }
+        else if are("ile", 2) || are("ele", 2) { b.removeLast(2) }
+        else if are("ul", 2) { b.removeLast(2) }
+        else if are("eaza", 3) { b.removeLast(4) }
+        else if are("easca", 3) || are("esc", 4) { b.removeLast(are("esc", 4) ? 3 : 5) }
+        // 2. vocalele de la sfârșit
+        let i = b.last == 105
+        while let u = b.last, vocala(u), b.count > 2 { b.removeLast() }
+        // 3. alternanțe: acizi → acid, școală → școl
+        let n = b.count
+        if i, n >= 3, b[n - 1] == 122, [105, 97, 110, 114].contains(b[n - 2]) { b[n - 1] = 100 }
+        if n >= 4 {
+            for k in stride(from: n - 2, through: max(1, n - 4), by: -1) where b[k] == 97 && (b[k - 1] == 111 || b[k - 1] == 101) { b.remove(at: k); break }
+        }
+        return String(decoding: b, as: UTF8.self)
+    }
+
+    /// Rădăcini posibile pentru un cuvânt din întrebare; prima e cea folosită și în index.
+    public static func variante(_ w: String) -> [String] {
+        var r = [radacina(w)]
+        func pune(_ s: String) { if s.count >= 3, !r.contains(s) { r.append(s) } }
+        if exceptii[w] == nil {
+            if w.hasSuffix("ele"), w.count >= 6 { pune(String(w.dropLast())) }      // modele → model
+            if w.hasSuffix("el"), w.count >= 5 { pune(String(w.dropLast(2))) }      // model → mod(ele)
+            if w.hasSuffix("ul"), w.count >= 6 { pune(w) }
+        }
+        return r
+    }
+
+    /// Textul pregătit pentru index: rădăcinile, despărțite prin spațiu.
+    public static func pentruIndex(_ s: String) -> String { cuvinte(s).map(radacina).joined(separator: " ") }
+
+    // MARK: Propoziții
+
+    static let prescurtari: Set<String> = ["art", "alin", "nr", "lit", "dr", "prof", "ex", "etc", "pag", "cap", "sec", "aprox", "km", "min", "max", "str", "sf", "cca", "vol", "fig", "resp", "hr", "ing", "gen", "col", "lt", "ro", "engl", "lat", "fr", "germ", "gr", "n", "î", "d", "e", "m", "t", "h"]
+
+    /// Împarte în propoziții, fără să rupă „art. 5”, „1.234” sau inițialele.
+    public static func propozitii(_ s: String) -> [String] {
+        var r: [String] = []
+        for linie in s.split(whereSeparator: \.isNewline) {
+            let c = Array(linie)
+            var start = 0, i = 0
+            while i < c.count {
+                if c[i] == "." || c[i] == "!" || c[i] == "?" || c[i] == ";" && i - start > 120 {
+                    var f = i + 1
+                    while f < c.count, "\"”»)'".contains(c[f]) { f += 1 }
+                    let spatiu = f < c.count && c[f] == " "
+                    var ok = f >= c.count || spatiu
+                    if ok, c[i] == ".", spatiu {
+                        var k = i - 1
+                        while k >= start, c[k].isLetter { k -= 1 }
+                        let ultim = String(c[(k + 1)..<i]).lowercased()
+                        if prescurtari.contains(ultim) || (ultim.count == 1 && c[i - 1].isUppercase) { ok = false }
+                        if f + 1 < c.count, c[f + 1].isLowercase { ok = false }
+                        if k == start - 1, ultim.isEmpty { ok = false }
+                        if ultim.isEmpty, i > start, c[i - 1].isNumber, i - start <= 3 { ok = false }   // „1. Titlu”
+                    }
+                    if ok {
+                        let p = String(c[start..<f]).trimmingCharacters(in: .whitespaces)
+                        if !p.isEmpty { r.append(p) }
+                        start = f; i = f; continue
+                    }
+                }
+                i += 1
+            }
+            if start < c.count {
+                let p = String(c[start...]).trimmingCharacters(in: .whitespaces)
+                if !p.isEmpty { r.append(p) }
+            }
+        }
+        return r
+    }
+}

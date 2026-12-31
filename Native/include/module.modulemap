@@ -1,0 +1,6 @@
+module MotorLLM {
+    header "motor.h"
+    link "c++"
+    link framework "Accelerate"
+    export *
+}

@@ -1,0 +1,13 @@
+.build/
+build/
+out/
+DerivedData/
+xcuserdata/
+.DS_Store
+*.ipa
+.swiftpm/
+Vendor/
+*.gguf
+*.db
+!Packages/AsistentKit/Tests/**/*.db
+__pycache__/

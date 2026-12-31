@@ -1,0 +1,21 @@
+cmake_minimum_required(VERSION 3.20)
+project(MotorLLM C CXX)
+set(CMAKE_CXX_STANDARD 17)
+set(CMAKE_CXX_VISIBILITY_PRESET hidden)
+set(CMAKE_POSITION_INDEPENDENT_CODE ON)
+set(LLAMA_DIR "${CMAKE_CURRENT_SOURCE_DIR}/../build/llama.cpp" CACHE PATH "sursa llama.cpp")
+
+set(BUILD_SHARED_LIBS OFF CACHE BOOL "" FORCE)
+foreach(o LLAMA_BUILD_COMMON LLAMA_BUILD_TESTS LLAMA_BUILD_TOOLS LLAMA_BUILD_EXAMPLES LLAMA_BUILD_SERVER LLAMA_BUILD_APP LLAMA_BUILD_UI
+          LLAMA_OPENSSL GGML_METAL GGML_BLAS GGML_CPU_REPACK GGML_OPENMP GGML_LLAMAFILE GGML_CCACHE)
+  set(${o} OFF CACHE BOOL "" FORCE)
+endforeach()
+add_subdirectory(${LLAMA_DIR} llama EXCLUDE_FROM_ALL)
+
+add_library(motor STATIC src/motor.cpp)
+target_include_directories(motor PUBLIC include)
+target_link_libraries(motor PUBLIC llama)
+if(NOT CMAKE_SYSTEM_NAME STREQUAL "watchOS")
+  add_executable(evalueaza src/evalueaza.cpp)
+  target_link_libraries(evalueaza PRIVATE motor)
+endif()

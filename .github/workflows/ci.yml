@@ -1,0 +1,110 @@
+name: CI
+on:
+  push:
+    branches: [main, 'claude/**']
+    paths-ignore: ['**.md']
+  workflow_dispatch:
+concurrency:
+  group: ci-${{ github.ref }}
+  cancel-in-progress: true
+permissions:
+  contents: write
+jobs:
+  logica:
+    runs-on: ubuntu-latest
+    container: swift:6.2-noble
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - run: apt-get update -qq && apt-get install -y -qq zlib1g-dev >/dev/null
+      - name: Teste
+        run: swift test --package-path Packages/AsistentKit
+      - name: Pachetul de start
+        run: |
+          swift run --package-path Packages/AsistentKit -c release asistent-tool lectii Continut/lectii start.db "$(date +%Y.%m.%d)"
+          ls -la start.db
+      - uses: actions/upload-artifact@v4
+        with: { name: start, path: start.db }
+  aplicatie:
+    needs: logica
+    runs-on: macos-26
+    timeout-minutes: 60
+    env:
+      DEVELOPER_DIR: /Applications/Xcode_26.6.app/Contents/Developer
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { name: start, path: App/Watch/Resurse }
+      - uses: actions/cache@v4
+        id: motor
+        with: { path: Vendor/MotorLLM.xcframework, key: "motor-${{ hashFiles('Native/**', 'scripts/llama.sh') }}" }
+      - if: steps.motor.outputs.cache-hit != 'true'
+        run: scripts/llama.sh
+      - name: IPA pentru ceas
+        run: |
+          set -o pipefail
+          xcodebuild -project App/Asistent.xcodeproj -scheme Asistent -configuration Release -destination 'generic/platform=iOS' -derivedDataPath build/dev ARCHS=arm64 CURRENT_PROJECT_VERSION=$GITHUB_RUN_NUMBER CODE_SIGNING_ALLOWED=NO build 2>&1 | tee build-dev.log | grep -E 'error:|BUILD|\*\*' || { tail -60 build-dev.log; exit 1; }
+          mkdir -p build/ipa/Payload && cp -R build/dev/Build/Products/Release-iphoneos/Asistent.app build/ipa/Payload/
+          (cd build/ipa && zip -qry ../../Asistent.ipa Payload)
+          C=build/ipa/Payload/Asistent.app/Watch/AsistentWatch.app
+          test -f "$C/AsistentWatch"; test -s "$C/start.db"; file "$C/AsistentWatch"
+          [ -z "$(find build/ipa/Payload -name '*.appex')" ]     # fiecare extensie ar consuma un App ID
+          plutil -p "$C/Info.plist" | grep -E 'BundleIdentifier|MinimumOS|WK'
+          ls -la Asistent.ipa; shasum -a 256 Asistent.ipa | tee Asistent.ipa.sha256
+      - uses: actions/upload-artifact@v4
+        with: { name: ipa, path: 'Asistent.ipa*' }
+      - name: Build simulator
+        run: |
+          set -o pipefail
+          xcodebuild -project App/Asistent.xcodeproj -scheme AsistentWatch -configuration Release -destination 'generic/platform=watchOS Simulator' -derivedDataPath build/sim ARCHS=arm64 CODE_SIGNING_ALLOWED=NO build 2>&1 | tee build-sim.log | grep -E 'error:|BUILD|\*\*' || { tail -60 build-sim.log; exit 1; }
+      - name: Capturi la 46 mm
+        timeout-minutes: 25
+        run: scripts/capturi.sh build/sim capturi
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: { name: capturi, path: capturi }
+  publicare:
+    needs: [logica, aplicatie]
+    runs-on: ubuntu-latest
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - uses: actions/download-artifact@v4
+        with: { name: ipa }
+      - run: |
+          sha256sum -c Asistent.ipa.sha256
+          gh release create "build-$GITHUB_RUN_NUMBER" Asistent.ipa Asistent.ipa.sha256 --target "$GITHUB_SHA" --latest --title "Asistent, build $GITHUB_RUN_NUMBER" \
+            --notes "IPA nesemnat: gazda de iPhone și aplicația de Apple Watch. Testat doar în simulator, nu pe ceas. Instalare: README.md" \
+            || gh release upload "build-$GITHUB_RUN_NUMBER" Asistent.ipa Asistent.ipa.sha256 --clobber
+          gh release list --limit 50 --json tagName --jq '.[].tagName | select(startswith("build-"))' | tail -n +6 | while read -r t; do gh release delete "$t" --yes --cleanup-tag; done
+  windows:
+    needs: publicare
+    runs-on: windows-latest
+    env: { ASISTENT_FARA_DESCHIDERE: '1' }
+    steps:
+      - uses: actions/checkout@v4
+      - name: Windows PowerShell 5.1, de două ori la rând
+        shell: powershell
+        run: |
+          1..2 | ForEach-Object { Get-Content -Raw install.ps1 | iex }
+          $f = Join-Path ([Environment]::GetFolderPath('Desktop')) 'Asistent'
+          Get-ChildItem $f
+          if ((Get-Item "$f\Asistent.ipa").Length -lt 1MB) { throw 'IPA prea mic' }
+          if (-not (Test-Path "$f\Pasii urmatori.url")) { throw 'Lipsesc pasii urmatori' }
+      - name: Descărcare eșuată și fișier stricat, în PowerShell 7
+        shell: pwsh
+        run: |
+          $s = Get-Content -Raw install.ps1
+          $env:ASISTENT_FOLDER = Join-Path $env:RUNNER_TEMP 'Folder cu spatii'
+          $env:ASISTENT_SURSA = 'https://github.com/${{ github.repository }}/releases/download/nu-exista'
+          $e = $null; try { iex $s } catch { $e = $_.Exception.Message }
+          if ($e -notlike 'Nu am putut descarca*') { throw "Mesaj neasteptat: $e" }
+          $d = Join-Path $env:RUNNER_TEMP 'stricat'; New-Item -ItemType Directory $d | Out-Null
+          Set-Content "$d\Asistent.ipa" 'gresit'; Set-Content "$d\Asistent.ipa.sha256" ('0' * 64)
+          $p = Start-Process python -ArgumentList '-m','http.server','8765','--directory',$d -PassThru -WindowStyle Hidden; Start-Sleep 4
+          $env:ASISTENT_SURSA = 'http://127.0.0.1:8765'
+          $e = $null; try { iex $s } catch { $e = $_.Exception.Message }
+          Stop-Process $p
+          if ($e -notlike 'Fisierul descarcat este incomplet*') { throw "Mesaj neasteptat: $e" }
+          if (Test-Path $env:ASISTENT_FOLDER) { throw 'A scris un fisier neverificat' }

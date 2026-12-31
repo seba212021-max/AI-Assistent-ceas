@@ -1,0 +1,122 @@
+import AsistentCore
+import SwiftUI
+
+struct ListaMaterii: View {
+    @Environment(Model.self) private var model
+    var body: some View {
+        List(model.materii, id: \.materie) { m in
+            let t = Materie.pentru(m.materie)
+            NavigationLink(value: Destinatie.materie(m.materie)) { Rand(titlu: m.materie, detaliu: "\(m.documente) \(m.documente == 1 ? "subiect" : "subiecte")", simbol: t.simbol, culoare: t.culoare) }
+                .listRowBackground(RoundedRectangle(cornerRadius: 20).fill(t.culoare.opacity(0.12)))
+        }.navigationTitle("Materii")
+    }
+}
+/// O listă de nume încărcată din bază; un singur element se sare.
+private struct ListaNume: View {
+    @Environment(Model.self) private var model
+    let titlu: String, materie: String, simbol: String
+    let ia: (Biblioteca) async -> [String]; let spre: (String) -> Destinatie; let nume: (String) -> String
+    @State private var l: [String]?
+    var body: some View {
+        let t = Materie.pentru(materie)
+        List(l ?? [], id: \.self) { c in
+            NavigationLink(value: spre(c)) { Rand(titlu: nume(c), simbol: simbol, culoare: t.culoare) }.listRowBackground(RoundedRectangle(cornerRadius: 20).fill(t.culoare.opacity(0.12)))
+        }
+        .overlay { if l == nil { ProgressView() } }
+        .navigationTitle(titlu).task { if l == nil { l = await ia(model.biblioteca) } }
+    }
+}
+struct ListaClase: View {
+    let materie: String
+    var body: some View { ListaNume(titlu: materie, materie: materie, simbol: "square.stack.3d.up.fill", ia: { await $0.clase(materie) }, spre: { .clasa(materie, $0) }, nume: { $0.isEmpty ? "General" : $0.allSatisfy { "IVX".contains($0) } ? "Clasa a \($0)-a" : $0 }) }
+}
+struct ListaCapitole: View {
+    let materie: String, clasa: String
+    var body: some View { ListaNume(titlu: clasa.isEmpty ? materie : clasa, materie: materie, simbol: "folder.fill", ia: { await $0.capitole(materie, clasa) }, spre: { .capitol(materie, clasa, $0) }, nume: { $0.isEmpty ? "Toate" : $0 }) }
+}
+struct ListaLectii: View {
+    @Environment(Model.self) private var model
+    let materie: String, clasa: String, capitol: String
+    @State private var l: [FisaDocument]?
+    var body: some View {
+        let t = Materie.pentru(materie)
+        List(l ?? []) { f in NavigationLink(value: f) { Rand(titlu: f.titlu, simbol: t.simbol, culoare: t.culoare) }.listRowBackground(RoundedRectangle(cornerRadius: 20).fill(t.culoare.opacity(0.12))) }
+            .overlay { if l == nil { ProgressView() } }
+            .navigationTitle(capitol.isEmpty ? materie : capitol).task { if l == nil { l = await model.biblioteca.documente(materie, clasa, capitol) } }
+    }
+}
+
+struct EcranLectie: View {
+    @Environment(Model.self) private var model
+    let fisa: FisaDocument
+    @State private var pasaje: [Pasaj] = []
+    @State private var intrebari = 0
+    @State private var favorit = false
+    var body: some View {
+        let c = fisa.tema.culoare
+        ScrollView {
+            LazyVStack(alignment: .leading, spacing: 12) {
+                VStack(alignment: .leading, spacing: 3) {
+                    if !fisa.loc.isEmpty { Text(fisa.loc).font(.caption2).foregroundStyle(.secondary) }
+                    Text(fisa.titlu).font(.system(.title3, design: .rounded, weight: .bold)).foregroundStyle(c)
+                }
+                ForEach(Array(pasaje.enumerated()), id: \.offset) { i, p in
+                    VStack(alignment: .leading, spacing: 6) {
+                        if !p.titlu.isEmpty, p.titlu != fisa.titlu, i == 0 || pasaje[i - 1].titlu != p.titlu { Text(p.titlu).font(.system(.headline, design: .rounded)) }
+                        if ["Formule", "Greșeli frecvente"].contains(p.titlu) { Card(culoare: p.titlu == "Formule" ? c : Color(hex: 0xFF9F2E)) { TextLectie(text: p.text, culoare: c) } } else { TextLectie(text: p.text, culoare: c) }
+                    }
+                }
+                if intrebari > 0 { NavigationLink { Quiz(titlu: fisa.titlu) { await $0.quizLectie(fisa) } } label: { Pastila(text: "Verifică-te (\(intrebari))", simbol: "checkmark.seal.fill", culoare: c) }.buttonStyle(Apasat()) }
+                InfoSursa(f: fisa)
+            }.padding(.horizontal, 6).padding(.bottom, 12)
+        }
+        .toolbar { ToolbarItem(placement: .topBarTrailing) {
+            Button { favorit = (try? model.utilizator.comutaFavorit(cheie: fisa.cheie, titlu: fisa.titlu, materie: fisa.materie)) ?? favorit; model.vibreaza(.click) } label: { Image(systemName: favorit ? "star.fill" : "star").foregroundStyle(Color(hex: 0xF2C94C)) }
+                .accessibilityLabel(favorit ? "Scoate de la favorite" : "Adaugă la favorite")
+        } }
+        .task { favorit = model.utilizator.eFavorit(fisa.cheie); (pasaje, intrebari) = await model.biblioteca.citeste(fisa) }
+    }
+}
+
+/// Formulele sau cronologia, adunate din toate lecțiile.
+struct Adunate: View {
+    @Environment(Model.self) private var model
+    let titlu: String, gol: String
+    @State private var p: [Pasaj]?
+    var body: some View {
+        let grupe = Dictionary(grouping: p ?? [], by: \.fisa.materie).sorted { $0.key < $1.key }
+        ScrollView {
+            LazyVStack(alignment: .leading, spacing: 10) {
+                if let p, p.isEmpty { Text(gol).font(.footnote).foregroundStyle(.secondary) }
+                ForEach(grupe, id: \.key) { g in
+                    let t = Materie.pentru(g.key)
+                    Label(g.key, systemImage: t.simbol).font(.system(.headline, design: .rounded)).foregroundStyle(t.culoare)
+                    ForEach(g.value) { x in
+                        NavigationLink(value: x.fisa) { Card(culoare: t.culoare) { VStack(alignment: .leading, spacing: 5) { Text(x.fisa.titlu).font(.system(.footnote, design: .rounded, weight: .bold)); TextLectie(text: x.text, culoare: t.culoare).font(.footnote) } } }.buttonStyle(Apasat())
+                    }
+                }
+            }.padding(.horizontal, 4).padding(.bottom, 10)
+        }
+        .overlay { if p == nil { ProgressView() } }
+        .navigationTitle(titlu).task { if p == nil { p = await model.biblioteca.sectiuni(titlu) } }
+    }
+}
+
+struct Fapte: View {
+    @Environment(Model.self) private var model
+    @State private var n = 0.0
+    @State private var f: Pasaj?
+    var body: some View {
+        ScrollView {
+            VStack(alignment: .leading, spacing: 10) {
+                if let f {
+                    Card(culoare: Color(hex: 0xF2C94C)) { Text(f.text).font(.body).fixedSize(horizontal: false, vertical: true) }.id(f.id).transition(.opacity)
+                    InfoSursa(f: f.fisa)
+                } else { Text("Nu sunt fapte descărcate încă.").font(.footnote).foregroundStyle(.secondary) }
+                Button { n += 1; model.vibreaza(.click) } label: { Pastila(text: "Altul", simbol: "shuffle", culoare: Color(hex: 0xF2C94C)) }.buttonStyle(Apasat())
+            }.padding(.horizontal, 4)
+        }
+        .navigationTitle("Știai că…")
+        .task(id: n) { let x = n == 0 ? model.fapt : await model.biblioteca.faptulZilei(Int.random(in: 0..<100_000)); withAnimation(.smooth) { f = x } }
+    }
+}

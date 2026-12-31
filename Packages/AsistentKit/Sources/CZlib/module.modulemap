@@ -1,0 +1,5 @@
+module CZlib [system] {
+    header "punte.h"
+    link "z"
+    export *
+}

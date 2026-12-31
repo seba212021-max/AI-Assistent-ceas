@@ -1,0 +1,192 @@
+import AsistentCore
+import Foundation
+import Observation
+import SwiftUI
+import WatchKit
+
+/// O întrebare și răspunsul ei, așa cum se văd în conversație.
+struct Schimb: Identifiable {
+    enum Fel { case calcul, sursa, model, necunoscut }
+    let id = UUID()
+    let intrebare: String
+    var fel: Fel = .sursa
+    var text = ""
+    var pasi: [String] = []
+    var gasite: [Gasit] = []
+    var apropiate: [FisaDocument] = []
+    var corecturi: [String: String] = [:]
+    var gata = false
+    var nota = ""
+    var stil: Stil = .scurt
+}
+
+@MainActor @Observable
+final class Model {
+    // stare vizibilă
+    var orb: StareOrb = .asteapta
+    var schimburi: [Schimb] = []
+    var drum = NavigationPath()
+    var materii: [(materie: String, documente: Int)] = []
+    var fapt: Pasaj?
+    var stat = MotorAI.Statistica()
+    var motivFaraAI: String?          // de ce nu răspunde modelul acum
+    var genereaza = false
+    var foloseste: Bool { didSet { UserDefaults.standard.set(foloseste, forKey: "folosesteModel"); if !foloseste { Task { await motor.elibereaza() } } } }
+    var vibratii: Bool { didSet { UserDefaults.standard.set(vibratii, forKey: "vibratii") } }
+
+    let depozit: Depozit
+    let utilizator: Utilizator
+    let descarcari: Descarcari
+    let biblioteca = Biblioteca()
+    @ObservationIgnored let motor = MotorAI()
+    @ObservationIgnored private var lucru: Task<Void, Never>?
+    @ObservationIgnored private var presiune: DispatchSourceMemoryPressure?
+    @ObservationIgnored private var revenire: Task<Void, Never>?
+
+    init() {
+        let u = UserDefaults.standard
+        u.register(defaults: ["folosesteModel": true, "vibratii": true])
+        foloseste = u.bool(forKey: "folosesteModel"); vibratii = u.bool(forKey: "vibratii")
+        let radacina = URL.applicationSupportDirectory.appending(path: "Asistent")
+        // fără aceste două fișiere aplicația nu are ce arăta; un eșec aici înseamnă disc plin
+        depozit = (try? Depozit(radacina: radacina)) ?? (try! Depozit(radacina: URL.temporaryDirectory.appending(path: "Asistent")))
+        utilizator = (try? Utilizator(cale: radacina.appending(path: "utilizator.db").path)) ?? (try! Utilizator(cale: ":memory:"))
+        descarcari = Descarcari(depozit: depozit)
+        descarcari.laInstalare = { [weak self] in Task { await self?.deschideDatele() } }
+        urmaresteMemoria()
+    }
+
+    var caleModel: URL? { depozit.active.values.first { $0.fel == .model }.flatMap { a in depozit.active.first { $0.value == a }.flatMap { depozit.cale($0.key) } } }
+
+    func deschideDatele() async {
+        let cai = depozit.active.filter { $0.value.fel != .model }.keys.sorted().compactMap { depozit.cale($0) }
+        await biblioteca.deschide(cai)
+        materii = await biblioteca.materii()
+        fapt = await biblioteca.faptulZilei(Int(Date().timeIntervalSince1970 + Double(TimeZone.current.secondsFromGMT())) / 86400)
+    }
+
+    // MARK: Protecția memoriei și a temperaturii
+
+    private func urmaresteMemoria() {
+        let s = DispatchSource.makeMemoryPressureSource(eventMask: [.warning, .critical], queue: .main)
+        s.setEventHandler { [weak self] in MainActor.assumeIsolated { self?.renuntaLaModel("Memoria ceasului e plină.") } }
+        s.resume(); presiune = s
+        NotificationCenter.default.addObserver(forName: ProcessInfo.thermalStateDidChangeNotification, object: nil, queue: .main) { [weak self] _ in
+            MainActor.assumeIsolated {
+                if ProcessInfo.processInfo.thermalState.preaCald { self?.renuntaLaModel("Ceasul e prea cald.") } else if self?.motivFaraAI == "Ceasul e prea cald." { self?.motivFaraAI = nil }
+            }
+        }
+    }
+    func renuntaLaModel(_ motiv: String) {
+        motivFaraAI = motiv
+        Task { await motor.elibereaza() }
+    }
+
+    // MARK: Întrebări
+
+    func vibreaza(_ h: WKHapticType) { if vibratii { WKInterfaceDevice.current().play(h) } }
+    func pune(_ s: StareOrb) { revenire?.cancel(); orb = s }
+    private func revino(dupa: Double) { revenire?.cancel(); revenire = Task { try? await Task.sleep(for: .seconds(dupa)); if !Task.isCancelled { orb = descarcari.stare == .activ ? .actualizeaza : .asteapta } } }
+
+    func intreaba(_ q: String) {
+        let q = q.trimmingCharacters(in: .whitespacesAndNewlines)
+        guard !q.isEmpty else { return }
+        opreste()
+        let inainte = schimburi.last?.intrebare
+        schimburi.append(Schimb(intrebare: q))
+        if schimburi.count > 20 { schimburi.removeFirst() }
+        let id = schimburi.last!.id
+        vibreaza(.start); pune(.cauta)
+        lucru = Task { await raspunde(id, Asamblare.completeaza(q, dupa: inainte)) }
+    }
+    func opreste() { motor.cereOprire(); lucru?.cancel(); genereaza = false }
+    private func schimba(_ id: UUID, _ f: (inout Schimb) -> Void) { if let i = schimburi.firstIndex(where: { $0.id == id }) { f(&schimburi[i]) } }
+
+    private func raspunde(_ id: UUID, _ q: String) async {
+        let inceput = ContinuousClock.now
+        let r = await biblioteca.raspunde(q)
+        // căutarea e de obicei instantanee; orbul are nevoie de o clipă ca trecerea să se vadă
+        let ramas = Duration.milliseconds(420) - (ContinuousClock.now - inceput)
+        if ramas > .zero { try? await Task.sleep(for: ramas) }
+        guard !Task.isCancelled else { return }
+        switch r {
+        case .calcul(let c):
+            schimba(id) { $0.fel = .calcul; $0.text = c.rezultat; $0.pasi = c.pasi; $0.gata = true }
+            incheie(id, .raspunde)
+        case .necunoscut(let a, let c):
+            schimba(id) { $0.fel = .necunoscut; $0.text = "Nu am informația asta."; $0.apropiate = a; $0.corecturi = c; $0.gata = true }
+            incheie(id, .nuStie)
+        case .gasit(let g, let extras):
+            schimba(id) { $0.gasite = g.gasite; $0.corecturi = g.corecturi; $0.text = extras }
+            await formuleaza(id, q, g.gasite, .scurt)
+        }
+    }
+
+    private func incheie(_ id: UUID, _ s: StareOrb) {
+        pune(s); vibreaza(s == .nuStie ? .failure : .success)
+        revino(dupa: s == .nuStie ? 3.5 : 2.2)
+        if let x = schimburi.first(where: { $0.id == id }) {
+            let f = x.gasite.first?.pasaj.fisa
+            try? utilizator.noteaza(intrebare: x.intrebare, raspuns: x.text, sursa: f.map { "\($0.titlu) · \($0.sursa.nume)" } ?? "", cheie: f?.cheie ?? "", fel: "\(x.fel)")
+        }
+    }
+
+    /// Modelul reformulează pasajul găsit. Legile și modul fără AI arată textul exact.
+    private func formuleaza(_ id: UUID, _ q: String, _ g: [Gasit], _ stil: Stil) async {
+        func direct(_ nota: String = "") { schimba(id) { $0.fel = .sursa; $0.gata = true; $0.nota = nota }; incheie(id, .raspunde) }
+        guard let prim = g.first, prim.pasaj.fisa.tip != .lege, foloseste, let u = caleModel, motivFaraAI == nil else { return direct() }
+        let original = schimburi.first { $0.id == id }?.text ?? ""
+        do {
+            pune(.gandeste); genereaza = true
+            defer { genereaza = false }
+            try await motor.incarca(u)
+            var scris = ""
+            for try await e in motor.genereaza(sistem: Asamblare.sistem, mesaj: Asamblare.mesaj(q, g, stil: stil), maxim: stil == .detalii ? 200 : 120) {
+                switch e {
+                case .text(let t):
+                    if scris.isEmpty { pune(.raspunde); schimba(id) { $0.fel = .model } }
+                    scris += t
+                    let curent = scris.trimmingCharacters(in: .whitespacesAndNewlines)
+                    schimba(id) { $0.text = curent }
+                case .gata(let s): stat = s
+                }
+            }
+            guard !Task.isCancelled else { schimba(id) { $0.gata = true; $0.nota = "Oprit" }; return revino(dupa: 0) }
+            // ce nu apare în sursă nu se arată: revine textul original
+            let final = scris.trimmingCharacters(in: .whitespacesAndNewlines)
+            let bun = !final.isEmpty && Asamblare.neacoperite(final, q, g).isEmpty && Asamblare.fidelitate(final, q, g) >= 0.6
+            schimba(id) { if !bun { $0.text = original; $0.fel = .sursa }; $0.gata = true }
+            incheie(id, .raspunde)
+        } catch {
+            schimba(id) { $0.text = original }
+            direct(error.localizedDescription)
+        }
+    }
+
+    /// „Explică mai simplu” și „Detalii” pentru un răspuns deja dat.
+    func altfel(_ s: Schimb, _ stil: Stil) {
+        opreste()
+        schimba(s.id) { $0.gata = false; $0.stil = stil }
+        vibreaza(.click)
+        lucru = Task {
+            guard let p = s.gasite.first?.pasaj else { return }
+            // fără model: secțiunea potrivită din lecție sau pasajul întreg
+            let toate = await biblioteca.citeste(p.fisa).pasaje
+            let text = stil == .simplu ? (toate.first { $0.titlu == "Pe scurt" } ?? toate.first ?? p).text : p.text
+            schimba(s.id) { $0.text = text }
+            await formuleaza(s.id, s.intrebare, s.gasite, stil)
+        }
+    }
+
+    func stergeTot() { opreste(); schimburi = []; try? utilizator.stergeTot() }
+
+    // MARK: Prim-plan și fundal
+
+    func activ(_ da: Bool) {
+        if da { Task { await descarcari.verificaDacaTrebuie() } }
+        else if !genereaza { Task { await motor.elibereaza() } }   // în fundal nu ținem memorie ocupată
+    }
+    static func programeazaVerificarea() {
+        WKApplication.shared().scheduleBackgroundRefresh(withPreferredDate: Date().addingTimeInterval(12 * 3600), userInfo: nil) { _ in }
+    }
+}

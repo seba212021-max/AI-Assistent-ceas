@@ -1,0 +1,75 @@
+import AsistentCore
+import Foundation
+
+// Unealta care pregătește datele. Rulează pe Linux, la build.
+func oprit(_ m: String) -> Never { FileHandle.standardError.write(Data((m + "\n").utf8)); exit(1) }
+let a = Array(CommandLine.arguments.dropFirst())
+
+func fisiere(_ dir: String, _ ext: String) -> [String] {
+    ((FileManager.default.enumerator(atPath: dir)?.allObjects as? [String]) ?? []).filter { $0.hasSuffix(ext) }.sorted().map { dir + "/" + $0 }
+}
+func lectii(_ dir: String, _ data: String) throws -> [Document] {
+    try fisiere(dir, ".txt").enumerated().flatMap { i, f in try Lectie.citeste(String(contentsOfFile: f, encoding: .utf8), fisier: f, ordine: i, data: data) }
+}
+/// Documente gata făcute, câte unul pe linie (JSON). Se citesc pe rând, ca fișierele mari să încapă în memorie.
+func pentruFiecare(_ f: String, _ g: (Document) throws -> Void) throws {
+    guard let h = fopen(f, "r") else { oprit("nu pot citi \(f)") }
+    defer { fclose(h) }
+    var p: UnsafeMutablePointer<CChar>?, n = 0; defer { free(p) }
+    let d = JSONDecoder()
+    while true { let k = getline(&p, &n, h); if k <= 0 { return }; if k > 2 { try autoreleasepool0 { try g(d.decode(Document.self, from: Data(bytes: p!, count: k))) } } }
+}
+func autoreleasepool0<T>(_ f: () throws -> T) rethrows -> T { try f() }
+
+do {
+    switch a.first {
+    case "lectii" where a.count == 4:   // lectii <dosar> <iesire.db> <versiune>
+        let l = try lectii(a[1], a[3])
+        var chei = Set<String>(); for d in l where !chei.insert(d.cheie).inserted { oprit("cheie dublă: \(d.cheie)") }
+        let k = try Constructor(cale: a[2], id: "lectii", nume: "Lecții", versiune: a[3], prioritate: 0.12, mostre: l.compactMap { $0.sectiuni.first?.text })
+        for d in l { try k.adauga(d) }
+        let f = a[1] + "/../fapte.jsonl"
+        var fapte = 0
+        if FileManager.default.fileExists(atPath: f) { try pentruFiecare(f) { try k.adauga($0); fapte += 1 } }
+        print("\(l.count) lecții, \(fapte) fapte, \(try k.incheie()) pasaje, \(l.reduce(0) { $0 + $1.intrebari.count }) întrebări")
+    case "pachet" where a.count == 7:   // pachet <intrare.jsonl> <iesire.db> <id> <nume> <versiune> <prioritate>
+        var mostre: [String] = [], n = 0
+        try pentruFiecare(a[1]) { d in n += 1; if mostre.count < 40, n % 97 == 1, let t = d.sectiuni.first?.text { mostre.append(t) } }
+        let k = try Constructor(cale: a[2], id: a[3], nume: a[4], versiune: a[5], prioritate: Double(a[6]) ?? 0, prag: n > 50_000 ? 3 : 1, mostre: mostre)
+        try pentruFiecare(a[1]) { try k.adauga($0) }
+        print("\(n) documente, \(try k.incheie()) pasaje")
+    case "verifica" where a.count == 2:   // ce le lipsește lecțiilor
+        let l = try lectii(a[1], ""); var rele = 0
+        for d in l { let x = Lectie.lipsuri(d); if !x.isEmpty { rele += 1; print("\(d.cheie): lipsesc \(x.joined(separator: ", "))") } }
+        print("\(l.count) lecții, \(rele) incomplete"); if rele > 0 { exit(1) }
+    case "intreaba" where a.count >= 3:   // intreaba <db,db> <întrebare>
+        let c = Cautare(try a[1].split(separator: ",").map { try Pachet(cale: String($0)) }), q = a[2...].joined(separator: " ")
+        switch Asamblare.raspunde(q, in: c) {
+        case .calcul(let r): print("CALCUL \(r.rezultat)\n" + r.pasi.joined(separator: "\n"))
+        case .necunoscut(let x, let k): print("NU ȘTIU. Apropiate: \(x.map(\.titlu)) \(k)")
+        case .gasit(let r, let e): print(e + "\n"); for g in r.gasite { print(String(format: "%.3f %.2f", g.scor, g.acoperire), g.pasaj.fisa.materie, "|", g.pasaj.fisa.titlu, "|", g.pasaj.titlu) }; print(r.corecturi)
+        }
+    case "evalueaza" where a.count == 3:   // evalueaza <db,db> <intrebari.tsv>: id, fel, întrebare, titlu așteptat (sau „-” la cele fără răspuns)
+        let c = Cautare(try a[1].split(separator: ",").map { try Pachet(cale: String($0)) })
+        var peFel: [String: (bune: Int, prima: Int, total: Int)] = [:], timp = 0.0
+        for l in try String(contentsOfFile: a[2], encoding: .utf8).split(separator: "\n") where !l.hasPrefix("#") {
+            let k = l.split(separator: "\t", omittingEmptySubsequences: false).map(String.init); guard k.count >= 4 else { continue }
+            let t0 = Date(), r = Asamblare.raspunde(k[2], in: c); timp += Date().timeIntervalSince(t0)
+            var bun = false, prima = false, detaliu = ""
+            switch r {
+            case .calcul(let x): bun = k[3] == "=" + x.rezultat.replacingOccurrences(of: "\u{202F}", with: " "); prima = bun; detaliu = "calcul \(x.rezultat)"
+            case .necunoscut(let ap, _): bun = k[3] == "-"; prima = bun; detaliu = "nu știu; apropiate: " + ap.prefix(2).map(\.titlu).joined(separator: " / ")
+            case .gasit(let g, _):
+                let tinte = k[3].split(separator: "|").map { Text.faraDiacritice(String($0)) }
+                let i = g.gasite.prefix(5).firstIndex { x in tinte.contains { Text.faraDiacritice(x.pasaj.fisa.titlu) == $0 } }
+                bun = i != nil; prima = i == 0; detaliu = g.gasite.prefix(3).map { "\($0.pasaj.fisa.titlu) (\(String(format: "%.2f", $0.scor)))" }.joined(separator: " / ")
+            }
+            var s = peFel[k[1]] ?? (0, 0, 0); s.total += 1; if bun { s.bune += 1 }; if prima { s.prima += 1 }; peFel[k[1]] = s
+            if !bun { print("GREȘIT\t\(k[0])\t\(k[2])\taștept: \(k[3])\tam: \(detaliu)") }
+        }
+        print("\n| Set | Întrebări | În primele 5 | Pe primul loc |\n| --- | ---: | ---: | ---: |")
+        for (f, s) in peFel.sorted(by: { $0.key < $1.key }) { print("| \(f) | \(s.total) | \(s.bune) (\(100 * s.bune / s.total)%) | \(s.prima) (\(100 * s.prima / s.total)%) |") }
+        print(String(format: "\nTimp mediu: %.1f ms", 1000 * timp / Double(max(1, peFel.values.reduce(0) { $0 + $1.total }))))
+    default: oprit("comenzi: lectii, pachet, verifica, intreaba, evalueaza")
+    }
+} catch { oprit("\(error)") }

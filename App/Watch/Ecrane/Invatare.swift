@@ -1,0 +1,132 @@
+import AsistentCore
+import SwiftUI
+
+struct AlegeQuiz: View {
+    @Environment(Model.self) private var model
+    let bac: Bool
+    @State private var m: [(materie: String, intrebari: Int)] = []
+    @State private var st: [Utilizator.Statistica] = []
+    private let claseBac = ["IX", "X", "XI", "XII"]
+    var body: some View {
+        List {
+            if bac { Text("20 de întrebări din clasele IX-XII, cu nota la final.").font(.footnote).foregroundStyle(.secondary).listRowBackground(Color.clear) }
+            else { NavigationLink { Quiz(titlu: "Amestecat") { await $0.quiz(nil) } } label: { Rand(titlu: "Amestecat", detaliu: "Din toate materiile", simbol: "shuffle") } }
+            ForEach(m, id: \.materie) { x in
+                let t = Materie.pentru(x.materie), s = st.first { $0.materie == x.materie }
+                NavigationLink { if bac { Quiz(titlu: x.materie, cuNota: true) { [claseBac] in await $0.quiz(x.materie, clase: claseBac, limita: 20) } } else { Quiz(titlu: x.materie) { await $0.quiz(x.materie) } } }
+                    label: { Rand(titlu: x.materie, detaliu: s.map { "\(100 * $0.corecte / max(1, $0.total))% corecte din \($0.total)" } ?? "\(x.intrebari) întrebări", simbol: t.simbol, culoare: t.culoare) }
+                    .listRowBackground(RoundedRectangle(cornerRadius: 20).fill(t.culoare.opacity(0.12)))
+            }
+        }
+        .navigationTitle(bac ? "Mod Bac" : "Quiz").task { m = await model.biblioteca.materiiQuiz(); st = (try? model.utilizator.statistici()) ?? [] }
+    }
+}
+
+struct Quiz: View {
+    @Environment(Model.self) private var model
+    @Environment(\.dismiss) private var inchide
+    let titlu: String; var cuNota = false
+    let ia: (Biblioteca) async -> [IntrebareQuiz]
+    @State private var q: [IntrebareQuiz] = []
+    @State private var ordine: [Int] = []
+    @State private var i = 0
+    @State private var ales: Int?
+    @State private var corecte = 0
+    @State private var incarcat = false
+    var body: some View {
+        ScrollViewReader { sr in
+            ScrollView {
+                if !incarcat { ProgressView().padding(.top, 40) }
+                else if q.isEmpty { Text("Nu sunt întrebări pentru această alegere.").font(.footnote).foregroundStyle(.secondary) }
+                else if i >= q.count { final } else { intrebare(q[i], sr) }
+            }
+        }
+        .navigationTitle(incarcat && i < q.count ? "\(i + 1)/\(q.count)" : titlu)
+        .task { if !incarcat { q = await ia(model.biblioteca); amesteca(); incarcat = true } }
+    }
+    private func amesteca() { if i < q.count { ordine = Array(q[i].intrebare.variante.indices).shuffled() } }
+
+    private func intrebare(_ x: IntrebareQuiz, _ sr: ScrollViewProxy) -> some View {
+        let c = x.fisa.tema.culoare
+        return VStack(alignment: .leading, spacing: 8) {
+            ProgressView(value: Double(i), total: Double(q.count)).tint(c).id("sus")
+            Text(x.intrebare.text).font(.system(.body, design: .rounded, weight: .semibold)).fixedSize(horizontal: false, vertical: true)
+            ForEach(ordine, id: \.self) { v in
+                let bun = v == x.intrebare.corect, vopsea: Color = ales == nil ? .white : bun ? Color(hex: 0x3DDC6B) : v == ales ? Color(hex: 0xFF5D73) : .white
+                Button {
+                    guard ales == nil else { return }
+                    withAnimation(.snappy) { ales = v }
+                    if bun { corecte += 1 }
+                    model.vibreaza(bun ? .success : .failure)
+                    try? model.utilizator.raspundeCard(x.id, materie: x.fisa.materie, bun ? .usor : .gresit)
+                    withAnimation(.smooth.delay(0.35)) { sr.scrollTo("jos", anchor: .bottom) }
+                } label: {
+                    HStack { Text(x.intrebare.variante[v]).multilineTextAlignment(.leading); Spacer(minLength: 4); if ales != nil, bun || v == ales { Image(systemName: bun ? "checkmark.circle.fill" : "xmark.circle.fill").foregroundStyle(vopsea) } }
+                        .font(.subheadline).frame(maxWidth: .infinity, minHeight: 42, alignment: .leading).padding(.horizontal, 12).padding(.vertical, 3)
+                        .background(RoundedRectangle(cornerRadius: 19).fill(vopsea.opacity(ales != nil && (bun || v == ales) ? 0.22 : 0.09)))
+                }.buttonStyle(Apasat())
+            }
+            if ales != nil {
+                if !x.intrebare.explicatie.isEmpty { Text(x.intrebare.explicatie).font(.footnote).foregroundStyle(.secondary) }
+                Button { withAnimation(.smooth) { i += 1; ales = nil; amesteca(); sr.scrollTo("sus", anchor: .top) } } label: { Pastila(text: i + 1 < q.count ? "Mai departe" : "Rezultat", simbol: "arrow.right", culoare: c) }.buttonStyle(Apasat()).id("jos")
+            }
+        }.padding(.horizontal, 4).padding(.bottom, 8)
+    }
+    private var final: some View {
+        let p = Double(corecte) / Double(max(1, q.count))
+        return VStack(spacing: 10) {
+            Orb(stare: p >= 0.5 ? .raspunde : .nuStie).frame(height: 84)
+            Text(cuNota ? "Nota \(String(format: "%.2f", 1 + 9 * p).replacingOccurrences(of: ".", with: ","))" : "\(corecte) din \(q.count)").font(.system(.title2, design: .rounded, weight: .bold))
+            Text(p >= 0.9 ? "Excelent!" : p >= 0.7 ? "Foarte bine." : p >= 0.5 ? "Bine, mai repetă puțin." : "Reia lecțiile și încearcă din nou.").font(.footnote).foregroundStyle(.secondary)
+            Text("Ce ai greșit apare din nou la Carduri.").font(.caption2).foregroundStyle(.tertiary).multilineTextAlignment(.center)
+            Button { inchide() } label: { Pastila(text: "Gata", simbol: "checkmark") }.buttonStyle(Apasat())
+        }.padding(.horizontal, 4)
+    }
+}
+
+/// Flashcarduri cu repetiție spațiată: întâi cele scadente, apoi unele noi.
+struct Carduri: View {
+    @Environment(Model.self) private var model
+    @State private var q: [IntrebareQuiz] = []
+    @State private var intors = false
+    @State private var incarcat = false
+    @State private var facute = 0
+    var body: some View {
+        ScrollView {
+            if !incarcat { ProgressView().padding(.top, 40) }
+            else if let x = q.first {
+                let c = x.fisa.tema.culoare
+                VStack(spacing: 10) {
+                    Button { withAnimation(.smooth(duration: 0.35)) { intors.toggle() }; model.vibreaza(.click) } label: {
+                        VStack(alignment: .leading, spacing: 8) {
+                            Text(intors ? "Răspuns" : x.fisa.titlu).font(.caption2.weight(.semibold)).foregroundStyle(c)
+                            Text(intors ? x.intrebare.variante[x.intrebare.corect] : x.intrebare.text).font(.system(.body, design: .rounded, weight: .semibold)).multilineTextAlignment(.leading)
+                            if intors, !x.intrebare.explicatie.isEmpty { Text(x.intrebare.explicatie).font(.footnote).foregroundStyle(.secondary).multilineTextAlignment(.leading) }
+                            if !intors { Text("Atinge ca să întorci").font(.caption2).foregroundStyle(.tertiary) }
+                        }
+                        .frame(maxWidth: .infinity, minHeight: 110, alignment: .leading).padding(14)
+                        .background(RoundedRectangle(cornerRadius: 24, style: .continuous).fill(LinearGradient(colors: [c.opacity(0.30), c.opacity(0.10)], startPoint: .topLeading, endPoint: .bottomTrailing)))
+                    }.buttonStyle(Apasat())
+                    if intors { HStack(spacing: 5) { nota("Greșit", .gresit, 0xFF5D73, x); nota("Greu", .greu, 0xFF9F2E, x); nota("Ușor", .usor, 0x3DDC6B, x) } }
+                }.padding(.horizontal, 4)
+            } else {
+                VStack(spacing: 8) { Orb(stare: .raspunde).frame(height: 84); Text(facute > 0 ? "Gata pe azi: \(facute) carduri." : "Nu ai carduri de repetat.").font(.footnote) }
+            }
+        }
+        .navigationTitle(q.isEmpty ? "Carduri" : "Rămase: \(q.count)")
+        .task {
+            guard !incarcat else { return }
+            var r: [IntrebareQuiz] = []
+            for id in (try? model.utilizator.scadente()) ?? [] { if let x = await model.biblioteca.quiz(id: id) { r.append(x) } }
+            if r.count < 10 { let noi = await model.biblioteca.quiz(nil, limita: 10 - r.count); r += noi.filter { n in !r.contains { $0.id == n.id } } }
+            q = r; incarcat = true
+        }
+    }
+    private func nota(_ t: String, _ n: Utilizator.Nota, _ c: UInt32, _ x: IntrebareQuiz) -> some View {
+        Button {
+            try? model.utilizator.raspundeCard(x.id, materie: x.fisa.materie, n)
+            model.vibreaza(.click); facute += 1
+            withAnimation(.smooth) { intors = false; q.removeFirst(); if n == .gresit { q.append(x) } }
+        } label: { Text(t).font(.system(.footnote, design: .rounded, weight: .bold)).foregroundStyle(Color(hex: c)).lineLimit(1).minimumScaleFactor(0.7).frame(maxWidth: .infinity, minHeight: 46).background(Capsule().fill(Color(hex: c).opacity(0.18))) }.buttonStyle(Apasat())
+    }
+}

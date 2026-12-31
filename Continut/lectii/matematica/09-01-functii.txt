@@ -1,0 +1,51 @@
+@materie Matematică
+@clasa IX
+@capitol Funcția de gradul I
+# Funcția de gradul I
+@cuvinte dreaptă, pantă, funcție liniară, funcție afină, grafic, monotonie
+## Pe scurt
+Funcția de gradul I are forma f(x) = ax + b, cu a diferit de 0. Graficul ei este o dreaptă. Numărul a arată cât de repede urcă sau coboară dreapta, iar b arată unde taie axa Oy.
+## Definiții
+Funcția de gradul I este funcția f: R → R, f(x) = ax + b, unde a și b sunt numere reale și a ≠ 0.
+Panta dreptei este numărul a: cu cât se schimbă f(x) când x crește cu 1.
+Zeroul funcției este valoarea x pentru care f(x) = 0.
+## Formule
+Zeroul funcției: x = -b/a
+Panta prin două puncte: a = (y2 - y1)/(x2 - x1)
+Intersecția cu axa Oy: punctul (0, b)
+Intersecția cu axa Ox: punctul (-b/a, 0)
+## Exemplu rezolvat
+Fie f(x) = 2x - 6. Găsim intersecțiile graficului cu axele.
+Cu Oy: f(0) = -6, deci punctul (0, -6).
+Cu Ox: 2x - 6 = 0, deci x = 3 și punctul este (3, 0).
+Pentru că a = 2 > 0, funcția este strict crescătoare.
+## Greșeli frecvente
+Confundarea intersecțiilor: pe Oy avem x = 0, iar pe Ox avem f(x) = 0.
+Uitarea semnului: zeroul este -b/a, nu b/a.
+Dacă a = 0, funcția este constantă și nu mai este de gradul I.
+## Întrebări
+? Ce este graficul funcției f(x) = ax + b?
+- o parabolă
++ o dreaptă
+- un cerc
+= Orice funcție de gradul I are ca grafic o dreaptă.
+? Care este zeroul funcției f(x) = 3x - 12?
++ 4
+- -4
+- 12
+= 3x = 12, deci x = 4.
+? Unde taie graficul lui f(x) = 5x + 2 axa Oy?
+- în (2, 0)
++ în (0, 2)
+- în (0, 5)
+= f(0) = 2.
+? Cum este funcția f(x) = -3x + 1?
+- strict crescătoare
++ strict descrescătoare
+- constantă
+= Panta este negativă, deci funcția scade.
+? Ce pantă are dreapta prin punctele (1, 2) și (3, 8)?
+- 2
++ 3
+- 6
+= (8 - 2)/(3 - 1) = 3.

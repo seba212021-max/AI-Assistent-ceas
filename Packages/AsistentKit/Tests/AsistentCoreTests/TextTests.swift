@@ -1,0 +1,27 @@
+import XCTest
+@testable import AsistentCore
+
+final class TextTests: XCTestCase {
+    func testDiacritice() {
+        XCTAssertEqual(Text.cuvinte("Școala și ȚARA, înțeles; şcoală (sedilă)"), ["scoala", "si", "tara", "inteles", "scoala", "sedila"])
+        XCTAssertEqual(Text.cuvinte("H₂SO₄ în C++ și C#, x²"), ["h2so4", "in", "cpp", "si", "csharp", "x2"])
+        XCTAssertEqual(Text.cuvinte("a\u{0306}"), ["a"])   // diacritic compus
+    }
+    /// Formele aceluiași cuvânt ajung la aceeași rădăcină.
+    func testFormeFlexionate() {
+        for grup in ["ecuatie ecuatia ecuatii ecuatiile ecuatiilor ecuatiei", "celula celule celulele celulelor celulei", "atom atomul atomii atomilor atomului atomi", "drept dreptul drepturi drepturile drepturilor dreptului",
+                     "lege legea legi legile legilor legii", "rege regele regelui regi regii regilor", "istorie istoria istoriei istorii", "razboi razboiul razboaie razboaiele razboaielor razboiului", "structura structuri structurile structurilor structurii",
+                     "temperatura temperaturi temperaturile temperaturilor", "acid acizi acizii acizilor acidul", "scoala scoli scolile scolii scolilor", "carte carti cartea cartile cartilor cartii", "om oameni oamenii omul", "lucru lucruri lucrurile lucrurilor",
+                     "teritoriu teritoriul teritorii teritoriului teritoriile", "functie functii functia functiile functiei", "integrala integrale integralei integralele", "bucuresti bucurestiului bucurestiul", "calcul calculul calcule calculele", "fractie fractii fractia",
+                     "student studenti studentii studentului studentilor", "molecula molecule moleculele", "revolutie revolutia revolutiei revolutii", "stea stele stelele stelelor", "contract contractul contractului contracte contractele"] {
+            let r = Set(grup.split(separator: " ").map { Text.radacina(String($0)) })
+            XCTAssertEqual(r.count, 1, "\(grup) → \(r)")
+        }
+    }
+    func testCuvinteDiferite() {
+        for (a, b) in [("teorie", "teorema"), ("functie", "functional"), ("acid", "acida".uppercased()), ("mitoza", "meioza"), ("lege", "legatura"), ("istorie", "ist")] { XCTAssertNotEqual(Text.radacina(a), Text.radacina(b), "\(a) \(b)") }
+    }
+    func testPropozitii() {
+        XCTAssertEqual(Text.propozitii("Potrivit art. 5 alin. (2), dreptul există. Are 1.234 de cazuri. A. I. Cuza a domnit."), ["Potrivit art. 5 alin. (2), dreptul există.", "Are 1.234 de cazuri.", "A. I. Cuza a domnit."])
+    }
+}
