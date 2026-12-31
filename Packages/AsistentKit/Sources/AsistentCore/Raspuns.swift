@@ -11,7 +11,7 @@ public enum Stil: String, Sendable { case scurt, simplu, detalii }
 /// De la întrebare la răspuns, fără model. Modelul poate doar să reformuleze ce s-a găsit aici.
 public enum Asamblare {
     public static func raspunde(_ q: String, in c: Cautare) -> Raspuns {
-        if let r = Calcul.rezolva(q) ?? Silogism.verifica(q) { return .calcul(r) }
+        if let r = Calcul.rezolva(q) ?? Probleme.rezolva(q) ?? Silogism.verifica(q) { return .calcul(r) }
         var r = c.cauta(q)
         // o lecție care acoperă toată întrebarea rămâne prima, dacă articolul are doar o propoziție asemănătoare
         if let x = c.atribut(q), x.sigur || !(r.gasite.first.map { $0.pasaj.fisa.tip != .articol && $0.acoperire >= 0.95 } ?? false) {

@@ -56,6 +56,8 @@ do {
     case "nume" where a.count == 2:   // nume <pachet.db> : adaugă tabelul titlu → articol unui pachet mai vechi
         let s = try BazaSQL(a[1], .scriere); try s.executa("DROP TABLE IF EXISTS nume; BEGIN"); try Constructor.nume(s); try s.executa("COMMIT")
         print("\(try s.unul("SELECT count(*) FROM nume") { $0.int(0) } ?? 0) nume")
+    case "calcul":   // întrebări pe intrare, câte una pe linie → ce spune motorul de calcul
+        while let l = readLine() { let r = Calcul.rezolva(l) ?? Probleme.rezolva(l) ?? Silogism.verifica(l); print(l + "\t" + (r.map { $0.rezultat + "\t" + $0.pasi.joined(separator: " | ") } ?? "-")) }
     case "radacini":   // text pe intrare, câte o propoziție pe linie → rădăcinile, fără cuvinte de legătură
         while let l = readLine() { let r = Text.cuvinte(l).filter { !Text.goale.contains($0) }.map(Text.radacina); if r.count > 3 { print(r.joined(separator: " ")) } }
     case "fidelitate" where a.count == 3:   // fidelitate <set.jsonl> <raspunsuri.jsonl|-> : filtrul din aplicație; „-” = răspunsul fără model

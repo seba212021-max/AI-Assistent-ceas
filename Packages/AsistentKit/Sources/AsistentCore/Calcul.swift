@@ -263,19 +263,24 @@ public enum Calcul {
         var t = Text.faraDiacritice(intrebare.replacingOccurrences(of: "²", with: "^2").replacingOccurrences(of: "³", with: "^3")).trimmingCharacters(in: .whitespacesAndNewlines)
         for (a, b) in [("×", "*"), ("·", "*"), ("⋅", "*"), ("÷", "/"), (":", "/"), ("−", "-"), ("–", "-"), ("²", "^2"), ("³", "^3"), ("**", "^"), ("?", " "), ("\"", " "), ("„", " "), ("”", " ")] { t = t.replacingOccurrences(of: a, with: b) }
         while t.hasSuffix(".") || t.hasSuffix(" ") { t.removeLast() }
-        guard t.contains(where: \.isNumber) || t.contains("pi") || t.hasPrefix("cat") else { return nil }
+        guard t.contains(where: \.isNumber) || t.contains("pi") || t.hasPrefix("cat") || ["integral", "primitiv", "derivat", "limita", "lim ", "x tinde"].contains(where: t.contains) else { return nil }
         for p in ["cat face", "cat fac", "cat este", "cat e", "cat inseamna", "cat inseamna in", "calculeaza", "calculeaza-mi", "calculati", "calcul", "rezultatul pentru", "rezolva ecuatia", "rezolvati ecuatia", "rezolva", "ecuatia", "solutiile ecuatiei", "solutia ecuatiei",
-                  "radacinile ecuatiei", "transforma", "transformati", "converteste", "cat inseamna", "spune-mi", "care este", "care e", "cati", "cate", "cat"].sorted(by: { $0.count > $1.count }) where t.hasPrefix(p + " ") {
+                  "radacinile ecuatiei", "transforma", "transformati", "converteste", "cat inseamna", "spune-mi", "care este", "care e", "cat ar fi", "cat da", "rezolva inecuatia", "rezolvati inecuatia", "inecuatia", "rezolva in r", "cati", "cate", "cat"].sorted(by: { $0.count > $1.count }) where t.hasPrefix(p + " ") {
             t = String(t.dropFirst(p.count + 1)); break
         }
         t = t.trimmingCharacters(in: .whitespaces)
         t = t.replacingOccurrences(of: #"\b(are|au|intr-) ?(?:o|un) (?=[a-z]+$)"#, with: "$1 1 ", options: .regularExpression)
         do {
             if let r = secol(t) ?? baze(t) ?? unitati(t) ?? intregi(t) { return r }
+            if let r = Analiza.rezolva(t) { return r }
             if let r = try procente(t) { return r }
             let e = expresie(t)
-            if e.contains("=") { return try ecuatie(e) }
+            if e.range(of: "[<>≤≥]", options: .regularExpression) != nil { return Analiza.inecuatie(e) }
+            // „log2(x)”: cifra e baza logaritmului, iar gradul 3 sau mai mare se rezolvă numeric
+            if e.contains("=") { return e.range(of: #"log[\d_]"#, options: .regularExpression) == nil ? try ecuatie(e) ?? Analiza.ecuatie(e) : Analiza.ecuatie(e) }
+            if let r = Analiza.complex(e) { return r }
             // o expresie adevărată: are un semn sau o funcție, nu doar un număr sau un an
+            if e.range(of: #"log[\d_]"#, options: .regularExpression) != nil { guard let (x, _) = Analiza.citeste(e), !x.areX, x.val(0).isFinite else { return nil }; return RezultatCalcul(rezultat: Analiza.valoare(x.val(0)), pasi: [frumos(e)]) }
             guard e.contains(where: { "+-*/^!%√".contains($0) }) || functii.contains(where: { e.contains($0) }) else { return nil }
             if e.range(of: #"^\d+/\d+/\d+$"#, options: .regularExpression) != nil { return nil }   // o dată
             var c = Cititor(e)
@@ -284,7 +289,7 @@ public enum Calcul {
             return RezultatCalcul(rezultat: scrieCuFractie(k), pasi: ["\(frumos(e)) = \(scrieCuFractie(k))"])
         } catch Eroare.impartireLaZero { return RezultatCalcul(rezultat: "Nu se poate", pasi: ["Împărțirea la zero nu este definită."])
         } catch Eroare.domeniu(let m) { return RezultatCalcul(rezultat: "Nu se poate", pasi: [m])
-        } catch { return nil }
+        } catch { return expresie(t).contains("=") ? Analiza.ecuatie(expresie(t)) : nil }
     }
 
     /// „radical din 144 plus 3 la puterea 2” → „sqrt(144)+3^2”
