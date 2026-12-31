@@ -10,7 +10,7 @@ Fișier generat cu `scripts/coverage.py` din lecțiile care există cu adevărat
 
 | Materie | V | VI | VII | VIII | IX | X | XI | XII |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Română | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă |
+| Limba și literatura română | lipsă | lipsă | lipsă | lipsă | 4 | 2 | 11 | 3 |
 | Matematică | lipsă | lipsă | lipsă | lipsă | 18 | 11 | 8 | 6 |
 | Informatică | lipsă | lipsă | lipsă | lipsă | 4 | 4 | 3 | 2 |
 | Istorie | lipsă | lipsă | lipsă | lipsă | 3 | 3 | 4 | 14 |
@@ -25,7 +25,6 @@ Fișier generat cu `scripts/coverage.py` din lecțiile care există cu adevărat
 | Economie | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă |
 | Filosofie | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă |
 | Educație civică | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă |
-| Limba și literatura română | lipsă | lipsă | lipsă | lipsă | 4 | 2 | 11 | 3 |
 
 Unele materii nu se predau în toate clasele (de exemplu Logica, doar în a IX-a), deci „lipsă” nu înseamnă mereu o restanță.
 
@@ -43,6 +42,16 @@ Unele materii nu se predau în toate clasele (de exemplu Logica, doar în a IX-a
 | Bacalaureat | doar ce acoperă lecțiile IX-XII |
 
 ## Lecțiile, pe capitole
+
+### Limba și literatura română
+
+| Clasa | Capitol | Lecții |
+| --- | --- | --- |
+| IX | Noțiuni de teorie literară | Genurile literare: epic, liric, dramatic; Figurile de stil; Prozodie: rimă, ritm, măsură; Moduri de expunere și perspectiva narativă |
+| X | Limbă și comunicare corectă | Greșeli frecvente de exprimare; Scrierea corectă cu cratimă și „i” |
+| XI | Poezia | Mihai Eminescu: „Luceafărul”; Curentele literare: de la romantism la postmodernism; George Bacovia: „Plumb”; Lucian Blaga: „Eu nu strivesc corola de minuni a lumii”; Tudor Arghezi: „Testament” |
+| XI | Proza | Liviu Rebreanu: „Ion”; Camil Petrescu: „Ultima noapte de dragoste, întâia noapte de război”; George Călinescu: „Enigma Otiliei”; Marin Preda: „Moromeții”; Ioan Slavici: „Moara cu noroc”; Ion Creangă: „Povestea lui Harap-Alb” |
+| XII | Dramaturgie și pregătirea examenului | I.L. Caragiale: „O scrisoare pierdută”; Cum se scrie eseul de la Bacalaureat; Texte nonliterare și stilurile limbii |
 
 ### Matematică
 
@@ -127,13 +136,3 @@ Unele materii nu se predau în toate clasele (de exemplu Logica, doar în a IX-a
 | IX | Propoziții categorice și raționamente | Propozițiile categorice; Pătratul logic; Conversiunea și obversiunea; Silogismul |
 | IX | Propoziții compuse și inferențe | Propozițiile compuse și operatorii logici; Modus ponens și modus tollens; Inducția |
 | IX | Evaluarea argumentelor | Verificarea validității cu diagrame Venn; Erori de argumentare; Demonstrația și combaterea; Dezbaterea și eseul argumentativ |
-
-### Limba și literatura română
-
-| Clasa | Capitol | Lecții |
-| --- | --- | --- |
-| IX | Noțiuni de teorie literară | Genurile literare: epic, liric, dramatic; Figurile de stil; Prozodie: rimă, ritm, măsură; Moduri de expunere și perspectiva narativă |
-| X | Limbă și comunicare corectă | Greșeli frecvente de exprimare; Scrierea corectă cu cratimă și „i” |
-| XI | Poezia | Mihai Eminescu: „Luceafărul”; Curentele literare: de la romantism la postmodernism; George Bacovia: „Plumb”; Lucian Blaga: „Eu nu strivesc corola de minuni a lumii”; Tudor Arghezi: „Testament” |
-| XI | Proza | Liviu Rebreanu: „Ion”; Camil Petrescu: „Ultima noapte de dragoste, întâia noapte de război”; George Călinescu: „Enigma Otiliei”; Marin Preda: „Moromeții”; Ioan Slavici: „Moara cu noroc”; Ion Creangă: „Povestea lui Harap-Alb” |
-| XII | Dramaturgie și pregătirea examenului | I.L. Caragiale: „O scrisoare pierdută”; Cum se scrie eseul de la Bacalaureat; Texte nonliterare și stilurile limbii |

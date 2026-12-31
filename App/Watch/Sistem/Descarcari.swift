@@ -7,7 +7,7 @@ import WatchKit
 /// Fiecare bucată sosită e verificată și lipită de `Depozit`, care știe de unde se reia.
 @MainActor @Observable
 final class Descarcari: NSObject {
-    static let sesiuneID = "ro.asistent.ceas.descarcari"
+    nonisolated static let sesiuneID = "ro.asistent.ceas.descarcari"
     static let adresa = URL(string: "https://github.com/seba212021-max/AI-Assistent-ceas/releases/download/date/manifest.json")!
 
     enum Stare: Equatable { case nimic, activ, pauza, eroare(String) }
@@ -22,14 +22,25 @@ final class Descarcari: NSObject {
     @ObservationIgnored private var coada: [PachetLa] = []
     @ObservationIgnored private var esecuri: [String: Int] = [:]
     @ObservationIgnored private var partial: [Int: Int] = [:]
-    @ObservationIgnored private lazy var sesiune: URLSession = {
+    @ObservationIgnored private var sesiuneGata: Task<URLSession, Never>?
+    /// Crearea sesiunii de fundal așteaptă un serviciu al sistemului, uneori câteva secunde: niciodată pe firul interfeței.
+    private var sesiune: URLSession {
+        get async {
+            if let t = sesiuneGata { return await t.value }
+            let t = Task.detached(priority: .userInitiated) { [self] in Descarcari.creeaza(self) }
+            sesiuneGata = t
+            return await t.value
+        }
+    }
+    private nonisolated static func creeaza(_ d: Descarcari) -> URLSession {
         let c = URLSessionConfiguration.background(withIdentifier: Descarcari.sesiuneID)
         c.isDiscretionary = false; c.sessionSendsLaunchEvents = true
         c.allowsCellularAccess = false; c.waitsForConnectivity = true
         c.httpMaximumConnectionsPerHost = 2
         c.timeoutIntervalForResource = 3 * 86400
-        return URLSession(configuration: c, delegate: self, delegateQueue: .main)
-    }()
+        return URLSession(configuration: c, delegate: d, delegateQueue: .main)
+    }
+    private func anuleaza() { Task { for t in await sesiune.allTasks { t.cancel() } } }
 
     private var fisierManifest: URL { depozit.radacina.appending(path: "manifest.json") }
     var alese: Set<String> {
@@ -81,7 +92,7 @@ final class Descarcari: NSObject {
     }
     func pauza() {
         stare = .pauza; UserDefaults.standard.set(false, forKey: "descarcareActiva")
-        sesiune.getAllTasks { $0.forEach { $0.cancel() } }
+        anuleaza()
         partial = [:]
     }
     func reia() async {
@@ -97,6 +108,7 @@ final class Descarcari: NSObject {
 
     /// Cere bucățile lipsă care nu sunt deja pe drum.
     private func cere() async {
+        let sesiune = await sesiune
         let peDrum = Set(await sesiune.allTasks.filter { $0.state == .running || $0.state == .suspended }.compactMap(\.taskDescription))
         guard stare == .activ else { return }
         descarcati = coada.reduce(0) { $0 + depozit.progres($1) }
@@ -138,11 +150,11 @@ final class Descarcari: NSObject {
     fileprivate func esec(_ id: String, _ e: Error) {
         guard stare == .activ else { return }
         esecuri[id, default: 0] += 1
-        if esecuri[id]! >= 4 { stare = .eroare(e.localizedDescription); UserDefaults.standard.set(false, forKey: "descarcareActiva"); sesiune.getAllTasks { $0.forEach { $0.cancel() } } }
+        if esecuri[id]! >= 4 { stare = .eroare(e.localizedDescription); UserDefaults.standard.set(false, forKey: "descarcareActiva"); anuleaza() }
         else { Task { try? await Task.sleep(for: .seconds(3 * esecuri[id]!)); await cere() } }
     }
     /// Când sistemul trezește aplicația pentru bucățile sosite.
-    func evenimenteFundal() async { _ = sesiune; await cere() }
+    func evenimenteFundal() async { _ = await sesiune; await cere() }
 }
 
 extension Descarcari: URLSessionDownloadDelegate {

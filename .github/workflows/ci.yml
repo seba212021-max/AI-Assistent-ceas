@@ -63,6 +63,14 @@ jobs:
       - uses: actions/upload-artifact@v4
         if: always()
         with: { name: capturi, path: capturi }
+      - name: Capturile într-un prerelease, ca să poată fi văzute fără cont
+        if: always()
+        env: { GH_TOKEN: '${{ github.token }}', GH_REPO: '${{ github.repository }}' }
+        run: |
+          [ -d capturi ] || exit 0
+          (cd capturi && zip -q -r ../capturi.zip .)
+          gh release view capturi >/dev/null 2>&1 || gh release create capturi --prerelease --target "$GITHUB_SHA" --title "Capturi din simulator, 46 mm" --notes "Ultimele capturi din simulator. Nu este o versiune de instalat."
+          gh release upload capturi capturi.zip --clobber
   publicare:
     needs: [logica, aplicatie]
     runs-on: ubuntu-latest

@@ -17,5 +17,14 @@ for s in ${SCENE:-acasa raspuns calcul nustiu lectie sursa materii clase quiz ba
   sleep 5; sim io "$W" screenshot "$OUT/$(printf %02d $k)-$s.png" >/dev/null 2>&1 && say "$s" || say "$s: captură eșuată"
 done
 find ~/Library/Logs/DiagnosticReports -name 'AsistentWatch*' 2>/dev/null | head -3 | while read -r f; do cp "$f" "$OUT/"; done
-if ls "$OUT"/*.ips >/dev/null 2>&1; then echo "Aplicația s-a închis singură"; head -c 6000 "$OUT"/*.ips; exit 1; fi
+if ls "$OUT"/*.ips >/dev/null 2>&1; then echo "Aplicația s-a închis singură"; python3 - "$OUT"/*.ips <<'PY'
+import json, sys
+for f in sys.argv[1:]:
+    d = json.loads(open(f).read().split("\n", 1)[1]); im = d["usedImages"]
+    print(f, d["captureTime"], d.get("exception"), d.get("termination"), d.get("asi"))
+    for t in d["threads"]:
+        if t.get("triggered"):
+            for x in t["frames"][:40]: print("  ", im[x["imageIndex"]].get("name"), x.get("symbol"), x.get("sourceFile", ""), x.get("sourceLine", ""))
+PY
+  exit 1; fi
 [ "$(ls "$OUT"/*.png | wc -l)" -ge 5 ]
