@@ -1,6 +1,6 @@
 """Transformă un dump Wikipedia (pages-articles.xml.bz2) în JSONL pentru `asistent-tool pachet`.
 
-Utilizare: python3 -I wiki.py <dump.xml.bz2> <iesire.jsonl> <ro|en> <data dump AAAA-LL-ZZ> [--maxim N] [--titluri fisier] [--stiati fisier.jsonl]
+Utilizare: python3 -I wiki.py <dump.xml.bz2> <iesire.jsonl> <ro|en> <data dump AAAA-LL-ZZ> [--maxim N] [--titluri fisier] [--stiati fisier.jsonl] [--wikidata fisier.json]
 Păstrează tot textul articolelor. Scoate: tabele, infocasete, note, galerii, bibliografii. Redirecționările devin cuvinte de căutare.
 """
 import bz2, html, json, multiprocessing as mp, re, sys, urllib.parse
@@ -43,10 +43,28 @@ def data_text(z):
     if len(z) >= 2 and 1 <= z[1] <= 12: return (f"{z[2]} " if len(z) > 2 and 1 <= z[2] <= 31 else "") + f"{(MONTHS if ENGLEZA else LUNI)[z[1] - 1]} {z[0]}"
     return str(z[0]) if z else ""
 
+WD, PAGINA = {}, ""   # fapte din Wikidata (wikidata.py) și pagina care se curăță acum
+
+def biografie(p):   # {{date biografice}} ia datele din Wikidata; parametrii scriși de mână au întâietate
+    z = list(WD.get("om", {}).get(PAGINA, ["", "", "", ""])); k = 0
+    for x in p:
+        c, e, v = x.partition("=")
+        if e and c.strip().isdigit(): i, v = int(c) - 1, v.strip()
+        elif e: continue
+        else: i, v = k, x; k += 1
+        if i < 4 and v: z[i] = v
+    n, ln, d, ld = z
+    a = [y for y in ("n. " + ", ".join(filter(None, (n, ln))) if n else "", "d. " + ", ".join(filter(None, (d, ld))) if d else "") if y]
+    return "(" + " – ".join(a) + ")" if a else ""
+
 def sablon(m):
     p = [x.strip() for x in m.group(1).split("|")]; n = p[0].lower().replace("_", " ")
+    if n == "date biografice": return biografie(p[1:])
     a = [x for x in p[1:] if not re.match(r"^[a-zA-Z_0-9 ăâîșț-]{1,25}=", x)]
-    if n in ("nowrap", "nobr", "small", "mic", "big", "math", "mvar", "var", "smallcaps", "sc", "abbr", "abrev", "formatnum", "ill", "ill-wd", "li", "sort", "nihongo", "unicode", "script", "transl", "transliterație", "ipa", "smaller", "larger", "center", "em", "strong", "nts") or n.startswith("formatnum:"):
+    if n == "ill-wd":   # legătură spre un articol care nu există încă în română: textul dat sau eticheta din Wikidata
+        t = a[1] if len(a) > 1 and a[1] else ""; q = a[0][1:] if a and re.fullmatch(r"Q\d+", a[0]) else ""
+        return t or (WD.get("cod", {}).get(q, "") if q else a[0] if a else "")
+    if n in ("nowrap", "nobr", "small", "mic", "big", "math", "mvar", "var", "smallcaps", "sc", "abbr", "abrev", "formatnum", "ill", "li", "sort", "nihongo", "unicode", "script", "transl", "transliterație", "ipa", "smaller", "larger", "center", "em", "strong", "nts") or n.startswith("formatnum:"):
         return numar(n[10:]) if n.startswith("formatnum:") else (a[-1] if n in ("transl", "sort", "script") and a else a[0] if a else "")
     if n in ("lang", "limbă", "lang-ro") or re.match(r"^(lang|limba|jez)-", n): return a[-1] if a else ""
     if n in ("convert", "conv", "convertește", "cvt", "conversie", "unitate", "unități", "unit", "val", "num", "dim"):
@@ -113,6 +131,7 @@ def curata(t, limba):
         u = SABLON.sub(sablon, t)
         if u == t: break
         t = u
+    t = re.sub(r"\((\((?:n|d)\. [^()]*\))\)", r"\1", t); t = re.sub(r"([;,]\s*)\(((?:n|d)\. [^()]*)\)(?=\s*\))", r"\1\2", t)
     t = tabele(t); t = re.sub(r"\{\{.*?\}\}", "", t, flags=re.S)
     for _ in range(4):
         u = INTERN.sub(legatura, t)
@@ -249,11 +268,19 @@ def pagini(cale):
             yield el.findtext(p + "title"), el.findtext(p + "ns"), el.findtext(p + "id"), (r.get("title") if r is not None else None), (t.text or "") if t is not None else ""
             el.clear(); rad.clear()
 
+def intregeste(d, idp):   # ce lipsește din infocasetă vine din Wikidata
+    are = {l.split(":")[0] for l in d.split("\n")}; w = WD.get("date", {}).get(idp, {})
+    if {"Fondat", "Construit", "Data apariției", "Premieră", "Prima atestare", "Dată eveniment"} & are: w = {k: v for k, v in w.items() if k not in ("Fondat", "Data apariției")}
+    if {"Înălțime", "Altitudine (m)"} & are: w = {k: v for k, v in w.items() if k != "Altitudine (m)"}
+    nou = [f"{k}: {v}{'' if v.endswith('.') else '.'}" for k, v in w.items() if k not in are]
+    return "\n".join(([d] if d else []) + nou) if d or len(nou) > 1 else ""
+
 def lucreaza(x):
-    titlu, idp, text, limba = x
+    global PAGINA
+    titlu, idp, text, limba = x; PAGINA = idp if limba == "ro" else ""
     try: s = curata(text, limba)
     except Exception as e: return idp, titlu, None, 0
-    if s and limba == "ro" and (d := infocaseta(text)): s.insert(1, {"titlu": "Date principale", "text": d})
+    if s and limba == "ro" and (d := intregeste(infocaseta(text), idp)): s.insert(1, {"titlu": "Date principale", "text": d})
     dez = bool(re.search(r"\{\{\s*(dezambiguizare|disambig|dezamb)", text, re.I))
     return idp, titlu, s, dez
 
@@ -261,6 +288,7 @@ if __name__ == "__main__":
     a = sys.argv[1:]; opt = {}
     while len(a) > 4: v = a.pop(); opt[a.pop()] = v
     cale, ies, limba, data = a; maxim = int(opt.get("--maxim", 0)); vrute = set(open(opt["--titluri"], encoding="utf8").read().split("\n")) if "--titluri" in opt else None
+    if "--wikidata" in opt: WD.update(json.load(open(opt["--wikidata"], encoding="utf8")))
     red, n, gol, stiati = {}, 0, 0, open(opt["--stiati"], "w", encoding="utf8") if "--stiati" in opt else None
     sursa = {"nume": "Wikipedia în română" if limba == "ro" else "Wikipedia în engleză", "licenta": "CC BY-SA 4.0", "url": f"https://{RADAC[limba]}", "data": data}
     def flux():

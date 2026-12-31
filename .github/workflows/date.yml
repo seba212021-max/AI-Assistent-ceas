@@ -37,13 +37,35 @@ jobs:
            {"id":"model-lfm350","nume":"AI model: LFM2.5 350M","fel":"model","versiune":"2026.12.31","descriere":"Only for the memory test: often wrong. License: LFM Open License 1.0","recomandat":false,"fisier":"lfm.gguf"}]}
           J
           python3 scripts/date/publica.py p.json
+  wikidata:   # datele biografice și etichetele pe care articolele le iau din Wikidata; se citesc din mers 44 GB, aproximativ 3 ore
+    if: inputs.ce == 'wikipedia' || inputs.ce == 'tot'
+    runs-on: ubuntu-latest
+    timeout-minutes: 350
+    steps:
+      - uses: actions/checkout@v4
+      - name: Paginile și codurile folosite în Wikipedia
+        run: |
+          B=https://dumps.wikimedia.org/rowiki/latest
+          curl -sSfL --retry 4 -o props.sql.gz $B/rowiki-latest-page_props.sql.gz && python3 -I scripts/date/wikidata.py --pagini props.sql.gz > pagini.tsv
+          curl -sSfL --retry 4 $B/rowiki-latest-pages-articles.xml.bz2 | bzcat | grep -oiE 'ill-wd *\| *Q[0-9]+' | grep -oE '[0-9]+$' | sort -u > coduri.txt
+          wc -l pagini.tsv coduri.txt; test "$(wc -l < pagini.tsv)" -gt 500000
+      - name: Filtrează Wikidata
+        run: |
+          set -o pipefail; sudo apt-get update -qq && sudo apt-get install -y -qq lbzip2 >/dev/null; g++ -O2 -o filtru scripts/date/wikidata.cpp
+          U=https://dumps.wikimedia.org/wikidatawiki/entities/latest-truthy.nt.bz2; N=$(curl -sSfIL "$U" | tr -d '\r' | awk 'tolower($1)=="content-length:"{n=$2} END{print n}')
+          python3 -I scripts/date/aduce.py "$U" "$N" | lbzip2 -dc | ./filtru pagini.tsv coduri.txt fapte.tsv
+          python3 -I scripts/date/wikidata.py fapte.tsv pagini.tsv coduri.txt wikidata.json && gzip -9 wikidata.json && ls -la wikidata.json.gz
+      - uses: actions/upload-artifact@v4
+        with: { name: wikidata, path: wikidata.json.gz, retention-days: 5 }
   wikipedia:
-    if: ${{ !cancelled() && (inputs.ce == 'wikipedia' || inputs.ce == 'tot') }}
-    needs: model   # manifestul e unul singur, deci publicările merg pe rând
+    if: ${{ !cancelled() && needs.wikidata.result == 'success' && (inputs.ce == 'wikipedia' || inputs.ce == 'tot') }}
+    needs: [model, wikidata]   # manifestul e unul singur, deci publicările merg pe rând
     runs-on: ubuntu-latest
     timeout-minutes: 300
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { name: wikidata }
       - name: Descarcă și verifică dumpul
         run: |
           B=https://dumps.wikimedia.org/rowiki
@@ -52,13 +74,13 @@ jobs:
           curl -sSfL --retry 4 -o ro.xml.bz2 "$B/$D/rowiki-$D-pages-articles.xml.bz2"
           curl -sSfL "$B/$D/rowiki-$D-sha1sums.txt" | grep ' rowiki-.*-pages-articles.xml.bz2$' | awk '{print $1"  ro.xml.bz2"}' | sha1sum -c
       - name: Extrage textul
-        run: python3 -I scripts/date/wiki.py ro.xml.bz2 ro.jsonl ro "${DUMP:0:4}-${DUMP:4:2}-${DUMP:6:2}" --procese 4 && rm ro.xml.bz2
+        run: gunzip -k wikidata.json.gz && python3 -I scripts/date/wiki.py ro.xml.bz2 ro.jsonl ro "${DUMP:0:4}-${DUMP:4:2}-${DUMP:6:2}" --procese 4 --wikidata wikidata.json && rm ro.xml.bz2
       - name: Construiește baza
         run: docker run --rm -v "$PWD":/r -w /r swift:6.2-noble sh -c 'apt-get update -qq && apt-get install -y -qq zlib1g-dev >/dev/null && swift run --package-path Packages/AsistentKit -c release asistent-tool pachet ro.jsonl wiki-ro.db wiki-ro "Wikipedia in Romanian" "$0" 0' "$DUMP"
       - name: Publică
         run: |
           ls -la wiki-ro.db
-          printf '{"pachete":[{"id":"wiki-ro","nume":"Wikipedia in Romanian","fel":"date","versiune":"%s","descriere":"Article text. CC BY-SA 4.0","recomandat":true,"fisier":"wiki-ro.db"}]}' "$DUMP" > p.json
+          printf '{"pachete":[{"id":"wiki-ro","nume":"Wikipedia in Romanian","fel":"date","versiune":"%s","descriere":"Article text, with dates from Wikidata (CC0). CC BY-SA 4.0","recomandat":true,"fisier":"wiki-ro.db"}],"pastreaza":["wikidata.json.gz"]}' "$DUMP" > p.json
           python3 scripts/date/publica.py p.json
   engleza:
     if: ${{ !cancelled() && (inputs.ce == 'engleza' || inputs.ce == 'tot') }}
@@ -95,6 +117,7 @@ jobs:
         run: |
           curl -sSfL -o vechi.json "$DATE/manifest.json" || echo '{"pachete":[]}' > vechi.json
           curl -sSfL -o anterior.jsonl.gz "$DATE/anterior.jsonl.gz" || rm -f anterior.jsonl.gz
+          curl -sSfL -o wikidata.json.gz "$DATE/wikidata.json.gz" || rm -f wikidata.json.gz
           python3 - >> "$GITHUB_ENV" <<'PY'
           import json, subprocess
           m = {p["id"]: p["versiune"] for p in json.load(open("vechi.json"))["pachete"]}
@@ -114,7 +137,7 @@ jobs:
           ls zile
       - name: Alege și validează articolele
         run: |
-          python3 scripts/date/noutati.py zile noutati.jsonl lista.json $(test -f anterior.jsonl.gz && echo --vechi anterior.jsonl.gz)
+          python3 scripts/date/noutati.py zile noutati.jsonl lista.json --wikidata wikidata.json.gz $(test -f anterior.jsonl.gz && echo --vechi anterior.jsonl.gz)
           gzip -9 -c noutati.jsonl > anterior.jsonl.gz
       - name: Construiește pachetele și le încearcă
         run: |

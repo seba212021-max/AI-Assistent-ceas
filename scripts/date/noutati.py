@@ -1,6 +1,6 @@
 """Pachetul mic cu diferențe: articolele Wikipedia schimbate de la baza publicată, din fișierele zilnice „adds/changes”.
 
-Utilizare: noutati.py <folder cu rowiki-AAAALLZZ-pages-meta-hist-incr.xml.bz2> <iesire.jsonl> <lista.json> [--vechi anterior.jsonl.gz] [--maxim 3000]
+Utilizare: noutati.py <folder cu rowiki-AAAALLZZ-pages-meta-hist-incr.xml.bz2> <iesire.jsonl> <lista.json> [--vechi anterior.jsonl.gz] [--maxim 3000] [--wikidata wikidata.json.gz]
 - se ia ultima revizie care a rezistat cel puțin 24 de ore, ca vandalismele să fi fost deja reparate;
 - nu se iau paginile atinse doar de roboți, redirecționările și dezambiguizările;
 - se resping textele prea scurte, cele care au pierdut dintr-odată mult text și cele cu semne de vandalism;
@@ -9,6 +9,7 @@ Se oprește cu eroare dacă rezultatul pare greșit; atunci nu se publică nimic
 """
 import bz2, datetime, glob, gzip, json, multiprocessing as mp, os, re, sys, urllib.parse, xml.etree.ElementTree as ET
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import wiki
 from wiki import lucreaza
 RAU = re.compile(r"(.)\1{7,}|\b(?:pula|pizda|muie|fraier|prostule|hahaha|asdf\w*|lol)\b", re.I)
 ora = lambda s: datetime.datetime.fromisoformat(s.replace("Z", "+00:00"))
@@ -44,6 +45,7 @@ def main():
         if r[2] < 0.6 * max(x[2] for x in rev): respinse["text pierdut"] += 1; continue
         if re.match(r"\s*#\s*redirec", r[3], re.I): continue
         alese.append((i, r, len(om), r[2] - rev[0][2]))
+    if os.path.exists(opt.get("--wikidata", "")): wiki.WD.update(json.load(gzip.open(opt["--wikidata"], "rt", encoding="utf8")))   # datele biografice și etichetele, ca în bază
     docs, scurte, urate = [], 0, 0
     with mp.Pool() as pool:
         for (i, r, n, plus), (_, t, s, dez) in zip(alese, pool.imap(lucreaza, [(titluri[i], i, r[3], "ro") for i, r, *_ in alese], chunksize=32)):
