@@ -76,6 +76,7 @@ struct BunVenit: View {
                 }.padding(.horizontal, 6).padding(.bottom, 12)
             }
         }
+        .presentationBackground(.black)   // altfel ecranul de sub el se vede prin text
         .onDisappear { UserDefaults.standard.set(true, forKey: "intampinat") }
     }
     private func gata() { UserDefaults.standard.set(true, forKey: "intampinat"); inchide() }

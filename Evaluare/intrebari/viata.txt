@@ -1,4 +1,4 @@
-ce număr sun dacă ia foc blocul = Când suni la 112 și ce spui | Miros de gaz, monoxid de carbon și incendiu
+ce număr sun dacă ia foc blocul = Când suni la 112 și ce spui | Foc în casă: incendiu, fum, ulei aprins
 bunica vorbeste incurcat si ii cade bratul = Când suni la 112 și ce spui
 mi-am varsat ceai fierbinte pe picior = Arsuri: apă fierbinte, flacără, soare
 se pune pastă de dinți pe arsură? = Arsuri: apă fierbinte, flacără, soare
@@ -7,8 +7,8 @@ m-am tăiat la deget și curge sânge = Sângerări, tăieturi și fracturi
 cred că mi-am rupt mâna = Sângerări, tăieturi și fracturi
 un prieten se îneacă cu mâncare = Leșin, înec cu mâncare, lovitură la cap, otrăvire | Înecul cu mâncare, arsurile și leșinul
 fratele meu a înghițit o baterie = Leșin, înec cu mâncare, lovitură la cap, otrăvire
-cum recunosc monoxidul de carbon = Miros de gaz, monoxid de carbon și incendiu
-a luat foc uleiul în tigaie = Miros de gaz, monoxid de carbon și incendiu
+cum recunosc monoxidul de carbon = Miros de gaz și monoxid de carbon
+a luat foc uleiul în tigaie = Foc în casă: incendiu, fum, ulei aprins
 priza miroase a ars = Curentul electric în casă
 de ce cade mereu siguranța = Curentul electric în casă
 pot pune oțet peste înălbitor? = Substanțe de curățenie care nu se amestecă

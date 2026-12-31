@@ -191,27 +191,24 @@ Cineva cu lovitură la cap lăsat singur în prima zi.
 - setea
 = Pot arăta o afectare a creierului.
 @capitol Pericole în casă
-# Miros de gaz, monoxid de carbon și incendiu
-@cuvinte miros de gaz, scurgere de gaz, aragaz, centrală, sobă, monoxid, intoxicație, foc, fum, ia foc, ulei aprins, tigaie, stingător, evacuare
+# Miros de gaz și monoxid de carbon
+@cuvinte miros de gaz, scurgere de gaz, aragaz, centrală, sobă, monoxid, intoxicație, detector, coș de fum
 ## Pe scurt
 La miros de gaz nu aprinzi și nu stingi nimic: o scânteie poate provoca explozia. Închizi robinetul, deschizi geamurile, ieși și suni de afară la 112. Monoxidul de carbon nu are miros, deci ai nevoie de detector și de coș curat.
 ## Definiții
 Gazul natural nu are miros; mirosul vine de la o substanță adăugată ca să observi scurgerea.
 Monoxidul de carbon apare la arderea fără destul aer. Dă durere de cap, amețeală, greață și somn.
-Fumul omoară mai des decât flacăra: aerul respirabil rămâne aproape de podea.
 ## Ce faci
-1. Miros de gaz: nu atingi întrerupătoare, prize, sonerie sau telefon în casă și nu aprinzi foc.
+1. Nu atingi întrerupătoare, prize sau sonerie, nu folosești telefonul în casă și nu aprinzi foc.
 2. Închizi robinetul de gaz și deschizi ferestrele, dacă poți face asta fără risc.
 3. Ieși cu toată lumea, pe scări, și suni de afară la 112 și la distribuitorul de gaze.
-4. Incendiu: ieși, închizi ușile după tine, mergi aplecat sub fum, nu folosești liftul și nu te întorci după lucruri.
-5. Ulei aprins în tigaie: oprești focul și acoperi cu un capac. Nu arunci apă.
+4. Dacă mai mulți din casă au deodată dureri de cap și somn, ieșiți imediat la aer: poate fi monoxid de carbon.
 ## Exemplu rezolvat
 Intri în bucătărie și simți gaz.
 Nu aprinzi lumina. Închizi robinetul, deschizi geamul, îi scoți pe toți afară și abia de acolo suni.
 Te întorci doar după ce specialiștii spun că e sigur.
 ## Greșeli frecvente
 Să verifici scurgerea cu bricheta. Se verifică numai cu apă și săpun, de către un instalator autorizat.
-Apă pe ulei aprins: focul sare.
 Coșul sobei necurățat și geamurile lipite cu bandă: crește riscul de monoxid.
 ## Întrebări
 ? Miroase a gaz și e întuneric. Aprinzi lumina?
@@ -229,6 +226,38 @@ Coșul sobei necurățat și geamurile lipite cu bandă: crește riscul de monox
 - miroase a ouă stricate
 - se vede ca un fum verde
 = De aceea e nevoie de detector.
+? Ce semn poate da monoxidul de carbon?
++ durere de cap și somn la mai mulți oameni din casă
+- strănut
+- poftă de mâncare
+= Se iese imediat la aer.
+? Cu ce se caută o scurgere de gaz?
++ cu apă și săpun, de un instalator
+- cu bricheta
+- cu mirosul, lângă flacără
+= Bulele arată locul.
+# Foc în casă: incendiu, fum, ulei aprins
+@cuvinte incendiu, foc, fum, ia foc, a luat foc, ulei aprins, tigaie, stingător, evacuare, perdea aprinsă, pompieri
+## Pe scurt
+La un foc care crește ieși, închizi ușile după tine și suni la 112 de afară. Un foc mic într-o tigaie se stinge fără aer: oprești aragazul și pui un capac. Pe ulei aprins nu se aruncă niciodată apă.
+## Definiții
+Fumul omoară mai des decât flacăra: aerul respirabil rămâne aproape de podea.
+Stingătorul se folosește de la distanță, spre baza flăcării, cu ieșirea în spatele tău.
+## Ce faci
+1. Tigaie cu ulei aprins: oprești aragazul și o acoperi cu un capac. Nu arunci apă și nu o muți.
+2. Dacă focul nu se stinge imediat, ieși cu toată lumea și închizi ușile după tine.
+3. Prin fum mergi aplecat, aproape de podea, și nu folosești liftul.
+4. Dacă iese fum dintr-o priză sau dintr-un aparat, oprești curentul de la tablou și nu arunci apă.
+5. Suni la 112 de afară și nu te întorci după lucruri.
+## Exemplu rezolvat
+Se aprinde o perdea și focul urcă repede.
+Nu cauți telefonul sau actele. Îi strigi pe toți, ieșiți, închizi ușa și suni de afară.
+Le spui pompierilor adresa, etajul și dacă a rămas cineva înăuntru.
+## Greșeli frecvente
+Apă pe ulei aprins: focul sare.
+Ușa deschisă: aerul hrănește focul.
+Ascunsul în baie sau sub pat: pompierii te găsesc greu.
+## Întrebări
 ? Uleiul din tigaie a luat foc. Ce faci?
 + pun un capac
 - arunc apă
@@ -239,6 +268,21 @@ Coșul sobei necurățat și geamurile lipite cu bandă: crește riscul de monox
 - în picioare, alergând
 - cu liftul
 = Aerul mai curat e jos.
+? De ce închizi ușa când ieși?
++ focul primește mai puțin aer
+- ca să nu intre pompierii
+- ca să rămână cald
+= Câștigi timp prețios.
+? Iese fum dintr-o priză. Ce faci întâi?
++ opresc curentul de la tablou
+- torn apă
+- scot ștecherul cu mâna udă
+= Apa conduce curentul.
+? Unde îndrepți stingătorul?
++ spre baza flăcării
+- spre vârful flăcării
+- spre tavan
+= Acolo arde materialul.
 # Curentul electric în casă
 @cuvinte priză, scânteie, priză arsă, miros de ars, siguranță, tablou electric, disjunctor, prelungitor, electrician, curentat, scurtcircuit, ștecher
 ## Pe scurt
