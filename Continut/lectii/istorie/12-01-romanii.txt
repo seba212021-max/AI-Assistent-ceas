@@ -2,7 +2,7 @@
 @clasa XII
 @capitol Popoare și spații istorice
 # Romanitatea românilor
-@cuvinte etnogeneza românilor, daci, romani, Dacia, Traian, Decebal, romanizare, retragerea aureliană, Aurelian, teoria imigraționistă, Roesler, Grigore Ureche, Miron Costin, Dimitrie Cantemir, Școala Ardeleană, latinitate, formarea poporului român
+@cuvinte etnogeneza românilor, daci, romani, Dacia, Traian, Decebal, romanizare, retragerea aureliană, Aurelian, teoria imigraționistă, Roesler, Grigore Ureche, Miron Costin, Dimitrie Cantemir, Școala Ardeleană, latinitate, formarea poporului român, limba latină, continuitate, imigraționistă, de unde ne tragem, strămoși, etnogeneză, Burebista, Columna
 ## Pe scurt
 Poporul român s-a format prin romanizarea dacilor după cucerirea Daciei de către Traian, în anii 101-102 și 105-106. Româna este o limbă romanică. Ideea originii romane a fost susținută de umaniști, cronicari și Școala Ardeleană și contestată de teoria imigraționistă a lui Roesler.
 ## Definiții
@@ -52,7 +52,7 @@ Slavii au influențat limba română, dar baza ei este latină.
 = În „Letopisețul Țării Moldovei”.
 @capitol Statul și politica
 # Autonomii locale și formarea statelor medievale
-@cuvinte voievodate, Gelu, Glad, Menumorut, Litovoi, Seneslau, Basarab I, Posada, Dragoș, Bogdan, descălecat, întemeierea Țării Românești, întemeierea Moldovei, Diploma cavalerilor ioaniți, cnezate
+@cuvinte voievodate, Gelu, Glad, Menumorut, Litovoi, Seneslau, Basarab I, Posada, Dragoș, Bogdan, descălecat, întemeierea Țării Românești, întemeierea Moldovei, Diploma cavalerilor ioaniți, cnezate, Basarab, Moldova, primul domnitor, primul voievod
 ## Pe scurt
 Statele medievale românești s-au format prin unirea cnezatelor și voievodatelor. Țara Românească s-a afirmat sub Basarab I, după victoria de la Posada din 1330. Moldova și-a câștigat independența sub Bogdan, în jurul anului 1359.
 ## Definiții
@@ -98,7 +98,7 @@ Victoria de la Posada a fost împotriva regelui Ungariei, nu a otomanilor.
 - principe elector
 = Domnul era numit și voievod.
 # Mircea cel Bătrân, Vlad Țepeș și Iancu de Hunedoara
-@cuvinte Rovine, Baiazid, Mahomed al II-lea, Belgrad, atacul de noapte, Târgoviște, cruciade târzii, rezistența antiotomană, Dracula
+@cuvinte Rovine, Baiazid, Mahomed al II-lea, Belgrad, atacul de noapte, Târgoviște, cruciade târzii, rezistența antiotomană, Dracula, Țepeș, turci, țeapă, Belgrad 1456, Hunyadi, Corvin, Mehmed, tribut, Nicopole
 ## Pe scurt
 În secolele XIV-XV, Mircea cel Bătrân, Iancu de Hunedoara și Vlad Țepeș au luptat împotriva expansiunii otomane. Cele mai cunoscute confruntări sunt Rovine, Belgrad (1456) și atacul de noapte din 1462.
 ## Definiții
@@ -145,7 +145,7 @@ Vlad Țepeș a domnit în Țara Românească, nu în Transilvania.
 - Mahomed al II-lea
 = Baiazid era numit Fulgerul.
 # Ștefan cel Mare
-@cuvinte Vaslui, Podul Înalt, Războieni, Valea Albă, Baia, Codrii Cosminului, Moldova, Putna, Cetatea Albă, Chilia, domnie
+@cuvinte Vaslui, Podul Înalt, Războieni, Valea Albă, Baia, Codrii Cosminului, Moldova, Putna, Cetatea Albă, Chilia, domnie, mănăstiri, Voroneț, turci, 47 de ani, biserici, sfânt
 ## Pe scurt
 Ștefan cel Mare a domnit în Moldova între 1457 și 1504. A învins armata otomană la Vaslui, în 1475, a fost înfrânt la Războieni în 1476 și a păstrat ființa statului prin lupte și prin diplomație. A ctitorit numeroase biserici și mănăstiri, printre care Putna.
 ## Definiții
@@ -196,7 +196,7 @@ Lupta de la Codrii Cosminului a fost împotriva polonilor, nu a otomanilor.
 - la Curtea de Argeș
 = Putna este prima lui ctitorie importantă.
 # Mihai Viteazul
-@cuvinte Călugăreni, Șelimbăr, Unirea din 1600, Sinan Pașa, Alba Iulia, Andrei Báthory, Sigismund Báthory, Câmpia Turzii, Basta, Liga Sfântă, prima unire
+@cuvinte Călugăreni, Șelimbăr, Unirea din 1600, Sinan Pașa, Alba Iulia, Andrei Báthory, Sigismund Báthory, Câmpia Turzii, Basta, Liga Sfântă, prima unire, 1600, unirea celor trei țări, Transilvania, Moldova, Țara Românească, a unit țările, ucis
 ## Pe scurt
 Mihai Viteazul, domnul Țării Românești între 1593 și 1601, a luptat împotriva otomanilor și a unit pentru scurt timp Țara Românească, Transilvania și Moldova, în anul 1600. A fost ucis la Câmpia Turzii în 1601.
 ## Definiții

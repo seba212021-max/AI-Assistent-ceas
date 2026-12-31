@@ -2,7 +2,7 @@
 @clasa IX
 @capitol Chimie generală
 # Structura atomului și tabelul periodic
-@cuvinte proton, neutron, electron, număr atomic, număr de masă, straturi, configurație electronică, grupă, perioadă, valență, Mendeleev, sistem periodic, izotopi
+@cuvinte proton, neutron, electron, număr atomic, număr de masă, straturi, configurație electronică, grupă, perioadă, valență, Mendeleev, sistem periodic, izotopi, protoni, neutroni, electroni, nucleu, element, Z, tabel, orbital, metal, nemetal, gaze nobile
 ## Pe scurt
 Atomul are nucleu, cu protoni și neutroni, și înveliș de electroni. Numărul atomic Z este numărul de protoni. În tabelul periodic elementele sunt așezate după Z; cele din aceeași grupă au proprietăți asemănătoare.
 ## Definiții
@@ -48,7 +48,7 @@ Ionul pozitiv are mai puțini electroni decât protoni, nu mai mulți.
 - Lavoisier
 = A lăsat locuri libere pentru elemente nedescoperite.
 # Legături chimice
-@cuvinte legătură ionică, legătură covalentă, polară, nepolară, coordinativă, legătură de hidrogen, electronegativitate, regula octetului, ioni, legătură metalică
+@cuvinte legătură ionică, legătură covalentă, polară, nepolară, coordinativă, legătură de hidrogen, electronegativitate, regula octetului, ioni, legătură metalică, ionică, covalentă, metalică, hidrogen, sare, electroni puși în comun, molecule, polar, de ce se leagă atomii, diamant, gheața plutește, cristal
 ## Pe scurt
 Atomii se leagă ca să ajungă la o configurație stabilă, de obicei cu 8 electroni pe ultimul strat. Legătura ionică se face prin cedare și acceptare de electroni, cea covalentă prin punere în comun.
 ## Definiții
@@ -91,7 +91,7 @@ Nu toate substanțele au molecule: NaCl este o rețea de ioni.
 - moleculele au 8 atomi
 = Hidrogenul și heliul tind spre 2.
 # Soluții și concentrații
-@cuvinte solvent, solvat, solubilitate, concentrație procentuală, concentrație molară, molaritate, dizolvare, diluare, mol, masă molară, calcule chimice
+@cuvinte solvent, solvat, solubilitate, concentrație procentuală, concentrație molară, molaritate, dizolvare, diluare, mol, masă molară, calcule chimice, sare în apă, zahăr, solut, 10 la sută, procente, saturată, amestec, cum prepar, grame, apă
 ## Pe scurt
 O soluție este un amestec omogen format din solvent și solvat. Concentrația procentuală arată câte grame de solvat sunt în 100 g de soluție. Concentrația molară arată câți moli de solvat sunt într-un litru de soluție.
 ## Definiții
@@ -137,7 +137,7 @@ Volumul se pune în litri la concentrația molară.
 - 2 mol/l
 = Cm = n/V.
 # Acizi, baze și pH
-@cuvinte acid, bază, pH, neutralizare, indicatori, turnesol, fenolftaleină, acid clorhidric, hidroxid de sodiu, sare, acid tare, acid slab, Brønsted
+@cuvinte acid, bază, pH, neutralizare, indicatori, turnesol, fenolftaleină, acid clorhidric, hidroxid de sodiu, sare, acid tare, acid slab, Brønsted, lămâie, oțet, sodă caustică, săpun, acru, HCl, NaOH, indicator, arsuri la stomac, ploaie acidă, acid sulfuric
 ## Pe scurt
 Acizii cedează protoni H⁺, bazele acceptă protoni. pH-ul arată aciditatea: sub 7 soluția este acidă, la 7 este neutră, peste 7 este bazică. Un acid și o bază reacționează și formează sare și apă.
 ## Definiții
@@ -182,7 +182,7 @@ La diluarea unui acid se toarnă acidul în apă, nu invers.
 - 7
 = -lg 0,1 = 1.
 # Reacții redox și electroliză
-@cuvinte oxidare, reducere, număr de oxidare, agent oxidant, agent reducător, pilă Daniell, electroliză, coroziune, acumulator, anod, catod, seria activității metalelor
+@cuvinte oxidare, reducere, număr de oxidare, agent oxidant, agent reducător, pilă Daniell, electroliză, coroziune, acumulator, anod, catod, seria activității metalelor, rugină, baterie, pilă, cheamă electroni, galvanizare, Daniell, fier ruginește
 ## Pe scurt
 Într-o reacție redox se transferă electroni. Oxidarea este cedarea de electroni, reducerea este acceptarea lor. Pilele transformă energia chimică în energie electrică, iar electroliza face invers.
 ## Definiții

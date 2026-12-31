@@ -2,7 +2,7 @@
 @clasa X
 @capitol Termodinamică și electricitate
 # Gazul ideal și transformările lui
-@cuvinte termodinamică, presiune, volum, temperatură, legea Boyle-Mariotte, Gay-Lussac, Charles, izotermă, izobară, izocoră, ecuația de stare, Kelvin, mol, constanta gazelor
+@cuvinte termodinamică, presiune, volum, temperatură, legea Boyle-Mariotte, Gay-Lussac, Charles, izotermă, izobară, izocoră, ecuația de stare, Kelvin, mol, constanta gazelor, balon, roată umflată, încălzire, izoterm, izobar, izocor, aer comprimat, pompă, moli
 ## Pe scurt
 Starea unui gaz ideal este descrisă de presiune, volum și temperatură, legate prin p·V = ν·R·T. Transformarea izotermă are T constant, izobara are p constant, izocora are V constant.
 ## Definiții
@@ -49,7 +49,7 @@ De la 20 °C la 40 °C temperatura absolută nu se dublează.
 - rămâne constantă
 = p/T este constant.
 # Principiile termodinamicii și motoarele termice
-@cuvinte căldură, energie internă, lucru mecanic, ciclu Carnot, randament, motor Otto, motor Diesel, căldură specifică, adiabatică, calorimetrie, principiul întâi, principiul al doilea
+@cuvinte căldură, energie internă, lucru mecanic, ciclu Carnot, randament, motor Otto, motor Diesel, căldură specifică, adiabatică, calorimetrie, principiul întâi, principiul al doilea, motor de mașină, frigider, benzină, entropie, Carnot, perpetuum mobile, răcire
 ## Pe scurt
 Principiul întâi este conservarea energiei: ΔU = Q - L. Principiul al doilea spune că niciun motor termic nu poate transforma în lucru toată căldura primită. Randamentul maxim este cel al ciclului Carnot.
 ## Definiții
@@ -98,7 +98,7 @@ Un gaz care se destinde face lucru pozitiv.
 - doar dacă este nou
 = Este consecința principiului al doilea.
 # Curentul electric și legea lui Ohm
-@cuvinte intensitate, tensiune, rezistență, amper, volt, ohm, rezistivitate, circuit, serie, paralel, tensiune electromotoare, putere electrică, Joule, Kirchhoff, scurtcircuit
+@cuvinte intensitate, tensiune, rezistență, amper, volt, ohm, rezistivitate, circuit, serie, paralel, tensiune electromotoare, putere electrică, Joule, Kirchhoff, scurtcircuit, bec, baterie, priză, siguranță, fir, circuit serie, consum, kWh
 ## Pe scurt
 Curentul electric este mișcarea ordonată a purtătorilor de sarcină. Legea lui Ohm spune că I = U/R. La legarea în serie rezistențele se adună, la legarea în paralel se adună inversele lor.
 ## Definiții
@@ -151,7 +151,7 @@ Ampermetrul se leagă în serie, voltmetrul în paralel.
 - nu contează
 = Măsoară tensiunea dintre două puncte.
 # Electromagnetism și inducție
-@cuvinte câmp magnetic, inducție electromagnetică, Faraday, Lenz, forța electromagnetică, forța Lorentz, transformator, curent alternativ, tesla, flux magnetic, bobină, generator
+@cuvinte câmp magnetic, inducție electromagnetică, Faraday, Lenz, forța electromagnetică, forța Lorentz, transformator, curent alternativ, tesla, flux magnetic, bobină, generator, magnet, busolă, dinam, motor electric, cum se produce curentul
 ## Pe scurt
 Un curent electric creează în jurul lui câmp magnetic. Invers, un flux magnetic variabil produce tensiune electrică: aceasta este inducția electromagnetică. Pe ea se bazează generatoarele și transformatoarele.
 ## Definiții

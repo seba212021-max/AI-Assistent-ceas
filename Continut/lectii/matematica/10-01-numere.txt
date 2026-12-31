@@ -2,7 +2,7 @@
 @clasa X
 @capitol Numere reale și complexe
 # Puteri și radicali
-@cuvinte rădăcină pătrată, rădăcină de ordin n, exponent rațional, raționalizare, putere
+@cuvinte rădăcină pătrată, rădăcină de ordin n, exponent rațional, raționalizare, putere, exponent, bază, radical, la puterea, exponent negativ, x la zero, putere fracționară, radical din, la a treia
 ## Pe scurt
 Radicalul de ordin n al lui a este numărul care ridicat la puterea n dă a. El se scrie și ca putere cu exponent rațional: a^(1/n). La ordin par, a trebuie să fie pozitiv sau zero.
 ## Definiții
@@ -52,7 +52,7 @@ La înmulțirea puterilor cu aceeași bază se adună exponenții, nu se înmul�
 - doar pentru numere mari
 = √25 = 5.
 # Logaritmi
-@cuvinte logaritm, log, ln, lg, bază, argument, logaritm zecimal, logaritm natural, schimbarea bazei
+@cuvinte logaritm, log, ln, lg, bază, argument, logaritm zecimal, logaritm natural, schimbarea bazei, logaritm din, log în baza 2, proprietăți, sumă de logaritmi, zecimal, natural
 ## Pe scurt
 Logaritmul în baza a din b este puterea la care ridicăm pe a ca să obținem b: log_a b = c înseamnă a^c = b. Trebuie a > 0, a ≠ 1 și b > 0.
 ## Definiții
@@ -100,7 +100,7 @@ Logaritmul poate fi negativ: log_2 (1/2) = -1.
 - orice x
 = Argumentul trebuie să fie strict pozitiv.
 # Numere complexe
-@cuvinte unitatea imaginară, i, parte reală, parte imaginară, conjugat, modul, forma algebrică, forma trigonometrică, Moivre
+@cuvinte unitatea imaginară, i, parte reală, parte imaginară, conjugat, modul, forma algebrică, forma trigonometrică, Moivre, i la pătrat, imaginară, algebrică, radical din minus unu, z
 ## Pe scurt
 Un număr complex are forma z = a + bi, unde i² = -1. a este partea reală, b este partea imaginară. Conjugatul lui este a - bi, iar modulul este √(a² + b²).
 ## Definiții

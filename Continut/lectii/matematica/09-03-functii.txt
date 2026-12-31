@@ -2,7 +2,7 @@
 @clasa IX
 @capitol Funcții
 # Noțiunea de funcție
-@cuvinte domeniu, codomeniu, lege de corespondență, imagine, grafic, funcții numerice, compunerea funcțiilor
+@cuvinte domeniu, codomeniu, lege de corespondență, imagine, grafic, funcții numerice, compunerea funcțiilor, f(x), compunere, valori, f de x, restricție
 ## Pe scurt
 O funcție f: A → B asociază fiecărui element din A exact un element din B. A este domeniul, B este codomeniul. Mulțimea valorilor efectiv luate este imaginea funcției.
 ## Definiții
@@ -46,7 +46,7 @@ Imaginea poate fi mai mică decât codomeniul.
 - (x, x)
 = Abscisa este x, ordonata este f(x).
 # Proprietăți ale funcțiilor: paritate, monotonie, periodicitate
-@cuvinte funcție pară, funcție impară, crescătoare, descrescătoare, perioadă, simetrie, mărginită
+@cuvinte funcție pară, funcție impară, crescătoare, descrescătoare, perioadă, simetrie, mărginită, pară, impară, periodică, monotonie, axă de simetrie
 ## Pe scurt
 O funcție este pară dacă f(-x) = f(x) și impară dacă f(-x) = -f(x). Este crescătoare dacă valorile cresc odată cu x. Este periodică dacă valorile se repetă după un T fix.
 ## Definiții

@@ -2,7 +2,7 @@
 @clasa IX
 @capitol Evaluarea argumentelor
 # Verificarea validității cu diagrame Venn
-@cuvinte diagrame Venn, cercuri, validitate, metoda diagramelor, hașurare
+@cuvinte diagrame Venn, cercuri, validitate, metoda diagramelor, hașurare, hașurat, diagramă, silogism valid, X, Euler, desen, test, valid sau nu
 ## Pe scurt
 Diagrama Venn verifică dacă un silogism este valid. Desenăm trei cercuri pentru S, P și M și reprezentăm numai premisele. Silogismul este valid dacă în desen apare deja și concluzia.
 ## Definiții
@@ -45,7 +45,7 @@ Dacă x poate sta în două zone, se pune pe linia dintre ele, iar concluzia nu 
 - patru
 = Câte unul pentru fiecare termen.
 # Erori de argumentare
-@cuvinte sofisme, erori formale, erori neformale, atac la persoană, ad hominem, argument circular, falsă dilemă, om de paie, panta alunecoasă, apel la autoritate, apel la popularitate, post hoc
+@cuvinte sofisme, erori formale, erori neformale, atac la persoană, ad hominem, argument circular, falsă dilemă, om de paie, panta alunecoasă, apel la autoritate, apel la popularitate, post hoc, sofism, falacie, generalizare pripită, autoritate, greșeli de logică, păcălesc, circular, milă
 ## Pe scurt
 O eroare de argumentare este un raționament care pare corect, dar nu este. Erorile formale țin de structura raționamentului. Erorile neformale țin de conținut, de limbaj sau de lipsa legăturii dintre premise și concluzie.
 ## Definiții
@@ -91,7 +91,7 @@ Dacă un argument este greșit, concluzia nu este automat falsă.
 - apel la autoritate
 = Premisa repetă concluzia.
 # Demonstrația și combaterea
-@cuvinte teză de demonstrat, fundament, demonstrație directă, demonstrație indirectă, reducere la absurd, contraexemplu, contraargument, refutare
+@cuvinte teză de demonstrat, fundament, demonstrație directă, demonstrație indirectă, reducere la absurd, contraexemplu, contraargument, refutare, a dovedi, a respinge, teză, antiteză, prin absurd, indirectă, infirm
 ## Pe scurt
 Demonstrația arată că o propoziție este adevărată, plecând de la propoziții deja acceptate și folosind raționamente valide. Poate fi directă sau indirectă, prin reducere la absurd. Combaterea arată că o teză este falsă sau slab susținută.
 ## Definiții
@@ -136,7 +136,7 @@ Câteva exemple nu demonstrează o propoziție universală, dar un singur contra
 - o definiție
 = Într-o dezbatere răspundem la contraargumente.
 # Dezbaterea și eseul argumentativ
-@cuvinte dezbatere, moțiune, afirmator, negator, eseu, eseu argumentativ, structura eseului, dialog, interviu, discurs public
+@cuvinte dezbatere, moțiune, afirmator, negator, eseu, eseu argumentativ, structura eseului, dialog, interviu, discurs public, debate, pro, contra, echipă, afirmatori, negatori, a vorbi în public, argumente, contraargument, arbitru
 ## Pe scurt
 Dezbaterea este o discuție cu reguli, între o echipă care susține o teză și una care o combate. Eseul argumentativ este forma scrisă: teză, argumente, contraargument și concluzie.
 ## Definiții

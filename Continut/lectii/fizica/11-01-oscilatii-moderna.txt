@@ -2,7 +2,7 @@
 @clasa XI
 @capitol Oscilații, unde și fizică modernă
 # Oscilații și pendul
-@cuvinte oscilator armonic, perioadă, frecvență, amplitudine, pendul gravitațional, resonanță, rezonanță, pulsație, resort
+@cuvinte oscilator armonic, perioadă, frecvență, amplitudine, pendul gravitațional, resonanță, rezonanță, pulsație, resort, leagăn, arc, legănare, vibrație, ceas cu pendul, du-te-vino
 ## Pe scurt
 O oscilație este o mișcare care se repetă în jurul unei poziții de echilibru. Perioada este timpul unei oscilații complete, iar frecvența este numărul de oscilații pe secundă. Rezonanța apare când frecvența forței exterioare este egală cu cea proprie.
 ## Definiții
@@ -51,7 +51,7 @@ Amplitudinea este distanța de la echilibru la extrem, nu între extreme.
 - se înjumătățește
 = Depinde de radicalul lungimii.
 # Unde mecanice și sunetul
-@cuvinte lungime de undă, viteza sunetului, unde transversale, longitudinale, ecou, interferență, difracție, ultrasunete, efect Doppler, unde electromagnetice, spectru
+@cuvinte lungime de undă, viteza sunetului, unde transversale, longitudinale, ecou, interferență, difracție, ultrasunete, efect Doppler, unde electromagnetice, spectru, zgomot, voce, muzică, decibeli, tunet, coardă, val, auzim
 ## Pe scurt
 Unda transportă energie, nu substanță. Lungimea de undă este distanța parcursă într-o perioadă: λ = v·T. Sunetul este o undă mecanică longitudinală și nu se propagă în vid.
 ## Definiții
@@ -97,7 +97,7 @@ Sunetul merge mai repede în solide decât în aer.
 - unde radio
 = Se folosesc la ecografie.
 # Efectul fotoelectric și fizica cuantică
-@cuvinte foton, Einstein, Planck, constanta lui Planck, lucru de extracție, frecvență de prag, cuantă, dualism undă-corpuscul, de Broglie
+@cuvinte foton, Einstein, Planck, constanta lui Planck, lucru de extracție, frecvență de prag, cuantă, dualism undă-corpuscul, de Broglie, lumină, panou solar, celulă solară, cuante, electroni scoși de lumină, particulă și undă
 ## Pe scurt
 Efectul fotoelectric este emisia de electroni dintr-un metal luminat. Einstein l-a explicat prin fotoni, porții de energie E = h·ν. Efectul apare numai dacă frecvența luminii depășește un prag.
 ## Definiții
@@ -146,7 +146,7 @@ Einstein a primit premiul Nobel pentru efectul fotoelectric, nu pentru relativit
 - metalul se topește
 = Energia fotonului este sub prag.
 # Nucleul atomic și radioactivitatea
-@cuvinte protoni, neutroni, izotopi, timp de înjumătățire, radiații alfa, beta, gama, fisiune, fuziune, reactor nuclear, E = mc², defect de masă, Becquerel, Curie
+@cuvinte protoni, neutroni, izotopi, timp de înjumătățire, radiații alfa, beta, gama, fisiune, fuziune, reactor nuclear, E = mc², defect de masă, Becquerel, Curie, bombă atomică, centrală nucleară, uraniu, radiații, Cernobîl, alfa, Soare
 ## Pe scurt
 Nucleul are protoni și neutroni. Nucleele instabile se dezintegrează și emit radiații alfa, beta sau gama. Fisiunea rupe nuclee grele, fuziunea unește nuclee ușoare; ambele eliberează energie, după E = m·c².
 ## Definiții

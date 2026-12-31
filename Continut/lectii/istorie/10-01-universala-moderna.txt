@@ -2,7 +2,7 @@
 @clasa X
 @capitol Epoca modernă
 # Renașterea, umanismul și marile descoperiri geografice
-@cuvinte Leonardo da Vinci, Michelangelo, Columb, Magellan, Vasco da Gama, Gutenberg, tipar, America, Florența, Reforma, Martin Luther
+@cuvinte Leonardo da Vinci, Michelangelo, Columb, Magellan, Vasco da Gama, Gutenberg, tipar, America, Florența, Reforma, Martin Luther, Machiavelli, Erasmus, artă, descoperirea Americii, corăbii, Luther
 ## Pe scurt
 Renașterea a început în Italia, în secolul al XIV-lea, și a redescoperit cultura antică. Umanismul punea omul în centru. Marile descoperiri geografice au legat Europa de America, Africa și Asia pe mare.
 ## Definiții
@@ -48,7 +48,7 @@ Magellan a murit pe drum, în 1521; expediția a fost terminată de Juan Sebasti
 - Vasco da Gama
 = La Mainz, în jurul anului 1450.
 # Revoluția Franceză și Napoleon
-@cuvinte Bastilia, Ludovic al XVI-lea, Declarația drepturilor omului, Robespierre, iacobini, teroare, Napoleon Bonaparte, Waterloo, Codul civil, 14 iulie 1789, Franța
+@cuvinte Bastilia, Ludovic al XVI-lea, Declarația drepturilor omului, Robespierre, iacobini, teroare, Napoleon Bonaparte, Waterloo, Codul civil, 14 iulie 1789, Franța, 1789, căderea Bastiliei, ghilotină, Austerlitz, Declarația drepturilor, libertate egalitate fraternitate, împărat, Bonaparte, regele Franței, teroarea
 ## Pe scurt
 Revoluția Franceză a început în 1789 și a înlăturat monarhia absolută. A adus ideile de libertate, egalitate și drepturi ale cetățeanului. Napoleon Bonaparte a luat puterea în 1799 și a devenit împărat în 1804.
 ## Definiții
@@ -99,7 +99,7 @@ Napoleon nu a murit la Waterloo, ci pe insula Sfânta Elena, în 1821.
 - Magna Charta
 = A fost adoptată pe 26 august 1789.
 # Revoluția industrială
-@cuvinte mașina cu abur, James Watt, Anglia, fabrici, urbanizare, cale ferată, muncitori, capitalism, industrializare, Stephenson
+@cuvinte mașina cu abur, James Watt, Anglia, fabrici, urbanizare, cale ferată, muncitori, capitalism, industrializare, Stephenson, locomotivă, cărbune, orașe, războaie de țesut, electricitate, tren, telefon, Edison
 ## Pe scurt
 Revoluția industrială a început în Anglia, în a doua jumătate a secolului al XVIII-lea. Munca manuală a fost înlocuită treptat de mașini, mai ales de mașina cu abur. Orașele au crescut și a apărut clasa muncitoare.
 ## Definiții

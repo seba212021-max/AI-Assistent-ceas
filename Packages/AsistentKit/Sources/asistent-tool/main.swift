@@ -28,6 +28,7 @@ do {
         var chei = Set<String>(); for d in l where !chei.insert(d.cheie).inserted { oprit("cheie dublă: \(d.cheie)") }
         let k = try Constructor(cale: a[2], id: "lectii", nume: "Lecții", versiune: a[3], prioritate: 0.12, mostre: l.compactMap { $0.sectiuni.first?.text })
         for d in l { try k.adauga(d) }
+        if let t = try? String(contentsOfFile: a[1] + "/../frecvente.txt", encoding: .utf8) { try k.fundal(t) }
         let f = a[1] + "/../fapte.jsonl"
         var fapte = 0
         if FileManager.default.fileExists(atPath: f) { try pentruFiecare(f) { try k.adauga($0); fapte += 1 } }
@@ -38,6 +39,8 @@ do {
         let k = try Constructor(cale: a[2], id: a[3], nume: a[4], versiune: a[5], prioritate: Double(a[6]) ?? 0, prag: n > 50_000 ? 3 : 1, mostre: mostre)
         try pentruFiecare(a[1]) { try k.adauga($0) }
         print("\(n) documente, \(try k.incheie()) pasaje")
+    case "radacini":   // text pe intrare, câte o propoziție pe linie → rădăcinile, fără cuvinte de legătură
+        while let l = readLine() { let r = Text.cuvinte(l).filter { !Text.goale.contains($0) }.map(Text.radacina); if r.count > 3 { print(r.joined(separator: " ")) } }
     case "verifica" where a.count == 2:   // ce le lipsește lecțiilor
         let l = try lectii(a[1], ""); var rele = 0
         for d in l { let x = Lectie.lipsuri(d); if !x.isEmpty { rele += 1; print("\(d.cheie): lipsesc \(x.joined(separator: ", "))") } }

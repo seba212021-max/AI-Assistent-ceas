@@ -1,0 +1,97 @@
+@materie Istorie
+@clasa V
+@capitol Începuturile
+# Preistoria și Orientul antic
+@cuvinte oameni ai cavernelor, paleolitic, neolitic, foc, unelte, Egipt, faraon, piramide, mumie, hieroglife, Mesopotamia, Hammurabi, scriere cuneiformă, Nil, Homo sapiens, epoca pietrei, Cucuteni, sfinx
+## Pe scurt
+Preistoria este perioada de dinainte de scriere. În neolitic oamenii au început să cultive plante și să crească animale. Primele state au apărut pe văile marilor fluvii: Mesopotamia, între Tigru și Eufrat, și Egiptul, pe Nil.
+## Definiții
+Paleoliticul este epoca pietrei cioplite; neoliticul este epoca pietrei șlefuite, a agriculturii și a ceramicii.
+Faraonul era conducătorul Egiptului, considerat zeu.
+Hieroglifele sunt scrierea egipteană; scrierea cuneiformă a apărut în Mesopotamia.
+## Cronologie
+aprox. 3200 î.Hr.: apare scrierea în Mesopotamia
+aprox. 2560 î.Hr.: Marea Piramidă a lui Keops
+aprox. 1750 î.Hr.: Codul lui Hammurabi
+aprox. 5000-3000 î.Hr.: cultura Cucuteni
+## Exemplu rezolvat
+De ce spunea Herodot că Egiptul este „un dar al Nilului”?
+Revărsările fluviului lăsau mâl fertil pe câmpuri.
+Fără Nil, agricultura nu ar fi fost posibilă în deșert.
+## Greșeli frecvente
+Oamenii și dinozaurii nu au trăit în același timp: îi despart peste 60 de milioane de ani.
+Piramidele erau morminte, nu temple.
+## Întrebări
+? Ce separă preistoria de istorie?
++ apariția scrierii
+- focul
+- roata
+= Izvoarele scrise marchează începutul istoriei.
+? La ce serveau piramidele?
++ morminte ale faraonilor
+- locuințe
+- cetăți
+= Cea mai mare este a lui Keops.
+? Între ce râuri se afla Mesopotamia?
++ Tigru și Eufrat
+- Nil și Iordan
+- Dunăre și Tisa
+= Numele înseamnă „între râuri”.
+? Ce au început oamenii să facă în neolitic?
++ să cultive plante
+- să scrie
+- să folosească fierul
+= Au devenit sedentari.
+? Cum se numea scrierea egipteană?
++ hieroglifică
+- cuneiformă
+- latină
+= A fost descifrată de Champollion.
+@clasa VI
+@capitol Lumea modernă timpurie
+# Marile imperii și monarhia absolută
+@cuvinte Ludovic al XIV-lea, Versailles, Regele Soare, Imperiul Otoman, Soliman, Petru cel Mare, Constantinopol, sultan, iluminism, Voltaire, Habsburg, Ecaterina, absolutism
+## Pe scurt
+În secolele XVI-XVIII, mulți regi au condus fără să împartă puterea: monarhia absolută. Exemplul cel mai cunoscut este Ludovic al XIV-lea al Franței, „Regele Soare”. Iluminismul a cerut apoi rațiune, drepturi și limitarea puterii.
+## Definiții
+Monarhia absolută: regele concentrează puterea legislativă, executivă și judecătorească.
+Monarhia constituțională: puterea regelui este limitată de lege și de parlament, ca în Anglia după 1689.
+Iluminismul este mișcarea culturală a secolului al XVIII-lea care pune accent pe rațiune și educație.
+## Cronologie
+1453: otomanii cuceresc Constantinopolul
+1520-1566: domnia lui Soliman Magnificul
+1643-1715: domnia lui Ludovic al XIV-lea
+1689: Declarația Drepturilor în Anglia
+## Exemplu rezolvat
+Prin ce se deosebește Franța lui Ludovic al XIV-lea de Anglia de după 1689?
+În Franța, regele hotăra singur.
+În Anglia, parlamentul vota legile și impozitele, iar regele trebuia să le respecte.
+## Greșeli frecvente
+Căderea Constantinopolului este în 1453; Imperiul Roman de Apus căzuse în 476.
+Monarhia constituțională are rege, dar puterea lui este limitată.
+## Întrebări
+? Cine a fost numit „Regele Soare”?
++ Ludovic al XIV-lea
+- Napoleon
+- Petru cel Mare
+= A construit palatul Versailles.
+? Când a căzut Constantinopolul?
++ 1453
+- 476
+- 1492
+= A fost cucerit de Mehmed al II-lea.
+? Cine limitează regele într-o monarhie constituțională?
++ legea și parlamentul
+- armata
+- nimeni
+= Modelul a apărut în Anglia.
+? Ce punea Iluminismul pe primul loc?
++ rațiunea
+- tradiția
+- puterea regelui
+= Reprezentanți: Voltaire, Montesquieu, Rousseau.
+? Ce este monarhia absolută?
++ toată puterea la rege
+- fără rege
+- rege ales pe patru ani
+= Regele nu împarte puterea.

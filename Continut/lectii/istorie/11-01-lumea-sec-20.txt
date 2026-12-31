@@ -2,7 +2,7 @@
 @clasa XI
 @capitol Lumea în secolul XX
 # Primul Război Mondial
-@cuvinte Franz Ferdinand, Sarajevo, Antanta, Puterile Centrale, Tripla Alianță, tranșee, Versailles, 1914, 1918, Societatea Națiunilor
+@cuvinte Franz Ferdinand, Sarajevo, Antanta, Puterile Centrale, Tripla Alianță, tranșee, Versailles, 1914, 1918, Societatea Națiunilor, Verdun, asasinat, prima conflagrație, de ce a început, armistițiu
 ## Pe scurt
 Primul Război Mondial a durat din 1914 până în 1918. S-au luptat Antanta și Puterile Centrale. Pretextul a fost asasinarea arhiducelui Franz Ferdinand la Sarajevo. Războiul a fost câștigat de Antanta.
 ## Definiții
@@ -50,7 +50,7 @@ Atentatul nu este cauza profundă, ci pretextul.
 - NATO
 = ONU a apărut după al Doilea Război Mondial.
 # Totalitarismul: fascism, nazism, comunism
-@cuvinte Hitler, Mussolini, Stalin, Lenin, ideologii totalitare, partid unic, propagandă, gulag, lagăre, dictatură, regim totalitar
+@cuvinte Hitler, Mussolini, Stalin, Lenin, ideologii totalitare, partid unic, propagandă, gulag, lagăre, dictatură, regim totalitar, lagăr, fascism, nazist, Gestapo, KGB, cult al personalității, Holocaust
 ## Pe scurt
 Regimurile totalitare controlează toate domeniile vieții: politică, economie, cultură și viața privată. Exemplele principale din secolul XX sunt fascismul în Italia, nazismul în Germania și stalinismul în URSS.
 ## Definiții
@@ -98,7 +98,7 @@ Hitler a ajuns cancelar pe cale legală, apoi a desființat democrația.
 - pe pluralism
 = Ea a dus la Holocaust.
 # Al Doilea Război Mondial
-@cuvinte Hitler, Polonia, Pearl Harbor, Stalingrad, Normandia, Hiroshima, Nagasaki, Axa, Aliați, Holocaust, ONU, 1939, 1945, Pactul Ribbentrop-Molotov
+@cuvinte Hitler, Polonia, Pearl Harbor, Stalingrad, Normandia, Hiroshima, Nagasaki, Axa, Aliați, Holocaust, ONU, 1939, 1945, Pactul Ribbentrop-Molotov, D-Day, bombă atomică, evrei, Auschwitz, Churchill
 ## Pe scurt
 Al Doilea Război Mondial a început la 1 septembrie 1939, când Germania a atacat Polonia, și s-a încheiat în 1945. Aliații au învins puterile Axei: Germania, Italia și Japonia. A fost cel mai distrugător conflict din istorie.
 ## Definiții
@@ -150,7 +150,7 @@ SUA au intrat în război în decembrie 1941, nu în 1939.
 - Societatea Națiunilor
 = Carta ONU a intrat în vigoare pe 24 octombrie 1945.
 # Războiul Rece
-@cuvinte Cortina de Fier, Planul Marshall, NATO, Pactul de la Varșovia, Zidul Berlinului, criza rachetelor din Cuba, Gorbaciov, perestroika, glasnost, Reagan, bipolarism, SUA și URSS
+@cuvinte Cortina de Fier, Planul Marshall, NATO, Pactul de la Varșovia, Zidul Berlinului, criza rachetelor din Cuba, Gorbaciov, perestroika, glasnost, Reagan, bipolarism, SUA și URSS, URSS, SUA, Cuba, rachete, Kennedy, Coreea, Vietnam, spațiu, Truman, Marshall
 ## Pe scurt
 Războiul Rece a fost rivalitatea dintre SUA și URSS, din 1947 până în 1991, fără un conflict direct între ele. Lumea era împărțită în două blocuri militare: NATO și Pactul de la Varșovia. S-a încheiat odată cu destrămarea URSS.
 ## Definiții

@@ -1,0 +1,183 @@
+@materie Fizică
+@clasa VI
+@capitol Mărimi și fenomene
+# Mărimi fizice, măsurare, densitate
+@cuvinte masă, volum, plutește, se scufundă, balanță, cilindru gradat, riglă, erori de măsurare, sistem internațional, ulei în apă, greu, ușor, valoare medie
+## Pe scurt
+O mărime fizică se exprimă printr-un număr și o unitate de măsură. Densitatea arată ce masă are o unitate de volum: ρ = m/V. Un corp plutește într-un lichid dacă densitatea lui este mai mică decât a lichidului.
+## Definiții
+Sistemul Internațional folosește metrul, kilogramul, secunda, amperul, kelvinul, molul și candela.
+Valoarea medie a mai multor măsurări micșorează erorile întâmplătoare.
+Densitatea apei este aproximativ 1000 kg/m³, adică 1 g/cm³.
+## Formule
+ρ = m/V; m = ρ·V; V = m/ρ
+1 g/cm³ = 1000 kg/m³
+## Exemplu rezolvat
+Un cub cu latura de 2 cm are masa de 64 g. Ce densitate are?
+V = 8 cm³.
+ρ = 64/8 = 8 g/cm³, deci se scufundă în apă.
+## Greșeli frecvente
+Masa și volumul depind de cantitate, densitatea depinde de substanță.
+Gheața plutește fiindcă este mai puțin densă decât apa lichidă.
+## Întrebări
+? Formula densității este
++ ρ = m/V
+- ρ = m·V
+- ρ = V/m
+= Masa împărțită la volum.
+? Un corp de 30 g are 10 cm³. Densitatea este
++ 3 g/cm³
+- 300 g/cm³
+- 20 g/cm³
+= 30/10.
+? De ce plutește uleiul pe apă?
++ are densitatea mai mică
+- este mai gros
+- este mai cald
+= Lichidul mai puțin dens stă deasupra.
+? Cu ce se măsoară volumul unui lichid?
++ cu cilindrul gradat
+- cu balanța
+- cu rigla
+= Balanța măsoară masa.
+? Unitatea de masă în SI este
++ kilogramul
+- gramul
+- newtonul
+= Newtonul măsoară forța.
+# Căldura și temperatura; schimbarea stării
+@cuvinte termometru, topire, solidificare, fierbere, vaporizare, condensare, sublimare, gheață, abur, dilatare, celsius, conducție, convecție, radiație, de ce se răcește ceaiul
+## Pe scurt
+Temperatura arată starea de încălzire a unui corp. Căldura trece de la corpul cald la cel rece până la echilibrul termic. Corpurile se dilată la încălzire, iar schimbările de stare se fac cu primire sau cedare de căldură.
+## Definiții
+Topirea este trecerea de la solid la lichid; solidificarea este inversul ei.
+Vaporizarea este trecerea de la lichid la gaz; condensarea este inversul ei.
+Sublimarea este trecerea directă de la solid la gaz.
+Căldura se transmite prin conducție, convecție și radiație.
+## Formule
+T(K) = t(°C) + 273
+Q = m·c·Δt
+## Exemplu rezolvat
+Câtă căldură încălzește 2 kg de apă cu 10 °C? Pentru apă c ≈ 4200 J/(kg·°C).
+Q = 2·4200·10 = 84.000 J.
+## Greșeli frecvente
+Căldura nu este același lucru cu temperatura: căldura este energie transferată.
+În timpul topirii, temperatura gheții rămâne constantă, 0 °C la presiune normală.
+## Întrebări
+? La ce temperatură fierbe apa la presiune normală?
++ 100 °C
+- 90 °C
+- 212 °C
+= La munte fierbe la o temperatură mai mică.
+? Trecerea de la gaz la lichid se numește
++ condensare
+- topire
+- sublimare
+= Așa apar picăturile pe un pahar rece.
+? În ce sens trece căldura?
++ de la corpul cald la cel rece
+- de la corpul rece la cel cald
+- în ambele sensuri egal
+= Până se ajunge la aceeași temperatură.
+? Câți kelvini sunt 27 °C?
++ 300
+- 246
+- 270
+= 27 + 273.
+? Cum ajunge căldura Soarelui la Pământ?
++ prin radiație
+- prin conducție
+- prin convecție
+= Radiația se propagă și prin vid.
+@clasa VII
+@capitol Mecanică și fluide
+# Pârghii, scripeți și momentul forței
+@cuvinte balansoar, rangă, foarfecă, roabă, scripete, cum ridic o greutate, punct de sprijin, braț, mecanisme simple, echilibru, spărgător de nuci, ușă
+## Pe scurt
+Mecanismele simple ne ajută să acționăm cu o forță mai mică sau într-o direcție mai comodă. O pârghie este în echilibru când F·bF = R·bR. Cu cât brațul forței este mai lung, cu atât forța necesară este mai mică.
+## Definiții
+Pârghia este o bară rigidă care se rotește în jurul unui punct de sprijin.
+Brațul forței este distanța de la punctul de sprijin la direcția forței.
+Scripetele fix schimbă doar direcția forței; cel mobil înjumătățește forța.
+## Formule
+Moment: M = F·b
+Echilibrul pârghiei: F·bF = R·bR
+Scripete mobil: F = R/2
+## Exemplu rezolvat
+Un copil de 300 N stă la 2 m de sprijinul unui balansoar. Unde stă unul de 400 N?
+300·2 = 400·x.
+x = 1,5 m.
+## Greșeli frecvente
+Mecanismele nu economisesc lucru mecanic: forța scade, dar distanța crește.
+Scripetele fix nu micșorează forța.
+## Întrebări
+? Ce face scripetele fix?
++ schimbă direcția forței
+- înjumătățește forța
+- dublează forța
+= Forța rămâne egală cu greutatea.
+? O pârghie: R = 100 N la 1 m, forța la 4 m. F este
++ 25 N
+- 400 N
+- 100 N
+= 100·1 = F·4.
+? De ce este mânerul ușii departe de balamale?
++ brațul mai lung cere forță mai mică
+- arată mai bine
+- ușa e mai ușoară acolo
+= Momentul depinde de braț.
+? Ce unitate are momentul forței?
++ N·m
+- N/m
+- J/s
+= Forță înmulțită cu distanță.
+? Care este un exemplu de pârghie?
++ foarfeca
+- termometrul
+- becul
+= Se rotește în jurul unui punct.
+# Presiunea și legea lui Arhimede
+@cuvinte plutire, submarin, corabie, de ce plutește un vapor, Pascal, presiune atmosferică, barometru, adâncime, schiuri, cuțit, forță arhimedică, apă, scufundare, presă hidraulică
+## Pe scurt
+Presiunea este forța împărțită la suprafață: p = F/S. Într-un lichid, presiunea crește cu adâncimea. Un corp cufundat într-un fluid este împins în sus cu o forță egală cu greutatea fluidului dezlocuit: legea lui Arhimede.
+## Definiții
+Unitatea de presiune este pascalul: 1 Pa = 1 N/m².
+Presiunea atmosferică normală este aproximativ 101.325 Pa.
+Principiul lui Pascal: presiunea exercitată asupra unui lichid se transmite la fel în toate direcțiile.
+## Formule
+p = F/S
+Presiunea hidrostatică: p = ρ·g·h
+Forța arhimedică: FA = ρ(lichid)·V(dezlocuit)·g
+Presa hidraulică: F1/S1 = F2/S2
+## Exemplu rezolvat
+Un corp de 0,002 m³ este scufundat complet în apă. Ce forță îl împinge în sus? g = 10 N/kg.
+FA = 1000·0,002·10 = 20 N.
+## Greșeli frecvente
+Un vapor de oțel plutește pentru că are mult aer înăuntru, deci densitatea medie este mai mică decât a apei.
+Schiurile micșorează presiunea, nu greutatea.
+## Întrebări
+? De ce nu te afunzi în zăpadă cu schiurile?
++ suprafața mare micșorează presiunea
+- ești mai ușor
+- zăpada e mai tare
+= p = F/S.
+? Presiunea la 10 m în apă, fără cea atmosferică, este
++ 100.000 Pa
+- 10.000 Pa
+- 1000 Pa
+= 1000·10·10.
+? Forța arhimedică este îndreptată
++ în sus
+- în jos
+- lateral
+= Este opusă greutății.
+? Ce măsoară barometrul?
++ presiunea atmosferică
+- temperatura
+- viteza vântului
+= Este folosit la prognoza vremii.
+? Un corp plutește. Forța arhimedică este
++ egală cu greutatea lui
+- mai mică decât greutatea
+- zero
+= Corpul este în echilibru.

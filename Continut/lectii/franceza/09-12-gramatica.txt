@@ -2,7 +2,7 @@
 @clasa IX
 @capitol Timpuri și structuri
 # Le présent de l'indicatif
-@cuvinte franceză, prezentul în franceză, conjugare, être, avoir, aller, faire, verbe grupa I, er, ir, conjugarea verbelor
+@cuvinte franceză, prezentul în franceză, conjugare, être, avoir, aller, faire, verbe grupa I, er, ir, conjugarea verbelor, prezent, parler, finir, sunt, am, terminații
 ## Pe scurt
 Verbele în -er formează grupa I și au la prezent terminațiile -e, -es, -e, -ons, -ez, -ent. Verbele être, avoir, aller și faire sunt neregulate și trebuie învățate.
 ## Definiții
@@ -46,7 +46,7 @@ Aller este în -er, dar este neregulat.
 - alle
 = je vais, tu vas, il va.
 # Le passé composé et l'imparfait
-@cuvinte trecut în franceză, perfectul compus, imperfectul, participe passé, acordul participiului, auxiliar être avoir, verbe de mișcare
+@cuvinte trecut în franceză, perfectul compus, imperfectul, participe passé, acordul participiului, auxiliar être avoir, verbe de mișcare, franceză, trecut, perfect compus, imparfait, avoir, être, acord, verbe cu être, am mâncat, era
 ## Pe scurt
 Passé composé arată o acțiune încheiată. Imparfait descrie un cadru, o stare sau un obicei din trecut. Passé composé se formează cu avoir sau être și participiul trecut.
 ## Definiții
@@ -90,7 +90,7 @@ Se uită acordul: elles sont arrivées.
 - faire
 = Je suis venu.
 # L'article, le futur et les pronoms
-@cuvinte articol hotărât, nehotărât, partitiv, du, de la, des, viitor în franceză, futur simple, futur proche, pronume COD COI, y, en
+@cuvinte articol hotărât, nehotărât, partitiv, du, de la, des, viitor în franceză, futur simple, futur proche, pronume COD COI, y, en, franceză, viitor, articol, le la les, pronume, lui, leur
 ## Pe scurt
 Articolul francez poate fi hotărât (le, la, les), nehotărât (un, une, des) sau partitiv (du, de la). Viitorul apropiat se formează cu aller și infinitivul, viitorul simplu cu terminațiile -ai, -as, -a, -ons, -ez, -ont.
 ## Definiții

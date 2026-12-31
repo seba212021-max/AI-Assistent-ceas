@@ -68,6 +68,12 @@ public final class Pachet {
     public let pasaje: Int
     let sql: BazaSQL
     private let dictionar: Data
+    /// Cât de rar e un cuvânt în limba obișnuită: 0 = în orice text, 1 = aproape nicăieri. Doar pachetul de lecții îl are.
+    private(set) lazy var fundal: [String: Float] = {
+        var r: [String: Float] = [:]
+        try? sql.ruleaza("SELECT termen, raritate FROM fundal") { r[$0.text(0)] = Float($0.int(1)) / 1000; return true }
+        return r
+    }()
     /// documente înlocuite de un pachet de noutăți; nu mai apar în rezultate
     var ascunse: Set<Int> = []
 
@@ -243,6 +249,15 @@ public final class Constructor {
         }
     }
 
+    /// `text`: prima linie e numărul de pasaje, apoi „rădăcină de-câte-ori”.
+    public func fundal(_ text: String) throws {
+        let l = text.split(separator: "\n"); guard let n = l.first.flatMap({ Double($0) }), n > 1 else { return }
+        try sql.executa("CREATE TABLE fundal(termen TEXT PRIMARY KEY, raritate INTEGER) WITHOUT ROWID")
+        for x in l.dropFirst() {
+            let p = x.split(separator: " "); guard p.count == 2, let k = Double(p[1]) else { continue }
+            try sql.ruleaza("INSERT OR IGNORE INTO fundal VALUES(?,?)", [.text(String(p[0])), .numar(Int(1000 * log((n + 1) / (k + 0.5)) / log(n + 1)))])
+        }
+    }
     public func retrage(cheie: String) throws { try sql.ruleaza("INSERT OR IGNORE INTO retras VALUES(?)", [.text(cheie)]) }
 
     @discardableResult public func incheie() throws -> Int {

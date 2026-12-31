@@ -2,7 +2,7 @@
 @clasa IX
 @capitol Propoziții categorice și raționamente
 # Propozițiile categorice
-@cuvinte universală afirmativă, universală negativă, particulară, SaP, SeP, SiP, SoP, cantitate, calitate, subiect logic, predicat logic, distribuit
+@cuvinte universală afirmativă, universală negativă, particulară, SaP, SeP, SiP, SoP, cantitate, calitate, subiect logic, predicat logic, distribuit, toți, niciun, unii, A E I O, universală, afirmativă, negativă, subiect, predicat
 ## Pe scurt
 O propoziție categorică afirmă sau neagă ceva despre un subiect. Sunt patru tipuri: universală afirmativă (SaP), universală negativă (SeP), particulară afirmativă (SiP) și particulară negativă (SoP).
 ## Definiții
@@ -48,7 +48,7 @@ Subiectul logic nu este același lucru cu subiectul gramatical.
 - doar câțiva, nu toți
 = De aceea SiP nu exclude SaP.
 # Pătratul logic
-@cuvinte contradicție, contrarietate, subcontrarietate, subalternare, pătratul lui Boethius, raporturi între propoziții
+@cuvinte contradicție, contrarietate, subcontrarietate, subalternare, pătratul lui Boethius, raporturi între propoziții, Boethius, SaP SoP, toți și niciunul
 ## Pe scurt
 Pătratul logic arată raporturile dintre SaP, SeP, SiP și SoP cu același subiect și predicat. Contradictoriile au mereu valori opuse. Dintr-o universală adevărată rezultă particulara de aceeași calitate.
 ## Definiții
@@ -91,7 +91,7 @@ Din falsitatea universalei nu rezultă nimic sigur despre particulară.
 + nimic sigur
 = Contrarele pot fi ambele false.
 # Conversiunea și obversiunea
-@cuvinte raționamente imediate, conversă, obversă, inferențe imediate, conversiune prin accident, contrapoziție
+@cuvinte raționamente imediate, conversă, obversă, inferențe imediate, conversiune prin accident, contrapoziție, obversiune, schimb subiectul cu predicatul, inversare, prin accident, inferență imediată, distribuit
 ## Pe scurt
 Raționamentele imediate scot o concluzie dintr-o singură premisă. Conversiunea inversează subiectul și predicatul. Obversiunea schimbă calitatea propoziției și neagă predicatul.
 ## Definiții
@@ -141,7 +141,7 @@ La obversiune nu se inversează termenii.
 - trei
 = De aceea se numește imediat: fără termen de mijloc.
 # Silogismul
-@cuvinte termen mediu, termen major, termen minor, figuri silogistice, moduri, Barbara, legile silogismului, premisa majoră, premisa minoră
+@cuvinte termen mediu, termen major, termen minor, figuri silogistice, moduri, Barbara, legile silogismului, premisa majoră, premisa minoră, două premise, major, minor, figură, mod, Socrate este muritor, toți oamenii sunt muritori, concluzie, raționament
 ## Pe scurt
 Silogismul este un raționament cu două premise și o concluzie, în care apar exact trei termeni. Termenul mediu leagă premisele și nu apare în concluzie. Modul cel mai cunoscut este Barbara: MaP, SaM, deci SaP.
 ## Definiții

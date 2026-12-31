@@ -2,7 +2,7 @@
 @clasa IX
 @capitol Funcția de gradul al II-lea
 # Ecuația de gradul al II-lea
-@cuvinte delta, discriminant, rădăcini, soluții, gradul 2, formula de rezolvare, ecuația pătratică
+@cuvinte delta, discriminant, rădăcini, soluții, gradul 2, formula de rezolvare, ecuația pătratică, x la pătrat, formulă, ax²+bx+c, minus b plus minus radical, soluție dublă, rezolvare, două soluții
 ## Pe scurt
 Ecuația ax² + bx + c = 0, cu a ≠ 0, se rezolvă cu discriminantul Δ = b² - 4ac. Dacă Δ > 0 sunt două soluții reale, dacă Δ = 0 este una dublă, iar dacă Δ < 0 nu există soluții reale.
 ## Definiții
@@ -48,7 +48,7 @@ Pentru Δ < 0 nu există soluții reale, dar există soluții complexe.
 - 1 și 6
 = Suma este 5, produsul este 6.
 # Relațiile lui Viète
-@cuvinte Viete, sumă, produs, S și P, rădăcini, simetric
+@cuvinte Viete, sumă, produs, S și P, rădăcini, simetric, sumă și produs, x1+x2, x1 x2, minus b pe a, c pe a, formez ecuația
 ## Pe scurt
 Relațiile lui Viète leagă rădăcinile ecuației ax² + bx + c = 0 de coeficienți: suma rădăcinilor este -b/a, iar produsul lor este c/a. Le folosim fără să calculăm rădăcinile.
 ## Definiții
@@ -95,7 +95,7 @@ Uitarea împărțirii la a când a ≠ 1.
 - ambele sunt zero
 = Produsul este negativ doar la semne diferite.
 # Funcția de gradul al II-lea și parabola
-@cuvinte parabolă, vârf, maxim, minim, axă de simetrie, monotonie, grafic, funcția pătratică, gradul 2
+@cuvinte parabolă, vârf, maxim, minim, axă de simetrie, monotonie, grafic, funcția pătratică, gradul 2, x la pătrat, minus b pe 2a, brațe în sus, aruncare
 ## Pe scurt
 Funcția f(x) = ax² + bx + c, cu a ≠ 0, are ca grafic o parabolă. Dacă a > 0 parabola are ramurile în sus și un minim; dacă a < 0 are ramurile în jos și un maxim. Vârful este V(-b/2a, -Δ/4a).
 ## Definiții
@@ -140,7 +140,7 @@ Se confundă minimul funcției, care este y_V, cu punctul în care se atinge, x_
 - pe toată R
 = Vârful este în x = 1 și a > 0.
 # Semnul funcției de gradul al II-lea și inecuații
-@cuvinte tabel de semn, inecuație de gradul al doilea, semn
+@cuvinte tabel de semn, inecuație de gradul al doilea, semn, inecuație, semn contrar lui a, interval, pozitiv, negativ, între rădăcini, x² mai mic
 ## Pe scurt
 Între rădăcini, funcția ax² + bx + c are semn contrar lui a; în afara lor are semnul lui a. Dacă Δ < 0, are peste tot semnul lui a. Așa rezolvăm inecuațiile de gradul al II-lea.
 ## Definiții

@@ -1,0 +1,187 @@
+@materie Chimie
+@clasa VII
+@capitol Substanțe
+# Substanțe pure, amestecuri și separarea lor
+@cuvinte filtrare, decantare, distilare, cristalizare, apă sărată, nisip, omogen, eterogen, separ, magnet, evaporare, element, compus, aliaj, aer
+## Pe scurt
+O substanță pură are compoziție și proprietăți constante. Un amestec conține mai multe substanțe, care își păstrează proprietățile și se pot separa prin metode fizice: filtrare, decantare, distilare, cristalizare.
+## Definiții
+Amestecul omogen are aceeași compoziție în orice punct, de exemplu saramura.
+Amestecul eterogen are componente care se pot deosebi, de exemplu apa cu nisip.
+Distilarea separă lichide cu puncte de fierbere diferite.
+Fenomenul fizic nu schimbă substanța; fenomenul chimic formează substanțe noi.
+## Exemplu rezolvat
+Cum separi un amestec de sare și nisip?
+Adaugi apă: sarea se dizolvă, nisipul nu.
+Filtrezi și reții nisipul, apoi evapori apa și rămâne sarea.
+## Greșeli frecvente
+Dizolvarea zahărului este fenomen fizic; caramelizarea lui este fenomen chimic.
+Aerul este un amestec, nu o substanță pură.
+## Întrebări
+? Cum separi nisipul de apă?
++ prin filtrare
+- prin distilare cu magnet
+- nu se poate
+= Nisipul nu se dizolvă.
+? Ce fel de amestec este saramura?
++ omogen
+- eterogen
+- nu este amestec
+= Sarea este dizolvată uniform.
+? Care este un fenomen chimic?
++ arderea lemnului
+- topirea gheții
+- ruperea hârtiei
+= Se formează substanțe noi.
+? Ce metodă folosește diferența punctelor de fierbere?
++ distilarea
+- filtrarea
+- decantarea
+= Se separă, de exemplu, alcoolul de apă.
+? Cum se obține sarea din apa de mare?
++ prin evaporarea apei
+- prin filtrare
+- cu magnetul
+= Sarea cristalizează.
+# Atom, simbol chimic, valență și formule
+@cuvinte H2O, CO2, NaCl, simbolurile elementelor, cum scriu formula, moleculă, ion, tabelul lui Mendeleev, indice, oxigen, hidrogen, fier, masă moleculară, mol
+## Pe scurt
+Fiecare element are un simbol: H, O, C, N, Na, Fe. Formula chimică arată ce atomi și câți sunt într-o substanță: H2O are doi atomi de hidrogen și unul de oxigen. Formula se scrie folosind valențele elementelor.
+## Definiții
+Valența este capacitatea de combinare a unui atom; hidrogenul are valența I, oxigenul II.
+Molecula este cea mai mică parte a unei substanțe care îi păstrează compoziția, la substanțele formate din molecule.
+Masa moleculară este suma maselor atomice ale atomilor din formulă.
+Molul conține aproximativ 6,022·10²³ particule.
+## Formule
+Numărul de moli: n = m/M
+M(H2O) = 2·1 + 16 = 18 g/mol
+M(CO2) = 12 + 2·16 = 44 g/mol
+## Exemplu rezolvat
+Scrie formula oxidului de aluminiu. Al are valența III, O are valența II.
+Se schimbă valențele ca indici: Al2O3.
+Verificare: 2·3 = 3·2.
+## Greșeli frecvente
+2H2O înseamnă două molecule de apă, iar indicele 2 din H2 se referă doar la hidrogen.
+Simbolul are prima literă mare și a doua mică: Co este cobalt, CO este monoxid de carbon.
+## Întrebări
+? Câți atomi are o moleculă de H2SO4?
++ 7
+- 3
+- 6
+= 2 + 1 + 4.
+? Simbolul sodiului este
++ Na
+- S
+- So
+= Vine de la natrium.
+? Masa molară a CO2 este
++ 44 g/mol
+- 28 g/mol
+- 32 g/mol
+= 12 + 32.
+? Câți moli sunt în 36 g de apă?
++ 2
+- 18
+- 0,5
+= 36/18.
+? Ce valență are oxigenul?
++ II
+- I
+- IV
+= De aceea apa este H2O.
+@clasa VIII
+@capitol Reacții chimice
+# Reacții chimice și egalarea ecuațiilor
+@cuvinte reactanți, produși, coeficienți, legea conservării masei, combinare, descompunere, substituție, schimb, ardere, Lavoisier, cum egalez, săgeată
+## Pe scurt
+Într-o reacție chimică, reactanții se transformă în produși. Masa se conservă, deci numărul de atomi din fiecare element trebuie să fie același în ambele părți; de aceea se pun coeficienți. Tipurile de bază sunt combinarea, descompunerea, substituția și schimbul.
+## Definiții
+Combinare: A + B → AB.
+Descompunere: AB → A + B.
+Substituție: A + BC → AC + B.
+Schimb: AB + CD → AD + CB.
+## Formule
+2H2 + O2 → 2H2O
+CaCO3 → CaO + CO2
+Zn + 2HCl → ZnCl2 + H2
+HCl + NaOH → NaCl + H2O
+## Exemplu rezolvat
+Egalează: CH4 + O2 → CO2 + H2O.
+4 atomi de H: 2H2O. Acum sunt 4 atomi de O în dreapta: 2O2.
+CH4 + 2O2 → CO2 + 2H2O.
+## Greșeli frecvente
+La egalare se schimbă coeficienții, niciodată indicii din formule.
+Masa pare să scadă la ardere doar pentru că gazele pleacă în aer.
+## Întrebări
+? Ce tip de reacție este CaCO3 → CaO + CO2?
++ descompunere
+- combinare
+- schimb
+= Dintr-o substanță se formează două.
+? În 2H2 + O2 → 2H2O, coeficientul apei este
++ 2
+- 1
+- 3
+= Sunt 4 atomi de hidrogen.
+? Ce spune legea conservării masei?
++ masa reactanților este egală cu masa produșilor
+- masa scade la ardere
+- masa crește mereu
+= A fost formulată de Lavoisier.
+? Zn + 2HCl → ZnCl2 + H2 este o reacție de
++ substituție
+- schimb
+- descompunere
+= Zincul ia locul hidrogenului.
+? 4 g de hidrogen reacționează cu 32 g de oxigen. Câtă apă rezultă?
++ 36 g
+- 28 g
+- 32 g
+= Masa se conservă.
+# Oxizi, acizi, baze și săruri
+@cuvinte clasificare, var, var nestins, sare de bucătărie, calcar, HCl, H2SO4, NaOH, CaO, turnesol, neutralizare, piatră de var, sifon
+## Pe scurt
+Oxizii conțin oxigen și alt element. Acizii conțin hidrogen și un radical acid, bazele conțin un metal și grupa OH, iar sărurile conțin un metal și un radical acid. Un acid și o bază reacționează și dau o sare și apă.
+## Definiții
+Oxizi: CaO (var nestins), CO2, Fe2O3.
+Acizi: HCl (acid clorhidric), H2SO4 (acid sulfuric), HNO3 (acid azotic).
+Baze: NaOH (sodă caustică), Ca(OH)2 (var stins).
+Săruri: NaCl (sare de bucătărie), CaCO3 (calcar).
+## Formule
+acid + bază → sare + apă
+acid + metal activ → sare + hidrogen
+oxid de metal + acid → sare + apă
+CaO + H2O → Ca(OH)2
+## Exemplu rezolvat
+Ce se formează din HCl și Ca(OH)2?
+O sare, CaCl2, și apă.
+2HCl + Ca(OH)2 → CaCl2 + 2H2O.
+## Greșeli frecvente
+Apa oxigenată este H2O2, nu H2O.
+Când diluezi un acid, torni acidul în apă, niciodată apa în acid.
+## Întrebări
+? Ce este NaCl?
++ o sare
+- o bază
+- un oxid
+= Conține un metal și radicalul clorură.
+? Ce grupă au bazele?
++ OH
+- H
+- CO3
+= Se numește hidroxil.
+? Formula varului nestins este
++ CaO
+- Ca(OH)2
+- CaCO3
+= Cu apa formează var stins.
+? Un acid și o bază formează
++ o sare și apă
+- un oxid
+- un metal
+= Reacția se numește neutralizare.
+? Ce gaz iese când acidul clorhidric atacă zincul?
++ hidrogen
+- oxigen
+- clor
+= Zincul înlocuiește hidrogenul.

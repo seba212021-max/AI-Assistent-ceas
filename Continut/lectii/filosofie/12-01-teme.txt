@@ -2,7 +2,7 @@
 @clasa XII
 @capitol Omul, morala, politica, cunoașterea
 # Natura umană și sensul vieții
-@cuvinte Aristotel, animal social, zoon politikon, Rousseau, Hobbes, Pascal, trestie gânditoare, Sartre, existențialism, Camus, Sisif, absurdul, omul
+@cuvinte Aristotel, animal social, zoon politikon, Rousseau, Hobbes, Pascal, trestie gânditoare, Sartre, existențialism, Camus, Sisif, absurdul, omul, scop în viață, absurd, moarte, de ce trăim, om
 ## Pe scurt
 Filosofii au răspuns diferit la întrebarea „Ce este omul?”. Pentru Aristotel, omul este prin natură o ființă socială și rațională. Pentru Sartre, omul nu are o natură dată: el devine ceea ce alege să fie.
 ## Definiții
@@ -44,7 +44,7 @@ La Sartre libertatea înseamnă și responsabilitate, nu că orice este permis f
 - John Locke
 = Tema este absurdul.
 # Morala: datorie, fericire și virtute
-@cuvinte etică, Kant, imperativul categoric, utilitarism, John Stuart Mill, Bentham, Aristotel, virtute, calea de mijloc, bine, rău, hedonism, Epicur, dilemă morală, problema tramvaiului
+@cuvinte etică, Kant, imperativul categoric, utilitarism, John Stuart Mill, Bentham, Aristotel, virtute, calea de mijloc, bine, rău, hedonism, Epicur, dilemă morală, problema tramvaiului, bine și rău, imperativ categoric, Mill, plăcere, trebuie, minciună, fericire, cumpătare, stoici
 ## Pe scurt
 Etica se întreabă ce este binele și cum trebuie să ne purtăm. Kant judecă fapta după datorie și intenție. Utilitarismul o judecă după consecințe. Aristotel pune în centru caracterul și virtutea.
 ## Definiții
@@ -87,7 +87,7 @@ Imperativul categoric nu depinde de scopurile noastre; cel ipotetic depinde.
 - iubirea de patrie
 = Epicur cere o plăcere măsurată.
 # Libertate, dreptate și stat
-@cuvinte contract social, Locke, Rousseau, Hobbes, Leviathan, Platon, Republica, Rawls, vălul ignoranței, egalitate, democrație, drepturi, separarea puterilor, Montesquieu, John Stuart Mill
+@cuvinte contract social, Locke, Rousseau, Hobbes, Leviathan, Platon, Republica, Rawls, vălul ignoranței, egalitate, democrație, drepturi, separarea puterilor, Montesquieu, John Stuart Mill, lege, putere, politică, liber arbitru, responsabilitate
 ## Pe scurt
 Filosofia politică se întreabă de ce ascultăm de stat și ce este o societate dreaptă. Teoria contractului social spune că statul se bazează pe acordul oamenilor. Rawls înțelege dreptatea ca echitate.
 ## Definiții
@@ -129,7 +129,7 @@ Egalitatea în fața legii nu înseamnă aceleași venituri pentru toți.
 - niciodată
 = Este principiul vătămării.
 # Cunoaștere și adevăr
-@cuvinte empirism, raționalism, Descartes, cogito, gândesc deci exist, Locke, Hume, Kant, Platon, mitul peșterii, teoria adevărului, corespondență, coerență, scepticism, cunoaștere
+@cuvinte empirism, raționalism, Descartes, cogito, gândesc deci exist, Locke, Hume, Kant, Platon, mitul peșterii, teoria adevărului, corespondență, coerență, scepticism, cunoaștere, peșteră, îndoială, știință, minciună, opinie, dovadă
 ## Pe scurt
 Raționalismul spune că baza cunoașterii este rațiunea, empirismul spune că baza este experiența. Kant le unește: cunoașterea începe cu experiența, dar mintea o organizează.
 ## Definiții

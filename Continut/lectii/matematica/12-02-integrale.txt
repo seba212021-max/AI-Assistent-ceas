@@ -2,7 +2,7 @@
 @clasa XII
 @capitol Integrale
 # Primitive
-@cuvinte primitivă, integrală nedefinită, antiderivată, tabel de integrale, integrarea prin părți, schimbare de variabilă
+@cuvinte primitivă, integrală nedefinită, antiderivată, tabel de integrale, integrarea prin părți, schimbare de variabilă, tabel, constantă C, integrare, părți, substituție, integrala din, opusul derivatei
 ## Pe scurt
 O primitivă a lui f este o funcție F a cărei derivată este f. Două primitive pe același interval diferă printr-o constantă. Integrala nedefinită este mulțimea tuturor primitivelor.
 ## Definiții
@@ -55,7 +55,7 @@ Pentru n = -1 formula puterii nu se aplică: se obține ln|x|.
 - doar polinoamele
 = Continuitatea este suficientă.
 # Integrala definită
-@cuvinte Leibniz-Newton, integrabilă, proprietățile integralei, integrala Riemann, medie
+@cuvinte Leibniz-Newton, integrabilă, proprietățile integralei, integrala Riemann, medie, de la a la b, limite de integrare, F(b)-F(a), valoare, calculez integrala, integrare prin părți, schimbare de variabilă
 ## Pe scurt
 Integrala definită de la a la b a lui f se calculează cu formula Leibniz-Newton: F(b) - F(a), unde F este o primitivă. Pentru f ≥ 0, ea este aria de sub grafic.
 ## Definiții
@@ -103,7 +103,7 @@ Integrala poate fi negativă, aria nu.
 - lungimea graficului
 = Între grafic, axa Ox și dreptele x = a, x = b.
 # Aplicații ale integralei: arii și volume
-@cuvinte aria unei suprafețe, volumul corpului de rotație, subgrafic, lungimea arcului
+@cuvinte aria unei suprafețe, volumul corpului de rotație, subgrafic, lungimea arcului, arie sub grafic, volum, corp de rotație, suprafață, între curbe, pi f pătrat, rotire
 ## Pe scurt
 Aria dintre două grafice este integrala diferenței lor. Volumul corpului obținut prin rotirea graficului în jurul axei Ox este π ori integrala lui f².
 ## Definiții

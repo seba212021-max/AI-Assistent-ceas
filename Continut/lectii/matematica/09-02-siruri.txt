@@ -2,7 +2,7 @@
 @clasa IX
 @capitol Șiruri
 # Progresia aritmetică
-@cuvinte rație, șir, termen general, sumă, progresii aritmetice, medie aritmetică
+@cuvinte rație, șir, termen general, sumă, progresii aritmetice, medie aritmetică, termen, din doi în doi, a_n, crește cu același număr, primii n termeni
 ## Pe scurt
 Într-o progresie aritmetică fiecare termen se obține din cel dinainte adunând același număr, numit rație. Termenul general este a_n = a_1 + (n - 1)r, iar suma primilor n termeni este S_n = (a_1 + a_n)·n/2.
 ## Definiții
@@ -48,7 +48,7 @@ Rația poate fi și negativă: atunci șirul scade.
 - 20
 = 10 + 5·(-2) = 0.
 # Progresia geometrică
-@cuvinte rație, șir, termen general, sumă, progresii geometrice, medie geometrică
+@cuvinte rație, șir, termen general, sumă, progresii geometrice, medie geometrică, q, produs, se dublează, înmulțit, b_n, tablă de șah, se înmulțește cu același număr
 ## Pe scurt
 Într-o progresie geometrică fiecare termen se obține din cel dinainte înmulțind cu același număr nenul, rația q. Termenul general este b_n = b_1·q^(n-1).
 ## Definiții
@@ -93,7 +93,7 @@ Din b² = ac rezultă două valori posibile pentru b.
 - nu există
 = Toți termenii sunt 7.
 # Șiruri: monotonie și mărginire
-@cuvinte șir crescător, șir descrescător, șir mărginit, recurență, definit recurent, Fibonacci
+@cuvinte șir crescător, șir descrescător, șir mărginit, recurență, definit recurent, Fibonacci, crescător, descrescător, mărginit, termen general, șir constant, a_n+1 minus a_n, Weierstrass, regulă
 ## Pe scurt
 Un șir este o listă infinită de numere, câte unul pentru fiecare număr natural. El poate fi dat printr-o formulă sau printr-o relație de recurență. Un șir este crescător dacă fiecare termen este cel puțin cât cel dinainte.
 ## Definiții

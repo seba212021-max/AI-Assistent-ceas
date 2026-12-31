@@ -2,7 +2,7 @@
 @clasa XII
 @capitol Dramaturgie și pregătirea examenului
 # I.L. Caragiale: „O scrisoare pierdută”
-@cuvinte Caragiale, Cațavencu, Zoe, Tipătescu, Trahanache, Farfuridi, Dandanache, Cetățeanul turmentat, Pristanda, comedie, tipuri de comic, comic de limbaj
+@cuvinte Caragiale, Cațavencu, Zoe, Tipătescu, Trahanache, Farfuridi, Dandanache, Cetățeanul turmentat, Pristanda, comedie, tipuri de comic, comic de limbaj, Brânzovenescu, Agamiță Dandanache, alegeri, scrisoare de amor, teatru
 ## Pe scurt
 „O scrisoare pierdută”, jucată prima dată în 1884, este o comedie de moravuri despre lupta electorală dintr-un oraș de provincie. Nae Cațavencu șantajează cu o scrisoare de dragoste ca să obțină candidatura. Alesul va fi însă Agamiță Dandanache.
 ## Definiții
@@ -45,7 +45,7 @@ Dandanache este mai prost și mai canalie decât Cațavencu, după cum spunea ch
 - 1859
 = Pe 13 noiembrie 1884, la București.
 # Cum se scrie eseul de la Bacalaureat
-@cuvinte subiectul al III-lea, structură eseu, română bac, temă și viziune, relația dintre două personaje, caracterizare, redactare, punctaj, minimum 400 de cuvinte
+@cuvinte subiectul al III-lea, structură eseu, română bac, temă și viziune, relația dintre două personaje, caracterizare, redactare, punctaj, minimum 400 de cuvinte, bac, subiectul III, structură, introducere, încheiere, cuprins, câte cuvinte, compunere, notă, barem, română, pagini
 ## Pe scurt
 Eseul de la subiectul al III-lea are cel puțin 400 de cuvinte și urmărește reperele din cerință. Structura lui este introducere, cuprins și încheiere. Fiecare idee se susține cu exemple din text.
 ## Definiții
@@ -91,7 +91,7 @@ Greșeli de ortografie: „nu-l”, „într-un”, „s-a”, „niciun”.
 - cinci
 = Introducere, cuprins, încheiere.
 # Texte nonliterare și stilurile limbii
-@cuvinte stil științific, stil publicistic, stil oficial, administrativ, stil beletristic, stil colocvial, funcțiile limbajului, funcție expresivă, metalingvistică, referențială, conativă, fatică, poetică
+@cuvinte stil științific, stil publicistic, stil oficial, administrativ, stil beletristic, stil colocvial, funcțiile limbajului, funcție expresivă, metalingvistică, referențială, conativă, fatică, poetică, știre, reclamă, articol, ziar, oficial, publicistic, colocvial, beletristic, cerere, proces-verbal, scrisoare, text argumentativ
 ## Pe scurt
 Limba se folosește în stiluri diferite, după scop: științific, juridico-administrativ, publicistic și beletristic, la care se adaugă stilul colocvial. Fiecare are vocabular și reguli proprii.
 ## Definiții

@@ -2,7 +2,7 @@
 @clasa XI
 @capitol Economie de piață
 # Nevoi, resurse și cost de oportunitate
-@cuvinte raritate, bunuri economice, bunuri libere, alegere, resurse limitate, cost de oportunitate, legea rarității, factori de producție
+@cuvinte raritate, bunuri economice, bunuri libere, alegere, resurse limitate, cost de oportunitate, legea rarității, factori de producție, dorințe, bunuri, renunț, trebuințe, economie, cost, consumator, limitat, servicii, ce pierd
 ## Pe scurt
 Nevoile oamenilor sunt nelimitate, iar resursele sunt limitate. De aceea trebuie să alegem. Costul de oportunitate este valoarea celei mai bune variante la care renunțăm.
 ## Definiții
@@ -45,7 +45,7 @@ Utilajul este capital fix, materia primă este capital circulant.
 - prețul diplomei
 = La el se adaugă costurile directe ale cursului, dar ele nu sunt alternativa pierdută.
 # Cererea, oferta și prețul de echilibru
-@cuvinte legea cererii, legea ofertei, elasticitate, piață, preț, surplus, penurie, bunuri substituibile, complementare, echilibrul pieței
+@cuvinte legea cererii, legea ofertei, elasticitate, piață, preț, surplus, penurie, bunuri substituibile, complementare, echilibrul pieței, scumpire, ieftinire, cumpărători, vânzători, echilibru, de ce cresc prețurile, excedent, substituibile
 ## Pe scurt
 Când prețul crește, cantitatea cerută scade, iar cantitatea oferită crește. Prețul de echilibru este prețul la care cantitatea cerută este egală cu cea oferită.
 ## Definiții
@@ -90,7 +90,7 @@ Un preț sub echilibru produce penurie, nu surplus.
 - echilibru
 = Se oferă mai mult decât se cere.
 # Costuri, profit și productivitate
-@cuvinte cost fix, cost variabil, cost total, cost marginal, cost mediu, venit, cifră de afaceri, rata profitului, productivitatea muncii, salariu, producție, firmă, afacere
+@cuvinte cost fix, cost variabil, cost total, cost marginal, cost mediu, venit, cifră de afaceri, rata profitului, productivitatea muncii, salariu, producție, firmă, afacere, câștig, muncă, capital, variabil, eficiență, pământ, factori de producție, amortizare
 ## Pe scurt
 Costul total este suma costurilor fixe și variabile. Profitul este diferența dintre venituri și costuri. Productivitatea arată câtă producție se obține cu o unitate de factor.
 ## Definiții
@@ -139,7 +139,7 @@ Costul fix total rămâne constant, dar costul fix pe bucată scade când produc
 - rămâne constant
 = Același cost se împarte la mai multe bucăți.
 # Concurența și formele pieței
-@cuvinte monopol, oligopol, concurență perfectă, concurență monopolistică, cartel, monopson, Consiliul Concurenței, bursă, piața de capital, acțiuni, obligațiuni
+@cuvinte monopol, oligopol, concurență perfectă, concurență monopolistică, cartel, monopson, Consiliul Concurenței, bursă, piața de capital, acțiuni, obligațiuni, piață, companii, firme, competiție, investiții, dividend, o singură firmă
 ## Pe scurt
 Piețele se deosebesc după numărul și puterea vânzătorilor. În concurența perfectă nimeni nu influențează prețul. În monopol există un singur vânzător, iar în oligopol câțiva vânzători mari.
 ## Definiții
@@ -179,7 +179,7 @@ Acționarul este coproprietar, deținătorul de obligațiuni este creditor.
 - monopol
 = Fiecare participant este prea mic.
 # Banii, inflația și șomajul
-@cuvinte Banca Națională, BNR, dobândă, credit, puterea de cumpărare, rata inflației, șomeri, rata șomajului, PIB, creștere economică, buget, impozite, ciclul economic, recesiune, politică monetară
+@cuvinte Banca Națională, BNR, dobândă, credit, puterea de cumpărare, rata inflației, șomeri, rata șomajului, PIB, creștere economică, buget, impozite, ciclul economic, recesiune, politică monetară, șomer, bancă, leu, prețuri mari, scumpiri, monedă, criză, deflație, salariu, fără loc de muncă, împrumut
 ## Pe scurt
 Inflația este creșterea generală și de durată a prețurilor, care scade puterea de cumpărare a banilor. Șomajul apare când persoane care pot și vor să muncească nu găsesc de lucru. PIB-ul măsoară valoarea bunurilor finale produse într-o țară într-un an.
 ## Definiții

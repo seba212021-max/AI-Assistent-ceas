@@ -1,0 +1,89 @@
+@materie Informatică
+@clasa V
+@capitol Calculatorul
+# Componentele calculatorului: hardware și software
+@cuvinte procesor, memorie RAM, hard disk, SSD, tastatură, mouse, monitor, imprimantă, sistem de operare, Windows, program, aplicație, periferice, placă video, laptop, fișier, folder, periferic
+## Pe scurt
+Hardware înseamnă partea fizică a calculatorului, iar software înseamnă programele. Procesorul execută instrucțiunile, memoria RAM păstrează datele cât lucrează programele, iar discul (SSD sau HDD) le păstrează și după oprire.
+## Definiții
+Dispozitive de intrare: tastatura, mouse-ul, microfonul, scanerul.
+Dispozitive de ieșire: monitorul, imprimanta, boxele. Ecranul tactil este și de intrare, și de ieșire.
+Sistemul de operare coordonează calculatorul: Windows, macOS, Linux, Android, iOS.
+## Formule
+1 octet (byte) = 8 biți
+1 KB = 1000 de octeți (1 KiB = 1024); 1 GB = 1000 MB
+## Exemplu rezolvat
+Câte fotografii de 4 MB încap pe un card de 8 GB?
+8 GB = 8000 MB.
+8000 : 4 = 2000 de fotografii.
+## Greșeli frecvente
+Memoria RAM se golește la oprire; un document nesalvat se pierde.
+Monitorul nu este calculatorul, ci doar un dispozitiv de ieșire.
+## Întrebări
+? Ce este procesorul?
++ hardware
+- software
+- fișier
+= Este o componentă fizică.
+? Ce memorie se golește la oprire?
++ RAM
+- SSD
+- stick USB
+= Este memorie volatilă.
+? Care este un dispozitiv de intrare?
++ tastatura
+- imprimanta
+- boxa
+= Prin ea introducem date.
+? Câți biți are un octet?
++ 8
+- 10
+- 2
+= 1 byte = 8 biți.
+? Care este un sistem de operare?
++ Linux
+- Word
+- tastatura
+= Word este o aplicație.
+# Internet și siguranța online
+@cuvinte parolă, phishing, virus, hacker, browser, Google, rețele sociale, cyberbullying, date personale, wifi, site fals, hărțuire online, link suspect, cont spart, autentificare
+## Pe scurt
+Internetul leagă rețele de calculatoare din toată lumea. Ca să fii în siguranță, folosește parole lungi și diferite, activează autentificarea în doi pași, nu da date personale necunoscuților și nu deschide linkuri suspecte.
+## Definiții
+Browserul este programul cu care deschidem paginile web.
+Phishing este o înșelătorie prin mesaje care imită o firmă sau o persoană ca să obțină parole ori bani.
+Hărțuirea online (cyberbullying) este jignirea sau amenințarea repetată pe internet.
+Dreptul de autor protejează textele, imaginile și muzica altora.
+## Exemplu rezolvat
+Primești mesajul: „Ai câștigat un telefon! Introdu parola aici.”
+Semne de alarmă: premiu neașteptat, grabă, cererea parolei.
+Nu apăsa linkul, șterge mesajul și spune unui adult.
+## Greșeli frecvente
+Navigarea privată nu te face invizibil pe internet.
+O imagine găsită pe Google nu este automat liberă de folosit.
+## Întrebări
+? Ce este phishingul?
++ o înșelătorie pentru a afla parole
+- un joc
+- un browser
+= Mesajul pretinde că vine de la cineva de încredere.
+? Care parolă este mai sigură?
++ una lungă, din mai multe cuvinte
+- 123456
+- data nașterii
+= Lungimea contează cel mai mult.
+? Ce faci dacă ești hărțuit online?
++ păstrezi dovezi și ceri ajutor unui adult
+- răspunzi cu jigniri
+- nu spui nimănui
+= Poți și bloca persoana.
+? Ce program deschide pagini web?
++ browserul
+- antivirusul
+- calculatorul de buzunar
+= De exemplu Firefox, Chrome, Safari.
+? Autentificarea în doi pași înseamnă
++ parola plus o a doua confirmare
+- două parole la fel
+- două conturi
+= Protejează contul chiar dacă parola este furată.

@@ -2,7 +2,7 @@
 @clasa IX
 @capitol Mulțimi și numere reale
 # Mulțimea numerelor reale
-@cuvinte transformarea fracțiilor periodice, zecimale, fracție periodică, naturale, întregi, raționale, iraționale, N, Z, Q, R, aproximare, rotunjire
+@cuvinte transformarea fracțiilor periodice, zecimale, fracție periodică, naturale, întregi, raționale, iraționale, N, Z, Q, R, aproximare, rotunjire, intervale, fracții, pi, radical din 2, N Z Q R, reuniune, intersecție, periodic
 ## Pe scurt
 Numerele reale cuprind numerele raționale și pe cele iraționale. Avem incluziunile N ⊂ Z ⊂ Q ⊂ R. Un număr rațional se scrie ca fracție a/b, iar unul irațional are o infinitate de zecimale care nu se repetă periodic.
 ## Definiții
@@ -45,7 +45,7 @@ Orice întreg este și rațional: 5 = 5/1.
 - numerelor iraționale
 = -7 este întreg negativ.
 # Modulul unui număr real
-@cuvinte valoare absolută, |x|, distanță, inegalitatea triunghiului, ecuații cu modul
+@cuvinte valoare absolută, |x|, distanță, inegalitatea triunghiului, ecuații cu modul, modul mai mic decât, modul mai mare, inegalitate, negativ devine pozitiv, bare, x mai mic decât 3
 ## Pe scurt
 Modulul lui x, notat |x|, este distanța de la x la 0 pe axa numerelor. El este mereu mai mare sau egal cu 0. |x| = x pentru x ≥ 0 și |x| = -x pentru x < 0.
 ## Definiții
@@ -93,7 +93,7 @@ La |x| = a se uită a doua soluție, -a.
 - 25
 = √(x²) = |x| = 5.
 # Partea întreagă și partea fracționară
-@cuvinte [x], {x}, parte întreagă
+@cuvinte [x], {x}, parte întreagă, rotunjire, parte zecimală, întreg mai mic, trunchiere, paranteze drepte
 ## Pe scurt
 Partea întreagă a lui x, notată [x], este cel mai mare număr întreg mai mic sau egal cu x. Partea fracționară este {x} = x - [x] și se află mereu între 0 inclusiv și 1 exclusiv.
 ## Definiții
@@ -136,7 +136,7 @@ Partea fracționară nu este niciodată negativă.
 - -0,4
 = [-0,4] = -1, deci -0,4 + 1 = 0,6.
 # Inducția matematică
-@cuvinte suma primelor n numere, suma pătratelor, suma cuburilor, metoda inducției, demonstrație prin inducție, pas de inducție, verificare
+@cuvinte suma primelor n numere, suma pătratelor, suma cuburilor, metoda inducției, demonstrație prin inducție, pas de inducție, verificare, demonstrație, P(n), P(n+1), pas, sumă 1+2+...+n, etapa de verificare, domino, pentru orice n
 ## Pe scurt
 Inducția matematică demonstrează că o propoziție P(n) este adevărată pentru toate numerele naturale de la un n0 încolo. Are doi pași: verificarea pentru n0 și demonstrarea că din P(k) rezultă P(k+1).
 ## Definiții

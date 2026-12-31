@@ -2,7 +2,7 @@
 @clasa X
 @capitol Chimie organică
 # Alcani, alchene, alchine
-@cuvinte hidrocarburi, metan, arde, gaz metan, etenă, acetilenă, izomerie, serie omoloagă, substituție, adiție, polimerizare, cracare, ardere, legătură dublă, legătură triplă, formula generală
+@cuvinte hidrocarburi, metan, arde, gaz metan, etenă, acetilenă, izomerie, serie omoloagă, substituție, adiție, polimerizare, cracare, ardere, legătură dublă, legătură triplă, formula generală, benzină, petrol, plastic, polietilenă, butan, aragaz, triplă, organic, carbon, omologi, cauciuc, propan
 ## Pe scurt
 Hidrocarburile conțin doar carbon și hidrogen. Alcanii au numai legături simple, alchenele au o legătură dublă, alchinele au o legătură triplă. Alcanii dau substituții, alchenele și alchinele dau adiții.
 ## Definiții
@@ -51,7 +51,7 @@ Regula lui Markovnikov: hidrogenul se leagă la carbonul cu mai mulți hidrogeni
 - 4
 = n-butan și izobutan.
 # Alcooli, acizi carboxilici și grăsimi
-@cuvinte etanol, metanol, acid acetic, grupă funcțională, hidroxil, carboxil, esterificare, săpun, trigliceride, fermentație, detergenți, ester, glicerol
+@cuvinte etanol, metanol, acid acetic, grupă funcțională, hidroxil, carboxil, esterificare, săpun, trigliceride, fermentație, detergenți, ester, glicerol, spirt, oțet, ulei, unt, esteri, glicerină, vin, băutură, grăsime, saponificare, detergent, alcool
 ## Pe scurt
 Alcoolii conțin grupa -OH, acizii carboxilici conțin grupa -COOH. Un acid și un alcool formează un ester și apă. Grăsimile sunt esteri ai glicerolului cu acizi grași, iar din ele se obține săpunul.
 ## Definiții
@@ -97,7 +97,7 @@ Metanolul nu se poate bea: produce orbire și moarte.
 - metan
 = Saponificarea este hidroliza bazică a grăsimilor.
 # Zaharide și proteine
-@cuvinte glucoză, fructoză, zaharoză, amidon, celuloză, aminoacizi, legătură peptidică, denaturare, glucide, monozaharide, polizaharide
+@cuvinte glucoză, fructoză, zaharoză, amidon, celuloză, aminoacizi, legătură peptidică, denaturare, glucide, monozaharide, polizaharide, zahăr, proteine, pâine, carne, ouă, Fehling, dulce, iod, miere, bumbac, lapte
 ## Pe scurt
 Zaharidele sunt surse de energie și materiale de structură. Glucoza și fructoza sunt monozaharide, zaharoza este dizaharidă, amidonul și celuloza sunt polizaharide. Proteinele sunt lanțuri de aminoacizi legați prin legături peptidice.
 ## Definiții

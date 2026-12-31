@@ -2,7 +2,7 @@
 @clasa IX
 @capitol Vectori și trigonometrie
 # Vectori în plan
-@cuvinte segment orientat, adunarea vectorilor, regula triunghiului, regula paralelogramului, coliniari, versor, coordonate, modul
+@cuvinte segment orientat, adunarea vectorilor, regula triunghiului, regula paralelogramului, coliniari, versor, coordonate, modul, săgeată, sumă, paralelogram, produs scalar, perpendiculari, componente, mijloc, i j, vector de poziție
 ## Pe scurt
 Un vector are lungime, direcție și sens. Doi vectori se adună cu regula triunghiului sau a paralelogramului. În coordonate, adunăm componentele.
 ## Definiții
@@ -50,7 +50,7 @@ Lungimea sumei nu este suma lungimilor, în general.
 - 10
 = Este vectorul unitate.
 # Funcții trigonometrice și cercul trigonometric
-@cuvinte sinus, cosinus, tangentă, cotangentă, radiani, grade, sin, cos, tg, ctg, valori, tabel trigonometric
+@cuvinte sinus, cosinus, tangentă, cotangentă, radiani, grade, sin, cos, tg, ctg, valori, tabel trigonometric, unghi, 30 45 60, radian, cerc, cadran, tabel, pi pe 2
 ## Pe scurt
 Pe cercul de rază 1, punctul corespunzător unghiului x are coordonatele (cos x, sin x). Tangenta este sin x/cos x. Relația de bază este sin²x + cos²x = 1.
 ## Definiții
@@ -100,7 +100,7 @@ sin²x înseamnă (sin x)², nu sin(x²).
 - 0
 = sin 45° = cos 45°.
 # Formule trigonometrice
-@cuvinte sumă, diferență, unghi dublu, sin 2x, cos 2x, transformarea sumelor în produse, sin(a+b)
+@cuvinte sumă, diferență, unghi dublu, sin 2x, cos 2x, transformarea sumelor în produse, sin(a+b), sin la pătrat, tg, transformare sumă în produs, identitate, fundamentală, cos(a-b)
 ## Pe scurt
 Formulele pentru suma și diferența unghiurilor permit calculul unor valori noi din cele cunoscute. Din ele rezultă formulele unghiului dublu: sin 2x = 2 sin x cos x și cos 2x = cos²x - sin²x.
 ## Definiții
@@ -149,7 +149,7 @@ La cos(a + b) semnul din mijloc este minus.
 - doar aproximativ
 = Stânga este 1, dreapta este aproximativ 1,37.
 # Teorema sinusurilor și teorema cosinusului
-@cuvinte triunghi oarecare, aria triunghiului, Heron, rezolvarea triunghiurilor, raza cercului circumscris, raza cercului înscris
+@cuvinte triunghi oarecare, aria triunghiului, Heron, rezolvarea triunghiurilor, raza cercului circumscris, raza cercului înscris, laturi, unghiuri, rază, arie, Pitagora generalizată, circumscris, teorema lui Pitagora, latură necunoscută
 ## Pe scurt
 În orice triunghi, a/sin A = b/sin B = c/sin C = 2R și a² = b² + c² - 2bc cos A. Cu ele aflăm laturi și unghiuri care lipsesc.
 ## Definiții

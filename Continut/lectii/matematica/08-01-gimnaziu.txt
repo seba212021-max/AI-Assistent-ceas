@@ -1,0 +1,184 @@
+@materie Matematică
+@clasa VIII
+@capitol Algebră
+# Formule de calcul prescurtat și descompunere în factori
+@cuvinte pătratul sumei, a plus b la pătrat, diferența pătratelor, factor comun, descompun, binom, grupare, simplific fracția, (a+b)²
+## Pe scurt
+Pătratul sumei este (a + b)² = a² + 2ab + b². Pătratul diferenței este (a - b)² = a² - 2ab + b². Diferența pătratelor se descompune: a² - b² = (a - b)(a + b).
+## Definiții
+A descompune în factori înseamnă a scrie o sumă ca produs.
+Factorul comun este termenul care apare în toți termenii sumei.
+## Formule
+(a + b)² = a² + 2ab + b²
+(a - b)² = a² - 2ab + b²
+a² - b² = (a - b)(a + b)
+(a + b + c)² = a² + b² + c² + 2ab + 2bc + 2ca
+ab + ac = a(b + c)
+## Exemplu rezolvat
+Simplifică (x² - 9)/(x + 3), cu x ≠ -3.
+x² - 9 = (x - 3)(x + 3).
+Rămâne x - 3.
+## Greșeli frecvente
+(a + b)² nu este a² + b²; lipsește 2ab.
+Se simplifică factori, nu termeni ai unei sume.
+## Întrebări
+? (x + 3)² este
++ x² + 6x + 9
+- x² + 9
+- x² + 3x + 9
+= Dublul produsului este 2·x·3.
+? x² - 25 se descompune în
++ (x - 5)(x + 5)
+- (x - 5)²
+- (x - 25)(x + 1)
+= Diferență de pătrate.
+? Cât este 101² - 99²?
++ 400
+- 4
+- 200
+= (101 - 99)(101 + 99) = 2·200.
+? Ce lipsește: (a - b)² = a² - ... + b²?
++ 2ab
+- ab
+- 2a
+= Dublul produsului.
+? 3x + 6 se descompune în
++ 3(x + 2)
+- 3(x + 6)
+- x(3 + 6)
+= Factorul comun este 3.
+@capitol Geometrie în spațiu
+# Prisma, cubul și paralelipipedul
+@cuvinte volum, arie laterală, arie totală, cutie, acvariu, cub, corp geometric, bazin, câți litri încap, diagonală, muchie
+## Pe scurt
+Volumul unei prisme este aria bazei înmulțită cu înălțimea. Cubul cu muchia l are volumul l³ și aria totală 6l². Paralelipipedul dreptunghic cu dimensiunile L, l, h are volumul L·l·h.
+## Definiții
+Prisma are două baze paralele și congruente și fețe laterale paralelograme.
+Aria laterală este suma ariilor fețelor laterale; aria totală adaugă și cele două baze.
+Muchia este latura comună a două fețe.
+## Formule
+Prismă dreaptă: Al = Pb·h; At = Al + 2Ab; V = Ab·h
+Cub: At = 6l²; V = l³; d = l√3
+Paralelipiped: V = L·l·h; At = 2(Ll + Lh + lh); d = √(L² + l² + h²)
+## Exemplu rezolvat
+Un acvariu are 50 cm, 30 cm și 40 cm. Câți litri încap?
+V = 5·3·4 = 60 dm³.
+Încap 60 de litri.
+## Greșeli frecvente
+1 dm³ este 1 litru, iar 1 m³ sunt 1000 de litri.
+Dublarea muchiei cubului mărește volumul de 8 ori, nu de 2 ori.
+## Întrebări
+? Volumul cubului cu muchia 3 este
++ 27
+- 9
+- 54
+= 3³.
+? Aria totală a cubului cu muchia 2 este
++ 24
+- 8
+- 12
+= 6·4.
+? O cutie de 2, 3 și 4 are volumul
++ 24
+- 9
+- 52
+= 2·3·4.
+? Diagonala cubului cu muchia l este
++ l√3
+- l√2
+- 3l
+= Diagonala feței este l√2.
+? Câți litri are un bazin de 2 m³?
++ 2000
+- 200
+- 20
+= 1 m³ = 1000 l.
+# Piramida, cilindrul, conul și sfera
+@cuvinte volum, arie, apotemă, generatoare, minge, glob, cornet de înghețată, conservă, piramide din Egipt, corpuri rotunde, tetraedru
+## Pe scurt
+Volumul piramidei și al conului este o treime din aria bazei înmulțită cu înălțimea. Cilindrul are volumul πr²h. Sfera are volumul 4πr³/3 și aria 4πr².
+## Definiții
+Piramida regulată are ca bază un poligon regulat, iar piciorul înălțimii este în centrul bazei.
+Apotema piramidei este înălțimea unei fețe laterale.
+Generatoarea conului unește vârful cu un punct de pe cercul bazei.
+Sfera este mulțimea punctelor din spațiu aflate la aceeași distanță de centru.
+## Formule
+Piramidă: V = Ab·h/3; Al = Pb·ap/2
+Cilindru: V = πr²h; Al = 2πrG
+Con: V = πr²h/3; Al = πrG; G² = r² + h²
+Sferă: V = 4πr³/3; A = 4πr²
+## Exemplu rezolvat
+Un con are raza de 3 cm și înălțimea de 4 cm.
+G² = 9 + 16 = 25, deci G = 5 cm.
+V = π·9·4/3 = 12π cm³; Al = π·3·5 = 15π cm².
+## Greșeli frecvente
+La piramidă și con nu uita împărțirea la 3.
+La cilindrul drept, generatoarea este egală cu înălțimea; la con nu este.
+## Întrebări
+? Volumul cilindrului cu r = 2 și h = 5 este
++ 20π
+- 10π
+- 40π
+= π·4·5.
+? Volumul unei piramide cu aria bazei 12 și înălțimea 5 este
++ 20
+- 60
+- 30
+= 12·5/3.
+? Aria sferei cu raza 1 este
++ 4π
+- π
+- 4π/3
+= 4πr².
+? Generatoarea conului cu r = 6 și h = 8 este
++ 10
+- 14
+- 7
+= √(36 + 64).
+? De câte ori încape un con într-un cilindru cu aceeași bază și înălțime?
++ de 3 ori
+- de 2 ori
+- o dată
+= Volumul conului este o treime.
+@capitol Evaluarea Națională
+# Cum arată Evaluarea Națională la matematică
+@cuvinte EN, examen clasa a VIII-a, admitere liceu, subiectul I, II, III, câte puncte, timp de lucru, grilă, media de admitere, pregătire
+## Pe scurt
+Proba de matematică de la Evaluarea Națională durează 2 ore și are trei subiecte a câte 30 de puncte, plus 10 puncte din oficiu. Primele două subiecte au întrebări cu un singur răspuns corect, iar al treilea cere rezolvări complete.
+## Definiții
+Subiectul I verifică algebra: calcule, procente, ecuații, medii, tabele.
+Subiectul al II-lea verifică geometria, pornind de la desene.
+Subiectul al III-lea cere rezolvări scrise, cu justificarea fiecărui pas.
+## Exemplu rezolvat
+Un plan simplu de lucru: subiectele I și II în aproximativ 40 de minute, subiectul al III-lea în 60 de minute, restul pentru verificare.
+Începe cu exercițiile pe care le știi și revino la cele grele.
+## Greșeli frecvente
+La subiectul al III-lea, un rezultat fără justificare pierde puncte.
+Unitățile de măsură se verifică înainte de calcul.
+Structura se poate schimba de la un an la altul: verifică modelul publicat de Ministerul Educației pentru anul tău.
+## Întrebări
+? Câte puncte se dau din oficiu?
++ 10
+- 20
+- 5
+= Cele trei subiecte au 90 de puncte.
+? Cât durează proba de matematică?
++ 2 ore
+- 3 ore
+- 50 de minute
+= Timpul se măsoară de la distribuirea subiectelor.
+? Câte subiecte are proba?
++ 3
+- 2
+- 5
+= Fiecare are 30 de puncte.
+? Ce se cere la subiectul al III-lea?
++ rezolvări complete
+- doar litera răspunsului
+- un eseu
+= Se punctează și pașii intermediari.
+? Unde găsești modelul oficial al anului?
++ la Ministerul Educației
+- doar la meditator
+- nu se publică
+= Modelele se publică înainte de examen.

@@ -2,7 +2,7 @@
 @clasa IX
 @capitol Argumentare și comunicare
 # Ce studiază logica
-@cuvinte corectitudine, gândire, raționament, formă logică, obiectul logicii, Aristotel, întemeiat, fondator
+@cuvinte corectitudine, gândire, raționament, formă logică, obiectul logicii, Aristotel, întemeiat, fondator, gândire corectă, principiu, identitate, noncontradicție, terț exclus, rațiune suficientă, la ce folosește
 ## Pe scurt
 Logica studiază formele și regulile gândirii corecte. Ea nu spune dacă o afirmație despre lume este adevărată, ci dacă o concluzie decurge corect din premise. Întemeietorul ei este considerat Aristotel.
 ## Definiții
@@ -44,7 +44,7 @@ O concluzie adevărată nu dovedește că raționamentul este valid.
 - numărul de cuvinte
 = Aceeași formă poate avea conținuturi diferite.
 # Argumentul și structura lui
-@cuvinte premisă, premise, concluzie, teză, indicatori, argumentare
+@cuvinte premisă, premise, concluzie, teză, indicatori, argumentare, deci, pentru că, motiv, indicator, a susține, dovadă, valid, cuvinte ca prin urmare
 ## Pe scurt
 Un argument este format din premise și o concluzie. Premisele sunt motivele aduse, iar concluzia este ideea susținută. Cuvinte ca „deoarece” anunță o premisă, iar „deci” anunță concluzia.
 ## Definiții
@@ -89,7 +89,7 @@ O simplă înșiruire de afirmații, fără legătură de susținere, nu este un
 - da, dar fals
 = Niciuna dintre propoziții nu o susține pe cealaltă.
 # Comunicarea și argumentarea
-@cuvinte emițător, receptor, mesaj, cod, canal, context, persuasiune, manipulare, situația de argumentare
+@cuvinte emițător, receptor, mesaj, cod, canal, context, persuasiune, manipulare, situația de argumentare, dialog, a convinge, public, discuție, politicos
 ## Pe scurt
 Argumentarea este o formă de comunicare prin care încercăm să convingem pe cineva cu motive. Ea are un emițător, un receptor și un mesaj. Convingerea prin argumente se deosebește de manipulare, care ascunde intenția sau folosește trucuri.
 ## Definiții

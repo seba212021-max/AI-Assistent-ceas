@@ -2,7 +2,7 @@
 @clasa X
 @capitol Funcții și ecuații
 # Funcții injective, surjective și bijective
-@cuvinte injectivitate, surjectivitate, bijectivitate, funcție inversă, inversabilă, f^-1
+@cuvinte injectivitate, surjectivitate, bijectivitate, funcție inversă, inversabilă, f^-1, injectivă, surjectivă, bijectivă, inversă, unu la unu, f la minus unu, imagine, dreapta orizontală
 ## Pe scurt
 O funcție este injectivă dacă valori diferite au imagini diferite. Este surjectivă dacă fiecare element din codomeniu este atins. Dacă este și injectivă, și surjectivă, este bijectivă și are inversă.
 ## Definiții
@@ -44,7 +44,7 @@ Injectivitatea și surjectivitatea depind de domeniu și de codomeniu: x² nu es
 - pară
 = Valori diferite dau imagini diferite.
 # Funcția exponențială și funcția logaritmică
-@cuvinte exponențială, a la x, logaritm, monotonie, grafic, asimptotă
+@cuvinte exponențială, a la x, logaritm, monotonie, grafic, asimptotă, creștere exponențială, log, e la x, bacterii se dublează, crescătoare, mai mare ca 1, ln x
 ## Pe scurt
 Funcția exponențială f(x) = a^x și funcția logaritmică g(x) = log_a x sunt inverse una alteia. Ambele cresc dacă a > 1 și scad dacă 0 < a < 1.
 ## Definiții
@@ -89,7 +89,7 @@ Domeniul logaritmului este (0, ∞), nu R.
 - x < 8
 = 16 = 2⁴ și baza este mai mare decât 1.
 # Ecuații exponențiale, logaritmice și iraționale
-@cuvinte ecuație cu radicali, ecuație exponențială, ecuație logaritmică, condiții de existență, substituție
+@cuvinte ecuație cu radicali, ecuație exponențială, ecuație logaritmică, condiții de existență, substituție, 2 la x, log x, radical, rezolv, x la exponent, ecuație cu radical, ecuație cu logaritmi
 ## Pe scurt
 La ecuațiile exponențiale aducem ambii membri la aceeași bază. La cele logaritmice punem condiții de existență și folosim proprietățile. La cele iraționale ridicăm la putere și verificăm soluțiile.
 ## Definiții

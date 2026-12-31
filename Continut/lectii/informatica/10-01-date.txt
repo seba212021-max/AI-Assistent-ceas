@@ -2,7 +2,7 @@
 @clasa X
 @capitol Structuri de date și subprograme
 # Tablouri unidimensionale (vectori)
-@cuvinte vector, tablou, maxim, minim, inserare, ștergere, parcurgere, sume parțiale, interclasare, frecvență, array
+@cuvinte vector, tablou, maxim, minim, inserare, ștergere, parcurgere, sume parțiale, interclasare, frecvență, array, sumă, element, indice, poziție, invers, șir de numere
 ## Pe scurt
 Un vector păstrează mai multe valori de același tip, la poziții consecutive. Elementele se accesează cu un indice, care în C++ începe de la 0. Cele mai folosite operații sunt parcurgerea, maximul, inserarea și ștergerea.
 ## Definiții
@@ -46,7 +46,7 @@ La inserare, mutarea elementelor se face de la dreapta la stânga.
 - valori distincte
 = Se compară mereu primele elemente rămase.
 # Sortare și căutare binară
-@cuvinte bubble sort, sortare prin selecție, sortare prin inserție, quicksort, merge sort, căutare binară, complexitate, ordonare, sort, metoda bulelor
+@cuvinte bubble sort, sortare prin selecție, sortare prin inserție, quicksort, merge sort, căutare binară, complexitate, ordonare, sort, metoda bulelor, sortez, crescător, mergesort, caut, selecție, inserție, repede, interschimbare
 ## Pe scurt
 Sortarea așază elementele în ordine. Metodele simple, ca metoda bulelor, au complexitatea O(n²), iar cele rapide O(n log n). Căutarea binară găsește o valoare într-un vector sortat în O(log n) pași.
 ## Definiții
@@ -90,7 +90,7 @@ Condiția st < dr în loc de st <= dr poate rata ultimul element.
 - arrange
 = sort(a, a + n), din biblioteca algorithm.
 # Matrice (tablouri bidimensionale)
-@cuvinte tablou bidimensional, linii, coloane, diagonala principală, diagonala secundară, parcurgere, matrice pătratică
+@cuvinte tablou bidimensional, linii, coloane, diagonala principală, diagonala secundară, parcurgere, matrice pătratică, tablou, diagonală, principală, secundară, a[i][j], două dimensiuni, pătratică, tabel, C++, chenar
 ## Pe scurt
 O matrice este un tabel cu linii și coloane. Elementul de pe linia i și coloana j este a[i][j]. Parcurgerea se face cu două bucle.
 ## Definiții
@@ -132,7 +132,7 @@ Folosirea formulei greșite pentru diagonala secundară când indicii încep de 
 - patru
 = Una pentru linii și una pentru coloane.
 # Subprograme și recursivitate
-@cuvinte funcții, parametri, transmitere prin valoare, transmitere prin referință, void, return, recursiv, recursie, stivă, factorial, Fibonacci, variabile locale și globale
+@cuvinte funcții, parametri, transmitere prin valoare, transmitere prin referință, void, return, recursiv, recursie, stivă, factorial, Fibonacci, variabile locale și globale, funcție, apel, referință, se apelează singură, variabile locale, globale
 ## Pe scurt
 Un subprogram este o secvență de cod cu nume, care poate fi apelată de mai multe ori. Un subprogram recursiv se apelează pe sine și are nevoie de o condiție de oprire.
 ## Definiții

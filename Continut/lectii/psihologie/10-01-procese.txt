@@ -2,7 +2,7 @@
 @clasa X
 @capitol Procese și însușiri psihice
 # Senzațiile, percepțiile și reprezentările
-@cuvinte iluzii optice, gestalt, prag senzorial, constanța percepției, simțuri, imagine, cunoaștere senzorială, analizator
+@cuvinte iluzii optice, gestalt, prag senzorial, constanța percepției, simțuri, imagine, cunoaștere senzorială, analizator, văz, auz, miros, gust, pipăit, iluzie optică, cum vedem lumea, imagine mintală
 ## Pe scurt
 Senzația reflectă o însușire izolată a unui obiect, de exemplu culoarea. Percepția reflectă obiectul întreg, prezent. Reprezentarea este imaginea unui obiect care nu mai este prezent.
 ## Definiții
@@ -44,7 +44,7 @@ Reprezentarea este mai ștearsă decât percepția, dar nu este o copie a ei.
 - prag maxim
 = Pragul diferențial este cea mai mică diferență sesizată.
 # Gândirea și inteligența
-@cuvinte operații ale gândirii, analiză, sinteză, comparație, abstractizare, generalizare, rezolvarea problemelor, algoritmi, euristică, IQ, coeficient de inteligență, Piaget, Gardner, inteligențe multiple
+@cuvinte operații ale gândirii, analiză, sinteză, comparație, abstractizare, generalizare, rezolvarea problemelor, algoritmi, euristică, IQ, coeficient de inteligență, Piaget, Gardner, inteligențe multiple, deștept, minte
 ## Pe scurt
 Gândirea este procesul prin care înțelegem esențialul, formăm noțiuni și rezolvăm probleme. Inteligența este capacitatea de a învăța, de a rezolva probleme noi și de a ne adapta.
 ## Definiții
@@ -88,7 +88,7 @@ Teoria inteligențelor multiple a lui Gardner este cunoscută, dar dovezile expe
 - Sigmund Freud
 = Piaget a descris stadiile dezvoltării cognitive.
 # Memoria, uitarea și învățarea eficientă
-@cuvinte memorie de scurtă durată, memorie de lungă durată, curba uitării, Ebbinghaus, repetiție spațiată, cum învăț mai bine, cum învăț pentru examen, memorare, recunoaștere, reproducere, concentrare
+@cuvinte memorie de scurtă durată, memorie de lungă durată, curba uitării, Ebbinghaus, repetiție spațiată, cum învăț mai bine, cum învăț pentru examen, memorare, recunoaștere, reproducere, concentrare, de ce uităm, ținere de minte, repetiție, amintiri, tocit, examen
 ## Pe scurt
 Memoria întipărește, păstrează și reactualizează informațiile. Uitarea este rapidă la început și apoi mai lentă. Repetarea la intervale tot mai mari și testarea ajută cel mai mult la păstrarea cunoștințelor.
 ## Definiții
@@ -129,7 +129,7 @@ Recitirea dă impresia că știi, dar testarea fixează mai bine.
 - Carl Jung
 = A experimentat pe el însuși, cu silabe fără sens.
 # Motivația și afectivitatea
-@cuvinte Maslow, piramida nevoilor, trebuințe, emoții, sentimente, pasiuni, dispoziții, motivație intrinsecă, extrinsecă, optimum motivațional, afecte, stres
+@cuvinte Maslow, piramida nevoilor, trebuințe, emoții, sentimente, pasiuni, dispoziții, motivație intrinsecă, extrinsecă, optimum motivațional, afecte, stres, frică, bucurie, dragoste, tristețe, furie, lipsă de chef, voință, piramida lui Maslow, nevoi
 ## Pe scurt
 Motivația este ceea ce ne pune în mișcare: nevoi, interese, idealuri. Procesele afective arată relația noastră cu lumea: emoții, sentimente, pasiuni. Maslow a așezat nevoile într-o ierarhie.
 ## Definiții
@@ -171,7 +171,7 @@ Emoția și sentimentul nu sunt sinonime.
 - fiziologică
 = Vine din exterior.
 # Personalitatea: temperament, aptitudini, caracter
-@cuvinte sangvinic, coleric, flegmatic, melancolic, introvertit, extravertit, Big Five, trăsături, talent, Freud, sine, eu, supraeu
+@cuvinte sangvinic, coleric, flegmatic, melancolic, introvertit, extravertit, Big Five, trăsături, talent, Freud, sine, eu, supraeu, fire, comportament, cum sunt oamenii
 ## Pe scurt
 Personalitatea este ansamblul stabil de trăsături care deosebește un om de altul. Are trei laturi clasice: temperamentul, latura dinamică, aptitudinile, latura instrumentală, și caracterul, latura relațional-valorică.
 ## Definiții

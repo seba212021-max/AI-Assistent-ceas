@@ -2,7 +2,7 @@
 @clasa XI
 @capitol Funcțiile de nutriție și reproducere la om
 # Digestia și absorbția
-@cuvinte sistem digestiv, tub digestiv, stomac, intestin subțire, ficat, bilă, pancreas, enzime, amilază, pepsină, lipază, vilozități intestinale, salivă
+@cuvinte sistem digestiv, tub digestiv, stomac, intestin subțire, ficat, bilă, pancreas, enzime, amilază, pepsină, lipază, vilozități intestinale, salivă, mâncare, intestin, dinți, vilozități, digerare, foame, burtă, esofag, vomă, apendicită
 ## Pe scurt
 Digestia transformă alimentele în substanțe simple, cu ajutorul enzimelor. Ea începe în gură, continuă în stomac și se termină în intestinul subțire. Absorbția are loc mai ales prin vilozitățile intestinului subțire.
 ## Definiții
@@ -47,7 +47,7 @@ Bila este produsă de ficat, nu de vezica biliară; vezica doar o depozitează.
 - în acizi grași
 = Aminoacizii sunt apoi folosiți la sinteza proteinelor proprii.
 # Inima și circulația sângelui
-@cuvinte sistem circulator, atrii, ventricule, artere, vene, capilare, circulația mare, circulația mică, aortă, tensiune arterială, puls, sistolă, diastolă, valve
+@cuvinte sistem circulator, atrii, ventricule, artere, vene, capilare, circulația mare, circulația mică, aortă, tensiune arterială, puls, sistolă, diastolă, valve, ventricul, atriu, tensiune, infarct, bate inima, câte bătăi, hipertensiune, mică
 ## Pe scurt
 Inima are patru camere: două atrii și două ventricule. Circulația mică duce sângele la plămâni și înapoi. Circulația mare duce sângele oxigenat la tot corpul și îl aduce înapoi încărcat cu dioxid de carbon.
 ## Definiții
@@ -88,7 +88,7 @@ Atriile primesc sângele, ventriculele îl pompează.
 - limfă
 = Îl duce spre plămâni pentru oxigenare.
 # Sângele, grupele sanguine și imunitatea
-@cuvinte hematii, eritrocite, leucocite, trombocite, plasmă, hemoglobină, Rh, donator universal, primitor universal, anticorpi, vaccin, transfuzie, coagulare
+@cuvinte hematii, eritrocite, leucocite, trombocite, plasmă, hemoglobină, Rh, donator universal, primitor universal, anticorpi, vaccin, transfuzie, coagulare, globule roșii, globule albe, anemie, grupa zero, imunitate
 ## Pe scurt
 Sângele are plasmă și elemente figurate: hematii, leucocite și trombocite. Grupele sunt 0, A, B și AB, la care se adaugă factorul Rh. Imunitatea este capacitatea organismului de a se apăra de microbi.
 ## Definiții
@@ -135,7 +135,7 @@ Antibioticele nu acționează asupra virusurilor.
 - transportă dioxid de carbon
 = Așa ajută la neutralizarea microbilor.
 # Respirația la om
-@cuvinte sistem respirator, plămâni, alveole, trahee, bronhii, diafragmă, laringe, inspirație, expirație, capacitate vitală, schimb de gaze
+@cuvinte sistem respirator, plămâni, alveole, trahee, bronhii, diafragmă, laringe, inspirație, expirație, capacitate vitală, schimb de gaze, aer, oxigen, dioxid de carbon, tuse, fumat, sughiț, astm, respirăm
 ## Pe scurt
 Aerul trece prin nas, faringe, laringe, trahee și bronhii și ajunge în alveolele plămânilor. Acolo oxigenul trece în sânge, iar dioxidul de carbon trece în aer. Diafragma este principalul mușchi al inspirației.
 ## Definiții
@@ -177,7 +177,7 @@ Aerul expirat conține și oxigen, aproximativ 16%.
 - rămâne la fel
 = Presiunea din plămâni scade și aerul intră.
 # Excreția și rinichii
-@cuvinte rinichi, nefron, urină, uree, glomerul, vezică urinară, uretere, filtrare, reabsorbție, sistem excretor, sistem urinar
+@cuvinte rinichi, nefron, urină, uree, glomerul, vezică urinară, uretere, filtrare, reabsorbție, sistem excretor, sistem urinar, vezică, pipi, pietre la rinichi, dializă, ureter, apă
 ## Pe scurt
 Rinichii curăță sângele de substanțe toxice, mai ales de uree, și formează urina. Unitatea lor de lucru este nefronul. Urina ajunge prin uretere în vezica urinară și este eliminată prin uretră.
 ## Definiții
@@ -220,7 +220,7 @@ Ureterele leagă rinichii de vezică, uretra leagă vezica de exterior.
 - apa
 = Prezența ei poate arăta diabet.
 # Reproducerea la om
-@cuvinte sistem reproducător, ovare, testicule, ovul, spermatozoid, fecundație, uter, ciclu menstrual, ovulație, sarcină, contracepție, testosteron, estrogen, progesteron
+@cuvinte sistem reproducător, ovare, testicule, ovul, spermatozoid, fecundație, uter, ciclu menstrual, ovulație, sarcină, contracepție, testosteron, estrogen, progesteron, naștere, ovar, testicul, menstruație, ciclu, făt, bebeluș, embrion, copii, gemeni, pubertate
 ## Pe scurt
 Sistemul reproducător produce gameți și hormoni sexuali. Ovarele produc ovule, estrogen și progesteron, iar testiculele produc spermatozoizi și testosteron. Fecundația are loc de obicei în trompa uterină, iar embrionul se dezvoltă în uter.
 ## Definiții

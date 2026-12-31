@@ -2,7 +2,7 @@
 @clasa IX
 @capitol Termeni, definiție, clasificare
 # Termenii logici
-@cuvinte noțiune, intensiune, extensiune, sferă, conținut, termen vag, termen vid, general, singular
+@cuvinte noțiune, intensiune, extensiune, sferă, conținut, termen vag, termen vid, general, singular, cuvânt, vag, concret, abstract, termen general, vid, colectiv
 ## Pe scurt
 Un termen este un cuvânt sau un grup de cuvinte care numește ceva și poate fi subiect sau predicat într-o propoziție. El are intensiune, adică proprietățile, și extensiune, adică obiectele la care se referă. Când adăugăm proprietăți, extensiunea de obicei scade.
 ## Definiții
@@ -47,7 +47,7 @@ Termenul singular se referă la un singur obiect, de exemplu „Dunărea”.
 - oraș european
 = Se referă la un singur obiect, București.
 # Raporturi între termeni
-@cuvinte identitate, ordonare, încrucișare, contradicție, contrarietate, gen, specie, concordanță, opoziție, cercuri Euler
+@cuvinte identitate, ordonare, încrucișare, contradicție, contrarietate, gen, specie, concordanță, opoziție, cercuri Euler, intersectare, contrari, contradictorii, alb și negru, termeni contrari, supraordonat
 ## Pe scurt
 Doi termeni pot fi în raport de concordanță, când au obiecte comune, sau de opoziție, când nu au. Concordanța înseamnă identitate, ordonare sau încrucișare. Opoziția înseamnă contradicție sau contrarietate.
 ## Definiții
@@ -90,7 +90,7 @@ Confundarea părții cu specia: „roată” nu este specie a lui „mașină”
 - când au un obiect comun
 = Identitatea se referă la aceleași obiecte.
 # Definiția
-@cuvinte definit, definitor, gen proxim, diferență specifică, definiție circulară, reguli de definire, definirea
+@cuvinte definit, definitor, gen proxim, diferență specifică, definiție circulară, reguli de definire, definirea, a defini, circular, ce înseamnă un cuvânt, dicționar, reguli, prea largă, prea îngustă
 ## Pe scurt
 Definiția precizează înțelesul unui termen. Ea are trei părți: definitul, definitorul și relația de definire. Cea mai cunoscută formă este definiția prin gen proxim și diferență specifică.
 ## Definiții
@@ -135,7 +135,7 @@ Definiția negativă: „Pisica este un animal care nu este câine.”
 - cinci
 = Definit, definitor și relația de definire.
 # Clasificarea
-@cuvinte criteriu, clase, diviziune, împărțire, dihotomică, reguli de clasificare
+@cuvinte criteriu, clase, diviziune, împărțire, dihotomică, reguli de clasificare, a grupa, categorii, completă, sortare, reguli
 ## Pe scurt
 Clasificarea grupează obiecte în clase după asemănări și deosebiri, pe baza unui criteriu. O clasificare corectă cuprinde toate obiectele, nu pune un obiect în două clase și folosește un singur criteriu pe fiecare treaptă.
 ## Definiții

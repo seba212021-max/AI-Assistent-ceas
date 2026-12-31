@@ -2,7 +2,7 @@
 @clasa IX
 @capitol Terra, planeta oamenilor
 # Pământul în Univers și mișcările lui
-@cuvinte Sistemul Solar, planete, rotație, revoluție, anotimpuri, zi și noapte, axa Pământului, solstițiu, echinocțiu, fus orar, an bisect, ecliptică
+@cuvinte Sistemul Solar, planete, rotație, revoluție, anotimpuri, zi și noapte, axa Pământului, solstițiu, echinocțiu, fus orar, an bisect, ecliptică, Soare, Lună, sistem solar, axă, ecuator, de ce e iarna, eclipsă
 ## Pe scurt
 Pământul se rotește în jurul axei sale în aproximativ 24 de ore, ceea ce produce ziua și noaptea. El înconjoară Soarele în aproximativ 365 de zile și 6 ore. Anotimpurile apar pentru că axa este înclinată cu 23° 27'.
 ## Definiții
@@ -44,7 +44,7 @@ Spre est ora crește, spre vest scade.
 - la 1 iulie
 = În jurul datei de 21 iunie.
 # Structura Pământului și plăcile tectonice
-@cuvinte scoarță, manta, nucleu, vulcani, cutremure, seism, epicentru, hipocentru, Richter, tectonica plăcilor, Pangeea, Vrancea, magmă, lavă, dorsală, subducție
+@cuvinte scoarță, manta, nucleu, vulcani, cutremure, seism, epicentru, hipocentru, Richter, tectonica plăcilor, Pangeea, Vrancea, magmă, lavă, dorsală, subducție, cutremur, vulcan, munți, continente, în centrul Pământului
 ## Pe scurt
 Pământul are trei învelișuri interne: scoarța, mantaua și nucleul. Scoarța este ruptă în plăci care se mișcă lent. La marginile lor apar cutremure, vulcani și munți. În România, zona seismică principală este Vrancea.
 ## Definiții
@@ -87,7 +87,7 @@ Continentele nu plutesc pe apă: ele fac parte din plăci.
 - scoarța
 = Este format mai ales din fier și nichel.
 # Atmosfera și clima
-@cuvinte troposferă, stratosferă, stratul de ozon, presiune atmosferică, vânt, precipitații, zone climatice, efect de seră, azot, oxigen, ecuatorial, tropical, temperat, polar
+@cuvinte troposferă, stratosferă, stratul de ozon, presiune atmosferică, vânt, precipitații, zone climatice, efect de seră, azot, oxigen, ecuatorial, tropical, temperat, polar, aer, ploaie, nori, vreme, presiune, ozon, temperatură, furtună, uragan, zone de climă, încălzire globală, zăpadă, musoni
 ## Pe scurt
 Atmosfera este învelișul de aer al Pământului, format din aproximativ 78% azot și 21% oxigen. Fenomenele meteo au loc în troposferă. Temperatura scade de la Ecuator spre poli și împarte Pământul în zone de climă.
 ## Definiții
@@ -128,7 +128,7 @@ Stratul de ozon și efectul de seră sunt probleme diferite.
 - nu are nori
 = Energia este concentrată pe o suprafață mică.
 # Relief, ape și harta
-@cuvinte scară, coordonate geografice, latitudine, longitudine, meridian, paralelă, Greenwich, Ecuator, oceane, Oceanul Pacific, eroziune, Everest, Groapa Marianelor, hartă, continente
+@cuvinte scară, coordonate geografice, latitudine, longitudine, meridian, paralelă, Greenwich, Ecuator, oceane, Oceanul Pacific, eroziune, Everest, Groapa Marianelor, hartă, continente, munte, câmpie, podiș, deal, ocean, mare, râu, lac, coordonate, mai adânc, cel mai înalt
 ## Pe scurt
 Poziția unui loc este dată de latitudine și longitudine. Scara arată de câte ori a fost micșorată distanța reală pe hartă. Apa acoperă aproximativ 71% din suprafața Pământului, iar cel mai mare ocean este Pacificul.
 ## Definiții

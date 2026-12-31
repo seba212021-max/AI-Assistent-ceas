@@ -2,7 +2,7 @@
 @clasa XI
 @capitol Tehnici de programare și grafuri
 # Backtracking, Greedy, Divide et impera, programare dinamică
-@cuvinte metoda backtracking, generarea permutărilor, problema rucsacului, damele, metoda greedy, programare dinamică, recurență, tehnici de programare, combinatorică, subșir crescător
+@cuvinte metoda backtracking, generarea permutărilor, problema rucsacului, damele, metoda greedy, programare dinamică, recurență, tehnici de programare, combinatorică, subșir crescător, generare, permutări, regine, greedy, rucsac, dinamică, divide et impera, toate soluțiile, labirint, turnurile din Hanoi, optim, strategie
 ## Pe scurt
 Backtracking construiește soluții pas cu pas și revine când nu mai poate continua. Greedy alege de fiecare dată ce pare mai bun pe moment. Divide et impera împarte problema în părți independente. Programarea dinamică păstrează rezultatele subproblemelor care se repetă.
 ## Definiții
@@ -45,7 +45,7 @@ Greedy nu dă mereu optimul: pentru monede de 1, 3 și 4, suma 6 se plătește o
 - backtracking
 = Împarte vectorul în două jumătăți.
 # Stive, cozi și liste
-@cuvinte stivă, coadă, LIFO, FIFO, listă înlănțuită, push, pop, structuri dinamice, nod, pointer
+@cuvinte stivă, coadă, LIFO, FIFO, listă înlănțuită, push, pop, structuri dinamice, nod, pointer, stack, queue, ultimul intrat, primul ieșit, paranteze, coadă la magazin
 ## Pe scurt
 Stiva funcționează după regula ultimul intrat, primul ieșit (LIFO). Coada funcționează după regula primul intrat, primul ieșit (FIFO). Lista înlănțuită leagă nodurile prin adrese.
 ## Definiții
@@ -86,7 +86,7 @@ Scoaterea dintr-o structură goală.
 - doua informații
 = Ultimul nod are adresa nulă.
 # Grafuri și arbori
-@cuvinte graf neorientat, graf orientat, nod, muchie, arc, grad, lanț, ciclu, conex, arbore, matrice de adiacență, BFS, DFS, Dijkstra, eulerian, hamiltonian, Kruskal, Prim, parcurgere în adâncime
+@cuvinte graf neorientat, graf orientat, nod, muchie, arc, grad, lanț, ciclu, conex, arbore, matrice de adiacență, BFS, DFS, Dijkstra, eulerian, hamiltonian, Kruskal, Prim, parcurgere în adâncime, noduri, muchii, drum minim, rădăcină, frunze, arbore binar, hartă, lățime, adâncime
 ## Pe scurt
 Un graf este format din noduri și muchii. Un arbore este un graf conex fără cicluri și are n - 1 muchii. Parcurgerile de bază sunt în lățime (BFS) și în adâncime (DFS).
 ## Definiții

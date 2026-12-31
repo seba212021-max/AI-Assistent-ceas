@@ -1,0 +1,143 @@
+@materie Geografie
+@clasa V
+@capitol Terra
+# Continentele și oceanele
+@cuvinte Asia, Africa, Europa, America, Australia, Antarctica, Pacific, Atlantic, Indian, Arctic, cel mai mare continent, câte continente, planeta albastră, cel mai mare ocean, cel mai adânc, Groapa Marianelor
+## Pe scurt
+Aproximativ 71% din suprafața Pământului este acoperită de apă. Cel mai mare ocean este Pacificul, iar cel mai mare continent este Asia. Cel mai înalt vârf este Everest, iar cel mai adânc loc este Groapa Marianelor.
+## Definiții
+Continentul este o întindere mare de uscat, înconjurată de obicei de apă.
+Oceanul este o întindere foarte mare de apă sărată; marea este mai mică și este legată de un ocean.
+## Formule
+Suprafața Pământului: aproximativ 510 milioane km²
+Asia: aproximativ 44 milioane km²; Africa: aproximativ 30 milioane km²
+Everest: 8.849 m; Groapa Marianelor: aproximativ 11.000 m
+## Exemplu rezolvat
+Ordonează după suprafață: Europa, Asia, Africa.
+Asia 44, Africa 30, Europa aproximativ 10 milioane km².
+Ordinea este Asia, Africa, Europa.
+## Greșeli frecvente
+Antarctica este la Polul Sud și este continent; Arctica este la Polul Nord și este un ocean acoperit cu gheață.
+Numărul continentelor depinde de împărțire: șapte, dacă cele două Americi se numără separat și Europa separat de Asia.
+## Întrebări
+? Care este cel mai mare ocean?
++ Pacific
+- Atlantic
+- Indian
+= Acoperă aproape o treime din planetă.
+? Cel mai mare continent este
++ Asia
+- Africa
+- America de Nord
+= Are și cei mai mulți locuitori.
+? Cât din suprafața Pământului este apă?
++ aproximativ 71%
+- aproximativ 50%
+- aproximativ 30%
+= De aceea se numește planeta albastră.
+? Ce se află la Polul Sud?
++ Antarctica
+- Arctica
+- Groenlanda
+= Este cel mai rece continent.
+? Unde este cel mai adânc loc din oceane?
++ în Groapa Marianelor
+- în Marea Neagră
+- în Marea Moartă
+= Se află în Pacific.
+@clasa VI
+@capitol Europa
+# Europa: țări, capitale, relief
+@cuvinte capitala Franței, capitala Italiei, capitale europene, Paris, Roma, Berlin, Madrid, Londra, Viena, Budapesta, Atena, Alpi, Volga, Mont Blanc, Rusia, Vatican, țări vecine, Elbrus
+## Pe scurt
+Europa are aproximativ 10 milioane km² și peste 40 de state. Este despărțită de Asia prin Munții Ural. Cel mai lung fluviu este Volga, iar Dunărea este al doilea. Munții Alpi au vârful Mont Blanc, de aproximativ 4.800 m.
+## Definiții
+Capitala este orașul în care se află conducerea statului.
+Peninsula este o porțiune de uscat înconjurată de apă din trei părți: Iberică, Italică, Balcanică, Scandinavă.
+## Capitale
+Franța: Paris; Germania: Berlin; Italia: Roma; Spania: Madrid; Portugalia: Lisabona
+Regatul Unit: Londra; Irlanda: Dublin; Austria: Viena; Ungaria: Budapesta; Polonia: Varșovia
+Cehia: Praga; Slovacia: Bratislava; Bulgaria: Sofia; Serbia: Belgrad; Grecia: Atena
+Ucraina: Kiev; Republica Moldova: Chișinău; Rusia: Moscova; Turcia: Ankara
+Suedia: Stockholm; Norvegia: Oslo; Finlanda: Helsinki; Danemarca: Copenhaga
+Țările de Jos: Amsterdam; Belgia: Bruxelles; Elveția: Berna; Croația: Zagreb
+## Exemplu rezolvat
+Prin ce capitale trece Dunărea?
+Viena, Bratislava, Budapesta și Belgrad.
+Sunt patru capitale.
+## Greșeli frecvente
+Capitala Turciei este Ankara, nu Istanbul; a Elveției este Berna, nu Zürich.
+Bucureștiul este pe Dâmbovița, nu pe Dunăre.
+## Întrebări
+? Care este capitala Portugaliei?
++ Lisabona
+- Madrid
+- Porto
+= Se află la vărsarea fluviului Tejo.
+? Câte capitale străbate Dunărea?
++ patru
+- două
+- șase
+= Viena, Bratislava, Budapesta, Belgrad.
+? Cel mai lung fluviu din Europa este
++ Volga
+- Dunărea
+- Rinul
+= Se varsă în Marea Caspică.
+? Ce munți despart Europa de Asia?
++ Ural
+- Alpi
+- Carpați
+= Continuă cu fluviul Ural.
+? Capitala Elveției este
++ Berna
+- Zürich
+- Geneva
+= Zürich este cel mai mare oraș.
+@clasa VII
+@capitol Continente
+# Africa, Asia și America: repere
+@cuvinte Sahara, Nil, Kilimanjaro, Himalaya, China, India, Japonia, SUA, Brazilia, Amazon, Anzi, Washington, Beijing, Tokyo, Cairo, capitala Americii, cel mai lung fluviu, deșert, junglă, Canada
+## Pe scurt
+Africa are cel mai mare deșert cald, Sahara, și fluviul Nil. Asia are cei mai înalți munți, Himalaya, și cele mai populate țări, India și China. America de Sud are fluviul Amazon, cu cel mai mare debit din lume, și Munții Anzi.
+## Definiții
+Savana este o zonă cu ierburi înalte și arbori rari, cu un sezon ploios și unul secetos.
+Pădurea ecuatorială este caldă și umedă tot anul și are foarte multe specii.
+Musonii sunt vânturi care aduc ploi bogate vara în sudul și sud-estul Asiei.
+## Capitale
+SUA: Washington; Canada: Ottawa; Mexic: Ciudad de México; Brazilia: Brasília; Argentina: Buenos Aires
+China: Beijing; Japonia: Tokyo; India: New Delhi; Coreea de Sud: Seul; Mongolia: Ulan Bator
+Egipt: Cairo; Maroc: Rabat; Kenya: Nairobi; Nigeria: Abuja; Australia: Canberra
+## Exemplu rezolvat
+De ce plouă mult la Ecuator?
+Aerul foarte cald și umed se ridică și se răcește.
+Vaporii condensează și produc ploi aproape zilnic.
+## Greșeli frecvente
+Capitala SUA este Washington, nu New York; a Australiei este Canberra, nu Sydney; a Braziliei este Brasília, nu Rio.
+Himalaya este în Asia; cel mai înalt munte din Africa este Kilimanjaro, de 5.895 m.
+## Întrebări
+? Care este capitala Australiei?
++ Canberra
+- Sydney
+- Melbourne
+= Sydney este cel mai mare oraș.
+? Ce fluviu are cel mai mare debit?
++ Amazon
+- Nil
+- Dunărea
+= Străbate America de Sud.
+? Cel mai înalt vârf din Africa este în
++ Kilimanjaro
+- Atlas
+- Anzi
+= Are 5.895 m.
+? Ce sunt musonii?
++ vânturi care aduc ploi de vară
+- deșerturi
+- munți
+= Bat în sudul și sud-estul Asiei.
+? Unde este deșertul Sahara?
++ în nordul Africii
+- în Asia
+- în America
+= Este cel mai mare deșert cald.

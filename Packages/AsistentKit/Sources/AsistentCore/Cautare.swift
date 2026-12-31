@@ -21,6 +21,8 @@ public final class Cautare {
     /// Sub acest scor aplicația spune „Nu am informația asta”. Ales pe setul de test (vezi Evaluare/).
     public var prag = 0.62
 
+    static let putereFundal = Float(ProcessInfo.processInfo.environment["PF"] ?? "") ?? 1
+
     public init(_ p: [Pachet] = []) { pune(p) }
 
     /// Pachetele de noutăți ascund în celelalte documentele pe care le înlocuiesc.
@@ -99,6 +101,7 @@ public final class Cautare {
         let n = Double(max(1, pachete.reduce(0) { $0 + $1.pasaje }))
         // „pentru luni”, „de marți”: o zi anume, nu lunile anului
         let norm = Text.cuvinte(q), zile = Set(zip(norm, norm.dropFirst()).filter { ["pentru", "pe", "de"].contains($0.0) && Text.zile.contains($0.1) }.map(\.1))
+        let fundal = pachete.first { !$0.fundal.isEmpty }?.fundal ?? [:]
         var r: [Termen] = [], corecturi: [String: String] = [:], vazute = Set<String>()
         for w in cuv.prefix(16) {
             let forme = Text.variante(w)
@@ -110,6 +113,8 @@ public final class Cautare {
             let ru = rude(forme[0], forme) + (Text.sinonime[forme[0]] ?? []).filter { !forme.contains($0) }.map { ($0, df($0)) }.filter { $0.1 > 0 }
             let tot = total + ru.reduce(0) { $0 + $1.1 }
             var idf = log(1 + (n - min(Double(tot), n) + 0.5) / (Double(tot) + 0.5))
+            // un cuvânt obișnuit în limbă („se întâmplă”) nu e un termen rar doar pentru că lecțiile nu îl folosesc
+            if let f = forme.compactMap({ fundal[$0] }).min() { idf = min(idf, Double(pow(f, Cautare.putereFundal)) * log(1 + n)) }
             if Text.usoare.contains(w) { idf *= 0.35 }
             if nume.contains(w) { idf = max(idf, 0.6 * log(1 + n)) }
             r.append(Termen(forme: cu.map(\.0), rude: ru.map(\.0), idf: idf, df: tot, original: w, nume: nume.contains(w), corectat: corecturi[w] != nil))
@@ -198,6 +203,10 @@ public final class Cautare {
         let maxim = termeni.filter { $0.df > 0 }.map(\.idf).max() ?? 0
         let subiect = maxim > 0 && termeni.contains { t in t.df > 0 && !t.corectat && t.idf > 0.8 * maxim && t.forme.contains { titlu.contains($0) || cap.contains($0) } }
         let total = subiect ? total - 0.5 * termeni.reduce(0) { $0 + ($1.df == 0 && !$1.nume && $1.forme != ["\u{1}"] ? $1.idf : 0) } : total
+        // Un pasaj de enciclopedie adună ușor cuvinte fără legătură între ele (enumerări, liste de evenimente),
+        // așa că acolo contează doar cele aflate în aceeași fereastră scurtă, plus titlul.
+        let articol = p.fisa.tip == .articol
+        if articol { poz = Cautare.fereastra(poz, termeni, 28) }
         var acop = 0.0, putere = 0.0, inTitlu = 0.0, inCap = 0.0
         var pozitii: [(Int, Int)] = []
         let lung = Double(corp.count)
@@ -238,7 +247,28 @@ public final class Cautare {
         // începutul documentului definește de obicei subiectul
         let inceput = p.nr == 0 ? 0.05 : 0
         // acoperirea decide relevanța; restul doar ordonează
-        let scor = acop * (0.70 + 0.22 * apropiere + 0.16 * putere + 0.20 * inTitlu * titluAcoperit + 0.10 * titluAcoperit + inceput + prioritate)
+        var masura = 1.0
+        if articol {
+            // paginile de ani și de zile („1973”, „4 septembrie”) răspund doar când sunt cerute
+            let calendar = titluLista.first.map { $0.allSatisfy(\.isNumber) } ?? false
+            if calendar { masura = titluAcoperit == 1 ? 1 : 0.62 }
+            else if !subiect && inTitlu < 0.3 { masura = acop >= 0.93 && apropiere >= 0.85 ? 0.9 : 0.66 }   // articolul e despre altceva
+        }
+        let scor = masura * acop * (0.70 + 0.22 * apropiere + 0.16 * putere + 0.20 * inTitlu * titluAcoperit + 0.10 * titluAcoperit + inceput + prioritate)
         return Gasit(pasaj: p, scor: scor, acoperire: acop)
+    }
+
+    /// Păstrează doar aparițiile din fereastra de `n` cuvinte care acoperă cel mai mult din întrebare.
+    static func fereastra(_ poz: [String: [Int]], _ termeni: [Termen], _ n: Int) -> [String: [Int]] {
+        var toate: [(Int, Int)] = []
+        for (k, t) in termeni.enumerated() { for f in t.forme + t.rude { for i in poz[f] ?? [] { toate.append((i, k)) } } }
+        toate.sort { $0.0 < $1.0 }
+        var cel = -1.0, de = 0
+        for (a, x) in toate.enumerated() {
+            var vazut: Set<Int> = [], s = 0.0, b = a
+            while b < toate.count, toate[b].0 - x.0 < n { if vazut.insert(toate[b].1).inserted { s += termeni[toate[b].1].idf }; b += 1 }
+            if s > cel { cel = s; de = x.0 }
+        }
+        return poz.mapValues { $0.filter { $0 >= de && $0 < de + n } }
     }
 }

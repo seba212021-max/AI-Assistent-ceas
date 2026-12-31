@@ -2,7 +2,7 @@
 @clasa X
 @capitol Limbă și comunicare corectă
 # Greșeli frecvente de exprimare
-@cuvinte pleonasm, tautologie, cacofonie, anacolut, dezacord, paronime, exprimare corectă, ortografie, ortoepie
+@cuvinte pleonasm, tautologie, cacofonie, anacolut, dezacord, paronime, exprimare corectă, ortografie, ortoepie, corect, greșit, care pe care, decât doar, barbarism, DOOM, datorită, cum se spune
 ## Pe scurt
 Cele mai frecvente greșeli sunt pleonasmul, cacofonia, dezacordul, anacolutul și confuzia paronimelor. Ele se corectează prin eliminarea cuvântului în plus sau prin refacerea acordului.
 ## Definiții
@@ -46,7 +46,7 @@ Folosirea lui „ca și” ca să evităm o cacofonie: „ca și profesor” est
 - antonime
 = A investi bani; a învesti pe cineva într-o funcție.
 # Scrierea corectă cu cratimă și „i”
-@cuvinte ortograme, cratimă, sa sau s-a, la sau l-a, ia sau i-a, nai sau n-ai, copiii, copii, niciun, nici un, fii, fi, vreun, odată, o dată
+@cuvinte ortograme, cratimă, sa sau s-a, la sau l-a, ia sau i-a, nai sau n-ai, copiii, copii, niciun, nici un, fii, fi, vreun, odată, o dată, sau s-au, ia i-a, nai n-ai, va v-a, sa s-a, mai m-ai, la l-a, copii copiii, ortografie, doi i, trei i, liniuță, cum se scrie
 ## Pe scurt
 „S-a” este pronume plus verb auxiliar, „sa” este adjectiv posesiv. „Copii” este nearticulat, „copiii” este articulat. „Fii” se folosește la imperativ și la conjunctiv, „fi” după „a”, „voi” sau „aș”.
 ## Definiții

@@ -2,7 +2,7 @@
 @clasa IX
 @capitol Timpuri și structuri
 # Present simple și present continuous
-@cuvinte engleză, prezent simplu, prezent continuu, timpuri în engleză, he she it s, do does, am is are ing, tenses, verbe de stare
+@cuvinte engleză, prezent simplu, prezent continuu, timpuri în engleză, he she it s, do does, am is are ing, tenses, verbe de stare, prezent, am is are, ing, every day, now, terminația s, gramatică engleză, întrebări, negație
 ## Pe scurt
 Present simple se folosește pentru obiceiuri și adevăruri generale. Present continuous se folosește pentru acțiuni care au loc acum sau în perioada aceasta.
 ## Definiții
@@ -49,7 +49,7 @@ După does verbul nu mai primește -s: Does she like tea?
 - Is + subiect + verb
 = De exemplu: Do you speak English?
 # Past simple și present perfect
-@cuvinte trecut în engleză, prezent perfect, have has, verbe neregulate, ago, yesterday, since, for, already, yet, ever, never, participiu trecut
+@cuvinte trecut în engleză, prezent perfect, have has, verbe neregulate, ago, yesterday, since, for, already, yet, ever, never, participiu trecut, engleză, trecut, did, ed, since for, went gone
 ## Pe scurt
 Past simple arată o acțiune terminată, la un moment precis din trecut. Present perfect leagă trecutul de prezent: contează rezultatul sau experiența, nu momentul.
 ## Definiții
@@ -96,7 +96,7 @@ După did verbul stă la forma I: Did you go?, nu Did you went?
 - writed
 = write, wrote, written.
 # If clauses: propozițiile condiționale
-@cuvinte if clauses, conditionals, zero conditional, first conditional, second conditional, third conditional, condiționale, would, dacă în engleză
+@cuvinte if clauses, conditionals, zero conditional, first conditional, second conditional, third conditional, condiționale, would, dacă în engleză, engleză, dacă, will, conditional, tip 1, tip 2, tip 3, if I were you, had, tipul zero
 ## Pe scurt
 Tipul 1 arată o condiție posibilă în viitor. Tipul 2 arată o situație ireală în prezent. Tipul 3 arată o situație ireală din trecut, care nu mai poate fi schimbată.
 ## Definiții
@@ -138,7 +138,7 @@ La tipul 2 se folosește de regulă were la toate persoanele: If I were you.
 - If I saw him, I would tell him.
 = După if nu se pune will.
 # Passive voice și reported speech
-@cuvinte diateza pasivă, vorbire indirectă, pasiv în engleză, reported speech, by, said that, backshift, concordanța timpurilor
+@cuvinte diateza pasivă, vorbire indirectă, pasiv în engleză, reported speech, by, said that, backshift, concordanța timpurilor, engleză, said told, was made, he said that
 ## Pe scurt
 Diateza pasivă pune în față obiectul acțiunii: verbul be la timpul potrivit plus participiul trecut. Vorbirea indirectă redă spusele cuiva și mută de obicei timpul cu un pas în trecut.
 ## Definiții

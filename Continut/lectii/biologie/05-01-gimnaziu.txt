@@ -1,0 +1,179 @@
+@materie Biologie
+@clasa V
+@capitol Mediul de viață
+# Mediul de viață și adaptările viețuitoarelor
+@cuvinte habitat, pădure, baltă, deșert, cămilă, cactus, urs polar, cameleon, hibernare, migrație, păsări călătoare, factori de mediu, biotic, abiotic, camuflaj
+## Pe scurt
+Viețuitoarele trăiesc într-un mediu cu factori abiotici, ca lumina, apa și temperatura, și factori biotici, adică celelalte viețuitoare. Adaptările le ajută să supraviețuiască: cactusul păstrează apa, ursul polar are blană groasă și un strat gros de grăsime.
+## Definiții
+Habitatul este locul în care trăiește o specie.
+Adaptarea este o trăsătură care ajută viețuitoarea să trăiască în mediul ei.
+Hibernarea este un somn de iarnă, cu temperatura corpului scăzută și consum mic de energie.
+Migrația este deplasarea regulată între două regiuni.
+## Exemplu rezolvat
+De ce pleacă rândunelele toamna?
+Mănâncă insecte zburătoare, care lipsesc iarna.
+Migrează spre Africa și se întorc primăvara.
+## Greșeli frecvente
+Ursul brun are un somn de iarnă ușor, nu o hibernare adâncă precum ariciul.
+Cămila nu ține apă în cocoașă, ci grăsime.
+## Întrebări
+? Ce are cămila în cocoașă?
++ grăsime
+- apă
+- aer
+= Grăsimea este rezervă de energie.
+? Care este un factor abiotic?
++ temperatura
+- prădătorul
+- planta vecină
+= Factorii abiotici sunt nevii.
+? De ce migrează unele păsări?
++ iarna nu mai au hrană
+- le e frică de oameni
+- se joacă
+= Insectele dispar când e frig.
+? Ce este hibernarea?
++ un somn de iarnă cu consum mic de energie
+- o călătorie
+- năpârlirea
+= Ariciul și marmota hibernează.
+? Frunzele cactusului sunt transformate în
++ țepi
+- rădăcini
+- flori
+= Astfel pierde mai puțină apă.
+@clasa VI
+@capitol Plante și animale
+# Organele plantei: rădăcină, tulpină, frunză, floare
+@cuvinte polenizare, sămânță, fruct, stamine, pistil, petale, albine, cum bea apă planta, germinație, transpirație, copac, morcov, cartof, înmulțire
+## Pe scurt
+Rădăcina fixează planta și absoarbe apa cu săruri minerale. Tulpina le transportă și susține frunzele. Frunza face fotosinteza, iar floarea produce fructe și semințe după polenizare și fecundație.
+## Definiții
+Polenizarea este transportul polenului de pe stamine pe pistil, de vânt sau de insecte.
+Germinația este dezvoltarea plantei din sămânță; are nevoie de apă, aer și căldură.
+Transpirația este eliminarea apei sub formă de vapori prin stomatele frunzelor.
+Vasele lemnoase duc apa în sus; vasele liberiene duc hrana făcută în frunze.
+## Exemplu rezolvat
+De ce este nevoie de albine într-o livadă?
+Ele duc polenul de la o floare la alta.
+Fără polenizare, la mulți pomi nu se formează fructe.
+## Greșeli frecvente
+Cartoful este o tulpină subterană (tubercul), iar morcovul este o rădăcină.
+Roșia și castravetele sunt fructe, din punct de vedere botanic.
+## Întrebări
+? Ce este cartoful?
++ o tulpină subterană
+- o rădăcină
+- un fruct
+= Se numește tubercul și are muguri.
+? Ce organ absoarbe apa?
++ rădăcina
+- floarea
+- frunza
+= O face prin perii absorbanți.
+? Ce este polenizarea?
++ transportul polenului pe pistil
+- căderea frunzelor
+- udarea plantei
+= Urmează fecundația.
+? Unde se formează semințele?
++ în fruct
+- în rădăcină
+- în frunză
+= Fructul provine din ovarul florii.
+? De ce are nevoie o sămânță ca să germineze?
++ apă, aer și căldură
+- doar lumină
+- doar pământ
+= Hrana de la început este în sămânță.
+@clasa VII
+@capitol Sănătatea omului
+# Alimentație sănătoasă și igienă
+@cuvinte vitamine, dietă, calorii, proteine, glucide, lipide, fast-food, mic dejun, obezitate, microbi, spălat pe mâini, somn, sport, piramida alimentelor, vitamina C, D
+## Pe scurt
+O alimentație echilibrată conține glucide, lipide, proteine, vitamine, minerale, fibre și apă. Mișcarea, somnul și igiena mâinilor previn multe boli. Glucidele dau energie rapidă, proteinele construiesc corpul, iar lipidele sunt rezervă de energie.
+## Definiții
+Vitaminele sunt substanțe necesare în cantități mici: C se găsește în fructe și legume, D se formează în piele la lumină, A în morcov sub formă de provitamină.
+Caloria alimentară (kcal) măsoară energia din hrană.
+Igiena este ansamblul regulilor care păstrează sănătatea.
+## Formule
+1 g de glucide ≈ 4 kcal; 1 g de proteine ≈ 4 kcal; 1 g de lipide ≈ 9 kcal
+Indicele de masă corporală: IMC = masa (kg)/înălțimea² (m²)
+## Exemplu rezolvat
+Un iaurt are 10 g de glucide, 5 g de proteine și 4 g de lipide. Câte kcal are?
+10·4 + 5·4 + 4·9 = 40 + 20 + 36 = 96 kcal.
+## Greșeli frecvente
+Grăsimile nu trebuie eliminate, corpul are nevoie de ele.
+Antibioticele nu vindecă virozele, pentru că nu acționează asupra virusurilor.
+Informațiile de aici nu înlocuiesc sfatul medicului; la copii, IMC se interpretează după vârstă.
+## Întrebări
+? Ce nutrient construiește mușchii?
++ proteinele
+- fibrele
+- apa
+= Sunt formate din aminoacizi.
+? Unde se găsește multă vitamina C?
++ în citrice și ardei
+- în unt
+- în pâine
+= Lipsa ei produce scorbut.
+? Câte kcal are 1 g de grăsime?
++ 9
+- 4
+- 1
+= De peste două ori mai mult decât glucidele.
+? Asupra cui acționează antibioticele?
++ bacteriilor
+- virusurilor
+- vitaminelor
+= Gripa este produsă de un virus.
+? Ce vitamină se formează în piele la soare?
++ D
+- C
+- B12
+= Ajută la fixarea calciului în oase.
+@clasa VIII
+@capitol Evoluție și mediu
+# Evoluția viețuitoarelor și selecția naturală
+@cuvinte Darwin, fosile, dinozauri, om din maimuță, strămoș comun, specii noi, mutații, supraviețuire, Galapagos, cinteze, dispariția speciilor
+## Pe scurt
+Speciile se schimbă în timp. Darwin a explicat evoluția prin selecție naturală: indivizii cu trăsături mai potrivite mediului supraviețuiesc și lasă mai mulți urmași. Fosilele, anatomia comparată și ADN-ul sunt dovezi ale evoluției.
+## Definiții
+Selecția naturală este supraviețuirea și înmulțirea mai mare a indivizilor mai bine adaptați.
+Fosila este o rămășiță sau o urmă păstrată a unei viețuitoare din trecut.
+Mutația este o modificare a materialului genetic și este o sursă de diversitate.
+Specia dispărută nu mai are niciun individ în viață.
+## Exemplu rezolvat
+De ce apar bacterii rezistente la antibiotice?
+Antibioticul omoară bacteriile sensibile, iar cele rezistente rămân.
+Ele se înmulțesc și rezistența devine frecventă: selecție naturală.
+## Greșeli frecvente
+Omul nu provine din maimuțele de azi; are cu ele strămoși comuni.
+Indivizii nu evoluează în timpul vieții, evoluează populațiile.
+## Întrebări
+? Cine a scris „Originea speciilor”?
++ Charles Darwin
+- Gregor Mendel
+- Louis Pasteur
+= Cartea a apărut în 1859.
+? Ce este o fosilă?
++ o urmă păstrată a unei viețuitoare din trecut
+- o rocă vulcanică
+- o specie nouă
+= Este o dovadă a evoluției.
+? Ce relație are omul cu cimpanzeul?
++ au un strămoș comun
+- omul provine din cimpanzeu
+- niciuna
+= Liniile lor s-au despărțit acum câteva milioane de ani.
+? Ce evoluează?
++ populațiile
+- un singur individ
+- rocile
+= Schimbarea se vede de-a lungul generațiilor.
+? Care este sursa trăsăturilor noi?
++ mutațiile
+- dorința animalului
+- hrana
+= Selecția păstrează mutațiile folositoare.

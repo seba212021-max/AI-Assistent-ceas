@@ -2,7 +2,7 @@
 @clasa XII
 @capitol Termochimie și cinetică
 # Termochimie: reacții exoterme și endoterme
-@cuvinte entalpie, legea lui Hess, căldură de reacție, putere calorică, exotermă, endotermă, combustibili, delta H
+@cuvinte entalpie, legea lui Hess, căldură de reacție, putere calorică, exotermă, endotermă, combustibili, delta H, căldură, ardere, foc, exoterm, endoterm, Hess, energie, kJ, încălzește, răcește, combustibil, gaz metan
 ## Pe scurt
 Reacțiile exoterme cedează căldură și au ΔH negativ. Reacțiile endoterme absorb căldură și au ΔH pozitiv. Legea lui Hess spune că efectul termic depinde doar de starea inițială și de cea finală.
 ## Definiții
@@ -46,7 +46,7 @@ Entalpia de formare a substanțelor simple în starea stabilă este 0.
 - de ardere
 = De exemplu descompunerea carbonatului de calciu.
 # Viteza de reacție și echilibrul chimic
-@cuvinte cinetică, catalizator, energie de activare, Le Châtelier, constanta de echilibru, legea vitezei, inhibitor, echilibru
+@cuvinte cinetică, catalizator, energie de activare, Le Châtelier, constanta de echilibru, legea vitezei, inhibitor, echilibru, frigider, mâncare stricată, se strică, temperatură, rece, repede, încet, concentrație, enzime, reacție rapidă, ruginire, suprafață de contact
 ## Pe scurt
 Viteza de reacție arată cât de repede se consumă reactanții. Ea crește cu temperatura, concentrația, suprafața de contact și în prezența catalizatorilor. La echilibru, reacția directă și cea inversă au aceeași viteză.
 ## Definiții

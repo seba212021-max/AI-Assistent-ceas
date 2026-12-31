@@ -1,0 +1,238 @@
+@materie Matematică
+@clasa VII
+@capitol Algebră
+# Radicali și medii
+@cuvinte rădăcină pătrată, radical din, medie aritmetică, medie geometrică, medie ponderată, media notelor, scot factorul de sub radical, pătrat perfect
+## Pe scurt
+Radicalul unui număr pozitiv a este numărul pozitiv al cărui pătrat este a. Un factor pătrat perfect iese de sub radical: √12 = 2√3. Media aritmetică a două numere este semisuma lor, iar media geometrică este radicalul produsului.
+## Definiții
+Pătratul perfect este pătratul unui număr natural: 1, 4, 9, 16, 25.
+Numerele iraționale, ca √2, au o infinitate de zecimale care nu se repetă periodic.
+Media ponderată ține cont de pondere, adică de câte ori contează fiecare valoare.
+## Formule
+√(a·b) = √a·√b
+√(a²) = |a|
+Media aritmetică: (a + b)/2
+Media geometrică: √(a·b)
+Media ponderată: (a·p + b·q)/(p + q)
+## Exemplu rezolvat
+Calculează √18 + √8.
+√18 = 3√2 și √8 = 2√2.
+Suma este 5√2.
+## Greșeli frecvente
+√(9 + 16) este 5, nu 3 + 4 = 7.
+√(-4) nu există în numerele reale.
+## Întrebări
+? Cât este √50?
++ 5√2
+- 25√2
+- 10√5
+= 50 = 25·2.
+? Media geometrică a lui 4 și 9 este
++ 6
+- 6,5
+- 36
+= √36 = 6.
+? Media notelor 7, 8 și 9 este
++ 8
+- 24
+- 7,5
+= 24 : 3.
+? Care număr este irațional?
++ √3
+- √9
+- 0,5
+= 3 nu este pătrat perfect.
+? Cât este √((-5)²)?
++ 5
+- -5
+- 25
+= Radicalul este mereu pozitiv.
+# Ecuația de gradul I și sisteme de două ecuații
+@cuvinte necunoscută, x, trec în partea cealaltă, rezolv ecuația, metoda substituției, metoda reducerii, probleme cu ecuații, aflu numărul, vârste
+## Pe scurt
+Ecuația ax + b = 0, cu a ≠ 0, are soluția x = -b/a. Un termen trecut în cealaltă parte a egalului își schimbă semnul. Un sistem de două ecuații se rezolvă prin substituție sau prin reducere.
+## Definiții
+Soluția este valoarea necunoscutei care face egalitatea adevărată.
+Metoda substituției: se află o necunoscută dintr-o ecuație și se înlocuiește în cealaltă.
+Metoda reducerii: se înmulțesc ecuațiile astfel încât, prin adunare, să dispară o necunoscută.
+## Formule
+ax + b = 0 ⇒ x = -b/a
+## Exemplu rezolvat
+Rezolvă sistemul x + y = 10 și x - y = 4.
+Prin adunare: 2x = 14, deci x = 7.
+y = 10 - 7 = 3.
+## Greșeli frecvente
+La împărțirea cu un coeficient negativ se schimbă semnul rezultatului.
+Soluția sistemului este o pereche, nu un singur număr.
+## Întrebări
+? Soluția ecuației 2x + 6 = 0 este
++ -3
+- 3
+- -12
+= 2x = -6.
+? Rezolvă 3x - 5 = 10.
++ 5
+- 15
+- 5/3
+= 3x = 15.
+? Suma a două numere este 12, diferența 2. Cel mai mare este
++ 7
+- 5
+- 10
+= 2x = 14.
+? Ce metodă adună ecuațiile ca să dispară o necunoscută?
++ reducerea
+- substituția
+- factorul comun
+= Coeficienții trebuie să fie opuși.
+? Ion are 3x ani, iar x = 4. Câți ani are?
++ 12
+- 7
+- 34
+= 3·4.
+@capitol Geometrie
+# Patrulatere și arii
+@cuvinte pătrat, dreptunghi, romb, paralelogram, trapez, perimetru, suprafață, arie, aria triunghiului, diagonale, câți metri pătrați, teren, cameră, gresie
+## Pe scurt
+Aria dreptunghiului este L·l, a pătratului l², a triunghiului b·h/2, a paralelogramului b·h, a rombului d1·d2/2, iar a trapezului (B + b)·h/2. Perimetrul este suma laturilor.
+## Definiții
+Paralelogramul are laturile opuse paralele și egale, iar diagonalele se înjumătățesc.
+Dreptunghiul este paralelogramul cu un unghi drept; diagonalele lui sunt egale.
+Rombul este paralelogramul cu toate laturile egale; diagonalele lui sunt perpendiculare.
+Trapezul are exact două laturi paralele, numite baze.
+## Formule
+Pătrat: A = l², P = 4l, d = l√2
+Dreptunghi: A = L·l, P = 2(L + l)
+Triunghi: A = b·h/2
+Triunghi echilateral: A = l²√3/4
+Paralelogram: A = b·h
+Romb: A = d1·d2/2
+Trapez: A = (B + b)·h/2; linia mijlocie: (B + b)/2
+## Exemplu rezolvat
+Un trapez are bazele de 10 cm și 6 cm și înălțimea de 4 cm.
+A = (10 + 6)·4/2 = 32 cm².
+## Greșeli frecvente
+Înălțimea paralelogramului nu este latura oblică.
+Aria se măsoară în unități pătrate, perimetrul în unități de lungime.
+## Întrebări
+? Aria unui pătrat cu perimetrul de 20 cm este
++ 25 cm²
+- 20 cm²
+- 100 cm²
+= Latura este 5 cm.
+? Un triunghi cu baza 8 și înălțimea 5 are aria
++ 20
+- 40
+- 13
+= 8·5/2.
+? Care patrulater are diagonalele perpendiculare?
++ rombul
+- dreptunghiul oarecare
+- paralelogramul oarecare
+= La romb diagonalele sunt și bisectoare.
+? Un romb cu diagonalele 6 și 8 are aria
++ 24
+- 48
+- 14
+= 6·8/2.
+? Linia mijlocie a trapezului cu bazele 4 și 10 este
++ 7
+- 14
+- 6
+= Semisuma bazelor.
+# Teorema lui Pitagora și teorema lui Thales
+@cuvinte triunghi dreptunghic, ipotenuză, catetă, asemănare, scară sprijinită de zid, teorema înălțimii, teorema catetei, sinus, cosinus, tangentă, paralele, 3 4 5
+## Pe scurt
+Într-un triunghi dreptunghic, pătratul ipotenuzei este suma pătratelor catetelor: a² = b² + c². Teorema lui Thales spune că o paralelă la o latură a triunghiului împarte celelalte două laturi în segmente proporționale.
+## Definiții
+Ipotenuza este latura opusă unghiului drept și este cea mai lungă.
+Catetele sunt laturile care formează unghiul drept.
+Triunghiurile asemenea au unghiurile egale și laturile proporționale.
+Reciproca teoremei lui Pitagora: dacă a² = b² + c², triunghiul este dreptunghic.
+## Formule
+Pitagora: a² = b² + c²
+Teorema înălțimii: h² = m·n
+Teorema catetei: b² = a·m
+Înălțimea din unghiul drept: h = b·c/a
+sin = cateta opusă/ipotenuză; cos = cateta alăturată/ipotenuză; tg = opusă/alăturată
+Cateta opusă unghiului de 30° este jumătate din ipotenuză
+## Exemplu rezolvat
+O scară de 5 m se sprijină de un zid, cu piciorul la 3 m de zid. La ce înălțime ajunge?
+h² = 5² - 3² = 25 - 9 = 16.
+h = 4 m.
+## Greșeli frecvente
+Pentru o catetă se scade: b² = a² - c².
+Teorema lui Pitagora se aplică doar în triunghiuri dreptunghice.
+## Întrebări
+? Catetele sunt 6 și 8. Ipotenuza este
++ 10
+- 14
+- 100
+= 36 + 64 = 100.
+? Ipotenuza este 13, o catetă 5. Cealaltă este
++ 12
+- 8
+- 18
+= 169 - 25 = 144.
+? Ce triunghi are laturile 9, 12, 15?
++ dreptunghic
+- echilateral
+- isoscel
+= 81 + 144 = 225.
+? Cateta opusă unghiului de 30°, când ipotenuza este 10, are
++ 5
+- 10√3
+- 20
+= Este jumătate din ipotenuză.
+? Ce spune teorema lui Thales?
++ paralela la o latură formează segmente proporționale
+- suma unghiurilor este 180°
+- medianele sunt egale
+= Este baza asemănării triunghiurilor.
+# Cercul: lungime, arie, unghiuri
+@cuvinte rază, diametru, pi, circumferință, coardă, arc, tangentă, unghi la centru, unghi înscris, disc, roată, pizza, sector de cerc
+## Pe scurt
+Lungimea cercului este 2πr, iar aria discului este πr². Unghiul la centru are măsura arcului lui, iar unghiul înscris are jumătate din măsura arcului.
+## Definiții
+Raza unește centrul cu un punct de pe cerc; diametrul este dublul razei.
+Coarda unește două puncte de pe cerc; cea mai lungă coardă este diametrul.
+Tangenta atinge cercul într-un singur punct și este perpendiculară pe raza dusă în acel punct.
+π este raportul dintre lungimea cercului și diametru, aproximativ 3,14.
+## Formule
+L = 2πr
+A = πr²
+Arcul de n grade: 2πr·n/360
+Sectorul de n grade: πr²·n/360
+## Exemplu rezolvat
+O roată are diametrul de 70 cm. Ce distanță parcurge la o rotație?
+L = π·70 ≈ 3,14·70 ≈ 219,8 cm, adică aproximativ 2,2 m.
+## Greșeli frecvente
+Aria folosește raza la pătrat, nu diametrul.
+Unghiul înscris într-un semicerc are 90°, nu 180°.
+## Întrebări
+? Aria discului cu raza 3 este
++ 9π
+- 6π
+- 3π
+= π·3².
+? Lungimea cercului cu diametrul 10 este
++ 10π
+- 20π
+- 25π
+= 2π·5.
+? Un unghi înscris pe un arc de 80° are
++ 40°
+- 80°
+- 160°
+= Este jumătate din arc.
+? Cum este tangenta față de raza dusă în punctul de contact?
++ perpendiculară
+- paralelă
+- egală
+= Formează un unghi de 90°.
+? Cea mai lungă coardă a unui cerc este
++ diametrul
+- raza
+- tangenta
+= Trece prin centru.

@@ -2,7 +2,7 @@
 @clasa IX
 @capitol Antichitatea și Evul Mediu
 # Civilizația greacă și democrația ateniană
-@cuvinte Atena, Sparta, polis, Pericle, Clistene, Solon, ecclesia, ostracism, războaiele medice, războiul peloponesiac, Alexandru cel Mare, elenism, Grecia antică
+@cuvinte Atena, Sparta, polis, Pericle, Clistene, Solon, ecclesia, ostracism, războaiele medice, războiul peloponesiac, Alexandru cel Mare, elenism, Grecia antică, Partenon, zei, Zeus, Olimp, jocuri olimpice, Socrate, Marathon, democrație, ostracizare, Troia, sclavi
 ## Pe scurt
 Grecia antică era împărțită în orașe-state, numite polisuri. La Atena s-a format democrația, în care cetățenii votau legile în adunare. Femeile, sclavii și străinii nu aveau drepturi politice.
 ## Definiții
@@ -52,7 +52,7 @@ Grecia antică nu a fost un singur stat.
 - democrația modernă
 = Perioada se numește elenistică.
 # Roma antică: republică și imperiu
-@cuvinte Iulius Cezar, Octavian Augustus, senat, consuli, patricieni, plebei, războaiele punice, Cartagina, Hannibal, căderea Imperiului Roman, drept roman, Imperiul Roman
+@cuvinte Iulius Cezar, Octavian Augustus, senat, consuli, patricieni, plebei, războaiele punice, Cartagina, Hannibal, căderea Imperiului Roman, drept roman, Imperiul Roman, Cezar, Augustus, gladiatori, Colosseum, Romulus, Remus, legiuni, Hanibal, căderea Romei, 476, împărați, Nero
 ## Pe scurt
 Roma a fost pe rând regat, republică și imperiu. În republică, puterea era împărțită între magistrați, Senat și adunări. Octavian Augustus a devenit primul împărat în anul 27 î.Hr. Imperiul de Apus a căzut în 476.
 ## Definiții
@@ -104,7 +104,7 @@ Imperiul de Răsărit, numit bizantin, a continuat până în 1453.
 - zece
 = Erau aleși pentru un an.
 # Feudalismul și Evul Mediu
-@cuvinte vasal, senior, feud, cavaler, Carol cel Mare, cruciade, biserică, marea schismă, Bizanț, Constantinopol, ciuma neagră, Evul Mediu
+@cuvinte vasal, senior, feud, cavaler, Carol cel Mare, cruciade, biserică, marea schismă, Bizanț, Constantinopol, ciuma neagră, Evul Mediu, cavaleri, castel, țărani, ciumă, papă, iobagi, regi, breaslă, Magna Charta, Inchiziție, turnir
 ## Pe scurt
 Evul Mediu este perioada dintre căderea Imperiului Roman de Apus, în 476, și sfârșitul secolului al XV-lea. Societatea feudală se baza pe relația dintre senior și vasal și pe munca țăranilor. Biserica avea un rol foarte important.
 ## Definiții

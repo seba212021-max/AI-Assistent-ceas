@@ -1,0 +1,255 @@
+@materie Limba și literatura română
+@clasa V
+@capitol Gramatică
+# Substantivul: gen, număr, caz, articol
+@cuvinte nume, comun, propriu, masculin, feminin, neutru, singular, plural, nominativ, acuzativ, genitiv, dativ, vocativ, articol hotărât, nehotărât, declinare, părți de vorbire, cazurile, un doi, o două
+## Pe scurt
+Substantivul denumește ființe, lucruri, fenomene sau însușiri. Are gen (masculin, feminin, neutru), număr (singular, plural) și caz. Cele cinci cazuri sunt nominativ, acuzativ, dativ, genitiv și vocativ.
+## Definiții
+Substantivul comun denumește obiecte de același fel; cel propriu denumește un anumit obiect și se scrie cu majusculă.
+Nominativ: cine? ce? Acuzativ: pe cine? ce? Dativ: cui? Genitiv: al, a, ai, ale cui? Vocativ: o strigare.
+Articolul hotărât se lipește de substantiv: elevul, casa. Articolul nehotărât stă înainte: un elev, o casă.
+## Exemplu rezolvat
+Analizează substantivul din „Cartea elevului este nouă”: elevului.
+Întrebare: a cui este cartea? A elevului.
+Substantiv comun, masculin, singular, articulat hotărât, cazul genitiv, funcția de atribut.
+## Greșeli frecvente
+Dativul și genitivul au adesea aceeași formă; întrebarea le deosebește: „Dau elevului” (cui?) este dativ.
+Substantivele neutre se numără un, două: un scaun, două scaune.
+## Întrebări
+? Ce gen are „tablou”?
++ neutru
+- masculin
+- feminin
+= Un tablou, două tablouri.
+? Ce caz răspunde la întrebarea „cui?”
++ dativul
+- genitivul
+- acuzativul
+= De exemplu: ofer mamei.
+? În „o carte”, cuvântul „o” este
++ articol nehotărât
+- articol hotărât
+- pronume
+= Articolul hotărât ar fi „cartea”.
+? Care este un substantiv propriu?
++ Dunărea
+- râul
+- apa
+= Se scrie cu majusculă.
+? „Copii, veniți!” conține un substantiv în
++ vocativ
+- nominativ
+- dativ
+= Este o chemare.
+# Verbul: moduri, timpuri, conjugări
+@cuvinte indicativ, conjunctiv, condițional, imperativ, infinitiv, gerunziu, participiu, supin, prezent, imperfect, perfect simplu, perfect compus, mai mult ca perfect, viitor, conjugarea, acțiune, să fac, aș face, diateză
+## Pe scurt
+Verbul exprimă acțiunea, starea sau existența. Modurile personale sunt indicativul, conjunctivul, condițional-optativul și imperativul. Modurile nepersonale sunt infinitivul, gerunziul, participiul și supinul.
+## Definiții
+Indicativul arată o acțiune sigură: merg, mergeam, am mers.
+Conjunctivul are marca „să”: să merg. Condiționalul arată o dorință sau o condiție: aș merge. Imperativul exprimă un ordin sau un îndemn: mergi!
+Conjugările după infinitiv: I în -a (a lucra), a II-a în -ea (a vedea), a III-a în -e (a merge), a IV-a în -i sau -î (a citi, a coborî).
+Timpurile indicativului: prezent, imperfect, perfect simplu, perfect compus, mai-mult-ca-perfect, viitor.
+## Exemplu rezolvat
+Analizează „citiseră” din „Ei citiseră cartea”.
+Verb de conjugarea a IV-a, modul indicativ, timpul mai-mult-ca-perfect, persoana a III-a, plural.
+Funcția: predicat verbal.
+## Greșeli frecvente
+„A fi” și „a avea” sunt și verbe auxiliare: în „am mers”, „am” ajută la formarea perfectului compus.
+Imperativul negativ, singular, se face cu infinitivul: nu face!, nu zice!, nu fi!
+## Întrebări
+? Ce mod este „aș citi”?
++ condițional-optativ
+- conjunctiv
+- indicativ
+= Arată o dorință sau o condiție.
+? Ce timp este „mergeam”?
++ imperfect
+- perfect compus
+- prezent
+= Arată o acțiune neterminată în trecut.
+? Ce mod este „citind”?
++ gerunziu
+- infinitiv
+- participiu
+= Are terminația -ind sau -ând.
+? De ce conjugare este „a vedea”?
++ a II-a
+- a III-a
+- I
+= Se termină în -ea.
+? Forma corectă este
++ nu fi trist!
+- nu fii trist!
+- nu fiii trist!
+= Imperativul negativ folosește infinitivul „fi”.
+@clasa VI
+# Adjectivul, pronumele și numeralul
+@cuvinte grade de comparație, comparativ, superlativ, foarte, cel mai, pronume personal, reflexiv, posesiv, demonstrativ, cardinal, ordinal, meu, acesta, însușire, frumos
+## Pe scurt
+Adjectivul arată o însușire și se acordă cu substantivul în gen, număr și caz. Pronumele ține locul unui substantiv. Numeralul exprimă un număr sau o ordine.
+## Definiții
+Gradele de comparație: pozitiv (înalt), comparativ (mai înalt, mai puțin înalt, la fel de înalt), superlativ relativ (cel mai înalt), superlativ absolut (foarte înalt).
+Pronume personal: eu, tu, el. Reflexiv: se, își. Posesiv: al meu. Demonstrativ: acesta, acela. Interogativ: cine? care?
+Numeral cardinal: trei. Numeral ordinal: al treilea.
+## Exemplu rezolvat
+„Acest elev este mai atent decât acela.”
+„Acest” însoțește un substantiv: adjectiv pronominal demonstrativ.
+„Acela” ține locul substantivului: pronume demonstrativ.
+„Mai atent”: adjectiv la gradul comparativ de superioritate.
+## Greșeli frecvente
+Unele adjective nu au grade de comparație: superior, optim, unic, perfect.
+„Un” poate fi articol sau numeral; este numeral când se opune lui doi.
+## Întrebări
+? „Foarte frumos” este la gradul
++ superlativ absolut
+- superlativ relativ
+- comparativ
+= „Cel mai frumos” este superlativ relativ.
+? În „al meu este nou”, „al meu” este
++ pronume posesiv
+- adjectiv
+- numeral
+= Ține locul obiectului posedat.
+? „Al cincilea” este numeral
++ ordinal
+- cardinal
+- colectiv
+= Arată ordinea.
+? Ce adjectiv nu are grade de comparație?
++ optim
+- bun
+- mare
+= Înseamnă deja „cel mai bun”.
+? Adjectivul se acordă cu substantivul în
++ gen, număr și caz
+- doar gen
+- persoană
+= De exemplu: fete frumoase.
+@clasa VII
+# Părți de propoziție: subiect, predicat, atribut, complement
+@cuvinte sintaxă, analiză sintactică, propoziție, funcție sintactică, nume predicativ, complement direct, indirect, circumstanțial, de loc, de timp, de mod, subiect inclus, subînțeles, acord
+## Pe scurt
+Subiectul arată cine face acțiunea, iar predicatul arată ce face subiectul. Atributul determină un substantiv, iar complementul determină un verb. Circumstanțialele arată locul, timpul sau modul.
+## Definiții
+Predicatul verbal este un verb la un mod personal; predicatul nominal are verbul copulativ „a fi” și un nume predicativ.
+Subiectul subînțeles se deduce din context; subiectul inclus se deduce din terminația verbului (eu, tu, noi, voi).
+Complementul direct răspunde la „pe cine? ce?”, iar cel indirect, de obicei, la „cui?”.
+Circumstanțialul de loc: unde? De timp: când? De mod: cum?
+## Exemplu rezolvat
+„Fratele meu citește seara o carte bună.”
+Fratele: subiect. Meu: atribut. Citește: predicat verbal.
+Seara: circumstanțial de timp. O carte: complement direct. Bună: atribut.
+## Greșeli frecvente
+„Este medic” este predicat nominal, iar „este acasă” este predicat verbal, pentru că „este” înseamnă „se află”.
+Între subiect și predicat nu se pune virgulă.
+## Întrebări
+? În „Ana cântă”, „cântă” este
++ predicat verbal
+- subiect
+- atribut
+= Este verb la mod personal.
+? „Medic” din „El este medic” este
++ nume predicativ
+- complement direct
+- subiect
+= Face parte din predicatul nominal.
+? Ce determină atributul?
++ un substantiv
+- un verb
+- un adverb
+= Răspunde la „care? ce fel de? al cui?”.
+? „Unde?” este întrebarea pentru
++ circumstanțialul de loc
+- complementul direct
+- subiect
+= De exemplu: merg la școală.
+? În „Am plecat”, subiectul este
++ inclus
+- exprimat
+- lipsește complet
+= Terminația și auxiliarul arată „eu” sau „noi”, după context.
+@clasa VIII
+# Fraza: propoziții principale și subordonate
+@cuvinte propoziție subordonată, regentă, conjuncție, coordonare, subordonare, câte propoziții, atributivă, completivă, cauzală, scopul, condițională, predicate, elemente de relație, juxtapunere
+## Pe scurt
+Fraza este formată din două sau mai multe propoziții. Numărul propozițiilor este egal cu numărul predicatelor. Propoziția principală are înțeles de sine stătător, iar subordonata depinde de alta, numită regentă.
+## Definiții
+Coordonarea leagă propoziții de același fel: și, dar, sau, deci sau prin virgulă (juxtapunere).
+Subordonarea leagă o propoziție de regenta ei: că, să, dacă, care, când, unde, pentru că.
+Subordonata atributivă determină un substantiv: cartea pe care o citesc.
+Subordonata cauzală arată cauza: pentru că plouă; cea finală arată scopul: ca să învețe.
+## Exemplu rezolvat
+„Știu/1 că ai dreptate/2, dar nu recunosc/3.”
+Propoziția 1: principală. Propoziția 2: subordonată completivă directă. Propoziția 3: principală, coordonată cu 1.
+Elemente de relație: „că” și „dar”.
+## Greșeli frecvente
+Verbele la moduri nepersonale nu formează propoziții: „începe a ploua” are un singur predicat.
+Subordonata atributivă se leagă de un substantiv, nu de un verb.
+## Întrebări
+? Câte propoziții are „Vreau să plec când vine Ion”?
++ 3
+- 2
+- 1
+= Predicate: vreau, să plec, vine.
+? Ce arată subordonata cauzală?
++ cauza
+- scopul
+- locul
+= Răspunde la „din ce cauză?”.
+? „Pe care” introduce de obicei o
++ atributivă
+- cauzală
+- condițională
+= Determină un substantiv.
+? Conjuncția „dar” exprimă
++ coordonare
+- subordonare
+- comparație
+= Este coordonare adversativă.
+? Cum afli numărul propozițiilor?
++ numeri predicatele
+- numeri virgulele
+- numeri substantivele
+= Fiecare propoziție are un predicat.
+@capitol Evaluarea Națională
+# Cum arată Evaluarea Națională la română
+@cuvinte EN, examen clasa a VIII-a, compunere, rezumat, text narativ, text argumentativ, subiecte, notă, timp, redactare, admitere liceu
+## Pe scurt
+Proba de română de la Evaluarea Națională durează 2 ore. Conține întrebări pe baza a două texte, exerciții de limbă și o compunere. Se acordă 10 puncte din oficiu, iar redactarea se punctează separat.
+## Definiții
+Textul narativ povestește întâmplări; cel descriptiv prezintă trăsături; cel argumentativ susține o opinie.
+Rezumatul păstrează ideile principale, la persoana a III-a, fără dialog și fără păreri personale.
+## Exemplu rezolvat
+Planul unei argumentări: opinia („Consider că...”), două argumente („în primul rând”, „în al doilea rând”) cu exemple din text, concluzia („în concluzie”).
+## Greșeli frecvente
+Citatele se pun între ghilimele, iar răspunsurile se dau în enunțuri complete când se cere.
+Depășirea sau nerespectarea numărului de cuvinte poate scădea punctajul.
+Structura se poate schimba: verifică modelul publicat de Ministerul Educației pentru anul tău.
+## Întrebări
+? Cât durează proba?
++ 2 ore
+- 3 ore
+- 1 oră
+= La fel ca la matematică.
+? La ce persoană se scrie rezumatul?
++ a III-a
+- I
+- a II-a
+= Nu conține opinii.
+? Cu ce începe o argumentare?
++ cu opinia
+- cu concluzia
+- cu un dialog
+= Apoi urmează argumentele.
+? Ce fel de text povestește întâmplări?
++ narativ
+- descriptiv
+- argumentativ
+= Are personaje și acțiune.
+? Câte puncte sunt din oficiu?
++ 10
+- 0
+- 30
+= Nota maximă corespunde la 100 de puncte.

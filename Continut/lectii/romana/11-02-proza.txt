@@ -2,7 +2,7 @@
 @clasa XI
 @capitol Proza
 # Liviu Rebreanu: „Ion”
-@cuvinte Rebreanu, Ion, glasul pământului, glasul iubirii, Ana, Florica, Vasile Baciu, George Bulbuc, roman realist, roman obiectiv, Pripas
+@cuvinte Rebreanu, Ion, glasul pământului, glasul iubirii, Ana, Florica, Vasile Baciu, George Bulbuc, roman realist, roman obiectiv, Pripas, pământ, țăran, hora, Glanetașu, sapă, moare
 ## Pe scurt
 „Ion”, publicat în 1920, este un roman realist și obiectiv despre viața satului ardelean la începutul secolului al XX-lea. Ion, un țăran sărac, o seduce pe Ana ca să obțină pământul tatălui ei. După ce are pământul, se întoarce la Florica și este ucis de George Bulbuc.
 ## Definiții
@@ -44,7 +44,7 @@ Titus Herdelea nu este fratele lui Ion, ci fiul învățătorului.
 - personaj-narator
 = Povestește la persoana a III-a.
 # Camil Petrescu: „Ultima noapte de dragoste, întâia noapte de război”
-@cuvinte Camil Petrescu, Ștefan Gheorghidiu, Ela, roman modern, psihologic, subiectiv, gelozie, jurnal, persoana întâi, Proust
+@cuvinte Camil Petrescu, Ștefan Gheorghidiu, Ela, roman modern, psihologic, subiectiv, gelozie, jurnal, persoana întâi, Proust, război, front, moștenire, unchiul Tache, inadaptat, intelectual, Dâmbovicioara, popota
 ## Pe scurt
 Romanul, publicat în 1930, este un roman modern, psihologic și subiectiv. Ștefan Gheorghidiu, student la filosofie, trăiește drama geloziei în căsătoria cu Ela și apoi experiența războiului. Războiul îl face să privească iubirea cu detașare.
 ## Definiții
@@ -86,7 +86,7 @@ Partea a doua se bazează pe jurnalul de front al autorului.
 - bucuria
 = Ștefan caută semne ale infidelității Elei.
 # George Călinescu: „Enigma Otiliei”
-@cuvinte Călinescu, Otilia, Felix Sima, Costache Giurgiuveanu, Leonida Pascalopol, Stănică Rațiu, Aglae Tulea, roman balzacian, moștenire, București
+@cuvinte Călinescu, Otilia, Felix Sima, Costache Giurgiuveanu, Leonida Pascalopol, Stănică Rațiu, Aglae Tulea, roman balzacian, moștenire, București, Pascalopol, Aglae, Aurica, avar, se mărită, căsătorie, balzacian, orfan, „aici nu stă nimeni”
 ## Pe scurt
 „Enigma Otiliei”, publicat în 1938, este un roman realist de tip balzacian. Acțiunea se petrece la București, începând din 1909. Urmărește formarea lui Felix, iubirea lui pentru Otilia și lupta pentru moștenirea lui Costache Giurgiuveanu.
 ## Definiții
@@ -127,7 +127,7 @@ Finalul: Otilia pleacă cu Pascalopol, iar Felix devine medic.
 - Cluj
 = Începe în iulie 1909, pe strada Antim.
 # Marin Preda: „Moromeții”
-@cuvinte Preda, Moromete, Ilie Moromete, Niculae, Silistea-Gumești, țăran filosof, timpul, foncierea, secerișul, Paraschiv, Nilă, Achim, Catrina
+@cuvinte Preda, Moromete, Ilie Moromete, Niculae, Silistea-Gumești, țăran filosof, timpul, foncierea, secerișul, Paraschiv, Nilă, Achim, Catrina, Birică, Polina, salcâm, masă, vinde pământ, loc de casă, țăran, poiana lui Iocan, fonciire
 ## Pe scurt
 „Moromeții” (volumul I în 1955, volumul al II-lea în 1967) prezintă o familie de țărani din Câmpia Dunării, înainte și după al Doilea Război Mondial. Tema este destrămarea familiei și a satului tradițional. Ilie Moromete este țăranul filosof, contemplativ și ironic.
 ## Definiții
@@ -168,7 +168,7 @@ Niculae este fiul mic, care vrea la școală.
 - că era nesfârșit
 = Fraza se opune celei din început.
 # Ioan Slavici: „Moara cu noroc”
-@cuvinte Slavici, Ghiță, Lică Sămădăul, Ana, Pintea, nuvelă psihologică, bani, patima banilor, cârciumă, realism
+@cuvinte Slavici, Ghiță, Lică Sămădăul, Ana, Pintea, nuvelă psihologică, bani, patima banilor, cârciumă, realism, han, lăcomie, cârciumar, bătrâna, porcari, foc
 ## Pe scurt
 „Moara cu noroc”, publicată în 1881, este o nuvelă realistă și psihologică. Cârciumarul Ghiță este stăpânit treptat de patima banilor și de influența lui Lică Sămădăul. El își distruge familia: o ucide pe Ana și este ucis la rândul lui.
 ## Definiții
@@ -209,7 +209,7 @@ Lică nu este prins: se sinucide, izbindu-se de un stejar.
 - Pintea
 = Replica se află la începutul nuvelei.
 # Ion Creangă: „Povestea lui Harap-Alb”
-@cuvinte Creangă, Harap-Alb, Spânul, Împăratul Roșu, Împăratul Verde, basm cult, Setilă, Flămânzilă, Gerilă, Ochilă, Păsări-Lăți-Lungilă, Sfânta Duminică, bildungsroman
+@cuvinte Creangă, Harap-Alb, Spânul, Împăratul Roșu, Împăratul Verde, basm cult, Setilă, Flămânzilă, Gerilă, Ochilă, Păsări-Lăți-Lungilă, Sfânta Duminică, bildungsroman, fata împăratului Roș, cal, basm, probe, crai, Verde-împărat
 ## Pe scurt
 „Povestea lui Harap-Alb”, publicată în 1877, este un basm cult. Mezinul craiului pleacă să devină împărat, este păcălit de Spân și trece prin probe grele. Drumul lui este unul de maturizare.
 ## Definiții

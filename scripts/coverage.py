@@ -12,14 +12,14 @@ for f in sorted(glob.glob("Continut/lectii/*/*.txt")):
         elif l.startswith("# "): d[m][c].setdefault(k, []).append(l[2:].strip())
 n = sum(len(x) for a in d.values() for b in a.values() for x in b.values())
 o = ["# Acoperirea conținutului", "", "Fișier generat cu `scripts/coverage.py` din lecțiile care există cu adevărat.", "",
-     f"**Total: {n} de lecții**, toate la clasele IX-XII. O lecție are explicație, definiții, un exemplu rezolvat, greșeli frecvente și 5 întrebări.", "",
+     f"**Total: {n} de lecții** la clasele V-XII. O lecție are explicație, definiții, un exemplu rezolvat, greșeli frecvente și 5 întrebări.", "",
      "**Nicio materie nu este marcată completă.** Lista capitolelor nu a fost încă comparată punct cu punct cu programele oficiale, iar lecțiile nu au fost verificate de un profesor.", "",
      "## Lecții pe materii și clase", "", "| Materie | " + " | ".join(ROM) + " |", "| --- |" + " ---: |" * 8]
 extra = [m for m in d if m not in MATERII]
 for m in MATERII + extra:
     o.append(f"| {m} | " + " | ".join(str(sum(len(x) for x in d[m][c].values()) or "lipsă") if m in d else "lipsă" for c in ROM) + " |")
 o += ["", "Unele materii nu se predau în toate clasele (de exemplu Logica, doar în a IX-a), deci „lipsă” nu înseamnă mereu o restanță.", "", "## Restul bazei de date", "",
-      "| Parte | Stare |", "| --- | --- |", "| Facultate, introductiv | neînceput |", "| Legislație | neînceput |", "| Wikipedia în română, integral | neînceput |", "| Wikipedia în engleză, articole esențiale | neînceput |", "| Wikidata | neînceput |", "| Fun facts cu sursă (minimum 5.000) | neînceput |", "| Evaluarea Națională | neînceput |", "| Bacalaureat | doar ce acoperă lecțiile IX-XII |", "", "## Lecțiile, pe capitole"]
+      "| Parte | Stare |", "| --- | --- |", "| Facultate, introductiv | neînceput |", "| Legislație | neînceput |", "| Wikipedia în română, integral | extrasă (532.098 de articole, dumpul din 01.12.2026); pachetul nu este publicat încă |", "| Wikipedia în engleză, articole esențiale | neînceput |", "| Wikidata | neînceput |", "| Fun facts cu sursă (minimum 5.000) | neînceput |", "| Evaluarea Națională | două lecții despre structura probelor și materia de gimnaziu de mai jos; fără subiecte rezolvate |", "| Bacalaureat | doar ce acoperă lecțiile IX-XII |", "", "## Lecțiile, pe capitole"]
 for m in MATERII + extra:
     if m not in d: continue
     o += ["", f"### {m}", "", "| Clasa | Capitol | Lecții |", "| --- | --- | --- |"]

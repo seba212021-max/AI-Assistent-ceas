@@ -2,7 +2,7 @@
 @clasa IX
 @capitol Propoziții compuse și inferențe
 # Propozițiile compuse și operatorii logici
-@cuvinte conjuncție, disjuncție, implicație, echivalență, negație, tabel de adevăr, funcții de adevăr, conectori logici
+@cuvinte conjuncție, disjuncție, implicație, echivalență, negație, tabel de adevăr, funcții de adevăr, conectori logici, și, sau, dacă atunci, p și q, tautologie, De Morgan, operatori
 ## Pe scurt
 Propozițiile simple se leagă prin operatori logici: negația, conjuncția, disjuncția, implicația și echivalența. Valoarea propoziției compuse se află din valorile componentelor, cu un tabel de adevăr.
 ## Definiții
@@ -52,7 +52,7 @@ Inversarea implicației: din „dacă p, atunci q” nu rezultă „dacă q, atu
 - niciodată
 = Este de ajuns o componentă adevărată.
 # Modus ponens și modus tollens
-@cuvinte inferențe ipotetico-categorice, inferențe disjunctive, afirmarea consecventului, negarea antecedentului, tollendo ponens, dilema
+@cuvinte inferențe ipotetico-categorice, inferențe disjunctive, afirmarea consecventului, negarea antecedentului, tollendo ponens, dilema, dacă atunci, implicație, inferență, plouă, consecvent, antecedent, dacă plouă mă ud, negarea consecventului, silogism ipotetic
 ## Pe scurt
 Din „dacă p, atunci q” și p rezultă q: modus ponens. Din „dacă p, atunci q” și non-q rezultă non-p: modus tollens. Celelalte două combinații, afirmarea consecventului și negarea antecedentului, sunt nevalide.
 ## Definiții
@@ -96,7 +96,7 @@ La „sau” neexclusiv, din p nu rezultă ~q.
 - mediu
 = q este consecventul.
 # Inducția
-@cuvinte raționament inductiv, inducție completă, inducție incompletă, analogie, generalizare, probabil, deducție
+@cuvinte raționament inductiv, inducție completă, inducție incompletă, analogie, generalizare, probabil, deducție, de la particular la general, de la cazuri la regulă, observații, incompletă, completă, exemple, Bacon, experiment, lebede
 ## Pe scurt
 Deducția duce de la premise la o concluzie sigură, dacă premisele sunt adevărate. Inducția duce la o concluzie doar probabilă, de obicei o generalizare făcută din câteva cazuri. Inducția completă, în care verificăm toate cazurile, dă o concluzie sigură.
 ## Definiții

@@ -2,7 +2,7 @@
 @clasa IX
 @capitol Funcția de gradul I
 # Funcția de gradul I
-@cuvinte dreaptă, pantă, funcție liniară, funcție afină, grafic, monotonie
+@cuvinte dreaptă, pantă, funcție liniară, funcție afină, grafic, monotonie, ax+b, crescătoare, liniară, intersecția cu axele, semn, tarif, proporțional
 ## Pe scurt
 Funcția de gradul I are forma f(x) = ax + b, cu a diferit de 0. Graficul ei este o dreaptă. Numărul a arată cât de repede urcă sau coboară dreapta, iar b arată unde taie axa Oy.
 ## Definiții

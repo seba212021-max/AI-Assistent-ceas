@@ -2,7 +2,7 @@
 @clasa IX
 @capitol Mecanică și optică
 # Mișcarea rectilinie uniformă și uniform variată
-@cuvinte viteză, accelerație, cinematică, legea mișcării, legea vitezei, ecuația lui Galilei, cădere liberă, timp, distanță, km/h, m/s
+@cuvinte viteză, accelerație, cinematică, legea mișcării, legea vitezei, ecuația lui Galilei, cădere liberă, timp, distanță, km/h, m/s, mașină, tren, drum, cât de repede, frânare, demaraj, metri pe secundă, km pe oră, kilometri pe oră, transformare, piatră care cade, cădere, deplasare
 ## Pe scurt
 La mișcarea uniformă viteza este constantă: d = v·t. La mișcarea uniform variată accelerația este constantă, iar viteza crește sau scade la fel de mult în fiecare secundă. Căderea liberă este o mișcare uniform accelerată, cu g ≈ 9,8 m/s².
 ## Definiții
@@ -52,7 +52,7 @@ Viteza medie nu este media vitezelor, ci distanța totală împărțită la timp
 - poziția
 = Viteza variază uniform.
 # Principiile mecanicii: legile lui Newton
-@cuvinte forță, masă, inerție, acțiune și reacțiune, principiul inerției, principiul fundamental, greutate, newton, F = ma
+@cuvinte forță, masă, inerție, acțiune și reacțiune, principiul inerției, principiul fundamental, greutate, newton, F = ma, frecare, împingere, tragere, centură de siguranță, autobuz care frânează, gravitație
 ## Pe scurt
 Primul principiu: un corp rămâne în repaus sau în mișcare rectilinie uniformă dacă nu acționează o forță asupra lui. Al doilea: F = m·a. Al treilea: la orice acțiune apare o reacțiune egală și opusă.
 ## Definiții
@@ -101,7 +101,7 @@ Un corp care se mișcă uniform nu are nevoie de o forță rezultantă.
 - 12 kg
 = m = F/a.
 # Lucrul mecanic, puterea și energia
-@cuvinte energie cinetică, energie potențială, conservarea energiei, joule, watt, randament, energia mecanică
+@cuvinte energie cinetică, energie potențială, conservarea energiei, joule, watt, randament, energia mecanică, cal putere, corp ridicat la înălțime, muncă, minge
 ## Pe scurt
 Lucrul mecanic este produsul dintre forță și deplasare, pe direcția forței. Energia cinetică este mv²/2, iar energia potențială gravitațională este mgh. Fără frecare, energia mecanică se conservă.
 ## Definiții
@@ -151,7 +151,7 @@ Kilowatt-ora este unitate de energie, nu de putere.
 - niciodată
 = Frecarea transformă energia în căldură.
 # Impulsul și ciocnirile
-@cuvinte impuls mecanic, conservarea impulsului, ciocnire plastică, ciocnire elastică, recul, p = mv
+@cuvinte impuls mecanic, conservarea impulsului, ciocnire plastică, ciocnire elastică, recul, p = mv, pușcă, armă, glonț, rachetă, bile, biliard, accident, izbire, lovire, explozie, împins înapoi
 ## Pe scurt
 Impulsul este produsul dintre masă și viteză: p = m·v. Într-un sistem izolat impulsul total se conservă. La ciocnirea plastică corpurile rămân lipite, la cea elastică se conservă și energia cinetică.
 ## Definiții
@@ -197,7 +197,7 @@ La ciocnirea plastică nu se conservă energia cinetică, dar impulsul se conser
 - J
 = Este echivalentă și cu N·s.
 # Reflexia și refracția luminii
-@cuvinte optică geometrică, indice de refracție, legea lui Snell, oglindă, lentile, convergentă, divergentă, focar, dioptrie, convergență, reflexie totală, viteza luminii
+@cuvinte optică geometrică, indice de refracție, legea lui Snell, oglindă, lentile, convergentă, divergentă, focar, dioptrie, convergență, reflexie totală, viteza luminii, lentilă, ochelari, lupă, pai rupt în apă, curcubeu, raze, lumină, fibră optică, îndoire, creion în pahar, prismă, imagine
 ## Pe scurt
 La reflexie lumina se întoarce în același mediu, cu unghiul de reflexie egal cu cel de incidență. La refracție lumina trece în alt mediu și își schimbă direcția: n1·sin i = n2·sin r. Lentilele folosesc refracția ca să formeze imagini.
 ## Definiții

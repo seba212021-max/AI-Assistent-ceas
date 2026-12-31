@@ -2,7 +2,7 @@
 @clasa IX
 @capitol Diversitatea lumii vii și ereditatea
 # Clasificarea viețuitoarelor
-@cuvinte taxonomie, regn, încrengătură, clasă, ordin, familie, gen, specie, Linné, nomenclatura binară, bacterii, protiste, fungi, plante, animale, virusuri
+@cuvinte taxonomie, regn, încrengătură, clasă, ordin, familie, gen, specie, Linné, nomenclatura binară, bacterii, protiste, fungi, plante, animale, virusuri, ciuperci, virus, mamifere, păsări, reptile, pești, amfibieni, insecte, vertebrate, nevertebrate, Homo sapiens, balenă, liliac
 ## Pe scurt
 Viețuitoarele sunt grupate după asemănări în unități tot mai largi: specie, gen, familie, ordin, clasă, încrengătură, regn. Cele cinci regnuri sunt Monera, Protista, Fungi, Plantae și Animalia. Numele științific are două cuvinte: genul și specia.
 ## Definiții
@@ -44,7 +44,7 @@ Catârul nu este o specie, pentru că este de regulă steril.
 - nu au material genetic
 = Au material genetic, dar se înmulțesc doar în celule vii.
 # Legile lui Mendel
-@cuvinte ereditate, dominant, recesiv, genotip, fenotip, homozigot, heterozigot, alele, monohibridare, dihibridare, segregare, raport 3:1, 9:3:3:1, mazăre
+@cuvinte ereditate, dominant, recesiv, genotip, fenotip, homozigot, heterozigot, alele, monohibridare, dihibridare, segregare, raport 3:1, 9:3:3:1, mazăre, moștenire, trăsături, încrucișare, raport 3 la 1, culoarea ochilor
 ## Pe scurt
 Mendel a arătat că însușirile se transmit prin factori ereditari, numiți azi gene, câte unul de la fiecare părinte. Prima lege este legea purității gameților. A doua este legea segregării independente a perechilor de caractere.
 ## Definiții
@@ -90,7 +90,7 @@ Un părinte cu caracterul dominant poate avea copil cu caracterul recesiv, dacă
 - 1:2:1
 = Jumătate Aa, jumătate aa.
 # Ereditatea la om și bolile genetice
-@cuvinte determinarea sexului, XX, XY, hemofilie, daltonism, albinism, sindrom Down, grupe sanguine, mutații, trisomia 21
+@cuvinte determinarea sexului, XX, XY, hemofilie, daltonism, albinism, sindrom Down, grupe sanguine, mutații, trisomia 21, boli moștenite, X și Y, băiat sau fată, cromozom în plus, trisomie, Turner, Klinefelter, ce sex are copilul
 ## Pe scurt
 Omul are 46 de cromozomi: 44 autozomi și 2 cromozomi ai sexului, XX la femeie și XY la bărbat. Spermatozoidul decide sexul copilului. Bolile genetice apar prin mutații ale genelor sau ale cromozomilor.
 ## Definiții

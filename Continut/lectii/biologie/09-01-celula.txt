@@ -2,7 +2,7 @@
 @clasa IX
 @capitol Celula
 # Structura celulei
-@cuvinte celulă procariotă, eucariotă, membrană celulară, citoplasmă, nucleu, organite, mitocondrie, cloroplast, ribozomi, perete celular, vacuolă
+@cuvinte celulă procariotă, eucariotă, membrană celulară, citoplasmă, nucleu, organite, mitocondrie, cloroplast, ribozomi, perete celular, vacuolă, membrană, ribozom, Golgi, lizozom, procariotă, bacterie, uzina energetică
 ## Pe scurt
 Celula este unitatea de bază a vieții. Celula eucariotă are membrană, citoplasmă cu organite și nucleu delimitat de o membrană. Celula procariotă, ca bacteriile, nu are nucleu delimitat.
 ## Definiții
@@ -49,7 +49,7 @@ Virusurile nu sunt celule.
 - din calciu
 = Chitina este în peretele celular al ciupercilor.
 # Diviziunea celulară: mitoza și meioza
-@cuvinte ciclul celular, cromozomi, cromatide, fus de diviziune, haploid, diploid, crossing-over, gameți, profază, metafază, anafază, telofază, interfază
+@cuvinte ciclul celular, cromozomi, cromatide, fus de diviziune, haploid, diploid, crossing-over, gameți, profază, metafază, anafază, telofază, interfază, celule noi, înmulțirea celulelor, cancer
 ## Pe scurt
 Prin mitoză, o celulă-mamă dă două celule identice, cu același număr de cromozomi. Prin meioză, o celulă diploidă dă patru celule haploide, cu numărul de cromozomi redus la jumătate, din care se formează gameții.
 ## Definiții

@@ -2,7 +2,7 @@
 @clasa XII
 @capitol România și Uniunea Europeană
 # România: așezare și relief
-@cuvinte Carpați, Moldoveanu, Negoiu, Subcarpați, Podișul Transilvaniei, Câmpia Română, Delta Dunării, Dobrogea, suprafață, granițe, vecini, paralela 45, unități de relief, cel mai înalt vârf, Munții Făgăraș, Bărăgan
+@cuvinte Carpați, Moldoveanu, Negoiu, Subcarpați, Podișul Transilvaniei, Câmpia Română, Delta Dunării, Dobrogea, suprafață, granițe, vecini, paralela 45, unități de relief, cel mai înalt vârf, Munții Făgăraș, Bărăgan, vârf, Omu, Bucegi, Făgăraș, munți, dealuri, câmpii, poziție, cel mai înalt munte, delta, țara noastră
 ## Pe scurt
 România se află în sud-estul Europei Centrale, la intersecția paralelei 45° N cu meridianul 25° E. Are 238.397 km². Relieful este proporțional: munți, dealuri și podișuri, câmpii. Cel mai înalt vârf este Moldoveanu, 2544 m.
 ## Definiții
@@ -45,7 +45,7 @@ Vecinii României: Ucraina, Republica Moldova, Marea Neagră, Bulgaria, Serbia, 
 - Carpații Occidentali
 = Se numesc și Alpii Transilvaniei.
 # Clima României
-@cuvinte cea mai scăzută temperatură, cea mai ridicată temperatură, record, Bod, temperat-continentală, precipitații, crivăț, temperatură medie, influențe climatice, Ion Sion, minimă absolută, maximă absolută, vânturi
+@cuvinte cea mai scăzută temperatură, cea mai ridicată temperatură, record, Bod, temperat-continentală, precipitații, crivăț, temperatură medie, influențe climatice, Ion Sion, minimă absolută, maximă absolută, vânturi, ger, căldură, ploaie, plouă, secetă, austru, ninsoare, temperatura maximă, minimă, vânt, vreme, iarnă, vară
 ## Pe scurt
 România are climă temperat-continentală de tranziție. Temperatura medie anuală scade de la aproximativ 11 °C în sud la sub 0 °C pe munții înalți. Precipitațiile medii sunt de aproximativ 640 mm pe an.
 ## Definiții
@@ -86,7 +86,7 @@ Recordul de căldură este 44,5 °C, la Ion Sion, în 1951; recordul de frig est
 - rămâne constantă
 = Cu aproximativ 6 °C la 1000 m.
 # Apele României
-@cuvinte Dunărea, Mureș, Olt, Siret, Prut, Marea Neagră, lacuri, Razim, Bâlea, Sfânta Ana, Porțile de Fier, râuri, hidrografie, Cernavodă, Sulina, Chilia, Sfântu Gheorghe
+@cuvinte Dunărea, Mureș, Olt, Siret, Prut, Marea Neagră, lacuri, Razim, Bâlea, Sfânta Ana, Porțile de Fier, râuri, hidrografie, Cernavodă, Sulina, Chilia, Sfântu Gheorghe, Dunăre, Delta Dunării, fluviu, lacul Sfânta Ana, cel mai lung râu, lac de acumulare
 ## Pe scurt
 Aproape toate râurile României ajung în Dunăre. Dunărea are 1075 km pe teritoriul sau la granița României și se varsă în Marea Neagră prin trei brațe: Chilia, Sulina și Sfântu Gheorghe. Cel mai lung râu interior este Mureșul.
 ## Definiții
@@ -125,7 +125,7 @@ Lacul Sfânta Ana este singurul lac vulcanic din România, nu glaciar.
 - 5
 = Chilia, Sulina, Sfântu Gheorghe.
 # Populația și orașele României
-@cuvinte densitate, spor natural, natalitate, mortalitate, migrație, recensământ, București, Cluj-Napoca, Iași, Timișoara, Constanța, populație urbană, îmbătrânire demografică, județe
+@cuvinte densitate, spor natural, natalitate, mortalitate, migrație, recensământ, București, Cluj-Napoca, Iași, Timișoara, Constanța, populație urbană, îmbătrânire demografică, județe, capitală, locuitori, câți oameni, Cluj, minorități, maghiari, rromi, sat, oraș, religie, emigrare
 ## Pe scurt
 La recensământul din 2021, populația rezidentă a României era de aproximativ 19 milioane de locuitori. Populația scade din cauza sporului natural negativ și a emigrației. Cel mai mare oraș este București, capitala.
 ## Definiții
@@ -170,7 +170,7 @@ România are 41 de județe și municipiul București.
 - orașe pe județ
 = Se împarte populația la suprafață.
 # Uniunea Europeană: state și instituții
-@cuvinte UE, Schengen, Anglia, Regatul Unit, zona euro, Bruxelles, Parlamentul European, Comisia Europeană, Consiliul, Tratatul de la Maastricht, Tratatul de la Roma, Brexit, state membre, extindere, euro
+@cuvinte UE, Schengen, Anglia, Regatul Unit, zona euro, Bruxelles, Parlamentul European, Comisia Europeană, Consiliul, Tratatul de la Maastricht, Tratatul de la Roma, Brexit, state membre, extindere, euro, monedă, bani, țări membre, câte țări, parlament, comisie, aderare, 2007, Europa, steag
 ## Pe scurt
 Uniunea Europeană este o uniune economică și politică formată din 27 de state, după ieșirea Marii Britanii în 2020. România și Bulgaria au aderat la 1 ianuarie 2007, iar Croația la 1 iulie 2013.
 ## Definiții

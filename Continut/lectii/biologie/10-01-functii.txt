@@ -2,7 +2,7 @@
 @clasa X
 @capitol Țesuturi și funcții de nutriție
 # Țesuturi vegetale și animale
-@cuvinte țesut epitelial, conjunctiv, muscular, nervos, meristematic, parenchim, xilem, floem, lemnos, liberian
+@cuvinte țesut epitelial, conjunctiv, muscular, nervos, meristematic, parenchim, xilem, floem, lemnos, liberian, epidermă, meristem, epitelial, sevă, cartilaj, țesut
 ## Pe scurt
 Un țesut este un grup de celule cu aceeași origine, formă și funcție. La plante sunt țesuturi embrionare și definitive. La animale sunt patru tipuri: epitelial, conjunctiv, muscular și nervos.
 ## Definiții
@@ -43,7 +43,7 @@ Sângele este un țesut conjunctiv, nu unul separat.
 - stomate
 = Duce substanțele organice făcute în frunze.
 # Fotosinteza
-@cuvinte clorofilă, dioxid de carbon, glucoză, lumină, cloroplaste, stomate, nutriție autotrofă, ecuația fotosintezei
+@cuvinte clorofilă, dioxid de carbon, glucoză, lumină, cloroplaste, stomate, nutriție autotrofă, ecuația fotosintezei, frunze, plante, oxigen, verde, copaci, de unde vine oxigenul, Calvin, cloroplast
 ## Pe scurt
 Fotosinteza este procesul prin care plantele verzi fac substanțe organice din dioxid de carbon și apă, cu ajutorul luminii și al clorofilei. Se eliberează oxigen.
 ## Definiții
@@ -88,7 +88,7 @@ Oxigenul eliberat provine din apă, nu din dioxidul de carbon.
 - sunetul
 = Energia luminii este transformată în energie chimică.
 # Respirația și fermentația
-@cuvinte respirație aerobă, anaerobă, ATP, energie, fermentație alcoolică, fermentație lactică, drojdie
+@cuvinte respirație aerobă, anaerobă, ATP, energie, fermentație alcoolică, fermentație lactică, drojdie, pâine, vin, bere, iaurt, mitocondrie, glicoliză, alcool, aluat, lactic, aerob, anaerob, Krebs
 ## Pe scurt
 Respirația aerobă arde substanțele organice cu ajutorul oxigenului și eliberează energie, dioxid de carbon și apă. Fermentația este descompunerea incompletă, fără oxigen, și dă mult mai puțină energie.
 ## Definiții

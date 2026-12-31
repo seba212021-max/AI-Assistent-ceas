@@ -2,7 +2,7 @@
 @clasa XI
 @capitol Funcțiile de relație la om
 # Neuronul și sinapsa
-@cuvinte dendrite, axon, corp celular, impuls nervos, mediator chimic, neurotransmițător, teacă de mielină, potențial de acțiune, celule gliale
+@cuvinte dendrite, axon, corp celular, impuls nervos, mediator chimic, neurotransmițător, teacă de mielină, potențial de acțiune, celule gliale, celulă nervoasă, mielină, mediatori, dopamină, creier, semnal
 ## Pe scurt
 Neuronul este celula care primește, prelucrează și transmite informații. Are corp celular, dendrite, care primesc, și axon, care transmite. Legătura dintre doi neuroni se numește sinapsă.
 ## Definiții
@@ -44,7 +44,7 @@ Un nerv nu este un neuron, ci un mănunchi de fibre nervoase.
 - prin lumină
 = De exemplu acetilcolina.
 # Sistemul nervos
-@cuvinte encefal, creier, măduva spinării, cerebel, trunchi cerebral, emisfere cerebrale, nervi, reflex, arc reflex, simpatic, parasimpatic, bulb
+@cuvinte encefal, creier, măduva spinării, cerebel, trunchi cerebral, emisfere cerebrale, nervi, reflex, arc reflex, simpatic, parasimpatic, bulb, emisfere, retrag mâna, echilibru, gândire
 ## Pe scurt
 Sistemul nervos central este format din encefal și măduva spinării. Sistemul nervos periferic este format din nervi și ganglioni. Reflexul este răspunsul rapid al organismului la un stimul și parcurge arcul reflex.
 ## Definiții
@@ -87,7 +87,7 @@ Măduva spinării nu este același lucru cu măduva osoasă.
 - în piele
 = De aceea reacția este foarte rapidă.
 # Organele de simț: ochiul și urechea
-@cuvinte analizator, retină, cristalin, cornee, conuri, bastonașe, miopie, hipermetropie, timpan, melc, cohlee, ciocan, nicovală, scăriță, văz, auz
+@cuvinte analizator, retină, cristalin, cornee, conuri, bastonașe, miopie, hipermetropie, timpan, melc, cohlee, ciocan, nicovală, scăriță, văz, auz, ochi, ureche, prezbitism, daltonism, vedere, văd, orb, surd, ochelari, limbă, nas, piele
 ## Pe scurt
 Ochiul formează imaginea pe retină, unde celulele cu conuri văd culorile, iar cele cu bastonașe văd la lumină slabă. Urechea transformă vibrațiile sonore în impulsuri nervoase, în melcul membranos.
 ## Definiții
@@ -130,7 +130,7 @@ Imaginea de pe retină este răsturnată; creierul o interpretează corect.
 - pavilionul
 = Se află în urechea internă.
 # Glandele endocrine
-@cuvinte hormoni, hipofiză, tiroidă, insulină, glucagon, pancreas, suprarenale, adrenalină, cortizol, diabet zaharat, gușă, nanism, gigantism, tiroxină
+@cuvinte hormoni, hipofiză, tiroidă, insulină, glucagon, pancreas, suprarenale, adrenalină, cortizol, diabet zaharat, gușă, nanism, gigantism, tiroxină, diabet, creștere, estrogeni, testosteron, zahăr în sânge
 ## Pe scurt
 Glandele endocrine produc hormoni, pe care îi eliberează direct în sânge. Hormonii reglează creșterea, metabolismul și înmulțirea. Hipofiza controlează multe dintre celelalte glande.
 ## Definiții
@@ -174,7 +174,7 @@ Pancreasul este glandă mixtă: și endocrină, și exocrină.
 - miopia
 = Glicemia rămâne crescută.
 # Sistemul osos și sistemul muscular
-@cuvinte schelet, oase, articulații, mușchi, biceps, triceps, femur, coloană vertebrală, vertebre, contracție, craniu, coaste, stern
+@cuvinte schelet, oase, articulații, mușchi, biceps, triceps, femur, coloană vertebrală, vertebre, contracție, craniu, coaste, stern, coloană, fractură, câte oase, genunchi, calciu, scolioză, febră musculară
 ## Pe scurt
 Scheletul adultului are aproximativ 206 oase și susține corpul, apără organele și participă la mișcare. Mușchii scheletici sunt prinși de oase și le mișcă prin contracție.
 ## Definiții

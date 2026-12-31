@@ -69,7 +69,7 @@ def curata(t, limba):
     sect, titlu, corp, opreste = [], "", [], 0
     def gata():
         s = "\n".join(corp).strip(); s = re.sub(r"\n{2,}", "\n", s)
-        s = re.sub(r"\(\s*[,;:\s]*\)", "", s); s = re.sub(r"\(\s*[,;]\s*", "(", s); s = re.sub(r" +([,.;:)])", r"\1", s); s = re.sub(r"[ \t]{2,}", " ", s)
+        s = re.sub(r"\(\s*(?:în|in|n\.)?\s*[,;:\s]*\)", "", s); s = re.sub(r"\(\s*[,;]\s*", "(", s); s = re.sub(r" +([,.;:)])", r"\1", s); s = re.sub(r"[ \t]{2,}", " ", s)
         s = s.replace("ş", "ș").replace("ţ", "ț").replace("Ş", "Ș").replace("Ţ", "Ț") if limba == "ro" else s
         if len(s) > 25: sect.append({"titlu": titlu, "text": s})
     for l in t.split("\n"):

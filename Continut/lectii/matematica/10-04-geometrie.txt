@@ -2,7 +2,7 @@
 @clasa X
 @capitol Geometrie analitică
 # Dreapta în plan
-@cuvinte ecuația dreptei, pantă, paralele, perpendiculare, distanța dintre două puncte, mijloc, distanța de la un punct la o dreaptă, coordonate, reper cartezian
+@cuvinte ecuația dreptei, pantă, paralele, perpendiculare, distanța dintre două puncte, mijloc, distanța de la un punct la o dreaptă, coordonate, reper cartezian, distanță, puncte, coliniare, geometrie analitică, două puncte, mediatoare, distanța de la punct la dreaptă
 ## Pe scurt
 O dreaptă se scrie y = mx + n sau ax + by + c = 0, unde m este panta. Două drepte sunt paralele dacă au aceeași pantă și perpendiculare dacă produsul pantelor este -1.
 ## Definiții

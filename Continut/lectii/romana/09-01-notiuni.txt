@@ -2,7 +2,7 @@
 @clasa IX
 @capitol Noțiuni de teorie literară
 # Genurile literare: epic, liric, dramatic
-@cuvinte gen epic, gen liric, gen dramatic, specii literare, narator, eu liric, personaje, roman, nuvelă, schiță, basm, odă, elegie, pastel
+@cuvinte gen epic, gen liric, gen dramatic, specii literare, narator, eu liric, personaje, roman, nuvelă, schiță, basm, odă, elegie, pastel, epopee, poveste, baladă, poezie, piesă de teatru, doină, tragedie, comedie, fabulă, legendă, Iliada, Miorița
 ## Pe scurt
 Genul epic povestește, genul liric exprimă sentimente, genul dramatic este scris pentru a fi jucat pe scenă. Fiecare gen are specii: romanul și nuvela, oda și elegia, comedia și tragedia.
 ## Definiții
@@ -42,7 +42,7 @@ Balada și fabula sunt în versuri, dar aparțin genului epic.
 - dramatic
 = Povestește o întâmplare cu morală.
 # Figurile de stil
-@cuvinte metaforă, comparație, epitet, personificare, hiperbolă, antiteză, repetiție, enumerație, aliterație, inversiune, metonimie, oximoron, imagini artistice
+@cuvinte metaforă, comparație, epitet, personificare, hiperbolă, antiteză, repetiție, enumerație, aliterație, inversiune, metonimie, oximoron, imagini artistice, expresivitate, comparație cu ca
 ## Pe scurt
 Figurile de stil sunt folosiri expresive ale cuvintelor. Cele mai frecvente sunt epitetul, comparația, metafora, personificarea, hiperbola, antiteza și repetiția.
 ## Definiții
@@ -89,7 +89,7 @@ Nu orice adjectiv este epitet: „casă mare” este o simplă informație.
 - comparație
 = Termenii se contrazic.
 # Prozodie: rimă, ritm, măsură
-@cuvinte rima împerecheată, rima încrucișată, rima îmbrățișată, monorimă, picior metric, iamb, troheu, versificație, strofă, catren, vers liber
+@cuvinte rima împerecheată, rima încrucișată, rima îmbrățișată, monorimă, picior metric, iamb, troheu, versificație, strofă, catren, vers liber, versuri, silabe, îmbrățișată, împerecheată, vers alb, accent
 ## Pe scurt
 Prozodia studiază versurile: rima este potrivirea sunetelor de la sfârșit, măsura este numărul de silabe, ritmul este alternarea silabelor accentuate și neaccentuate.
 ## Definiții
@@ -131,7 +131,7 @@ La măsură se numără silabele pronunțate, nu literele.
 - abab
 = Primul vers rimează cu ultimul.
 # Moduri de expunere și perspectiva narativă
-@cuvinte narațiune, descriere, dialog, monolog, perspectivă, narator obiectiv, narator subiectiv, persoana a III-a, persoana I, omniscient
+@cuvinte narațiune, descriere, dialog, monolog, perspectivă, narator obiectiv, narator subiectiv, persoana a III-a, persoana I, omniscient, narator, povestitor, persoana întâi, persoana a treia, cine povestește, personaj
 ## Pe scurt
 Modurile de expunere sunt narațiunea, descrierea, dialogul și monologul. Perspectiva narativă arată cine povestește și cât știe: naratorul poate fi obiectiv, la persoana a III-a, sau subiectiv, la persoana I.
 ## Definiții

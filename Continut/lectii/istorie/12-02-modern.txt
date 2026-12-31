@@ -2,7 +2,7 @@
 @clasa XII
 @capitol Statul român modern
 # Regimul fanariot și reformele din secolul al XVIII-lea
-@cuvinte fanarioți, Constantin Mavrocordat, desființarea șerbiei, Constantin Brâncoveanu, Dimitrie Cantemir, domnii fanariote, Supplex Libellus Valachorum, Horea, Cloșca și Crișan, Inochentie Micu
+@cuvinte fanarioți, Constantin Mavrocordat, desființarea șerbiei, Constantin Brâncoveanu, Dimitrie Cantemir, domnii fanariote, Supplex Libellus Valachorum, Horea, Cloșca și Crișan, Inochentie Micu, greci, Fanar, Brâncoveanu, Cantemir, șerbie, Horea Cloșca și Crișan, Tudor Vladimirescu, Regulament Organic, domni, Supplex, Școala Ardeleană, taxe
 ## Pe scurt
 Domniile fanariote au început în 1711 în Moldova și în 1716 în Țara Românească. Domnii erau numiți de sultan, mai ales dintre grecii din cartierul Fanar. Unii, ca Constantin Mavrocordat, au făcut reforme importante, printre care desființarea șerbiei.
 ## Definiții
@@ -52,7 +52,7 @@ Desființarea șerbiei nu a însemnat că țăranii au primit pământ.
 - unirea din 1859
 = Condusă de Tudor Vladimirescu în Țara Românească.
 # Revoluția de la 1848
-@cuvinte pașoptism, Proclamația de la Islaz, Nicolae Bălcescu, Avram Iancu, Mihail Kogălniceanu, Blaj, Câmpia Libertății, Gheorghe Bibescu, Simion Bărnuțiu, Regulamentele Organice
+@cuvinte pașoptism, Proclamația de la Islaz, Nicolae Bălcescu, Avram Iancu, Mihail Kogălniceanu, Blaj, Câmpia Libertății, Gheorghe Bibescu, Simion Bărnuțiu, Regulamentele Organice, Islaz, Bălcescu, Barnuțiu, pașoptiști, Kogălniceanu, proclamație, Heliade Rădulescu, dezrobire
 ## Pe scurt
 Revoluția de la 1848 din spațiul românesc a cerut drepturi, reforme, autonomie și unitate națională. În Țara Românească, programul a fost Proclamația de la Islaz. În Transilvania, românii s-au adunat la Blaj, pe Câmpia Libertății.
 ## Definiții
@@ -100,7 +100,7 @@ Avram Iancu a condus luptele din Munții Apuseni, în Transilvania.
 - menținerea clăcii
 = Împroprietărirea era prevăzută cu despăgubire.
 # Unirea din 1859 și domnia lui Cuza
-@cuvinte Alexandru Ioan Cuza, Mica Unire, 24 ianuarie, reforme, secularizarea averilor mănăstirești, legea rurală, împroprietărire, Convenția de la Paris, Kogălniceanu, statul paralizant
+@cuvinte Alexandru Ioan Cuza, Mica Unire, 24 ianuarie, reforme, secularizarea averilor mănăstirești, legea rurală, împroprietărire, Convenția de la Paris, Kogălniceanu, statul paralizant, Principate, secularizare, reforma agrară, legea instrucțiunii, școală gratuită, abdicare, Milcov, hora unirii
 ## Pe scurt
 Alexandru Ioan Cuza a fost ales domn în Moldova la 5 ianuarie 1859 și în Țara Românească la 24 ianuarie 1859. Astfel s-au unit Principatele. Cuza a făcut reforme importante: secularizarea averilor mănăstirești, legea rurală și legea instrucțiunii.
 ## Definiții
@@ -151,7 +151,7 @@ Capitala unică a devenit București în 1862, nu în 1859.
 - Regulamentul Organic din 1831
 = A fost adoptată de marile puteri.
 # Carol I, Constituția din 1866 și Independența
-@cuvinte Carol de Hohenzollern, războiul de independență, 1877, Plevna, Grivița, Rahova, Tratatul de la Berlin, Dobrogea, regat, monarhie constituțională, Mihail Kogălniceanu, 9 mai, 10 mai
+@cuvinte Carol de Hohenzollern, războiul de independență, 1877, Plevna, Grivița, Rahova, Tratatul de la Berlin, Dobrogea, regat, monarhie constituțională, Mihail Kogălniceanu, 9 mai, 10 mai, Hohenzollern, independență, rege, prinț străin, Peleș, Constituție, război cu turcii, dorobanți
 ## Pe scurt
 Carol I a venit în țară în mai 1866. Constituția din 1866 a stabilit separarea puterilor și drepturile cetățenești. România și-a proclamat independența în 9 mai 1877 și a câștigat-o prin război. În 1881 a devenit regat.
 ## Definiții
@@ -201,7 +201,7 @@ Carol a fost întâi domnitor, rege a devenit abia în 1881.
 - partidul unic
 = Votul era cenzitar.
 # Marea Unire din 1918
-@cuvinte 1 decembrie, Alba Iulia, Basarabia, Bucovina, Transilvania, Ferdinand, Primul Război Mondial, Mărășești, Mărăști, Oituz, Trianon, Sfatul Țării, Iuliu Maniu, România Mare, Ziua Națională
+@cuvinte 1 decembrie, Alba Iulia, Basarabia, Bucovina, Transilvania, Ferdinand, Primul Război Mondial, Mărășești, Mărăști, Oituz, Trianon, Sfatul Țării, Iuliu Maniu, România Mare, Ziua Națională, Regina Maria
 ## Pe scurt
 În 1918 s-au unit cu România Basarabia (27 martie), Bucovina (28 noiembrie) și Transilvania, Banatul, Crișana și Maramureșul (1 decembrie). Așa s-a format România Mare. Tratatele de pace de la Paris au recunoscut noile granițe.
 ## Definiții

@@ -2,7 +2,7 @@
 @clasa IX
 @capitol Algoritmi și programare
 # Algoritmul și structurile de control
-@cuvinte pseudocod, structură liniară, structură alternativă, structură repetitivă, cât timp, pentru, execută, dacă atunci altfel, schemă logică, variabilă, instrucțiune
+@cuvinte pseudocod, structură liniară, structură alternativă, structură repetitivă, cât timp, pentru, execută, dacă atunci altfel, schemă logică, variabilă, instrucțiune, pași, if, for, while, repetă, decizie, buclă, rețetă, program
 ## Pe scurt
 Un algoritm este o succesiune finită de pași clari care rezolvă o problemă. Orice algoritm se poate scrie cu trei structuri: liniară, alternativă și repetitivă.
 ## Definiții
@@ -47,7 +47,7 @@ O condiție care nu devine niciodată falsă produce o buclă infinită.
 - nu are intrări
 = Un algoritm nu poate rula la infinit.
 # Divizibilitate: cmmdc, numere prime, cifre
-@cuvinte Euclid, cel mai mare divizor comun, cmmmc, număr prim, divizori, descompunere în factori primi, palindrom, invers, ciurul lui Eratostene
+@cuvinte Euclid, cel mai mare divizor comun, cmmmc, număr prim, divizori, descompunere în factori primi, palindrom, invers, ciurul lui Eratostene, prim, divizor, multiplu, cifrele unui număr, suma cifrelor, oglindit, factori primi, par, impar
 ## Pe scurt
 Cel mai mare divizor comun se află cu algoritmul lui Euclid, prin împărțiri repetate. Un număr este prim dacă are exact doi divizori; este suficient să căutăm divizori până la radicalul lui. Ciurul lui Eratostene găsește toate numerele prime până la n.
 ## Definiții
@@ -92,7 +92,7 @@ Condiția corectă este d * d <= n, nu d * d < n: pentru 9 s-ar rata divizorul 3
 - 2
 = 4·6/2.
 # Bazele limbajului C++
-@cuvinte C++, int, long long, double, char, cin, cout, operatori, include iostream, tipuri de date, if, for, while, using namespace std, împărțire întreagă
+@cuvinte C++, int, long long, double, char, cin, cout, operatori, include iostream, tipuri de date, if, for, while, using namespace std, împărțire întreagă, include, iostream, main, compilator, citire, afișare, program, variabile, float, punct și virgulă, primul program, hello world
 ## Pe scurt
 Un program C++ începe cu funcția main. Citirea se face cu cin, afișarea cu cout. Tipurile de bază sunt int, long long, double, char și bool. Împărțirea a două numere întregi dă un număr întreg.
 ## Definiții
@@ -139,7 +139,7 @@ Depășirea tipului int la produse mari: folosim long long.
 - read x;
 = cout afișează.
 # Bazele limbajului Python
-@cuvinte python, print, input, listă, dicționar, tuplu, indentare, range, funcții, def, string, șir de caractere, for, while
+@cuvinte python, print, input, listă, dicționar, tuplu, indentare, range, funcții, def, string, șir de caractere, for, while, citesc, citire, afișez, număr, int, if, elif, program, tastatură
 ## Pe scurt
 Python este un limbaj interpretat, cu sintaxă simplă. Blocurile se delimitează prin indentare, nu prin acolade. Citirea se face cu input, afișarea cu print.
 ## Definiții

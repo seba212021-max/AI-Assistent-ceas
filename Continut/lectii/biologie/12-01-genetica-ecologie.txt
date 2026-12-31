@@ -2,7 +2,7 @@
 @clasa XII
 @capitol Genetică moleculară și ecologie umană
 # ADN și ARN
-@cuvinte acizi nucleici, nucleotide, adenină, timină, citozină, guanină, uracil, dublu helix, Watson, Crick, replicare, complementaritate, ADN-ul, material genetic
+@cuvinte acizi nucleici, nucleotide, adenină, timină, citozină, guanină, uracil, dublu helix, Watson, Crick, replicare, complementaritate, ADN-ul, material genetic, genă, cromozom, informație genetică, codul vieții
 ## Pe scurt
 ADN-ul păstrează informația genetică și are formă de dublu helix. Bazele lui se leagă pereche: adenina cu timina și citozina cu guanina. ARN-ul are de obicei un singur lanț și are uracil în loc de timină.
 ## Definiții
@@ -48,7 +48,7 @@ Complementaritatea A = T este valabilă la ADN-ul cu două lanțuri.
 - U-A-C-G
 = A cu T, G cu C.
 # Sinteza proteinelor și codul genetic
-@cuvinte transcripție, translație, codon, anticodon, aminoacid, ARN mesager, genă, codon stop, codon start, AUG
+@cuvinte transcripție, translație, codon, anticodon, aminoacid, ARN mesager, genă, codon stop, codon start, AUG, ribozom, aminoacizi, cum se fac proteinele, mutație
 ## Pe scurt
 Informația genetică trece de la ADN la ARN mesager prin transcripție, apoi la proteină prin translație. Trei nucleotide, adică un codon, corespund unui aminoacid. Sinteza are loc la ribozomi.
 ## Definiții
@@ -91,7 +91,7 @@ La transcripție, adeninei din ADN îi corespunde uracil, nu timină.
 - 61
 = 61 codifică aminoacizi și 3 sunt stop.
 # Ecosistemul și relațiile trofice
-@cuvinte ecologie, biotop, biocenoză, lanț trofic, producători, consumatori, descompunători, piramidă trofică, rețea trofică, poluare, dezvoltare durabilă, efect de seră
+@cuvinte ecologie, biotop, biocenoză, lanț trofic, producători, consumatori, descompunători, piramidă trofică, rețea trofică, poluare, dezvoltare durabilă, efect de seră, plante, ierbivore, carnivore, lup, iepure, pădure, mediu, cine mănâncă pe cine, piramidă
 ## Pe scurt
 Ecosistemul este format din biotop, mediul fără viață, și biocenoză, totalitatea viețuitoarelor. Energia trece prin lanțul trofic de la producători la consumatori. Descompunătorii refac substanțele minerale.
 ## Definiții

@@ -1,0 +1,230 @@
+@materie Matematică
+@clasa V
+@capitol Numere naturale și fracții
+# Ordinea efectuării operațiilor
+@cuvinte paranteze, adunare, scădere, înmulțire, împărțire, ce fac prima dată, calcule cu mai multe operații, acolade, prioritate, numere naturale
+## Pe scurt
+Întâi se fac ridicările la putere, apoi înmulțirile și împărțirile, apoi adunările și scăderile. Operațiile din paranteze se fac înaintea tuturor: întâi parantezele rotunde, apoi cele drepte, apoi acoladele.
+## Definiții
+Operațiile de ordinul I sunt adunarea și scăderea.
+Operațiile de ordinul II sunt înmulțirea și împărțirea.
+Operațiile de ordinul III sunt ridicările la putere.
+Operațiile de același ordin se fac în ordinea în care sunt scrise, de la stânga la dreapta.
+## Formule
+Factor comun: a·b + a·c = a·(b + c)
+Împărțirea cu rest: D = Î·C + R, cu R < Î
+## Exemplu rezolvat
+Calculează 2 + 3·(10 - 2²).
+2² = 4, apoi 10 - 4 = 6.
+3·6 = 18, apoi 2 + 18 = 20.
+## Greșeli frecvente
+2 + 3·4 este 14, nu 20: înmulțirea se face prima.
+12 : 2·3 este 18, pentru că se merge de la stânga la dreapta.
+## Întrebări
+? Cât face 5 + 2·3?
++ 11
+- 21
+- 13
+= Înmulțirea se face înaintea adunării.
+? Cât face 20 : 5·2?
++ 8
+- 2
+- 10
+= Operații de același ordin: 20 : 5 = 4, apoi 4·2 = 8.
+? Ce se calculează prima dată în 3·(4 + 1)?
++ 4 + 1
+- 3·4
+- 3·1
+= Paranteza are prioritate.
+? Restul împărțirii lui 17 la 5 este
++ 2
+- 3
+- 5
+= 17 = 5·3 + 2.
+? Cât face 2 + 2³?
++ 10
+- 64
+- 8
+= 2³ = 8, apoi 2 + 8 = 10.
+# Criterii de divizibilitate
+@cuvinte se împarte exact, divizibil cu 2, 3, 5, 9, 10, ultima cifră, suma cifrelor, multiplu, divizor, numere pare, impare, cum știu dacă se împarte
+## Pe scurt
+Un număr se împarte exact la 2 dacă ultima cifră este pară, la 5 dacă ultima cifră este 0 sau 5, la 10 dacă ultima cifră este 0, la 3 dacă suma cifrelor se împarte la 3 și la 9 dacă suma cifrelor se împarte la 9.
+## Definiții
+Numărul b este divizor al lui a dacă a se împarte exact la b; atunci a este multiplu al lui b.
+Un număr prim are exact doi divizori: 1 și el însuși.
+Un număr divizibil cu 4 are ultimele două cifre un număr divizibil cu 4.
+## Formule
+a = b·c înseamnă b | a și c | a
+## Exemplu rezolvat
+Se împarte 4.536 la 3 și la 9?
+Suma cifrelor: 4 + 5 + 3 + 6 = 18.
+18 se împarte și la 3, și la 9, deci 4.536 se împarte la amândouă.
+## Greșeli frecvente
+La 3 și la 9 contează suma cifrelor, nu ultima cifră: 13 nu se împarte la 3.
+1 nu este număr prim, iar 2 este singurul număr prim par.
+## Întrebări
+? Care număr se împarte la 9?
++ 729
+- 719
+- 739
+= 7 + 2 + 9 = 18.
+? Care este singurul număr prim par?
++ 2
+- 4
+- 0
+= Orice alt număr par se împarte și la 2.
+? Cu ce cifră se termină un număr divizibil cu 5?
++ 0 sau 5
+- doar 5
+- orice cifră impară
+= De exemplu 20 și 35.
+? Se împarte 111 la 3?
++ da
+- nu
+- doar cu rest 1
+= 1 + 1 + 1 = 3, iar 111 = 3·37.
+? Ce este 6 față de 24?
++ divizor
+- multiplu
+- număr prim
+= 24 = 6·4.
+# Fracții ordinare
+@cuvinte numărător, numitor, jumătate, sfert, treime, pizza, adun fracții, același numitor, simplificare, amplificare, împart fracții, înmulțesc fracții, supraunitară
+## Pe scurt
+O fracție a/b arată câte părți egale (a) se iau dintr-un întreg împărțit în b părți. La adunare și scădere fracțiile se aduc la același numitor. La înmulțire se înmulțesc numărătorii între ei și numitorii între ei. La împărțire se înmulțește cu fracția răsturnată.
+## Definiții
+Numărătorul este numărul de sus, numitorul este cel de jos și nu poate fi 0.
+Fracția subunitară are numărătorul mai mic decât numitorul; cea supraunitară îl are mai mare.
+A simplifica înseamnă a împărți și numărătorul, și numitorul la același număr.
+Fracția ireductibilă nu se mai poate simplifica.
+## Formule
+a/b + c/b = (a + c)/b
+a/b · c/d = (a·c)/(b·d)
+a/b : c/d = a/b · d/c
+Fracție dintr-un număr: a/b din n = a·n/b
+## Exemplu rezolvat
+Calculează 1/2 + 1/3.
+Numitorul comun este 6: 1/2 = 3/6 și 1/3 = 2/6.
+3/6 + 2/6 = 5/6.
+## Greșeli frecvente
+Numitorii nu se adună: 1/2 + 1/3 nu este 2/5.
+La împărțire se răstoarnă a doua fracție, nu prima.
+## Întrebări
+? Cât este 1/4 + 2/4?
++ 3/4
+- 3/8
+- 2/16
+= Numitorul rămâne același.
+? Cât este 2/3 din 12?
++ 8
+- 4
+- 18
+= 2·12/3 = 8.
+? Forma ireductibilă a lui 6/8 este
++ 3/4
+- 2/3
+- 1/2
+= Se împarte la 2.
+? Cât este 1/2 : 1/4?
++ 2
+- 1/8
+- 1/2
+= 1/2 · 4/1 = 2.
+? Care fracție este supraunitară?
++ 7/5
+- 5/7
+- 1/2
+= Numărătorul este mai mare decât numitorul.
+# Fracții zecimale și rotunjire
+@cuvinte virgulă, numere cu virgulă, zecimi, sutimi, miimi, transform fracția, rotunjesc, aproximare, înmulțire cu 10, 100, zecimale, periodică
+## Pe scurt
+În scrierea zecimală, prima cifră de după virgulă arată zecimile, a doua sutimile, a treia miimile. La înmulțirea cu 10, 100 sau 1000 virgula se mută la dreapta, iar la împărțire la stânga. La rotunjire se privește cifra următoare: de la 5 în sus se mărește.
+## Definiții
+Fracția zecimală finită are un număr finit de zecimale, de exemplu 0,75.
+Fracția periodică repetă la nesfârșit un grup de cifre, de exemplu 1/3 = 0,(3).
+Rotunjirea înlocuiește un număr cu cel mai apropiat număr cu mai puține zecimale.
+## Formule
+0,1 = 1/10; 0,01 = 1/100
+0,(a) = a/9
+## Exemplu rezolvat
+Rotunjește 3,476 la sutimi.
+Cifra sutimilor este 7, cifra următoare este 6, deci se mărește.
+Rezultatul este 3,48.
+## Greșeli frecvente
+0,5 și 0,50 sunt egale; 0,05 este de zece ori mai mic.
+La adunare, virgula se așază sub virgulă.
+## Întrebări
+? Cât este 2,5·10?
++ 25
+- 2,50
+- 0,25
+= Virgula se mută o poziție la dreapta.
+? Ce fracție este 0,75?
++ 3/4
+- 7/5
+- 1/75
+= 75/100 = 3/4.
+? Rotunjit la întregi, 6,5 este
++ 7
+- 6
+- 6,6
+= De la 5 în sus se rotunjește în sus.
+? Cât este 0,2 + 0,05?
++ 0,25
+- 0,7
+- 0,07
+= Două zecimi și cinci sutimi.
+? Cum se scrie 1/3?
++ 0,(3)
+- 0,3
+- 1,3
+= Cifra 3 se repetă la nesfârșit.
+@capitol Unități de măsură
+# Unități de măsură: lungime, arie, volum, masă, timp
+@cuvinte metru, centimetru, kilometru, litru, gram, kilogram, tonă, oră, minut, secundă, hectar, ar, transform, transformări, câți metri, câte minute, măsurare
+## Pe scurt
+La lungime, fiecare unitate este de 10 ori mai mare decât următoarea: km, hm, dam, m, dm, cm, mm. La arie se trece din 100 în 100, iar la volum din 1000 în 1000. Un litru este un decimetru cub.
+## Definiții
+Metrul este unitatea de bază pentru lungime, kilogramul pentru masă, secunda pentru timp.
+Hectarul are 10.000 m², adică un pătrat cu latura de 100 m.
+Litrul este volumul unui cub cu latura de 1 dm.
+## Formule
+1 km = 1000 m; 1 m = 100 cm = 1000 mm
+1 m² = 10.000 cm²; 1 ha = 10.000 m²
+1 m³ = 1000 dm³ = 1000 l
+1 t = 1000 kg; 1 kg = 1000 g
+1 h = 60 min = 3600 s
+## Exemplu rezolvat
+Câte sticle de 500 ml se umplu din 3 litri?
+3 l = 3000 ml.
+3000 : 500 = 6 sticle.
+## Greșeli frecvente
+1 m² nu are 100 cm², ci 10.000 cm².
+Ora nu se împarte zecimal: 1,5 h înseamnă 1 h și 30 min.
+## Întrebări
+? Câți metri are 2,5 km?
++ 2500
+- 250
+- 25
+= Se înmulțește cu 1000.
+? Câți litri are 1 m³?
++ 1000
+- 100
+- 10
+= 1 m³ = 1000 dm³.
+? Câte minute au 2 ore și un sfert?
++ 135
+- 215
+- 125
+= 120 + 15.
+? Câți m² are un hectar?
++ 10.000
+- 1000
+- 100
+= 100 m · 100 m.
+? Câte grame au 0,3 kg?
++ 300
+- 30
+- 3000
+= Se înmulțește cu 1000.

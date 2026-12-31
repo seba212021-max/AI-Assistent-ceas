@@ -2,7 +2,7 @@
 @clasa XI
 @capitol Poezia
 # Mihai Eminescu: „Luceafărul”
-@cuvinte Eminescu, Luceafărul, Hyperion, Cătălina, Cătălin, Demiurgul, geniu, romantism, poem, tema geniului, Schopenhauer, alegorie, simboluri
+@cuvinte Eminescu, Luceafărul, Hyperion, Cătălina, Cătălin, Demiurgul, geniu, romantism, poem, tema geniului, Schopenhauer, alegorie, simboluri, fata de împărat, Demiurg, stea, nemuritor, a fost odată ca-n povești, dragoste
 ## Pe scurt
 „Luceafărul” este un poem romantic publicat în 1883. Tema este condiția omului de geniu, incapabil să fie fericit în lumea obișnuită. Luceafărul, Hyperion, iubește o pământeană, dar aceasta îl alege pe Cătălin, iar el rămâne în lumea lui, nemuritor și rece.
 ## Definiții
@@ -46,7 +46,7 @@ Sursa de inspirație este un basm cules de Richard Kunisch, „Fata în grădina
 - comparația
 = Lumea eternă se opune lumii trecătoare.
 # Curentele literare: de la romantism la postmodernism
-@cuvinte romantism, realism, simbolism, modernism, tradiționalism, clasicism, umanism, iluminism, neomodernism, postmodernism, trăsături curent literar, pașoptism, junimism
+@cuvinte romantism, realism, simbolism, modernism, tradiționalism, clasicism, umanism, iluminism, neomodernism, postmodernism, trăsături curent literar, pașoptism, junimism, Junimea, trăsături, epocă, scriitori, curent
 ## Pe scurt
 Curentul literar grupează scriitori cu aceleași principii artistice. Cele mai cerute la Bac sunt romantismul, realismul, simbolismul, modernismul, tradiționalismul, neomodernismul și postmodernismul.
 ## Definiții
@@ -91,7 +91,7 @@ Confundarea curentului literar cu specia literară.
 - regula celor trei unități
 = Textele fac trimitere la alte texte.
 # George Bacovia: „Plumb”
-@cuvinte Bacovia, Plumb, simbolism, cavou, sicrie, singurătate, amor întors, coroane
+@cuvinte Bacovia, Plumb, simbolism, cavou, sicrie, singurătate, amor întors, coroane, moarte, poezie, metal, tristețe, corbi
 ## Pe scurt
 „Plumb” este o poezie simbolistă din volumul cu același titlu, publicat în 1916. Tema este condiția poetului singur într-o lume apăsătoare. Cuvântul „plumb” se repetă de șase ori și sugerează greutatea, frigul și lipsa vieții.
 ## Definiții
@@ -133,7 +133,7 @@ Numărarea imaginilor fără să se spună ce sugerează.
 - un război
 = Apare mai ales în strofa a doua.
 # Lucian Blaga: „Eu nu strivesc corola de minuni a lumii”
-@cuvinte Blaga, corola de minuni, cunoaștere luciferică, cunoaștere paradisiacă, expresionism, artă poetică, Poemele luminii, mister, lumină
+@cuvinte Blaga, corola de minuni, cunoaștere luciferică, cunoaștere paradisiacă, expresionism, artă poetică, Poemele luminii, mister, lumină, taină, paradisiacă, poezie, lumina altora
 ## Pe scurt
 Poezia deschide volumul „Poemele luminii” din 1919 și este o artă poetică modernistă. Poetul alege să protejeze misterul lumii, nu să îl explice. El opune „lumina mea” luminii altora, care distruge taina.
 ## Definiții
@@ -175,7 +175,7 @@ Se uită trăsăturile moderniste: versul liber și metafora revelatorie.
 - un personaj
 = Elementele ei sunt flori, ochi, buze, morminte.
 # Tudor Arghezi: „Testament”
-@cuvinte Arghezi, Testament, Cuvinte potrivite, artă poetică, estetica urâtului, fiule, carte, străbuni, modernism
+@cuvinte Arghezi, Testament, Cuvinte potrivite, artă poetică, estetica urâtului, fiule, carte, străbuni, modernism, bube mucegaiuri și noroi, fiu, moștenire, robi
 ## Pe scurt
 „Testament” deschide volumul „Cuvinte potrivite” din 1927 și este o artă poetică modernistă. Poetul lasă fiului o carte, moștenire spirituală născută din suferința strămoșilor. Arta poate transforma urâtul în frumos.
 ## Definiții

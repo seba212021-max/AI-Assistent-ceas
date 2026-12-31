@@ -1,0 +1,187 @@
+@materie Matematică
+@clasa VI
+@capitol Rapoarte și numere întregi
+# Rapoarte, proporții și regula de trei simplă
+@cuvinte raport, proporție, direct proporțional, invers proporțional, rețetă, scară, dacă 3 costă, câți muncitori, împart în părți, extremi, mezi
+## Pe scurt
+Raportul a două numere este câtul lor. O proporție este egalitatea a două rapoarte; produsul extremilor este egal cu produsul mezilor. Mărimile direct proporționale cresc împreună, iar cele invers proporționale cresc una când scade cealaltă.
+## Definiții
+În proporția a/b = c/d, a și d sunt extremii, b și c sunt mezii.
+Mărimile direct proporționale au raportul constant, de exemplu cantitatea și prețul.
+Mărimile invers proporționale au produsul constant, de exemplu numărul de muncitori și timpul.
+## Formule
+a/b = c/d ⇔ a·d = b·c
+Direct proporționale: x/a = y/b
+Invers proporționale: x·a = y·b
+## Exemplu rezolvat
+3 kg de mere costă 12 lei. Cât costă 5 kg?
+Mărimi direct proporționale: 3/12 = 5/x.
+x = 12·5/3 = 20 de lei.
+## Greșeli frecvente
+Mai mulți muncitori termină mai repede: timpul este invers proporțional, nu direct.
+La scara 1:1000, 1 cm pe plan înseamnă 1000 cm în realitate, adică 10 m.
+## Întrebări
+? În proporția x/4 = 3/6, x este
++ 2
+- 8
+- 4,5
+= x = 4·3/6 = 2.
+? 4 muncitori termină în 6 zile. În câte zile termină 8?
++ 3
+- 12
+- 4
+= Invers proporționale: 4·6 = 8·x.
+? 2 caiete costă 7 lei. Cât costă 6?
++ 21 de lei
+- 14 lei
+- 42 de lei
+= Sunt de 3 ori mai multe.
+? Ce mărimi sunt direct proporționale?
++ cantitatea și prețul total
+- viteza și timpul pe același drum
+- numărul de muncitori și timpul
+= Dublând cantitatea se dublează prețul.
+? La scara 1:100, 5 cm pe plan sunt în realitate
++ 5 m
+- 50 m
+- 500 m
+= 5·100 = 500 cm.
+# Numere întregi și regula semnelor
+@cuvinte numere negative, minus, plus, minus ori minus, temperaturi sub zero, axa numerelor, opus, valoare absolută, adun numere cu semne diferite
+## Pe scurt
+La înmulțire și împărțire, două semne la fel dau plus, iar două semne diferite dau minus. La adunarea a două numere cu semne diferite se scad valorile absolute și se pune semnul celui cu valoarea absolută mai mare.
+## Definiții
+Numerele întregi sunt numerele naturale, opusele lor și zero.
+Opusul lui a este -a; suma lor este 0.
+Valoarea absolută este distanța până la 0 pe axă.
+## Formule
+(+)·(+) = +; (-)·(-) = +; (+)·(-) = -
+a - b = a + (-b)
+a - (-b) = a + b
+## Exemplu rezolvat
+Calculează -7 + 3 - (-5).
+-7 + 3 = -4.
+-4 + 5 = 1.
+## Greșeli frecvente
+„Minus cu minus fac plus” este valabil la înmulțire: -2 - 3 = -5, nu 5.
+-8 este mai mic decât -3, deși are valoarea absolută mai mare.
+(-2)² = 4, dar -2² = -4.
+## Întrebări
+? Cât este (-3)·(-4)?
++ 12
+- -12
+- -7
+= Semne la fel dau plus.
+? Cât este -5 + 2?
++ -3
+- 3
+- -7
+= Se scade 2 din 5 și rămâne semnul lui -5.
+? Cât este 4 - (-6)?
++ 10
+- -2
+- 2
+= A scădea un număr negativ înseamnă a aduna opusul.
+? Care număr este mai mare?
++ -2
+- -9
+- -5
+= Pe axă, -2 este cel mai în dreapta.
+? Dimineața sunt -4 grade și se încălzește cu 9. Câte grade sunt?
++ 5
+- 13
+- -13
+= -4 + 9 = 5.
+@capitol Geometrie
+# Unghiuri și drepte paralele
+@cuvinte grade, unghi drept, ascuțit, obtuz, complementare, suplementare, opuse la vârf, alterne interne, corespondente, secantă, bisectoare, raportor
+## Pe scurt
+Unghiul drept are 90°, cel ascuțit are mai puțin, iar cel obtuz are între 90° și 180°. Două unghiuri complementare au suma 90°, două suplementare au suma 180°. Când două drepte paralele sunt tăiate de o secantă, unghiurile alterne interne sunt egale, la fel și cele corespondente.
+## Definiții
+Unghiurile opuse la vârf sunt egale și apar la intersecția a două drepte.
+Bisectoarea împarte unghiul în două unghiuri egale.
+Două drepte paralele sunt în același plan și nu se întâlnesc.
+## Formule
+Complementul lui x: 90° - x
+Suplementul lui x: 180° - x
+Unghiuri în jurul unui punct: suma este 360°
+1° = 60′
+## Exemplu rezolvat
+Două unghiuri suplementare au raportul 1:2. Ce măsuri au?
+x + 2x = 180°, deci x = 60°.
+Unghiurile au 60° și 120°.
+## Greșeli frecvente
+Unghiurile alterne interne sunt egale doar dacă dreptele sunt paralele.
+Complementar înseamnă 90°, suplementar înseamnă 180°.
+## Întrebări
+? Complementul unui unghi de 35° are
++ 55°
+- 145°
+- 65°
+= 90 - 35.
+? Ce fel de unghi este cel de 120°?
++ obtuz
+- ascuțit
+- drept
+= Este între 90° și 180°.
+? Unghiurile opuse la vârf sunt
++ egale
+- complementare
+- suplementare
+= Apar la două drepte care se taie.
+? Bisectoarea unui unghi de 80° formează unghiuri de
++ 40°
+- 160°
+- 20°
+= Îl împarte în două părți egale.
+? Câte grade are un unghi alungit?
++ 180°
+- 90°
+- 360°
+= Laturile lui formează o dreaptă.
+# Triunghiul: tipuri, suma unghiurilor, linii importante
+@cuvinte isoscel, echilateral, dreptunghic, scalen, mediană, înălțime, mediatoare, bisectoare, congruență, LUL, ULU, LLL, 180 de grade, cum demonstrez că două triunghiuri sunt egale
+## Pe scurt
+Suma unghiurilor unui triunghi este 180°. Triunghiul isoscel are două laturi egale și unghiurile de la bază egale; cel echilateral are toate laturile egale și unghiurile de 60°. Două triunghiuri sunt congruente dacă se verifică unul dintre cazurile LUL, ULU sau LLL.
+## Definiții
+Mediana unește vârful cu mijlocul laturii opuse; medianele se întâlnesc în centrul de greutate.
+Înălțimea este perpendiculara din vârf pe latura opusă; înălțimile se întâlnesc în ortocentru.
+Mediatoarea este perpendiculara pe mijlocul unei laturi; mediatoarele se întâlnesc în centrul cercului circumscris.
+Bisectoarele se întâlnesc în centrul cercului înscris.
+## Formule
+A + B + C = 180°
+Unghiul exterior este suma celor două unghiuri interioare neadiacente cu el
+Centrul de greutate: la 2/3 de vârf pe mediană
+## Exemplu rezolvat
+Un triunghi isoscel are unghiul de la vârf de 40°. Cât au unghiurile de la bază?
+180° - 40° = 140°.
+140° : 2 = 70° fiecare.
+## Greșeli frecvente
+Trei unghiuri egale nu dovedesc că triunghiurile sunt congruente, ci doar asemenea.
+Suma a două laturi trebuie să fie mai mare decât a treia: 2, 3 și 6 nu formează triunghi.
+## Întrebări
+? Un triunghi are unghiuri de 50° și 60°. Al treilea are
++ 70°
+- 80°
+- 110°
+= 180 - 110.
+? Unde se întâlnesc medianele?
++ în centrul de greutate
+- în ortocentru
+- în centrul cercului înscris
+= Punctul împarte mediana în raport de 2 la 1.
+? Ce unghiuri are triunghiul echilateral?
++ 60° fiecare
+- 45° fiecare
+- 90°, 45°, 45°
+= 180 : 3.
+? Ce lungimi pot forma un triunghi?
++ 3, 4, 5
+- 1, 2, 5
+- 2, 2, 4
+= Suma oricăror două este mai mare decât a treia.
+? Cazul LUL înseamnă
++ două laturi și unghiul dintre ele
+- două unghiuri și o latură
+- trei laturi
+= Unghiul trebuie să fie cuprins între cele două laturi.

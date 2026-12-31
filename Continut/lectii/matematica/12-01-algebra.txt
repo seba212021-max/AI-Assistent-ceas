@@ -2,7 +2,7 @@
 @clasa XII
 @capitol Structuri algebrice și polinoame
 # Legi de compoziție și grupuri
-@cuvinte grup, grup abelian, asociativitate, comutativitate, element neutru, element simetrizabil, simetric, morfism, izomorfism, monoid, parte stabilă, subgrup
+@cuvinte grup, grup abelian, asociativitate, comutativitate, element neutru, element simetrizabil, simetric, morfism, izomorfism, monoid, parte stabilă, subgrup, simetrizabil, asociativ, comutativ, abelian, tabla legii, lege steluță
 ## Pe scurt
 O lege de compoziție combină două elemente ale unei mulțimi și dă un element din aceeași mulțime. Un grup are o lege asociativă, cu element neutru și cu simetric pentru fiecare element. Dacă legea este și comutativă, grupul este abelian.
 ## Definiții
@@ -47,7 +47,7 @@ Trebuie verificat întâi că rezultatul rămâne în mulțime.
 - 5
 = 5 + (-5) = 0.
 # Inele și corpuri
-@cuvinte inel, corp, distributivitate, clase de resturi, Z_n, divizori ai lui zero, elemente inversabile
+@cuvinte inel, corp, distributivitate, clase de resturi, Z_n, divizori ai lui zero, elemente inversabile, inversabil, modulo
 ## Pe scurt
 Un inel are două operații: față de adunare este grup abelian, înmulțirea este asociativă cu element unitate și este distributivă față de adunare. Un corp este un inel în care orice element nenul are invers.
 ## Definiții
@@ -89,7 +89,7 @@ Z este inel, dar nu corp.
 - 4
 = 3·5 = 15 = 1 în Z_7.
 # Polinoame
-@cuvinte grad, rădăcini, teorema împărțirii cu rest, Bezout, Horner, Viète, polinom ireductibil, rădăcini raționale, rest
+@cuvinte grad, rădăcini, teorema împărțirii cu rest, Bezout, Horner, Viète, polinom ireductibil, rădăcini raționale, rest, împărțire, coeficienți, ireductibil, factori, X la a treia, schema
 ## Pe scurt
 Un polinom este o expresie f = a_n X^n + ... + a_1 X + a_0. Restul împărțirii la X - a este f(a), deci a este rădăcină exact când X - a divide pe f. Relațiile lui Viète leagă rădăcinile de coeficienți.
 ## Definiții
