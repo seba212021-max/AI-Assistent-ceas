@@ -206,7 +206,7 @@ public enum Text {
     static let sinonime: [String: [String]] = {
         var r: [String: [String]] = [:]
         for g in ["batalie lupta confruntare infrangere victorie", "aparut publicat aparitie publicare", "calculator computer", "medic doctor", "automobil masina", "pret cost", "elev scolar", "deces moarte murit mort", "nascut nastere", "conducator domnitor domn voievod rege", "scriitor autor",
-                  "sofer conducator", "salariu remuneratie", "munca serviciu", "concediere concediat demis", "inalt inaltime altitudine", "adanc adancime", "lung lungime", "populatie locuitori", "viteza rapiditate", "marime dimensiune", "presedinte prezidential prezidentiala", "parlament parlamentar", "fura furt furat", "ucis omorat asasinat", "tara stat", "sangerare hemoragie", "arsura ars oparit", "amenda sanctiune", "chirie inchiriere locatiune", "zis spus afirmat"] {
+                  "sofer conducator", "salariu remuneratie", "munca serviciu", "concediere concediat demis", "inalt inaltime altitudine", "adanc adancime", "lung lungime", "populatie locuitori", "viteza rapiditate", "marime dimensiune", "presedinte prezidential prezidentiala", "parlament parlamentar", "fura furt furat", "ucis omorat asasinat", "tara stat", "sangerare hemoragie", "arsura ars oparit", "amenda sanctiune", "chirie inchiriere locatiune", "zis spus afirmat", "aderat aderare intrat"] {
             let w = g.split(separator: " ").map { radacina(String($0)) }
             for x in w { r[x, default: []] += w.filter { $0 != x } }
         }

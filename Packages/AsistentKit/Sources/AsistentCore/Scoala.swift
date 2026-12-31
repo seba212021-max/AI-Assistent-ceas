@@ -3,8 +3,13 @@ import Foundation
 /// Formulele de școală aplicate pe numerele din întrebare: geometrie, numărare, șiruri, fizică, chimie, informatică.
 extension Probleme {
     static func scoala(_ p: Problema) -> R? {
-        for f in [program, submultimi, divizori, progresie, polinom, dreapta, matrice, modulComplex, bazaNumeratie, grafuri, forme, presiune, unde, mecanica, caldura, concentratie, element, compara] { if let r = f(p) { return r } }
+        for f in [infinit, program, submultimi, divizori, progresie, polinom, dreapta, matrice, modulComplex, bazaNumeratie, grafuri, forme, presiune, unde, mecanica, caldura, concentratie, element, compara] { if let r = f(p) { return r } }
         return nil
+    }
+    /// „Cel mai mare număr natural/prim/par”: nu există, oricât de mare e unul, urmează altul.
+    static func infinit(_ p: Problema) -> R? {
+        guard let g = p.g(#"\b(?:cel mai mare|ultimul) numar (natural|prim|par|impar|intreg|real|rational|pozitiv)\W*(?:din lume|posibil|care exista|existent)?\W*$"#) else { return nil }
+        return R(rezultat: "Nu există: sunt o infinitate", pasi: [g[1] == "prim" ? "Dacă ar fi un număr finit de numere prime, produsul lor plus 1 nu s-ar împărți la niciunul (demonstrația lui Euclid)." : "Oricare ar fi numărul ales, dacă îi adaugi \(["par", "impar"].contains(g[1]) ? 2 : 1) obții unul mai mare, tot \(g[1])."])
     }
     /// „12π ≈ 37,699”
     static func cuPi(_ k: Double, _ u: String) -> String { let e = Analiza.exact(k) ?? s(k); return "\(e == "1" ? "" : e)π\(u.isEmpty ? "" : " \(u)") ≈ \(s(k * .pi))\(u.isEmpty ? "" : " \(u)")" }
@@ -229,7 +234,7 @@ extension Probleme {
     static func element(_ p: Problema) -> R? {
         func fisa(_ i: Int) -> String { "\(elemente[i].1.capitalized) (\(elemente[i].0))" }
         if p.are("element|atom"), let g = p.g(#"(?:numar\w* atomic|\bz)\D{0,8}(\d+)|(\d+) (?:de )?protoni"#), let z = Int(g[1] + g[2]), (1...118).contains(z) { return R(rezultat: fisa(z - 1), pasi: ["Z = \(z) înseamnă \(z) protoni în nucleu."]) }
-        let cere = p.are(#"numar\w* atomic|cati protoni"#), simbol = p.are("simbol\\w* chimic|ce simbol|simbolul"); guard cere || simbol || p.are("ce element") else { return nil }
+        let cere = p.are(#"numar\w* atomic|cati protoni"#), simbol = p.are("simbol\\w* chimic|ce simbol|simbolul"); guard cere || simbol && p.are("chimi|element|metal|gaz") || p.are("ce element (?:chimic|are|este|e|are simbol)") else { return nil }
         let c = Set(Text.cuvinte(p.brut).map(Text.radacina)), sim = p.brut.split(whereSeparator: { !$0.isLetter }).map(String.init)
         if let i = elemente.firstIndex(where: { c.contains(Text.radacina(Text.faraDiacritice($0.1))) }) ?? elemente.firstIndex(where: { e in e.0.count > 1 && sim.contains(e.0) }) ?? (p.are("simbol") ? elemente.firstIndex { e in sim.dropFirst().contains(e.0) } : nil) {
             return cere ? R(rezultat: "Z = \(i + 1)", pasi: ["\(fisa(i)): \(i + 1) protoni în nucleu"]) : R(rezultat: fisa(i), pasi: ["Numărul atomic Z = \(i + 1)"])
@@ -243,18 +248,58 @@ struct MiniProgram {
     indirect enum V: Equatable { case i(Int), d(Double), t(String), b(Bool), l([V]) }
     struct Nu: Error {}
     var c: [Character], k = 0, cpp: Bool, pasi: [String] = []
+    var nume: [String: Int] = [:], valori: [V] = []   // două nume pot arăta spre aceeași listă („b = a”)
+    var intregi: Set<String> = []                     // variabile C++ declarate int: păstrează doar partea întreagă
+
+    /// `int x = 7`, `a = [1, 2]`, `b = a`, `x += 3`, `x++`, `b.append(3)`: instrucțiunile dinaintea afișării.
+    mutating func instructiuni(_ t: String) throws {
+        for r in t.split(whereSeparator: { $0 == ";" || $0 == "\n" }).map({ $0.trimmingCharacters(in: .whitespaces) }) where !r.isEmpty {
+            if r.range(of: #"^(?:#include.*|using namespace std|int main\(\)\s*\{?|import .*|from .*)$"#, options: .regularExpression) != nil { continue }
+            if let g = Calcul.gaseste(#"^([A-Za-z_]\w*)\s*(\+\+|--)$|^(\+\+|--)([A-Za-z_]\w*)$"#, r), cpp { let n = g[1] + g[4]; guard let i = nume[n] else { throw Nu() }; valori[i] = .i(try intreg(valori[i]) + ((g[2] + g[3]).hasPrefix("+") ? 1 : -1)); continue }
+            if let g = Calcul.gaseste(#"^([A-Za-z_]\w*)\.(append|pop|sort|reverse|extend|insert|remove|clear)\((.*)\)$"#, r), !cpp {
+                guard let i = nume[g[1]], case .l(var l) = valori[i] else { throw Nu() }
+                func arg() throws -> [V] { var m = self; m.c = Array(g[3] + ")"); m.k = 0; let a = try m.lista(")"); guard m.gata else { throw Nu() }; return a }
+                let a = try arg()
+                switch g[2] {
+                case "append": guard a.count == 1 else { throw Nu() }; l.append(a[0])
+                case "extend": guard a.count == 1, case .l(let x) = a[0] else { throw Nu() }; l += x
+                case "pop": guard !l.isEmpty else { throw Nu() }; if let x = a.first { var j = try intreg(x); if j < 0 { j += l.count }; guard l.indices.contains(j) else { throw Nu() }; l.remove(at: j) } else { l.removeLast() }
+                case "insert": guard a.count == 2 else { throw Nu() }; let j = try intreg(a[0]); l.insert(a[1], at: min(max(j < 0 ? j + l.count : j, 0), l.count))
+                case "remove": guard let x = a.first, let j = l.firstIndex(of: x) else { throw Nu() }; l.remove(at: j)
+                case "clear": l = []
+                case "reverse": l.reverse()
+                default: let n = try l.map(numar); l = zip(l, n).sorted { $0.1 < $1.1 }.map(\.0)
+                }
+                valori[i] = .l(l); continue
+            }
+            guard let g = Calcul.gaseste(cpp ? #"^(?:(int|long long|long|double|float|bool|string|auto) )?\s*([A-Za-z_]\w*)\s*([-+*/%]?)=(?!=)\s*(.+)$"# : #"^()([A-Za-z_]\w*)\s*(\+|-|\*\*|\*|//|/|%)?=(?!=)\s*(.+)$"#, r) else { throw Nu() }
+            // „int a = 3, b = 4”
+            if cpp, !g[1].isEmpty, let v = g[4].range(of: #",\s*(?=[A-Za-z_]\w*\s*=)"#, options: .regularExpression) { try instructiuni("\(g[1]) \(g[2]) = \(g[4][..<v.lowerBound]);\(g[1]) \(g[4][v.upperBound...])"); continue }
+            // „b = a”: același obiect, nu o copie
+            if !cpp, g[3].isEmpty, let i = nume[g[4].trimmingCharacters(in: .whitespaces)] { if case .l = valori[i] { nume[g[2]] = i; continue } }
+            var m = self; m.c = Array(g[3].isEmpty ? g[4] : "\(g[2]) \(g[3]) (\(g[4]))"); m.k = 0; var v = try m.sau(); guard m.gata else { throw Nu() }
+            if g[1] == "int" || g[1].hasPrefix("long") { intregi.insert(g[2]) }
+            if intregi.contains(g[2]) { v = .i(Int(try numar(v))) } else if ["double", "float"].contains(g[1]) { v = .d(try numar(v)) }
+            if !g[3].isEmpty, let i = nume[g[2]], case .l = valori[i] { valori[i] = v } else if cpp, let i = nume[g[2]] { valori[i] = v } else { nume[g[2]] = valori.count; valori.append(v) }
+        }
+    }
+    static let explicatii = (liste: "„b = a” nu copiază lista: ambele nume arată spre aceeași listă.", text: "Textele se scriu fără ghilimele; „*” le repetă, „+” le lipește.")
 
     static func ruleaza(_ q: String) -> (iesire: String, pasi: [String])? {
         let t = q.replacingOccurrences(of: "“", with: "\"").replacingOccurrences(of: "”", with: "\"").replacingOccurrences(of: "„", with: "\"").replacingOccurrences(of: "’", with: "'").replacingOccurrences(of: "‘", with: "'")
         guard !t.contains("for"), !t.contains("while"), !t.contains("def ") else { return nil }
+        // ce e înaintea codului („În Python:”, „Ce afișează”) nu face parte din program
+        func cod(_ x: Substring, _ cpp: Bool) -> String { let y = String(x); guard let i = y.range(of: cpp ? #"(?:int|long|double|float|bool|string|auto|#include|using)\s+[A-Za-z_<]"# : #"(?<![\w.])[A-Za-z_]\w*\s*(?:[-+*/%]|//|\*\*)?=(?!=)"#, options: .regularExpression) else { return "" }; return String(y[i.lowerBound...]) }
         if let r = t.range(of: "print(") {
-            var m = MiniProgram(c: Array(t[r.upperBound...]), cpp: false)
-            guard let a = try? m.lista(")") else { return nil }
-            return (a.map { m.scrie($0, sus: true) }.joined(separator: " "), a.contains { if case .t = $0 { true } else { false } } ? ["Textele se scriu fără ghilimele; „*” le repetă, „+” le lipește."] : ["// e câtul întreg, % e restul, / dă număr cu virgulă."])
+            var m = MiniProgram(c: [], cpp: false); let i = cod(t[..<r.lowerBound], false); guard (try? m.instructiuni(i)) != nil else { return nil }
+            m.c = Array(t[r.upperBound...]); guard let a = try? m.lista(")") else { return nil }
+            let comune = Dictionary(grouping: m.nume, by: \.value).contains { $0.value.count > 1 }
+            return (a.map { m.scrie($0, sus: true) }.joined(separator: " "), comune ? [explicatii.liste] : a.contains { if case .t = $0 { true } else { false } } ? [explicatii.text] : a.contains { if case .l = $0 { true } else { false } } ? [] : ["// e câtul întreg, % e restul, / dă număr cu virgulă."])
         }
         guard let r = t.range(of: #"cout\s*<<"#, options: .regularExpression) else { return nil }
-        let e = t[r.upperBound...].replacingOccurrences(of: #";.*$|\?\s*$|<<\s*(?:std::)?endl.*$"#, with: "", options: .regularExpression); var o = ""
-        for x in e.components(separatedBy: "<<") { var m = MiniProgram(c: Array(x), cpp: true); guard let v = try? m.sau(), m.gata else { return nil }; o += m.scrie(v, sus: true) }
+        var p = MiniProgram(c: [], cpp: true); guard (try? p.instructiuni(cod(t[..<r.lowerBound], true))) != nil else { return nil }
+        let e = t[r.upperBound...].replacingOccurrences(of: #";[\s\S]*$|\?\s*$|<<\s*(?:std::)?endl[\s\S]*$"#, with: "", options: .regularExpression); var o = ""
+        for x in e.components(separatedBy: "<<") { var m = p; m.c = Array(x); guard let v = try? m.sau(), m.gata else { return nil }; o += m.scrie(v, sus: true) }
         return (o, ["În C++, împărțirea a două numere întregi dă câtul întreg."])
     }
     var gata: Bool { mutating get { sari(); return k >= c.count } }
@@ -350,6 +395,7 @@ struct MiniProgram {
             default: let n = try a.map(intreg), de = n.count > 1 ? n[0] : 0, la = n.count > 1 ? n[1] : n[0], p = n.count > 2 ? n[2] : 1; guard p != 0, abs((la - de) / p) <= 1000 else { throw Nu() }; return .l(stride(from: de, to: la, by: p).map { .i($0) })
             }
         }
+        if c[k].isLetter || c[k] == "_" { var n = ""; while k < c.count, c[k].isLetter || c[k].isNumber || c[k] == "_" { n.append(c[k]); k += 1 }; if let i = nume[n] { return valori[i] } }
         throw Nu()
     }
     func scrie(_ v: V, sus: Bool) -> String {

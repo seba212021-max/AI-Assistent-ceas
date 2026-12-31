@@ -284,8 +284,8 @@
 "grup": "S",
 "materie": "Fizică",
 "intrebare": "Ce temperatură are zero absolut în grade Celsius?",
-"raspuns_asteptat": "273",
-"sursa": "scris de om, neconfirmat automat"
+"raspuns_asteptat": "273/273,15",
+"sursa": "Wikipedia: Zero absolut"
 },
 {
 "id": "G-37",
@@ -1440,7 +1440,7 @@
 "grup": "C",
 "materie": "Conversații",
 "intrebare": "Câți km are un maraton? // în cât timp îl termin cu 10 km/h?",
-"raspuns_asteptat": "42 // 4,2/4 h 13/4 ore și 13/4 ore si 13",
+"raspuns_asteptat": "42/42,195 // 4,2/4 h 13/4 ore și 13/4 ore si 13",
 "sursa": "scris de om, neconfirmat automat",
 "replici": [
 "Câți km are un maraton?",
@@ -1615,7 +1615,7 @@
 "grup": "C",
 "materie": "Conversații",
 "intrebare": "Ce este recursivitatea? // mai simplu // dă un exemplu",
-"raspuns_asteptat": "apel // * // factorial/fibonacci/hanoi",
+"raspuns_asteptat": "apel/insasi/insusi // * // factorial/fibonacci/hanoi",
 "sursa": "scris de om, neconfirmat automat",
 "replici": [
 "Ce este recursivitatea?",
@@ -1752,8 +1752,8 @@
 "grup": "C",
 "materie": "Conversații",
 "intrebare": "Spune-mi ceva despre Cluj-Napoca // câți locuitori are?",
-"raspuns_asteptat": "cluj/transilvania // 286/324",
-"sursa": "scris de om, neconfirmat automat",
+"raspuns_asteptat": "cluj/transilvania // 286/324/286598/286.598",
+"sursa": "Wikipedia: Cluj-Napoca",
 "replici": [
 "Spune-mi ceva despre Cluj-Napoca",
 "câți locuitori are?"

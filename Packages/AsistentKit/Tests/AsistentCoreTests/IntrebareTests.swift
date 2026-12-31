@@ -69,7 +69,7 @@ final class IntrebareTests: XCTestCase {
         func text(_ q: String) -> String { if case .gasit(_, let e) = Asamblare.raspunde(q, in: c) { return e }; return "" }
         XCTAssertEqual(text("Ce populație are Cluj-Napoca?"), "Cluj-Napoca\nPopulație: 286.598.\nRecensământ: 2021.")
         XCTAssertEqual(text("cine a regizat titanic"), "Titanic (film din 1997)\nRegizor: James Cameron.")
-        XCTAssertEqual(text("cât de înalt este turnul eiffel"), "Are o înălțime de 330 m.")
+        XCTAssertEqual(text("cât de înalt este turnul eiffel"), "Turnul Eiffel: Are o înălțime de 330 m.")   // propoziția ruptă din context primește numele articolului
         XCTAssertNil(c.atribut("ce populație are Atlantida")?.text)
         XCTAssertNil(c.atribut("ce este populația")?.text)
     }

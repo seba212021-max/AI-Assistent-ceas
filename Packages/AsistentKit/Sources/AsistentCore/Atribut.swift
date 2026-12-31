@@ -98,7 +98,7 @@ extension Cautare {
                     guard rezerva == nil, let e = a.propozitie else { continue }
                     for x in pas.prefix(40) where x.titlu != Atribut.sectiune {
                         if let s = Text.propozitii(x.text).first(where: { $0.count < 420 && $0.range(of: e, options: [.regularExpression, .caseInsensitive]) != nil }) {
-                            rezerva = (Gasit(pasaj: x, scor: 1, acoperire: 1), s, false); break
+                            rezerva = (Gasit(pasaj: x, scor: 1, acoperire: 1), Cautare.cuTitlu(s, x), false); break
                         }
                     }
                 }

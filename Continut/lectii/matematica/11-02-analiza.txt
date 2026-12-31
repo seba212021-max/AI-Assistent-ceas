@@ -146,6 +146,7 @@ Schimbarea semnului garantează o rădăcină doar dacă funcția este continuă
 ## Pe scurt
 Derivata lui f în x0 este limita raportului (f(x) - f(x0))/(x - x0) când x → x0. Geometric, este panta tangentei la grafic. Fizic, este viteza de variație.
 ## Definiții
+Derivata lui f în x0 este limita raportului (f(x) - f(x0))/(x - x0) când x tinde la x0; ea este panta tangentei la grafic și arată cât de repede variază funcția.
 f este derivabilă în x0 dacă limita raportului există și este finită.
 Tangenta la grafic în x0: y - f(x0) = f'(x0)(x - x0).
 Orice funcție derivabilă într-un punct este continuă în acel punct.

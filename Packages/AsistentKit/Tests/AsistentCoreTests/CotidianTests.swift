@@ -26,8 +26,21 @@ final class CotidianTests: XCTestCase {
             ("Calculează 20% din 150 plus 10% din 90", "39"),
             ("Ce element are numărul atomic 79?", "Au"),
             ("Aria unui triunghi cu laturile 5, 12 și 13?", "30"),
+            ("câte combinații de 5 din 40 există?", "658 008"),
+            ("Care e cel mai mare număr par?", "infinitate"),
             ("Volumul unui con cu raza 6 și înălțimea 7?", "84π"),
         ])
+    }
+    func testCod() {
+        contine([
+            ("Ce afișează în C++: int a=9, b=2; cout << a/b*3.0;", "12"),
+            ("În Python: x=[4,5]; y=x; y.append(6); print(x, len(y))", "[4, 5, 6] 3"),
+            ("In C++: int n=5; n+=3; n++; cout << n%4;", "1"),
+            ("Python: a=3; b=a; b+=1; print(a, b)", "3 4"),
+            ("Python: l=[3,1,2]; l.sort(); print(l[0], l[-1])", "1 3"),
+        ])
+        XCTAssertEqual(r("Ce afișează: for i in range(3): print(i)"), "nil")
+        XCTAssertEqual(r("Ce înseamnă simbolul inimii în poezie?"), "nil")
     }
     func testNuInventeaza() {
         for q in ["Cât costă un bilet la Paris?", "Ce buget are România?", "Câți lei au fost în circulație?", "Ce vârstă are Pământul?", "Cât face un om pe lună?"] { XCTAssertEqual(r(q), "nil", q) }
@@ -38,6 +51,18 @@ final class CotidianTests: XCTestCase {
         }
         XCTAssertEqual(Text.indreapta("când îi scriu mamei o scrisoare"), "când îi scriu mamei o scrisoare")
         XCTAssertEqual(Text.indreapta("cum o ajut pe bunica"), "cum o ajut pe bunica")
+    }
+    func testTermenulDefinit() {
+        for (q, t) in [("Ce este osmoza?", "osmoza"), ("Cine a fost Vlad Țepeș?", "vlad tepes"), ("nu înțeleg determinanții", "determinantii"), ("fracția ce înseamnă", "fractia")] { XCTAssertEqual(Cautare.termenDefinit(q)?.termen, t, q) }
+        XCTAssertNil(Cautare.termenDefinit("Ce este mai greu, fierul sau aurul când plouă?"))
+        XCTAssertTrue(Cautare.defineste("Osmoza este trecerea apei printr-o membrană.", ["osmoz"]) > 0)
+        XCTAssertEqual(Cautare.defineste("Apa trece prin osmoză.", ["osmoz"]), 0)
+    }
+    func testRaspunsulAreFelulCerut() {
+        XCTAssertTrue(Cautare.areRaspuns("Romanul a fost scris de Liviu Rebreanu.", .om, "Cine a scris Răscoala?"))
+        XCTAssertFalse(Cautare.areRaspuns("Unde a fost scris romanul?", .om, "Cine a scris romanul?"))
+        XCTAssertTrue(Cautare.numara("Corpul are 206 oase.", Cautare.numarat("Câte oase are corpul?")!))
+        XCTAssertFalse(Cautare.numara("Oasele se refac în 6 săptămâni.", Cautare.numarat("Câte oase are corpul?")!))
     }
     func testOraSiData() {
         let d = ISO8601DateFormatter().date(from: "2027-03-14T12:05:00Z")!

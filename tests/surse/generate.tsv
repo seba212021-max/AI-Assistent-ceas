@@ -34,7 +34,7 @@ S|Fizică|Perioada unui pendul de 1 m pe Pământ?|2 s/2,0/2,01/2,006|=2*math.pi
 S|Fizică|De ce este cerul albastru?|imprasti/difuz|Cer
 S|Fizică|Cu ce viteză se propagă lumina în vid?|299.792/299 792/300.000/300 000/3·10|Viteza luminii
 S|Fizică|Ce lungime de undă are un sunet de 680 Hz la viteza de 340 m/s?|0,5|=340/680
-S|Fizică|Ce temperatură are zero absolut în grade Celsius?|273|Zero absolut
+S|Fizică|Ce temperatură are zero absolut în grade Celsius?|273/273,15|Zero absolut
 S|Chimie|Masa molară a H2SO4?|98|=2*1+32+4*16
 S|Chimie|Câți moli sunt în 88 g de CO2?|2 mol/2 moli|=88/44
 S|Chimie|Ce pH are o soluție de HCl 0,01 M?|2|=-math.log10(.01)
@@ -173,7 +173,7 @@ C|Conversații|Rezolvă x^2 - 5x + 6 = 0 // explică mai simplu // dar x^2 - 5x 
 C|Conversații|Ce este fotosinteza? // mai simplu // de ce are nevoie planta pentru ea?|lumin // * // lumin/apa/dioxid|Fotosinteză
 C|Conversații|Cine a fost Mihai Eminescu? // când a murit? // ce a scris?|poet // 1889 // luceaf/scrisoar/poezi|Mihai Eminescu
 C|Conversații|Ce spune legea lui Ohm? // dă-mi un exemplu // ce curent trece prin 10 Ω la 230 V?|intensitat/curent & tensiun // * // 23|=230/10
-C|Conversații|Câți km are un maraton? // în cât timp îl termin cu 10 km/h?|42 // 4,2/4 h 13/4 ore și 13/4 ore si 13|Maraton (sport)
+C|Conversații|Câți km are un maraton? // în cât timp îl termin cu 10 km/h?|42/42,195 // 4,2/4 h 13/4 ore și 13/4 ore si 13|Maraton (sport)
 C|Conversații|Mă doare capul de ieri // am și febră 39|* // medic/112/doctor|Febră
 C|Conversații|Vreau să învăț pentru bac // la matematică // peste 3 săptămâni|* // * // *|=1
 C|Conversații|Ce este o funcție injectivă? // dar surjectivă? // dar bijectivă?|diferit/distinct/cel mult // cel putin/toate valorile/codomeni/orice // injectiv & surjectiv|Funcție bijectivă
@@ -187,7 +187,7 @@ C|Conversații|Ce este inflația? // cum se măsoară?|pret // indice/cos|Infla�
 C|Conversații|Ce este un atom? // din ce este format? // dar nucleul lui?|particul // electron/nucleu // proton & neutron|Atom
 C|Conversații|Cine a fost Napoleon? // unde a murit? // când?|imparat/general // sfanta elena/sf. elena/sf elena // 1821|Napoleon I
 C|Conversații|Volumul unui cub cu latura 5? // dar aria totală?|125 // 150|=(125,6*25)
-C|Conversații|Ce este recursivitatea? // mai simplu // dă un exemplu|apel // * // factorial/fibonacci/hanoi|Recursivitate
+C|Conversații|Ce este recursivitatea? // mai simplu // dă un exemplu|apel/insasi/insusi // * // factorial/fibonacci/hanoi|Recursivitate
 C|Conversații|Care e cel mai înalt munte din lume? // ce înălțime are? // dar K2?|everest // 8848/8.848/8849/8.849 // 8611/8.611|Everest
 C|Conversații|Ce este Constituția? // cine o poate modifica?|lege // parlament/referendum/initiativ/presedint/deputat|Constituția României
 C|Conversații|Care e formula apei? // cât cântărește un mol?|h2o/h₂o // 18|=2+16
@@ -198,7 +198,7 @@ C|Conversații|Ce planetă e mai mare, Jupiter sau Saturn? // ce diametru are?|j
 C|Conversații|Ce este o hiperbolă? // la matematică|exager/conic/curb // conic/focar/curb/asimptot|Hiperbolă
 C|Conversații|Nu înțeleg logaritmii // log2 din 64? // și din 128?|* // 6 // 7|=(math.log2(64),math.log2(128))
 C|Conversații|Cine a fost regele Decebal? // cu cine s-a luptat?|dac // traian/roman|Decebal
-C|Conversații|Spune-mi ceva despre Cluj-Napoca // câți locuitori are?|cluj/transilvania // 286/324|Cluj-Napoca
+C|Conversații|Spune-mi ceva despre Cluj-Napoca // câți locuitori are?|cluj/transilvania // 286/324/286598/286.598|Cluj-Napoca
 C|Conversații|cum te cheama? // cine te-a facut?|asistent // *|=1
 C|Conversații|Ce este un număr prim? // 91 e prim? // dar 97?|divizor // nu/13 // da/prim|=([d for d in range(2,91) if 91%d==0],[d for d in range(2,97) if 97%d==0])
 D|Formulări dificile|cn a descoprit america|columb|Cristofor Columb

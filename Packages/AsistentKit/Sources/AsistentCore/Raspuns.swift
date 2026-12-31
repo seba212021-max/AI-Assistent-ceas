@@ -15,9 +15,18 @@ public enum Stil: String, Sendable { case scurt, simplu, detalii }
 /// De la întrebare la răspuns, fără model. Modelul poate doar să reformuleze ce s-a găsit aici.
 public enum Asamblare {
     public static func raspunde(_ q: String, in c: Cautare) -> Raspuns {
+        let r = unaSingura(q, in: c)
+        // „descoprit”, „romna”: dacă nu s-a găsit nimic sigur, se încearcă o dată întrebarea cu literele îndreptate
+        let greseli = switch r { case .aproape(let x, _): x.corecturi; case .necunoscut(_, let x, _): x; default: [String: String]() }
+        guard !greseli.isEmpty else { return r }
+        let nou = Text.cuvinte(q).map { greseli[$0] ?? $0 }.joined(separator: " ")
+        guard nou != Text.cuvinte(q).joined(separator: " "), case .gasit(var x, let e) = unaSingura(nou, in: c) else { return r }
+        x.corecturi = greseli; return .gasit(x, extras: e)
+    }
+    static func unaSingura(_ q: String, in c: Cautare) -> Raspuns {
         if let r = Calcul.rezolva(q) ?? Probleme.rezolva(q) ?? Silogism.verifica(q) { return .calcul(r) }
         var r = c.cauta(q)
-        if let x = c.definitie(q) ?? c.superlativ(q) {
+        if let x = c.definitie(q) ?? c.superlativ(q) ?? c.intaiul(q) ?? c.sectiune(q) ?? c.cerere(q) {
             r.gasite = Array(([x.gasit] + r.gasite.filter { $0.pasaj.id != x.gasit.pasaj.id }).prefix(5)); return .gasit(r, extras: x.text)
         }
         // o lecție care acoperă toată întrebarea rămâne prima, dacă articolul are doar o propoziție asemănătoare
@@ -33,8 +42,12 @@ public enum Asamblare {
         }
         r.gasite.removeAll(where: nuRaspunde); r.aproape.removeAll(where: nuRaspunde)
         // la „cine”, „când”, „cât” contează propoziția care chiar răspunde, nu pasajul cu cele mai multe cuvinte comune
-        if let x = c.propozitie(q, r), x.acoperire > 0.8, x.acoperire > x.prima + 0.12 {
+        if let x = c.propozitie(q, r), x.acoperire > 0.8, x.acoperire > x.prima + 0.12, !Cautare.perecheLipsa(q, x.gasit.pasaj) {
             r.gasite = [x.gasit] + r.gasite.filter { $0.pasaj.id != x.gasit.pasaj.id }; return .gasit(r, extras: x.text)
+        }
+        if let g = r.gasite.first {
+            if let m = Cautare.anacronism(q, g.pasaj) { return .mesaj(m, apropiate: r.apropiate) }
+            if Cautare.perecheLipsa(q, g.pasaj) { return .aproape(r, extras: complet(q, g, in: c)) }
         }
         // un nume, un an sau un articol de lege din întrebare care nu apare nicăieri: textul e despre altceva
         if let g = r.gasite.first, let l = lipsaGrava(q, g) {

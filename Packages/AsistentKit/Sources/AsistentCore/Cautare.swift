@@ -15,6 +15,7 @@ public struct Rezultat: Sendable {
     public var apropiate: [FisaDocument]     // subiecte de arătat când nu există răspuns
     public var corecturi: [String: String]   // cuvânt scris greșit → termenul folosit
     public var termeni: [String]
+    var larg: [Gasit] = []   // și cele de sub primele cinci: propoziția care răspunde poate fi mai jos
     var ponderi: [(forme: Set<String>, pondere: Double, original: String)] = []   // cuvintele cu sens ale întrebării și cât cântăresc
     public var relevant: Bool { !gasite.isEmpty }
 }
@@ -194,13 +195,14 @@ public final class Cautare {
             guard n < 2 else { continue }
             peDoc[g.pasaj.fisa.id] = n + 1
             bune.append(g)
-            if bune.count >= max(limita, 8) { break }
+            if bune.count >= max(limita, 16) { break }
         }
         func pragul(_ g: Gasit) -> Double { praguri ?? (g.pasaj.fisa.materie == Urgente.materie ? pragPractic : practica ? 2 * prag : g.pasaj.fisa.tip == .articol ? pragArticol : prag) }
         rez.gasite = Array(bune.filter { $0.scor >= pragul($0) }.prefix(limita))
-        if rez.gasite.isEmpty, !personala { rez.aproape = Array(bune.filter { $0.scor >= Cautare.pragAproape && $0.acoperire >= Cautare.acoperireAproape }.prefix(limita)) }
+        if rez.gasite.isEmpty, !personala { rez.aproape = Array(bune.prefix(8).filter { $0.scor >= Cautare.pragAproape && $0.acoperire >= Cautare.acoperireAproape }.prefix(limita)) }
+        rez.larg = personala ? [] : bune.filter { $0.scor >= 0.5 }
         var vazute = Set<String>()
-        rez.apropiate = bune.map(\.pasaj.fisa).filter { vazute.insert($0.id).inserted }.prefix(4).map { $0 }
+        rez.apropiate = bune.prefix(8).map(\.pasaj.fisa).filter { vazute.insert($0.id).inserted }.prefix(4).map { $0 }
         return rez
     }
 
