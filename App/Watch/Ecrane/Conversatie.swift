@@ -83,7 +83,7 @@ struct RandSchimb: View {
                 NavigationLink(value: p) { Pastila(text: "View source", simbol: "doc.text") }.buttonStyle(Apasat())
                 if Voce.comuna.disponibila { Button { Voce.comuna.comuta(s.text) } label: { Pastila(text: "Listen", simbol: "speaker.wave.2.fill") }.buttonStyle(Apasat()) }
             }
-            ForEach(s.gasite.dropFirst().prefix(3)) { g in
+            ForEach(Asamblare.inrudite(s.intrebare, s.gasite).prefix(3)) { g in
                 if g.pasaj.fisa.id != p.fisa.id { NavigationLink(value: g.pasaj) { Rand(titlu: g.pasaj.fisa.titlu, detaliu: Interfata.materie(g.pasaj.fisa.materie), simbol: g.pasaj.fisa.tema.simbol, culoare: g.pasaj.fisa.tema.culoare) }.buttonStyle(Apasat()) }
             }
         }

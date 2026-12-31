@@ -1,7 +1,7 @@
 @materie Matematică
 @clasa IX
 @capitol Funcția de gradul al II-lea
-# Ecuația de gradul al II-lea
+# Ecuația de gradul al doilea
 @cuvinte delta, discriminant, rădăcini, soluții, gradul 2, formula de rezolvare, ecuația pătratică, x la pătrat, formulă, ax²+bx+c, minus b plus minus radical, soluție dublă, rezolvare, două soluții
 ## Pe scurt
 Ecuația ax² + bx + c = 0, cu a ≠ 0, se rezolvă cu discriminantul Δ = b² - 4ac. Dacă Δ > 0 sunt două soluții reale, dacă Δ = 0 este una dublă, iar dacă Δ < 0 nu există soluții reale.

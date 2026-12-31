@@ -53,6 +53,7 @@ final class Descarcari: NSObject {
     private func anuleaza() { Task { for t in await sesiune.allTasks { t.cancel() } } }
 
     private var fisierManifest: URL { depozit.radacina.appending(path: "manifest.json") }
+    var aAles: Bool { UserDefaults.standard.object(forKey: "pacheteAlese") != nil }
     var alese: Set<String> {
         get { Set(UserDefaults.standard.stringArray(forKey: "pacheteAlese") ?? []) }
         set { UserDefaults.standard.set(Array(newValue), forKey: "pacheteAlese") }

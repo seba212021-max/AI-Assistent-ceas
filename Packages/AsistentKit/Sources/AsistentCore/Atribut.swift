@@ -26,6 +26,10 @@ struct Atribut {
         .init(cere: #"\bce limba (?:oficiala|se vorbeste)|\blimb\w+ oficial\w+"#, campuri: ["Limbi oficiale"], propozitie: #"limb[aăi]\w* oficial"#),
         .init(cere: #"\bcapital[ae]\b"#, campuri: ["Capitala"], propozitie: #"capital[aă]"#),
         .init(cere: #"\bimnul\b"#, campuri: ["Imn"]),
+        .init(cere: Atribut.functie("presedint(?:e|ele)"), campuri: ["Președinte"]),
+        .init(cere: Atribut.functie("(?:prim[ -]ministrul?|premierul?|cancelarul?|seful guvernului)"), campuri: ["Prim-ministru", "Cancelar", "Șef de guvern"]),
+        .init(cere: Atribut.functie("(?:regele|rege|regina|monarhul|suveranul|imparatul)"), campuri: ["Rege", "Regină", "Monarh", "Împărat"]),
+        .init(cere: #"^\W*cine (?:conduce|guverneaza)(?: acum| azi| in prezent)?\b"#, campuri: ["Președinte", "Rege", "Regină", "Monarh", "Cancelar", "Prim-ministru"], alaturi: ["Prim-ministru"]),
         .init(cere: #"\bunde (?:s-a|s a|a fost) nascut\w*|\blocul nasterii|\bunde e(?:ste)? nascut\w*"#, campuri: ["Locul nașterii"], propozitie: #"\bn\. |născut"#),
         .init(cere: #"\b(?:cand|in ce an|in ce data) (?:s-a|s a|a fost|e|este) nascut\w*|\bdata nasterii"#, campuri: ["Data nașterii"], alaturi: ["Locul nașterii"], propozitie: #"(?:\bn\. |născut).*\d{3,4}"#),
         .init(cere: #"\bunde a (?:murit|decedat)|\blocul (?:mortii|decesului)"#, campuri: ["Locul decesului"], propozitie: #"\bd\. |murit|decedat|încetat din viață"#),
@@ -53,6 +57,10 @@ struct Atribut {
     ]
     /// Cuvinte care pot sta între însușire și subiect fără să facă parte din numele lui.
     static let trecatoare: Set<String> = ["are", "oraș", "oras", "orasul", "orasului", "tara", "tarii", "raul", "raului", "fluviul", "fluviului", "lacul", "lacului", "muntele", "varful", "varfului", "planeta", "planetei", "filmul", "filmului", "cartea", "cartii", "romanul", "romanului", "seria", "compania", "firma", "limbajul", "metalul", "elementul", "chimic", "chimica", "oficiala", "oficial", "totala", "total", "cate", "cat", "cum", "care", "ce", "la", "care", "km", "metri", "locuitori"]
+
+    /// Cine ocupă acum o funcție: valoarea vine numai din caseta țării, cu data ei.
+    static func functie(_ f: String) -> String { #"^\W*(?:cine|cum se numeste|cum il cheama pe|care)(?: e| este)?(?: acum| azi| in prezent)?(?: actualul| noul)? "# + f + #"(?: actual\w*| de acum)?\b"# }
+    var inPrezent: Bool { cere.hasPrefix(#"^\W*cine (?:conduce"#) || cere.hasPrefix(#"^\W*(?:cine|cum se numeste"#) }
 
     static func potrivit(_ q: String) -> (Atribut, String)? {
         let p = Text.faraDiacritice(q).lowercased()
@@ -92,7 +100,7 @@ extension Cautare {
                         let v = Atribut.valori(pas.filter { $0.titlu == Atribut.sectiune }.map(\.text).joined(separator: "\n"))
                         if let c = a.campuri.first(where: { v[$0] != nil }) {
                             let linii = [c] + a.alaturi.filter { v[$0] != nil }
-                            return (Gasit(pasaj: x, scor: 1.5, acoperire: 1), titlu + "\n" + linii.map { "\($0): \(v[$0]!)" }.joined(separator: "\n"), true)
+                            return (Gasit(pasaj: x, scor: 1.5, acoperire: 1), titlu + "\n" + linii.map { "\($0): \(v[$0]!)" }.joined(separator: "\n") + (a.inPrezent ? "\nAșa era la \(x.fisa.data); între timp se poate schimba." : ""), true)
                         }
                     }
                     guard rezerva == nil, let e = a.propozitie else { continue }

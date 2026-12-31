@@ -1,0 +1,92 @@
+@materie Limba și literatura română
+@clasa V
+@capitol Gramatică
+# Felul propozițiilor: enunțiative, interogative, exclamative
+@cuvinte tipuri de propoziții, felul propoziției, propoziție enunțiativă, interogativă, exclamativă, imperativă, afirmativă, negativă, simplă, dezvoltată, scopul comunicării, imperativ, ordin, îndemn, semn de exclamare
+## Pe scurt
+După scopul comunicării, propoziția este enunțiativă, când spune ceva, sau interogativă, când întreabă. Amândouă pot fi și exclamative, când arată o emoție. După aspectul predicatului este afirmativă sau negativă, iar după alcătuire, simplă sau dezvoltată.
+## Definiții
+Propoziția enunțiativă comunică ceva: „Plouă de dimineață.”
+Propoziția interogativă cere o informație: „Unde mergi?”
+Propoziția exclamativă arată o emoție și se termină cu semnul exclamării: „Ce frumos ninge!”
+Propoziția imperativă dă un ordin sau un îndemn, cu verbul la imperativ: „Închide ușa!”
+Propoziția simplă are doar subiect și predicat: „Copilul citește.” Cea dezvoltată are și alte părți: „Copilul citește o carte.”
+Propoziția negativă are predicatul la forma negativă: „Nu plec.”
+## Exemplu rezolvat
+Ce fel de propoziție este „Lasă telefonul!”?
+Scopul: un îndemn, deci este enunțiativă imperativă. Semnul exclamării arată că este și exclamativă.
+Predicatul „lasă” este afirmativ, iar „telefonul” o face dezvoltată. Subiectul „tu” este inclus.
+## Greșeli frecvente
+Propoziție simplă nu înseamnă scurtă: înseamnă fără atribute și complemente.
+„Nu-i așa că vii?” este interogativă, chiar dacă aștepți răspunsul „da”.
+Fraza are cel puțin două predicate; propoziția are unul singur.
+## Întrebări
+? Ce fel de propoziție este „Ai învățat?”
++ interogativă
+- enunțiativă
+- negativă
+= Cere o informație.
+? Care propoziție este simplă?
++ „Câinele latră.”
+- „Câinele vecinului latră.”
+- „Câinele latră tare.”
+= Are doar subiect și predicat.
+? Care propoziție este negativă?
++ „Nu am terminat.”
+- „Am terminat.”
+- „Ai terminat?”
+= Predicatul este la forma negativă.
+? Ce semn se pune la sfârșitul unei propoziții exclamative?
++ semnul exclamării
+- punct
+- două puncte
+= El arată emoția sau îndemnul.
+? Câte predicate are o propoziție?
++ unul
+- două
+- niciunul, mereu
+= Cu două predicate avem o frază.
+# Felurile substantivului: comun, propriu, simplu, compus, colectiv
+@cuvinte substantiv colectiv, substantiv propriu, substantiv comun, substantiv compus, locuțiune substantivală, exemple de substantive, defectiv de plural, defectiv de singular, abstract, concret, masiv
+## Pe scurt
+Substantivele sunt comune sau proprii, simple sau compuse. Substantivul colectiv denumește la singular un grup de ființe sau de lucruri: turmă, stol, armată, frunziș. Substantivele defective au doar singular sau doar plural.
+## Definiții
+Substantivul colectiv numește, la singular, o mulțime de același fel. Exemple: turmă, cireadă, stol, roi, echipă, popor, studențime, aluniș.
+Substantivul compus este format din mai multe cuvinte: câine-lup, floarea-soarelui, untdelemn, Cluj-Napoca.
+Substantivul defectiv de plural are doar singular: aur, sete, curaj. Cel defectiv de singular are doar plural: ochelari, zori, câlți.
+Locuțiunea substantivală este un grup de cuvinte cu rol de substantiv: aducere-aminte, băgare de seamă.
+Substantivul concret denumește ce percepi cu simțurile: masă, ploaie. Cel abstract denumește idei și stări: bunătate, dor.
+## Exemplu rezolvat
+Găsește substantivul colectiv: „Stolul a trecut peste casa bunicii.”
+Substantivele sunt stolul, casa, bunicii.
+„Stolul” este la singular, dar numește mai multe păsări, deci este colectiv.
+## Greșeli frecvente
+Un substantiv la plural nu este colectiv: „oi” este plural, „turmă” este colectiv.
+Subiectul colectiv cere de obicei verbul la singular: „Echipa a câștigat”.
+Substantivele proprii se scriu cu literă mare chiar și în interiorul propoziției.
+## Întrebări
+? Care este substantiv colectiv?
++ stol
+- păsări
+- pasăre
+= Numește mai multe păsări, dar este la singular.
+? Care substantiv nu are plural?
++ curaj
+- carte
+- munte
+= Este defectiv de plural.
+? Care substantiv are doar plural?
++ ochelari
+- pahar
+- drum
+= Este defectiv de singular.
+? „Floarea-soarelui” este un substantiv
++ compus
+- colectiv
+- propriu
+= Este format din două cuvinte unite prin cratimă.
+? „Turmă” este colectiv pentru că
++ numește la singular un grup de animale
+- este la plural
+- este un nume propriu
+= Pluralul lui este „turme”.

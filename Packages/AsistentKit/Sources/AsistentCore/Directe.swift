@@ -121,18 +121,18 @@ extension Cautare {
     static func quizPotrivit(_ q: String, _ p: Pasaj, _ ponderi: [(forme: Set<String>, pondere: Double, original: String)]) -> Bool {
         guard p.nr >= Pachet.nrIntrebari, !ponderi.isEmpty else { return true }
         let rand = p.text.split(separator: "\n", maxSplits: 1).map(String.init), ale = Set(Text.cuvinte(rand[0]).filter { !Text.goale.contains($0) && !Text.usoare.contains($0) }.map(Text.radacina))
-        if let a = numarat(q) { if let b = numarat(rand[0]) { return !a.isDisjoint(with: b) }; return numara(p.text, a) }
+        if let a = numarat(q) { if let b = numarat(rand[0]) { return !a.isDisjoint(with: b) }; let mele = ponderi.reduce(into: Set<String>()) { $0.formUnion($1.forme) }; return numara(p.text, a) && ale.filter(mele.contains).count * 2 >= ale.count }
         guard !ale.isEmpty else { return false }
         let mele = ponderi.reduce(into: Set<String>()) { $0.formUnion($1.forme) }, titlu = Set(Text.cuvinte(p.fisa.titlu).map(Text.radacina))
         let comune = Double(ale.filter { mele.contains($0) || titlu.contains($0) }.count) / Double(ale.count)
         let acoperit = ponderi.reduce(0.0) { $0 + ($1.forme.isDisjoint(with: ale) ? 0 : $1.pondere) }
         let tot = Set(Text.cuvinte(p.text).map(Text.radacina)).union(titlu)
-        return comune >= 0.5 && acoperit >= 0.45 || ponderi.reduce(0.0) { $0 + ($1.forme.isDisjoint(with: tot) ? 0 : $1.pondere) } >= (Text.cuvinte(q).contains("sau") ? 0.6 : 0.85)
+        return comune >= 0.5 && acoperit >= 0.45 || comune >= 0.3 && ponderi.reduce(0.0) { $0 + ($1.forme.isDisjoint(with: tot) ? 0 : $1.pondere) } >= (Text.cuvinte(q).contains("sau") ? 0.6 : 0.85)
     }
     /// Cât din întrebare stă la un loc, într-o propoziție sau două vecine, socotind și titlul: un pasaj lung are toate cuvintele, dar despre lucruri diferite.
     static func strans(_ p: Pasaj, _ ponderi: [(forme: Set<String>, pondere: Double, original: String)], fereastra: Int? = nil) -> Double {
         let titlu = Set(Text.cuvinte(p.fisa.titlu + " " + p.fisa.cuvinte).map(Text.radacina)), n = fereastra ?? (p.fisa.tip == .articol ? 14 : 20), pas = n < 10 ? 1 : 5
-        let r = Text.cuvinte(p.text).map(Text.radacina); var bun = 0.0
+        let r = Text.cuvinte(p.titlu == "Exemplu rezolvat" ? p.text.replacingOccurrences(of: #"„[^”]*”"#, with: " ", options: .regularExpression) : p.text).map(Text.radacina); var bun = 0.0
         for i in stride(from: 0, through: max(0, r.count - n), by: pas) { let w = Set(r[i..<min(r.count, i + n)])
             bun = max(bun, ponderi.reduce(0.0) { $0 + (!$1.forme.isDisjoint(with: w) ? $1.pondere : !$1.forme.isDisjoint(with: titlu) ? 0.9 * $1.pondere : 0) }) }
         return bun
@@ -222,8 +222,42 @@ extension Cautare {
 
     /// Răspunsurile scurte, cele mai exacte întâi.
     func direct(_ q: String) -> (gasit: Gasit, text: String)? {
-        for f in [traducere, autorul, viata, durata, definitie, superlativ, intaiul, sectiune, cerere] as [(String) -> (gasit: Gasit, text: String)?] { if let x = f(q) { return x } }
+        for f in [traducere, autorul, viata, durata, procedeu, definitie, deosebire, superlativ, intaiul, sectiune, cerere] as [(String) -> (gasit: Gasit, text: String)?] { if let x = f(q) { return x } }
         return nil
+    }
+    /// „Cum se calculează media aritmetică?”: lecția care are chiar subiectul în titlu sau printre cuvintele-cheie, nu una care îl pomenește.
+    func procedeu(_ q: String) -> (gasit: Gasit, text: String)? {
+        let t = Text.cuvinte(Text.faraRugaminte(q)).joined(separator: " ")
+        guard let g = Calcul.gaseste(#"^cum (?:se |as |sa |pot (?:sa )?|putem |trebuie sa |imi |ne |le |o |il |fac sa )*(?:rezolv\w*|calculeaz\w*|calculez\w*|calcula|afl\w+|determin\w*|gases\w*|scri\w+|scrie|fac|face|demonstr\w*|deriv\w*|integr\w*) (?:o |un |niste )?(.+)$"#, t) else { return nil }
+        let x = Text.cuvinte(g[1]).filter { !Text.goale.contains($0) }.map(Text.radacina); guard !x.isEmpty, x.count <= 5 else { return nil }
+        var bun: (Double, Int, Pachet)?
+        for p in pachete where !p.enciclopedie {
+            try? p.sql.ruleaza("SELECT id, titlu, cuvinte FROM document WHERE tip = 'lectie'") { r in
+                let titlu = Text.cuvinte(r.text(1).components(separatedBy: ":")[0]).filter { !Text.goale.contains($0) }.map(Text.radacina)
+                let cheie = r.text(2).components(separatedBy: ",").contains { Text.cuvinte($0).filter { !Text.goale.contains($0) }.map(Text.radacina) == x }
+                let n: Double = titlu == x ? 1 : titlu.starts(with: x) && x.count > 1 ? 0.95 - Double(titlu.count - x.count) * 0.03 : cheie && x.count > 1 ? 0.7 : 0
+                if n > (bun?.0 ?? 0), !p.ascunse.contains(r.int(0)) { bun = (n, r.int(0), p) }
+                return true
+            }
+        }
+        guard let bun, let d = try? bun.2.pasaje(doc: bun.1), let y = d.first(where: { $0.titlu == "Pe scurt" }) else { return nil }
+        let pasi = d.first { $0.titlu == "Ce faci" }, f = d.first { $0.titlu == "Formule" }
+        return (Gasit(pasaj: y, scor: 1.2, acoperire: 1), y.text + (pasi.map { "\n" + $0.text } ?? f.map { "\n" + $0.text } ?? ""))
+    }
+    /// „Care e diferența dintre X și Y?”: dacă nicio lecție nu le pune față în față, se dau cele două definiții.
+    func deosebire(_ q: String) -> (gasit: Gasit, text: String)? {
+        guard let g = Calcul.gaseste(#"^(?:care (?:e|este) |ce )?(?:diferenta|deosebirea|deosebiri|diferente)(?: \w+)? (?:dintre|intre) (.+?) si (.+)$"#, Text.cuvinte(Text.faraRugaminte(q)).joined(separator: " ")) else { return nil }
+        let a = Text.cuvinte(g[1]).filter { !Text.goale.contains($0) }.map(Text.radacina), b = Text.cuvinte(g[2]).filter { !Text.goale.contains($0) }.map(Text.radacina); guard !a.isEmpty, !b.isEmpty else { return nil }
+        for p in pachete where !p.enciclopedie {
+            var este = false; try? p.sql.ruleaza("SELECT titlu FROM document") { let t = Set(Text.cuvinte($0.text(0)).map(Text.radacina)); este = (a + b).allSatisfy(t.contains); return !este }
+            if !este { try? p.sql.ruleaza("SELECT rowid FROM cauta WHERE cauta MATCH ? LIMIT 80", [.text((a + b).map { "\"\($0)\"" }.joined(separator: " AND "))]) { r in
+                if let y = try? p.pasaj(r.int(0)) { este = Text.propozitii(y.text).contains { s in let w = Set(Text.cuvinte(s).map(Text.radacina)); return (a + b).allSatisfy(w.contains) } }
+                return !este
+            } }
+            if este { return nil }
+        }
+        guard let u = definitie("ce este " + g[1]), let v = definitie("ce este " + g[2]), u.gasit.pasaj.fisa.tip == .lectie || v.gasit.pasaj.fisa.tip == .lectie else { return nil }
+        return (u.gasit, u.text + "\n" + v.text)
     }
     /// „Cine a descoperit X?”: propoziția trebuie să lege un nume de om chiar de verb și de lucrul cerut.
     static let fapte = "(inventat|descoperit|compus|scris|pictat|sculptat|infrant|invins|fondat|infiintat|construit|proiectat|ucis|omorat|asasinat|spus|formulat|demonstrat|creat)"

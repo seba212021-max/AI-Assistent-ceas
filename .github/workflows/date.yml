@@ -9,7 +9,7 @@ on:
       ce:
         description: Ce se publică
         type: choice
-        options: [tot, noutati, model, wikipedia, engleza]
+        options: [tot, noutati, model, wikipedia, engleza, dictionar]
         default: tot
 concurrency: { group: date, cancel-in-progress: false }
 permissions:
@@ -104,9 +104,29 @@ jobs:
           ls -la wiki-en.db
           printf '{"pachete":[{"id":"wiki-en","nume":"Wikipedia in English, essentials","fel":"date","versiune":"%s","descriere":"About 1,000 core articles, in English. CC BY-SA 4.0","recomandat":false,"fisier":"wiki-en.db"}]}' "$DUMP" > p.json
           python3 scripts/date/publica.py p.json
+  dictionar:
+    if: ${{ !cancelled() && (inputs.ce == 'dictionar' || inputs.ce == 'tot') }}
+    needs: [model, wikipedia, engleza]
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - name: Descarcă Wikționarul, îl verifică și construiește pachetul
+        run: |
+          B=https://dumps.wikimedia.org/rowiktionary
+          D=$(curl -sSfL $B/ | grep -oE 'href="[0-9]{8}/' | grep -oE '[0-9]{8}' | sort -r | while read d; do curl -sSfL $B/$d/dumpstatus.json 2>/dev/null | python3 -c "import json,sys;sys.exit(json.load(sys.stdin)['jobs']['articlesdump']['status']!='done')" 2>/dev/null && echo $d && break; done)
+          test -n "$D"; echo "DUMP=$D" >> "$GITHUB_ENV"
+          curl -sSfL --retry 4 -o dex.xml.bz2 "$B/$D/rowiktionary-$D-pages-articles.xml.bz2"
+          curl -sSfL "$B/$D/rowiktionary-$D-sha1sums.txt" | grep ' rowiktionary-.*-pages-articles.xml.bz2$' | awk '{print $1"  dex.xml.bz2"}' | sha1sum -c
+          python3 -I scripts/date/dictionar.py dex.xml.bz2 dex.jsonl "${D:0:4}-${D:4:2}-${D:6:2}"; test "$(wc -l < dex.jsonl)" -gt 80000
+          docker run --rm -v "$PWD":/r -w /r swift:6.2-noble sh -c 'apt-get update -qq && apt-get install -y -qq zlib1g-dev >/dev/null && swift run --package-path Packages/AsistentKit -c release asistent-tool pachet dex.jsonl dictionar.db dictionar "Romanian dictionary" "$0" 0' "$D"
+      - name: Publică
+        run: |
+          printf '{"pachete":[{"id":"dictionar","nume":"Romanian dictionary","fel":"date","versiune":"%s","descriere":"Meanings, plurals, synonyms, translations, from Wiktionary. CC BY-SA 4.0","recomandat":true,"fisier":"dictionar.db"}]}' "$DUMP" > p.json
+          python3 scripts/date/publica.py p.json
   noutati:
     if: ${{ !cancelled() && (github.event_name == 'schedule' || inputs.ce == 'noutati' || inputs.ce == 'tot') }}
-    needs: [model, wikipedia, engleza]
+    needs: [model, wikipedia, engleza, dictionar]
     runs-on: ubuntu-latest
     timeout-minutes: 60
     env: { DATE: "https://github.com/${{ github.repository }}/releases/download/date" }

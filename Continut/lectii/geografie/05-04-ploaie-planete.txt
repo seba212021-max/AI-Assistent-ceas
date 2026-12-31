@@ -1,0 +1,93 @@
+@materie Geografie
+@clasa V
+@capitol Atmosfera
+# De ce plouă: nori, ploaie, ninsoare, grindină
+@cuvinte cum se formează ploaia, de ce ninge, norii, precipitații, circuitul apei în natură, evaporare, condensare, ceață, rouă, brumă, grindină, fulger, tunet, furtună, curcubeu
+## Pe scurt
+Plouă pentru că aerul umed se ridică, se răcește, iar vaporii de apă condensează în picături foarte mici, care formează norii. Când picăturile se unesc și devin prea grele, cad ca ploaie. Dacă aerul e sub 0 °C, cad fulgi de zăpadă.
+## Definiții
+Evaporarea este trecerea apei în vapori, sub căldura Soarelui.
+Condensarea este trecerea vaporilor în picături, când aerul se răcește.
+Precipitațiile sunt ploaia, zăpada, lapovița și grindina.
+Grindina se formează în norii de furtună, unde curenții de aer urcă și coboară bucățile de gheață până se îngroașă.
+Ceața este un nor aflat la nivelul solului. Roua sunt picături condensate pe obiecte reci; bruma este gheață formată la fel.
+Fulgerul este o descărcare electrică între nori sau între nor și pământ, iar tunetul este zgomotul ei.
+## Exemplu rezolvat
+De ce plouă mai mult la munte?
+Vântul împinge aerul umed în sus, pe pantă. Aerul se răcește cam cu 6 °C la fiecare 1.000 m.
+Vaporii condensează, se formează nori și plouă pe partea dinspre vânt.
+## Greșeli frecvente
+Norii nu sunt vapori: sunt picături de apă sau cristale de gheață foarte mici.
+Tunetul se aude după fulger fiindcă sunetul merge mult mai încet decât lumina.
+Grindina cade mai ales vara, din nori de furtună, nu iarna.
+## Întrebări
+? De ce se formează norii?
++ vaporii de apă se răcesc și condensează
+- fumul urcă
+- Soarele împinge apa
+= Aerul se răcește când urcă.
+? Cum se numește trecerea apei în vapori?
++ evaporare
+- condensare
+- topire
+= Condensarea este procesul invers.
+? Când ninge în loc să plouă?
++ când aerul este sub 0 °C
+- când bate vântul
+- numai noaptea
+= Se formează cristale de gheață.
+? Vezi fulgerul și auzi tunetul după 3 secunde. Cam la ce distanță e furtuna?
++ 1 km
+- 10 km
+- 100 m
+= Sunetul face cam 340 m pe secundă: 3 · 340 = 1.020 m.
+? Ce este ceața?
++ un nor la nivelul solului
+- fum
+- praf
+= Are aceeași formare ca norii.
+@capitol Terra în Univers
+# Planetele Sistemului solar, pe rând
+@cuvinte ordinea planetelor, câte planete sunt, Mercur, Venus, Terra, Pământ, Marte, Jupiter, Saturn, Uranus, Neptun, Pluto, planete pitice, planete gazoase, planete telurice, cea mai mare planetă, cea mai apropiată de Soare
+## Pe scurt
+Cele opt planete, în ordinea distanței de la Soare: Mercur, Venus, Pământ, Marte, Jupiter, Saturn, Uranus, Neptun. Primele patru sunt mici și stâncoase, ultimele patru sunt uriașe, formate din gaze și gheață. Pluto este planetă pitică din 2006.
+## Definiții
+Planetele telurice au suprafață solidă: Mercur, Venus, Pământ, Marte.
+Planetele uriașe sunt Jupiter și Saturn, din hidrogen și heliu, și Uranus și Neptun, cu multă gheață.
+Planeta pitică se rotește în jurul Soarelui, dar nu și-a curățat orbita de alte corpuri.
+Mercur: cea mai mică și cea mai apropiată de Soare. Venus: cea mai fierbinte, cam 465 °C.
+Marte: planeta roșie, din cauza oxidului de fier. Jupiter: cea mai mare. Saturn: cele mai vizibile inele.
+## Exemplu rezolvat
+Cum ții minte ordinea? Faci o propoziție cu inițialele M, V, P, M, J, S, U, N:
+„Mama Vine Pe Munte, Joi Suntem Următorii, Nicule”.
+Verifici: Mercur, Venus, Pământ, Marte, Jupiter, Saturn, Uranus, Neptun.
+## Greșeli frecvente
+Venus este mai fierbinte decât Mercur, deși e mai departe de Soare: atmosfera ei reține căldura.
+Soarele este o stea, nu o planetă, iar Luna este satelitul Pământului.
+Nu doar Saturn are inele: au și Jupiter, Uranus și Neptun, dar mai slabe.
+## Întrebări
+? Câte planete are Sistemul solar?
++ opt
+- nouă
+- șapte
+= Pluto este planetă pitică din 2006.
+? Care este cea mai mare planetă?
++ Jupiter
+- Saturn
+- Pământul
+= Are de peste 300 de ori masa Pământului.
+? Ce planetă e între Pământ și Jupiter?
++ Marte
+- Venus
+- Saturn
+= Ordinea este Pământ, Marte, Jupiter.
+? Care planetă este cea mai fierbinte?
++ Venus
+- Mercur
+- Marte
+= Dioxidul de carbon din atmosferă reține căldura.
+? Care planete au suprafață solidă?
++ Mercur, Venus, Pământ, Marte
+- Jupiter, Saturn, Uranus, Neptun
+- toate opt
+= Se numesc planete telurice.

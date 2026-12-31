@@ -16,11 +16,21 @@ final class ButoaneTests: XCTestCase {
     private func vede(_ t: String, _ sec: Double = 15, line: UInt = #line) {
         XCTAssertTrue(text(t).waitForExistence(timeout: sec) || gaseste(t).exists, "nu apare „\(t)”", line: line)
     }
-    /// Derulează până când butonul se poate apăsa.
+    /// Un pas mic de derulare: degetul se oprește înainte de a se ridica, deci lista nu alunecă mai departe.
+    private func deruleaza(_ sus: Bool) {
+        let a = app.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: sus ? 0.75 : 0.4)), b = app.coordinate(withNormalizedOffset: CGVector(dx: 0.5, dy: sus ? 0.4 : 0.75))
+        a.press(forDuration: 0.05, thenDragTo: b, withVelocity: .slow, thenHoldForDuration: 0.25)
+    }
+    private func seVede(_ b: XCUIElement) -> Bool { b.exists && b.isHittable && b.frame.midY > 62 && b.frame.midY < app.frame.height - 4 }
+    /// Derulează în jos, apoi înapoi în sus, până când butonul se poate apăsa.
+    private func adu(_ b: XCUIElement, _ pasi: Int = 16) -> Bool {
+        _ = b.waitForExistence(timeout: 8)
+        for i in 0..<pasi * 2 where !seVede(b) { deruleaza(i < pasi) }
+        return seVede(b)
+    }
     private func apasa(_ t: String, line: UInt = #line) {
-        let b = gaseste(t); _ = b.waitForExistence(timeout: 12)
-        for _ in 0..<14 where !(b.exists && b.isHittable) { app.swipeUp(velocity: .slow) }
-        XCTAssertTrue(b.exists && b.isHittable, "butonul „\(t)” nu se poate apăsa", line: line)
+        let b = gaseste(t); let bun = adu(b); if !bun { poza("nu-se-apasa-\(t)") }
+        XCTAssertTrue(bun, "butonul „\(t)” nu se poate apăsa", line: line)
         b.tap()
     }
     private func inapoi() { let b = app.navigationBars.buttons.firstMatch; if b.waitForExistence(timeout: 5) { b.tap() } }
@@ -45,7 +55,7 @@ final class ButoaneTests: XCTestCase {
         porneste(); vede("Ask", 25)
         // întâia sugestie este primul buton de sub „Ask”
         let b = app.buttons.allElementsBoundByIndex, i = b.firstIndex { $0.label == "Ask" }!
-        for _ in 0..<4 where !b[i + 1].isHittable { app.swipeUp(velocity: .slow) }
+        XCTAssertTrue(adu(b[i + 1], 4))
         b[i + 1].tap(); vede("Continue", 25); poza("raspuns-sugestie")
         app.terminate(); porneste("istoric"); XCTAssertFalse(text("Your questions appear here").waitForExistence(timeout: 4), "întrebarea nu a ajuns în istoric")
         poza("istoric")
@@ -64,14 +74,14 @@ final class ButoaneTests: XCTestCase {
         XCTAssertNotEqual(inainte, app.staticTexts.allElementsBoundByIndex.filter(\.isHittable).map(\.label), "Digital Crown nu derulează lista"); poza("coroana")
         app.terminate(); porneste("clase"); apasa("Grade 9"); sleep(1); app.cells.firstMatch.tap(); sleep(1)
         app.cells.firstMatch.tap(); vede("Pe scurt")
-        for _ in 0..<25 where !(gaseste("Test yourself").exists && gaseste("Test yourself").isHittable) { app.swipeUp(velocity: .fast) }
-        gaseste("Test yourself").tap(); vede("1/5"); poza("quiz-din-lectie")
+        for _ in 0..<12 where !gaseste("Test yourself").exists { app.swipeUp(velocity: .fast) }
+        apasa("Test yourself"); vede("1/5"); poza("quiz-din-lectie")
     }
     func testQuizPanaLaRezultat() {
         porneste("quiz"); apasa("Mixed"); vede("1/10", 20)
         for i in 1...10 {
             XCTAssertTrue(app.navigationBars.staticTexts["\(i)/10"].waitForExistence(timeout: 8) || text("\(i)/10").exists)
-            let raspuns = app.scrollViews.buttons.firstMatch; for _ in 0..<5 where !raspuns.isHittable { app.swipeUp(velocity: .slow) }
+            let raspuns = app.scrollViews.buttons.firstMatch; XCTAssertTrue(adu(raspuns, 6))
             raspuns.tap(); apasa(i < 10 ? "Next" : "Result")
         }
         vede("of 10"); poza("rezultat"); apasa("Done")
@@ -91,7 +101,7 @@ final class ButoaneTests: XCTestCase {
         porneste("raspuns"); vede("View source", 25); app.terminate()
         porneste("istoric"); vede("mitoza"); apasa("ce este mitoza"); apasa("Ask again"); vede("View source", 25)
         app.terminate(); porneste("setari")
-        let h = app.switches["Haptics"]; for _ in 0..<8 where !(h.exists && h.isHittable) { app.swipeUp(velocity: .slow) }
+        let h = app.switches["Haptics"]; XCTAssertTrue(adu(h, 10), "„Haptics” nu se vede")
         let v = h.value as? String; h.tap(); sleep(1); XCTAssertNotEqual(v, h.value as? String, "„Haptics” nu se schimbă"); h.tap()
         apasa("Diagnostic"); vede("Memory"); inapoi()
         apasa("Delete history"); vede("cannot be undone"); poza("stergere"); apasa("Delete all"); sleep(1)
@@ -119,7 +129,7 @@ final class ButoaneTests: XCTestCase {
     func testDescarcareDinButoane() throws {
         let a = "http://127.0.0.1:8790/manifest.json"
         porneste("date", ["-adresa", a]); apasa("Update information"); vede("Choose what you want"); poza("pachete")
-        apasa("Lessons"); apasa("Lessons")
+        apasa("Lessons"); XCTAssertFalse(gaseste("Download").exists, "fără niciun pachet bifat nu e nimic de descărcat"); apasa("Lessons")
         apasa("Download"); vede("Start"); poza("intrebare-pornire"); apasa("Start"); vede("Pause", 20); poza("in-curs")
         apasa("Pause"); vede("Resume"); poza("pauza"); apasa("Resume"); vede("on watch", 120); poza("instalat")
     }

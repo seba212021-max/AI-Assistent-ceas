@@ -148,16 +148,22 @@ struct EcranDate: View {
                 }
             }.padding(.horizontal, 4).padding(.bottom, 12)
         }
-        .navigationTitle("Data").onAppear { alese = d.alese }
+        .navigationTitle("Data").onAppear { alese = d.alese; _ = propune() }
         .confirmationDialog(Descarcari.intrebarePornire, isPresented: $intreabaPornire, titleVisibility: .visible) {
             Button("Start") { if let m = d.manifest { d.porneste(model.depozit.deAdus(m, alese: alese)) } }
         }
     }
+    /// Prima dată sunt bifate pachetele recomandate, chiar dacă lista a venit de la verificarea automată.
+    private func propune() -> Bool {
+        let d = model.descarcari; guard !d.aAles, alese.isEmpty, let m = d.manifest else { return false }
+        alese = Set(m.pachete.filter { $0.recomandat && $0.potrivit }.map(\.id)); d.alese = alese
+        mesaj = "Choose what you want on the watch, then tap Download."; return true
+    }
     private func actualizeaza() async {
         verifica = true; mesaj = ""; defer { verifica = false }
         do {
-            let prima = model.descarcari.manifest == nil, p = try await model.descarcari.verifica()
-            if prima, alese.isEmpty { alese = Set(model.descarcari.manifest?.pachete.filter(\.recomandat).map(\.id) ?? []); model.descarcari.alese = alese; mesaj = "Choose what you want on the watch."; return }
+            let p = try await model.descarcari.verifica()
+            if propune() { return }
             mesaj = p.isEmpty ? "You have the latest information." : "There are updates to download."
             if !p.isEmpty { intreabaPornire = true }
         } catch { mesaj = error.localizedDescription }

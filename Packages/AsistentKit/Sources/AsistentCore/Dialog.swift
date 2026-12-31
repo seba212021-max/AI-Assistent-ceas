@@ -35,11 +35,17 @@ public enum Dialog {
         if let p = alegere(q, in: c) { return (p, q) }
         let x = baza.map { legat(q, $0, vechi: inainte, in: c) } ?? q
         if x != q, let p = plan(x, Text.cuvinte(x).joined(separator: " "), in: c) { return (p, x) }
-        return (Asamblare.raspunde(x, in: c), x)
+        let r = Asamblare.raspunde(x, in: c)
+        // subiectul dinainte nu s-a potrivit: întrebarea se încearcă și așa cum a fost scrisă, dacă nu trimite la ceva („el”, „acolo”)
+        if x != q, !r.sigur, sens.count >= 1, !Text.cuvinte(q).contains(where: { pronume.contains($0) }), !["dar", "si", "iar"].contains(Text.cuvinte(q)[0]) {
+            let singura = Asamblare.raspunde(q, in: c); if singura.sigur, case .gasit(let g, _) = singura, g.gasite.first?.acoperire ?? 0 >= 0.9 { return (singura, q) }
+        }
+        return (r, x)
     }
 
     /// Întrebarea nouă, întregită din cea dinainte dacă singură nu spune despre ce e vorba.
     static func legat(_ q: String, _ baza: String, vechi: [String] = [], in c: Cautare) -> String {
+        if deSineStatatoare(q, in: c) { return q }
         if let x = continua(q, baza) { return x }
         let t = Text.cuvinte(q).joined(separator: " "); func are(_ r: String) -> Bool { t.range(of: r, options: .regularExpression) != nil }
         // „la matematică”, „peste 3 săptămâni”: răspunsuri la întrebările planului
@@ -54,6 +60,13 @@ public enum Dialog {
         if Calcul.rezolva(q) ?? Probleme.rezolva(q) != nil { return q }   // o problemă întreagă nu are nevoie de context
         if let x = deriva(q, baza) { return x }
         return urmare(q, baza, vechi: vechi, in: c) ?? Asamblare.completeaza(q, dupa: baza)
+    }
+    /// „ce este mitoza”, „de ce plouă”: întrebarea își are subiectul, oricât de scurtă ar fi, deci nu primește subiectul dinainte.
+    static func deSineStatatoare(_ q: String, in c: Cautare) -> Bool {
+        let t = Text.cuvinte(q); guard t.count >= 2, !["dar", "si", "iar"].contains(t[0]), !t.contains(where: { pronume.contains($0) && !["o", "le"].contains($0) }) else { return false }
+        if t.contains(where: { ["ploua", "ninge", "tuna", "fulgera", "cutremur", "cutremurele"].contains($0) }) { return true }
+        guard ["ce", "defineste", "explica", "definitia"].contains(t[0]), Atribut.potrivit(q) == nil, let d = Cautare.termenDefinit(q), !d.cine else { return false }
+        return c.definitie(q) != nil || c.dictionar != nil && Text.cuvinte(d.termen).count == 1 && c.cuvant("ce inseamna " + d.termen) != nil
     }
     /// „și în x = 2?” după o derivată; „dar aria totală?” după un volum: aceleași date, altă cerere.
     static func deriva(_ q: String, _ baza: String) -> String? {

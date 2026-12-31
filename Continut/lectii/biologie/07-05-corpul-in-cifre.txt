@@ -1,0 +1,94 @@
+@materie Biologie
+@clasa VII
+@capitol Corpul omenesc
+# Corpul omenesc în cifre
+@cuvinte câte oase are omul, corpul uman, câți mușchi, câți dinți, cât sânge, câte celule, puls, temperatura corpului, câte simțuri, câți litri de sânge, cel mai mare organ, cel mai lung os, ritm cardiac
+## Pe scurt
+Corpul unui adult are 206 oase, peste 600 de mușchi scheletici, 32 de dinți și cam 5 litri de sânge. Inima bate în repaus de 60-100 de ori pe minut, iar temperatura normală este în jur de 36,5-37 °C.
+## Definiții
+Oase: 206 la adult; nou-născutul are aproape 300, fiindcă unele se unesc mai târziu.
+Dinți: 20 de lapte și 32 definitivi, cu tot cu cele patru măsele de minte.
+Coaste: 12 perechi. Vertebre: 33-34, unele unite în sacru și coccis.
+Pulsul este numărul de bătăi ale inimii pe minut.
+Cel mai mare organ este pielea, cam 1,5-2 m². Cel mai mare organ intern este ficatul, cam 1,5 kg.
+Cel mai lung os este femurul. Cel mai mic este scărița, din ureche.
+## Exemplu rezolvat
+Câte bătăi face inima într-o zi, la 70 pe minut?
+Într-o oră: 70 · 60 = 4.200.
+Într-o zi: 4.200 · 24 = 100.800, adică peste o sută de mii.
+## Greșeli frecvente
+„Copilul are mai puține oase”: are mai multe, dar unele se sudează.
+Pulsul mai mare după alergare e normal; contează să scadă în câteva minute.
+## Întrebări
+? Câte oase are un adult?
++ 206
+- 106
+- 412
+= Nou-născutul are aproape 300, unele se unesc.
+? Câți dinți definitivi are un adult, cu măselele de minte?
++ 32
+- 20
+- 28
+= Dinții de lapte sunt 20.
+? Cât sânge are un adult?
++ cam 5 litri
+- cam 1 litru
+- cam 15 litri
+= Este în jur de 7-8% din masa corpului.
+? Care este cel mai mare organ al corpului?
++ pielea
+- inima
+- plămânul
+= Ficatul este cel mai mare organ intern.
+? Care este cel mai lung os?
++ femurul
+- tibia
+- humerusul
+= Femurul este osul coapsei.
+# Organele și rolul lor
+@cuvinte ce face ficatul, ce fac rinichii, ce face pancreasul, ce face splina, la ce folosește, rolul ficatului, rolul inimii, rolul plămânilor, rolul stomacului, creier, organe interne, funcțiile organelor
+## Pe scurt
+Fiecare organ are un rol: inima pompează sângele, plămânii aduc oxigen, ficatul prelucrează substanțele hrănitoare și neutralizează toxine, rinichii filtrează sângele, stomacul începe digestia proteinelor, creierul conduce totul.
+## Definiții
+Ficatul produce bila, depozitează glucoza sub formă de glicogen, neutralizează substanțe toxice și fabrică proteine ale sângelui.
+Rinichii filtrează sângele și formează urina, prin care ies ureea, sărurile și apa în plus.
+Pancreasul produce suc digestiv și hormonii insulină și glucagon, care reglează glucoza din sânge.
+Splina filtrează sângele, distruge globulele roșii bătrâne și ajută apărarea organismului.
+Inima pompează sângele în tot corpul. Plămânii fac schimbul de gaze: oxigenul intră în sânge, dioxidul de carbon iese.
+Stomacul amestecă hrana cu suc gastric acid și începe digestia proteinelor. Intestinul subțire termină digestia și absoarbe substanțele hrănitoare, iar intestinul gros absoarbe apa.
+Creierul primește informații de la simțuri, comandă mișcările și face posibile gândirea și memoria.
+## Exemplu rezolvat
+Ce drum face o bucată de pâine?
+Gură: mestecare și salivă care începe digestia amidonului. Stomac: suc gastric.
+Intestin subțire: bila și sucul pancreatic termină digestia, iar glucoza trece în sânge.
+Ficat: păstrează o parte din glucoză ca glicogen.
+## Greșeli frecvente
+Bila este produsă de ficat; vezica biliară doar o păstrează.
+Pancreasul are două roluri: digestiv și hormonal.
+Digestia nu se termină în stomac, ci în intestinul subțire.
+## Întrebări
+? Care organ produce bila?
++ ficatul
+- stomacul
+- splina
+= Vezica biliară o depozitează.
+? Ce organ filtrează sângele și formează urina?
++ rinichiul
+- plămânul
+- pancreasul
+= Urina ajunge apoi în vezica urinară.
+? Ce hormon produs de pancreas scade glucoza din sânge?
++ insulina
+- adrenalina
+- bila
+= Glucagonul are efect opus.
+? Unde se absorb cele mai multe substanțe hrănitoare?
++ în intestinul subțire
+- în stomac
+- în esofag
+= Vilozitățile intestinale măresc suprafața.
+? Ce rol are inima?
++ pompează sângele
+- produce globule roșii
+- filtrează aerul
+= Globulele roșii se formează în măduva oaselor.

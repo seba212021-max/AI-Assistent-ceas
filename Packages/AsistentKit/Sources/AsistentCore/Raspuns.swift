@@ -34,6 +34,11 @@ public enum Asamblare {
     }
     static func unaSingura(_ q: String, in c: Cautare) -> Raspuns {
         if let r = Calcul.rezolva(q) ?? Probleme.rezolva(q) ?? Silogism.verifica(q) { return .calcul(r) }
+        // cuvinte: sinonime, plural, traduceri; „ce înseamnă X” întâi din lecții
+        if let x = Cautare.despreCuvant(q) {
+            if x.cerere != .inteles { if let y = c.traducere(q) { return .gasit(Rezultat(gasite: [y.gasit], aproape: [], apropiate: [], corecturi: [:], termeni: []), extras: y.text) }; if let y = c.cuvant(q) { return y } }
+            else if !(c.definitie(q).map { $0.gasit.pasaj.fisa.tip == .lectie } ?? false), let y = c.cuvant(q) { return y }
+        }
         var r = c.cauta(q)
         r.gasite.removeAll { !Cautare.quizPotrivit(q, $0.pasaj, r.ponderi) }; r.aproape.removeAll { !Cautare.quizPotrivit(q, $0.pasaj, r.ponderi) }
         if let x = c.direct(q) {
@@ -43,6 +48,14 @@ public enum Asamblare {
         if let x = c.atribut(q), x.sigur || !(r.gasite.first.map { $0.pasaj.fisa.tip != .articol && $0.acoperire >= 0.95 } ?? false) {
             r.gasite = Array(([x.gasit] + r.gasite.filter { $0.pasaj.id != x.gasit.pasaj.id }).prefix(5))
             return .gasit(r, extras: x.text)
+        }
+        // „cine e premierul României”: fără numele din casetă, un text despre funcție nu spune cine o ocupă acum
+        if let (a, _) = Atribut.potrivit(Text.faraRugaminte(q)), a.inPrezent { return .necunoscut(apropiate: r.apropiate, corecturi: r.corecturi, motiv: "Nu am salvat cine ocupă funcția acum. Astfel de lucruri se schimbă, iar eu merg fără internet.") }
+        // „mă doare…”: numai textele de sănătate pot răspunde
+        if Text.boala(q) {
+            func bun(_ g: Gasit) -> Bool { [Urgente.materie, "Medicină", "Biologie"].contains(g.pasaj.fisa.materie) }
+            r.gasite.removeAll { !bun($0) }; r.aproape.removeAll { !bun($0) }
+            if r.gasite.isEmpty { return .necunoscut(apropiate: r.apropiate.filter { $0.materie == Urgente.materie }, corecturi: r.corecturi, motiv: "Nu am un sfat sigur pentru asta. Spune-i unui părinte sau întreabă medicul ori farmacistul; dacă e grav, sună la 112.") }
         }
         // „Când a fost Caragiale președinte?”: un pasaj despre președinți care nu pomenește numele nu e un răspuns
         let nume = Text.numeProprii(q), fapta = Text.fapta(q)
@@ -61,7 +74,7 @@ public enum Asamblare {
             let termen = Cautare.termenDefinit(q).map { Text.cuvinte($0.termen).filter { !Text.goale.contains($0) }.count } ?? 0, n = (2...3).contains(termen) && r.ponderi.count <= 3 ? termen + 3 : nil
             let cauza = Cautare.asteptat(q) == .cauza
             func nota(_ x: Gasit) -> Double {
-                Cautare.strans(x.pasaj, r.ponderi, fereastra: n) - (["Exemplu rezolvat", "Greșeli frecvente"].contains(x.pasaj.titlu) ? 0.12 : 0) - (cauza && !Cautare.areRaspuns(x.pasaj.text, .cauza, q) ? 0.25 : 0)
+                Cautare.strans(x.pasaj, r.ponderi, fereastra: n) - (["Exemplu rezolvat", "Greșeli frecvente"].contains(x.pasaj.titlu) ? (termen > 0 ? 0.3 : 0.12) : 0) - (cauza && !Cautare.areRaspuns(x.pasaj.text, .cauza, q) ? 0.25 : 0)
             }
             let s = nota(g); var bun = (g, s)
             if s < 0.62 { for x in r.larg where (x.pasaj.fisa.tip != .articol || g.pasaj.fisa.tip == .articol || s < 0.45) && x.pasaj.fisa.tip != .lege && x.scor >= 0.62 && !nuRaspunde(x) && Cautare.quizPotrivit(q, x.pasaj, r.ponderi) { let v = nota(x); if v > bun.1 + 0.1 { bun = (x, v) } } }
@@ -144,6 +157,13 @@ public enum Asamblare {
             text += "\n" + bun.0; lipsa.subtract(acopera(bun.0)); if bun.0.contains(where: { $0.isNumber }) { areNumar = true }
         }
         return text
+    }
+
+    /// Ce se propune sub răspuns: aceeași materie sau un titlu cu un cuvânt din întrebare, nu orice text care îl pomenește.
+    public static func inrudite(_ q: String, _ g: [Gasit]) -> [Gasit] {
+        guard let prim = g.first?.pasaj.fisa else { return [] }
+        let w = Set(Text.cuvinte(q).filter { !Text.goale.contains($0) }.map(Text.radacina)); var vazute: Set<String> = [prim.cheie]
+        return g.dropFirst().filter { x in (x.pasaj.fisa.materie == prim.materie || !w.isDisjoint(with: Text.cuvinte(x.pasaj.fisa.titlu).map(Text.radacina))) && vazute.insert(x.pasaj.fisa.cheie).inserted }
     }
 
     /// O continuare („dar în 1918?”, „și la plante?”) primește subiectul întrebării dinainte.

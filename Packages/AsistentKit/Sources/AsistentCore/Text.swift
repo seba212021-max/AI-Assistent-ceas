@@ -195,6 +195,10 @@ public enum Text {
         var t = desfaPrescurtari(q)
         // „ADN-ul”, „PIB-ului”, „GPS-ul”: terminația nu e un cuvânt
         t = t.replacingOccurrences(of: #"(?<![\p{L}-])(\p{Lu}[\p{Lu}\d]+|(?i:adn|arn|pib|gps|ong|atp|tva|imc|cpu|ram|html|sql|usb|dvd|led|laser|bullying|online|site|link|blog|mouse|show|weekend|smartphone))-?(?:ului|ul|urile|urilor|uri|ii|ei|u)(?![\p{L}])"#, with: "$1", options: .regularExpression)
+        // „gradul 2”, „gradul II” → „gradul al doilea”, cum scrie în lecții
+        for (a, b) in [(#"(?i)\b(grad(?:ul)?|gr\.?) (?:1|I|unu|întâi|intai)\b(?!\s*[/*+=-])"#, "gradul întâi"), (#"(?i)\b(grad(?:ul)?|gr\.?) (?:2|II|doi)\b(?!\s*[/*+=-])"#, "gradul al doilea")] { t = t.replacingOccurrences(of: a, with: b, options: .regularExpression) }
+        // „cum se numește omul care a inventat X” → „cine a inventat X”
+        t = t.replacingOccurrences(of: #"(?i)^\W*(?:cum (?:se numește|se numeste|îl cheamă|il cheama)|care (?:e|este) numele) (?:omul|omului|persoana|persoanei|cel|celui|cea|celei|savantul|savantului|inventatorul|scriitorul|autorul) care (?=a\b|au\b)"#, with: "cine ", options: .regularExpression)
         // „cine o scris”, „cand o murit” → „a”; „cat ii”, „cine ii” → „e”
         t = t.replacingOccurrences(of: #"(?i)\b(cine|când|cand|unde|cum) o (?!(?:ajut|caut|arat|uit|mut|salut|las|invit|ascult|port|pierd|cert|sărut|sarut|simt|văd|vad)\b)(?=\p{L}{2,}(?:at|it|ut|ât|is|us|es|as|rs|ns|ps|pt|rt)\b)"#, with: "$1 a ", options: .regularExpression)
         t = t.replacingOccurrences(of: #"(?i)\b(cât|cat|când|cand|unde|cine|care|ce|cum) (?:îi|ii|îs|is) (?=\d|(?:ziua|capitala|autorul|formula|valoarea|rezultatul|anul|orașul|orasul|cel mai|cea mai|diferența|diferenta|mai (?:mare|mic|lung|greu|înalt|inalt))\b)"#, with: "$1 e ", options: .regularExpression)
@@ -250,6 +254,9 @@ public enum Text {
         if acum { return "Merg fără internet, deci nu știu ce se întâmplă acum." }
         return nil
     }
+
+    /// Cineva spune că îl doare ceva sau că îi e rău.
+    static func boala(_ q: String) -> Bool { cuvinte(q).joined(separator: " ").range(of: #"\b(?:ma|il|o|le|te|ne) (?:doare|dor|ustura|mananca pielea)\b|\bam (?:febra|tuse|diaree|greata|ameteli|frisoane|dureri)\b|\b(?:mi|imi|ii|i) (?:e|este) (?:rau|greata|frig tare)\b"#, options: .regularExpression) != nil }
 
     /// Întrebări despre viața celui care întreabă sau despre o alegere de moment: o enciclopedie nu are cum să răspundă.
     static let personale: Set<String> = ["imi", "ma", "mie", "mi", "ne", "eu", "tu", "iti", "te", "iubita", "iubit", "vecinul", "vecina", "loto"]

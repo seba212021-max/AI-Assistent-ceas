@@ -1,0 +1,94 @@
+@materie Matematică
+@clasa V
+@capitol Numere naturale și fracții
+# Numere prime și numere compuse
+@cuvinte număr prim, numere prime, ce e un număr prim, număr compus, divizori, descompunere în factori primi, ciurul lui Eratostene, este prim, numerele prime până la 100, 2 este prim, 1 nu este prim
+## Pe scurt
+Numerele prime sunt numerele naturale care au exact doi divizori: 1 și numărul însuși. Primele sunt 2, 3, 5, 7, 11, 13, 17, 19, 23, 29. Numărul 1 nu este prim, iar 2 este singurul număr prim par.
+## Definiții
+Numărul prim este numărul natural mai mare ca 1 care se împarte exact numai la 1 și la el însuși.
+Numărul compus are mai mult de doi divizori. Exemplu: 12 are divizorii 1, 2, 3, 4, 6, 12.
+Orice număr natural mai mare ca 1 se scrie într-un singur fel ca produs de numere prime.
+## Formule
+Până la 100 sunt 25 de numere prime: 2, 3, 5, 7, 11, 13, 17, 19, 23, 29, 31, 37, 41, 43, 47, 53, 59, 61, 67, 71, 73, 79, 83, 89, 97
+Verificare: n este prim dacă nu se împarte la niciun număr prim p cu p² ≤ n
+## Exemplu rezolvat
+Este 97 prim?
+Încerci numerele prime cu pătratul cel mult 97: 2, 3, 5, 7, fiindcă 11² = 121 este prea mare.
+97 nu se împarte la niciunul: 97 = 7 · 13 + 6. Deci 97 este prim.
+Descompunere: 60 = 2² · 3 · 5.
+## Greșeli frecvente
+1 nu este prim: are un singur divizor.
+Nu orice număr impar este prim: 9 = 3 · 3, 91 = 7 · 13.
+Numere prime între ele nu înseamnă numere prime: 8 și 9 nu sunt prime, dar nu au divizori comuni în afară de 1.
+## Întrebări
+? Câți divizori are un număr prim?
++ doi
+- unul
+- trei
+= Aceștia sunt 1 și numărul însuși.
+? Care este singurul număr prim par?
++ 2
+- 4
+- 0
+= Orice alt număr par se împarte la 2.
+? Este 51 număr prim?
++ nu, 51 = 3 · 17
+- da
+- doar dacă e impar
+= Suma cifrelor este 6, deci se împarte la 3.
+? Este 1 număr prim?
++ nu
+- da
+- uneori
+= Are un singur divizor.
+? Cum se descompune 45 în factori primi?
++ 3² · 5
+- 9 · 5
+- 3 · 15
+= 9 și 15 nu sunt prime.
+# Media aritmetică și alte medii
+@cuvinte cum se calculează media, media notelor, media generală, media clasei, media aritmetică a numerelor, medie ponderată, ce notă îmi trebuie, suma împărțită la câte sunt
+## Pe scurt
+Media aritmetică se calculează adunând numerele și împărțind suma la câte numere sunt. Exemplu: media numerelor 7, 9 și 8 este (7 + 9 + 8) : 3 = 8.
+## Definiții
+Media aritmetică este suma numerelor împărțită la câte sunt.
+Media ponderată înmulțește fiecare număr cu ponderea lui, adună și împarte la suma ponderilor.
+## Formule
+Media aritmetică: (a + b + c)/3, pentru trei numere
+Suma din medie: suma = media · câte numere sunt
+Media ponderată: (a·p + b·q)/(p + q)
+## Exemplu rezolvat
+Ai notele 8, 9 și 7 și vrei media 8,50 cu încă o notă.
+Suma cerută: 8,50 · 4 = 34. Ai deja 8 + 9 + 7 = 24.
+Nota lipsă: 34 − 24 = 10.
+## Greșeli frecvente
+Împarți la câte numere sunt, nu mereu la 2.
+Un 0 se numără și el: media numerelor 0, 10 și 5 este 15 : 3 = 5.
+Media a două medii nu e media tuturor, dacă grupurile au mărimi diferite.
+## Întrebări
+? Care este media aritmetică a numerelor 4, 6 și 11?
++ 7
+- 10,5
+- 21
+= (4 + 6 + 11) : 3 = 21 : 3 = 7.
+? Media a patru numere este 9. Cât este suma lor?
++ 36
+- 13
+- 2,25
+= Suma = media · 4.
+? Ai 6 și 8. Ce a treia notă dă media 8?
++ 10
+- 8
+- 9
+= 8 · 3 = 24, iar 24 − 14 = 10.
+? Media ponderată a notelor 10, cu ponderea 1, și 7, cu ponderea 2, este
++ 8
+- 8,5
+- 9
+= (10 + 14) : 3 = 8.
+? La cât împarți suma a cinci numere ca să afli media?
++ la 5
+- la 2
+- la 10
+= Se împarte la câte numere sunt.

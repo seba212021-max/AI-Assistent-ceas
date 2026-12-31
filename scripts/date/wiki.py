@@ -235,11 +235,12 @@ def parametri(t, i):   # desparte șablonul de la poziția i la „|” doar pe 
     return [], len(t)
 
 def principale(r):
-    gasite, subd = {}, {}; element = any(x.strip().startswith("serie_chimică") for x in r)
+    gasite, subd, cond = {}, {}, {}; element = any(x.strip().startswith("serie_chimică") for x in r)
     for x in r:
         k, e, v = x.partition("=")
         cheie = re.sub(r"\s+", "_", k.strip().lower().replace("ş", "ș").replace("ţ", "ț")); nume = CAMPURI.get(cheie) or (ELEMENT.get(cheie) if element else None)
         if e and (z := re.fullmatch(r"(tip|nume)_subdiviziune(\d?)", cheie)): subd.setdefault(z.group(2), {})[z.group(1)] = simplu(v)
+        if e and (z := re.fullmatch(r"(titlu|nume)_(?:conducător|lider)(\d?)", cheie)): cond.setdefault(z.group(2), {})[z.group(1)] = simplu(v)
         if not e or not nume or nume in gasite or not v.strip() or len(v) > 1500: continue
         v = simplu(v)
         if not v or len(v) > 160 or "{{" in v or "|" in v or "http" in v or not re.search(r"\w", v): continue
@@ -250,6 +251,9 @@ def principale(r):
     for x in subd.values():   # „Țară: România”, „Județ: Cluj”
         a, b = x.get("tip", ""), x.get("nume", "")
         if 2 < len(a) < 30 and 1 < len(b) < 60 and "|" not in a + b and "{" not in a + b: gasite.setdefault(a[0].upper() + a[1:], b)
+    for x in cond.values():   # „Președinte: Maia Sandu”
+        a, b = x.get("titlu", ""), x.get("nume", "")
+        if 2 < len(a) < 40 and 2 < len(b) < 60 and not re.search(r"[|{}<]", a + b): a = a.replace("-Ministru", "-ministru").replace("Prim ministru", "Prim-ministru"); gasite.setdefault(a[0].upper() + a[1:], b)
     om = "Data nașterii" in gasite or "Ocupație" in gasite
     for nume, u in {"Înălțime": "cm" if om else "m", "Adâncime maximă": "m", "Suprafață": "km²", "Volum": "km³", "Densitate": "kg/m³" if element else "loc./km²"}.items():
         v = gasite.get(nume, "")   # numere fără unitate în infocasetă

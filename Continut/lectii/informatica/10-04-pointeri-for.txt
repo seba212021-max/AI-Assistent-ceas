@@ -1,0 +1,94 @@
+@materie Informatică
+@clasa X
+@capitol Limbaje de programare
+# Pointeri și referințe în C++
+@cuvinte pointer, pointeri, adresă de memorie, operatorul &, operatorul *, dereferențiere, nullptr, new, delete, alocare dinamică, referință, transmitere prin referință, listă înlănțuită
+## Pe scurt
+Pointerul este o variabilă care păstrează adresa de memorie a altei variabile. Cu &x afli adresa lui x, iar cu *p ajungi la valoarea de la adresa păstrată în p. Referința este un al doilea nume pentru aceeași variabilă.
+## Definiții
+Pointerul este o variabilă care ține o adresă: int *p = &x;
+Dereferențierea este citirea sau schimbarea valorii de la adresă: *p = 5;
+nullptr este valoarea pentru un pointer care nu arată spre nimic.
+Referința se declară cu &: int &r = x; orice schimbare în r schimbă x.
+Alocarea dinamică cere memorie cu new și o eliberează cu delete.
+## Exemplu rezolvat
+int x = 3; int *p = &x; *p = 10; cout << x;
+p păstrează adresa lui x. *p = 10 scrie la acea adresă, deci chiar în x.
+Se afișează 10.
+Interschimbare: void schimba(int &a, int &b) { int t = a; a = b; b = t; }
+## Greșeli frecvente
+Folosirea unui pointer neinițializat: arată spre o adresă oarecare și programul se poate opri.
+new fără delete: memoria rămâne ocupată până la sfârșitul programului.
+int *p, q; declară un pointer p și un întreg q, nu doi pointeri.
+## Întrebări
+? Ce păstrează un pointer?
++ o adresă de memorie
+- un text
+- mereu un număr real
+= Este adresa altei variabile.
+? Ce face operatorul & în &x?
++ dă adresa lui x
+- dublează x
+- șterge x
+= Operatorul * face drumul invers.
+? int x = 4; int *p = &x; *p = *p + 1; Cât este x?
++ 5
+- 4
+- 1
+= *p este chiar x.
+? Ce valoare dai unui pointer care nu arată spre nimic?
++ nullptr
+- 1
+- "gol"
+= Se verifică înainte de folosire.
+? Cum schimbă o funcție variabila primită?
++ prin parametru transmis prin referință
+- prin comentariu
+- nu se poate
+= int &a lucrează direct cu variabila originală.
+# Instrucțiunea for în Python și C++
+@cuvinte for, buclă for, for in range, range, repetiție cu număr cunoscut de pași, ciclu, break, continue, parcurgere, contor, pentru
+## Pe scurt
+Instrucțiunea for repetă un bloc de instrucțiuni de un număr cunoscut de ori. În Python: for i in range(5) trece prin 0, 1, 2, 3, 4. În C++: for (int i = 0; i < 5; i++) face același lucru.
+## Definiții
+Instrucțiunea for este o repetiție cu număr cunoscut de pași.
+range(a, b, pas) dă numerele de la a până la b, fără b, din pas în pas.
+În C++, for are trei părți: inițializare, condiție, pasul de la sfârșitul fiecărei repetări.
+break oprește bucla, iar continue trece la pasul următor.
+## Exemplu rezolvat
+Suma numerelor de la 1 la 10, în Python:
+s = 0
+for i in range(1, 11): s = s + i
+print(s) afișează 55.
+În C++: int s = 0; for (int i = 1; i <= 10; i++) s += i; cout << s;
+Pentru o listă: for x in [4, 7, 9]: print(x) afișează fiecare element.
+## Greșeli frecvente
+range(1, 10) se oprește la 9, nu la 10.
+În C++, punct și virgulă imediat după paranteza lui for face o buclă goală.
+În Python, blocul lui for se recunoaște după spațiile de la începutul rândului.
+## Întrebări
+? Ce numere dă range(3)?
++ 0, 1, 2
+- 1, 2, 3
+- 0, 1, 2, 3
+= Începe de la 0 și se oprește înainte de 3.
+? De câte ori se repetă for (int i = 0; i < 4; i++)?
++ de 4 ori
+- de 3 ori
+- de 5 ori
+= i ia valorile 0, 1, 2, 3.
+? Ce dă range(2, 10, 3)?
++ 2, 5, 8
+- 2, 5, 8, 11
+- 3, 6, 9
+= Pasul este 3, iar 10 nu intră.
+? Ce instrucțiune oprește bucla imediat?
++ break
+- continue
+- range
+= continue sare doar pasul curent.
+? Când folosești for și nu while?
++ când știi de câte ori repeți
+- niciodată
+- doar pentru texte
+= while se folosește când te oprești după o condiție.

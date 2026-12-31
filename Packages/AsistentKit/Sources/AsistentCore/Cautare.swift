@@ -23,6 +23,9 @@ public struct Rezultat: Sendable {
 /// Caută în toate pachetele deschise și pune rezultatele pe aceeași scară.
 public final class Cautare {
     public private(set) var pachete: [Pachet] = []
+    /// Dicționarul nu intră în căutarea generală: 98.000 de cuvinte s-ar potrivi din întâmplare cu orice.
+    public private(set) var dictionar: Pachet?
+    public var toate: [Pachet] { pachete + (dictionar.map { [$0] } ?? []) }
     /// Sub acest scor aplicația spune „Nu am informația asta”. Ales pe setul de test (vezi Evaluare/).
     public var prag = 0.62
     /// Enciclopedia are de o mie de ori mai multe pasaje, deci mai multe potriviri din întâmplare.
@@ -41,7 +44,8 @@ public final class Cautare {
     public init(_ p: [Pachet] = []) { pune(p) }
 
     /// Pachetele de noutăți ascund în celelalte documentele pe care le înlocuiesc.
-    public func pune(_ p: [Pachet]) {
+    public func pune(_ toate: [Pachet]) {
+        let p = toate.filter { $0.id != "dictionar" }; dictionar = toate.first { $0.id == "dictionar" }
         pachete = p
         for x in p { x.ascunse = [] }
         for nou in p where nou.id.hasPrefix("noutati") {

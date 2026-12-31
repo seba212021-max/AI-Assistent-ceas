@@ -1,0 +1,239 @@
+@materie Viața de zi cu zi
+@clasa 
+@capitol Sănătate
+# Durere de cap: ce faci și când mergi la medic
+@cuvinte mă doare capul, dureri de cap, migrenă, cefalee, tensiune, paracetamol, ibuprofen, odihnă, apă, ochi obosiți, mă dor ochii
+## Pe scurt
+Cele mai multe dureri de cap trec cu odihnă, apă, mâncare și o pauză de la ecrane. O durere foarte puternică apărută brusc, după o lovitură sau împreună cu febră mare și gât înțepenit cere ajutor medical imediat.
+## Definiții
+Cefaleea este numele medical al durerii de cap.
+Migrena este o durere de cap care revine, adesea pe o parte, cu greață și deranj la lumină sau zgomot.
+## Ce faci
+1. Bei apă, mănânci ceva dacă ai sărit o masă și stai 20-30 de minute într-un loc liniștit, fără ecran.
+2. Dacă iei un medicament fără rețetă, respecți doza din prospect. Sub 18 ani întrebi un părinte, medicul sau farmacistul.
+3. Mergi la medic dacă durerea revine des, ține mai mult de două-trei zile sau te împiedică să înveți ori să dormi.
+4. Suni la 112 dacă durerea apare brusc și e cea mai puternică din viața ta, dacă apar gât înțepenit, vorbire încurcată, slăbiciune într-o parte a corpului, leșin, sau dacă vine după o lovitură la cap.
+## Exemplu rezolvat
+Te doare capul după cinci ore la calculator și n-ai băut apă.
+Bei apă, mănânci, stai departe de ecran o jumătate de oră și aerisești camera.
+Dacă nu trece până seara sau se repetă în fiecare zi, îi spui unui părinte și mergi la medic.
+## Greșeli frecvente
+Să iei două medicamente cu aceeași substanță: multe pastile de răceală conțin și ele paracetamol.
+Să iei calmante zilnic, săptămâni la rând: ele însele pot da dureri de cap.
+Să ignori o durere apărută după o lovitură.
+## Întrebări
+? Ce faci întâi la o durere de cap obișnuită?
++ beau apă, mănânc și mă odihnesc
+- iau trei pastile diferite
+- stau mai mult la ecran
+= Setea, foamea și oboseala sunt cauze obișnuite.
+? Când suni la 112 pentru o durere de cap?
++ când apare brusc și este extrem de puternică
+- când ține zece minute
+- când ai temă
+= O durere bruscă și foarte puternică poate anunța o problemă gravă.
+? Ce verifici înainte de a lua o pastilă de răceală după paracetamol?
++ dacă are și ea paracetamol
+- culoarea cutiei
+- prețul
+= Două produse cu aceeași substanță duc la supradoză.
+? Cum se numește durerea de cap care revine, cu greață și deranj la lumină?
++ migrenă
+- anemie
+- gripă
+= Migrena vine în crize.
+? Cine îți spune doza potrivită pentru vârsta ta?
++ prospectul, medicul sau farmacistul
+- un prieten
+- o reclamă
+= Doza depinde de vârstă și greutate.
+# Răceală, gripă și febră: ce faci acasă
+@cuvinte am febră, temperatură, răcit, tuse, nas înfundat, mă doare în gât, durere în gât, frisoane, viroză, termometru, antibiotic, ceai, câtă febră e periculoasă
+## Pe scurt
+Răceala și gripa sunt date de virusuri și trec de obicei în câteva zile, cu odihnă și lichide. Febră înseamnă de la 38 °C în sus. Antibioticele nu omoară virusuri și se iau doar cu rețetă.
+## Definiții
+Febra este creșterea temperaturii corpului peste normal; apare când organismul luptă cu o infecție.
+Răceala începe treptat, cu nas înfundat și gât iritat. Gripa începe brusc, cu febră mare, dureri musculare și oboseală puternică.
+## Ce faci
+1. Stai acasă, te odihnești și bei lichide des.
+2. Măsori temperatura. La febră te îmbraci subțire; pentru medicamentul de febră respecți doza din prospect.
+3. Aerisești, tușești în cot și te speli pe mâini, ca să nu dai virusul mai departe.
+4. Mergi la medic dacă febra ține peste trei zile, trece de 39 °C și nu scade, sau dacă durerea în gât te împiedică să înghiți.
+5. Suni la 112 la respirație grea, buze vineții, confuzie, convulsii sau pete vineții pe piele care nu dispar când le apeși.
+## Exemplu rezolvat
+Ai 38,2 °C, nas înfundat și tuse de o zi.
+E probabil o viroză: stai acasă, bei apă și ceai, dormi și măsori din nou temperatura peste câteva ore.
+A treia zi ai tot 39 °C: mergi la medic.
+## Greșeli frecvente
+Antibiotic luat „ca să treacă mai repede”: nu ajută la virusuri și face bacteriile rezistente.
+Haine groase și plapumă la febră mare: temperatura crește și mai mult.
+Aspirină la copii și adolescenți cu gripă sau varicelă: nu se dă fără medic, din cauza sindromului Reye.
+## Întrebări
+? De la ce temperatură vorbim de febră?
++ 38 °C
+- 36 °C
+- 41 °C
+= Temperatura normală este în jur de 36,5-37 °C.
+? Antibioticele vindecă gripa?
++ nu, gripa este dată de un virus
+- da, mereu
+- doar cele scumpe
+= Antibioticele acționează asupra bacteriilor.
+? Care începe brusc, cu febră mare și dureri musculare?
++ gripa
+- răceala
+- alergia
+= Răceala începe treptat și e mai ușoară.
+? Ce faci dacă respiri greu și ai buzele vineții?
++ sun la 112
+- beau un ceai
+- aștept până mâine
+= Lipsa de oxigen este o urgență.
+? Cum tușești corect?
++ în cot
+- în palmă
+- fără să acoperi gura
+= Palma duce virusul pe clanțe și pe telefon.
+# Durere de burtă, greață și diaree
+@cuvinte mă doare burta, mă doare stomacul, vomă, vărs, îmi e greață, apendicită, toxiinfecție, intoxicație alimentară, deshidratare, saramură, săruri de rehidratare, balonare
+## Pe scurt
+O durere ușoară de burtă, după mâncare sau emoții, trece de obicei în câteva ore. La vomă și diaree pericolul este deshidratarea: bei des, câte puțin. O durere puternică, mai ales în dreapta jos, se arată medicului în aceeași zi.
+## Definiții
+Deshidratarea înseamnă că pierzi mai multă apă decât bei: gură uscată, urină puțină și închisă la culoare, amețeală.
+Apendicita este inflamarea apendicelui: durerea începe de obicei lângă buric și coboară în dreapta jos.
+## Ce faci
+1. Bei înghițituri mici și dese de apă sau săruri de rehidratare de la farmacie.
+2. Mănânci puțin și simplu când îți revine pofta: orez, pâine prăjită, banană.
+3. Mergi la medic în aceeași zi dacă durerea crește, stă în dreapta jos, ai febră sau vomiți de mai multe ori.
+4. Suni la 112 dacă burta e tare și foarte dureroasă, dacă vomiți sânge, ai scaun negru sau leșini.
+## Exemplu rezolvat
+Te doare lângă buric de aseară, iar acum durerea e în dreapta jos și ai 38 °C.
+Semnele se potrivesc cu o apendicită: nu iei calmante ca să rabzi și mergi la urgențe în aceeași zi.
+## Greșeli frecvente
+Să iei un calmant puternic și să aștepți: ascunde durerea pe care medicul trebuie să o vadă.
+Să bei mult deodată după vomă: stomacul dă apa afară. Mergi pe înghițituri mici.
+## Întrebări
+? Care este pericolul principal la vomă și diaree?
++ deshidratarea
+- răceala
+- alergia
+= Se pierd apă și săruri.
+? Unde ajunge de obicei durerea de apendicită?
++ în dreapta jos
+- în umăr
+- în stânga sus
+= De obicei începe lângă buric.
+? Cum bei apă după ce ai vomitat?
++ des, câte puțin
+- un litru deodată
+- deloc
+= Înghițiturile mici rămân în stomac.
+? Ce semn arată deshidratarea?
++ urina puțină și închisă la culoare
+- pofta de mâncare
+- strănutul
+= Corpul păstrează apa.
+? Vomiți sânge. Ce faci?
++ sun la 112
+- mănânc ceva
+- mă culc
+= Este semn de sângerare internă.
+@capitol Acte și cereri
+# Cum scrii o cerere: concediu, învoire, adeverință
+@cuvinte model de cerere, formular, subsemnatul, cerere de concediu, cerere de învoire, adeverință de elev, demisie, reclamație, scrisoare oficială, director, antet, semnătură, dată
+## Pe scurt
+O cerere are, în ordine: cui i te adresezi, cine ești, ce ceri, motivul, data și semnătura. Ține o jumătate de pagină și are o singură cerere, spusă clar.
+## Definiții
+Cererea este un text oficial prin care soliciți ceva unei persoane sau unei instituții.
+Formula de adresare stă sus, singură pe rând: „Domnule director,” sau „Stimată doamnă director,”.
+Funcția celui căruia îi scrii apare jos, lângă semnătură, sau în formula de adresare, nu de mai multe ori.
+## Ce faci
+1. Scrii formula de adresare.
+2. Începi cu „Subsemnatul” sau „Subsemnata”, apoi numele și calitatea: elev în clasa, angajat ca.
+3. Continui cu „vă rog să îmi aprobați” și spui exact ce ceri, cu datele calendaristice.
+4. Adaugi motivul, într-o propoziție.
+5. Pui data în stânga jos și semnătura în dreapta jos. Păstrezi o copie cu număr de înregistrare.
+## Exemplu rezolvat
+Domnule director,
+Subsemnatul (numele și prenumele), angajat ca (funcția), vă rog să îmi aprobați efectuarea a 5 zile de concediu de odihnă, în perioada 3-7 august.
+Vă mulțumesc.
+Data: (ziua, luna, anul). Semnătura.
+Pentru învoire de la școală schimbi rândul al doilea: „elev în clasa a X-a, vă rog să îmi aprobați învoirea în ziua de”, apoi motivul.
+## Greșeli frecvente
+„Subsemnatul, vă rog”: virgula se pune după toate datele tale, nu imediat după primul cuvânt.
+Perioada lipsă: scrii prima și ultima zi.
+Două cereri diferite pe aceeași foaie.
+## Întrebări
+? Cu ce cuvânt începe de obicei corpul unei cereri?
++ Subsemnatul sau Subsemnata
+- Salut
+- Dragă
+= Urmează numele și calitatea.
+? Unde se pune semnătura?
++ în dreapta jos
+- în titlu
+- sus, în stânga
+= Data stă în stânga jos.
+? Ce trebuie să apară într-o cerere de concediu?
++ prima și ultima zi
+- prețul vacanței
+- numele colegilor
+= Fără perioadă, cererea nu poate fi aprobată.
+? De ce ceri număr de înregistrare?
++ ca să dovedești că ai depus cererea
+- ca să fie mai lungă
+- ca să nu semnezi
+= Numărul și data fac dovada.
+? Câte cereri pui pe o foaie?
++ una
+- trei
+- oricâte
+= Fiecare cerere primește propriul răspuns.
+@capitol Acasă
+# În bucătărie: ouă, paste, orez și timpi de fierbere
+@cuvinte cât fierbe un ou, ou moale, ou tare, cât se fierb pastele, cartofi, orez, sare, gătit, siguranța alimentelor, frigider, cât ține mâncarea, termen de valabilitate, rețetă simplă
+## Pe scurt
+Un ou pus în apă clocotită fierbe 5-6 minute ca să iasă moale și 9-10 minute ca să iasă tare. Pastele fierb cât scrie pe pachet, de obicei 8-12 minute. Orezul alb fierbe 15-18 minute.
+## Definiții
+Data „a se consuma înainte de” arată până când alimentul este sigur. „A se consuma de preferință înainte de” arată până când gustul e cel mai bun.
+Contaminarea încrucișată este trecerea bacteriilor de la carnea crudă la mâncarea gata, prin cuțit, tocător sau mâini.
+## Ce faci
+1. Oul: apă care îl acoperă, la clocot, ou pus cu lingura, cronometru, apoi apă rece.
+2. Pastele: un litru de apă la 100 g, sare când fierbe, amesteci în primul minut.
+3. Orezul: o măsură de orez la două de apă, capac, foc mic.
+4. Cartofii tăiați fierb 15-20 de minute; sunt gata când furculița intră ușor.
+5. Pui mâncarea gătită în frigider în cel mult două ore și o mănânci în 3-4 zile.
+## Exemplu rezolvat
+Paste pentru trei persoane, câte 80 g de fiecare: 3 · 80 = 240 g.
+Apă: 1 litru la 100 g înseamnă cam 2,4 litri.
+Pornești cronometrul când pui pastele și guști cu un minut înainte de timpul de pe pachet.
+## Greșeli frecvente
+Ou rece pus direct în clocot fără grijă: coaja crapă. Îl cobori cu lingura.
+Carne crudă și salată pe același tocător.
+Apă turnată peste ulei aprins: focul se împrăștie. Pui capacul și închizi aragazul.
+## Întrebări
+? Cât fierbe un ou ca să fie tare, din momentul în care apa clocotește?
++ 9-10 minute
+- 2 minute
+- 45 de minute
+= La 5-6 minute gălbenușul rămâne moale.
+? Câtă apă pui la 100 g de paste?
++ cam un litru
+- un pahar mic
+- zece litri
+= În prea puțină apă pastele se lipesc.
+? În cât timp pui mâncarea gătită la frigider?
++ în cel mult două ore
+- a doua zi
+- după o săptămână
+= Bacteriile se înmulțesc repede la temperatura camerei.
+? Ce faci când se aprinde uleiul din tigaie?
++ pun capacul și închid focul
+- torn apă
+- suflu în flacără
+= Apa aruncă uleiul aprins peste tot.
+? Ce înseamnă „a se consuma înainte de”?
++ după acea dată alimentul poate fi periculos
+- gustul scade puțin
+- e data fabricării
+= Se găsește pe carne și lactate proaspete.

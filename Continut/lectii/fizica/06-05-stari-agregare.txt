@@ -1,0 +1,47 @@
+@materie Fizică
+@clasa VI
+@capitol Fenomene termice
+# Stările de agregare: solid, lichid, gaz
+@cuvinte solid, lichid, gazos, plasmă, stare de agregare, câte stări are materia, topire, solidificare, vaporizare, condensare, sublimare, desublimare, gheață, apă, vapori, particule
+## Pe scurt
+Stările de agregare sunt solidă, lichidă și gazoasă; a patra, întâlnită în stele și fulgere, este plasma. Solidul are formă și volum proprii, lichidul are volum propriu și ia forma vasului, gazul ocupă tot spațiul.
+## Definiții
+Topirea: din solid în lichid. Solidificarea: din lichid în solid.
+Vaporizarea: din lichid în gaz, prin evaporare la suprafață sau prin fierbere în toată masa. Condensarea: din gaz în lichid.
+Sublimarea: din solid direct în gaz. Desublimarea: din gaz direct în solid.
+Plasma este un gaz în care atomii au pierdut electroni; conduce curentul electric.
+În solid particulele vibrează pe loc, în lichid alunecă unele pe lângă altele, în gaz se mișcă liber.
+## Exemplu rezolvat
+Scoți gheață de la congelator și o pui pe aragaz.
+Gheața se încălzește până la 0 °C, apoi se topește, iar temperatura stă pe loc cât timp se topește.
+Apa se încălzește până la 100 °C, fierbe și devine vapori; din nou temperatura stă pe loc.
+## Greșeli frecvente
+În timpul topirii sau al fierberii temperatura nu crește, deși primește căldură.
+Aburul alb de deasupra oalei sunt picături de apă; vaporii de apă nu se văd.
+Evaporarea are loc la orice temperatură, fierberea doar la o anumită temperatură.
+## Întrebări
+? Care sunt cele trei stări de agregare obișnuite?
++ solidă, lichidă, gazoasă
+- caldă, rece, călduță
+- moale, tare, elastică
+= Plasma este a patra.
+? Ce stare are volum propriu, dar nu are formă proprie?
++ lichidă
+- solidă
+- gazoasă
+= Lichidul ia forma vasului.
+? Cum se numește trecerea din solid direct în gaz?
++ sublimare
+- topire
+- condensare
+= Exemple: gheața carbonică, naftalina.
+? Ce se întâmplă cu temperatura gheții în timp ce se topește?
++ rămâne constantă
+- crește mereu
+- scade
+= Căldura desface legăturile dintre particule.
+? Ce stare de agregare are materia în Soare?
++ plasmă
+- lichidă
+- solidă
+= La temperaturi foarte mari atomii pierd electroni.

@@ -54,6 +54,14 @@ final class DialogTests: XCTestCase {
         case .necunoscut: return ("necunoscut", "")
         }
     }
+    /// O întrebare completă nu primește subiectul celei dinainte, oricât de scurtă ar fi.
+    func testIntrebareaCompletaRamaneIntreaga() {
+        for inainte in ["Cine a fost Gheorghe Bibescu?", "ce faci la o arsură", "Ce este o premisă?"] {
+            XCTAssertEqual(Dialog.raspunde("ce este mitoza", dupa: [inainte], in: Self.c).1, "ce este mitoza")
+            XCTAssertEqual(Dialog.raspunde("de ce plouă", dupa: [inainte], in: Self.c).1, "de ce plouă")
+        }
+        XCTAssertNotEqual(Dialog.raspunde("câte faze are?", dupa: ["ce este mitoza"], in: Self.c).1, "câte faze are?")
+    }
     func testContestareaUnuiCalcul() {
         let x = r("Greșit, e 40", dupa: ["Cât e 6x7?"]); XCTAssertEqual(x.fel, "mesaj"); XCTAssertTrue(x.text.contains("rămâne 42"), x.text)
         XCTAssertTrue(r("ești sigur?", dupa: ["Cât e 6x7?"]).text.contains("42"))
