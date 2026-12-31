@@ -2,9 +2,11 @@
 
 Fișier generat cu `scripts/coverage.py` din lecțiile care există cu adevărat.
 
-**Total: 334 de lecții** la clasele V-XII și facultate (introductiv). O lecție are explicație, definiții, un exemplu rezolvat, greșeli frecvente și 5 întrebări.
+**Total: 350 de lecții** la clasele V-XII și facultate (introductiv). O lecție are explicație, definiții, un exemplu rezolvat, greșeli frecvente și 5 întrebări.
 
-**Nicio materie nu este marcată completă.** Lista capitolelor nu a fost încă comparată punct cu punct cu programele oficiale, iar lecțiile nu au fost verificate de un profesor.
+**Singura materie comparată punct cu punct cu programa este Logica, clasa a IX-a.** Lecțiile acoperă toate conținuturile, trunchi comun și specialitate, din [proiectul de programă din 2025](https://www.edu.ro/sites/default/files/_fi%C8%99iere/Minister/2025/programe_scolare_cons_pub/Logica_TC_CS_IX.pdf). Varianta aprobată prin Ordinul 6930/2025 nu a putut fi descărcată, deci nu a fost comparată.
+
+Restul materiilor nu sunt complete. Clasa a IX-a are programe noi din anul școlar 2026-2027, iar lecțiile celorlalte materii urmează structura dinainte. Nicio lecție nu a fost verificată de un profesor.
 
 ## Lecții pe materii și clase
 
@@ -20,7 +22,7 @@ Fișier generat cu `scripts/coverage.py` din lecțiile care există cu adevărat
 | Biologie | 2 | 2 | 2 | 2 | 5 | 3 | 11 | 3 | 3 |
 | Limba engleză | 1 | 1 | 1 | 1 | 4 | 2 | 1 | 1 | lipsă |
 | Limba franceză | 1 | 1 | 1 | 1 | 3 | 1 | 1 | 1 | lipsă |
-| Logică | lipsă | lipsă | lipsă | lipsă | 18 | lipsă | lipsă | lipsă | lipsă |
+| Logică | lipsă | lipsă | lipsă | lipsă | 34 | lipsă | lipsă | lipsă | lipsă |
 | Psihologie | lipsă | lipsă | lipsă | lipsă | lipsă | 5 | lipsă | lipsă | 3 |
 | Economie | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă | 5 | lipsă | 3 |
 | Filosofie | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă | 4 | lipsă |
@@ -245,6 +247,11 @@ Unele materii nu se predau în toate clasele (de exemplu Logica, doar în a IX-a
 | IX | Propoziții categorice și raționamente | Propozițiile categorice; Pătratul logic; Conversiunea și obversiunea; Silogismul |
 | IX | Propoziții compuse și inferențe | Propozițiile compuse și operatorii logici; Modus ponens și modus tollens; Inducția |
 | IX | Evaluarea argumentelor | Verificarea validității cu diagrame Venn; Erori de argumentare; Demonstrația și combaterea; Dezbaterea și eseul argumentativ |
+| IX | Logică și argumentare: noțiuni introductive | Limbajul în argumentare: polisemie, ambiguitate, vaguitate; Logică formală și informală, deductivă și inductivă; Forma logică, adevărul și validitatea |
+| IX | Logica propozițiilor și a predicatelor | Testarea validității: tabele de adevăr și metoda reducerii la absurd; Logica predicatelor: cuantificatori și predicate; Demonstrația formală: axiome, deducție naturală și reguli |
+| IX | Aplicații ale logicii predicatelor | Tipuri de termeni, tipuri de definiții și diviziunea; Contrapoziția, inversiunea și reducerea silogismelor; Entimema, soritul și polisilogismul |
+| IX | Logica inductivă | Raționamentul prin analogie și metodele de cercetare inductivă |
+| IX | Argumentare și gândire critică | Sofisme de limbaj: echivocația, amfibolia, compoziția, diviziunea; Sofisme de relevanță: ad hominem, ad ignorantiam, ad verecundiam, ad misericordiam, ad baculum; Circularitate, supoziții neîntemeiate și dovezi insuficiente; Contraargumentarea: strategii, argumente slabe și puternice; Persuasiune, manipulare, știri false și teorii ale conspirației; Argumentare, demonstrație, explicație și erori de gândire (biasuri) |
 
 ### Psihologie
 

@@ -1,6 +1,6 @@
 # Raport de evaluare
 
-Ultima actualizare: 31 decembrie 2026. Conținut măsurat: 334 de lecții (clasele V-XII și un început de facultate), Constituția (156 de articole) și, separat, același conținut împreună cu Wikipedia în română completă (540.013 articole, 2.142.125 de pasaje, 1,18 GB). Totul a rulat pe Linux, **nimic pe ceas**.
+Ultima actualizare: 31 decembrie 2026. Conținut măsurat: 350 de lecții (clasele V-XII și un început de facultate), Constituția (156 de articole) și, separat, același conținut împreună cu Wikipedia în română completă (540.013 articole, 2.142.125 de pasaje, 1,18 GB). Totul a rulat pe Linux, **nimic pe ceas**.
 
 ## Cât de bună este căutarea
 

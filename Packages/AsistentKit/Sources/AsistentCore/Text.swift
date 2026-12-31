@@ -159,6 +159,8 @@ public enum Text {
     public static func familie(_ rad: String) -> String {
         var b = Array(rad.utf8)
         guard b.count >= 6, b.allSatisfy({ $0 >= 97 && $0 <= 122 }) else { return rad }
+        // „-ism” și „-ist” numesc altceva decât cuvântul de la bază: simbolism nu e simbol, comunist nu e comun
+        if b.count >= 7, rad.hasSuffix("ism") || rad.hasSuffix("ist") { return rad.dropLast(3) + "ism" }
         for _ in 0..<3 {
             guard b.count >= 6, let d = derivari.first(where: { b.count - $0.count >= 4 && b.suffix($0.count).elementsEqual($0) }) else { break }
             b.removeLast(d.count)

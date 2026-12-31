@@ -1,0 +1,128 @@
+@materie Logică
+@clasa IX
+@capitol Logică și argumentare: noțiuni introductive
+# Limbajul în argumentare: polisemie, ambiguitate, vaguitate
+@cuvinte limbaj natural, limbaj artificial, polisemie, ambiguitate, vaguitate, ambiguu, sens dublu, comunicare verbală, nonverbală, paraverbală, funcțiile limbajului, cuvânt cu mai multe sensuri
+## Pe scurt
+Argumentăm cu ajutorul limbajului, deci un cuvânt neclar poate strica un argument. Polisemia înseamnă că un cuvânt are mai multe sensuri. Ambiguitatea apare când nu știm care sens este folosit. Vaguitatea apare când nu știm exact până unde se aplică un cuvânt.
+## Definiții
+Comunicarea verbală folosește cuvinte; cea paraverbală, tonul și ritmul vocii; cea nonverbală, gesturile și mimica.
+Limbajul natural este limba vorbită. Limbajul artificial este construit cu reguli precise, ca limbajul logicii sau al matematicii.
+Ambiguitatea lexicală vine dintr-un cuvânt, cea sintactică vine din construcția frazei.
+Termenul vag nu are o limită clară: înalt, bogat, tânăr.
+## Exemplu rezolvat
+„Am văzut un om cu un telescop.” Fraza este ambiguă sintactic: eu aveam telescopul sau omul? Se clarifică prin reformulare: „Cu telescopul am văzut un om.”
+„Ion este înalt” este vagă: nu știm de la ce înălțime. Se precizează: „Ion are 1,90 m.”
+## Greșeli frecvente
+Ambiguu nu înseamnă vag: ambiguul are câteva sensuri distincte, vagul are o margine neclară.
+Un cuvânt polisemantic nu este mereu ambiguu; contextul alege de obicei sensul.
+## Întrebări
+? Cuvântul „tânăr” este...
++ vag
+- lipsit de sens
+- artificial
+= Nu există o vârstă exactă la care încetezi să fii tânăr.
+? „Am găsit un leu” poate fi neclar din cauza...
++ polisemiei
+- gramaticii greșite
+- tonului
+= Leu este animal sau monedă.
+? Tonul vocii ține de comunicarea...
++ paraverbală
+- verbală
+- scrisă
+= Se referă la felul în care sunt rostite cuvintele.
+? Ce este limbajul artificial?
++ unul construit cu reguli precise
+- unul vorbit de copii
+- orice limbă străină
+= De exemplu limbajul logicii.
+? Cum elimini vaguitatea?
++ dau un criteriu precis
+- vorbesc mai tare
+- folosesc un sinonim la fel de vag
+= De exemplu o valoare măsurabilă.
+# Logică formală și informală, deductivă și inductivă
+@cuvinte logică formală, logică informală, logică deductivă, logică inductivă, gândire critică, teoria argumentării, ramurile logicii, gânditor critic, ce tipuri de logică există
+## Pe scurt
+Logica formală studiază forma raționamentelor cu ajutorul simbolurilor. Logica informală studiază argumentele din viața de zi cu zi, în limbaj obișnuit. Logica deductivă se ocupă de concluzii care decurg cu necesitate, cea inductivă de concluzii probabile.
+## Definiții
+Teoria argumentării studiază cum susținem și cum respingem o idee în fața unui public.
+Gândirea critică este obiceiul de a cerceta dovezile înainte de a accepta o idee.
+Un argument deductiv este valid sau nevalid. Un argument inductiv este mai tare sau mai slab.
+## Exemplu rezolvat
+„Toate pătratele au patru laturi, figura este pătrat, deci are patru laturi”: deductiv, concluzia este sigură dacă premisele sunt adevărate.
+„Autobuzul a întârziat zilnic săptămâna aceasta, deci va întârzia și mâine”: inductiv, concluzia este doar probabilă.
+## Greșeli frecvente
+Gândirea critică nu înseamnă să critici orice, ci să judeci după dovezi, inclusiv ideile tale.
+Inductiv nu înseamnă greșit: știința folosește mult inducția.
+## Întrebări
+? Logica formală studiază...
++ forma raționamentelor
+- subiectele la modă
+- gesturile vorbitorului
+= Conținutul poate fi înlocuit cu simboluri.
+? Concluzia unui argument inductiv este...
++ probabilă
+- sigură
+- mereu falsă
+= Premisele o fac mai mult sau mai puțin probabilă.
+? Un gânditor critic...
++ cere dovezi și pentru ideile proprii
+- respinge orice
+- crede prima sursă
+= Aceleași criterii se aplică tuturor.
+? Ce studiază argumentele în limbaj obișnuit?
++ logica informală
+- algebra
+- gramatica
+= Aici intră și sofismele.
+? Un argument deductiv poate fi...
++ valid sau nevalid
+- probabil în proporție de 70%
+- frumos sau urât
+= Validitatea nu are grade.
+# Forma logică, adevărul și validitatea
+@cuvinte formă logică, conținut, valoare de adevăr, validitate, valid și adevărat, argument solid, constante logice, variabile, diferența dintre adevăr și validitate
+## Pe scurt
+Forma logică este structura care rămâne când înlocuim cuvintele cu litere. Propozițiile sunt adevărate sau false; raționamentele sunt valide sau nevalide. Un raționament este valid când premisele adevărate nu pot duce la o concluzie falsă.
+## Definiții
+Valoarea de adevăr a unei propoziții este adevărat sau fals.
+Validitatea este o proprietate a formei raționamentului.
+Argumentul solid este valid și are toate premisele adevărate.
+Constantele logice sunt cuvinte ca „toți”, „unii”, „și”, „dacă”; variabilele țin locul conținutului.
+## Formule
+Premise adevărate + formă validă → concluzie adevărată
+Premise false + formă validă → concluzie adevărată sau falsă
+## Exemplu rezolvat
+„Toate păsările sunt insecte. Toate insectele au aripi. Deci toate păsările au aripi.”
+Forma este: toți A sunt B, toți B sunt C, deci toți A sunt C. Este validă, deși prima premisă este falsă. Argumentul este valid, dar nu este solid.
+## Greșeli frecvente
+O propoziție nu este validă, iar un raționament nu este adevărat.
+O concluzie adevărată nu dovedește că raționamentul este valid.
+## Întrebări
+? Ce poate fi valid?
++ un raționament
+- o propoziție
+- un cuvânt
+= Propozițiile sunt adevărate sau false.
+? Un argument solid are...
++ formă validă și premise adevărate
+- doar premise adevărate
+- doar formă validă
+= Sunt necesare ambele.
+? Premise adevărate și concluzie falsă înseamnă că raționamentul este...
++ nevalid
+- valid
+- solid
+= Forma validă nu permite această situație.
+? Un raționament valid poate avea premise false?
++ da
+- nu
+- doar în matematică
+= Validitatea ține de formă.
+? Ce este constantă logică?
++ „toți”
+- „pasăre”
+- „Ana”
+= Arată structura, nu subiectul discuției.

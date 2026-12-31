@@ -1,0 +1,130 @@
+@materie Logică
+@clasa IX
+@capitol Aplicații ale logicii predicatelor
+# Tipuri de termeni, tipuri de definiții și diviziunea
+@cuvinte tipuri de termeni, termen absolut, relativ, pozitiv, negativ, definiție ostensivă, definiție stipulativă, definiție lexicală, definiție operațională, diviziune, clasificare naturală, artificială, dichotomie
+## Pe scurt
+Termenii se pot grupa după sens și după câte obiecte denumesc. Definițiile sunt și ele de mai multe feluri: unele descriu folosirea unui cuvânt, altele stabilesc un sens nou, altele arată obiectul. Diviziunea coboară de la gen la specii, clasificarea urcă de la obiecte la clase.
+## Definiții
+Termenul absolut are sens singur (copac); cel relativ cere un alt termen (părinte, mai mare).
+Definiția lexicală redă sensul din dicționar. Definiția stipulativă stabilește un sens nou, prin convenție.
+Definiția ostensivă arată exemple. Definiția operațională spune ce test sau măsurare faci.
+Clasificarea naturală folosește însușiri esențiale, cea artificială folosește criterii comode, ca ordinea alfabetică.
+Dichotomia este diviziunea în doi termeni contradictorii.
+## Exemplu rezolvat
+„Prin «client fidel» înțelegem în acest contract pe cel cu peste 10 comenzi pe an” este stipulativă.
+Diviziunea triunghiurilor după laturi: echilaterale, isoscele neechilaterale, scalene. Părțile nu se suprapun și acoperă tot genul.
+## Greșeli frecvente
+Definiția stipulativă nu este adevărată sau falsă, ci utilă sau nu.
+A tăia un întreg în părți nu este diviziune logică: roata este parte a mașinii, nu specie de mașină.
+## Întrebări
+? Termenul „părinte” este...
++ relativ
+- absolut
+- vid
+= Cineva este părinte pentru un copil.
+? Arăt cu degetul un cub și spun „acesta este un cub”. Definiția este...
++ ostensivă
+- lexicală
+- stipulativă
+= Se bazează pe arătarea unui exemplu.
+? Împărțirea numerelor întregi în pare și impare este...
++ dichotomie
+- definiție circulară
+- clasificare incompletă
+= Cele două clase sunt contradictorii.
+? Ordinea alfabetică a elevilor este o clasificare...
++ artificială
+- naturală
+- greșită
+= Criteriul este comod, nu esențial.
+? O definiție care stabilește un sens nou este...
++ stipulativă
+- lexicală
+- ostensivă
+= Se face prin convenție.
+# Contrapoziția, inversiunea și reducerea silogismelor
+@cuvinte contrapoziție, contrapusă, inversiune, raționamente imediate valide, reducere directă, reducere indirectă, Barbara, Celarent, Darii, Ferio, figura I, silogism, moduri valide
+## Pe scurt
+Prin conversiuni și obversiuni repetate obținem și alte concluzii corecte, precum contrapusa. Validitatea silogismelor din figurile II, III și IV se poate arăta prin reducerea lor la figura I, socotită evidentă.
+## Definiții
+Contrapoziția pornește de la „toți S sunt P” și ajunge la „toți non-P sunt non-S”.
+Reducerea directă transformă premisele, prin conversiune sau schimbarea ordinii, până la un mod al figurii I.
+Reducerea indirectă presupune falsă concluzia și ajunge la o contradicție cu o premisă.
+## Formule
+SaP: obversă → SeP̄; conversă → P̄eS; obversă → P̄aS̄ (P̄ înseamnă non-P)
+Modurile de bază ale figurii I: aaa (Barbara), eae (Celarent), aii (Darii), eio (Ferio)
+Figura I: M-P, S-M, deci S-P
+## Exemplu rezolvat
+Figura II, eae: „Niciun pește nu este mamifer. Toate balenele sunt mamifere. Deci nicio balenă nu este pește.”
+Conversiunea primei premise: „Niciun mamifer nu este pește.” Acum avem M-P și S-M: modul Celarent din figura I, valid.
+## Greșeli frecvente
+SiP nu are contrapusă validă, iar SoP nu are conversă validă.
+„Toți S sunt P” nu dă „toți non-S sunt non-P”.
+## Întrebări
+? Contrapusa lui „Toate metalele conduc curentul” este...
++ Tot ce nu conduce curentul nu este metal
+- Tot ce conduce curentul este metal
+- Tot ce nu este metal nu conduce curentul
+= Se neagă și se inversează cei doi termeni.
+? La ce figură se reduc silogismele?
++ figura I
+- figura III
+- figura IV
+= Modurile ei sunt socotite evidente.
+? Reducerea indirectă presupune că...
++ este falsă concluzia
+- sunt false premisele
+- termenul mediu lipsește
+= Apoi se ajunge la o contradicție.
+? Cum se numește modul aaa din figura I?
++ Barbara
+- Ferio
+- Celarent
+= Vocalele arată tipul propozițiilor.
+? Care propoziție nu are conversă validă?
++ SoP
+- SeP
+- SiP
+= Unii S nu sunt P nu spune nimic sigur despre P.
+# Entimema, soritul și polisilogismul
+@cuvinte entimemă, sorit, polisilogism, epicheremă, premisă subînțeleasă, silogism prescurtat, lanț de silogisme, forme speciale de argumentare silogistică
+## Pe scurt
+În vorbirea obișnuită silogismele apar rar întregi. Entimema lasă o propoziție nespusă. Polisilogismul leagă mai multe silogisme, iar soritul este un lanț prescurtat, fără concluziile intermediare.
+## Definiții
+Entimema: silogism căruia îi lipsește o premisă sau concluzia.
+Polisilogismul: concluzia unui silogism este premisă în următorul.
+Soritul: polisilogism în care concluziile intermediare nu mai sunt spuse.
+Epicherema: silogism în care cel puțin o premisă este însoțită de justificarea ei.
+## Exemplu rezolvat
+„Ești elev, deci ai dreptul la bibliotecă.” Lipsește premisa majoră: „Toți elevii au dreptul la bibliotecă.” Completând-o, putem verifica dacă este adevărată.
+Sorit: toți A sunt B, toți B sunt C, toți C sunt D, deci toți A sunt D.
+## Greșeli frecvente
+Premisa nespusă poate fi tocmai cea falsă: refă silogismul înainte de a-l accepta.
+Lipsa unei premise nu face entimema nevalidă; se judecă silogismul complet.
+## Întrebări
+? Ce îi lipsește unei entimeme?
++ o premisă sau concluzia
+- subiectul discuției
+- validitatea
+= Partea lipsă este subînțeleasă.
+? „Este felină, deci are gheare.” Premisa nespusă este...
++ toate felinele au gheare
+- toate ghearele sunt feline
+- unele animale au gheare
+= Ea leagă felina de gheare.
+? Un lanț de silogisme fără concluzii intermediare este...
++ sorit
+- definiție
+- dilemă
+= Este forma prescurtată a polisilogismului.
+? De ce refacem entimema?
++ ca să verificăm premisa ascunsă
+- ca să fie mai lungă
+- ca să schimbăm concluzia
+= Acolo se poate ascunde eroarea.
+? Epicherema conține...
++ o premisă cu justificarea ei
+- doar o concluzie
+- trei concluzii
+= Justificarea întărește premisa.

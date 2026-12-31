@@ -1,0 +1,259 @@
+@materie Logică
+@clasa IX
+@capitol Argumentare și gândire critică
+# Sofisme de limbaj: echivocația, amfibolia, compoziția, diviziunea
+@cuvinte sofisme de limbaj, echivocație, amfibolie, compoziție, diviziune, sofismul compoziției, sofismul diviziunii, joc de cuvinte, ambiguitate, eroare de limbaj, parte și întreg
+## Pe scurt
+Sofismele de limbaj înșală prin cuvinte. Echivocația schimbă pe parcurs sensul unui cuvânt. Amfibolia profită de o frază cu două înțelesuri. Compoziția trece greșit de la parte la întreg, iar diviziunea de la întreg la parte.
+## Definiții
+Echivocația: același cuvânt apare cu două sensuri în același argument.
+Amfibolia: construcția frazei permite două interpretări.
+Compoziția: ce este adevărat despre fiecare parte este atribuit întregului.
+Diviziunea: ce este adevărat despre întreg este atribuit fiecărei părți.
+## Exemplu rezolvat
+„Fiecare jucător este excelent, deci echipa este excelentă.” Este sofismul compoziției: o echipă are nevoie și de colaborare.
+„Orice lege poate fi încălcată. Gravitația este o lege. Deci gravitația poate fi încălcată.” Este echivocație: lege juridică și lege a naturii.
+## Greșeli frecvente
+Trecerea de la parte la întreg nu este mereu greșită: dacă toate piesele sunt din fier, obiectul este din fier.
+La echivocație problema este un cuvânt, la amfibolie este fraza.
+## Întrebări
+? „Clasa a luat media 9, deci Dan are 9.” Este sofismul...
++ diviziunii
+- compoziției
+- amfiboliei
+= De la întreg la o parte.
+? „Fiecare cărămidă este ușoară, deci casa este ușoară.” Este...
++ compoziție
+- diviziune
+- echivocație
+= De la parte la întreg.
+? Un cuvânt își schimbă sensul în timpul argumentului. Este...
++ echivocație
+- diviziune
+- analogie
+= Termenul nu mai este același.
+? Amfibolia vine din...
++ construcția frazei
+- ton
+- lipsa dovezilor
+= Fraza se poate citi în două feluri.
+? Cum răspunzi la o echivocație?
++ cer precizarea sensului cuvântului
+- accept concluzia
+- schimb subiectul
+= Cu un singur sens, argumentul cade.
+# Sofisme de relevanță: ad hominem, ad ignorantiam, ad verecundiam, ad misericordiam, ad baculum
+@cuvinte sofisme de relevanță, ad ignorantiam, ad verecundiam, ad misericordiam, ad baculum, ad hominem, apel la milă, apel la forță, apel la ignoranță, apel la autoritate, amenințare, argument irelevant
+## Pe scurt
+Sofismele de relevanță aduc premise care nu au legătură cu concluzia: atacă persoana, cer milă, amenință, invocă o autoritate nepotrivită sau lipsa dovezilor contrare.
+## Definiții
+Ad hominem: atac la persoană în loc de răspuns la argument.
+Ad ignorantiam: ceva ar fi adevărat pentru că nu s-a dovedit că este fals, sau invers.
+Ad verecundiam: apel la o autoritate care nu este specialistă în domeniu.
+Ad misericordiam: apel la milă.
+Ad baculum: apel la forță sau la amenințare.
+## Exemplu rezolvat
+„Nimeni nu a dovedit că nu există fantome, deci există.” Este ad ignorantiam. Lipsa unei dovezi contrare nu este dovadă; cine afirmă trebuie să dovedească.
+„Domnule profesor, meritam nota 10, pentru că altfel mă ceartă părinții.” Este ad misericordiam.
+## Greșeli frecvente
+Apelul la un specialist în domeniul lui este o dovadă acceptabilă, deși nu definitivă.
+A menționa o consecință reală nu este ad baculum; „dacă nu înveți, poți pica” este un avertisment relevant.
+## Întrebări
+? „Votați-mă, altfel veți regreta!” este...
++ ad baculum
+- ad misericordiam
+- ad verecundiam
+= Este o amenințare.
+? Un actor recomandă un medicament. Este...
++ ad verecundiam
+- ad ignorantiam
+- ad baculum
+= Actorul nu este specialist în medicină.
+? „Nu s-a dovedit că greșesc, deci am dreptate” este...
++ ad ignorantiam
+- ad hominem
+- ad baculum
+= Lipsa dovezii nu este dovadă.
+? „Ce știe el, a rămas corigent” este...
++ ad hominem
+- ad misericordiam
+- compoziție
+= Se atacă persoana.
+? Ce au în comun aceste sofisme?
++ premisele nu susțin concluzia
+- au mereu trei premise
+- sunt valide
+= Premisa este irelevantă.
+# Circularitate, supoziții neîntemeiate și dovezi insuficiente
+@cuvinte argument circular, expresie circulară, falsă dilemă, bifurcație, inconsistență, generalizare pripită, post hoc ergo propter hoc, efecte comune, cauză comună, confundarea cauzei cu efectul, corelație și cauzalitate, condiție necesară
+## Pe scurt
+Unele argumente presupun chiar ce ar trebui să demonstreze. Altele pornesc de la o presupunere falsă, de exemplu că există doar două variante. Altele trag o concluzie mare din dovezi puține sau confundă cauza cu simpla succesiune.
+## Definiții
+Argumentul circular: concluzia apare, cu alte cuvinte, printre premise.
+Bifurcația, sau falsa dilemă: se oferă doar două variante, deși sunt mai multe.
+Inconsistența: premisele se contrazic.
+Generalizarea pripită: o regulă trasă din câteva cazuri.
+Post hoc ergo propter hoc: după aceea, deci din cauza aceea.
+Efecte comune: două lucruri legate au, de fapt, aceeași cauză.
+## Exemplu rezolvat
+„Vara crește vânzarea de înghețată și crește și numărul înecurilor. Deci înghețata provoacă înecuri.”
+Cele două sunt efecte ale aceleiași cauze: căldura. Corelația nu dovedește cauzalitatea.
+## Greșeli frecvente
+O condiție necesară nu este automat cauza: oxigenul este necesar focului, dar chibritul l-a aprins.
+Ordinea cauză-efect se poate inversa: multe ambulanțe la un accident nu au produs accidentul.
+## Întrebări
+? „Legea este dreaptă pentru că este justă.” Este un argument...
++ circular
+- inductiv
+- solid
+= Drept și just spun același lucru.
+? „Ești cu noi sau împotriva noastră” este...
++ falsă dilemă
+- post hoc
+- generalizare pripită
+= Se poate și neutru sau parțial de acord.
+? Doi turiști au fost nepoliticoși, „deci toți din țara lor sunt așa”. Este...
++ generalizare pripită
+- argument circular
+- inconsistență
+= Două cazuri nu ajung.
+? „Am purtat tricoul roșu și am câștigat, deci tricoul poartă noroc” este...
++ post hoc
+- circularitate
+- bifurcație
+= Succesiunea nu este cauză.
+? Două fenomene cresc împreună. Rezultă sigur că unul îl produce pe celălalt?
++ nu, pot avea o cauză comună
+- da, mereu
+- da, dacă sunt din aceeași lună
+= Corelația nu este cauzalitate.
+# Contraargumentarea: strategii, argumente slabe și puternice
+@cuvinte contraargument, contraargumentare, argument puternic, argument slab, respingerea tezei, menținerea tezei, cum combat un argument, premise relevante, premise suficiente, dezbatere, conversație
+## Pe scurt
+Un contraargument arată de ce o idee sau dovada ei nu ține. Poți ataca premisele, legătura lor cu concluzia sau chiar teza. Uneori păstrezi teza, dar îi dai alte argumente, mai bune.
+## Definiții
+Argumentul puternic are premise adevărate, relevante și suficiente.
+Contraargumentul la premisă arată că o premisă este falsă sau îndoielnică.
+Contraargumentul la legătură arată că premisele nu duc la concluzie.
+Contraexemplul arată un caz în care regula nu se aplică.
+Menținerea tezei cu alte argumente: sunt de acord cu ideea, dar nu cu motivul dat.
+Respingerea tezei: aduc argumente pentru ideea opusă.
+## Exemplu rezolvat
+Teza: „Temele trebuie interzise, pentru că nimeni nu le face.”
+La premisă: un sondaj în clasă arată că mulți le fac.
+La legătură: chiar dacă unii nu le fac, nu rezultă că sunt inutile.
+Menținerea tezei: „Aș reduce temele, dar pentru că elevii au nevoie de odihnă.”
+## Greșeli frecvente
+Respingerea unui argument slab nu dovedește că teza este falsă.
+Nu răspunde la o variantă caricaturală a ideii; refă întâi ideea celuilalt corect.
+## Întrebări
+? Un argument puternic are premise...
++ adevărate, relevante și suficiente
+- lungi și complicate
+- populare
+= Toate cele trei condiții contează.
+? „Toate lebedele sunt albe” cade prin...
++ o singură lebădă neagră
+- o lebădă albă
+- o părere
+= Este un contraexemplu.
+? Accept ideea, dar dau alt motiv. Este...
++ menținerea tezei
+- respingerea tezei
+- sofism
+= Se schimbă argumentul, nu teza.
+? Am respins argumentul adversarului. Teza lui este sigur falsă?
++ nu
+- da
+- doar în scris
+= Poate exista alt argument, mai bun.
+? Ce fac înainte să critic o idee?
++ o redau corect
+- o exagerez
+- ridic tonul
+= Altfel combat altceva decât s-a spus.
+# Persuasiune, manipulare, știri false și teorii ale conspirației
+@cuvinte persuasiune, manipulare, propagandă, știri false, fake news, teoria conspirației, mass-media, rețele sociale, dezinformare, titlu înșelător, emoție, cum recunosc manipularea, deepfake
+## Pe scurt
+Persuasiunea încearcă să convingă pe față, iar tu poți refuza. Manipularea te influențează ascunzând scopul sau adevărul. Știrile false și teoriile conspirației se răspândesc ușor pentru că stârnesc emoții și par să explice totul.
+## Definiții
+Persuasiunea folosește argumente, credibilitatea vorbitorului și emoții, fără a ascunde intenția.
+Manipularea folosește omisiuni, minciuni, frică, grabă sau presiunea grupului.
+Știrea falsă imită o știre, dar conține informații inventate sau deformate.
+Teoria conspirației explică un eveniment prin planul secret al unui grup și respinge orice dovadă contrară.
+## Exemplu rezolvat
+Titlu: „ȘOCANT! Doctorii ascund leacul care vindecă orice!”
+Semne: majuscule și emoție, nicio sursă, promisiune totală, un grup care „ascunde”. Verific autorul, data, sursa inițială și dacă publicații serioase confirmă.
+## Greșeli frecvente
+Lipsa dovezilor nu este „dovada că se ascunde ceva”; așa, teoria nu mai poate fi verificată.
+Nu orice reclamă este manipulare; contează dacă ascunde sau deformează informația.
+Au existat și conspirații reale, dovedite cu documente; diferența o fac dovezile.
+## Întrebări
+? Prin ce diferă manipularea de persuasiune?
++ ascunde scopul sau adevărul
+- folosește cuvinte
+- este mai scurtă
+= Cel manipulat nu decide în cunoștință de cauză.
+? „Doar azi! Decide acum!” folosește...
++ graba
+- un silogism
+- o definiție
+= Presiunea timpului te oprește din gândit.
+? Ce verific întâi la o știre șocantă?
++ sursa și data
+- numărul de aprecieri
+- culoarea imaginii
+= Popularitatea nu dovedește adevărul.
+? O teorie care respinge orice dovadă contrară...
++ nu mai poate fi verificată
+- este sigur adevărată
+- este științifică
+= Știința acceptă posibilitatea de a greși.
+? O fotografie reală, cu o explicație falsă, este...
++ dezinformare
+- dovadă sigură
+- analogie
+= Contextul schimbă sensul imaginii.
+# Argumentare, demonstrație, explicație și erori de gândire (biasuri)
+@cuvinte bias, biasuri cognitive, eroare de gândire, bias de confirmare, efect de ancorare, euristica disponibilității, efectul de turmă, explicație, demonstrație, argumentare și explicație, presupoziție, asumpție, retorică
+## Pe scurt
+Argumentarea vrea să te convingă că ceva este adevărat. Explicația spune de ce se întâmplă un lucru deja acceptat. Demonstrația arată cu necesitate o teză. Biasurile sunt înclinații ale minții care ne fac să judecăm greșit fără să observăm.
+## Definiții
+Biasul de confirmare: căutăm și reținem doar ce ne susține părerea.
+Ancorarea: prima cifră auzită ne influențează estimarea.
+Disponibilitatea: credem mai frecvent ce ne amintim ușor.
+Efectul de turmă: credem ceva pentru că mulți cred.
+Presupoziția este o idee luată drept adevărată, fără a fi spusă.
+## Exemplu rezolvat
+„A înghețat lacul pentru că au fost minus 15 grade.” Înghețarea este acceptată, deci avem o explicație.
+„Trebuie să fi fost ger, pentru că lacul a înghețat.” Aici gerul este concluzia, deci avem un argument.
+## Greșeli frecvente
+Cuvântul „pentru că” apare și în explicații, și în argumente; întreabă ce este deja acceptat.
+Și oamenii inteligenți au biasuri; ajută să cauți dovezi împotriva propriei păreri.
+„De ce ai mințit?” presupune că ai mințit: verifică presupoziția înainte să răspunzi.
+## Întrebări
+? Citesc doar articole care îmi dau dreptate. Este...
++ bias de confirmare
+- ancorare
+- demonstrație
+= Dovezile contrare sunt evitate.
+? Explicația pornește de la un fapt...
++ deja acceptat
+- îndoielnic
+- inventat
+= Ea arată cauza lui.
+? După știri despre accidente aviatice, cineva crede că avionul este mai periculos decât mașina. Este efectul...
++ disponibilității
+- ancorării
+- de turmă
+= Cazurile ușor de amintit par mai dese.
+? Prețul vechi, tăiat, lângă cel nou folosește...
++ ancorarea
+- deducția
+- analogia
+= Prima cifră face oferta să pară mai bună.
+? Cum reduc biasul de confirmare?
++ caut dovezi împotriva părerii mele
+- evit discuțiile
+- cer păreri doar prietenilor
+= Așa îmi testez ideea.

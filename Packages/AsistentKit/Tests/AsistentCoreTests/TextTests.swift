@@ -21,6 +21,12 @@ final class TextTests: XCTestCase {
     func testCuvinteDiferite() {
         for (a, b) in [("teorie", "teorema"), ("functie", "functional"), ("acid", "acida".uppercased()), ("mitoza", "meioza"), ("lege", "legatura"), ("istorie", "ist")] { XCTAssertNotEqual(Text.radacina(a), Text.radacina(b), "\(a) \(b)") }
     }
+    /// „-ism” și „-ist” țin împreună, dar nu cu substantivul comun de la bază.
+    func testFamilii() {
+        func f(_ w: String) -> String { Text.familie(Text.radacina(w)) }
+        XCTAssertEqual(f("comunismul"), f("comunist")); XCTAssertEqual(f("calculator"), f("calculez"))
+        for (a, b) in [("comunism", "comun"), ("naționalism", "național"), ("capitalism", "capital")] { XCTAssertNotEqual(f(a), f(b), "\(a) \(b)") }
+    }
     func testPropozitii() {
         XCTAssertEqual(Text.propozitii("Potrivit art. 5 alin. (2), dreptul există. Are 1.234 de cazuri. A. I. Cuza a domnit."), ["Potrivit art. 5 alin. (2), dreptul există.", "Are 1.234 de cazuri.", "A. I. Cuza a domnit."])
     }

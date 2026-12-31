@@ -1,0 +1,44 @@
+@materie Logică
+@clasa IX
+@capitol Logica inductivă
+# Raționamentul prin analogie și metodele de cercetare inductivă
+@cuvinte analogie, raționament prin analogie, analogie slabă, metodele lui Mill, metoda concordanței, metoda diferenței, metoda variațiilor concomitente, metoda rămășițelor, cauză, inducție științifică, John Stuart Mill
+## Pe scurt
+Analogia trece de la asemănări cunoscute la o asemănare presupusă. Concluzia este doar probabilă. Pentru a găsi cauze, John Stuart Mill a descris metode care compară situațiile: ce este comun, ce diferă, ce variază împreună.
+## Definiții
+Analogia: A și B au însușirile a, b, c; A are și d; deci probabil și B are d.
+Metoda concordanței: cazurile în care apare efectul au un singur factor comun.
+Metoda diferenței: două cazuri diferă printr-un singur factor, iar efectul apare doar într-unul.
+Metoda variațiilor concomitente: când factorul crește sau scade, se schimbă și efectul.
+Metoda rămășițelor: scădem efectele explicate deja; restul are altă cauză.
+## Exemplu rezolvat
+Două ghivece cu aceleași semințe, același pământ și aceeași apă; doar unul stă la lumină. Doar acela înverzește bine. Este metoda diferenței: lumina este o cauză a înverzirii.
+## Greșeli frecvente
+Analogia este tare când asemănările sunt multe și legate de concluzie, nu doar de aspect.
+Două lucruri care variază împreună pot avea o cauză comună.
+## Întrebări
+? Concluzia unei analogii este...
++ probabilă
+- necesară
+- mereu falsă
+= Asemănările nu garantează încă una.
+? Cinci oameni s-au îmbolnăvit și singurul lucru comun a fost supa. Folosesc metoda...
++ concordanței
+- diferenței
+- rămășițelor
+= Caut factorul comun.
+? Un experiment cu un singur factor schimbat folosește metoda...
++ diferenței
+- concordanței
+- analogiei
+= Restul condițiilor rămân la fel.
+? Când este o analogie slabă?
++ când asemănările nu au legătură cu concluzia
+- când sunt multe asemănări importante
+- când este scurtă
+= Contează relevanța.
+? Cu cât sun mai tare soneria, cu atât câinele latră mai mult. Observ prin metoda...
++ variațiilor concomitente
+- rămășițelor
+- deducției
+= Factorul și efectul se schimbă împreună.

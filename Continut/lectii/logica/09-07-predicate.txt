@@ -1,0 +1,138 @@
+@materie Logică
+@clasa IX
+@capitol Logica propozițiilor și a predicatelor
+# Testarea validității: tabele de adevăr și metoda reducerii la absurd
+@cuvinte tabel de adevăr, reducere la absurd, metoda prescurtată, interpretare, testare semantică, validitate, simbolizare, contraexemplu, cum verific dacă un raționament este valid, tautologie
+## Pe scurt
+Un raționament cu propoziții compuse se simbolizează, apoi se testează. Cu tabelul de adevăr verifici toate cazurile. Cu metoda reducerii la absurd presupui că premisele sunt adevărate și concluzia falsă; dacă apare o contradicție, raționamentul este valid.
+## Definiții
+Simbolizarea înlocuiește propozițiile simple cu p, q, r și legăturile cu operatori.
+Interpretarea este o atribuire de valori adevărat sau fals literelor.
+Contraexemplul este o interpretare cu premise adevărate și concluzie falsă.
+## Formule
+Numărul de rânduri din tabel: 2 la puterea n, unde n este numărul literelor
+p → q este fals doar când p este adevărat și q fals
+Raționamentul este valid dacă (premisa 1 ∧ premisa 2) → concluzia este tautologie
+## Exemplu rezolvat
+p → q, q → r, deci p → r. Presupun concluzia falsă: p adevărat, r fals. Din p → q adevărat rezultă q adevărat. Din q → r adevărat rezultă r adevărat. Dar r era fals: contradicție. Raționamentul este valid.
+## Greșeli frecvente
+Dacă nu apare contradicția, raționamentul este nevalid, iar valorile găsite formează un contraexemplu.
+Un singur rând în care concluzia este adevărată nu dovedește validitatea.
+## Întrebări
+? Câte rânduri are tabelul pentru 3 litere?
++ 8
+- 6
+- 9
+= 2 la puterea 3.
+? În reducerea la absurd presupun că...
++ premisele sunt adevărate și concluzia falsă
+- premisele sunt false
+- totul este adevărat
+= Caut un contraexemplu.
+? Dacă apare o contradicție, raționamentul este...
++ valid
+- nevalid
+- vag
+= Contraexemplul nu poate exista.
+? Când este p → q fals?
++ p adevărat, q fals
+- p fals, q adevărat
+- ambele false
+= Este singurul caz.
+? Ce este o tautologie?
++ o formulă adevărată în orice interpretare
+- o formulă mereu falsă
+- o întrebare
+= De exemplu p sau non-p.
+# Logica predicatelor: cuantificatori și predicate
+@cuvinte logica predicatelor, predicat monadic, cuantificator universal, cuantificator existențial, oricare ar fi, există, variabilă, domeniu, ∀, ∃, negarea cuantificatorilor, relații, predicat poliadic, relație tranzitivă, simetrică, reflexivă
+## Pe scurt
+Logica predicatelor privește în interiorul propoziției: cine are o proprietate și câți o au. „Toți” se scrie cu ∀, „există” cu ∃. Un predicat monadic se spune despre un singur obiect, unul poliadic arată o relație între mai multe.
+## Definiții
+Predicatul monadic exprimă o proprietate: F(x), „x este elev”.
+Predicatul poliadic exprimă o relație: M(x, y), „x este mai mare decât y”.
+Domeniul este mulțimea obiectelor despre care vorbim.
+Relația simetrică: dacă x este în relație cu y, și y este cu x. Relația tranzitivă: de la x la y și de la y la z rezultă de la x la z.
+## Formule
+Toți F sunt G: ∀x (F(x) → G(x))
+Unii F sunt G: ∃x (F(x) ∧ G(x))
+Niciun F nu este G: ∀x (F(x) → ¬G(x))
+Negarea: ¬∀x F(x) este echivalent cu ∃x ¬F(x); ¬∃x F(x) este echivalent cu ∀x ¬F(x)
+## Exemplu rezolvat
+Negarea propoziției „Toți elevii au venit” este „Există cel puțin un elev care nu a venit”, nu „Niciun elev nu a venit”.
+Relația „este mai înalt decât” este tranzitivă, dar nu este simetrică.
+## Greșeli frecvente
+La „toți” se folosește implicația, la „unii” conjuncția.
+„Este prieten cu” nu este tranzitivă: prietenul prietenului tău poate să îți fie străin.
+## Întrebări
+? Cum se scrie „Toți F sunt G”?
++ ∀x (F(x) → G(x))
+- ∃x (F(x) ∧ G(x))
+- ∀x (F(x) ∧ G(x))
+= Cuantificator universal cu implicație.
+? Negarea lui „Există un student absent” este...
++ Niciun student nu este absent
+- Unii studenți sunt absenți
+- Toți studenții sunt absenți
+= ¬∃x F(x) devine ∀x ¬F(x).
+? „Este frate sau soră cu” este o relație...
++ simetrică
+- fără sens
+- monadică
+= Dacă x este frate sau soră cu y, și y este cu x.
+? Ce arată ∃?
++ că există cel puțin un obiect
+- că toate obiectele au proprietatea
+- că nu există niciunul
+= Este cuantificatorul existențial.
+? Care predicat este poliadic?
++ x este mai mare decât y
+- x este roșu
+- x doarme
+= Leagă două obiecte.
+# Demonstrația formală: axiome, deducție naturală și reguli
+@cuvinte metoda axiomatică, axiomă, teoremă, deducție naturală, regulă de inferență, demonstrație formală, sistem axiomatic, introducerea conjuncției, instanțiere universală, pași de demonstrație
+## Pe scurt
+O demonstrație formală ajunge de la premise la concluzie în pași mici, fiecare permis de o regulă. În metoda axiomatică pornim de la câteva axiome. În deducția naturală folosim reguli apropiate de felul obișnuit de a gândi.
+## Definiții
+Axioma este o formulă acceptată fără demonstrație.
+Teorema este o formulă demonstrată din axiome.
+Regula de inferență arată ce putem scrie după ce avem anumite formule.
+Instanțierea universală: din „toți” trecem la un obiect anume.
+## Formule
+Din p → q și p rezultă q
+Din p și q rezultă p ∧ q; din p ∧ q rezultă p
+Dacă din presupunerea p ajung la q, pot scrie p → q
+Din ∀x F(x) rezultă F(a)
+## Exemplu rezolvat
+Premise: p ∧ q, q → r. Demonstrăm r.
+1. p ∧ q, premisă. 2. q → r, premisă. 3. q, din 1. 4. r, din 2 și 3.
+## Greșeli frecvente
+Fiecare rând trebuie justificat; un pas „evident” fără regulă nu este demonstrație.
+Din „există un F” nu poți alege un obiect anume, cunoscut dinainte.
+## Întrebări
+? Ce este o axiomă?
++ o formulă acceptată fără demonstrație
+- o formulă falsă
+- ultima linie a demonstrației
+= De la axiome se pornește.
+? Din p ∧ q pot scrie...
++ p
+- non-p
+- orice
+= Conjuncția afirmă ambele părți.
+? Din ∀x F(x) rezultă...
++ F(a)
+- ¬F(a)
+- nimic
+= Ce este valabil pentru toți este valabil și pentru a.
+? Presupun p și ajung la q. Pot scrie...
++ p → q
+- q → p
+- ¬p
+= Este regula de introducere a implicației.
+? Ce este o teoremă?
++ o formulă demonstrată
+- o părere
+- o definiție
+= Se obține din axiome prin reguli.
