@@ -34,6 +34,12 @@ actor Biblioteca {
     func fisa(_ cheie: String) -> FisaDocument? { for p in cautare.pachete.reversed() { if let f = try? p.fisa(cheie: cheie) { return f } }; return nil }
     func sectiuni(_ titlu: String) -> [Pasaj] { cautare.pachete.flatMap { (try? $0.sectiuni(titlu: titlu)) ?? [] } }
     func quiz(_ m: String?, clase: [String] = [], limita: Int = 10) -> [IntrebareQuiz] { Array(cautare.pachete.flatMap { (try? $0.quiz(materie: m, clase: clase, limita: limita)) ?? [] }.shuffled().prefix(limita)) }
+    /// Amestec egal din mai multe materii; fără listă, din toată baza.
+    func quiz(din m: [String], clase: [String] = [], limita: Int = 10) -> [IntrebareQuiz] {
+        guard !m.isEmpty else { return quiz(nil, clase: clase, limita: limita) }
+        let r = m.flatMap { quiz($0, clase: clase, limita: (limita + m.count - 1) / m.count) }
+        return Array((r.isEmpty ? quiz(nil, limita: limita) : r).shuffled().prefix(limita))
+    }
     func quizLectie(_ f: FisaDocument) -> [IntrebareQuiz] {
         guard let p = cautare.pachete.first(where: { $0.id == f.pachet }) else { return [] }
         return ((try? p.intrebari(doc: f.doc)) ?? []).enumerated().map { IntrebareQuiz(id: "\(f.cheie)#\($0.offset)", intrebare: $0.element, fisa: f) }

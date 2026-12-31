@@ -1,0 +1,136 @@
+@materie Economie
+@clasa XI
+@capitol Piața muncii, capitalul și statul
+# Salariul și piața muncii
+@cuvinte salariu brut, salariu net, salariu real, salariu nominal, piața muncii, cerere de muncă, ofertă de muncă, productivitate, șomaj, putere de cumpărare, inflație și salariu, salariu minim, sindicat, negociere
+## Pe scurt
+Pe piața muncii, firmele cer muncă, iar oamenii o oferă. Salariul este prețul muncii. Contează nu doar câți bani primești, ci și ce poți cumpăra cu ei: acesta este salariul real.
+## Definiții
+Salariul nominal este suma de bani primită.
+Salariul real este cantitatea de bunuri și servicii pe care o poți cumpăra.
+Salariul brut este suma din contract, înainte de taxe; salariul net este cel încasat.
+Sindicatul este organizația care apără interesele angajaților.
+## Formule
+Indicele salariului real = indicele salariului nominal / indicele prețurilor · 100
+Net = brut - contribuții - impozit
+## Exemplu rezolvat
+Salariul crește cu 10%, prețurile cresc cu 5%. Indicele real: 110 / 105 · 100 ≈ 104,8. Poți cumpăra cu circa 4,8% mai mult, nu cu 10%.
+## Greșeli frecvente
+O mărire mai mică decât inflația înseamnă, de fapt, o scădere a puterii de cumpărare.
+Pe piața muncii firmele sunt cele care cer, iar oamenii cei care oferă.
+## Întrebări
+? Ce arată salariul real?
++ ce poți cumpăra cu banii primiți
+- suma din contract
+- taxele
+= Depinde și de prețuri.
+? Salariul rămâne la fel, prețurile cresc. Puterea de cumpărare:
++ scade
+- crește
+- rămâne la fel
+= Cu aceiași bani cumperi mai puțin.
+? Cine oferă muncă pe piața muncii?
++ oamenii care caută de lucru
+- firmele
+- băncile
+= Firmele o cer.
+? Ce este salariul net?
++ suma încasată după taxe
+- suma din contract
+- prima anuală
+= Brutul minus contribuții și impozit.
+? Ce poate mări salariul fără creșterea prețurilor?
++ productivitatea mai mare
+- tipărirea de bani
+- șomajul
+= Se produce mai mult în același timp.
+# PIB, buget, taxe și rolul statului
+@cuvinte PIB, produs intern brut, PIB pe locuitor, buget de stat, deficit bugetar, datorie publică, taxe, impozite, TVA, politică fiscală, politică monetară, banca centrală, BNR, creștere economică, recesiune, venituri și cheltuieli
+## Pe scurt
+PIB-ul măsoară valoarea bunurilor și serviciilor finale produse într-o țară într-un an. Statul strânge taxe și plătește școli, spitale, drumuri și pensii. Când cheltuie mai mult decât strânge, are deficit și se împrumută.
+## Definiții
+PIB-ul nominal este calculat la prețurile anului; PIB-ul real scoate efectul scumpirilor.
+Deficitul bugetar este diferența dintre cheltuieli și venituri într-un an.
+Datoria publică este suma împrumuturilor nerambursate ale statului.
+Recesiunea este scăderea activității economice, de obicei două trimestre la rând.
+Politica monetară este condusă de banca centrală; politica fiscală, de guvern și parlament.
+## Formule
+PIB = consum + investiții + cheltuieli publice + (export - import)
+PIB pe locuitor = PIB / populație
+Rata deficitului = deficit / PIB · 100
+## Exemplu rezolvat
+O țară are consum 600, investiții 200, cheltuieli publice 250, export 300 și import 350, în miliarde. PIB = 600 + 200 + 250 + 300 - 350 = 1000 de miliarde. La un deficit de 40 de miliarde, rata este de 4%.
+## Greșeli frecvente
+PIB-ul nu măsoară fericirea și nici felul în care se împart banii.
+Deficitul este pe un an; datoria se adună în mai mulți ani.
+## Întrebări
+? Ce măsoară PIB-ul?
++ valoarea bunurilor și serviciilor finale produse în țară
+- averea președintelui
+- banii din buget
+= Se calculează de obicei pe un an.
+? Ce este deficitul bugetar?
++ cheltuieli mai mari decât veniturile
+- venituri mai mari decât cheltuielile
+- datoria totală
+= Se acoperă prin împrumuturi.
+? Cine conduce politica monetară în România?
++ Banca Națională a României
+- Parlamentul
+- primăriile
+= BNR stabilește dobânda de politică monetară.
+? PIB 1000 de miliarde, populație 20 de milioane. PIB pe locuitor:
++ 50.000
+- 5.000
+- 20.000
+= 1.000.000 de milioane / 20 de milioane.
+? Ce este TVA?
++ o taxă inclusă în preț
+- o bancă
+- un salariu
+= Taxa pe valoarea adăugată.
+# Firma, profitul și bursa
+@cuvinte firmă, întreprindere, SRL, SA, PFA, antreprenor, plan de afaceri, bursă, acțiuni, obligațiuni, dividend, investiție, risc, diversificare, capital social, cum pornesc o afacere
+## Pe scurt
+O firmă combină muncă, bani și resurse ca să producă ceva de vânzare. Poate strânge bani din profit, din credite sau vânzând acțiuni. La bursă, prețul acțiunilor urcă și coboară, deci câștigul nu este garantat.
+## Definiții
+Antreprenorul este cel care pornește o afacere și își asumă riscul.
+Acțiunea este o parte din proprietatea unei firme; dividendul este partea din profit plătită acționarilor.
+Obligațiunea este un împrumut dat unei firme sau statului, cu dobândă.
+Diversificarea înseamnă împărțirea banilor între mai multe plasamente.
+## Formule
+Profit = venituri - costuri
+Rata profitului (la cost) = profit / cost · 100
+Randamentul dividendului = dividend / prețul acțiunii · 100
+## Exemplu rezolvat
+O cofetărie are venituri de 50.000 lei și costuri de 40.000 lei. Profitul este 10.000 lei, iar rata profitului la cost 10.000 / 40.000 = 25%.
+O acțiune de 20 lei dă un dividend de 1 leu: randament 5%.
+## Greșeli frecvente
+Venitul nu este profit: trebuie scăzute costurile.
+Cine îți promite câștig mare și sigur ascunde riscul sau te înșală.
+## Întrebări
+? Ce primește un acționar din profit?
++ dividend
+- salariu
+- TVA
+= Dacă firma hotărăște să îl plătească.
+? Venituri 8.000, costuri 6.000. Cât este profitul?
++ 2.000
+- 14.000
+- 6.000
+= Venituri minus costuri.
+? Ce este o obligațiune?
++ un împrumut cu dobândă
+- o parte din firmă
+- o taxă
+= Cel care o cumpără devine creditor.
+? De ce diversificăm?
++ ca să micșorăm riscul
+- ca să plătim mai multe taxe
+- ca să garantăm câștigul
+= O pierdere poate fi compensată de alt plasament.
+? Ce este antreprenorul?
++ cel care pornește o afacere și își asumă riscul
+- un funcționar public
+- un client
+= Poate câștiga sau pierde.

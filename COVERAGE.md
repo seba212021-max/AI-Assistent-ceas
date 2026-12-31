@@ -2,7 +2,7 @@
 
 Fișier generat cu `scripts/coverage.py` din lecțiile care există cu adevărat.
 
-**Total: 403 de lecții** la clasele V-XII și facultate (introductiv). O lecție are explicație, definiții, un exemplu rezolvat, greșeli frecvente și 5 întrebări.
+**Total: 421 de lecții** la clasele V-XII și facultate (introductiv). O lecție are explicație, definiții, un exemplu rezolvat, greșeli frecvente și 5 întrebări.
 
 **Logica, clasa a IX-a, este singura materie acoperită complet după programă.** Lecțiile acoperă toate conținuturile, trunchi comun și specialitate, din [proiectul de programă din 2025](https://www.edu.ro/sites/default/files/_fi%C8%99iere/Minister/2025/programe_scolare_cons_pub/Logica_TC_CS_IX.pdf). Varianta aprobată prin Ordinul 6930/2025 nu a putut fi descărcată, deci nu a fost comparată.
 
@@ -26,19 +26,19 @@ Restul materiilor nu sunt complete. Clasa a IX-a are programe noi din anul școl
 
 | Materie | V | VI | VII | VIII | IX | X | XI | XII | Facultate |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Limba și literatura română | 3 | 3 | 2 | 3 | 11 | 4 | 11 | 3 | lipsă |
+| Limba și literatura română | 3 | 3 | 2 | 3 | 15 | 4 | 11 | 7 | lipsă |
 | Matematică | 5 | 4 | 5 | 4 | 20 | 11 | 8 | 6 | 3 |
 | Informatică | 2 | 2 | 2 | 2 | 4 | 4 | 3 | 2 | 3 |
-| Istorie | 2 | 2 | 2 | 3 | 17 | 3 | 4 | 14 | 3 |
+| Istorie | 2 | 2 | 2 | 3 | 17 | 5 | 4 | 14 | 3 |
 | Geografie | 2 | 2 | 3 | 2 | 12 | 2 | 3 | 5 | lipsă |
-| Fizică | lipsă | 3 | 2 | 2 | 12 | 4 | 4 | 2 | 3 |
-| Chimie | lipsă | lipsă | 2 | 2 | 8 | 3 | 2 | 2 | 3 |
+| Fizică | lipsă | 3 | 2 | 2 | 12 | 7 | 4 | 2 | 3 |
+| Chimie | lipsă | lipsă | 2 | 2 | 8 | 5 | 2 | 2 | 3 |
 | Biologie | 2 | 2 | 2 | 2 | 17 | 3 | 11 | 3 | 3 |
 | Limba engleză | 1 | 1 | 1 | 1 | 4 | 2 | 1 | 1 | lipsă |
 | Limba franceză | 1 | 1 | 1 | 1 | 3 | 1 | 1 | 1 | lipsă |
 | Logică | lipsă | lipsă | lipsă | lipsă | 34 | lipsă | lipsă | lipsă | lipsă |
 | Psihologie | lipsă | lipsă | lipsă | lipsă | lipsă | 5 | lipsă | lipsă | 3 |
-| Economie | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă | 5 | lipsă | 3 |
+| Economie | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă | 8 | lipsă | 3 |
 | Filosofie | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă | 4 | lipsă |
 | Educație civică | lipsă | lipsă | 2 | 3 | lipsă | lipsă | lipsă | lipsă | lipsă |
 | Drept | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă | 3 |
@@ -80,15 +80,18 @@ Unele materii nu se predau în toate clasele (de exemplu Logica, doar în a IX-a
 | IX | Noțiuni de teorie literară | Genurile literare: epic, liric, dramatic; Figurile de stil; Prozodie: rimă, ritm, măsură; Moduri de expunere și perspectiva narativă |
 | IX | Evoluția limbii române | De unde vine limba română; Limba standard, dialecte și graiuri |
 | IX | Forme literare incipiente | Mitul, legenda și basmul popular |
-| IX | Cultură și societate în prima parte a secolului al XIX-lea | Pașoptismul și „Dacia literară”; Costache Negruzzi: „Alexandru Lăpușneanul” |
+| IX | Cultură și societate în prima parte a secolului al XIX-lea | Pașoptismul și „Dacia literară”; Costache Negruzzi: „Alexandru Lăpușneanul”; Poezia istorică: Grigore Alexandrescu, „Umbra lui Mircea. La Cozia” |
 | IX | Construcția textului | Coeziunea și coerența unui text |
 | IX | Comunicare | Dialogul formal, discursul și conspectul |
+| IX | Istorii colective și istorii individuale | Memorialul de călătorie: Dinicu Golescu și alții; Primele poezii de dragoste: Văcăreștii și Conachi |
+| IX | Junimea și marii clasici | Schița: I.L. Caragiale, „D-l Goe...” și „Vizită...” |
 | X | Limbă și comunicare corectă | Greșeli frecvente de exprimare; Scrierea corectă cu cratimă și „i” |
 | X | Marii clasici și Junimea | Junimea, Titu Maiorescu și marii clasici |
 | X | Începuturile literaturii române | Cronicarii și Școala Ardeleană |
 | XI | Poezia | Mihai Eminescu: „Luceafărul”; Curentele literare: de la romantism la postmodernism; George Bacovia: „Plumb”; Lucian Blaga: „Eu nu strivesc corola de minuni a lumii”; Tudor Arghezi: „Testament” |
 | XI | Proza | Liviu Rebreanu: „Ion”; Camil Petrescu: „Ultima noapte de dragoste, întâia noapte de război”; George Călinescu: „Enigma Otiliei”; Marin Preda: „Moromeții”; Ioan Slavici: „Moara cu noroc”; Ion Creangă: „Povestea lui Harap-Alb” |
 | XII | Dramaturgie și pregătirea examenului | I.L. Caragiale: „O scrisoare pierdută”; Cum se scrie eseul de la Bacalaureat; Texte nonliterare și stilurile limbii |
+| XII | Autori canonici pentru Bacalaureat | Ion Barbu: „Riga Crypto și lapona Enigel”; Mihail Sadoveanu: „Baltagul”; Nichita Stănescu: „Leoaică tânără, iubirea”; Marin Sorescu: „Iona” |
 
 ### Matematică
 
@@ -157,6 +160,7 @@ Unele materii nu se predau în toate clasele (de exemplu Logica, doar în a IX-a
 | IX | Credință, putere și cunoaștere în lumea medievală | Viața în Evul Mediu: orașe, bresle și lupta pentru învestitură; Cruciadele și timpul marilor catedrale; Centralizarea statelor și criza de la sfârșitul Evului Mediu |
 | IX | Tranziția spre modernitate | Absolutismul monarhic: „Statul sunt eu” |
 | X | Epoca modernă | Renașterea, umanismul și marile descoperiri geografice; Revoluția Franceză și Napoleon; Revoluția industrială |
+| X | Națiuni și imperii în secolul al XIX-lea | Unificarea Italiei și a Germaniei; Războiul Civil American și imperiile coloniale |
 | XI | Lumea în secolul XX | Primul Război Mondial; Totalitarismul: fascism, nazism, comunism; Al Doilea Război Mondial; Războiul Rece |
 | XII | Popoare și spații istorice | Romanitatea românilor |
 | XII | Statul și politica | Autonomii locale și formarea statelor medievale; Mircea cel Bătrân, Vlad Țepeș și Iancu de Hunedoara; Ștefan cel Mare; Mihai Viteazul |
@@ -205,6 +209,8 @@ Unele materii nu se predau în toate clasele (de exemplu Logica, doar în a IX-a
 | IX | Noțiuni introductive | Măsurarea în fizică: erori și cifre semnificative |
 | IX | Mecanică | Mișcarea circulară uniformă; Frecarea și forța elastică; Atracția gravitațională, legile lui Kepler și sateliții; Echilibrul corpurilor și centrul de greutate; Curgerea fluidelor: continuitate și legea lui Bernoulli; Fizica siguranței rutiere: reacție, frânare, viraj |
 | X | Termodinamică și electricitate | Gazul ideal și transformările lui; Principiile termodinamicii și motoarele termice; Curentul electric și legea lui Ohm; Electromagnetism și inducție |
+| X | Căldură și curent alternativ | Calorimetria și dilatarea corpurilor; Curentul alternativ și transformatorul |
+| X | Optică | Interferența, difracția și polarizarea luminii |
 | XI | Oscilații, unde și fizică modernă | Oscilații și pendul; Unde mecanice și sunetul; Efectul fotoelectric și fizica cuantică; Nucleul atomic și radioactivitatea |
 | XII | Fizică modernă | Atomul lui Bohr și spectrele; Semiconductori: dioda, tranzistorul și LED-ul |
 | Facultate | Fizică modernă, introducere | Relativitatea restrânsă |
@@ -219,6 +225,7 @@ Unele materii nu se predau în toate clasele (de exemplu Logica, doar în a IX-a
 | IX | Chimie generală | Structura atomului și tabelul periodic; Legături chimice; Soluții și concentrații; Acizi, baze și pH; Reacții redox și electroliză |
 | IX | Clasificarea reacțiilor | Numărul de oxidare și tipurile de reacții; Pila Daniell, acumulatorul cu plumb și bateria litiu-ion; Calcule chimice: moli, puritate, randament |
 | X | Chimie organică | Alcani, alchene, alchine; Alcooli, acizi carboxilici și grăsimi; Zaharide și proteine |
+| X | Hidrocarburi și combustibili | Arene: benzenul, toluenul, naftalina; Petrolul, gazul metan și combustibilii |
 | XI | Reacții în chimia organică | Izomeria și tipurile de reacții organice |
 | XI | Compuși organici în viața de zi cu zi | Polimeri, săpunuri și medicamente |
 | XII | Termochimie și cinetică | Termochimie: reacții exoterme și endoterme; Viteza de reacție și echilibrul chimic |
@@ -305,6 +312,7 @@ Unele materii nu se predau în toate clasele (de exemplu Logica, doar în a IX-a
 | Clasa | Capitol | Lecții |
 | --- | --- | --- |
 | XI | Economie de piață | Nevoi, resurse și cost de oportunitate; Cererea, oferta și prețul de echilibru; Costuri, profit și productivitate; Concurența și formele pieței; Banii, inflația și șomajul |
+| XI | Piața muncii, capitalul și statul | Salariul și piața muncii; PIB, buget, taxe și rolul statului; Firma, profitul și bursa |
 | Facultate | Macroeconomie, introducere | PIB, creștere economică și ciclul economic; Politica monetară și politica fiscală |
 | Facultate | Microeconomie, introducere | Elasticitatea cererii și costul marginal |
 

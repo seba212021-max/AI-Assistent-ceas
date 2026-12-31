@@ -1,0 +1,144 @@
+@materie Fizică
+@clasa X
+@capitol Căldură și curent alternativ
+# Calorimetria și dilatarea corpurilor
+@cuvinte căldură specifică, capacitate calorică, calorimetru, căldură latentă, topire, vaporizare, dilatare, ecuația calorimetrică, amestec apă caldă și rece, temperatura finală, joule, calorie, coeficient de dilatare
+## Pe scurt
+Când două corpuri cu temperaturi diferite vin în contact, cel cald cedează căldură celui rece până ajung la aceeași temperatură. La topire și fierbere, corpul primește căldură, dar temperatura rămâne constantă. Cele mai multe corpuri se dilată la încălzire.
+## Definiții
+Căldura specifică c este căldura necesară pentru a încălzi 1 kg cu 1 °C.
+Căldura latentă λ este căldura necesară pentru a schimba starea unui kilogram.
+Echilibrul termic este starea în care temperaturile sunt egale.
+## Formule
+Încălzire: Q = m · c · Δt
+Schimbarea stării: Q = m · λ
+Izolat termic: Q primit = Q cedat
+Dilatare liniară: l = l₀ · (1 + α · Δt)
+Apa: c ≈ 4185 J/(kg·°C); topirea gheții: λ ≈ 334.000 J/kg
+## Exemplu rezolvat
+Amestecăm 2 kg de apă la 80 °C cu 3 kg de apă la 20 °C.
+2 · (80 - t) = 3 · (t - 20), deci 160 + 60 = 5t și t = 44 °C.
+O șină de oțel de 25 m, cu α = 1,2 · 10⁻⁵, încălzită cu 40 °C, se lungește cu 25 · 1,2 · 10⁻⁵ · 40 = 0,012 m = 12 mm.
+## Greșeli frecvente
+Căldura și temperatura nu sunt același lucru.
+Apa face excepție: între 0 și 4 °C se contractă la încălzire, de aceea gheața plutește.
+## Întrebări
+? Câtă căldură încălzește 1 kg de apă cu 10 °C (c = 4185)?
++ 41.850 J
+- 4185 J
+- 418,5 J
+= Q = 1 · 4185 · 10.
+? Ce se întâmplă cu temperatura gheții în timp ce se topește?
++ rămâne 0 °C, la presiune normală
+- crește repede
+- scade
+= Căldura rupe legăturile dintre molecule.
+? 1 kg de apă la 60 °C cu 1 kg la 20 °C dau:
++ 40 °C
+- 80 °C
+- 30 °C
+= La mase egale este media.
+? De ce au podurile rosturi?
++ ca să aibă loc dilatarea
+- ca să fie mai ușoare
+- pentru scurgerea apei
+= Vara structura se lungește.
+? De ce plutește gheața?
++ are densitate mai mică decât apa
+- este mai rece
+- conține sare
+= Apa se dilată la înghețare.
+# Curentul alternativ și transformatorul
+@cuvinte curent alternativ, curent continuu, tensiune efectivă, 230 V, 50 Hz, transformator, bobină, condensator, reactanță, impedanță, circuit RLC, primar, secundar, înaltă tensiune, defazaj, rezonanță
+## Pe scurt
+Curentul alternativ își schimbă periodic sensul. La priză, în România, tensiunea este de 230 V, cu 50 de perioade pe secundă. Transformatorul mărește sau micșorează tensiunea, ceea ce permite transportul energiei cu pierderi mici.
+## Definiții
+Valoarea efectivă este valoarea unui curent continuu care ar produce aceeași căldură.
+Transformatorul are două bobine pe același miez de fier: primar și secundar.
+Reactanța arată cum se opun bobina și condensatorul curentului alternativ.
+Impedanța este „rezistența” totală a circuitului.
+## Formule
+U efectiv = U maxim / √2
+Transformator ideal: U₁ / U₂ = N₁ / N₂
+Bobina: X_L = 2πν · L
+Condensatorul: X_C = 1 / (2πν · C)
+Serie: Z = √(R² + (X_L - X_C)²)
+## Exemplu rezolvat
+Un transformator are 1000 de spire în primar și 50 în secundar. La 230 V, secundarul dă 230 · 50 / 1000 = 11,5 V.
+Circuit cu R = 30 Ω, X_L = 80 Ω, X_C = 40 Ω: Z = √(30² + 40²) = 50 Ω.
+## Greșeli frecvente
+Transformatorul nu funcționează în curent continuu constant: are nevoie de câmp magnetic variabil.
+230 V este valoarea efectivă; vârful este de circa 325 V.
+## Întrebări
+? Ce frecvență are rețeaua electrică din România?
++ 50 Hz
+- 230 Hz
+- 5 Hz
+= Tensiunea este de 230 V.
+? Ce face un transformator?
++ schimbă tensiunea alternativă
+- produce energie din nimic
+- transformă căldura în lumină
+= Raportul depinde de numărul de spire.
+? De ce se transportă energia la tensiune înaltă?
++ curentul mic produce pierderi mici
+- este mai sigur la atingere
+- firele sunt mai ieftin de vopsit
+= Pierderile cresc cu pătratul curentului.
+? Cât este valoarea efectivă la 100 V maxim?
++ circa 71 V
+- 100 V
+- 141 V
+= 100 / 1,414.
+? Un transformator are 200 și 400 de spire. Ce dă la 10 V în primar?
++ 20 V
+- 5 V
+- 40 V
+= Tensiunea se dublează.
+@capitol Optică
+# Interferența, difracția și polarizarea luminii
+@cuvinte interferență, difracție, polarizare, Young, fante, franje, interfranjă, coerență, lungime de undă, rețea de difracție, natura luminii, undă, curcubeu, bule de săpun, ochelari polarizați, dispersie
+## Pe scurt
+Lumina se comportă ca o undă. Două unde se pot întări sau stinge: este interferența. Lumina ocolește marginile și trece prin fante înguste răspândindu-se: este difracția. Polarizarea arată că unda luminoasă este transversală.
+## Definiții
+Undele coerente au aceeași frecvență și o diferență de fază constantă.
+Franjele sunt benzile luminoase și întunecate de pe ecran.
+Interfranja este distanța dintre două franje luminoase vecine.
+Lumina polarizată oscilează într-un singur plan.
+Dispersia este separarea luminii albe în culori.
+## Formule
+Maxim: diferența de drum = k · λ
+Minim: diferența de drum = (2k + 1) · λ / 2
+Interfranja, la dispozitivul Young: i = λ · D / a, cu a distanța dintre fante
+## Exemplu rezolvat
+Lumină cu λ = 600 nm, fante la a = 1 mm, ecran la D = 2 m.
+i = 600 · 10⁻⁹ · 2 / 10⁻³ = 1,2 · 10⁻³ m = 1,2 mm.
+## Greșeli frecvente
+Două becuri obișnuite nu dau franje: nu sunt coerente.
+Culorile bulei de săpun vin din interferență, ale curcubeului din refracție și dispersie.
+## Întrebări
+? Ce fenomen dă culorile bulei de săpun?
++ interferența
+- fotosinteza
+- polarizarea
+= Se combină undele reflectate de cele două fețe.
+? Ce se întâmplă cu interfranja dacă ecranul se depărtează?
++ crește
+- scade
+- dispare imediat
+= i este proporțională cu D.
+? Ce arată polarizarea?
++ lumina este undă transversală
+- lumina este sunet
+- lumina are masă mare
+= Undele longitudinale nu se pot polariza.
+? Ce condiție trebuie să îndeplinească două surse ca să interfere stabil?
++ să fie coerente
+- să fie puternice
+- să fie colorate diferit
+= Diferența de fază trebuie să fie constantă.
+? Cum se numește ocolirea unui obstacol de către lumină?
++ difracție
+- reflexie
+- absorbție
+= Se vede mai ales la fante înguste.

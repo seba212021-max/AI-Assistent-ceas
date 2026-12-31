@@ -32,6 +32,8 @@ final class Model {
     var motivFaraAI: String?          // de ce nu răspunde modelul acum
     var genereaza = false
     var foloseste: Bool { didSet { UserDefaults.standard.set(foloseste, forKey: "folosesteModel"); if !foloseste { Task { await motor.elibereaza() } } } }
+    /// Materiile profilului apar primele și dau cardurile, quizul amestecat și probele din Modul Bac.
+    var profil: Profil { didSet { UserDefaults.standard.set(profil.rawValue, forKey: "profil") } }
     var vibratii: Bool { didSet { UserDefaults.standard.set(vibratii, forKey: "vibratii") } }
 
     let depozit: Depozit
@@ -46,11 +48,11 @@ final class Model {
     init() {
         let u = UserDefaults.standard
         // AI-ul e oprit din start: textul original răspunde mai corect (Evaluare/model)
-        u.register(defaults: ["folosesteModel": false, "vibratii": true])
+        u.register(defaults: ["folosesteModel": false, "vibratii": true, "profil": Profil.mateInfo.rawValue])
         // steagul rămâne ridicat doar dacă sistemul a închis aplicația cât lucra modelul
         let inchisa = u.bool(forKey: "modelInLucru")
         if inchisa { u.set(false, forKey: "modelInLucru"); u.set(false, forKey: "folosesteModel") }
-        foloseste = u.bool(forKey: "folosesteModel"); vibratii = u.bool(forKey: "vibratii")
+        foloseste = u.bool(forKey: "folosesteModel"); vibratii = u.bool(forKey: "vibratii"); profil = Profil(rawValue: u.string(forKey: "profil") ?? "") ?? .mateInfo
         let radacina = URL.applicationSupportDirectory.appending(path: "Asistent")
         // fără aceste două fișiere aplicația nu are ce arăta; un eșec aici înseamnă disc plin
         depozit = (try? Depozit(radacina: radacina)) ?? (try! Depozit(radacina: URL.temporaryDirectory.appending(path: "Asistent")))

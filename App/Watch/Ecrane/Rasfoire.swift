@@ -4,7 +4,7 @@ import SwiftUI
 struct ListaMaterii: View {
     @Environment(Model.self) private var model
     var body: some View {
-        List(model.materii, id: \.materie) { m in
+        List(model.profil.ordoneaza(model.materii) { $0.materie }, id: \.materie) { m in
             let t = Materie.pentru(m.materie)
             NavigationLink(value: Destinatie.materie(m.materie)) { Rand(titlu: m.materie, detaliu: "\(m.documente) \(m.documente == 1 ? "subiect" : "subiecte")", simbol: t.simbol, culoare: t.culoare) }
                 .listRowBackground(RoundedRectangle(cornerRadius: 20).fill(t.culoare.opacity(0.12)))
@@ -88,7 +88,7 @@ struct Adunate: View {
     let titlu: String, gol: String
     @State private var p: [Pasaj]?
     var body: some View {
-        let grupe = Dictionary(grouping: p ?? [], by: \.fisa.materie).sorted { $0.key < $1.key }
+        let grupe = model.profil.ordoneaza(Dictionary(grouping: p ?? [], by: \.fisa.materie).sorted { $0.key < $1.key }) { $0.key }
         ScrollView {
             LazyVStack(alignment: .leading, spacing: 10) {
                 if let p, p.isEmpty { Text(gol).font(.footnote).foregroundStyle(.secondary) }

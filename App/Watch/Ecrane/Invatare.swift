@@ -9,16 +9,21 @@ struct AlegeQuiz: View {
     private let claseBac = ["IX", "X", "XI", "XII"]
     var body: some View {
         List {
-            if bac { Text("20 de întrebări din clasele IX-XII, cu nota la final.").font(.footnote).foregroundStyle(.secondary).listRowBackground(Color.clear) }
-            else { NavigationLink { Quiz(titlu: "Amestecat") { await $0.quiz(nil) } } label: { Rand(titlu: "Amestecat", detaliu: "Din toate materiile", simbol: "shuffle") } }
-            ForEach(m, id: \.materie) { x in
-                let t = Materie.pentru(x.materie), s = st.first { $0.materie == x.materie }
-                NavigationLink { if bac { Quiz(titlu: x.materie, cuNota: true) { [claseBac] in await $0.quiz(x.materie, clase: claseBac, limita: 20) } } else { Quiz(titlu: x.materie) { await $0.quiz(x.materie) } } }
-                    label: { Rand(titlu: x.materie, detaliu: s.map { "\(100 * $0.corecte / max(1, $0.total))% corecte din \($0.total)" } ?? "\(x.intrebari) întrebări", simbol: t.simbol, culoare: t.culoare) }
-                    .listRowBackground(RoundedRectangle(cornerRadius: 20).fill(t.culoare.opacity(0.12)))
-            }
+            if bac { Text("\(model.profil.nume): 20 de întrebări din clasele IX-XII, cu nota la final.").font(.footnote).foregroundStyle(.secondary).listRowBackground(Color.clear) }
+            else { NavigationLink { Quiz(titlu: "Amestecat") { [d = model.profil.deExersat] in await $0.quiz(din: d) } } label: { Rand(titlu: "Amestecat", detaliu: model.profil == .toate ? "Din toate materiile" : "Profilul \(model.profil.nume)", simbol: "shuffle") } }
+            if bac, !model.profil.probe.isEmpty {
+                ForEach(model.profil.probe, id: \.nume) { p in
+                    Section(p.nume) { ForEach(p.materii.compactMap { n in m.first { $0.materie == n } }, id: \.materie) { rand($0) } }
+                }
+            } else { ForEach(model.profil.ordoneaza(m) { $0.materie }, id: \.materie) { rand($0) } }
         }
         .navigationTitle(bac ? "Mod Bac" : "Quiz").task { m = await model.biblioteca.materiiQuiz(); st = (try? model.utilizator.statistici()) ?? [] }
+    }
+    private func rand(_ x: (materie: String, intrebari: Int)) -> some View {
+        let t = Materie.pentru(x.materie), s = st.first { $0.materie == x.materie }
+        return NavigationLink { if bac { Quiz(titlu: x.materie, cuNota: true) { [claseBac] in await $0.quiz(x.materie, clase: claseBac, limita: 20) } } else { Quiz(titlu: x.materie) { await $0.quiz(x.materie) } } }
+            label: { Rand(titlu: x.materie, detaliu: s.map { "\(100 * $0.corecte / max(1, $0.total))% corecte din \($0.total)" } ?? "\(x.intrebari) întrebări", simbol: t.simbol, culoare: t.culoare) }
+            .listRowBackground(RoundedRectangle(cornerRadius: 20).fill(t.culoare.opacity(0.12)))
     }
 }
 
@@ -118,7 +123,7 @@ struct Carduri: View {
             guard !incarcat else { return }
             var r: [IntrebareQuiz] = []
             for id in (try? model.utilizator.scadente()) ?? [] { if let x = await model.biblioteca.quiz(id: id) { r.append(x) } }
-            if r.count < 10 { let noi = await model.biblioteca.quiz(nil, limita: 10 - r.count); r += noi.filter { n in !r.contains { $0.id == n.id } } }
+            if r.count < 10 { let noi = await model.biblioteca.quiz(din: model.profil.deExersat, limita: 10 - r.count); r += noi.filter { n in !r.contains { $0.id == n.id } } }
             q = r; incarcat = true
         }
     }

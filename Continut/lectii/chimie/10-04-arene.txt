@@ -1,0 +1,89 @@
+@materie Chimie
+@clasa X
+@capitol Hidrocarburi și combustibili
+# Arene: benzenul, toluenul, naftalina
+@cuvinte arene, benzen, toluen, naftalină, hidrocarburi aromatice, nucleu benzenic, Kekulé, substituție aromatică, nitrare, halogenare, nitrobenzen, C6H6, cancerigen, solvent
+## Pe scurt
+Arenele au în moleculă un inel stabil de șase atomi de carbon. Cea mai simplă este benzenul, C₆H₆. Deși pare nesaturat, benzenul preferă reacțiile de substituție, care îi păstrează inelul.
+## Definiții
+Nucleul benzenic este un hexagon în care electronii legăturilor duble sunt răspândiți pe tot inelul.
+Substituția înlocuiește un atom de hidrogen cu alt atom sau grup.
+Toluenul este benzen cu un grup CH₃. Naftalina are două inele unite, C₁₀H₈.
+## Formule
+Nitrarea: C₆H₆ + HNO₃ → C₆H₅NO₂ + H₂O (cu H₂SO₄)
+Clorurarea: C₆H₆ + Cl₂ → C₆H₅Cl + HCl (cu FeCl₃)
+Hidrogenarea: C₆H₆ + 3H₂ → C₆H₁₂ (cu nichel, la cald)
+## Exemplu rezolvat
+Ce masă de nitrobenzen se obține teoretic din 39 g de benzen? M(benzen) = 78, deci 0,5 moli. Se formează 0,5 moli de nitrobenzen, M = 123: 0,5 · 123 = 61,5 g.
+## Greșeli frecvente
+Benzenul nu decolorează apa de brom în condiții obișnuite, cum fac alchenele.
+Benzenul este toxic și cancerigen; nu se folosește ca solvent acasă.
+## Întrebări
+? Care este formula benzenului?
++ C₆H₆
+- C₆H₁₂
+- C₂H₂
+= Are șase atomi de carbon și șase de hidrogen.
+? Ce reacții preferă benzenul?
++ de substituție
+- de adiție
+- de descompunere
+= Astfel își păstrează inelul stabil.
+? Ce grup are în plus toluenul?
++ CH₃
+- OH
+- NO₂
+= Este metilbenzen.
+? Câte inele are naftalina?
++ două
+- unul
+- cinci
+= C₁₀H₈.
+? De ce este periculos benzenul?
++ este cancerigen
+- este radioactiv
+- este coroziv ca acidul
+= Afectează sângele la expunere lungă.
+# Petrolul, gazul metan și combustibilii
+@cuvinte petrol, țiței, rafinare, distilare fracționată, benzină, motorină, cocsare, cracare, gaz metan, cifră octanică, putere calorică, cărbune, combustibili fosili, monoxid de carbon, ardere incompletă, bitum
+## Pe scurt
+Petrolul este un amestec de hidrocarburi. În rafinărie este separat prin distilare, după temperatura de fierbere: gaze, benzină, petrol lampant, motorină, păcură. Prin ardere, combustibilii dau energie și dioxid de carbon.
+## Definiții
+Distilarea fracționată separă componentele după temperatura de fierbere.
+Cracarea rupe moleculele mari în molecule mai mici, utile pentru benzină.
+Cifra octanică arată cât de bine rezistă benzina la autoaprindere.
+Puterea calorică este căldura dată la arderea unui kilogram sau a unui metru cub de combustibil.
+## Formule
+Arderea completă a metanului: CH₄ + 2O₂ → CO₂ + 2H₂O
+Arderea incompletă: 2CH₄ + 3O₂ → 2CO + 4H₂O
+## Exemplu rezolvat
+Ce volum de oxigen este necesar pentru arderea completă a 5 m³ de metan? Raportul este 1 : 2, deci 10 m³ de oxigen. Aerul are circa 20% oxigen: 10 / 0,2 = 50 m³ de aer.
+## Greșeli frecvente
+Monoxidul de carbon nu are miros. Mirosul gazului de la aragaz vine de la o substanță adăugată.
+Benzina nu este o singură substanță, ci un amestec.
+## Întrebări
+? Cum se separă componentele petrolului?
++ prin distilare fracționată
+- prin filtrare
+- cu magnetul
+= Au temperaturi de fierbere diferite.
+? Ce gaz periculos apare la arderea incompletă?
++ monoxidul de carbon
+- oxigenul
+- azotul
+= Se leagă de hemoglobină și poate ucide.
+? Ce este cracarea?
++ ruperea moleculelor mari în unele mai mici
+- unirea a două metale
+- înghețarea petrolului
+= Crește cantitatea de benzină.
+? Ce arată cifra octanică?
++ rezistența la autoaprindere
+- prețul
+- culoarea
+= Este importantă la motoarele pe benzină.
+? Care este componentul principal al gazului natural?
++ metanul
+- butanul
+- hidrogenul
+= CH₄.
