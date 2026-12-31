@@ -28,16 +28,16 @@ Stări: **FUNCȚIONEAZĂ** (are dovadă), **PARȚIAL**, **LIPSEȘTE**, **SIMULAT
 
 | Cerința | Starea | Dovada sau ce lipsește |
 | --- | --- | --- |
-| Întrebare → normalizare → căutare → pasaj → răspuns și sursă | FUNCȚIONEAZĂ | `Raspuns.swift`, `Cautare.swift`; 500 de întrebări în [RAPORT_TESTE.md](RAPORT_TESTE.md) |
-| „Nu am informația asta” și subiecte apropiate | PARȚIAL | zero invenții la 94-97; pe seturile de lucru refuză corect @REFUZ@. În rest arată un text care nu răspunde, nu un fapt inventat |
+| Întrebare → normalizare → căutare → pasaj → răspuns și sursă | FUNCȚIONEAZĂ | `Raspuns.swift`, `Cautare.swift`; toate seturile din [RAPORT_TESTE.md](RAPORT_TESTE.md) |
+| „Nu am informația asta” și subiecte apropiate | PARȚIAL | zero invenții la 94-97; pe seturile de lucru refuză corect 46 din 61, iar la alte 12 spune „Nu am un răspuns sigur”. La 3 arată un text care nu răspunde (de exemplu câte luni are Mercur), nu un fapt inventat |
 | Merge fără model | FUNCȚIONEAZĂ | așa pornește; toate testele de răspuns sunt făcute fără model |
-| Motor determinist de calcul | FUNCȚIONEAZĂ | `Calcul.swift`, `Analiza.swift`, `Probleme.swift`; 55 din 55 la problemele din viața reală |
+| Motor determinist de calcul | FUNCȚIONEAZĂ | `Calcul.swift`, `Analiza.swift`, `Probleme.swift`; 191 din 192 la problemele din viața reală, pe seturi de lucru; la prima rulare a loturilor noi între 60% și 80% |
 | Legi: text exact, sursă, data versiunii | PARȚIAL | Constituția: 156 de articole, republicarea din 2003, copie de pe Wikisource, necomparată cu Monitorul Oficial |
-| Fără diacritice, greșeli de scriere, forme flexionate | PARȚIAL | @DIFICILE@ la formulările dificile |
-| Întrebări de continuare | PARȚIAL | @CONV@ dintre replici |
+| Fără diacritice, greșeli de scriere, forme flexionate | PARȚIAL | 95 din 108 la formulările dificile (seturi de lucru) |
+| Întrebări de continuare | PARȚIAL | 222 din 249 de replici (seturi de lucru) |
 | „Explică mai simplu”, „Detalii”, „Vezi sursa” | FUNCȚIONEAZĂ | butoanele „Simpler”, „Details”, „View source”; `testRaspunsulSiButoaneleLui`, trecut în CI |
-| Minimum 500 de întrebări de test | FUNCȚIONEAZĂ | 125 + 375 cu răspuns verificat și 1.186 de căutare |
-| Pasajul corect în primele 5, minimum 90% | FUNCȚIONEAZĂ | @CAUTARE@; pe 120 de întrebări nevăzute 93% cu lecțiile și 91% cu Wikipedia |
+| Minimum 500 de întrebări de test | FUNCȚIONEAZĂ | 125 + 375 cerute, 568 scrise pentru reparații și 1.359 de căutare |
+| Pasajul corect în primele 5, minimum 90% | FUNCȚIONEAZĂ | 1.125 din 1.187 (95%) cu Wikipedia, pe seturi de lucru; pe 120 de întrebări nevăzute 93% cu lecțiile și 91% cu Wikipedia ([Evaluare/RAPORT.md](Evaluare/RAPORT.md)) |
 | Minimum 85% corecte | PARȚIAL | @PRAG@ |
 
 ### Modelul AI
@@ -57,24 +57,24 @@ Stări: **FUNCȚIONEAZĂ** (are dovadă), **PARȚIAL**, **LIPSEȘTE**, **SIMULAT
 | Cerința | Starea | Dovada sau ce lipsește |
 | --- | --- | --- |
 | SQLite FTS5 comprimat, sub 20 GB | FUNCȚIONEAZĂ | `valideaza`: integritate „ok” la toate cele 4 baze; @TOTAL@ |
-| Clasele V-XII, toate materiile | PARȚIAL | @V-VIII@ la V-VIII și @IX-XII@ la IX-XII, estimat; vezi [COVERAGE.md](COVERAGE.md) |
+| Clasele V-XII, toate materiile | PARȚIAL | 24% (236 din 960 de lecții necesare) la V-VIII și 42% (404 din 960) la IX-XII, estimat; vezi [COVERAGE.md](COVERAGE.md) |
 | Evaluarea Națională și Bacalaureat | PARȚIAL | lecții despre structura probelor și Bac mode pe profil; fără variante oficiale rezolvate |
-| Facultate, 10 domenii | PARȚIAL | @FAC@ |
+| Facultate, 10 domenii | PARȚIAL | 65 din 300 de lecții necesare (21%), la toate cele 10 domenii |
 | Legislația: coduri, legea educației | LIPSEȘTE | doar Constituția, 156 din circa 6.300 de articole (2%). Portalul oficial interzice citirea automată |
-| Wikipedia în română, integral | PARȚIAL | @WIKI@ construite și validate, dar **nepublicate** |
+| Wikipedia în română, integral | PARȚIAL | 541.653 de articole (toate cele cu text; 9.349 de pagini fără text sărite), construite și validate, dar **nepublicate** |
 | Articole esențiale din Wikipedia în engleză | PARȚIAL | 999 de articole, construite, **nepublicate** |
 | Wikidata | PARȚIAL | date la 302.612 articole, în pachetul Wikipedia, **nepublicat** |
 | Minimum 5.000 de fapte cu sursă | FUNCȚIONEAZĂ | 5.724 în aplicație, fiecare cu linkul articolului |
 | Lecții originale cu toate părțile | FUNCȚIONEAZĂ | `asistent-tool verifica`: 765 de lecții, 0 incomplete. Niciuna nu a fost verificată de un profesor |
 | COVERAGE.md onest | FUNCȚIONEAZĂ | generat din lecții cu `scripts/coverage.py` |
-| Calitatea textului din Wikipedia | PARȚIAL | @SONDAJ@ |
+| Calitatea textului din Wikipedia | PARȚIAL | sondaj de 100 de pasaje alese la întâmplare: 82 identice cu sursa, 18 citite de om, o greșeală clară, reparată; rata de eroare circa 1-2% |
 
 ### Descărcare și actualizări
 
 | Cerința | Starea | Dovada sau ce lipsește |
 | --- | --- | --- |
 | **Datele în Releases** | **LIPSEȘTE** | `…/releases/download/date/manifest.json` răspunde 404. Nu pot publica eu; trebuie pornit workflow-ul `Date` |
-| Descărcare cu progres, pauză, reluare, SHA-256, spațiu, alegere | PARȚIAL | merge cu un server de probă: `testDescarcareDinButoane` și descărcarea din simulator (SHA-256 corect), 13 din 13 scenarii în `tests/descarcare_reala.py`; instalarea întreagă de @INSTALAT@. De la GitHub nu s-a putut încerca |
+| Descărcare cu progres, pauză, reluare, SHA-256, spațiu, alegere | PARȚIAL | merge cu un server de probă: `testDescarcareDinButoane` și descărcarea din simulator (SHA-256 corect), 13 din 13 scenarii în `tests/descarcare_reala.py`; instalarea întreagă de 1.522.761.225 de octeți, toate sumele SHA-256 corecte. De la GitHub nu s-a putut încerca |
 | Internet pierdut la 10, 50, 99%, aplicație închisă, fișier corupt, spațiu puțin, versiune prea nouă | FUNCȚIONEAZĂ | `tests/descarcare_reala.py`: datele vechi rămân bune în fiecare caz |
 | Exclus din backup, mod avion | PARȚIAL | `Descarcare.swift:156`; `testModAvion`, `testActualizareFaraInternet`. Modul avion adevărat este testul 3 de pe ceas |
 | **Workflow la 5 zile** | **LIPSEȘTE** | scris (`date.yml`), dar **nu a rulat niciodată**: GitHub îl pornește doar de pe `main` |
@@ -107,7 +107,7 @@ Stări: **FUNCȚIONEAZĂ** (are dovadă), **PARȚIAL**, **LIPSEȘTE**, **SIMULAT
 | 50 de întrebări la rând | memorie de la 34 la 50 MB, stabilă după a 20-a; vârf 51 MB; cea mai lentă căutare 134 ms |
 | Cu modelul Bonsai | vârf 153 MB memorie proprie; 12,9 tokeni/s; 15,4 s pentru un răspuns întreg |
 
-Aceste măsurători sunt fără pachetul Wikipedia, care nu este publicat. Pe Linux, cu el, o căutare durează în medie @MS@ ms.
+Aceste măsurători sunt fără pachetul Wikipedia, care nu este publicat. Pe Linux, cu el, o căutare durează în medie 60-67 ms.
 
 ## Apelurile de rețea
 
@@ -147,7 +147,7 @@ Aceste măsurători sunt fără pachetul Wikipedia, care nu este publicat. Pe Li
 1. Tu: aprobi mutarea pe `main`, apoi **Actions > Date > Run workflow**. Fără asta nu există descărcări și actualizări.
 2. Tu: cele 15 teste din [TESTE_PE_CEAS.md](TESTE_PE_CEAS.md).
 3. Tu: alegi de unde iau codurile și legile.
-4. Conținut: încă circa @LOTURI@ de loturi a câte 31 de lecții, în ordinea IX-XII, V-VIII, facultate.
+4. Conținut: încă circa 47 de loturi a câte 31 de lecții, în ordinea IX-XII, V-VIII, facultate.
 
 ---
 

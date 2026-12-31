@@ -31,8 +31,8 @@ def grupe(n, camp):
         if v is not None: g.setdefault(q[camp], []).append(v)
     return g
 NUME = {"S": "Școală și facultate", "V": "Probleme din viața reală", "C": "Conversații (fiecare replică)", "D": "Formulări dificile", "N": "Fără răspuns sau premise false", "R": "Întrebări noi"}
-gata = [n for n in ("generate", "noi", "secret") if os.path.exists(D + n + ".jsonl")]
-TIT = {"generate": "275 scrise pentru audit", "noi": "100 noi, după reparații", "secret": "**100 secrete, o singură rulare**"}
+gata = [n for n in ("generate", "noi", "lucru", "variante", "secret", "secret2") if os.path.exists(D + n + ".jsonl")]
+TIT = {"generate": "275 scrise pentru audit", "noi": "100 noi, după reparații", "lucru": "160 de lucru (L)", "variante": "308 variante (P)", "secret": "Primul set secret (X), o singură rulare", "secret2": "**Al doilea set secret (Y), o singură rulare**"}
 r = []
 for n in gata:
     g = grupe(n, "grup"); tot = sum(g.values(), [])
@@ -44,7 +44,7 @@ for n in gata:
     for k, v in grupe(n, "materie").items(): g.setdefault(k, {})[n] = v
 t = bloc(t, "materii2", tabel(["Materia"] + [TIT[n].replace("*", "") for n in gata], [[k] + [f"{sum(x == 2 for x in v[n])}/{len(v[n])}" if n in v else "" for n in gata] for k, v in sorted(g.items())]))
 # 20 de răspunsuri la întâmplare; sămânța e fixată înainte de a vedea răspunsurile
-toate = [("set12", x) for x in set_("set12")] + [(n, x) for n in gata if n != "secret" for x in set_(n)]
+toate = [("set12", x) for x in set_("set12")] + [(n, x) for n in gata if not n.startswith("secret") for x in set_(n)]
 r = []
 for n, x in random.Random(20261231).sample(toate, 20):
     if n == "set12": i = x["id"].split("#")[0]; v = f"{om(i)[0][0]} (om)"; a = A[i]["raspuns_asteptat"]

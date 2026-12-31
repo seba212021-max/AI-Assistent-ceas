@@ -6,7 +6,10 @@
 | `intrebari_dificile_2.json` | Setul 2: 25 de întrebări primite (id S2-1 - S2-25) |
 | `generate.json` | 275 de întrebări scrise pentru audit (id G-…); după ele s-a reparat |
 | `noi.json` | 100 de întrebări noi, scrise după reparații (id R-…); doar **prima** lor rulare spune ceva despre întrebări nevăzute |
-| `secrete.json` | 100 de întrebări scrise de un agent separat, rulate o singură dată, la final (id X-…) |
+| `secrete.json` | 100 de întrebări scrise de un agent separat, rulate o singură dată (id X-…). Eșecurile au fost văzute după aceea, deci nu mai sunt secrete |
+| `lucru.json` | 160 de întrebări scrise de același agent pentru reparații (id L-…) |
+| `variante.json` | loturi scrise de autorul programului, fiecare rulat o dată înainte de reparații (id P-…) |
+| `secrete2.json` | al doilea set secret, 100 de întrebări ale agentului separat, rulat o singură dată, la final (id Y-…) |
 | `ruleaza.py` | Trece întrebările prin lanțul aplicației: `--id 87,94-97`, `--id G`, `--id R` |
 | `noteaza.py` | Notează răspunsurile după cheile așteptate |
 | `verifica_calcule.py` | Recalculează răspunsurile numerice așteptate, fără aplicație |

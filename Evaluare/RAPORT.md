@@ -1,6 +1,6 @@
 # Raport de evaluare
 
-Ultima actualizare: 31 decembrie 2026. Conținut măsurat: 467 de lecții (clasele V-XII și un început de facultate), Constituția (156 de articole) și, separat, același conținut împreună cu Wikipedia în română completă (540.013 articole, 2.142.125 de pasaje, 1,18 GB). Totul a rulat pe Linux, **nimic pe ceas**.
+Ultima actualizare: 31 decembrie 2026. Conținut măsurat: 765 de lecții (clasele V-XII și un început de facultate), Constituția (156 de articole) și, separat, același conținut împreună cu Wikipedia în română completă (541.653 de articole, 2.242.348 de pasaje, 1,19 GB) și dicționarul. Totul a rulat pe Linux, **nimic pe ceas**.
 
 ## Cât de bună este căutarea
 
@@ -29,17 +29,17 @@ La setul 6, greșelile au fost: curcubeul, frigiderul, „ce a zis Socrate”, r
 
 „Ce populație are Clujul”, „cine a regizat Titanic”: aici nu ajunge articolul corect, trebuie să apară chiar valoarea. Pe cele 25 de întrebări din `enciclopedie/infocasete.txt`, valoarea corectă apărea în răspuns la **10 din 25** înainte de schimbări. Acum apare la **22 din 25**, dar cifra este de set de lucru, pentru că regulile au fost corectate după el.
 
-Ce s-a schimbat: șabloanele Wikipedia cu numere și date nu se mai pierd la extragere, infocasetele a circa 212.000 de articole devin secțiunea „Date principale”, iar o întrebare despre o însușire ia valoarea direct de acolo. Rămân fără răspuns bun altitudinea Brașovului, data morții lui Nicolae Iorga și populația Japoniei: articolele românești iau aceste valori din Wikidata, care nu este inclusă.
+Ce s-a schimbat: șabloanele Wikipedia cu numere și date nu se mai pierd la extragere, infocasetele a circa 212.000 de articole devin secțiunea „Date principale”, iar o întrebare despre o însușire ia valoarea direct de acolo. Rămân fără răspuns bun altitudinea Brașovului, data morții lui Nicolae Iorga și populația Japoniei: articolele românești iau aceste valori din Wikidata, care între timp a fost inclusă.
 
 ### Seturi de lucru (căutarea a fost reglată pe ele, deci arată prea bine)
 
 | Seturi | Întrebări | Doar lecțiile | Cu Wikipedia |
 | --- | ---: | ---: | ---: |
-| Pe materii, legislație și întrebări naturale (seturile 1-5 au intrat aici) | 978 | 966 (98%) | 960 (98%) |
-| Setul 6, după corecturi | 63 | 60 (95%) | 59 (94%) |
-| Cultură generală (`enciclopedie.txt`) | 60 | - | 53 (88%) |
+| Pe materii, legislație și întrebări naturale (seturile 1-5 au intrat aici) | 1.039 | 996 (96%) | 991 (95%) |
+| Setul 6, după corecturi | 63 | 60 (95%) | 58 (92%) |
+| Cultură generală (`enciclopedie.txt`) | 60 | - | 51 (85%) |
 | O valoare anume (`infocasete.txt`), articolul corect | 25 | - | 25 (100%) |
-| Fără răspuns, refuzate corect | 174 | 170 (98%) | 154 (89%) |
+| Fără răspuns, refuzate corect | 172 | 166 (97%) | 150 (87%) |
 
 Când apare o lecție nouă care răspunde la o întrebare veche, titlul ei se adaugă la răspunsurile acceptate (ultima dată la două întrebări: rezistența în serie și felul cuvântului „repede”).
 
@@ -47,7 +47,7 @@ La cele 100 de întrebări scrise pentru lecțiile noi de clasa a IX-a, prima ru
 
 La cele 131 de întrebări scrise pentru lecțiile următoare (matematică, informatică și fizică la mate-info, plus română, istorie, chimie și economie), prima rulare a dat 121 din 131 cu lecțiile. Aceeași observație: cifra este optimistă.
 
-În total sunt 1.300 de întrebări: 1.126 cu răspuns (inclusiv calculele) și 174 fără. Cu pachetul în engleză adăugat, rezultatele rămân aceleași.
+În total sunt 1.359 de întrebări: 1.187 cu răspuns (inclusiv calculele) și 172 fără. Toate la un loc, cu Wikipedia: 1.125 din 1.187 (95%) în primele 5.
 
 ## Ce a ajutat și ce nu
 
