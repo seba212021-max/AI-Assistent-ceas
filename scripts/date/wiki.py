@@ -32,6 +32,7 @@ def sablon(m):
     if n in ("frac", "fracție", "sfrac"): return "/".join(a[-2:])
     if n in ("citat", "quote", "cquote", "citat bloc", "blockquote", "quotation"): return "„" + a[0] + "”" if a else ""
     if n in ("ndash", "–", "spaced ndash", "snd"): return " – "
+    if n in ("circa", "ca", "cca"): return "c. " + a[0] if a else "c."
     if n in ("·", "•", "dot"): return " · "
     if n in ("data nașterii", "data nașterii și vârsta", "birth date", "birth date and age", "data decesului", "dts", "start date", "data"):
         z = [x for x in a if x.isdigit()][:3]
@@ -69,7 +70,7 @@ def curata(t, limba):
     sect, titlu, corp, opreste = [], "", [], 0
     def gata():
         s = "\n".join(corp).strip(); s = re.sub(r"\n{2,}", "\n", s)
-        s = re.sub(r"\(\s*(?:în|in|n\.)?\s*[,;:\s]*\)", "", s); s = re.sub(r"\(\s*[,;]\s*", "(", s); s = re.sub(r" +([,.;:)])", r"\1", s); s = re.sub(r"[ \t]{2,}", " ", s)
+        s = re.sub(r"\(\s*(?:în|in|n\.)?\s*[,;:\s–-]*\)", "", s); s = re.sub(r"\(\s*[,;]\s*", "(", s); s = re.sub(r" +([,.;:)])", r"\1", s); s = re.sub(r"[ \t]{2,}", " ", s)
         s = s.replace("ş", "ș").replace("ţ", "ț").replace("Ş", "Ș").replace("Ţ", "Ț") if limba == "ro" else s
         if len(s) > 25: sect.append({"titlu": titlu, "text": s})
     for l in t.split("\n"):

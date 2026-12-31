@@ -35,11 +35,11 @@ Unele materii nu se predau în toate clasele (de exemplu Logica, doar în a IX-a
 
 | Parte | Stare |
 | --- | --- |
-| Facultate, introductiv | început: 25 de lecții la 10 domenii, câte una până la trei pe domeniu |
+| Facultate, introductiv | început: 31 de lecții la 11 domenii, câte una până la șase pe domeniu |
 | Legislație: Constituția | toate cele 156 de articole (republicarea din 2003), copie de pe Wikisource, necomparată cu Monitorul Oficial |
 | Legislație: Codul civil, penal, de procedură, al muncii, rutier, fiscal, legile educației | lipsesc: portalul oficial legislatie.just.ro nu permite accesul automat |
 | Wikipedia în română, integral | extrasă (532.098 de articole, dumpul din 01.12.2026); pachetul nu este publicat încă |
-| Wikipedia în engleză, articole esențiale | neînceput |
+| Wikipedia în engleză, articole esențiale | extrasă: 999 de articole din lista „Vital articles” nivelul 3 (48 MB); nepublicată |
 | Wikidata | neînceput |
 | Fun facts cu sursă (minimum 5.000) | 5.691 în aplicație, propoziții din Wikipedia în română cu linkul articolului; alese automat și verificate doar prin sondaj |
 | Evaluarea Națională | două lecții despre structura probelor și materia de gimnaziu de mai jos; fără subiecte rezolvate |

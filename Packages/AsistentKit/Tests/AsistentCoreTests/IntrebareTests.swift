@@ -28,6 +28,12 @@ final class IntrebareTests: XCTestCase {
         XCTAssertNotEqual(Text.radacina("transformator"), Text.radacina("transformare"))
     }
 
+    func testIntrebarileInEngleza() {
+        XCTAssertEqual(Cautare([]).pregateste("when did the french revolution start").termeni.map(\.original), ["french", "revolution", "start"])
+        for q in ["diferența dintre who și which", "când folosesc do și does", "who whom"] { XCTAssertFalse(Text.inEngleza(q), q) }
+        XCTAssertTrue(Cautare.cereDefinitie("What is photosynthesis?"))
+    }
+
     func testNumele() throws {
         let f = FileManager.default.temporaryDirectory.appendingPathComponent("nume-\(UUID().uuidString).db").path
         defer { try? FileManager.default.removeItem(atPath: f) }

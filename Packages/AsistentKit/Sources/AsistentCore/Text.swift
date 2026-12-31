@@ -165,6 +165,14 @@ public enum Text {
         }
         return String(decoding: b, as: UTF8.self)
     }
+    /// „What is…”, „when did…”: cuvintele de legătură englezești se scot doar când întrebarea chiar e în engleză,
+    /// fiindcă altfel pot fi chiar subiectul („diferența dintre who și which”).
+    static func inEngleza(_ q: String) -> Bool {
+        let c = cuvinte(q)
+        return c.count > 2 && ["what", "who", "when", "where", "why", "how", "which", "is", "are", "does", "did", "do"].contains(c[0]) && c.dropFirst().contains(where: goaleEngleza.contains)
+    }
+    static let goaleEngleza: Set<String> = Set("what who when where why how which is are was were be been do does did the a an of to in on for and by with from it its i we you they use many much there that this can could has have had".split(separator: " ").map(String.init))
+
     /// Cuvinte care spun ce fel de răspuns se cere, nu despre ce; cântăresc puțin.
     static let usoare: Set<String> = Set("rezolv rezolva calculez calculeaza calcula transform transforma demonstrez demonstreaza demonstra formula formule teorema proprietati proprietatile regula reguli regulile legea legile fac scriu scrie afla gasesc tipuri tipurile feluri cauze cauzele caracteristici caracteristicile rol rolul importanta exemple lista principalele principale definitia notiunea intalnesc verific verifica structura alcatuirea alcatuit inventat descoperit introdus diferenta diferentele deosebirea asemanari rezumat recunosc masoara masor aflu definitie determin determina loc apare an anul ani data perioada".split(separator: " ").map(String.init))
 

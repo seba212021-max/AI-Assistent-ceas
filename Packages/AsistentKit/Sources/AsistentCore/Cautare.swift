@@ -99,6 +99,7 @@ public final class Cautare {
     func pregateste(_ q: String) -> (termeni: [Termen], corecturi: [String: String]) {
         let nume = Cautare.numeProprii(q)
         var cuv = Text.cuvinte(q).filter { !Text.goale.contains($0) }
+        if Text.inEngleza(q) { cuv.removeAll(where: Text.goaleEngleza.contains) }
         if cuv.isEmpty { cuv = Text.cuvinte(q) }
         // „se scrie sau sau s-au?”: întrebarea e despre cratimă, iar cuvintele în sine sunt de legătură
         func are(_ r: String) -> Bool { q.range(of: r, options: [.regularExpression, .caseInsensitive]) != nil }
@@ -138,11 +139,11 @@ public final class Cautare {
 
     /// „Ce este X?”, „Cine a fost X?”: răspunsul e la începutul articolului sau în definițiile lecției.
     static func cereDefinitie(_ q: String) -> Bool {
-        Text.faraDiacritice(q).range(of: #"^\W*(?:ce|cine)\s+(?:e|i|este|sunt|era|erau|a fost|au fost|inseamna)\b|^\W*ce-i\b|\bce inseamna\b|^\W*(?:defineste|definitia)\b|\bdespre\b"#, options: [.regularExpression, .caseInsensitive]) != nil
+        Text.faraDiacritice(q).range(of: #"^\W*(?:ce|cine)\s+(?:e|i|este|sunt|era|erau|a fost|au fost|inseamna)\b|^\W*ce-i\b|\bce inseamna\b|^\W*(?:defineste|definitia)\b|\bdespre\b|^\W*(?:what|who) (?:is|was|are|were)\b"#, options: [.regularExpression, .caseInsensitive]) != nil
     }
 
     public func cauta(_ intrebare: String, limita: Int = 5, materie: String? = nil) -> Rezultat {
-        let q = Text.faraRugaminte(intrebare), definitie = Cautare.cereDefinitie(q), cine = q.range(of: #"^\W*[Cc]ine\b"#, options: .regularExpression) != nil
+        let q = Text.faraRugaminte(intrebare), definitie = Cautare.cereDefinitie(q), cine = q.range(of: #"^\W*(?:[Cc]ine|[Ww]ho)\b"#, options: .regularExpression) != nil
         var (termeni, corecturi) = pregateste(q)
         var rez = Rezultat(gasite: [], apropiate: [], corecturi: corecturi, termeni: termeni.map(\.original))
         guard !termeni.isEmpty else { return rez }
