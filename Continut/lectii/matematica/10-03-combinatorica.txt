@@ -94,7 +94,7 @@ La (a - b)^n semnele alternează.
 - depinde de a
 = (-b)⁵ = -b⁵.
 # Probabilități și statistică
-@cuvinte probabilitate, cazuri favorabile, cazuri posibile, eveniment, medie, mediană, modul, dispersie, frecvență, evenimente independente, șansă, șanse, zar, monedă, urnă, bile, posibile, loto, cât de probabil, abatere
+@cuvinte probabilitate, cazuri favorabile, cazuri posibile, eveniment, medie, mediană, modul, dispersie, frecvență, evenimente independente, șansă, șanse, zar, monedă, urnă, bile, posibile, loto, cât de probabil, abatere, cum calculez probabilitatea
 ## Pe scurt
 Când toate cazurile sunt la fel de posibile, probabilitatea este numărul cazurilor favorabile împărțit la numărul cazurilor posibile. Ea este mereu între 0 și 1.
 ## Definiții

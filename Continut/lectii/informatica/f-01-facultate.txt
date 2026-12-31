@@ -1,0 +1,140 @@
+@materie Informatică
+@clasa Facultate
+@capitol Algoritmi și sisteme
+# Complexitatea algoritmilor: notația O
+@cuvinte big O, O mare, timp de execuție, eficiență, eficiența algoritmilor, logaritmic, pătratic, exponențial, P și NP, cât de rapid e un algoritm, memorie, cazul cel mai rău
+## Pe scurt
+Notația O arată cum crește timpul unui algoritm când datele de intrare cresc. Contează doar termenul care crește cel mai repede, fără constante. Un algoritm O(n log n) bate unul O(n²) la date mari, orice calculator ai avea.
+## Definiții
+f(n) este O(g(n)) dacă, de la un n încolo, f(n) ≤ c·g(n), cu c constant.
+Cazul cel mai rău este intrarea pentru care algoritmul face cele mai multe operații.
+Clasa P conține problemele rezolvabile în timp polinomial; clasa NP, pe cele ale căror soluții se verifică în timp polinomial.
+## Formule
+O(1) < O(log n) < O(n) < O(n log n) < O(n²) < O(2^n) < O(n!)
+Căutare binară: O(log n); sortare prin interclasare: O(n log n); două bucle imbricate: O(n²)
+## Exemplu rezolvat
+for i în 1..n: for j în i..n: operație
+Numărul de operații este n + (n - 1) + ... + 1 = n(n + 1)/2, deci O(n²).
+Pentru n = 1.000 sunt 500.500 de operații.
+## Greșeli frecvente
+O(2n) este același lucru cu O(n): constantele se ignoră.
+O(n²) poate fi mai rapid decât O(n log n) la date foarte mici.
+Nu se știe dacă P = NP; este o problemă deschisă.
+## Întrebări
+? Ce complexitate are căutarea binară?
++ O(log n)
+- O(n)
+- O(n²)
+= La fiecare pas rămâne jumătate din date.
+? 3n² + 5n + 7 este...
++ O(n²)
+- O(n)
+- O(n³), cea mai bună margine
+= Contează termenul dominant.
+? Dublezi n la un algoritm O(n²). Timpul crește de...
++ 4 ori
+- 2 ori
+- 8 ori
+= (2n)² = 4n².
+? Care crește cel mai repede?
++ 2^n
+- n²
+- n log n
+= Exponențiala le depășește pe toate.
+? Ce spune notația O despre constante?
++ le ignoră
+- le adună
+- le ridică la pătrat
+= O(5n) = O(n).
+# Tabele de dispersie și arbori de căutare
+@cuvinte hash, hash table, dicționar, unordered_map, map, set, arbore binar de căutare, BST, coliziune, funcție de dispersie, echilibrat, AVL, structură de date rapidă
+## Pe scurt
+Tabela de dispersie găsește un element aproape imediat: o funcție transformă cheia în poziție. Arborele binar de căutare ține cheile în ordine, iar dacă este echilibrat, căutarea ia timp logaritmic.
+## Definiții
+Funcția de dispersie (hash) transformă o cheie într-un indice.
+Coliziunea apare când două chei primesc același indice.
+Arborele binar de căutare are în stânga fiecărui nod chei mai mici și în dreapta chei mai mari.
+Arborele echilibrat păstrează înălțimea în jur de log n.
+## Formule
+Tabelă de dispersie: O(1) în medie, O(n) în cazul cel mai rău
+Arbore echilibrat: O(log n) pentru căutare, inserare și ștergere
+Factor de încărcare = elemente/poziții
+## Exemplu rezolvat
+Inserăm 5, 3, 8, 4 într-un arbore de căutare.
+5 este rădăcina. 3 < 5, merge la stânga. 8 > 5, merge la dreapta. 4 < 5 și 4 > 3, deci este copilul drept al lui 3.
+Parcurgerea în inordine dă 3, 4, 5, 8: șirul sortat.
+## Greșeli frecvente
+Un arbore neechilibrat, construit din date deja sortate, devine o listă cu timp O(n).
+Tabela de dispersie nu păstrează ordinea cheilor.
+În C++, map este arbore, unordered_map este tabelă de dispersie. În Python, dict este tabelă de dispersie.
+## Întrebări
+? Ce este o coliziune?
++ două chei cu același indice
+- o eroare de compilare
+- un arbore gol
+= Se rezolvă prin liste sau prin căutarea altei poziții.
+? Ce timp mediu are căutarea într-o tabelă de dispersie?
++ O(1)
+- O(n log n)
+- O(n²)
+= Dacă funcția împrăștie bine cheile.
+? Ce parcurgere a arborelui de căutare dă cheile sortate?
++ inordine
+- preordine
+- postordine
+= Stânga, nod, dreapta.
+? Ce folosești ca să parcurgi cheile în ordine?
++ un arbore de căutare
+- o tabelă de dispersie
+- o stivă
+= Tabela nu păstrează ordinea.
+? Ce este dict în Python?
++ tabelă de dispersie
+- listă sortată
+- graf
+= De aceea căutarea după cheie este rapidă.
+# Rețele: cum ajunge o pagină web la tine
+@cuvinte internet, TCP/IP, adresă IP, DNS, HTTP, HTTPS, server, pachet de date, router, protocol, port, cum funcționează internetul, criptare, site
+## Pe scurt
+Browserul află adresa serverului prin DNS, deschide o conexiune TCP, cere pagina prin HTTP și primește datele în pachete. Cu HTTPS, conținutul este criptat pe drum.
+## Definiții
+Adresa IP identifică un dispozitiv într-o rețea.
+DNS este sistemul care traduce un nume, ca exemplu.ro, într-o adresă IP.
+TCP livrează datele complet și în ordine; UDP este mai rapid, dar nu garantează livrarea.
+Routerul trimite pachetele mai departe, spre rețeaua potrivită.
+## Formule
+Modelul TCP/IP: aplicație → transport → internet → acces la rețea
+Timp de transfer ≈ mărime în biți/viteză; 1 octet = 8 biți
+## Exemplu rezolvat
+Cât durează descărcarea unui fișier de 100 MB la 40 Mbps?
+100 MB = 800 megabiți. 800/40 = 20 de secunde, fără pierderi.
+## Greșeli frecvente
+Mbps înseamnă megabiți pe secundă, nu megaocteți: împarți la 8.
+Internetul este rețeaua; webul este doar un serviciu care merge peste ea.
+Lacătul HTTPS arată că legătura este criptată, nu că site-ul este cinstit.
+## Întrebări
+? Ce face DNS?
++ traduce nume în adrese IP
+- criptează paginile
+- blochează virușii
+= Este „cartea de telefon” a internetului.
+? Ce protocol garantează ordinea datelor?
++ TCP
+- UDP
+- IP
+= Retrimite pachetele pierdute.
+? 50 MB la 100 Mbps durează...
++ 4 secunde
+- 0,5 secunde
+- 2 secunde
+= 400 megabiți/100.
+? Ce adaugă HTTPS față de HTTP?
++ criptare
+- culoare
+- viteză dublă
+= Conținutul nu poate fi citit pe drum.
+? Ce face un router?
++ dirijează pachetele între rețele
+- stochează site-uri
+- scrie cod
+= Alege drumul fiecărui pachet.

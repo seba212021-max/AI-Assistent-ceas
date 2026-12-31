@@ -1,0 +1,131 @@
+@materie Psihologie
+@clasa Facultate
+@capitol Introducere în psihologie
+# Marile școli ale psihologiei
+@cuvinte Freud, psihanaliză, inconștient, behaviorism, Pavlov, Skinner, condiționare, câinele lui Pavlov, umanism, Maslow, Rogers, cognitivism, Wundt, cine a fost Freud, vise
+## Pe scurt
+Psihologia științifică începe la Leipzig în 1879, cu laboratorul lui Wilhelm Wundt. Psihanaliza lui Freud caută cauze inconștiente, behaviorismul studiază doar comportamentul observabil, umanismul pune accent pe alegere și dezvoltare, iar psihologia cognitivă studiază cum prelucrăm informația.
+## Definiții
+Psihanaliza este teoria și terapia creată de Sigmund Freud, bazată pe rolul inconștientului.
+Condiționarea clasică (Pavlov) leagă un stimul neutru de unul care produce deja o reacție.
+Condiționarea operantă (Skinner) schimbă frecvența unui comportament prin urmările lui.
+Întărirea crește frecvența unui comportament; pedeapsa o scade.
+## Exemplu rezolvat
+Un câine salivează când primește mâncare. De mai multe ori, un sunet este dat chiar înaintea mâncării. După un timp, câinele salivează doar la sunet.
+Mâncarea este stimulul necondiționat, sunetul devine stimul condiționat, iar salivarea la sunet este răspunsul condiționat.
+## Greșeli frecvente
+Întărirea negativă nu este pedeapsă: ea scoate ceva neplăcut și astfel crește comportamentul.
+Multe idei ale lui Freud au importanță istorică, dar nu sunt confirmate experimental.
+## Întrebări
+? Cine a creat psihanaliza?
++ Sigmund Freud
+- Ivan Pavlov
+- Wilhelm Wundt
+= Conceptul central este inconștientul.
+? Ce studiază behaviorismul?
++ comportamentul observabil
+- visele
+- sufletul
+= Watson și Skinner sunt reprezentanți importanți.
+? Pui centura ca să se oprească sunetul din mașină. Ce este?
++ întărire negativă
+- pedeapsă
+- condiționare clasică
+= Dispare ceva neplăcut, iar comportamentul crește.
+? Unde a fost deschis primul laborator de psihologie?
++ la Leipzig
+- la Viena
+- la Paris
+= În 1879, de Wilhelm Wundt.
+? La Pavlov, sunetul devine stimul...
++ condiționat
+- necondiționat
+- inutil
+= După asocierea repetată cu mâncarea.
+# Stresul și somnul
+@cuvinte stres, cortizol, adrenalină, anxietate, burnout, epuizare, insomnie, oboseală, câte ore să dorm, la ce ajută somnul, REM, vis, emoții înainte de examen, relaxare
+## Pe scurt
+Stresul este reacția organismului la o solicitare pe care o simțim ca depășindu-ne. În doze mici ajută, dar când durează luni afectează sănătatea. Somnul reface organismul și fixează ce am învățat.
+## Definiții
+Reacția „luptă sau fugi” pregătește corpul de acțiune prin adrenalină: pulsul și respirația cresc.
+Cortizolul este hormonul care susține reacția la stres mai lung.
+Epuizarea profesională (burnout) este oboseala fizică și emoțională dată de stres prelungit la muncă.
+Somnul REM este etapa cu mișcări rapide ale ochilor, în care visele sunt cele mai vii.
+## Formule
+Un ciclu de somn durează aproximativ 90 de minute
+Recomandare: 8-10 ore pentru adolescenți, cel puțin 7 ore pentru adulți
+## Exemplu rezolvat
+Un elev are examen la ora 9 și se trezește la 7. Vrea 9 ore de somn. Când se culcă?
+7 - 9 = -2, adică ora 22 în seara dinainte.
+Dacă învață până la 3 noaptea, pierde tocmai somnul care fixează materia.
+## Greșeli frecvente
+Nu orice stres este rău: puțină tensiune înainte de o probă poate ajuta concentrarea.
+Somnul pierdut nu se recuperează complet într-un singur weekend.
+Dacă tristețea, frica sau insomnia durează săptămâni, ajutorul unui medic sau psiholog este potrivit.
+## Întrebări
+? Ce hormon crește rapid în reacția „luptă sau fugi”?
++ adrenalina
+- insulina
+- melatonina
+= Crește pulsul și respirația.
+? La ce ajută somnul învățarea?
++ fixează amintirile
+- șterge tot ce ai învățat
+- nu are legătură
+= Consolidarea memoriei are loc și în somn.
+? Câte ore de somn sunt recomandate unui adolescent?
++ 8-10
+- 4-5
+- 12-14
+= Adulții au nevoie de cel puțin 7.
+? În ce etapă visele sunt cele mai vii?
++ REM
+- adormire
+- somn profund
+= REM înseamnă mișcări rapide ale ochilor.
+? Când devine stresul dăunător?
++ când este intens și durează mult
+- mereu, chiar și un minut
+- niciodată
+= Stresul scurt poate fi util.
+# Experimentul psihologic și efectul placebo
+@cuvinte placebo, nocebo, grup de control, variabilă, corelație, cauzalitate, dublu orb, eșantion, statistică, studiu, cercetare, cum testez o ipoteză, pastilă falsă
+## Pe scurt
+Un experiment schimbă un singur lucru și măsoară efectul, comparând cu un grup de control. Efectul placebo este îmbunătățirea care vine din așteptarea că tratamentul ajută, chiar dacă el nu conține substanță activă.
+## Definiții
+Variabila independentă este cea pe care o schimbă cercetătorul; variabila dependentă este cea măsurată.
+Grupul de control nu primește tratamentul testat.
+Studiul dublu-orb ascunde atât participanților, cât și cercetătorilor cine ce primește.
+Corelația arată că două lucruri variază împreună; cauzalitatea arată că unul îl produce pe celălalt.
+## Exemplu rezolvat
+Vrem să aflăm dacă muzica ajută la memorare.
+Împărțim la întâmplare 60 de elevi în două grupe. O grupă învață 20 de cuvinte cu muzică, cealaltă în liniște. Variabila independentă este muzica, cea dependentă este numărul de cuvinte reținute. Comparăm mediile.
+## Greșeli frecvente
+Corelația nu dovedește cauza: vânzările de înghețată și înecurile cresc împreună din cauza verii.
+Efectul placebo este real pentru durere sau oboseală, dar nu vindecă o infecție sau o fractură.
+## Întrebări
+? Ce este efectul placebo?
++ o ameliorare produsă de așteptare
+- o alergie
+- un medicament puternic
+= Pastila nu conține substanță activă.
+? Ce variabilă schimbă cercetătorul?
++ independentă
+- dependentă
+- întâmplătoare
+= Cea dependentă este măsurată.
+? De ce avem grup de control?
++ ca să comparăm
+- ca să avem mai mulți oameni
+- pentru că este obligatoriu prin lege
+= Fără el nu știm ce s-ar fi întâmplat oricum.
+? Ce înseamnă dublu-orb?
++ nici participanții, nici cercetătorii nu știu cine ce primește
+- participanții sunt legați la ochi
+- studiul se face de două ori
+= Reduce influența așteptărilor.
+? Două mărimi cresc împreună. Ce putem spune sigur?
++ că sunt corelate
+- că prima o produce pe a doua
+- că nu au legătură
+= Poate exista o a treia cauză.

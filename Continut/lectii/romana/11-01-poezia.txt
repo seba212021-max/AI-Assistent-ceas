@@ -2,7 +2,7 @@
 @clasa XI
 @capitol Poezia
 # Mihai Eminescu: „Luceafărul”
-@cuvinte Eminescu, Luceafărul, Hyperion, Cătălina, Cătălin, Demiurgul, geniu, romantism, poem, tema geniului, Schopenhauer, alegorie, simboluri, fata de împărat, Demiurg, stea, nemuritor, a fost odată ca-n povești, dragoste
+@cuvinte Eminescu, Luceafărul, Hyperion, Cătălina, Cătălin, Demiurgul, geniu, romantism, poem, tema geniului, Schopenhauer, alegorie, simboluri, fata de împărat, Demiurg, stea, nemuritor, a fost odată ca-n povești, dragoste, se îndrăgostește
 ## Pe scurt
 „Luceafărul” este un poem romantic publicat în 1883. Tema este condiția omului de geniu, incapabil să fie fericit în lumea obișnuită. Luceafărul, Hyperion, iubește o pământeană, dar aceasta îl alege pe Cătălin, iar el rămâne în lumea lui, nemuritor și rece.
 ## Definiții
@@ -46,7 +46,7 @@ Sursa de inspirație este un basm cules de Richard Kunisch, „Fata în grădina
 - comparația
 = Lumea eternă se opune lumii trecătoare.
 # Curentele literare: de la romantism la postmodernism
-@cuvinte romantism, realism, simbolism, modernism, tradiționalism, clasicism, umanism, iluminism, neomodernism, postmodernism, trăsături curent literar, pașoptism, junimism, Junimea, trăsături, epocă, scriitori, curent
+@cuvinte romantism, realism, simbolism, modernism, tradiționalism, clasicism, umanism, iluminism, neomodernism, postmodernism, trăsături curent literar, pașoptism, junimism, Junimea, trăsături, epocă, scriitori, curent, floarea albastră
 ## Pe scurt
 Curentul literar grupează scriitori cu aceleași principii artistice. Cele mai cerute la Bac sunt romantismul, realismul, simbolismul, modernismul, tradiționalismul, neomodernismul și postmodernismul.
 ## Definiții

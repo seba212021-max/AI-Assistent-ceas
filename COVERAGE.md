@@ -2,7 +2,7 @@
 
 Fișier generat cu `scripts/coverage.py` din lecțiile care există cu adevărat.
 
-**Total: 240 de lecții** la clasele V-XII. O lecție are explicație, definiții, un exemplu rezolvat, greșeli frecvente și 5 întrebări.
+**Total: 265 de lecții** la clasele V-XII. O lecție are explicație, definiții, un exemplu rezolvat, greșeli frecvente și 5 întrebări.
 
 **Nicio materie nu este marcată completă.** Lista capitolelor nu a fost încă comparată punct cu punct cu programele oficiale, iar lecțiile nu au fost verificate de un profesor.
 
@@ -25,6 +25,9 @@ Fișier generat cu `scripts/coverage.py` din lecțiile care există cu adevărat
 | Economie | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă | 5 | lipsă |
 | Filosofie | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă | 4 |
 | Educație civică | lipsă | lipsă | 2 | 2 | lipsă | lipsă | lipsă | lipsă |
+| Drept | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă |
+| Inginerie | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă |
+| Medicină | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă |
 
 Unele materii nu se predau în toate clasele (de exemplu Logica, doar în a IX-a), deci „lipsă” nu înseamnă mereu o restanță.
 
@@ -32,7 +35,7 @@ Unele materii nu se predau în toate clasele (de exemplu Logica, doar în a IX-a
 
 | Parte | Stare |
 | --- | --- |
-| Facultate, introductiv | neînceput |
+| Facultate, introductiv | început: 25 de lecții la 10 domenii, câte una până la trei pe domeniu |
 | Legislație: Constituția | toate cele 156 de articole (republicarea din 2003), copie de pe Wikisource, necomparată cu Monitorul Oficial |
 | Legislație: Codul civil, penal, de procedură, al muncii, rutier, fiscal, legile educației | lipsesc: portalul oficial legislatie.just.ro nu permite accesul automat |
 | Wikipedia în română, integral | extrasă (532.098 de articole, dumpul din 01.12.2026); pachetul nu este publicat încă |
@@ -86,6 +89,7 @@ Unele materii nu se predau în toate clasele (de exemplu Logica, doar în a IX-a
 | XI | Analiză matematică | Limite de șiruri și numărul e; Limite de funcții și asimptote; Funcții continue; Derivata; Studiul funcțiilor cu ajutorul derivatelor |
 | XII | Structuri algebrice și polinoame | Legi de compoziție și grupuri; Inele și corpuri; Polinoame |
 | XII | Integrale | Primitive; Integrala definită; Aplicații ale integralei: arii și volume |
+| Facultate | Algebră liniară și analiză | Spații vectoriale, bază și dimensiune; Valori proprii și vectori proprii; Serii numerice și dezvoltarea Taylor |
 
 ### Informatică
 
@@ -96,6 +100,7 @@ Unele materii nu se predau în toate clasele (de exemplu Logica, doar în a IX-a
 | X | Structuri de date și subprograme | Tablouri unidimensionale (vectori); Sortare și căutare binară; Matrice (tablouri bidimensionale); Subprograme și recursivitate |
 | XI | Tehnici de programare și grafuri | Backtracking, Greedy, Divide et impera, programare dinamică; Stive, cozi și liste; Grafuri și arbori |
 | XII | Baze de date și sisteme | Baze de date și SQL; Sisteme de numerație și reprezentarea datelor |
+| Facultate | Algoritmi și sisteme | Complexitatea algoritmilor: notația O; Tabele de dispersie și arbori de căutare; Rețele: cum ajunge o pagină web la tine |
 
 ### Istorie
 
@@ -110,6 +115,7 @@ Unele materii nu se predau în toate clasele (de exemplu Logica, doar în a IX-a
 | XII | Statul și politica | Autonomii locale și formarea statelor medievale; Mircea cel Bătrân, Vlad Țepeș și Iancu de Hunedoara; Ștefan cel Mare; Mihai Viteazul |
 | XII | Statul român modern | Regimul fanariot și reformele din secolul al XVIII-lea; Revoluția de la 1848; Unirea din 1859 și domnia lui Cuza; Carol I, Constituția din 1866 și Independența; Marea Unire din 1918 |
 | XII | România în secolul XX | România interbelică; România în al Doilea Război Mondial; Regimul comunist în România; Revoluția din 1989 și România democratică |
+| Facultate | Metoda istoricului | Izvoarele istorice și critica lor |
 
 ### Geografie
 
@@ -130,6 +136,7 @@ Unele materii nu se predau în toate clasele (de exemplu Logica, doar în a IX-a
 | IX | Mecanică și optică | Mișcarea rectilinie uniformă și uniform variată; Principiile mecanicii: legile lui Newton; Lucrul mecanic, puterea și energia; Impulsul și ciocnirile; Reflexia și refracția luminii |
 | X | Termodinamică și electricitate | Gazul ideal și transformările lui; Principiile termodinamicii și motoarele termice; Curentul electric și legea lui Ohm; Electromagnetism și inducție |
 | XI | Oscilații, unde și fizică modernă | Oscilații și pendul; Unde mecanice și sunetul; Efectul fotoelectric și fizica cuantică; Nucleul atomic și radioactivitatea |
+| Facultate | Fizică modernă, introducere | Relativitatea restrânsă |
 
 ### Chimie
 
@@ -140,6 +147,7 @@ Unele materii nu se predau în toate clasele (de exemplu Logica, doar în a IX-a
 | IX | Chimie generală | Structura atomului și tabelul periodic; Legături chimice; Soluții și concentrații; Acizi, baze și pH; Reacții redox și electroliză |
 | X | Chimie organică | Alcani, alchene, alchine; Alcooli, acizi carboxilici și grăsimi; Zaharide și proteine |
 | XII | Termochimie și cinetică | Termochimie: reacții exoterme și endoterme; Viteza de reacție și echilibrul chimic |
+| Facultate | Chimie generală | Orbitali, hibridizare și forma moleculelor |
 
 ### Biologie
 
@@ -155,6 +163,7 @@ Unele materii nu se predau în toate clasele (de exemplu Logica, doar în a IX-a
 | XI | Funcțiile de relație la om | Neuronul și sinapsa; Sistemul nervos; Organele de simț: ochiul și urechea; Glandele endocrine; Sistemul osos și sistemul muscular |
 | XI | Funcțiile de nutriție și reproducere la om | Digestia și absorbția; Inima și circulația sângelui; Sângele, grupele sanguine și imunitatea; Respirația la om; Excreția și rinichii; Reproducerea la om |
 | XII | Genetică moleculară și ecologie umană | ADN și ARN; Sinteza proteinelor și codul genetic; Ecosistemul și relațiile trofice |
+| Facultate | Biochimie și biologie moleculară | Enzimele și viteza reacțiilor din celulă; Tehnici de biologie moleculară: PCR și editarea genelor |
 
 ### Limba engleză
 
@@ -183,12 +192,14 @@ Unele materii nu se predau în toate clasele (de exemplu Logica, doar în a IX-a
 | Clasa | Capitol | Lecții |
 | --- | --- | --- |
 | X | Procese și însușiri psihice | Senzațiile, percepțiile și reprezentările; Gândirea și inteligența; Memoria, uitarea și învățarea eficientă; Motivația și afectivitatea; Personalitatea: temperament, aptitudini, caracter |
+| Facultate | Introducere în psihologie | Marile școli ale psihologiei; Stresul și somnul; Experimentul psihologic și efectul placebo |
 
 ### Economie
 
 | Clasa | Capitol | Lecții |
 | --- | --- | --- |
 | XI | Economie de piață | Nevoi, resurse și cost de oportunitate; Cererea, oferta și prețul de echilibru; Costuri, profit și productivitate; Concurența și formele pieței; Banii, inflația și șomajul |
+| Facultate | Macroeconomie, introducere | PIB, creștere economică și ciclul economic; Politica monetară și politica fiscală |
 
 ### Filosofie
 
@@ -202,3 +213,21 @@ Unele materii nu se predau în toate clasele (de exemplu Logica, doar în a IX-a
 | --- | --- | --- |
 | VII | Drepturi și autorități | Drepturile și îndatoririle cetățeanului; Puterile statului și separarea lor |
 | VIII | Democrație și participare | Democrația și participarea cetățenilor; Educație financiară: bani, buget, economii |
+
+### Drept
+
+| Clasa | Capitol | Lecții |
+| --- | --- | --- |
+| Facultate | Teoria generală a dreptului | Norma juridică și izvoarele dreptului; Persoana, capacitatea și contractul; Infracțiunea și răspunderea penală |
+
+### Inginerie
+
+| Clasa | Capitol | Lecții |
+| --- | --- | --- |
+| Facultate | Noțiuni introductive | Efort, deformație și legea lui Hooke; Circuite: divizorul de tensiune și circuitul RC; Sisteme de reglare automată |
+
+### Medicină
+
+| Clasa | Capitol | Lecții |
+| --- | --- | --- |
+| Facultate | Noțiuni introductive | Homeostazia și semnele vitale; Bacterii, virusuri și antibiotice; Primul ajutor: resuscitare și hemoragii |

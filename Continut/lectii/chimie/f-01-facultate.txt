@@ -1,0 +1,47 @@
+@materie Chimie
+@clasa Facultate
+@capitol Chimie generală
+# Orbitali, hibridizare și forma moleculelor
+@cuvinte VSEPR, sp3, sp2, sp, geometrie moleculară, tetraedru, unghi de legătură, orbital, legătură sigma, legătură pi, forma apei, metan, polaritate, moleculă polară
+## Pe scurt
+Electronii ocupă regiuni numite orbitali. Perechile de electroni din jurul atomului central se resping și se așază cât mai departe una de alta, iar asta dă forma moleculei. Hibridizarea descrie cum se combină orbitalii la formarea legăturilor.
+## Definiții
+Orbitalul este regiunea în care probabilitatea de a găsi electronul este mare.
+Hibridizarea este combinarea orbitalilor s și p ai unui atom în orbitali noi, echivalenți.
+Legătura σ se formează prin suprapunere pe axa dintre atomi; legătura π, prin suprapunere laterală.
+Perechea neparticipantă este o pereche de electroni care nu formează legături.
+## Formule
+sp: liniar, 180°; sp²: trigonal plan, 120°; sp³: tetraedric, 109,5°
+Legătură simplă = 1σ; dublă = 1σ + 1π; triplă = 1σ + 2π
+## Exemplu rezolvat
+Ce formă are apa, H₂O?
+Oxigenul are 2 legături și 2 perechi neparticipante, deci 4 perechi: hibridizare sp³. Perechile neparticipante împing mai tare, așa că unghiul scade de la 109,5° la circa 104,5°. Molecula este îndoită și polară.
+## Greșeli frecvente
+Forma se numește după poziția atomilor, nu a perechilor: apa este îndoită, nu tetraedrică.
+CO₂ are legături polare, dar molecula este nepolară, fiindcă este liniară și simetrică.
+## Întrebări
+? Ce hibridizare are carbonul din metan?
++ sp³
+- sp²
+- sp
+= Are 4 legături σ.
+? Ce unghi are apa?
++ circa 104,5°
+- 180°
+- 120°
+= Perechile neparticipante împing legăturile.
+? Câte legături π are o legătură triplă?
++ 2
+- 3
+- 1
+= Una este σ.
+? De ce este CO₂ nepolar?
++ este liniar și simetric
+- nu are electroni
+- are doar legături nepolare
+= Momentele legăturilor se anulează.
+? Ce formă are etena, C₂H₄, în jurul carbonului?
++ trigonal plană
+- tetraedrică
+- liniară
+= Hibridizare sp².

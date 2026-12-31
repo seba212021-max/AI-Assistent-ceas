@@ -51,7 +51,7 @@ Amplitudinea este distanța de la echilibru la extrem, nu între extreme.
 - se înjumătățește
 = Depinde de radicalul lungimii.
 # Unde mecanice și sunetul
-@cuvinte lungime de undă, viteza sunetului, unde transversale, longitudinale, ecou, interferență, difracție, ultrasunete, efect Doppler, unde electromagnetice, spectru, zgomot, voce, muzică, decibeli, tunet, coardă, val, auzim
+@cuvinte lungime de undă, viteza sunetului, unde transversale, longitudinale, ecou, interferență, difracție, ultrasunete, efect Doppler, unde electromagnetice, spectru, zgomot, voce, muzică, decibeli, tunet, coardă, val, auzim, vocea mea se aude înapoi, munte
 ## Pe scurt
 Unda transportă energie, nu substanță. Lungimea de undă este distanța parcursă într-o perioadă: λ = v·T. Sunetul este o undă mecanică longitudinală și nu se propagă în vid.
 ## Definiții

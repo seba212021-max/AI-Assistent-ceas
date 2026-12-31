@@ -201,7 +201,7 @@ Carol a fost întâi domnitor, rege a devenit abia în 1881.
 - partidul unic
 = Votul era cenzitar.
 # Marea Unire din 1918
-@cuvinte 1 decembrie, Alba Iulia, Basarabia, Bucovina, Transilvania, Ferdinand, Primul Război Mondial, Mărășești, Mărăști, Oituz, Trianon, Sfatul Țării, Iuliu Maniu, România Mare, Ziua Națională, Regina Maria
+@cuvinte 1 decembrie, Alba Iulia, Basarabia, Bucovina, Transilvania, Ferdinand, Primul Război Mondial, Mărășești, Mărăști, Oituz, Trianon, Sfatul Țării, Iuliu Maniu, România Mare, Ziua Națională, Regina Maria, de ce sărbătorim 1 decembrie
 ## Pe scurt
 În 1918 s-au unit cu România Basarabia (27 martie), Bucovina (28 noiembrie) și Transilvania, Banatul, Crișana și Maramureșul (1 decembrie). Așa s-a format România Mare. Tratatele de pace de la Paris au recunoscut noile granițe.
 ## Definiții

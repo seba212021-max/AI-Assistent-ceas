@@ -2,7 +2,7 @@
 @clasa VII
 @capitol Drepturi și autorități
 # Drepturile și îndatoririle cetățeanului
-@cuvinte libertate de exprimare, drept la educație, drept de vot, obligații, taxe, impozite, Constituție, cetățenie, ce drepturi am, egalitate, drepturile omului
+@cuvinte libertate de exprimare, drept la educație, drept de vot, obligații, taxe, impozite, Constituție, cetățenie, ce drepturi am, egalitate, drepturile omului, cetățean, a fi cetățean
 ## Pe scurt
 Cetățenii au drepturi garantate de Constituție, cum sunt dreptul la viață, la educație, la vot și libertatea de exprimare. Au și îndatoriri: să respecte legile, să plătească impozitele și să fie loiali țării. Drepturile unuia se opresc unde încep drepturile altuia.
 ## Definiții

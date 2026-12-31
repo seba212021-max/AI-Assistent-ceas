@@ -52,7 +52,7 @@ Viteza medie nu este media vitezelor, ci distanța totală împărțită la timp
 - poziția
 = Viteza variază uniform.
 # Principiile mecanicii: legile lui Newton
-@cuvinte forță, masă, inerție, acțiune și reacțiune, principiul inerției, principiul fundamental, greutate, newton, F = ma, frecare, împingere, tragere, centură de siguranță, autobuz care frânează, gravitație
+@cuvinte forță, masă, inerție, acțiune și reacțiune, principiul inerției, principiul fundamental, greutate, newton, F = ma, frecare, împingere, tragere, centură de siguranță, autobuz care frânează, gravitație, autobuzul frânează, cădem în față
 ## Pe scurt
 Primul principiu: un corp rămâne în repaus sau în mișcare rectilinie uniformă dacă nu acționează o forță asupra lui. Al doilea: F = m·a. Al treilea: la orice acțiune apare o reacțiune egală și opusă.
 ## Definiții
@@ -151,7 +151,7 @@ Kilowatt-ora este unitate de energie, nu de putere.
 - niciodată
 = Frecarea transformă energia în căldură.
 # Impulsul și ciocnirile
-@cuvinte impuls mecanic, conservarea impulsului, ciocnire plastică, ciocnire elastică, recul, p = mv, pușcă, armă, glonț, rachetă, bile, biliard, accident, izbire, lovire, explozie, împins înapoi
+@cuvinte impuls mecanic, conservarea impulsului, ciocnire plastică, ciocnire elastică, recul, p = mv, pușcă, armă, glonț, rachetă, bile, biliard, accident, izbire, lovire, explozie, împins înapoi, împinge înapoi
 ## Pe scurt
 Impulsul este produsul dintre masă și viteză: p = m·v. Într-un sistem izolat impulsul total se conservă. La ciocnirea plastică corpurile rămân lipite, la cea elastică se conservă și energia cinetică.
 ## Definiții
@@ -197,7 +197,7 @@ La ciocnirea plastică nu se conservă energia cinetică, dar impulsul se conser
 - J
 = Este echivalentă și cu N·s.
 # Reflexia și refracția luminii
-@cuvinte optică geometrică, indice de refracție, legea lui Snell, oglindă, lentile, convergentă, divergentă, focar, dioptrie, convergență, reflexie totală, viteza luminii, lentilă, ochelari, lupă, pai rupt în apă, curcubeu, raze, lumină, fibră optică, îndoire, creion în pahar, prismă, imagine
+@cuvinte optică geometrică, indice de refracție, legea lui Snell, oglindă, lentile, convergentă, divergentă, focar, dioptrie, convergență, reflexie totală, viteza luminii, lentilă, ochelari, lupă, pai rupt în apă, curcubeu, raze, lumină, fibră optică, îndoire, creion în pahar, prismă, imagine, paiul în apă pare rupt, băț în apă, cer albastru
 ## Pe scurt
 La reflexie lumina se întoarce în același mediu, cu unghiul de reflexie egal cu cel de incidență. La refracție lumina trece în alt mediu și își schimbă direcția: n1·sin i = n2·sin r. Lentilele folosesc refracția ca să formeze imagini.
 ## Definiții

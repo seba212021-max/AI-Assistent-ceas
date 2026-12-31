@@ -1,0 +1,92 @@
+@materie Economie
+@clasa Facultate
+@capitol Macroeconomie, introducere
+# PIB, creștere economică și ciclul economic
+@cuvinte produsul intern brut, PIB, recesiune, criză, criză economică, PIB pe cap de locuitor, consum, investiții, export, import, deflator, putere de cumpărare, ce este PIB-ul, țară bogată
+## Pe scurt
+PIB-ul este valoarea bunurilor și serviciilor finale produse într-o țară într-un an. Când PIB-ul real crește, economia produce mai mult. Economia trece prin perioade de creștere și de scădere: ciclul economic.
+## Definiții
+PIB-ul nominal folosește prețurile anului curent; PIB-ul real elimină efectul inflației.
+Recesiunea este o scădere a activității economice; o regulă practică spune două trimestre la rând de scădere a PIB-ului real.
+Exportul net este exportul minus importul.
+## Formule
+PIB = C + I + G + (X - M)
+C = consum, I = investiții, G = cheltuieli publice, X = export, M = import
+Creșterea reală ≈ creșterea nominală - inflația
+## Exemplu rezolvat
+Consum 700, investiții 250, cheltuieli publice 200, export 400, import 450 (miliarde lei).
+PIB = 700 + 250 + 200 + (400 - 450) = 1.100 miliarde lei.
+Dacă PIB-ul nominal crește cu 9%, iar prețurile cu 6%, creșterea reală este de aproximativ 3%.
+## Greșeli frecvente
+PIB-ul numără doar bunurile finale: făina folosită de brutar nu se adună separat.
+PIB-ul mare nu înseamnă automat trai bun; contează populația, prețurile și distribuția veniturilor.
+## Întrebări
+? Ce măsoară PIB-ul?
++ valoarea bunurilor și serviciilor finale produse într-o perioadă
+- banii din bănci
+- averea populației
+= Este un flux, de obicei pe un an.
+? C = 500, I = 100, G = 150, X = 80, M = 130. Cât este PIB-ul?
++ 700
+- 960
+- 800
+= 500 + 100 + 150 - 50.
+? PIB-ul nominal crește cu 8%, inflația este 8%. Creșterea reală este...
++ aproximativ zero
+- 16%
+- 8%
+= Au crescut doar prețurile.
+? Ce este recesiunea?
++ o scădere a activității economice
+- o creștere a exporturilor
+- o reducere de taxe
+= Se vede în PIB-ul real și în locurile de muncă.
+? De ce nu se adună făina brutarului la PIB?
++ este bun intermediar
+- este prea ieftină
+- nu se vinde
+= Valoarea ei este deja în prețul pâinii.
+# Politica monetară și politica fiscală
+@cuvinte bancă centrală, BNR, dobândă, rata dobânzii, taxe, impozit, deficit, datorie publică, buget de stat, de ce crește dobânda, Keynes, bani, credit, împrumut
+## Pe scurt
+Statul influențează economia pe două căi. Banca centrală schimbă dobânda și cantitatea de bani: politica monetară. Guvernul schimbă taxele și cheltuielile: politica fiscală.
+## Definiții
+Dobânda de politică monetară este dobânda de referință a băncii centrale.
+Deficitul bugetar apare când statul cheltuiește într-un an mai mult decât încasează.
+Datoria publică este totalul sumelor împrumutate de stat și nerambursate.
+Politica expansionistă stimulează economia; politica restrictivă o temperează.
+## Formule
+Deficit = cheltuieli - venituri
+Dobânda reală ≈ dobânda nominală - inflația
+## Exemplu rezolvat
+Inflația este 10%. Banca centrală crește dobânda de la 5% la 7%.
+Creditele se scumpesc, oamenii și firmele se împrumută mai puțin, cererea scade, iar prețurile cresc mai lent. Dobânda reală trece de la aproximativ -5% la aproximativ -3%.
+## Greșeli frecvente
+Deficitul este al unui an, datoria este suma adunată în toți anii.
+Tipărirea de bani fără mai multe bunuri duce la inflație, nu la bogăție.
+## Întrebări
+? Cine conduce politica monetară în România?
++ Banca Națională a României
+- Parlamentul
+- băncile comerciale
+= Guvernul conduce politica fiscală.
+? Ce efect are creșterea dobânzii?
++ temperează creditul și inflația
+- ieftinește creditele
+- crește salariile imediat
+= Împrumuturile devin mai scumpe.
+? Statul încasează 300 și cheltuiește 340. Ce are?
++ un deficit de 40
+- un excedent de 40
+- o datorie de 640
+= 340 - 300.
+? Reducerea taxelor este o măsură...
++ fiscală
+- monetară
+- de curs valutar
+= Ține de guvern și Parlament.
+? Dobânda este 6%, inflația 4%. Dobânda reală este aproximativ...
++ 2%
+- 10%
+- 24%
+= 6 - 4.

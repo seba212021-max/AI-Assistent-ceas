@@ -1,0 +1,144 @@
+@materie Inginerie
+@clasa Facultate
+@capitol Noțiuni introductive
+# Efort, deformație și legea lui Hooke
+@cuvinte rezistența materialelor, tensiune mecanică, modul de elasticitate, Young, întindere, compresiune, oțel, rupere, sarcină, bară, grindă, coeficient de siguranță, cât ține o bară, cedează
+## Pe scurt
+O forță care trage o bară produce în ea un efort unitar: forța împărțită la secțiune. Bara se lungește. Cât timp deformația este mică, efortul este proporțional cu deformația: legea lui Hooke.
+## Definiții
+Efortul unitar este forța interioară pe unitatea de suprafață, în pascali.
+Deformația specifică este alungirea împărțită la lungimea inițială; nu are unitate.
+Modulul de elasticitate arată cât de rigid este un material.
+Limita de curgere este efortul de la care deformația nu mai dispare complet.
+Coeficientul de siguranță este raportul dintre efortul la care materialul cedează și efortul admis.
+## Formule
+σ = F/A
+ε = ΔL/L
+σ = E·ε
+ΔL = F·L/(E·A)
+Oțel: E ≈ 210 GPa; aluminiu: E ≈ 70 GPa
+## Exemplu rezolvat
+O bară de oțel de 2 m, cu secțiunea de 100 mm², este trasă cu 21 kN. Cât se lungește?
+σ = 21.000/100 = 210 MPa.
+ε = 210/210.000 = 0,001.
+ΔL = 0,001 · 2.000 mm = 2 mm.
+## Greșeli frecvente
+1 MPa = 1 N/mm²; amestecul de metri cu milimetri este greșeala cea mai des întâlnită.
+Un material rigid nu este neapărat și rezistent: rigiditatea ține de E, rezistența de efortul maxim.
+## Întrebări
+? Ce este efortul unitar?
++ forța pe unitatea de suprafață
+- forța înmulțită cu lungimea
+- alungirea barei
+= σ = F/A.
+? O forță de 10 kN acționează pe 50 mm². Cât este efortul?
++ 200 MPa
+- 500 MPa
+- 20 MPa
+= 10.000/50 = 200 N/mm².
+? Ce arată modulul de elasticitate?
++ rigiditatea materialului
+- culoarea
+- densitatea
+= Oțelul este de trei ori mai rigid decât aluminiul.
+? Până unde este valabilă legea lui Hooke?
++ în domeniul elastic, la deformații mici
+- până la rupere
+- doar pentru lemn
+= Dincolo de el apar deformații permanente.
+? Dublezi secțiunea barei. Alungirea devine...
++ de două ori mai mică
+- de două ori mai mare
+- aceeași
+= A este la numitor.
+# Circuite: divizorul de tensiune și circuitul RC
+@cuvinte electronică, electrotehnică, Kirchhoff, condensator, rezistor, constantă de timp, filtru, încărcare condensator, Arduino, senzor, tensiune, noduri, ochiuri
+## Pe scurt
+Două legi rezolvă orice circuit simplu: curenții care intră într-un nod sunt egali cu cei care ies, iar suma tensiunilor pe un ochi închis este zero. Divizorul de tensiune și circuitul RC sunt cele mai folosite aplicații.
+## Definiții
+Prima lege a lui Kirchhoff: suma algebrică a curenților dintr-un nod este zero.
+A doua lege a lui Kirchhoff: suma algebrică a tensiunilor dintr-un ochi este zero.
+Condensatorul înmagazinează sarcină electrică; capacitatea se măsoară în farazi.
+Constanta de timp este timpul în care condensatorul ajunge la circa 63% din tensiunea finală.
+## Formule
+Divizor: U2 = U · R2/(R1 + R2)
+Constanta de timp: τ = R·C
+Încărcare: u(t) = U · (1 - e^(-t/τ))
+După 5τ condensatorul este practic încărcat (peste 99%)
+## Exemplu rezolvat
+Un senzor dă 5 V, dar placa acceptă cel mult 3,3 V. Alegem R1 = 1 kΩ și R2 = 2 kΩ.
+U2 = 5 · 2/(1 + 2) = 3,33 V. Este la limită, deci alegem R1 = 2,2 kΩ și R2 = 3,3 kΩ: U2 = 5 · 3,3/5,5 = 3 V.
+## Greșeli frecvente
+Divizorul nu este o sursă de alimentare: tensiunea scade dacă legi un consumator la ieșire.
+Condensatorul electrolitic are polaritate; montat invers se poate distruge.
+## Întrebări
+? Ce spune prima lege a lui Kirchhoff?
++ curenții care intră în nod sunt egali cu cei care ies
+- tensiunea este mereu constantă
+- rezistențele se adună
+= Este conservarea sarcinii electrice.
+? R1 = R2. Cât este tensiunea la ieșirea divizorului?
++ jumătate din tensiunea de intrare
+- dublul ei
+- zero
+= R2/(R1 + R2) = 1/2.
+? R = 10 kΩ, C = 100 µF. Cât este constanta de timp?
++ 1 s
+- 10 s
+- 0,1 s
+= 10^4 · 10^-4 = 1.
+? După o constantă de timp, condensatorul este încărcat la circa...
++ 63%
+- 50%
+- 100%
+= 1 - 1/e ≈ 0,632.
+? U = 12 V, R1 = 3 kΩ, R2 = 1 kΩ. Cât este U2?
++ 3 V
+- 4 V
+- 9 V
+= 12 · 1/4.
+# Sisteme de reglare automată
+@cuvinte automatică, feedback, buclă închisă, buclă deschisă, termostat, regulator, PID, control, robot, stabilitate, senzor, cum funcționează termostatul
+## Pe scurt
+Un sistem de reglare automată compară valoarea dorită cu valoarea măsurată și acționează ca să micșoreze diferența. Această întoarcere a informației se numește reacție sau feedback.
+## Definiții
+Referința este valoarea dorită; eroarea este diferența dintre referință și măsurare.
+Bucla deschisă acționează fără să măsoare rezultatul. Bucla închisă măsoară și corectează.
+Regulatorul PID combină trei corecții: proporțională cu eroarea, cu suma ei în timp și cu viteza ei de schimbare.
+Stabilitatea înseamnă că oscilațiile se sting, nu cresc.
+## Formule
+e(t) = r(t) - y(t)
+PID: u = Kp·e + Ki·∫e dt + Kd·de/dt
+## Exemplu rezolvat
+Un termostat este setat la 21 °C, iar în cameră sunt 18 °C.
+Eroarea este 21 - 18 = 3 °C, deci pornește încălzirea. Când eroarea ajunge la zero, o oprește. Este buclă închisă, pentru că măsoară temperatura.
+Un prăjitor de pâine cu cronometru este buclă deschisă: nu măsoară cât de rumenă este pâinea.
+## Greșeli frecvente
+O corecție proporțională prea mare nu face sistemul mai bun, ci îl face să oscileze.
+Doar componenta proporțională lasă de obicei o eroare rămasă; componenta integrală o elimină.
+## Întrebări
+? Ce este eroarea într-un sistem de reglare?
++ diferența dintre valoarea dorită și cea măsurată
+- o defecțiune
+- viteza motorului
+= e = r - y.
+? Care este buclă închisă?
++ termostatul care măsoară temperatura
+- prăjitorul cu cronometru
+- un bec cu întrerupător
+= Măsoară rezultatul și corectează.
+? Ce componentă PID elimină eroarea rămasă?
++ integrala
+- derivata
+- niciuna
+= Adună eroarea în timp.
+? Ce se întâmplă cu o amplificare proporțională prea mare?
++ sistemul oscilează
+- sistemul se oprește
+- eroarea dispare imediat
+= Reacția depășește mereu ținta.
+? Referința este 50, măsurarea 46. Cât este eroarea?
++ 4
+- -4
+- 96
+= 50 - 46.

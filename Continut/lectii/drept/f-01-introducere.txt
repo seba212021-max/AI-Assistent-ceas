@@ -1,0 +1,133 @@
+@materie Drept
+@clasa Facultate
+@capitol Teoria generală a dreptului
+# Norma juridică și izvoarele dreptului
+@cuvinte lege, legi, ordonanță, hotărâre de guvern, constituție, ierarhia legilor, sancțiune, ipoteză, dispoziție, drept public, drept privat, ce este o lege organică, regulă de drept, jurist
+## Pe scurt
+Norma juridică este o regulă generală și obligatorie, garantată de stat. Izvoarele dreptului sunt formele în care apar aceste reguli. În România, Constituția este deasupra tuturor celorlalte acte normative interne.
+## Definiții
+Norma juridică are de obicei trei părți: ipoteza (când se aplică), dispoziția (ce trebuie făcut), sancțiunea (ce urmează dacă nu este respectată).
+Legea constituțională revizuiește Constituția.
+Legea organică reglementează domeniile importante enumerate de Constituție și cere votul majorității membrilor fiecărei Camere.
+Legea ordinară se adoptă cu votul majorității membrilor prezenți.
+Dreptul public privește raporturile în care statul acționează ca autoritate; dreptul privat, raporturile dintre persoane egale.
+## Exemplu rezolvat
+„Cel care cauzează altuia un prejudiciu, cu vinovăție, trebuie să îl repare.”
+Ipoteza: cineva cauzează un prejudiciu cu vinovăție. Dispoziția: trebuie să îl repare. Sancțiunea: poate fi obligat de instanță să plătească despăgubiri.
+## Greșeli frecvente
+O hotărâre de guvern nu poate schimba o lege: ea organizează executarea legii.
+Normele morale nu sunt norme juridice, chiar dacă uneori spun același lucru.
+Legea nouă nu se aplică, de regulă, faptelor din trecut; excepția este legea penală sau contravențională mai favorabilă.
+## Întrebări
+? Care act are forța juridică cea mai mare în dreptul intern?
++ Constituția
+- hotărârea de guvern
+- ordinul de ministru
+= Toate celelalte trebuie să o respecte.
+? Ce parte a normei arată când se aplică?
++ ipoteza
+- sancțiunea
+- dispoziția
+= Dispoziția arată conduita cerută.
+? Ce vot cere legea organică?
++ majoritatea membrilor fiecărei Camere
+- unanimitate
+- votul președintelui
+= Legea ordinară cere majoritatea celor prezenți.
+? Contractul de vânzare dintre două persoane ține de dreptul...
++ privat
+- penal
+- constituțional
+= Părțile sunt egale.
+? Se aplică legea nouă faptelor din trecut?
++ de regulă nu, cu excepția legii penale sau contravenționale mai favorabile
+- da, mereu
+- doar dacă vrea poliția
+= Principiul este neretroactivitatea, prevăzut în Constituție.
+# Persoana, capacitatea și contractul
+@cuvinte minor, major, 18 ani, 14 ani, tutore, semnătură, contract, obligație, ofertă, acceptare, nulitate, drept civil, pot semna un contract, persoană juridică, firmă, vânzare
+## Pe scurt
+Orice om are drepturi și obligații de la naștere; aceasta este capacitatea de folosință. Capacitatea de exercițiu deplină, adică puterea de a încheia singur acte juridice, începe de regulă la 18 ani. Contractul este acordul de voință din care se nasc obligații.
+## Definiții
+Persoana fizică este omul, privit individual. Persoana juridică este o organizație cu patrimoniu propriu, de exemplu o societate.
+Capacitatea de exercițiu restrânsă o are minorul între 14 și 18 ani: încheie singur actele mici, iar pe cele importante cu încuviințare.
+Contractul este acordul de voință dintre două sau mai multe persoane.
+Nulitatea este sancțiunea care desființează un act încheiat cu încălcarea legii.
+## Formule
+Condiții esențiale ale contractului: capacitatea de a contracta + consimțământul + obiect determinat și licit + cauză licită și morală
+## Exemplu rezolvat
+Un elev de 15 ani cumpără un caiet și vrea apoi să vândă un teren moștenit.
+Cumpărarea caietului este un act curent, de mică valoare: îl poate face singur.
+Vânzarea terenului este un act important: are nevoie de încuviințarea ocrotitorului legal și de autorizarea instanței.
+## Greșeli frecvente
+Un contract poate fi valabil și fără hârtie; forma scrisă este cerută doar pentru unele contracte.
+Consimțământul obținut prin înșelăciune sau amenințare este viciat, iar actul poate fi anulat.
+Informația este generală; pentru o situație reală se întreabă un avocat.
+## Întrebări
+? De la ce vârstă ai, de regulă, capacitate de exercițiu deplină?
++ 18 ani
+- 14 ani
+- 21 de ani
+= Există excepții, de exemplu minorul căsătorit.
+? Ce este contractul?
++ un acord de voință din care se nasc obligații
+- orice hârtie cu ștampilă
+- o hotărâre a primăriei
+= Hârtia este doar dovada, în multe cazuri.
+? Ce este o societate comercială?
++ o persoană juridică
+- o persoană fizică
+- o instanță
+= Are patrimoniu propriu.
+? Ce se întâmplă cu actul încheiat cu încălcarea legii?
++ poate fi lovit de nulitate
+- rămâne mereu valabil
+- devine lege
+= Efectele lui se desființează.
+? Un om este amenințat ca să semneze. Consimțământul este...
++ viciat
+- valabil
+- inutil
+= Violența este un viciu de consimțământ.
+# Infracțiunea și răspunderea penală
+@cuvinte penal, contravenție, amendă, închisoare, legitimă apărare, vinovăție, intenție, culpă, prezumția de nevinovăție, tentativă, delict, crimă, furt, răspund penal, vârsta răspunderii penale
+## Pe scurt
+Infracțiunea este fapta prevăzută de legea penală, săvârșită cu vinovăție, nejustificată și imputabilă celui care a făcut-o. Doar un judecător poate stabili că cineva este vinovat. Până la o hotărâre definitivă, persoana este considerată nevinovată.
+## Definiții
+Intenția înseamnă că autorul prevede rezultatul și îl urmărește sau îl acceptă.
+Culpa înseamnă că rezultatul s-a produs din ușurință sau neglijență.
+Contravenția este o faptă mai puțin gravă, sancționată de obicei cu amendă sau avertisment.
+Legitima apărare este apărarea necesară și proporțională împotriva unui atac material, direct, imediat și injust.
+## Exemplu rezolvat
+Un șofer trece pe roșu din neatenție și rănește un pieton.
+Nu a vrut rezultatul, deci nu este intenție. A fost neglijent, deci este culpă: vătămare corporală din culpă, dacă sunt îndeplinite și celelalte condiții ale legii.
+## Greșeli frecvente
+Amenda contravențională nu este același lucru cu amenda penală și nu apare în cazier.
+Răzbunarea de după un atac nu este legitimă apărare: atacul trebuie să fie în desfășurare sau iminent.
+Sub 14 ani nu se răspunde penal; între 14 și 16 ani se răspunde doar dacă se dovedește discernământul.
+## Întrebări
+? Ce înseamnă prezumția de nevinovăție?
++ ești considerat nevinovat până la o hotărâre definitivă
+- nu poți fi cercetat
+- trebuie să îți dovedești nevinovăția
+= Vinovăția trebuie dovedită de acuzare.
+? Neglijența este o formă de...
++ culpă
+- intenție
+- legitimă apărare
+= Autorul nu a urmărit rezultatul.
+? Ce faptă este, de regulă, mai puțin gravă?
++ contravenția
+- infracțiunea
+- omorul
+= Se sancționează cel mai des cu amendă.
+? Lovești pe cineva la o oră după ce te-a atacat. Este legitimă apărare?
++ nu, atacul s-a terminat
+- da, mereu
+- da, dacă e mai puternic
+= Lipsește caracterul imediat.
+? De la ce vârstă răspunzi penal în toate cazurile, dacă ai discernământ prezumat?
++ 16 ani
+- 12 ani
+- 21 de ani
+= Între 14 și 16 ani discernământul trebuie dovedit.

@@ -151,7 +151,7 @@ Ampermetrul se leagă în serie, voltmetrul în paralel.
 - nu contează
 = Măsoară tensiunea dintre două puncte.
 # Electromagnetism și inducție
-@cuvinte câmp magnetic, inducție electromagnetică, Faraday, Lenz, forța electromagnetică, forța Lorentz, transformator, curent alternativ, tesla, flux magnetic, bobină, generator, magnet, busolă, dinam, motor electric, cum se produce curentul
+@cuvinte câmp magnetic, inducție electromagnetică, Faraday, Lenz, forța electromagnetică, forța Lorentz, transformator, curent alternativ, tesla, flux magnetic, bobină, generator, magnet, busolă, dinam, motor electric, cum se produce curentul, spire, tensiune alternativă
 ## Pe scurt
 Un curent electric creează în jurul lui câmp magnetic. Invers, un flux magnetic variabil produce tensiune electrică: aceasta este inducția electromagnetică. Pe ea se bazează generatoarele și transformatoarele.
 ## Definiții

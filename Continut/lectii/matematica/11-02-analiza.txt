@@ -142,7 +142,7 @@ Schimbarea semnului garantează o rădăcină doar dacă funcția este continuă
 - monotonia
 = Pentru funcții continue pe interval închis și mărginit.
 # Derivata
-@cuvinte derivabilitate, tangentă la grafic, formule de derivare, derivate, funcție compusă, derivarea produsului, derivarea câtului, viteză, derivez, tabel, regula produsului, câtului, lanțului, tangentă, pantă, f prim, viteză de variație, derivabilă, sin cos ln, derivata lui x la pătrat
+@cuvinte derivabilitate, tangentă la grafic, formule de derivare, derivate, funcție compusă, derivarea produsului, derivarea câtului, viteză, derivez, tabel, regula produsului, câtului, lanțului, tangentă, pantă, f prim, viteză de variație, derivabilă, sin cos ln, derivata lui x la pătrat, derivata lui sinus, derivata lui cosinus, derivata lui sin x, derivata unei funcții, reguli de derivare, tabel de derivate
 ## Pe scurt
 Derivata lui f în x0 este limita raportului (f(x) - f(x0))/(x - x0) când x → x0. Geometric, este panta tangentei la grafic. Fizic, este viteza de variație.
 ## Definiții

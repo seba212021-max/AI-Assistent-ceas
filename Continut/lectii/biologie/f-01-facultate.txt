@@ -1,0 +1,92 @@
+@materie Biologie
+@clasa Facultate
+@capitol Biochimie și biologie moleculară
+# Enzimele și viteza reacțiilor din celulă
+@cuvinte enzimă, substrat, situs activ, Michaelis-Menten, inhibitor, catalizator, amilază, pepsină, pH optim, temperatură optimă, lactază, intoleranță la lactoză, denaturare
+## Pe scurt
+Enzimele sunt catalizatori biologici, aproape toate proteine. Ele scad energia de activare, deci reacțiile din celulă au loc repede la temperatura corpului. Fiecare enzimă lucrează cu anumite substraturi și are un pH și o temperatură potrivite.
+## Definiții
+Substratul este substanța asupra căreia acționează enzima.
+Situsul activ este locul din enzimă unde se leagă substratul.
+Inhibitorul competitiv ocupă situsul activ în locul substratului.
+Denaturarea este pierderea formei proteinei, prin căldură sau pH nepotrivit.
+## Formule
+E + S ⇌ ES → E + P
+Michaelis-Menten: v = Vmax·[S]/(Km + [S])
+Km = concentrația de substrat la care v = Vmax/2
+## Exemplu rezolvat
+O enzimă are Vmax = 100 µmol/min și Km = 2 mM. Ce viteză are la [S] = 6 mM?
+v = 100 · 6/(2 + 6) = 75 µmol/min.
+## Greșeli frecvente
+Enzima nu se consumă și nu schimbă echilibrul reacției, doar îl atinge mai repede.
+Km mic înseamnă afinitate mare pentru substrat, nu invers.
+## Întrebări
+? Ce fac enzimele?
++ scad energia de activare
+- cresc temperatura
+- schimbă echilibrul reacției
+= De aceea reacția merge mai repede.
+? [S] = Km. Cât este viteza?
++ jumătate din Vmax
+- Vmax
+- zero
+= Aceasta este definiția lui Km.
+? Unde se leagă inhibitorul competitiv?
++ în situsul activ
+- pe ADN
+- pe membrană
+= Concurează cu substratul.
+? De ce nu mai lucrează o enzimă fiartă?
++ se denaturează
+- se dizolvă
+- se transformă în zahăr
+= Își pierde forma, deci și situsul activ.
+? Lipsa cărei enzime dă intoleranța la lactoză?
++ lactaza
+- pepsina
+- amilaza
+= Lactaza descompune lactoza.
+# Tehnici de biologie moleculară: PCR și editarea genelor
+@cuvinte PCR, CRISPR, test COVID, ADN, secvențiere, modificare genetică, OMG, clonare, primeri, polimerază, amprentă genetică, inginerie genetică, editare genetică
+## Pe scurt
+PCR copiază un fragment de ADN de milioane de ori în câteva ore. CRISPR taie ADN-ul într-un loc ales și permite modificarea unei gene. Ambele folosesc unelte luate din bacterii.
+## Definiții
+Primerii sunt bucăți scurte de ADN care marchează începutul și sfârșitul fragmentului copiat.
+Taq polimeraza este o enzimă rezistentă la căldură, provenită dintr-o bacterie din izvoare fierbinți.
+CRISPR-Cas9 folosește un ARN ghid care conduce enzima Cas9 la secvența dorită.
+Secvențierea este citirea ordinii bazelor din ADN.
+## Formule
+Copii după n cicluri PCR ≈ N0 · 2^n
+Un ciclu: denaturare (circa 95 °C) → atașarea primerilor (circa 55 °C) → copiere (circa 72 °C)
+## Exemplu rezolvat
+Pornim de la 10 molecule de ADN. Câte sunt după 20 de cicluri ideale?
+2^20 ≈ 1.048.576, deci aproximativ 10,5 milioane de copii.
+## Greșeli frecvente
+PCR nu citește ADN-ul, ci îl copiază; citirea este secvențierea.
+CRISPR poate tăia și în locuri nedorite, de aceea folosirea la oameni este strict reglementată.
+## Întrebări
+? Ce face PCR?
++ copiază un fragment de ADN
+- distruge bacteriile
+- fabrică proteine
+= Numărul de copii se dublează la fiecare ciclu.
+? De ce este nevoie de o polimerază rezistentă la căldură?
++ la fiecare ciclu proba este încălzită la circa 95 °C
+- ca să schimbe culoarea
+- ca să fie mai ieftină
+= O enzimă obișnuită s-ar denatura.
+? Câte copii obții din 1 moleculă după 5 cicluri ideale?
++ 32
+- 10
+- 5
+= 2^5.
+? Ce conduce Cas9 la locul potrivit?
++ un ARN ghid
+- un primer de ADN
+- lumina
+= ARN-ul se potrivește cu secvența țintă.
+? Cum se numește citirea ordinii bazelor?
++ secvențiere
+- denaturare
+- clonare
+= Este diferită de copiere.

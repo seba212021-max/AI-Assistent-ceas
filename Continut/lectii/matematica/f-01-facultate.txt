@@ -1,0 +1,140 @@
+@materie Matematică
+@clasa Facultate
+@capitol Algebră liniară și analiză
+# Spații vectoriale, bază și dimensiune
+@cuvinte algebră liniară, vectori liniar independenți, combinație liniară, subspațiu, rang, bază, dimensiune, sistem de generatori, coordonate, spațiu vectorial
+## Pe scurt
+Un spațiu vectorial este o mulțime în care poți aduna elementele și le poți înmulți cu numere, după regulile obișnuite. O bază este un set minim de vectori din care îi obții pe toți; numărul lor este dimensiunea.
+## Definiții
+Combinația liniară a vectorilor v1, ..., vk este a1·v1 + ... + ak·vk.
+Vectorii sunt liniar independenți dacă doar combinația cu toți coeficienții zero dă vectorul nul.
+Baza este un set de vectori liniar independenți care generează întreg spațiul.
+Rangul unei matrice este numărul maxim de linii liniar independente.
+## Formule
+dim(Rⁿ) = n
+n vectori din Rⁿ formează bază ⇔ determinantul lor ≠ 0
+dim(nucleu) + rang = numărul de coloane
+## Exemplu rezolvat
+Formează (1, 2) și (3, 5) o bază în R²?
+Determinantul este 1·5 - 2·3 = -1 ≠ 0, deci da.
+Scriem (4, 7) în această bază: a + 3b = 4 și 2a + 5b = 7. Rezultă b = 1, a = 1.
+## Greșeli frecvente
+Un spațiu are o infinitate de baze, dar toate au același număr de vectori.
+Orice set care conține vectorul nul este liniar dependent.
+## Întrebări
+? Ce este dimensiunea unui spațiu vectorial?
++ numărul de vectori dintr-o bază
+- numărul total de vectori
+- lungimea unui vector
+= Este același pentru orice bază.
+? Sunt (1, 2) și (2, 4) liniar independenți?
++ nu
+- da
+- depinde de axă
+= Al doilea este dublul primului.
+? Determinantul a trei vectori din R³ este 0. Formează o bază?
++ nu
+- da
+- doar dacă sunt perpendiculari
+= Sunt liniar dependenți.
+? Ce dimensiune are R⁴?
++ 4
+- 3
+- 16
+= Baza canonică are 4 vectori.
+? O matrice cu 5 coloane are rangul 3. Ce dimensiune are nucleul?
++ 2
+- 3
+- 8
+= 5 - 3.
+# Valori proprii și vectori proprii
+@cuvinte eigenvalue, valoare proprie, vector propriu, polinom caracteristic, diagonalizare, matrice, urmă, determinant, PageRank, transformare liniară
+## Pe scurt
+Un vector propriu al unei matrice nu își schimbă direcția când îl înmulțești cu ea, ci doar se lungește sau se scurtează. Factorul este valoarea proprie.
+## Definiții
+λ este valoare proprie a matricei A dacă există v ≠ 0 cu A·v = λ·v; v este vectorul propriu.
+Polinomul caracteristic este det(A - λI).
+Matricea este diagonalizabilă dacă are o bază formată din vectori proprii.
+## Formule
+det(A - λI) = 0
+Pentru 2×2: λ² - (urma)·λ + det A = 0
+Suma valorilor proprii = urma; produsul lor = determinantul
+## Exemplu rezolvat
+A = (2 1; 1 2). Urma este 4, determinantul este 3.
+λ² - 4λ + 3 = 0, deci λ = 1 și λ = 3.
+Pentru λ = 3: -x + y = 0, deci v = (1, 1). Verificare: A·(1, 1) = (3, 3).
+## Greșeli frecvente
+Vectorul nul nu este vector propriu, dar valoarea proprie poate fi 0.
+Orice multiplu nenul al unui vector propriu este tot vector propriu.
+## Întrebări
+? Ce relație definește valoarea proprie?
++ A·v = λ·v, cu v nenul
+- A + v = λ
+- A·λ = v²
+= Direcția lui v se păstrează.
+? Matricea diagonală (5 0; 0 7) are valorile proprii...
++ 5 și 7
+- 12 și 35
+- 0 și 0
+= Sunt chiar elementele de pe diagonală.
+? Urma este 5, determinantul este 6. Valorile proprii sunt...
++ 2 și 3
+- 1 și 6
+- 5 și 6
+= Suma 5, produsul 6.
+? O valoare proprie este 0. Ce știi despre matrice?
++ nu este inversabilă
+- este matricea unitate
+- are doar zerouri
+= Determinantul este produsul valorilor proprii.
+? Poate fi vectorul nul vector propriu?
++ nu
+- da
+- doar în R²
+= Definiția îl exclude.
+# Serii numerice și dezvoltarea Taylor
+@cuvinte serie, serie geometrică, convergență, serie Taylor, Maclaurin, serie armonică, aproximare, criteriul raportului, cum calculează calculatorul sinusul, e la x
+## Pe scurt
+O serie este o sumă cu o infinitate de termeni. Dacă sumele parțiale se apropie de un număr, seria converge. Seria Taylor scrie o funcție ca sumă de puteri și permite calculul aproximativ.
+## Definiții
+Suma parțială de ordin n este suma primilor n termeni.
+Seria convergentă are limita sumelor parțiale finită; altfel este divergentă.
+Seria Maclaurin este seria Taylor în jurul lui 0.
+## Formule
+Seria geometrică: 1 + q + q² + ... = 1/(1 - q), pentru |q| < 1
+e^x = 1 + x + x²/2! + x³/3! + ...
+sin x = x - x³/3! + x⁵/5! - ...
+cos x = 1 - x²/2! + x⁴/4! - ...
+Criteriul raportului: dacă lim |a(n+1)/a(n)| < 1, seria converge
+## Exemplu rezolvat
+Aproximăm sin 0,1 (radiani).
+0,1 - 0,001/6 = 0,1 - 0,0001667 ≈ 0,0998333. Valoarea exactă este 0,0998334...
+## Greșeli frecvente
+Termenii care tind la 0 nu garantează convergența: seria armonică 1 + 1/2 + 1/3 + ... este divergentă.
+În formulele Taylor pentru sinus și cosinus, unghiul este în radiani.
+## Întrebări
+? Cât este 1 + 1/2 + 1/4 + 1/8 + ...?
++ 2
+- infinit
+- 1
+= 1/(1 - 1/2).
+? Seria 1 + 1/2 + 1/3 + 1/4 + ... este...
++ divergentă
+- convergentă la 2
+- convergentă la e
+= Este seria armonică.
+? Care este începutul seriei pentru e^x?
++ 1 + x + x²/2
+- x - x³/6
+- 1 - x²/2
+= Celelalte sunt pentru sinus și cosinus.
+? Când converge seria geometrică de rație q?
++ când |q| < 1
+- mereu
+- când q > 1
+= Altfel termenii nu tind la 0.
+? Ce unitate are x în seria lui sin x?
++ radiani
+- grade
+- metri
+= Formula este dedusă pentru radiani.

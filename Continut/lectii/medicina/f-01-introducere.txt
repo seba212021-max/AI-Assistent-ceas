@@ -1,0 +1,140 @@
+@materie Medicină
+@clasa Facultate
+@capitol Noțiuni introductive
+# Homeostazia și semnele vitale
+@cuvinte temperatura corpului, puls, tensiune, tensiune arterială, febră, saturație, feedback negativ, echilibru intern, frecvență respiratorie, semne vitale normale, cât e tensiunea normală, câte bătăi pe minut
+## Pe scurt
+Homeostazia este menținerea constantă a mediului intern: temperatură, glicemie, pH, tensiune. Corpul o realizează mai ales prin feedback negativ: o abatere declanșează o reacție care o corectează. Semnele vitale arată rapid dacă echilibrul este păstrat.
+## Definiții
+Mediul intern este lichidul din jurul celulelor, sângele și limfa.
+Feedbackul negativ este reacția care se opune schimbării inițiale.
+Feedbackul pozitiv este reacția care amplifică schimbarea, de exemplu contracțiile la naștere.
+Semnele vitale sunt temperatura, pulsul, frecvența respiratorie și tensiunea arterială; se adaugă des saturația de oxigen.
+## Formule
+Valori obișnuite la adultul în repaus: puls 60-100 bătăi/min; respirații 12-20/min; temperatură în jur de 36,5-37,5 °C
+Tensiunea medie ≈ diastolica + (sistolica - diastolica)/3
+## Exemplu rezolvat
+Tensiunea este 120/80 mmHg. Care este tensiunea medie?
+80 + (120 - 80)/3 = 80 + 13,3 ≈ 93 mmHg.
+## Greșeli frecvente
+O singură valoare mare a tensiunii nu înseamnă hipertensiune: diagnosticul cere măsurători repetate și un medic.
+Febra este o reacție reglată de creier, nu o defecțiune a termoreglării.
+## Întrebări
+? Ce face feedbackul negativ?
++ se opune abaterii
+- amplifică abaterea
+- oprește metabolismul
+= De exemplu transpirația când corpul se încălzește.
+? Ce puls este obișnuit la un adult în repaus?
++ 60-100 bătăi pe minut
+- 20-40 bătăi pe minut
+- 120-160 bătăi pe minut
+= Sportivii pot avea valori mai mici.
+? Care exemplu este feedback pozitiv?
++ contracțiile uterului la naștere
+- scăderea glicemiei de către insulină
+- transpirația
+= Fiecare contracție o stimulează pe următoarea.
+? Tensiunea este 110/70. Cât este aproximativ tensiunea medie?
++ 83 mmHg
+- 90 mmHg
+- 110 mmHg
+= 70 + 40/3 ≈ 83.
+? Care nu este un semn vital clasic?
++ înălțimea
+- pulsul
+- temperatura
+= Înălțimea nu arată starea de moment.
+# Bacterii, virusuri și antibiotice
+@cuvinte infecție, microbi, bacterie, virus, antibiotic, rezistență la antibiotice, vaccin, gripă, răceală, de ce nu iau antibiotic la răceală, cum se înmulțesc bacteriile, imunizare, antiviral
+## Pe scurt
+Bacteriile sunt celule vii, care se înmulțesc singure prin diviziune. Virusurile nu sunt celule: au material genetic într-un înveliș și se înmulțesc doar în celulele altui organism. Antibioticele acționează asupra bacteriilor, nu asupra virusurilor.
+## Definiții
+Bacteria este un organism format dintr-o singură celulă, fără nucleu delimitat.
+Virusul este un agent infecțios care folosește celula gazdă pentru a se multiplica.
+Antibioticul este o substanță care omoară bacteriile sau le oprește înmulțirea.
+Rezistența la antibiotice apare când bacteriile supraviețuiesc unui medicament care înainte le distrugea.
+Vaccinul antrenează sistemul imunitar, fără să producă boala.
+## Formule
+Creșterea bacteriilor în condiții ideale: N = N0 · 2^(t/T), unde T este timpul de dublare
+## Exemplu rezolvat
+O cultură de 1.000 de bacterii se dublează la 20 de minute. Câte sunt după 2 ore?
+2 ore înseamnă 6 dublări: 1.000 · 2^6 = 64.000.
+## Greșeli frecvente
+Antibioticele nu tratează răceala sau gripa, care sunt date de virusuri.
+Oprirea tratamentului fără acordul medicului poate lăsa infecția nevindecată.
+Nu omul devine rezistent la antibiotic, ci bacteria.
+## Întrebări
+? De ce nu ajută antibioticele la gripă?
++ gripa este produsă de un virus
+- gripa trece singură într-o zi
+- bacteriile gripei sunt prea mari
+= Antibioticele țintesc structuri ale bacteriilor.
+? Cum se înmulțesc bacteriile?
++ prin diviziune
+- prin spori de ciuperci
+- numai în celule umane
+= O celulă dă două celule.
+? Ce are nevoie un virus ca să se multiplice?
++ de o celulă gazdă
+- doar de apă
+- de lumină
+= Nu are metabolism propriu.
+? Ce face un vaccin?
++ antrenează sistemul imunitar
+- omoară direct bacteriile
+- înlocuiește globulele roșii
+= Organismul învață să recunoască agentul infecțios.
+? 500 de bacterii se dublează la 30 de minute. Câte sunt după 1 oră și 30 de minute?
++ 4.000
+- 1.500
+- 2.000
+= Trei dublări: 500 · 8.
+# Primul ajutor: resuscitare și hemoragii
+@cuvinte 112, stop cardiac, RCP, compresii, masaj cardiac, defibrilator, DEA, sângerare, garou, leșin, înec cu mâncare, manevra Heimlich, accident, ce fac dacă nu respiră, prim ajutor
+## Pe scurt
+Dacă o persoană nu răspunde și nu respiră normal, suni la 112 și începi imediat compresiile toracice. Compresiile țin sângele în mișcare până vine ajutorul. Informația este orientativă și nu înlocuiește un curs de prim ajutor.
+## Definiții
+Stopul cardiac este oprirea circulației eficiente a sângelui.
+Resuscitarea cardiopulmonară înseamnă compresii toracice și, dacă știi să le faci, ventilații.
+Defibrilatorul automat (DEA) analizează ritmul inimii și spune cu voce ce trebuie făcut.
+Hemoragia este pierderea de sânge din vase.
+## Formule
+Compresii la adult: 100-120 pe minut, adâncime 5-6 cm
+Cu ventilații: 30 de compresii, apoi 2 ventilații
+## Exemplu rezolvat
+Un coleg cade, nu răspunde și nu respiră normal.
+1. Verifici că locul este sigur și îl strigi.
+2. Suni la 112, pe difuzor, și ceri un defibrilator.
+3. Apeși puternic și repede în mijlocul pieptului, 100-120 pe minut.
+4. Urmezi indicațiile dispecerului și ale defibrilatorului până vine ambulanța.
+## Greșeli frecvente
+Gâfâitul rar din primele minute nu este respirație normală: începi compresiile.
+Un obiect înfipt într-o rană nu se scoate; se apasă în jurul lui.
+La o sângerare mare, primul gest este apăsarea directă și fermă pe rană.
+## Întrebări
+? Ce număr suni la o urgență în România?
++ 112
+- 911
+- 0800
+= Este numărul unic din Uniunea Europeană.
+? Ce ritm au compresiile la adult?
++ 100-120 pe minut
+- 40-60 pe minut
+- 200 pe minut
+= Adâncimea este de 5-6 cm.
+? Ce faci întâi la o sângerare puternică?
++ apeși direct pe rană
+- dai apă de băut
+- aștepți să se oprească
+= Apăsarea reduce pierderea de sânge.
+? Persoana gâfâie rar și nu răspunde. Ce faci?
++ suni la 112 și începi compresiile
+- o lași să se odihnească
+- îi dai o pastilă
+= Gâfâitul rar poate fi semn de stop cardiac.
+? Ce face defibrilatorul automat?
++ analizează ritmul și îți dă instrucțiuni
+- măsoară febra
+- pompează aer
+= Dă șoc doar dacă ritmul o cere.

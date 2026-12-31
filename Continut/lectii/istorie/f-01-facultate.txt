@@ -1,0 +1,48 @@
+@materie Istorie
+@clasa Facultate
+@capitol Metoda istoricului
+# Izvoarele istorice și critica lor
+@cuvinte surse istorice, document, arheologie, cronică, izvor primar, izvor secundar, critica izvoarelor, falsuri, datare, carbon 14, Grigore Ureche, cum știm ce s-a întâmplat, dovezi, istoriografie
+## Pe scurt
+Istoricul nu a fost acolo: el reconstruiește trecutul din izvoare. Fiecare izvor este verificat: cine l-a făcut, când, de ce și dacă se potrivește cu altele.
+## Definiții
+Izvorul primar provine din epoca studiată sau de la un martor. Izvorul secundar este o lucrare scrisă ulterior, pe baza altor izvoare.
+Critica externă verifică dacă izvorul este autentic. Critica internă verifică dacă spune adevărul.
+Istoriografia este scrierea istoriei și studiul felului în care ea a fost scrisă.
+Datarea cu carbon-14 estimează vârsta materiei organice.
+## Formule
+Timpul de înjumătățire al carbonului-14: circa 5.730 de ani
+Metoda este utilă până la aproximativ 50.000 de ani
+## Exemplu rezolvat
+O cronică scrisă la curtea unui domn îl laudă pentru o victorie. Cum o folosești?
+Este izvor primar, dar autorul avea interes să laude. Compari cu relatarea adversarului, cu descoperirile arheologice și cu documentele administrative. Unde se potrivesc, informația este mai sigură.
+Un lemn păstrează un sfert din carbonul-14 inițial: au trecut 2 timpi de înjumătățire, circa 11.460 de ani.
+## Greșeli frecvente
+Un izvor primar nu este automat adevărat.
+Judecarea oamenilor din trecut doar după valorile de azi se numește anacronism și împiedică înțelegerea lor.
+## Întrebări
+? O scrisoare din 1859, despre Unire, este izvor...
++ primar
+- secundar
+- fals
+= Provine din epocă.
+? Ce verifică critica externă?
++ autenticitatea izvorului
+- frumusețea textului
+- numărul de pagini
+= Critica internă verifică adevărul celor spuse.
+? Un manual de istorie este, de obicei, izvor...
++ secundar
+- primar
+- arheologic
+= Se bazează pe alte lucrări.
+? Un os are jumătate din carbonul-14 inițial. Ce vârstă are?
++ circa 5.730 de ani
+- circa 1.000 de ani
+- circa 50.000 de ani
+= A trecut un timp de înjumătățire.
+? De ce compari mai multe izvoare?
++ fiecare autor poate avea interese și greșeli
+- pentru că legea o cere
+- ca textul să fie mai lung
+= Concordanța crește încrederea.
