@@ -1,0 +1,142 @@
+@materie Matematică
+@clasa V
+@capitol Operații cu numere naturale
+# Puteri cu exponent natural
+@cuvinte putere, exponent, bază, la pătrat, la cub, pătrat perfect, reguli de calcul cu puteri, ultima cifră, compararea puterilor
+## Pe scurt
+Puterea este o înmulțire repetată: aⁿ înseamnă a înmulțit cu el însuși de n ori. La înmulțirea puterilor cu aceeași bază se adună exponenții, la împărțire se scad.
+## Definiții
+Baza este numărul care se înmulțește, exponentul arată de câte ori.
+Pătratul perfect este pătratul unui număr natural: 0, 1, 4, 9, 16, 25, 36, 49.
+Orice număr nenul la puterea 0 este 1.
+## Formule
+aᵐ · aⁿ = aᵐ⁺ⁿ; aᵐ : aⁿ = aᵐ⁻ⁿ
+(aᵐ)ⁿ = aᵐ·ⁿ; (a · b)ⁿ = aⁿ · bⁿ
+## Exemplu rezolvat
+Care număr este mai mare: 2³⁰ sau 3²⁰?
+Le aduc la același exponent: 2³⁰ = (2³)¹⁰ = 8¹⁰ și 3²⁰ = (3²)¹⁰ = 9¹⁰.
+8 < 9, deci 2³⁰ < 3²⁰.
+## Greșeli frecvente
+2³ este 8, nu 6: nu se înmulțește baza cu exponentul.
+2³ + 2⁴ nu este 2⁷. Regula cu adunarea exponenților merge doar la înmulțire.
+Un pătrat perfect nu se termină niciodată în 2, 3, 7 sau 8.
+## Întrebări
+? Cât este 3⁴?
++ 81
+- 12
+- 64
+= 3·3·3·3.
+? 5⁷ · 5² este egal cu
++ 5⁹
+- 5¹⁴
+- 25⁹
+= Se adună exponenții.
+? (2³)² este egal cu
++ 64
+- 32
+- 36
+= 2⁶ = 64.
+? Care dintre numere poate fi pătrat perfect după ultima cifră?
++ 5476
+- 5478
+- 5472
+= 5476 = 74². Pătratele nu se termină în 2 sau 8.
+? Cât este 7⁰ + 7¹?
++ 8
+- 7
+- 14
+= 1 + 7.
+# Metode aritmetice de rezolvare a problemelor
+@cuvinte metoda figurativă, metoda mersului invers, falsa ipoteză, reducerea la unitate, metoda comparației, sumă și diferență, segmente, probleme cu capete și picioare
+## Pe scurt
+Multe probleme se rezolvă fără ecuații. Desenezi mărimile ca segmente, compari două situații, pleci de la rezultat înapoi sau presupui că toate obiectele sunt la fel și corectezi diferența.
+## Definiții
+Metoda figurativă: mărimile se desenează ca segmente, iar părțile egale se numără.
+Metoda mersului invers: se pornește de la rezultat și se face operația inversă fiecărui pas.
+Metoda falsei ipoteze: se presupune că toate obiectele sunt de un singur fel, apoi se corectează.
+Reducerea la unitate: se află întâi valoarea unui singur obiect.
+## Formule
+Numărul mic = (sumă − diferență) : 2
+Numărul mare = (sumă + diferență) : 2
+## Exemplu rezolvat
+Într-o curte sunt găini și iepuri: 14 capete și 38 de picioare. Câți iepuri sunt?
+Presupun că toate sunt găini: 14 · 2 = 28 de picioare.
+Lipsesc 38 − 28 = 10 picioare. Fiecare iepure aduce 2 în plus.
+10 : 2 = 5 iepuri și 9 găini. Verificare: 5·4 + 9·2 = 38.
+## Greșeli frecvente
+La mersul invers se schimbă și ordinea operațiilor, nu doar semnul lor.
+„De 3 ori mai mare” nu este același lucru cu „cu 3 mai mare”.
+Fără verificare în enunț, un rezultat greșit pare corect.
+## Întrebări
+? Suma a două numere este 30, diferența 6. Numărul mare este
++ 18
+- 12
+- 24
+= (30 + 6) : 2.
+? Mă gândesc la un număr, îl dublez, adun 5 și obțin 21. Numărul este
++ 8
+- 13
+- 16
+= (21 − 5) : 2.
+? 4 caiete costă 20 de lei. Cât costă 7 caiete?
++ 35 lei
+- 28 lei
+- 140 lei
+= Un caiet costă 5 lei.
+? La falsa ipoteză, primul pas este
++ presupun că toate obiectele sunt de același fel
+- pornesc de la rezultat
+- scriu o ecuație cu două necunoscute
+= Apoi se corectează diferența.
+? Un număr este de 4 ori mai mare decât altul, iar suma lor e 60. Numărul mic este
++ 12
+- 15
+- 20
+= Sunt 5 părți egale: 60 : 5.
+@capitol Elemente de geometrie
+# Punct, dreaptă, segment și unghi
+@cuvinte semidreaptă, plan, puncte coliniare, mijlocul segmentului, raportor, unghi ascuțit, unghi drept, unghi obtuz, simetrie, figuri congruente
+## Pe scurt
+Punctul nu are dimensiuni, dreapta este nemărginită în ambele sensuri, segmentul are două capete. Unghiul este format din două semidrepte cu aceeași origine și se măsoară în grade cu raportorul.
+## Definiții
+Punctele coliniare sunt pe aceeași dreaptă.
+Mijlocul unui segment îl împarte în două segmente de lungimi egale.
+Unghiul ascuțit are sub 90°, cel drept 90°, cel obtuz între 90° și 180°, cel alungit 180°.
+Două figuri sunt congruente dacă se suprapun exact.
+## Formule
+1° = 60′ (minute)
+AB + BC = AC, dacă B este între A și C
+## Exemplu rezolvat
+Punctele A, B, C sunt coliniare în această ordine, AB = 4 cm și AC = 10 cm. M este mijlocul lui BC. Cât este AM?
+BC = 10 − 4 = 6 cm, deci BM = 3 cm.
+AM = AB + BM = 4 + 3 = 7 cm.
+## Greșeli frecvente
+O dreaptă nu are lungime, doar segmentul are.
+Mărimea unghiului nu depinde de cât de lungi desenăm laturile.
+Raportorul se așază cu centrul în vârful unghiului, iar citirea începe de la 0.
+## Întrebări
+? Un unghi de 120° este
++ obtuz
+- ascuțit
+- alungit
+= Este între 90° și 180°.
+? Câte drepte trec prin două puncte diferite?
++ una singură
+- două
+- o infinitate
+= Două puncte diferite determină o dreaptă.
+? Câte minute are un unghi de 2°30′?
++ 150
+- 230
+- 90
+= 2·60 + 30.
+? Un segment de 9 cm are mijlocul la distanța de capete de
++ 4,5 cm
+- 3 cm
+- 9 cm
+= Jumătate din lungime.
+? Ce are semidreapta?
++ o origine și un singur sens
+- două capete
+- nicio margine
+= Se întinde la nesfârșit într-un sens.

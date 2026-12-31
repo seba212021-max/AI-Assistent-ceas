@@ -1,0 +1,91 @@
+@materie Medicină
+@clasa Facultate
+@capitol Imunologie și farmacologie
+# Sistemul imunitar și vaccinurile
+@cuvinte anticorpi, antigen, limfocite B, limfocite T, imunitate înnăscută, imunitate dobândită, alergie, boală autoimună, memorie imunitară, ser, inflamație, imunitate colectivă
+## Pe scurt
+Sistemul imunitar apără corpul în două etape: una rapidă și generală, alta mai lentă și țintită. Vaccinul antrenează a doua etapă fără să producă boala.
+## Definiții
+Antigenul este structura recunoscută ca străină. Anticorpul este proteina care se leagă de el, produsă de limfocitele B.
+Limfocitele T distrug celulele infectate și coordonează răspunsul.
+Imunitatea activă apare după boală sau vaccin; cea pasivă vine din anticorpi primiți, de exemplu prin ser.
+Alergia este un răspuns exagerat la ceva inofensiv.
+## Exemplu rezolvat
+De ce este al doilea contact cu un virus mai ușor decât primul?
+La primul contact răspunsul țintit are nevoie de câteva zile.
+Rămân celule cu memorie, care la al doilea contact produc rapid mulți anticorpi.
+## Greșeli frecvente
+Antibioticele nu acționează asupra virusurilor.
+Febra nu este boala, ci o parte a apărării; valorile foarte mari cer totuși medic.
+Serul acționează repede, dar protejează scurt; vaccinul acționează mai târziu, dar durabil.
+## Întrebări
+? Cine produce anticorpii?
++ limfocitele B transformate în plasmocite
+- globulele roșii
+- trombocitele
+= Sunt celule albe specializate.
+? Vaccinul dă imunitate
++ activă
+- pasivă
+- înnăscută
+= Corpul își face singur anticorpii.
+? Copilul primește anticorpi prin laptele mamei. Este imunitate
++ pasivă
+- activă
+- autoimună
+= Îi primește gata făcuți.
+? În bolile autoimune, corpul atacă
++ propriile țesuturi
+- doar bacteriile
+- numai alimentele
+= Exemplu: diabetul de tip 1.
+? Imunitatea colectivă protejează mai ales
++ persoanele care nu pot fi vaccinate
+- bacteriile
+- numai medicii
+= Agentul nu mai are prin cine să circule ușor.
+# Cum acționează medicamentele: doză, efect, risc
+@cuvinte farmacocinetică, absorbție, metabolizare, timp de înjumătățire, efect advers, interacțiune, contraindicație, prospect, substanță activă, generic, ficat, rinichi, doză toxică
+## Pe scurt
+Un medicament este absorbit, distribuit, transformat (mai ales în ficat) și eliminat (mai ales prin rinichi). Doza potrivită are efect fără să fie toxică. Doza se stabilește de medic sau farmacist.
+## Definiții
+Timpul de înjumătățire este timpul în care concentrația din sânge scade la jumătate.
+Substanța activă produce efectul; numele comercial poate fi diferit.
+Contraindicația este situația în care medicamentul nu se ia.
+Interacțiunea apare când două substanțe își schimbă una alteia efectul.
+## Formule
+C(t) = C₀ · (1/2)^(t/T½)
+## Exemplu rezolvat
+Un medicament are timpul de înjumătățire de 4 ore. Cât a rămas după 12 ore?
+12 : 4 = 3 înjumătățiri.
+(1/2)³ = 1/8, adică 12,5%.
+## Greșeli frecvente
+Două cutii cu nume diferite pot avea aceeași substanță activă: luate împreună dublează doza.
+„Natural” nu înseamnă fără risc.
+Antibioticul nu se oprește când te simți mai bine fără să întrebi medicul.
+## Întrebări
+? După doi timpi de înjumătățire rămâne
++ 25%
+- 50%
+- 0%
+= Jumătate din jumătate.
+? Organul care transformă cele mai multe medicamente este
++ ficatul
+- plămânul
+- splina
+= Apoi rinichii le elimină.
+? Ce verifici la două medicamente cu nume diferite?
++ substanța activă
+- culoarea
+- prețul
+= Pot conține același lucru.
+? Contraindicația arată
++ când nu se ia medicamentul
+- doza obișnuită
+- termenul de valabilitate
+= Se citește în prospect.
+? Cine stabilește doza unui medicament cu rețetă?
++ medicul
+- un prieten
+- internetul
+= Contează vârsta, greutatea și alte boli.

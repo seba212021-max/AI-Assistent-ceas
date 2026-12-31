@@ -1,0 +1,93 @@
+@materie Limba engleză
+@clasa VII
+@capitol Grammar
+# Present perfect: have done, for, since
+@cuvinte have, has, participiu trecut, already, yet, just, ever, never, gone been, experiență, rezultat, diferența dintre past simple și present perfect
+## Pe scurt
+Present perfect (have/has + forma a III-a) leagă trecutul de prezent: experiențe, acțiuni abia terminate sau începute în trecut și valabile și acum. Dacă spui când s-a întâmplat, folosești past simple.
+## Definiții
+For arată durata: for three years. Since arată momentul de început: since 2020.
+Already și just apar în propoziții afirmative, yet la sfârșitul întrebărilor și negațiilor.
+„Has gone” înseamnă că este încă plecat; „has been” că a fost și s-a întors.
+## Formule
+have/has + V3
+## Exemplu rezolvat
+Alege: „I (saw/have seen) that film yesterday.”
+„Yesterday” este un moment încheiat, deci past simple.
+I saw that film yesterday. Fără moment: I have seen that film.
+## Greșeli frecvente
+„I have seen him yesterday” este greșit.
+„I live here since 2020” este greșit; corect „I have lived here since 2020”.
+Forma a III-a nu este mereu cu -ed: go-went-gone, write-wrote-written.
+## Întrebări
+? She has lived here ... 2019.
++ since
+- for
+- from
+= Moment de început.
+? We ... our homework yet.
++ haven't finished
+- didn't finished
+- hasn't finished
+= Yet cu negație, plural.
+? Forma a III-a a lui „write” este
++ written
+- wrote
+- writed
+= Write, wrote, written.
+? I ... to London in 2022.
++ went
+- have gone
+- have been
+= Anul arată un moment încheiat.
+? „He has gone to the shop” înseamnă că
++ este încă plecat
+- s-a întors
+- nu a plecat
+= „Been” ar însemna că s-a întors.
+# Much, many, a few, a little și timpurile condiționale 0 și 1
+@cuvinte numărabil, nenumărabil, how much, how many, a lot of, if, will, propoziție condițională, unless, first conditional, zero conditional
+## Pe scurt
+Many și a few merg cu substantive numărabile, much și a little cu nenumărabile. În condiționala de tipul 1, după if se pune prezentul, iar în cealaltă parte will.
+## Definiții
+Numărabile: apples, books. Nenumărabile: water, money, information, advice.
+Condiționala 0 arată adevăruri: If you heat ice, it melts.
+Condiționala 1 arată o posibilitate reală în viitor: If it rains, we will stay home.
+Unless înseamnă „dacă nu”.
+## Formule
+If + present simple, will + verb
+## Exemplu rezolvat
+Corectează: „If it will rain, I take many money for a taxi.”
+După if nu se pune will: if it rains.
+Money este nenumărabil: a lot of money.
+If it rains, I will take a lot of money for a taxi.
+## Greșeli frecvente
+„Informations” și „advices” nu există; se spune „a piece of information”.
+„Few” înseamnă prea puțin, „a few” înseamnă câțiva, destui.
+„If I will have time” este greșit.
+## Întrebări
+? How ... milk do we need?
++ much
+- many
+- few
+= Laptele este nenumărabil.
+? If you study, you ... the test.
++ will pass
+- pass will
+- passed
+= Condiționala 1.
+? There are ... chairs left, enough for us.
++ a few
+- a little
+- much
+= Numărabil, sens pozitiv.
+? I won't go ... you come with me.
++ unless
+- if
+- because
+= „Dacă nu vii”.
+? Care substantiv este nenumărabil?
++ advice
+- coin
+- idea
+= A piece of advice.

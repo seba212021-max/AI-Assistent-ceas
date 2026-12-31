@@ -1,0 +1,101 @@
+@materie Istorie
+@clasa VI
+@capitol Evul Mediu și începutul epocii moderne
+# Feudalism, cruciade și catedrale
+@cuvinte cavaler, senior, vasal, feudă, castel, țărani, Carol cel Mare, Bizanț, islam, cruciadă, breaslă, gotic, romanic, ciuma neagră, universitate, Schisma
+## Pe scurt
+În Evul Mediu regii dădeau pământ nobililor, iar nobilii jurau credință și ajutor militar. Majoritatea oamenilor erau țărani. Biserica avea un rol foarte mare.
+## Definiții
+Vasalul primea o feudă și datora seniorului ajutor și sfat.
+Cruciadele au fost expediții militare pentru stăpânirea Țării Sfinte.
+Breasla era asociația meșteșugarilor de aceeași meserie.
+Stilul gotic are arcuri frânte, ferestre mari și vitralii; cel romanic are ziduri groase și arcuri rotunde.
+## Cronologie
+622: Hegira, începutul calendarului islamic
+800: Carol cel Mare este încoronat împărat
+1054: Marea Schismă, despărțirea Bisericii în catolică și ortodoxă
+1096: începe prima cruciadă
+1347-1351: ciuma neagră în Europa
+1453: turcii cuceresc Constantinopolul
+## Exemplu rezolvat
+De ce au crescut orașele după anul 1000?
+Agricultura dădea recolte mai bune, deci mai puțini oameni trebuiau să lucreze pământul.
+Comerțul și meșteșugurile s-au adunat lângă porturi, castele și drumuri.
+## Greșeli frecvente
+Nu orice nobil era cavaler și nu orice cavaler era bogat.
+Marea Schismă este din 1054; Reforma protestantă este din secolul al XVI-lea.
+Imperiul Bizantin este partea de răsărit a Imperiului Roman, nu un popor nou.
+## Întrebări
+? Ce primea vasalul de la senior?
++ o feudă
+- o coroană
+- o breaslă
+= De obicei pământ.
+? În 1054 a avut loc
++ Marea Schismă
+- prima cruciadă
+- căderea Constantinopolului
+= S-au despărțit Biserica de Apus și cea de Răsărit.
+? Arcurile frânte și vitraliile sunt tipice stilului
++ gotic
+- romanic
+- baroc
+= Notre-Dame din Paris este un exemplu.
+? Asociația meșteșugarilor se numea
++ breaslă
+- feudă
+- senat
+= Stabilea prețuri și calitatea.
+? Cine a cucerit Constantinopolul în 1453?
++ Mahomed al II-lea
+- Carol cel Mare
+- Saladin
+= Sultanul otoman.
+# Renașterea, tiparul și drumul spre America
+@cuvinte Columb, Magellan, Vasco da Gama, Leonardo da Vinci, Michelangelo, Gutenberg, tipar, umanism, America, Amerigo Vespucci, conchistadori, mirodenii, colonii, busolă, caravelă
+## Pe scurt
+Renașterea a început în Italia și a pus în centru omul și cultura antică. În aceeași epocă, portughezii și spaniolii au găsit drumuri noi pe ocean și au ajuns în America.
+## Definiții
+Umanismul este interesul pentru om, studiu și textele antice.
+Tiparul cu litere mobile a fost introdus în Europa de Gutenberg, în jurul anului 1450.
+Conchistadorii au cucerit imperiile aztec și incaș.
+## Cronologie
+circa 1450: tiparul lui Gutenberg
+1492: Columb ajunge în America
+1498: Vasco da Gama ajunge în India pe mare
+1519-1522: expediția începută de Magellan face înconjurul Pământului
+## Exemplu rezolvat
+De ce căutau europenii un drum nou spre India?
+Mirodeniile și mătasea erau scumpe, fiindcă treceau prin mulți intermediari.
+Drumurile din răsărit erau controlate de otomani și de negustorii italieni.
+Corăbii mai bune și busola făceau posibil drumul pe ocean.
+## Greșeli frecvente
+Columb a crezut că a ajuns în Asia; numele Americii vine de la Amerigo Vespucci.
+Magellan a murit pe drum, în Filipine; expediția a fost terminată de Elcano.
+Oamenii învățați știau deja că Pământul este rotund.
+## Întrebări
+? În ce an a ajuns Columb în America?
++ 1492
+- 1453
+- 1519
+= La 12 octombrie 1492.
+? Cine a pictat Mona Lisa?
++ Leonardo da Vinci
+- Michelangelo
+- Rafael
+= Se află la Luvru, la Paris.
+? Tiparul cu litere mobile a făcut ca
++ să apară mai multe cărți, mai ieftine
+- cărțile să fie scrise de mână
+- latina să dispară imediat
+= Ideile au circulat mai repede.
+? Cine a ajuns primul pe mare din Europa în India?
++ Vasco da Gama
+- Columb
+- Magellan
+= În 1498, ocolind Africa.
+? Expediția lui Magellan a dovedit că
++ se poate înconjura Pământul pe mare
+- America este parte din Asia
+- Africa nu are capăt
+= S-a întors un singur vas, în 1522.

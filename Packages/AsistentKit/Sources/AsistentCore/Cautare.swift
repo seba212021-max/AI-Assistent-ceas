@@ -31,6 +31,7 @@ public final class Cautare {
     static let pragAproape = 0.42, acoperireAproape = 0.58
     static let enciclopedie = 0.7   // lecția bate articolul la potriviri apropiate
     static let minimExact = 0.35   // cât din întrebare trebuie să se potrivească exact ca vecinii să conteze
+    static let gimnaziu = 0.96     // la subiecte predate de două ori, lecția de liceu e mai completă
     static let increderea = 0.9   // cât contează un cuvânt cu sens apropiat
     static let putereFundal = Float(1)
 
@@ -229,8 +230,10 @@ public final class Cautare {
     /// Primele pasaje după bm25: întâi cu toți termenii, apoi renunțând la cei mai comuni.
     private func candidati(_ p: Pachet, _ termeni: [Termen], cuVecini: [Termen], numite: [Int]) -> [Int] {
         var ids: [Int] = [], vazute = Set<Int>()
+        // pachetul de lecții e mic: liste mai lungi costă puțin și nu lasă pe dinafară lecția potrivită
+        let ori = p.enciclopedie ? 1 : 2
         func ruleaza(_ m: String, _ n: Int) {
-            try? p.sql.ruleaza("SELECT rowid FROM cauta WHERE cauta MATCH ? ORDER BY bm25(cauta, 6.0, 3.0, 1.0) LIMIT ?", [.text(m), .numar(n)]) {
+            try? p.sql.ruleaza("SELECT rowid FROM cauta WHERE cauta MATCH ? ORDER BY bm25(cauta, 6.0, 3.0, 1.0) LIMIT ?", [.text(m), .numar(n * ori)]) {
                 if vazute.insert($0.int(0)).inserted { ids.append($0.int(0)) }
                 return true
             }
@@ -256,13 +259,13 @@ public final class Cautare {
         let rari = termeni.sorted { $0.idf > $1.idf }
         ruleaza(rari.map(grup).joined(separator: " AND "), 25)
         if rari.count > 2 {   // fără câte unul dintre termeni, de la cel mai comun
-            for k in stride(from: rari.count - 1, through: 0, by: -1) where ids.count < 40 {
+            for k in stride(from: rari.count - 1, through: 0, by: -1) where ids.count < 40 * ori {
                 ruleaza(rari.enumerated().filter { $0.offset != k }.map { grup($0.element) }.joined(separator: " AND "), 12)
             }
         }
         // cel mai rar termen singur: un nume scris o singură dată e adesea chiar răspunsul
         if rari.count > 1 { ruleaza(grup(rari[0]), 12) }
-        if ids.count < 25 {
+        if ids.count < 25 * ori {
             // un termen aflat în peste 4% din pasaje nu ajută singur și ar citi tot indexul
             let utili = rari.filter { Double($0.df) < max(400, Double(p.pasaje) * 0.04) }
             ruleaza((utili.isEmpty ? Array(rari.prefix(1)) : utili).map(grup).joined(separator: " OR "), 25)
@@ -347,7 +350,7 @@ public final class Cautare {
             && p.text.prefix(400).range(of: #"\bn\. |[Nn]ăscut|\d{3,4}\s*[–-]|a fost (?:un|o|al|a|cel|cea|prim\w+)\b"#, options: .regularExpression) != nil
         let inceput = biografie ? 0.6 : defineste ? 0.3 : p.nr == 0 ? 0.05 : 0
         // acoperirea decide relevanța; restul doar ordonează
-        var masura = 1.0
+        var masura = ["V", "VI", "VII", "VIII"].contains(p.fisa.clasa) ? Cautare.gimnaziu : 1.0
         if articol {
             // paginile de ani și de zile („1973”, „4 septembrie”) răspund doar când sunt cerute
             let calendar = titluLista.first.map { $0.allSatisfy(\.isNumber) } ?? false

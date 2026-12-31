@@ -1,0 +1,92 @@
+@materie Limba franceză
+@clasa VI
+@capitol Grammaire
+# Les articles, le pluriel et l'adjectif
+@cuvinte articol hotărât, articol nehotărât, le la les, un une des, plural în x, feminin, acordul adjectivului, beau belle, chevaux, masculin
+## Pe scurt
+Substantivele franceze sunt masculine sau feminine. Articolele sunt le, la, l', les (hotărâte) și un, une, des (nehotărâte). Adjectivul se acordă în gen și număr cu substantivul.
+## Definiții
+Pluralul se face de obicei cu -s, care nu se citește: un livre, des livres.
+Cuvintele în -eau și -eu primesc -x: un gâteau, des gâteaux.
+Cele în -al devin de obicei -aux: un cheval, des chevaux.
+Femininul adjectivului se face de obicei cu -e: petit, petite. Neregulate: beau-belle, blanc-blanche, vieux-vieille.
+## Exemplu rezolvat
+Pune la feminin plural: „un petit chat blanc”.
+Substantivul: une chatte, des chattes.
+Adjectivele se acordă: petites, blanches.
+Des petites chattes blanches (în scris îngrijit: de petites chattes blanches).
+## Greșeli frecvente
+Genul nu este mereu ca în română: la fleur, dar le problème este masculin.
+Înaintea vocalei, le și la devin l': l'école, l'ami.
+Beau devine bel înaintea unei vocale: un bel homme.
+## Întrebări
+? Pluralul lui „un journal” este
++ des journaux
+- des journals
+- des journales
+= -al devine -aux.
+? ... école est grande.
++ L'
+- Le
+- La
+= Înaintea vocalei.
+? Femininul lui „blanc” este
++ blanche
+- blance
+- blanque
+= Neregulat.
+? Alege forma corectă:
++ une petite maison
+- une petit maison
+- un petite maison
+= Maison este feminin.
+? Pluralul lui „gâteau” este
++ gâteaux
+- gâteaus
+- gâteaues
+= -eau primește -x.
+@clasa VIII
+# Le passé composé: avoir ou être
+@cuvinte trecut, participiu trecut, auxiliar, aller, venir, acordul participiului, j'ai mangé, je suis allé, negația la trecut, verbe de mișcare
+## Pe scurt
+Passé composé se formează din auxiliarul avoir sau être la prezent și participiul trecut. Verbele de mișcare ca aller, venir, partir și toate verbele pronominale folosesc être.
+## Definiții
+Participiul: -er devine -é (parlé), multe în -ir devin -i (fini), multe în -re devin -u (vendu).
+Neregulate: avoir-eu, être-été, faire-fait, prendre-pris, voir-vu.
+Cu être, participiul se acordă cu subiectul: elle est partie.
+## Formule
+avoir / être (prezent) + participiu trecut
+## Exemplu rezolvat
+Pune la trecut: „Marie va au cinéma et regarde un film.”
+Aller cere être și acord: Marie est allée au cinéma.
+Regarder cere avoir: elle a regardé un film.
+## Greșeli frecvente
+„J'ai allé” este greșit; corect „je suis allé(e)”.
+Negația încadrează auxiliarul: je n'ai pas mangé.
+Cu avoir nu se face acordul cu subiectul: elle a mangé.
+## Întrebări
+? Nous ... arrivés à midi.
++ sommes
+- avons
+- êtes
+= Arriver folosește être.
+? Participiul lui „prendre” este
++ pris
+- prendu
+- prené
+= Neregulat.
+? Negația corectă este
++ Je n'ai pas vu
+- Je n'ai vu pas
+- Je ai ne pas vu
+= Ne și pas stau în jurul auxiliarului.
+? Elles sont ...
++ parties
+- parti
+- partis
+= Feminin plural.
+? „Am făcut” se spune
++ j'ai fait
+- je suis fait
+- j'ai faisé
+= Faire cu avoir.

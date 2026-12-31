@@ -1,0 +1,138 @@
+@materie Fizică
+@clasa VI
+@capitol Fenomene mecanice
+# Mișcarea și viteza: traiectorie, distanță, durată
+@cuvinte viteză medie, km pe oră, metri pe secundă, reper, corp în mișcare, corp în repaus, traiectorie, grafic distanță timp, accelerație
+## Pe scurt
+Un corp este în mișcare dacă își schimbă poziția față de un reper. Viteza medie este distanța parcursă împărțită la durata mișcării.
+## Definiții
+Reperul este corpul față de care judecăm mișcarea.
+Traiectoria este linia descrisă de corp: dreaptă sau curbă.
+În mișcarea uniformă, corpul parcurge distanțe egale în intervale de timp egale.
+Accelerația arată cât de repede se schimbă viteza.
+## Formule
+v = d/t; d = v·t; t = d/v
+1 m/s = 3,6 km/h
+## Exemplu rezolvat
+Un biciclist merge 6 km în 20 de minute. Ce viteză medie are?
+20 min = 1/3 h.
+v = 6 : (1/3) = 18 km/h, adică 5 m/s.
+## Greșeli frecvente
+Viteza medie nu este media vitezelor, ci distanța totală împărțită la timpul total.
+Un pasager e în repaus față de autobuz și în mișcare față de stradă.
+Înainte de calcul, distanța și timpul se aduc la unități potrivite.
+## Întrebări
+? 36 km/h înseamnă
++ 10 m/s
+- 36 m/s
+- 129,6 m/s
+= Împarți la 3,6.
+? Cât timp îți ia să mergi 3 km cu 6 km/h?
++ 30 de minute
+- 2 ore
+- 18 minute
+= t = 3/6 h.
+? Graficul distanță-timp al unei mișcări uniforme este
++ o dreaptă înclinată
+- o linie orizontală
+- un cerc
+= Distanța crește la fel în fiecare secundă.
+? O linie orizontală pe graficul distanță-timp arată că
++ corpul stă
+- corpul accelerează
+- corpul se întoarce
+= Distanța nu se schimbă.
+? Mergi 60 km cu 60 km/h și 60 km cu 30 km/h. Viteza medie este
++ 40 km/h
+- 45 km/h
+- 50 km/h
+= 120 km în 3 ore.
+# Inerția, masa și interacțiunea corpurilor
+@cuvinte centură de siguranță, inerție, forță, dinamometru, newton, greutate, deformare elastică, deformare plastică, resort, frecare, interacțiune
+## Pe scurt
+Inerția este proprietatea corpurilor de a-și păstra starea de repaus sau de mișcare. Masa măsoară inerția. Pentru a schimba mișcarea unui corp trebuie o forță, adică o interacțiune cu alt corp.
+## Definiții
+Forța se măsoară în newtoni (N) cu dinamometrul.
+Greutatea este forța cu care Pământul atrage un corp.
+Deformarea elastică dispare după ce forța încetează; cea plastică rămâne.
+Frecarea se opune mișcării dintre suprafețele în contact.
+## Formule
+G = m·g, cu g ≈ 10 N/kg (mai exact 9,8 N/kg)
+## Exemplu rezolvat
+Un ghiozdan are masa de 4 kg. Ce greutate are pe Pământ și pe Lună, unde g ≈ 1,6 N/kg?
+Pe Pământ: G = 4·10 = 40 N.
+Pe Lună: G = 4·1,6 = 6,4 N.
+Masa rămâne 4 kg în ambele locuri.
+## Greșeli frecvente
+Masa se măsoară în kilograme, greutatea în newtoni.
+Nu există o „forță a inerției” care te împinge la frânare: corpul tău continuă mișcarea.
+Frecarea nu este mereu dăunătoare: fără ea nu am putea merge.
+## Întrebări
+? De ce ne aruncă în față când autobuzul frânează?
++ corpul nostru își păstrează mișcarea
+- ne împinge scaunul
+- crește greutatea noastră
+= Este inerția.
+? Un corp de 500 g are greutatea de aproximativ
++ 5 N
+- 500 N
+- 50 N
+= 0,5 kg · 10 N/kg.
+? Cu ce se măsoară forța?
++ cu dinamometrul
+- cu balanța
+- cu termometrul
+= Un resort gradat în newtoni.
+? Plastilina apăsată se deformează
++ plastic
+- elastic
+- deloc
+= Nu revine la forma inițială.
+? Ce corp are inerția cea mai mare?
++ camionul încărcat
+- bicicleta
+- mingea
+= Are masa cea mai mare.
+@capitol Fenomene optice
+# Lumina: propagare, umbră, eclipsă
+@cuvinte sursă de lumină, corp luminos, corp luminat, transparent, translucid, opac, umbră, penumbră, viteza luminii, reflexie, refracție, oglindă plană, culori, eclipsă
+## Pe scurt
+Lumina se propagă în linie dreaptă într-un mediu omogen. În spatele corpurilor opace apare umbra. Reflexia întoarce lumina, refracția îi schimbă direcția la trecerea dintr-un mediu în altul.
+## Definiții
+Corpurile luminoase produc lumină (Soarele, becul); cele luminate o reflectă (Luna, cartea).
+Corpurile transparente lasă lumina să treacă, cele translucide parțial, cele opace deloc.
+Viteza luminii în vid este de aproximativ 300 000 km/s.
+## Exemplu rezolvat
+Soarele este la circa 150 de milioane de km. În cât timp ajunge lumina la noi?
+t = d/v = 150 000 000 : 300 000 = 500 s.
+500 s înseamnă aproximativ 8 minute și 20 de secunde.
+## Greșeli frecvente
+Luna nu este o sursă de lumină: reflectă lumina Soarelui.
+La eclipsa de Soare, Luna este între Soare și Pământ; la cea de Lună, Pământul este la mijloc.
+Creionul din paharul cu apă nu este frânt: lumina își schimbă direcția.
+## Întrebări
+? Care este un corp luminos?
++ o lumânare aprinsă
+- Luna
+- o oglindă
+= Produce singură lumină.
+? Umbra apare pentru că
++ lumina merge în linie dreaptă
+- lumina se curbează
+- corpurile absorb căldură
+= Lumina nu ocolește corpul opac.
+? Geamul mat este
++ translucid
+- transparent
+- opac
+= Trece lumina, dar nu se vede clar.
+? La eclipsa de Lună, corpul din mijloc este
++ Pământul
+- Luna
+- Soarele
+= Luna intră în umbra Pământului.
+? Vedem fulgerul înaintea tunetului fiindcă
++ lumina e mult mai rapidă decât sunetul
+- fulgerul se produce primul
+- sunetul ocolește norii
+= Se produc în același timp.

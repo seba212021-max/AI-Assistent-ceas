@@ -1,0 +1,145 @@
+@materie Matematică
+@clasa VIII
+@capitol Intervale și inecuații
+# Intervale de numere reale și inecuații de gradul I
+@cuvinte interval, inecuație, mai mic, mai mare, reuniune, intersecție, mulțimea soluțiilor, paranteză rotundă, paranteză dreaptă, schimbă sensul
+## Pe scurt
+Un interval cuprinde toate numerele reale dintre două capete. O inecuație de gradul I se rezolvă ca o ecuație, dar sensul semnului se inversează când împarți sau înmulțești cu un număr negativ.
+## Definiții
+Paranteza dreaptă arată că numărul de la capăt este cuprins, cea rotundă că nu este.
+Intersecția a două intervale cuprinde numerele comune, reuniunea pe cele din cel puțin unul.
+Lângă ∞ se pune mereu paranteză rotundă.
+## Formule
+|x| ≤ a înseamnă −a ≤ x ≤ a, pentru a > 0
+|x| ≥ a înseamnă x ≤ −a sau x ≥ a
+## Exemplu rezolvat
+Rezolvă 5 − 2x < 11.
+−2x < 6.
+Împart la −2 și schimb sensul: x > −3.
+Soluția: x ∈ (−3, ∞).
+## Greșeli frecvente
+Uitarea schimbării sensului la împărțirea cu un număr negativ este cea mai deasă greșeală.
+(2, 5) nu conține pe 2 și nici pe 5, dar conține 2,001.
+Intervalul [1, 4] nu are doar patru numere, ci o infinitate.
+## Întrebări
+? Soluția inecuației 3x + 1 ≥ 7 este
++ [2, ∞)
+- (2, ∞)
+- (−∞, 2]
+= x ≥ 2, cu 2 inclus.
+? −4x > 8 înseamnă
++ x < −2
+- x > −2
+- x < 2
+= Împărțirea la −4 schimbă sensul.
+? [0, 5] ∩ (3, 9) este
++ (3, 5]
+- [3, 5]
+- [0, 9)
+= 3 lipsește din al doilea interval.
+? Câte numere întregi sunt în (−2, 3)?
++ 4
+- 5
+- 6
+= −1, 0, 1, 2.
+? |x| ≤ 3 înseamnă
++ x ∈ [−3, 3]
+- x ∈ [0, 3]
+- x ≤ 3
+= Distanța până la 0 e cel mult 3.
+@capitol Funcții
+# Funcția f(x) = ax + b: grafic și probleme
+@cuvinte funcție, domeniu, codomeniu, grafic, dreaptă, intersecția cu axele, reprezentare grafică, punct pe grafic, dependență liniară, tarif taxi
+## Pe scurt
+O funcție leagă fiecare element al domeniului de un singur element al codomeniului. Graficul funcției f(x) = ax + b, definită pe toate numerele reale, este o dreaptă; ajung două puncte ca s-o desenezi.
+## Definiții
+Domeniul este mulțimea pe care funcția e definită, codomeniul mulțimea în care ia valori.
+Un punct A(u, v) este pe grafic dacă f(u) = v.
+Graficul taie axa Oy în (0, b) și axa Ox acolo unde f(x) = 0.
+## Formule
+Intersecția cu Ox: x = −b/a, pentru a ≠ 0
+Intersecția cu Oy: (0, b)
+Distanța: d = √((x₂ − x₁)² + (y₂ − y₁)²)
+## Exemplu rezolvat
+Un taxi costă 3 lei pornirea și 2,5 lei kilometrul. Cât plătești pentru 8 km și cât mergi cu 28 de lei?
+f(x) = 2,5x + 3.
+f(8) = 20 + 3 = 23 de lei.
+2,5x + 3 = 28, deci x = 10 km.
+## Greșeli frecvente
+La intersecția cu Ox se pune y = 0, nu x = 0.
+Dacă domeniul are doar câteva numere, graficul este format din puncte izolate, nu dintr-o dreaptă.
+f(2) = 5 înseamnă punctul (2, 5), nu (5, 2).
+## Întrebări
+? f(x) = 3x − 6 taie axa Ox în
++ (2, 0)
+- (0, −6)
+- (−2, 0)
+= 3x = 6.
+? Punctul (1, 4) este pe graficul lui f(x) = 2x + b. Cât este b?
++ 2
+- 4
+- 6
+= 4 = 2 + b.
+? Graficul unei funcții f(x) = ax + b, definite pe R, este
++ o dreaptă
+- un cerc
+- o parabolă
+= Funcția este de gradul cel mult I.
+? f(x) = −x + 7. f(−3) este
++ 10
+- 4
+- −10
+= 3 + 7.
+? Ce nu poate face o funcție?
++ să dea două valori pentru același x
+- să dea aceeași valoare pentru doi x
+- să aibă valori negative
+= Fiecare element din domeniu are o singură imagine.
+@capitol Geometrie în spațiu
+# Drepte și plane: paralelism, perpendicularitate, distanțe
+@cuvinte plan, dreaptă și plan, teorema celor trei perpendiculare, unghiul dintre dreaptă și plan, unghi diedru, distanța de la un punct la un plan, proiecție, trunchi, secțiune paralelă
+## Pe scurt
+O dreaptă este perpendiculară pe un plan dacă este perpendiculară pe două drepte concurente din plan. Teorema celor trei perpendiculare ne dă distanța de la un punct la o dreaptă din plan.
+## Definiții
+Trei puncte necoliniare determină un plan.
+Unghiul dintre o dreaptă și un plan este unghiul dintre dreaptă și proiecția ei pe plan.
+Teorema celor trei perpendiculare: dacă MO este perpendiculară pe plan, OA este perpendiculară pe dreapta d din plan și A e pe d, atunci MA este perpendiculară pe d.
+Dreptele necoplanare nu se întâlnesc și nu sunt paralele.
+## Formule
+Diagonala paralelipipedului: d = √(a² + b² + c²)
+Diagonala cubului: d = l√3
+## Exemplu rezolvat
+MO este perpendiculară pe planul pătratului ABCD cu centrul O și latura 6 cm, iar MO = 4 cm. Care e distanța de la M la latura AB?
+Fie N mijlocul lui AB: ON este perpendiculară pe AB și ON = 3 cm.
+După teorema celor trei perpendiculare, MN este perpendiculară pe AB.
+MN = √(4² + 3²) = 5 cm.
+## Greșeli frecvente
+Două drepte care nu se întâlnesc în spațiu pot fi și necoplanare, nu numai paralele.
+O dreaptă perpendiculară pe o singură dreaptă din plan nu este neapărat perpendiculară pe plan.
+În desen unghiurile drepte nu par drepte; te bazezi pe date, nu pe figură.
+## Întrebări
+? Câte puncte necoliniare determină un plan?
++ trei
+- două
+- patru
+= Două determină doar o dreaptă.
+? Diagonala unui cub cu latura 2 este
++ 2√3
+- 2√2
+- 6
+= l√3.
+? Paralelipipedul de 2, 3 și 6 are diagonala
++ 7
+- 11
+- √36
+= √(4 + 9 + 36).
+? Un plan taie o piramidă paralel cu baza. Secțiunea este
++ asemenea cu baza
+- egală cu baza
+- mereu un triunghi
+= Raportul depinde de distanța până la vârf.
+? Unghiul dintre o dreaptă perpendiculară pe un plan și plan este
++ 90°
+- 0°
+- 45°
+= Este valoarea maximă.

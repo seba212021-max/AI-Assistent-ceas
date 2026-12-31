@@ -1,0 +1,143 @@
+@materie Fizică
+@clasa VII
+@capitol Forțe și energie
+# Forțe: compunere, forța elastică, forța de frecare
+@cuvinte rezultantă, mărime vectorială, punct de aplicație, direcție, sens, acțiune și reacțiune, constantă elastică, alungire, coeficient de frecare, echilibru
+## Pe scurt
+Forța este o mărime vectorială: are valoare, direcție și sens. Mai multe forțe se înlocuiesc cu rezultanta lor. Dacă rezultanta este zero, corpul stă sau merge uniform în linie dreaptă.
+## Definiții
+Principiul acțiunii și reacțiunii: două corpuri acționează unul asupra celuilalt cu forțe egale și de sensuri opuse, aplicate pe corpuri diferite.
+Forța elastică este proporțională cu alungirea.
+Forța de frecare la alunecare depinde de apăsare și de natura suprafețelor.
+## Formule
+Fₑ = k·Δl
+F_f = μ·N
+Forțe pe aceeași direcție: același sens, se adună; sensuri opuse, se scad
+Forțe perpendiculare: R = √(F₁² + F₂²)
+## Exemplu rezolvat
+Un resort se alungește cu 4 cm când atârni de el un corp de 200 g. Care e constanta elastică?
+G = 0,2 · 10 = 2 N.
+La echilibru k·Δl = G, deci k = 2 : 0,04 = 50 N/m.
+## Greșeli frecvente
+Acțiunea și reacțiunea nu se anulează, pentru că acționează pe corpuri diferite.
+Alungirea este lungimea finală minus cea inițială, nu lungimea resortului.
+Frecarea la alunecare nu depinde de mărimea suprafeței de contact.
+## Întrebări
+? Două forțe perpendiculare de 6 N și 8 N au rezultanta
++ 10 N
+- 14 N
+- 2 N
+= √(36 + 64).
+? Un resort cu k = 100 N/m tras cu 5 N se alungește cu
++ 5 cm
+- 20 cm
+- 5 m
+= 5/100 = 0,05 m.
+? O carte stă pe masă. Forța care echilibrează greutatea este
++ forța de apăsare a mesei asupra cărții
+- frecarea
+- inerția
+= Se numește reacțiune normală.
+? Un corp merge uniform în linie dreaptă. Rezultanta forțelor este
++ zero
+- în sensul mișcării
+- egală cu greutatea
+= Viteza nu se schimbă.
+? Cum micșorezi frecarea?
++ cu ulei sau rulmenți
+- apăsând mai tare
+- cu suprafețe mai aspre
+= Lubrifiantul desparte suprafețele.
+# Lucrul mecanic, puterea și energia mecanică
+@cuvinte joule, watt, energie cinetică, energie potențială, conservarea energiei, randament, plan înclinat, cal putere, muncă, ridicat greutăți
+## Pe scurt
+O forță face lucru mecanic când deplasează un corp pe direcția ei. Puterea arată cât de repede se face lucrul mecanic. Energia este capacitatea de a face lucru mecanic și, fără frecare, energia mecanică se păstrează.
+## Definiții
+Joulul este lucrul mecanic al unei forțe de 1 N pe o distanță de 1 m.
+Energia cinetică este a corpurilor în mișcare, cea potențială depinde de înălțime sau de deformare.
+Randamentul este raportul dintre lucrul mecanic util și cel consumat.
+## Formule
+L = F·d (forța pe direcția mișcării)
+P = L/t
+E_c = m·v²/2; E_p = m·g·h
+## Exemplu rezolvat
+O fată de 50 kg urcă o scară înaltă de 6 m în 12 s. Ce putere dezvoltă?
+L = m·g·h = 50·10·6 = 3000 J.
+P = 3000 : 12 = 250 W.
+## Greșeli frecvente
+Dacă ții o sacoșă nemișcată, nu faci lucru mecanic în sens fizic, deși obosești.
+Energia cinetică depinde de pătratul vitezei: la viteză dublă este de 4 ori mai mare.
+Kilowatul oră este unitate de energie, nu de putere.
+## Întrebări
+? 1 watt înseamnă
++ 1 joule pe secundă
+- 1 newton pe metru
+- 1 joule pe metru
+= P = L/t.
+? O forță de 20 N împinge o cutie 3 m. Lucrul mecanic este
++ 60 J
+- 23 J
+- 6,7 J
+= F·d.
+? O minge cade liber. Energia potențială
++ se transformă în energie cinetică
+- dispare
+- rămâne aceeași
+= Suma lor se păstrează fără frecare.
+? Un corp de 2 kg cu viteza de 3 m/s are energia cinetică de
++ 9 J
+- 6 J
+- 18 J
+= 2·9/2.
+? O mașinărie consumă 500 J și face util 400 J. Randamentul este
++ 80%
+- 125%
+- 20%
+= 400/500.
+@capitol Unde
+# Sunetul: cum se produce, viteză, ecou
+@cuvinte sunet, ecou, frecvență, hertz, înălțimea sunetului, intensitate, decibel, ultrasunete, infrasunete, vid, liliac, corzi vocale, poluare fonică
+## Pe scurt
+Sunetul este produs de corpuri care vibrează și se propagă prin aer, lichide și solide, dar nu prin vid. Frecvența dă înălțimea sunetului, iar amplitudinea dă tăria lui.
+## Definiții
+Frecvența este numărul de vibrații pe secundă și se măsoară în hertzi (Hz).
+Omul aude aproximativ între 20 Hz și 20 000 Hz.
+Ecoul este sunetul întors de un obstacol.
+Ultrasunetele au peste 20 000 Hz, infrasunetele sub 20 Hz.
+## Formule
+v = d/t; în aer v ≈ 340 m/s
+Ecou: d = v·t/2
+## Exemplu rezolvat
+Strigi spre o stâncă și auzi ecoul după 2 s. La ce distanță este stânca?
+Sunetul merge dus și întors: 340·2 = 680 m.
+Distanța este 680 : 2 = 340 m.
+## Greșeli frecvente
+Sunetul merge mai repede prin apă și oțel decât prin aer, nu mai încet.
+În spațiul cosmic exploziile nu se aud: nu există mediu.
+Un sunet înalt nu este un sunet tare: primul ține de frecvență, al doilea de amplitudine.
+## Întrebări
+? Prin ce nu se propagă sunetul?
++ prin vid
+- prin apă
+- prin oțel
+= Are nevoie de particule care să vibreze.
+? Tunetul se aude la 3 s după fulger. Furtuna este la aproximativ
++ 1 km
+- 3 km
+- 100 m
+= 340·3 ≈ 1020 m.
+? Ce schimbă frecvența unui sunet?
++ înălțimea
+- tăria
+- viteza în aer
+= Frecvență mare, sunet subțire.
+? Ecografia medicală folosește
++ ultrasunete
+- raze X
+- infrasunete
+= Undele se reflectă pe organe.
+? Unitatea pentru nivelul sonor este
++ decibelul
+- hertzul
+- newtonul
+= Peste 85 dB timp îndelungat, auzul are de suferit.

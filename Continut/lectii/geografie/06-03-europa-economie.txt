@@ -1,0 +1,45 @@
+@materie Geografie
+@clasa VI
+@capitol Europa
+# Europa: orașe, economie, state membre
+@cuvinte Londra, Paris, Ruhr, porturi, Rotterdam, turism, euro, state membre, metropolă, agricultura Europei, industria auto, densitatea populației, migrație
+## Pe scurt
+Europa este un continent dens populat și foarte urbanizat. Vestul are industrie și servicii puternice, sudul turism și culturi mediteraneene. Uniunea Europeană are 27 de state membre.
+## Definiții
+Metropola este un oraș foarte mare, cu influență asupra unei regiuni întinse.
+Conurbația este un grup de orașe apropiate care aproape s-au unit; un exemplu este zona Ruhr din Germania.
+Zona euro cuprinde statele care folosesc moneda euro.
+## Exemplu rezolvat
+De ce a ajuns Rotterdam unul dintre cele mai mari porturi ale Europei?
+Este la vărsarea Rinului în Marea Nordului.
+Rinul leagă portul de Germania, Franța și Elveția, deci mărfurile trec ușor de pe vapor pe râu.
+## Greșeli frecvente
+Elveția și Norvegia nu sunt membre ale Uniunii Europene.
+Regatul Unit a părăsit Uniunea Europeană în 2020.
+Nu toate statele UE folosesc euro; România folosește leul.
+## Întrebări
+? Câte state are Uniunea Europeană?
++ 27
+- 28
+- 25
+= După ieșirea Regatului Unit.
+? Ce cultură este tipică zonei mediteraneene?
++ măslinul
+- cartoful
+- secara
+= Îi priesc verile uscate și calde.
+? Zona industrială Ruhr se află în
++ Germania
+- Franța
+- Polonia
+= S-a dezvoltat lângă zăcăminte de cărbune.
+? Rotterdam este port la
++ Marea Nordului
+- Marea Baltică
+- Marea Mediterană
+= La gurile Rinului.
+? România este membră UE din
++ 2007
+- 2004
+- 2010
+= De la 1 ianuarie 2007.

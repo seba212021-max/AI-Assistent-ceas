@@ -1,0 +1,98 @@
+@materie Chimie
+@clasa VII
+@capitol Soluții
+# Soluții și concentrația procentuală
+@cuvinte solvat, solvent, dizolvare, solubilitate, soluție saturată, saramură, sirop, diluare, concentrare, cât zahăr, procente de masă
+## Pe scurt
+O soluție este un amestec omogen de solvent și substanță dizolvată (solvat). Concentrația procentuală de masă arată câte grame de solvat sunt în 100 g de soluție.
+## Definiții
+Solventul dizolvă; cel mai folosit este apa.
+Soluția saturată nu mai dizolvă solvat la acea temperatură.
+Diluarea înseamnă adăugare de solvent, concentrarea înseamnă adăugare de solvat sau evaporarea solventului.
+## Formule
+c% = (m_d / m_s) · 100
+m_s = m_d + m_apă
+m_d = c · m_s / 100
+## Exemplu rezolvat
+Dizolvi 25 g de sare în 175 g de apă. Ce concentrație are soluția?
+m_s = 25 + 175 = 200 g.
+c = 25 · 100 / 200 = 12,5%.
+## Greșeli frecvente
+Se împarte la masa soluției, nu la masa apei.
+La diluare masa de solvat rămâne aceeași, se schimbă doar masa soluției.
+Dizolvarea zahărului nu este topire: topirea cere căldură, nu solvent.
+## Întrebări
+? 10 g de zahăr în 90 g de apă dau o soluție de
++ 10%
+- 11,1%
+- 9%
+= 10 din 100 g de soluție.
+? Câtă sare este în 300 g de soluție 5%?
++ 15 g
+- 5 g
+- 60 g
+= 300·5/100.
+? Torni 100 g de apă peste 100 g de soluție 20%. Rezultă
++ 10%
+- 20%
+- 40%
+= 20 g în 200 g.
+? Ce grăbește dizolvarea unui solid?
++ mărunțirea, amestecarea și încălzirea
+- răcirea
+- folosirea unor bucăți mari
+= Crește contactul cu apa.
+? Solventul din saramură este
++ apa
+- sarea
+- amândouă
+= Sarea este solvatul.
+@capitol Structura substanțelor
+# Tabelul periodic, ioni și tipuri de legături
+@cuvinte grupă, perioadă, electroni de valență, strat, configurație electronică, ion pozitiv, ion negativ, cation, anion, legătură ionică, legătură covalentă, octet, metal, nemetal, gaz rar
+## Pe scurt
+Elementele sunt așezate în tabelul periodic după numărul atomic Z. În grupele principale, numărul grupei arată câți electroni sunt pe ultimul strat. Atomii cedează, primesc sau pun în comun electroni ca să ajungă la un strat complet.
+## Definiții
+Metalele cedează electroni și devin ioni pozitivi (cationi).
+Nemetalele primesc electroni și devin ioni negativi (anioni).
+Legătura ionică apare între metal și nemetal, prin transfer de electroni.
+Legătura covalentă apare între nemetale, prin punere în comun.
+## Formule
+Straturi: K cel mult 2 electroni, L cel mult 8, M cel mult 18
+Număr de protoni = Z = număr de electroni în atom
+Număr de neutroni = A − Z
+## Exemplu rezolvat
+Clorul are Z = 17 și A = 35. Unde este în tabel și ce ion formează?
+Electronii: K 2, L 8, M 7, deci 3 straturi și 7 electroni de valență.
+Este în perioada 3, grupa principală a VII-a (17).
+Primește un electron și devine Cl⁻. Are 35 − 17 = 18 neutroni.
+## Greșeli frecvente
+Ionul pozitiv nu câștigă protoni, ci pierde electroni.
+Perioada arată numărul de straturi, grupa principală numărul electronilor de valență.
+Masa atomică din tabel nu este număr întreg pentru că elementele au mai mulți izotopi.
+## Întrebări
+? Sodiul, cu Z = 11, formează ionul
++ Na⁺
+- Na⁻
+- Na²⁺
+= Are un singur electron pe ultimul strat.
+? În NaCl legătura este
++ ionică
+- covalentă
+- metalică
+= Metal cu nemetal.
+? Câți electroni pune în comun fiecare atom de oxigen în O₂?
++ doi
+- unul
+- patru
+= Legătura este dublă.
+? Un element cu 3 straturi se află în perioada
++ 3
+- 2
+- 8
+= Perioada este numărul de straturi.
+? De ce sunt gazele rare puțin reactive?
++ au ultimul strat complet
+- sunt foarte ușoare
+- nu au electroni
+= Nu au nevoie să schimbe electroni.

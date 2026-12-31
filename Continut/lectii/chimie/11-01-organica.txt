@@ -38,10 +38,10 @@ Izomerii nu sunt aceeași substanță: etanolul este lichid, dimetileterul este 
 - doar clorometan
 - etan
 = Un hidrogen este înlocuit cu clor.
-? Ce produs principal dă propena cu HBr?
-+ 2-bromopropan
-- 1-bromopropan
-- propan
+? Ce produs principal dă but-1-ena cu HCl?
++ 2-clorobutan
+- 1-clorobutan
+- butan
 = După regula lui Markovnikov.
 ? Deshidratarea etanolului este o reacție de...
 + eliminare

@@ -1,0 +1,145 @@
+@materie Matematică
+@clasa VII
+@capitol Mulțimea numerelor reale
+# Numere reale: iraționale, modul, operații cu radicali
+@cuvinte număr irațional, R, radical, scoaterea factorului de sub radical, introducerea sub radical, raționalizarea numitorului, aproximare, parte întreagă, modul
+## Pe scurt
+Numerele reale sunt cele raționale împreună cu cele iraționale, cum sunt √2 și π. Numerele iraționale au o infinitate de zecimale care nu se repetă periodic.
+## Definiții
+√a, cu a pozitiv sau zero, este numărul pozitiv sau zero al cărui pătrat este a.
+Modulul unui număr real este distanța lui față de 0 pe axă.
+Raționalizarea numitorului înseamnă scăparea de radicalul de la numitor.
+## Formule
+√(a·b) = √a · √b; √(a/b) = √a/√b
+√(a²·b) = a√b, pentru a ≥ 0
+1/√a = √a/a
+√(x²) = |x|
+## Exemplu rezolvat
+Calculează √50 + √18 − √8.
+√50 = 5√2, √18 = 3√2, √8 = 2√2.
+5√2 + 3√2 − 2√2 = 6√2.
+## Greșeli frecvente
+√(9 + 16) este 5, nu 3 + 4: radicalul nu se împarte la adunare.
+√(x²) este |x|, nu x: pentru x = −3 rezultatul e 3.
+√4 este un număr rațional, fiindcă este 2.
+## Întrebări
+? Care număr este irațional?
++ √7
+- √49
+- 0,(3)
+= 7 nu este pătrat perfect.
+? √75 este egal cu
++ 5√3
+- 3√5
+- 25√3
+= 75 = 25·3.
+? |1 − √2| este
++ √2 − 1
+- 1 − √2
+- 1 + √2
+= 1 − √2 este negativ, deci se schimbă semnul.
+? 6/√3 este egal cu
++ 2√3
+- 3√2
+- √2
+= 6√3/3.
+? √12 · √3 este
++ 6
+- √15
+- 36
+= √36.
+@capitol Asemănarea triunghiurilor
+# Triunghiuri asemenea și teorema fundamentală
+@cuvinte asemănare, raport de asemănare, teorema fundamentală a asemănării, cazuri de asemănare, UU, linie mijlocie, umbra, înălțimea unui copac, arii asemenea
+## Pe scurt
+Două triunghiuri sunt asemenea dacă au unghiurile egale și laturile proporționale. O paralelă la o latură a triunghiului formează un triunghi asemenea cu cel dat.
+## Definiții
+Raportul de asemănare k este raportul a două laturi corespunzătoare.
+Cazul UU: ajung două unghiuri egale.
+Linia mijlocie unește mijloacele a două laturi; este paralelă cu a treia și are jumătate din lungimea ei.
+## Formule
+Dacă MN ∥ BC: AM/AB = AN/AC = MN/BC
+Raportul perimetrelor = k
+Raportul ariilor = k²
+## Exemplu rezolvat
+Un stâlp de 2 m are umbra de 3 m. În același moment, un copac are umbra de 12 m. Ce înălțime are?
+Razele Soarelui cad sub același unghi, deci triunghiurile sunt asemenea.
+h/2 = 12/3 = 4, deci h = 8 m.
+## Greșeli frecvente
+Dacă laturile se dublează, aria crește de 4 ori, nu de 2 ori.
+Congruența este asemănare cu k = 1, dar nu orice triunghiuri asemenea sunt congruente.
+Raportul se scrie cu laturile în aceeași ordine: mic/mare peste tot.
+## Întrebări
+? Raportul de asemănare este 3. Raportul ariilor este
++ 9
+- 3
+- 6
+= k².
+? O latură are 14 cm. Linia mijlocie paralelă cu ea are
++ 7 cm
+- 14 cm
+- 28 cm
+= Jumătate.
+? MN ∥ BC, AM = 2, AB = 6, BC = 9. MN este
++ 3
+- 6
+- 4,5
+= MN/9 = 2/6.
+? Câte unghiuri egale ajung pentru asemănare?
++ două
+- unul
+- trei, obligatoriu măsurate
+= Al treilea rezultă din suma de 180°.
+? Două triunghiuri echilaterale oarecare sunt întotdeauna
++ asemenea
+- congruente
+- dreptunghice
+= Toate unghiurile au 60°.
+@capitol Relații metrice
+# Sinus, cosinus și tangentă în triunghiul dreptunghic
+@cuvinte trigonometrie, sin, cos, tg, ctg, catetă opusă, catetă alăturată, ipotenuză, teorema înălțimii, teorema catetei, 30 60 90, rezolvarea triunghiului dreptunghic
+## Pe scurt
+În triunghiul dreptunghic, sinusul unui unghi ascuțit este cateta opusă împărțită la ipotenuză, cosinusul este cateta alăturată împărțită la ipotenuză, iar tangenta este raportul catetelor.
+## Definiții
+Ipotenuza este latura opusă unghiului drept, cea mai lungă.
+Teorema înălțimii: pătratul înălțimii din unghiul drept este produsul proiecțiilor catetelor pe ipotenuză.
+Teorema catetei: pătratul catetei este produsul dintre ipotenuză și proiecția catetei pe ea.
+## Formule
+sin 30° = 1/2; sin 45° = √2/2; sin 60° = √3/2
+cos 30° = √3/2; cos 45° = √2/2; cos 60° = 1/2
+tg 30° = √3/3; tg 45° = 1; tg 60° = √3
+Aria = (a · b · sin C)/2
+## Exemplu rezolvat
+O scară de 6 m este sprijinită de zid și face 60° cu solul. La ce înălțime ajunge?
+Înălțimea este cateta opusă unghiului de 60°.
+h = 6 · sin 60° = 6 · √3/2 = 3√3 ≈ 5,2 m.
+## Greșeli frecvente
+Cateta opusă unui unghi este alăturată celuilalt: întâi se alege unghiul.
+Sinusul și cosinusul unui unghi ascuțit sunt mai mici decât 1.
+Cateta opusă unghiului de 30° este jumătate din ipotenuză, nu din cealaltă catetă.
+## Întrebări
+? Catetele au 3 și 4, ipotenuza 5. Sinusul unghiului opus laturii 3 este
++ 3/5
+- 4/5
+- 3/4
+= Opusă pe ipotenuză.
+? cos 60° este
++ 1/2
+- √3/2
+- 1
+= Valoare de știut.
+? Ipotenuza are 10, un unghi are 30°. Cateta opusă lui are
++ 5
+- 5√3
+- 10√3
+= 10 · 1/2.
+? tg 45° este 1 pentru că
++ catetele sunt egale
+- ipotenuza este 1
+- unghiul este drept
+= Triunghiul este dreptunghic isoscel.
+? Proiecțiile catetelor pe ipotenuză au 4 și 9. Înălțimea este
++ 6
+- 6,5
+- 36
+= √(4·9).

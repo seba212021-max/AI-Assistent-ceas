@@ -1,0 +1,145 @@
+@materie Fizică
+@clasa VIII
+@capitol Fenomene termice
+# Calorimetrie: căldura specifică și căldura latentă
+@cuvinte căldură, joule, kelvin, echilibru termic, amestec de apă, calorimetru, topire, vaporizare, motor termic, putere calorică, combustibil, agitație termică
+## Pe scurt
+Căldura este energia transferată de la corpul cald la cel rece. Căldura necesară încălzirii depinde de masă, de substanță și de variația temperaturii. În timpul topirii sau fierberii temperatura rămâne constantă.
+## Definiții
+Căldura specifică este căldura necesară pentru a încălzi 1 kg de substanță cu 1 grad.
+Căldura latentă este căldura necesară pentru ca 1 kg să-și schimbe starea, fără schimbarea temperaturii.
+Puterea calorică este căldura dată de arderea completă a 1 kg de combustibil.
+## Formule
+Q = m·c·Δt; c(apă) ≈ 4200 J/(kg·K)
+Q = m·λ
+Echilibru termic: Q primită = Q cedată
+T(K) = t(°C) + 273
+## Exemplu rezolvat
+Amesteci 2 kg de apă la 80 °C cu 3 kg de apă la 20 °C. Ce temperatură are amestecul?
+2·(80 − t) = 3·(t − 20).
+160 − 2t = 3t − 60, deci 5t = 220.
+t = 44 °C.
+## Greșeli frecvente
+Căldura și temperatura nu sunt același lucru: un lac rece are mai multă energie termică decât o cană fierbinte.
+Apa care fierbe tare nu e mai caldă decât apa care fierbe încet, la aceeași presiune.
+Variația de 10 °C este tot de 10 K; nu se adună 273.
+## Întrebări
+? Câtă căldură încălzește 1 kg de apă cu 10 °C?
++ 42 000 J
+- 4200 J
+- 420 J
+= 1·4200·10.
+? Cât timp gheața se topește, temperatura ei
++ rămâne 0 °C
+- crește
+- scade
+= Căldura schimbă starea.
+? 27 °C înseamnă
++ 300 K
+- 246 K
+- 27 K
+= 27 + 273.
+? De ce marea se încălzește mai încet decât nisipul?
++ apa are căldura specifică mai mare
+- apa este transparentă
+- nisipul este mai greu
+= Trebuie mai multă căldură pentru același grad.
+? Amesteci mase egale de apă la 10 °C și 50 °C. Rezultă
++ 30 °C
+- 60 °C
+- 40 °C
+= Masele egale dau media.
+@capitol Fenomene magnetice
+# Electromagnetul și efectele curentului electric
+@cuvinte bobină, magnet, câmp magnetic, sonerie, releu, motor electric, efect termic, efect chimic, efect magnetic, legea lui Joule, siguranță fuzibilă
+## Pe scurt
+Curentul electric încălzește conductorul, produce câmp magnetic în jurul lui și poate descompune substanțe. O bobină cu miez de fier parcursă de curent devine electromagnet.
+## Definiții
+Efectul termic (Joule): conductorul parcurs de curent se încălzește.
+Efectul magnetic: curentul deviază acul unei busole.
+Efectul chimic: curentul descompune soluțiile, prin electroliză.
+Electromagnetul atrage fierul numai cât trece curentul.
+## Formule
+Q = I²·R·t
+W = U·I·t; P = U·I
+## Exemplu rezolvat
+Un fier de călcat are 1100 W la 220 V. Ce curent trece prin el și câtă energie consumă în 30 de minute?
+I = P/U = 1100 : 220 = 5 A.
+W = 1,1 kW · 0,5 h = 0,55 kWh.
+## Greșeli frecvente
+Un magnet tăiat în două nu dă un pol nord și unul sud separat, ci doi magneți.
+Magnetul nu atrage toate metalele: cuprul, aluminiul și aurul nu sunt atrase.
+Electromagnetul devine mai puternic cu mai multe spire sau curent mai mare, nu cu fire mai groase în sine.
+## Întrebări
+? Ce crește puterea unui electromagnet?
++ mai multe spire
+- un miez de lemn
+- un curent mai mic
+= Și un curent mai mare.
+? Siguranța fuzibilă folosește efectul
++ termic
+- chimic
+- magnetic
+= Firul se topește la curent prea mare.
+? Polii de același fel ai magneților
++ se resping
+- se atrag
+- nu interacționează
+= Polii diferiți se atrag.
+? Un bec de 60 W la 220 V are curentul de aproximativ
++ 0,27 A
+- 3,7 A
+- 13 200 A
+= 60/220.
+? Curentul se dublează prin același rezistor. Căldura degajată în același timp este
++ de 4 ori mai mare
+- de 2 ori mai mare
+- aceeași
+= Q depinde de I².
+@capitol Fenomene optice
+# Lentile, ochiul și instrumentele optice
+@cuvinte lentilă convergentă, lentilă divergentă, focar, distanță focală, dioptrie, miopie, hipermetropie, ochelari, lupă, microscop, aparat foto, imagine reală, imagine virtuală
+## Pe scurt
+Lentila convergentă adună razele paralele într-un punct numit focar, cea divergentă le împrăștie. Ochiul are o lentilă, cristalinul, care formează imaginea pe retină.
+## Definiții
+Distanța focală este distanța de la lentilă la focar.
+Convergența este inversul distanței focale în metri și se măsoară în dioptrii.
+Imaginea reală se prinde pe un ecran, cea virtuală nu.
+Miopul vede neclar la distanță și poartă lentile divergente; hipermetropul vede neclar de aproape și poartă lentile convergente.
+## Formule
+C = 1/f
+1/x₂ − 1/x₁ = 1/f (cu x₁ negativ pentru un obiect real)
+## Exemplu rezolvat
+O lentilă convergentă are distanța focală de 25 cm. Ce convergență are?
+f = 0,25 m.
+C = 1/0,25 = 4 dioptrii.
+## Greșeli frecvente
+În formula convergenței distanța focală se pune în metri.
+Imaginea de pe retină este răsturnată; creierul o interpretează drept.
+Lupa mărește numai dacă obiectul este mai aproape decât focarul.
+## Întrebări
+? Ce lentile poartă un miop?
++ divergente
+- convergente
+- plane
+= Au dioptrii negative.
+? O lentilă de −2 dioptrii are distanța focală de
++ −0,5 m
+- −2 m
+- 0,2 m
+= f = 1/C.
+? Partea ochiului care are rol de lentilă reglabilă este
++ cristalinul
+- retina
+- irisul
+= Își schimbă forma.
+? Razele paralele cu axul unei lentile convergente trec prin
++ focar
+- centrul de curbură al ochiului
+- marginea lentilei
+= Este definiția focarului.
+? Imaginea din oglinda plană este
++ virtuală și egală cu obiectul
+- reală și răsturnată
+- mai mică
+= Pare în spatele oglinzii.

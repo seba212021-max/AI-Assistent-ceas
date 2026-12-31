@@ -1,0 +1,90 @@
+@materie Limba engleză
+@clasa V
+@capitol Grammar
+# Present simple și present continuous
+@cuvinte I do, he does, she works, ing, am is are, always, usually, now, at the moment, obicei, acum, do does, don't doesn't, s la persoana a treia
+## Pe scurt
+Present simple se folosește pentru obiceiuri și adevăruri generale. Present continuous se folosește pentru ce se întâmplă chiar acum. La persoana a III-a singular, present simple primește -s.
+## Definiții
+Present simple: I work, he works; întrebare cu do/does; negație cu don't/doesn't.
+Present continuous: am/is/are + verb-ing.
+Cuvinte-semnal: always, usually, every day (simple); now, at the moment, look! (continuous).
+## Formule
+He/She/It + verb + -s
+am/is/are + verb + -ing
+## Exemplu rezolvat
+Completează: „She usually (walk) to school, but today she (take) the bus.”
+„Usually” cere present simple: walks.
+„Today” arată o excepție, acum: is taking.
+She usually walks to school, but today she is taking the bus.
+## Greșeli frecvente
+„He don't like” este greșit; corect „He doesn't like”.
+După does verbul nu mai are -s: „Does she play?”.
+Know, like, want, need nu se pun de obicei la continuous: „I know”, nu „I am knowing”.
+## Întrebări
+? She ... English every day.
++ studies
+- is studying
+- study
+= Obicei: present simple cu -ies.
+? Look! It ...
++ is raining
+- rains
+- rain
+= Se întâmplă acum.
+? ... your brother play football?
++ Does
+- Do
+- Is
+= Persoana a III-a singular.
+? Negația lui „They play” este
++ They don't play
+- They doesn't play
+- They aren't play
+= Plural: don't.
+? Forma corectă pentru „run” cu -ing este
++ running
+- runing
+- runeing
+= Consoana se dublează.
+# Pluralul, there is/there are și prepozițiile de loc
+@cuvinte plural neregulat, children, mice, feet, some any, a an the, in on under, next to, between, articol, substantiv numărabil
+## Pe scurt
+Pluralul se face de obicei cu -s sau -es. „There is” se folosește la singular, „there are” la plural. Prepozițiile in, on, under, next to, between arată locul.
+## Definiții
+„A” se pune înaintea sunetelor consonantice, „an” înaintea celor vocalice: a university, an hour.
+„Some” apare mai ales în propoziții afirmative, „any” în întrebări și negații.
+Plurale neregulate: child-children, man-men, foot-feet, mouse-mice, tooth-teeth.
+## Exemplu rezolvat
+Tradu: „Sunt două pisici sub masă și o carte pe scaun.”
+There are two cats under the table and there is a book on the chair.
+## Greșeli frecvente
+„An university” este greșit: cuvântul începe cu sunetul /j/.
+Nu se spune „childs”, ci „children”.
+„In the table” înseamnă în masă; pe masă este „on the table”.
+## Întrebări
+? Pluralul lui „tooth” este
++ teeth
+- tooths
+- teeths
+= Plural neregulat.
+? ... an apple in the bag.
++ There is
+- There are
+- It are
+= Singular.
+? I waited for ... hour.
++ an
+- a
+- the a
+= „h” nu se citește.
+? The lamp is ... the two beds.
++ between
+- under
+- in
+= Între două obiecte.
+? Are there ... eggs?
++ any
+- some of
+- a
+= În întrebări, de obicei any.

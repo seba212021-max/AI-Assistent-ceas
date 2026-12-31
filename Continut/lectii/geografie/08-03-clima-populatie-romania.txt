@@ -1,0 +1,92 @@
+@materie Geografie
+@clasa VIII
+@capitol România
+# Clima, râurile și vegetația României
+@cuvinte temperat-continentală, crivăț, austru, Mureș, Olt, Siret, Prut, etaje de vegetație, stepă, fag, molid, lacuri, Roșu, Sfânta Ana, Bâlea, cel mai lung râu
+## Pe scurt
+România are climă temperat-continentală de tranziție. Aproape toate râurile ajung în Dunăre. Vegetația se schimbă cu altitudinea: stepă, stejar, fag, molid, pajiști alpine.
+## Definiții
+Crivățul este vântul rece de nord-est, prezent iarna în Moldova, Bărăgan și Dobrogea.
+Mureșul este cel mai lung râu interior (761 km pe teritoriul României).
+Lacul Sfânta Ana este în craterul unui vulcan, Lacul Roșu este format printr-o alunecare de teren, Bâlea este glaciar.
+## Formule
+Recorduri: 44,5 °C la Ion Sion (1951) și −38,5 °C la Bod (1942)
+Precipitații medii: circa 640 mm pe an
+## Exemplu rezolvat
+De ce plouă mai puțin în Dobrogea decât în vestul Transilvaniei?
+Masele de aer umed vin mai ales din vest și lasă ploaia pe drum, pe versanții Carpaților.
+Dobrogea este la capătul drumului, deci primește sub 400 mm pe an pe alocuri.
+## Greșeli frecvente
+Dunărea este cel mai mare fluviu, dar nu este râu interior.
+Molidul crește mai sus decât fagul, nu mai jos.
+Amplitudinea termică este diferența dintre maxim și minim, nu media lor.
+## Întrebări
+? Lacul Sfânta Ana este un lac
++ vulcanic
+- glaciar
+- artificial
+= Ocupă un crater.
+? Ce vânt aduce gerul în Bărăgan?
++ crivățul
+- austrul
+- briza
+= Bate dinspre nord-est.
+? Cel mai lung râu interior al României este
++ Mureșul
+- Oltul
+- Siretul
+= Se varsă în Tisa, în Ungaria.
+? Ce pădure se află cel mai sus?
++ de molid
+- de stejar
+- de fag
+= Apoi urmează jneapănul și pajiștile.
+? Din vest spre est, precipitațiile de obicei
++ scad
+- cresc
+- rămân la fel
+= Influența oceanică slăbește.
+# Populația, orașele și economia României
+@cuvinte recensământ, București, Cluj-Napoca, Iași, Timișoara, densitate, spor natural, emigrație, porturi, Constanța, autostradă, energie, Cernavodă, Porțile de Fier, vecinii României, județe
+## Pe scurt
+La recensământul din 2021, România avea puțin peste 19 milioane de locuitori. Populația scade prin spor natural negativ și emigrație. Capitala, București, este cel mai mare oraș.
+## Definiții
+Sporul natural este natalitatea minus mortalitatea.
+România are 41 de județe și municipiul București.
+Vecinii sunt Ucraina, Republica Moldova, Bulgaria, Serbia și Ungaria; la sud-est este Marea Neagră.
+## Formule
+Suprafața: circa 238 400 km²
+Densitatea = populație / suprafață
+## Exemplu rezolvat
+Care este densitatea medie a populației, cu 19 milioane de locuitori?
+19 000 000 : 238 400 ≈ 80 de locuitori pe km².
+## Greșeli frecvente
+România nu se învecinează cu Polonia, Slovacia sau Austria.
+Sporul natural nu ține cont de plecări și sosiri; acelea intră în sporul migratoriu.
+Constanța este cel mai mare port, dar nu cel mai mare oraș după capitală.
+## Întrebări
+? Câte județe are România?
++ 41
+- 40
+- 42
+= Plus municipiul București.
+? Centrala nucleară a României este la
++ Cernavodă
+- Turceni
+- Porțile de Fier
+= Porțile de Fier este hidrocentrală.
+? Natalitate 9‰, mortalitate 13‰. Sporul natural este
++ −4‰
+- 4‰
+- 22‰
+= Populația scade.
+? Cu ce țară NU se învecinează România?
++ Slovacia
+- Serbia
+- Bulgaria
+= Între ele este Ungaria.
+? Cel mai mare port maritim românesc este
++ Constanța
+- Galați
+- Mangalia
+= Galați este port la Dunăre.

@@ -1,0 +1,147 @@
+@materie Istorie
+@clasa V
+@capitol Antichitatea
+# Egiptul antic și scrierea
+@cuvinte faraon, piramidă, Nil, hieroglife, papirus, mumie, Keops, Tutankhamon, Mesopotamia, cuneiforme, Hammurabi, sclavi, zei egipteni, piatra din Rosetta
+## Pe scurt
+Egiptul s-a dezvoltat pe valea Nilului, ale cărui revărsări făceau pământul roditor. Era condus de faraon, considerat zeu. Piramidele erau morminte regale.
+## Definiții
+Hieroglifele sunt semnele scrierii egiptene; au fost descifrate de Champollion în 1822, cu ajutorul pietrei din Rosetta.
+Papirusul era materialul de scris făcut dintr-o plantă de pe malul Nilului.
+Mumificarea păstra corpul pentru viața de după moarte.
+Codul lui Hammurabi este o culegere de legi din Babilon, secolul al XVIII-lea î.Hr.
+## Cronologie
+circa 3300 î.Hr.: apare scrierea în Mesopotamia
+circa 2560 î.Hr.: Marea Piramidă a lui Keops
+1822: descifrarea hieroglifelor
+## Exemplu rezolvat
+Câți ani sunt între anul 2560 î.Hr. și anul 2025?
+Nu există anul 0, deci se adună și se scade 1.
+2560 + 2025 − 1 = 4584 de ani.
+## Greșeli frecvente
+Înainte de Hristos anii se numără descrescător: 500 î.Hr. este înainte de 300 î.Hr.
+Piramidele nu au fost case sau temple, ci morminte.
+Scrierea cuneiformă este din Mesopotamia, nu din Egipt.
+## Întrebări
+? De ce era important Nilul?
++ revărsările lui lăsau mâl roditor
+- oprea invaziile din nord
+- avea aur pe tot cursul
+= Agricultura depindea de el.
+? Cine a descifrat hieroglifele?
++ Champollion
+- Herodot
+- Hammurabi
+= A comparat textele de pe piatra din Rosetta.
+? Scrierea pe tăblițe de lut, cu semne ca niște cuie, este
++ cuneiformă
+- hieroglifică
+- alfabetică
+= A apărut în Mesopotamia.
+? Care an este mai vechi?
++ 700 î.Hr.
+- 200 î.Hr.
+- 100 d.Hr.
+= Înainte de Hristos se numără invers.
+? Conducătorul Egiptului antic se numea
++ faraon
+- împărat
+- senator
+= Era socotit fiul zeului Soare.
+# Zeii, orașele și jocurile Greciei antice
+@cuvinte Atena, Sparta, polis, Zeus, Jocuri Olimpice, Alexandru cel Mare, Homer, Iliada, democrație, teatru, Partenon, războaiele medice, Maraton, hopliți
+## Pe scurt
+Grecii trăiau în orașe-state numite polis. Atena este cunoscută pentru democrație și cultură, Sparta pentru armată. Alexandru cel Mare a dus cultura greacă până în India.
+## Definiții
+Polisul este un oraș cu teritoriul din jur, care se conduce singur.
+Democrația înseamnă conducerea de către popor; la Atena votau doar bărbații liberi, cetățeni.
+Epoca elenistică începe după moartea lui Alexandru cel Mare.
+## Cronologie
+776 î.Hr.: primele Jocuri Olimpice cunoscute
+490 î.Hr.: bătălia de la Maraton
+480 î.Hr.: luptele de la Termopile și Salamina
+323 î.Hr.: moare Alexandru cel Mare
+## Exemplu rezolvat
+Compară Atena cu Sparta.
+Atena: port, comerț, educație prin citit, muzică și sport, hotărâri luate în adunare.
+Sparta: educație militară de la 7 ani, doi regi și un sfat de bătrâni, comerț puțin.
+## Greșeli frecvente
+Grecia antică nu a fost un singur stat, ci multe polisuri.
+Femeile, sclavii și străinii nu votau la Atena.
+Iliada povestește un episod al războiului troian, nu tot războiul.
+## Întrebări
+? Un oraș-stat grecesc se numește
++ polis
+- provincie
+- forum
+= Atena, Sparta, Corint.
+? Cine a învins la Maraton?
++ atenienii
+- perșii
+- spartanii
+= În 490 î.Hr., împotriva perșilor.
+? Jocurile Olimpice erau dedicate lui
++ Zeus
+- Ares
+- Apollo
+= Se țineau la Olimpia.
+? Educația militară de la 7 ani era obligatorie la
++ Sparta
+- Atena
+- Corint
+= Pentru băieții cetățenilor.
+? Autorul căruia i se atribuie Iliada și Odiseea este
++ Homer
+- Socrate
+- Pericle
+= Epopei din jurul secolului al VIII-lea î.Hr.
+# Roma: de la legendă la imperiu
+@cuvinte Romulus și Remus, Cezar, Augustus, republică, senat, consul, legiune, gladiatori, Colosseum, apeduct, creștinism, Constantin, căderea Romei, migrații, latină
+## Pe scurt
+Legenda spune că Roma a fost întemeiată în 753 î.Hr. de Romulus. A fost întâi regat, apoi republică, apoi imperiu. Imperiul de Apus a căzut în 476, iar latina a dat limbile romanice.
+## Definiții
+Republica era condusă de magistrați aleși și de Senat.
+Imperiul începe cu Augustus, în 27 î.Hr.
+Legiunea era unitatea de bază a armatei romane.
+Limbile romanice vin din latină: română, italiană, franceză, spaniolă, portugheză.
+## Cronologie
+753 î.Hr.: întemeierea legendară a Romei
+509 î.Hr.: începe Republica
+44 î.Hr.: este ucis Iulius Cezar
+27 î.Hr.: Augustus, primul împărat
+313: Edictul de la Milano, toleranță pentru creștini
+476: cade Imperiul Roman de Apus
+## Exemplu rezolvat
+De ce spunem că romanii au fost mari constructori?
+Au făcut drumuri pavate care legau provinciile, apeducte care aduceau apa în orașe, poduri, terme și amfiteatre.
+Unele se folosesc și azi.
+## Greșeli frecvente
+Iulius Cezar nu a fost împărat, ci dictator; primul împărat a fost Augustus.
+Imperiul Roman de Răsărit, cel bizantin, a mai durat până în 1453.
+Creștinismul a fost permis în 313; a devenit religie de stat mai târziu, sub Teodosiu I.
+## Întrebări
+? Primul împărat roman a fost
++ Augustus
+- Iulius Cezar
+- Constantin
+= Din 27 î.Hr.
+? În ce an a căzut Imperiul Roman de Apus?
++ 476
+- 313
+- 1453
+= Tradițional, sfârșitul Antichității.
+? Ce aducea apa în orașele romane?
++ apeductul
+- forumul
+- termele
+= Canal susținut de arcade.
+? Ce limbă NU vine din latină?
++ maghiara
+- spaniola
+- româna
+= Maghiara este o limbă ugrică.
+? Conducătorii aleși pe un an în Republică se numeau
++ consuli
+- faraoni
+- gladiatori
+= Erau doi, ca să se controleze unul pe altul.

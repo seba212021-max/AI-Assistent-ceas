@@ -1,0 +1,135 @@
+@materie Biologie
+@clasa VII
+@capitol Corpul uman: relația cu mediul
+# Creierul, nervii și simțurile
+@cuvinte sistem nervos, neuron, reflex, măduva spinării, emisfere, ochi, ureche, nas, limbă, piele, receptor, daltonism, miopie, droguri, alcool, cofeină
+## Pe scurt
+Sistemul nervos primește informații de la simțuri, le prelucrează și comandă răspunsul. Creierul se ocupă de gândire și mișcări voluntare, măduva spinării de reflexe simple.
+## Definiții
+Neuronul este celula nervoasă care transmite impulsuri.
+Reflexul este răspunsul rapid și involuntar la un stimul.
+Ochiul are receptori pentru lumină în retină; urechea internă are receptori pentru auz și echilibru.
+Drogurile, alcoolul și tutunul schimbă transmiterea dintre neuroni și creează dependență.
+## Exemplu rezolvat
+Atingi o tigaie fierbinte și retragi mâna înainte să simți durerea. De ce?
+Receptorii din piele trimit impulsul la măduva spinării.
+Ea comandă imediat mușchiul brațului, iar creierul află o clipă mai târziu.
+## Greșeli frecvente
+Nu folosim doar 10% din creier: toate zonele au activitate.
+Gustul se simte pe toată limba, nu pe „zone” separate.
+Un reflex nu trece prin decizie conștientă.
+## Întrebări
+? Ce organ comandă reflexul de retragere a mâinii?
++ măduva spinării
+- inima
+- cerebelul
+= Drumul este scurt, deci răspunsul e rapid.
+? Echilibrul depinde de
++ urechea internă
+- nas
+- cornee
+= Acolo sunt canalele semicirculare.
+? Cerebelul se ocupă mai ales de
++ coordonarea mișcărilor
+- miros
+- digestie
+= De aceea alcoolul strică mersul.
+? Unde sunt receptorii pentru lumină?
++ în retină
+- în pupilă
+- în cristalin
+= Conuri și bastonașe.
+? Ce protejează auzul?
++ volumul redus la căști
+- bețișoarele de urechi
+- muzica tare, scurt
+= Celulele din urechea internă nu se refac.
+# Oasele și mușchii: mișcare, postură, accidente
+@cuvinte schelet, craniu, coloană vertebrală, femur, articulație, entorsă, luxație, fractură, scolioză, rahitism, biceps, contracție, tendon, vitamina D, calciu
+## Pe scurt
+Scheletul susține corpul și protejează organele, iar mușchii mișcă oasele prin contracție. Oasele cresc în lungime până pe la 18-25 de ani și au nevoie de calciu, vitamina D și mișcare.
+## Definiții
+Adultul are circa 206 oase. Femurul este cel mai lung.
+Articulația este locul de legătură dintre oase.
+Tendonul leagă mușchiul de os, ligamentul leagă oasele între ele.
+Entorsa este întinderea ligamentelor, luxația este ieșirea osului din articulație, fractura este ruperea osului.
+## Exemplu rezolvat
+Cum îndoaie brațul bicepsul?
+Mușchii pot doar să tragă, nu să împingă.
+Bicepsul se contractă și trage antebrațul în sus, iar tricepsul se relaxează. La întindere rolurile se schimbă.
+## Greșeli frecvente
+Osul este un organ viu, cu vase de sânge, nu o piatră.
+Rahitismul vine din lipsa vitaminei D, nu din prea mult sport.
+Un ghiozdan purtat pe un singur umăr încarcă inegal coloana.
+## Întrebări
+? Cel mai lung os al corpului este
++ femurul
+- tibia
+- humerusul
+= Osul coapsei.
+? Ce leagă mușchiul de os?
++ tendonul
+- ligamentul
+- cartilajul
+= Ligamentul leagă os de os.
+? Ruperea unui os se numește
++ fractură
+- entorsă
+- scolioză
+= Se imobilizează și se merge la medic.
+? Când bicepsul se contractă, tricepsul
++ se relaxează
+- se contractă la fel
+- se rupe
+= Lucrează în pereche.
+? Deviația laterală a coloanei este
++ scolioza
+- luxația
+- rahitismul
+= Se corectează mai ușor dacă se descoperă devreme.
+@capitol Corpul uman: nutriția
+# Drumul hranei, sângele și plămânii
+@cuvinte gură, esofag, stomac, intestin subțire, ficat, pancreas, bilă, artere, vene, globule roșii, globule albe, trombocite, alveole, tutun, grupa de sânge, carie
+## Pe scurt
+Hrana este transformată în substanțe mici, absorbite în intestinul subțire. Sângele le duce la celule împreună cu oxigenul luat din plămâni. Dioxidul de carbon și resturile sunt scoase afară.
+## Definiții
+Enzimele digestive descompun alimentele: amidonul începe în gură, proteinele în stomac.
+Arterele duc sângele de la inimă, venele îl aduc la inimă.
+Globulele roșii duc oxigen, cele albe apără corpul, trombocitele opresc sângerarea.
+Alveolele sunt săculeții din plămâni unde se face schimbul de gaze.
+## Formule
+Frecvența cardiacă în repaus: aproximativ 60-100 de bătăi pe minut la adult
+## Exemplu rezolvat
+De ce crește pulsul când alergi?
+Mușchii consumă mai mult oxigen și glucoză.
+Inima bate mai des și respiri mai repede, ca să aducă mai mult sânge oxigenat.
+## Greșeli frecvente
+Bila este produsă de ficat; vezica biliară doar o păstrează.
+Nu toate arterele au sânge oxigenat: artera pulmonară duce sânge sărac în oxigen.
+Digestia nu se termină în stomac, ci în intestinul subțire.
+## Întrebări
+? Unde se absorb cele mai multe substanțe hrănitoare?
++ în intestinul subțire
+- în stomac
+- în intestinul gros
+= Vilozitățile îi măresc suprafața.
+? Ce celule opresc sângerarea?
++ trombocitele
+- globulele roșii
+- globulele albe
+= Ajută la formarea cheagului.
+? Digestia amidonului începe în
++ gură
+- stomac
+- ficat
+= Saliva conține amilază.
+? Oxigenul trece în sânge la nivelul
++ alveolelor
+- bronhiilor
+- laringelui
+= Peretele lor este foarte subțire.
+? Venele duc sângele
++ spre inimă
+- dinspre inimă
+- numai spre plămâni
+= Arterele îl duc de la inimă.

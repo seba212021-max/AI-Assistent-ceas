@@ -1,0 +1,147 @@
+@materie Matematică
+@clasa Facultate
+@capitol Probabilități și statistică
+# Variabile aleatoare: medie, dispersie, legea normală
+@cuvinte probabilități, statistică, distribuție binomială, distribuție normală, Gauss, clopotul lui Gauss, abatere standard, varianță, speranță matematică, regula 68-95-99,7, legea numerelor mari, teorema limită centrală
+## Pe scurt
+O variabilă aleatoare ia valori la întâmplare, după o lege cunoscută. Media arată valoarea la care ne așteptăm în medie, iar abaterea standard cât de împrăștiate sunt valorile.
+## Definiții
+Media E(X) este suma valorilor înmulțite cu probabilitățile lor.
+Dispersia Var(X) este media pătratelor abaterilor față de medie; abaterea standard σ este radicalul ei.
+Legea binomială numără succesele în n încercări independente cu aceeași probabilitate p.
+Legea normală are graficul în formă de clopot, simetric față de medie.
+Teorema limită centrală: suma multor variabile independente, la fel repartizate și cu dispersie finită, urmează aproximativ o lege normală.
+## Formule
+E(X) = Σ xᵢ·pᵢ; Var(X) = E(X²) − (E(X))²
+Binomială: P(X = k) = C(n, k)·pᵏ·(1−p)ⁿ⁻ᵏ; E(X) = np; Var(X) = np(1−p)
+Normală: circa 68% din valori sunt în μ ± σ, 95% în μ ± 2σ, 99,7% în μ ± 3σ
+z = (x − μ)/σ
+## Exemplu rezolvat
+Un joc plătește 10 lei cu probabilitatea 0,2 și nimic altfel. Biletul costă 3 lei. Merită?
+E(câștig) = 10·0,2 + 0·0,8 = 2 lei.
+Câștigul net mediu este 2 − 3 = −1 leu pe bilet, deci pe termen lung pierzi.
+## Greșeli frecvente
+Media nu este neapărat o valoare posibilă: la zar media este 3,5.
+Var(X + Y) = Var(X) + Var(Y) numai când variabilele sunt necorelate.
+Legea numerelor mari nu spune că rezultatele se „echilibrează” la următoarea aruncare.
+## Întrebări
+? Media numărului de „cap” la 100 de aruncări corecte este
++ 50
+- 25
+- 100
+= np = 100·0,5.
+? Dispersia pentru n = 100, p = 0,5 este
++ 25
+- 50
+- 5
+= np(1−p); abaterea standard este 5.
+? La legea normală, intervalul μ ± 2σ cuprinde aproximativ
++ 95%
+- 68%
+- 50%
+= Regula 68-95-99,7.
+? x = 130, μ = 100, σ = 15. Scorul z este
++ 2
+- 30
+- 0,5
+= (130 − 100)/15.
+? Dacă E(X) = 3 și E(X²) = 13, dispersia este
++ 4
+- 10
+- 16
+= 13 − 9.
+@capitol Analiză avansată
+# Ecuații diferențiale de ordinul întâi
+@cuvinte ecuație diferențială, variabile separabile, factor integrant, creștere exponențială, dezintegrare, model logistic, condiție inițială, soluție generală, problema Cauchy
+## Pe scurt
+O ecuație diferențială leagă o funcție de derivatele ei. Soluția generală conține o constantă, iar condiția inițială o fixează. Cele cu variabile separabile se rezolvă punând x cu x și y cu y, apoi integrând.
+## Definiții
+Ordinul este ordinul celei mai mari derivate care apare.
+Problema Cauchy este ecuația împreună cu o condiție inițială y(x₀) = y₀.
+Ecuația liniară de ordinul întâi are forma y′ + p(x)·y = q(x).
+## Formule
+y′ = k·y are soluția y = C·e^(kx)
+Factorul integrant: μ(x) = e^(∫p(x)dx); (μ·y)′ = μ·q
+## Exemplu rezolvat
+Rezolvă y′ = 2x·y, cu y(0) = 3.
+dy/y = 2x dx, deci ln|y| = x² + c.
+y = C·e^(x²). Din y(0) = 3 rezultă C = 3.
+y = 3·e^(x²). Verificare: y′ = 6x·e^(x²) = 2x·y.
+## Greșeli frecvente
+Constanta se adaugă la integrare, nu la sfârșit.
+La împărțirea cu y se poate pierde soluția y = 0.
+Verificarea prin derivare durează puțin și prinde aproape orice greșeală.
+## Întrebări
+? Soluția generală a ecuației y′ = 5y este
++ C·e^(5x)
+- 5x + C
+- e^(5x) + C
+= Constanta înmulțește.
+? Ordinul ecuației y″ + (y′)³ = x este
++ 2
+- 3
+- 1
+= Cea mai mare derivată este y″.
+? y′ = 3x², y(0) = 1 dă
++ x³ + 1
+- x³
+- 6x + 1
+= Se integrează direct.
+? Factorul integrant pentru y′ + 2y = x este
++ e^(2x)
+- 2x
+- e^(x²)
+= ∫2 dx = 2x.
+? O populație crește după P′ = 0,1·P. În cât timp se dublează?
++ aproximativ 6,9 unități de timp
+- 10 unități
+- 2 unități
+= ln2/0,1.
+# Funcții de mai multe variabile: derivate parțiale și gradient
+@cuvinte derivată parțială, gradient, punct critic, hessiană, extreme, punct șa, plan tangent, optimizare, gradient descent, multiplicatori Lagrange
+## Pe scurt
+Derivata parțială arată cum se schimbă funcția când variază o singură variabilă, iar celelalte rămân fixe. Gradientul adună toate derivatele parțiale și arată direcția în care funcția crește cel mai repede.
+## Definiții
+Punctul critic are gradientul nul.
+Hessiana este matricea derivatelor de ordinul doi.
+Punctul șa este punct critic care nu este nici maxim, nici minim.
+## Formule
+∇f = (∂f/∂x, ∂f/∂y)
+D = f_xx·f_yy − (f_xy)²
+D > 0 și f_xx > 0: minim; D > 0 și f_xx < 0: maxim; D < 0: punct șa
+## Exemplu rezolvat
+Găsește extremele lui f(x, y) = x² + y² − 4x + 2y.
+∂f/∂x = 2x − 4 = 0, deci x = 2.
+∂f/∂y = 2y + 2 = 0, deci y = −1.
+f_xx = 2, f_yy = 2, f_xy = 0, deci D = 4 > 0: minim.
+f(2, −1) = 4 + 1 − 8 − 2 = −5.
+## Greșeli frecvente
+Dacă D = 0, testul nu decide nimic.
+Gradientul este perpendicular pe curbele de nivel, nu de-a lungul lor.
+La derivata după x, y se tratează ca un număr.
+## Întrebări
+? ∂/∂x din x²y³ este
++ 2xy³
+- 3x²y²
+- 6xy²
+= y este constant.
+? Gradientul lui f = 3x + 4y este
++ (3, 4)
+- 7
+- (4, 3)
+= Derivatele parțiale.
+? Pentru f = x² − y², originea este
++ punct șa
+- minim
+- maxim
+= D = −4.
+? Gradientul arată direcția
++ creșterii celei mai rapide
+- de valoare constantă
+- descreșterii celei mai rapide
+= Pentru coborâre se merge în sens opus.
+? ∂/∂y din e^(xy) este
++ x·e^(xy)
+- y·e^(xy)
+- e^(xy)
+= Regula lanțului.

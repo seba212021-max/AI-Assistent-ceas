@@ -1,0 +1,92 @@
+@materie Informatică
+@clasa V
+@capitol Primii pași
+# Fișiere, foldere și sistemul de operare
+@cuvinte Windows, director, extensie, salvare, copiere, ștergere, coș de reciclare, byte, kilobyte, megabyte, scurtături de tastatură, cale, backup
+## Pe scurt
+Sistemul de operare pornește calculatorul și conduce programele și fișierele. Fișierul păstrează date, folderul grupează fișiere. Extensia arată tipul fișierului.
+## Definiții
+Exemple de extensii: .docx document, .jpg imagine, .mp3 sunet, .exe program în Windows.
+1 byte are 8 biți. 1 KB înseamnă 1000 de bytes (în unele programe 1024).
+Backup-ul este o copie de siguranță păstrată în alt loc.
+## Formule
+Ctrl+C copiază, Ctrl+X decupează, Ctrl+V lipește, Ctrl+Z anulează, Ctrl+S salvează
+## Exemplu rezolvat
+Ai 200 de poze de câte 4 MB. Încap pe un stick cu 1 GB liber?
+200 · 4 = 800 MB.
+800 MB este mai puțin decât 1000 MB, deci încap.
+## Greșeli frecvente
+Schimbarea extensiei nu transformă fișierul: o poză redenumită .mp3 nu cântă.
+Fișierul șters din coșul de reciclare nu se mai recuperează ușor.
+Un fișier .exe primit de la necunoscuți nu se deschide.
+## Întrebări
+? Ce scurtătură anulează ultima acțiune?
++ Ctrl+Z
+- Ctrl+S
+- Ctrl+V
+= Merge în aproape toate programele.
+? Câți biți are un byte?
++ 8
+- 10
+- 2
+= Definiție.
+? Fișierul „vacanta.jpg” este
++ o imagine
+- un sunet
+- un program
+= După extensie.
+? Ce păstrează datele dacă se strică discul?
++ o copie în alt loc
+- o scurtătură pe ecran
+- golirea coșului
+= Copia trebuie să fie pe alt dispozitiv.
+? Care unitate este cea mai mare?
++ GB
+- MB
+- KB
+= 1 GB = 1000 MB.
+@clasa VII
+# Algoritmi cu cifrele unui număr și divizibilitate
+@cuvinte rest, cât, mod, div, suma cifrelor, inversul unui număr, palindrom, număr prim, contor, structură repetitivă, cât timp, acumulator
+## Pe scurt
+Ultima cifră a unui număr este restul împărțirii la 10. Dacă împarți la 10 fără rest, cifra dispare. Repetând acești pași, treci prin toate cifrele.
+## Definiții
+Restul se scrie % în C++ și Python; câtul întreg se scrie / între întregi în C++ și // în Python.
+Contorul numără, acumulatorul adună valori.
+Palindromul se citește la fel de la dreapta la stânga: 1331.
+## Exemplu rezolvat
+Numără cifrele pare ale lui 40528.
+cifre = 0; n = 40528
+cât timp n > 0: dacă (n % 10) % 2 == 0, cifre crește cu 1; n = n // 10
+Cifrele: 8 par, 2 par, 5 impar, 0 par, 4 par.
+Rezultat: 4.
+## Greșeli frecvente
+Dacă uiți n = n // 10, bucla nu se mai termină.
+Pentru n = 0 bucla „cât timp n > 0” nu rulează deloc, deși 0 are o cifră.
+Contorul trebuie pus la 0 înainte de buclă, nu în ea.
+## Întrebări
+? Cât este 2764 % 10?
++ 4
+- 276
+- 2
+= Ultima cifră.
+? Cât este 2764 // 100?
++ 27
+- 64
+- 276
+= Se taie ultimele două cifre.
+? Care este palindrom?
++ 9449
+- 9494
+- 9944
+= Se citește la fel în ambele sensuri.
+? Cum verifici dacă n este multiplu de 7?
++ n % 7 == 0
+- n / 7 == 0
+- n % 7 == 1
+= Restul trebuie să fie 0.
+? Ce variabilă adună valorile într-o buclă?
++ acumulatorul
+- contorul de pași
+- condiția
+= Pornește de la 0.

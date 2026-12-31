@@ -1,0 +1,188 @@
+@materie Matematică
+@clasa VI
+@capitol Mulțimi și divizibilitate
+# Cel mai mare divizor comun și cel mai mic multiplu comun
+@cuvinte cmmdc, cmmmc, c.m.m.d.c., c.m.m.m.c., descompunere în factori primi, numere prime între ele, divizor, multiplu, pachete egale, se întâlnesc din nou
+## Pe scurt
+Cel mai mare divizor comun (c.m.m.d.c.) este cel mai mare număr care împarte exact două numere. Cel mai mic multiplu comun (c.m.m.m.c.) este cel mai mic număr nenul care se împarte la amândouă. Se află din descompunerea în factori primi.
+## Definiții
+Numărul prim are exact doi divizori: 1 și el însuși. Numărul 1 nu este prim.
+Două numere sunt prime între ele dacă au c.m.m.d.c. egal cu 1.
+La c.m.m.d.c. se iau factorii comuni la puterea cea mai mică; la c.m.m.m.c. se iau toți factorii la puterea cea mai mare.
+## Formule
+c.m.m.d.c.(a, b) · c.m.m.m.c.(a, b) = a · b
+## Exemplu rezolvat
+Un autobuz pleacă din stație la 12 minute, altul la 18 minute. Au plecat împreună la ora 8. Când mai pleacă împreună?
+12 = 2² · 3 și 18 = 2 · 3².
+c.m.m.m.c. = 2² · 3² = 36.
+Pleacă din nou împreună la 8:36.
+## Greșeli frecvente
+„Împart în cât mai multe pachete egale” cere c.m.m.d.c.; „se întâlnesc din nou” cere c.m.m.m.c.
+Două numere prime între ele nu sunt neapărat prime: 8 și 9.
+2 este număr prim, singurul par.
+## Întrebări
+? c.m.m.d.c.(24, 36) este
++ 12
+- 6
+- 72
+= 24 = 2³·3, 36 = 2²·3², deci 2²·3.
+? c.m.m.m.c.(4, 10) este
++ 20
+- 40
+- 2
+= 2²·5.
+? Care pereche este de numere prime între ele?
++ 14 și 15
+- 14 și 21
+- 15 și 25
+= 14 și 15 nu au divizori comuni în afară de 1.
+? Câți divizori are un număr prim?
++ doi
+- unul
+- trei
+= 1 și el însuși.
+? Ai 20 de mere și 30 de pere. Cel mai mare număr de pungi identice este
++ 10
+- 5
+- 60
+= c.m.m.d.c.(20, 30) = 10: câte 2 mere și 3 pere.
+@capitol Numere raționale
+# Numere raționale: operații și ecuații
+@cuvinte număr rațional, Q, fracție negativă, opus, invers, valoare absolută, ordonare, ecuația ax + b = c, numitor comun
+## Pe scurt
+Un număr rațional se poate scrie ca fracție a/b, cu a și b întregi și b diferit de 0. Regulile semnelor sunt aceleași ca la numerele întregi, iar calculul se face ca la fracții.
+## Definiții
+Mulțimea numerelor raționale se notează Q și cuprinde numerele naturale și întregi.
+Opusul lui a este −a; inversul lui a este 1/a, pentru a nenul.
+Orice fracție zecimală finită sau periodică este un număr rațional.
+## Formule
+a/b + c/d = (ad + bc)/(bd)
+(a/b) · (c/d) = ac/(bd); (a/b) : (c/d) = (a/b) · (d/c)
+## Exemplu rezolvat
+Rezolvă ecuația 2x/3 − 1/2 = 5/6.
+2x/3 = 5/6 + 1/2 = 5/6 + 3/6 = 8/6 = 4/3.
+x = 4/3 · 3/2 = 2.
+Verificare: 4/3 − 1/2 = 8/6 − 3/6 = 5/6.
+## Greșeli frecvente
+La împărțire se răstoarnă a doua fracție, nu prima.
+−1/2 este mai mare decât −3/4: la numere negative ordinea se inversează.
+Când treci un termen în partea cealaltă îi schimbi semnul; când treci un factor, împarți la el.
+## Întrebări
+? −2/3 + 1/6 este
++ −1/2
+- −1/9
+- 5/6
+= −4/6 + 1/6 = −3/6.
+? Inversul lui −5/7 este
++ −7/5
+- 5/7
+- 7/5
+= Semnul rămâne, fracția se răstoarnă.
+? (−3/4) : (1/2) este
++ −3/2
+- −3/8
+- 3/2
+= −3/4 · 2.
+? Soluția ecuației x/4 + 1 = 3 este
++ 8
+- 2
+- 16
+= x/4 = 2.
+? Care număr este cel mai mic?
++ −1,5
+- −1,25
+- −1
+= Este cel mai departe la stânga pe axă.
+@capitol Organizarea datelor
+# Grafice, medie și probabilitate
+@cuvinte tabel, diagramă, frecvență, medie aritmetică, medie ponderată, probabilitate, zar, monedă, cazuri favorabile, cazuri posibile, sistem de coordonate
+## Pe scurt
+Datele se strâng în tabele și se arată prin grafice. Probabilitatea unui eveniment este numărul cazurilor favorabile împărțit la numărul cazurilor posibile, dacă toate sunt la fel de probabile.
+## Definiții
+Frecvența arată de câte ori apare o valoare.
+Media ponderată ține cont de câte ori apare fiecare valoare.
+Evenimentul sigur are probabilitatea 1, cel imposibil 0.
+Punctul din plan se scrie (x, y): întâi abscisa, apoi ordonata.
+## Formule
+P = cazuri favorabile / cazuri posibile
+Media ponderată = (n₁·a₁ + n₂·a₂ + …)/(n₁ + n₂ + …)
+## Exemplu rezolvat
+Într-o pungă sunt 3 bile roșii, 5 albastre și 2 verzi. Care e probabilitatea să scoți una roșie?
+Cazuri posibile: 3 + 5 + 2 = 10. Favorabile: 3.
+P = 3/10, adică 30%.
+## Greșeli frecvente
+Probabilitatea nu poate fi mai mare decât 1.
+După cinci căderi pe „cap”, moneda nu „datorează” o „pajură”: la fiecare aruncare probabilitatea e tot 1/2.
+Media a două note de 6 și una de 9 este 7, nu 7,5.
+## Întrebări
+? Probabilitatea să iasă un număr par la zar este
++ 1/2
+- 1/6
+- 1/3
+= Favorabile: 2, 4, 6.
+? Media numerelor 4, 7 și 10 este
++ 7
+- 10,5
+- 21
+= 21 : 3.
+? Un eveniment imposibil are probabilitatea
++ 0
+- 1
+- −1
+= Nu există niciun caz favorabil.
+? Două note de 8 și una de 5 dau media
++ 7
+- 6,5
+- 8
+= 21 : 3.
+? În punctul (3, −2), ordonata este
++ −2
+- 3
+- 5
+= A doua coordonată.
+@capitol Triunghiul
+# Cazurile de congruență ale triunghiurilor
+@cuvinte congruență, LUL, ULU, LLL, latură unghi latură, triunghi dreptunghic, ipotenuză catetă, metoda triunghiurilor congruente, triunghi isoscel, bisectoare, mediatoare
+## Pe scurt
+Două triunghiuri sunt congruente dacă au toate laturile și unghiurile egale. Nu trebuie verificate toate șase: ajung trei elemente potrivite, după cazurile LUL, ULU sau LLL.
+## Definiții
+LUL: două laturi și unghiul dintre ele.
+ULU: o latură și unghiurile alăturate ei.
+LLL: toate cele trei laturi.
+La triunghiurile dreptunghice ajung două elemente: catetă-catetă, ipotenuză-catetă, catetă-unghi, ipotenuză-unghi ascuțit.
+Mediatoarea este perpendiculara dusă prin mijlocul unui segment; punctele ei sunt egal depărtate de capete.
+## Exemplu rezolvat
+Triunghiul ABC este isoscel, AB = AC, iar AM este mediană. Arată că AM este și înălțime.
+AB = AC, BM = MC și AM este latură comună, deci triunghiurile ABM și ACM sunt congruente (LLL).
+Unghiurile AMB și AMC sunt egale și au suma 180°, deci fiecare are 90°.
+AM este perpendiculară pe BC.
+## Greșeli frecvente
+Trei unghiuri egale nu dau congruență: triunghiurile pot avea mărimi diferite.
+La LUL unghiul trebuie să fie între cele două laturi.
+Vârfurile se scriu în ordinea corespunzătoare.
+## Întrebări
+? Ce caz folosește două laturi și unghiul dintre ele?
++ LUL
+- ULU
+- LLL
+= Latură, unghi, latură.
+? Unghiurile de la baza unui triunghi isoscel sunt
++ egale
+- complementare
+- drepte
+= Laturilor egale li se opun unghiuri egale.
+? Un punct de pe mediatoarea lui AB este la 7 cm de A. La ce distanță este de B?
++ 7 cm
+- 3,5 cm
+- 14 cm
+= Este egal depărtat de capete.
+? De ce UUU nu este caz de congruență?
++ triunghiurile pot fi asemenea, dar de mărimi diferite
+- unghiurile nu se pot măsura
+- suma lor nu este 180°
+= Un triunghi și harta lui la scară au aceleași unghiuri.
+? Unghiul de la vârf al unui triunghi isoscel are 40°. Un unghi de la bază are
++ 70°
+- 40°
+- 140°
+= (180° − 40°) : 2.

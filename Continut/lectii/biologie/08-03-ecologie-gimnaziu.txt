@@ -1,0 +1,46 @@
+@materie Biologie
+@clasa VIII
+@capitol Ecosisteme
+# Lanțuri trofice, biodiversitate și protejarea naturii
+@cuvinte producător, consumator, descompunător, piramidă trofică, specie invazivă, arie protejată, Delta Dunării, Retezat, poluare, reciclare, specie pe cale de dispariție, zimbru, relații între specii
+## Pe scurt
+Energia Soarelui intră în ecosistem prin plante și trece de la un organism la altul prin lanțul trofic. La fiecare treaptă se pierde multă energie, aproximativ 90%. Biodiversitatea face ecosistemul mai stabil.
+## Definiții
+Producătorii fac hrană, consumatorii mănâncă alte organisme, descompunătorii transformă resturile în substanțe minerale.
+Rețeaua trofică este formată din mai multe lanțuri legate între ele.
+Specia invazivă este adusă din altă parte și se înmulțește în dauna celor locale.
+Aria protejată este un teritoriu unde natura este ocrotită prin lege.
+## Exemplu rezolvat
+Iarbă → iepure → vulpe. Ce se întâmplă dacă dispar vulpile?
+Iepurii se înmulțesc și mănâncă prea multă iarbă.
+După un timp hrana nu mai ajunge, iar numărul iepurilor scade brusc.
+## Greșeli frecvente
+Săgeata din lanțul trofic merge de la cel mâncat la cel care mănâncă: arată drumul energiei.
+Prădătorii nu sunt „răi”: țin sub control numărul celorlalți.
+Ciupercile și bacteriile nu sunt producători, ci descompunători.
+## Întrebări
+? Care este producătorul în lanțul grâu, șoarece, bufniță?
++ grâul
+- șoarecele
+- bufnița
+= Face fotosinteză.
+? Câtă energie trece, aproximativ, la treapta următoare?
++ 10%
+- 50%
+- 90%
+= Restul se pierde mai ales prin căldură.
+? Ce fac descompunătorii?
++ redau solului substanțe minerale
+- produc oxigen
+- mănâncă numai plante vii
+= Închid circuitul materiei.
+? Albina și floarea au o relație
++ folositoare pentru amândouă
+- de parazitism
+- de concurență
+= Se numește mutualism.
+? Cea mai mare rezervație naturală de baltă din România este
++ Delta Dunării
+- Retezat
+- Lacul Snagov
+= Este rezervație a biosferei.

@@ -1,0 +1,90 @@
+@materie Limba și literatura română
+@clasa V
+@capitol Text și comunicare
+# Text liric și text dramatic: primele noțiuni
+@cuvinte poezie, eu liric, vers, strofă, rimă, ritm, catren, replică, didascalii, act, scenă, personaj de teatru, comparație, personificare, epitet, enumerație, repetiție
+## Pe scurt
+Textul liric exprimă sentimente prin vocea eului liric. Textul dramatic este scris ca să fie jucat pe scenă, prin replici și indicații ale autorului.
+## Definiții
+Versul este un rând de poezie, strofa un grup de versuri; catrenul are patru versuri.
+Rima este potrivirea sunetelor de la sfârșitul versurilor: împerecheată (aabb), încrucișată (abab), îmbrățișată (abba).
+Epitetul este o însușire care surprinde; comparația folosește „ca”, „precum”; personificarea dă însușiri omenești lucrurilor.
+Didascaliile sunt indicațiile autorului dramatic despre decor, ton și gesturi.
+## Exemplu rezolvat
+Ce figuri de stil sunt în „Vântul obosit se culcă pe câmpia albă ca laptele”?
+„Vântul se culcă”: personificare.
+„obosit”, „albă”: epitete.
+„albă ca laptele”: comparație.
+## Greșeli frecvente
+Eul liric nu este autorul; este vocea din poezie.
+Nu orice poezie este text liric: balada și fabula povestesc o întâmplare.
+Orice „ca” nu înseamnă comparație: „lucrează ca medic” arată calitatea.
+## Întrebări
+? Rima abab se numește
++ încrucișată
+- împerecheată
+- îmbrățișată
+= Versul 1 rimează cu 3, versul 2 cu 4.
+? „Pădurea oftează” este
++ o personificare
+- o comparație
+- o enumerație
+= Un lucru face ceva omenesc.
+? Indicațiile din paranteză într-o piesă se numesc
++ didascalii
+- replici
+- strofe
+= Sunt pentru actori și regizor.
+? Vocea care exprimă sentimente în poezie este
++ eul liric
+- naratorul
+- autorul
+= Naratorul povestește în textul epic.
+? O strofă de patru versuri se numește
++ catren
+- terțină
+- distih
+= Terțina are trei, distihul două.
+# Punctuația și ortografia de bază
+@cuvinte virgulă, punct, două puncte, ghilimele, linie de dialog, sa sau s-a, la sau l-a, ia sau i-a, neam sau ne-am, copii copiii, doi de i, majusculă, vocativ
+## Pe scurt
+Punctuația arată pauzele și tonul. Cratima leagă două cuvinte rostite împreună. Înlocuirea cu alt cuvânt te ajută să afli dacă scrii legat sau cu cratimă.
+## Definiții
+Virgula desparte termenii unei enumerații și vocativul de restul propoziției.
+Linia de dialog arată că începe vorbirea unui personaj.
+Vocativul este forma prin care chemi pe cineva: „Ioana, vino!”.
+## Exemplu rezolvat
+„Ea (ia/i-a) cartea și (ia/i-a) dat-o fratelui.” Cum se scrie corect?
+Primul se înlocuiește cu „primește”, deci este verb: ia.
+Al doilea se desparte în „îi a dat”, deci: i-a dat-o.
+Corect: „Ea ia cartea și i-a dat-o fratelui.”
+## Greșeli frecvente
+Între subiect și predicat nu se pune virgulă.
+„Copiii” cu trei de i înseamnă „toți copiii aceia”; „copii” cu doi, „niște copii”.
+„Vreo” se scrie legat când înseamnă „aproximativ”; „vre-o” nu există.
+## Întrebări
+? Completează: „El ... dus acasă.”
++ s-a
+- sa
+- s'a
+= Se poate spune „el va merge”: verb cu pronume.
+? Unde este virgula corectă?
++ Mihai, închide ușa!
+- Mihai închide, ușa!
+- Mihai închide ușa,
+= Vocativul se desparte prin virgulă.
+? „Toți ... din clasă au venit.”
++ copiii
+- copii
+- copi
+= Substantiv articulat la plural.
+? Înaintea unei enumerații se pot pune
++ două puncte
+- punct și virgulă de două ori
+- ghilimele obligatorii
+= Anunță ce urmează.
+? Titlul unei opere citate în propoziție se scrie
++ între ghilimele
+- între paranteze
+- fără nimic
+= Exemplu: „Amintiri din copilărie”.

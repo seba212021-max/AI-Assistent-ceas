@@ -1,0 +1,49 @@
+@materie Fizică
+@clasa Facultate
+@capitol Fizică cuantică
+# Funcția de undă, ecuația lui Schrödinger și groapa de potențial
+@cuvinte mecanică cuantică, probabilitate, Heisenberg, incertitudine, niveluri de energie, efect tunel, superpoziție, măsurare, particulă în cutie, spin, constanta Planck
+## Pe scurt
+În mecanica cuantică, starea unei particule este descrisă de funcția de undă ψ. Pătratul modulului ei dă densitatea de probabilitate de a găsi particula. O particulă închisă poate avea numai anumite energii.
+## Definiții
+Principiul de incertitudine: poziția și impulsul nu pot fi cunoscute amândouă oricât de precis.
+Superpoziția este combinația mai multor stări posibile.
+Efectul tunel: particula poate trece printr-o barieră mai înaltă decât energia ei.
+## Formule
+Δx · Δp ≥ ħ/2, cu ħ = h/(2π)
+−(ħ²/2m)·ψ″ + V·ψ = E·ψ
+Groapă infinită de lățime L: Eₙ = n²h²/(8mL²), n = 1, 2, 3…
+## Exemplu rezolvat
+De câte ori este mai mare energia nivelului n = 3 față de nivelul fundamental într-o groapă infinită?
+Eₙ este proporțională cu n².
+E₃/E₁ = 9. Dacă groapa se lărgește de 2 ori, toate energiile scad de 4 ori.
+## Greșeli frecvente
+Incertitudinea nu vine din aparate proaste; este o proprietate a naturii.
+Nivelul fundamental nu are energia zero.
+Funcția de undă nu este o undă materială; doar |ψ|² are înțeles direct.
+## Întrebări
+? |ψ|² reprezintă
++ densitatea de probabilitate
+- energia
+- viteza
+= Interpretarea lui Born.
+? E₂/E₁ în groapa infinită este
++ 4
+- 2
+- 8
+= n².
+? Trecerea printr-o barieră prea înaltă se numește
++ efect tunel
+- efect fotoelectric
+- difracție
+= Explică dezintegrarea alfa.
+? Dacă poziția este foarte bine cunoscută, impulsul este
++ foarte nesigur
+- zero
+- la fel de bine cunoscut
+= Heisenberg.
+? De ce nu observăm efecte cuantice la o minge?
++ h este foarte mic față de mărimile ei
+- mingea nu are masă
+- legile fizicii sunt altele
+= Lungimea de undă este neglijabilă.

@@ -1,0 +1,51 @@
+@materie Economie
+@clasa Facultate
+@capitol Finanțe
+# Contabilitate de bază: activ, pasiv, profit
+@cuvinte bilanț, capital propriu, datorii, cont de profit și pierdere, cheltuieli, venituri, amortizare, flux de numerar, debit, credit, faliment, lichiditate
+## Pe scurt
+Bilanțul arată ce are o firmă (active) și din ce bani (capital propriu și datorii). Contul de profit și pierdere arată veniturile și cheltuielile dintr-o perioadă. Profitul nu este același lucru cu banii din cont.
+## Definiții
+Activ: clădiri, utilaje, stocuri, bani, sume de încasat.
+Pasiv: capital propriu plus datorii.
+Amortizarea împarte costul unui bun pe anii în care este folosit.
+Lichiditatea arată cât de ușor se transformă ceva în bani.
+## Formule
+Active = capital propriu + datorii
+Profit = venituri − cheltuieli
+Amortizare liniară anuală = valoare / durata de folosire
+## Exemplu rezolvat
+O firmă are active de 500 000 lei și datorii de 320 000 lei. Cumpără cu bani împrumutați un utilaj de 60 000 lei, folosit 5 ani. Ce se schimbă?
+Capital propriu: 500 000 − 320 000 = 180 000 lei, neschimbat la cumpărare.
+Active: 560 000 lei; datorii: 380 000 lei.
+Amortizarea anuală: 60 000 : 5 = 12 000 lei.
+## Greșeli frecvente
+O firmă profitabilă poate rămâne fără bani dacă clienții plătesc târziu.
+Un împrumut primit nu este venit.
+Amortizarea este cheltuială, dar nu iese un ban din cont în acel moment.
+## Întrebări
+? Active 200, datorii 150. Capitalul propriu este
++ 50
+- 350
+- 150
+= Diferența.
+? Un credit primit de la bancă este
++ datorie
+- venit
+- profit
+= Trebuie returnat.
+? Un laptop de 6000 lei folosit 3 ani are amortizarea anuală de
++ 2000 lei
+- 6000 lei
+- 3000 lei
+= 6000 : 3.
+? Venituri 90, cheltuieli 110 înseamnă
++ pierdere de 20
+- profit de 20
+- capital de 200
+= 90 − 110.
+? Cel mai lichid activ este
++ banii din cont
+- clădirea
+- utilajul
+= Se folosesc imediat.

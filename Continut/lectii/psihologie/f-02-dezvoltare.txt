@@ -1,0 +1,46 @@
+@materie Psihologie
+@clasa Facultate
+@capitol Psihologia dezvoltării
+# Stadiile lui Piaget și Erikson
+@cuvinte Piaget, Erikson, stadiu senzoriomotor, preoperațional, operațiilor concrete, operațiilor formale, adolescență, identitate, Vîgotski, atașament, Bowlby, dezvoltare cognitivă
+## Pe scurt
+Piaget descrie patru stadii ale gândirii copilului. Erikson descrie opt etape ale vieții, fiecare cu un conflict de rezolvat. La adolescență, întrebarea principală este „cine sunt eu?”.
+## Definiții
+Senzoriomotor (0-2 ani): copilul cunoaște prin simțuri și mișcare. Preoperațional (2-7): folosește simboluri, gândire centrată pe sine. Operații concrete (7-11): logică pe lucruri reale. Operații formale (după 11-12): gândire abstractă.
+Conservarea este înțelegerea că o cantitate nu se schimbă când îi schimbi forma.
+Zona proximei dezvoltări (Vîgotski): ce poate face copilul cu ajutor, dar încă nu singur.
+Atașamentul este legătura afectivă stabilă dintre copil și îngrijitor.
+## Exemplu rezolvat
+Torni aceeași apă dintr-un pahar lat într-unul înalt. Un copil de 5 ani spune că acum este mai multă. De ce?
+Este în stadiul preoperațional și se ia după înălțime.
+Nu a dobândit încă ideea de conservare.
+## Greșeli frecvente
+Vârstele stadiilor sunt medii, nu limite fixe.
+Studii mai noi arată că bebelușii înțeleg mai mult decât credea Piaget.
+O etapă Erikson nerezolvată nu condamnă omul; se poate reveni asupra ei.
+## Întrebări
+? Gândirea abstractă apare în stadiul
++ operațiilor formale
+- senzoriomotor
+- preoperațional
+= După 11-12 ani.
+? Conflictul adolescenței la Erikson este
++ identitate sau confuzie de rol
+- încredere sau neîncredere
+- autonomie sau rușine
+= Primul an de viață are încredere-neîncredere.
+? Zona proximei dezvoltări îi aparține lui
++ Vîgotski
+- Piaget
+- Freud
+= Accent pe ajutorul altora.
+? Copilul care înțelege conservarea este cel puțin în stadiul
++ operațiilor concrete
+- senzoriomotor
+- preoperațional
+= În jur de 7 ani.
+? Teoria atașamentului este legată de
++ Bowlby
+- Skinner
+- Pavlov
+= Dezvoltată mai departe de Ainsworth.

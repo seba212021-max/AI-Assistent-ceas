@@ -1,0 +1,96 @@
+@materie Inginerie
+@clasa Facultate
+@capitol Electronică și energie
+# Circuite logice: porți, sumatoare, bistabile
+@cuvinte poartă logică, AND, OR, NOT, XOR, NAND, algebră booleană, De Morgan, sumator, bistabil, registru, tabel de adevăr, electronică digitală, CPU
+## Pe scurt
+Circuitele digitale lucrează cu 0 și 1. Porțile logice combină semnalele după reguli simple, iar din ele se construiesc sumatoare, memorii și procesoare.
+## Definiții
+AND dă 1 numai dacă ambele intrări sunt 1. OR dă 1 dacă cel puțin una este 1. XOR dă 1 dacă intrările sunt diferite.
+NAND este universală: din ea se poate construi orice circuit logic.
+Bistabilul păstrează un bit.
+## Formule
+De Morgan: NOT(A AND B) = NOT A OR NOT B; NOT(A OR B) = NOT A AND NOT B
+Semisumator: S = A XOR B; C = A AND B
+## Exemplu rezolvat
+Adună biții A = 1 și B = 1 cu un semisumator.
+S = 1 XOR 1 = 0.
+C = 1 AND 1 = 1.
+Rezultatul este 10 în binar, adică 2.
+## Greșeli frecvente
+XOR nu este OR: diferă când ambele intrări sunt 1.
+Negarea unei paranteze schimbă și operația, nu doar variabilele.
+Ieșirea unei porți apare cu o mică întârziere; de aici vine limita de frecvență.
+## Întrebări
+? 1 XOR 1 este
++ 0
+- 1
+- 10
+= Intrări egale.
+? Ce poartă este universală?
++ NAND
+- AND
+- OR
+= Din ea se pot face toate.
+? NOT(A OR B) este egal cu
++ NOT A AND NOT B
+- NOT A OR NOT B
+- A AND B
+= De Morgan.
+? Câți biți păstrează un registru cu 8 bistabile?
++ 8
+- 256
+- 3
+= Are 256 de stări posibile.
+? Transportul semisumatorului este
++ A AND B
+- A XOR B
+- A OR B
+= Este 1 doar la 1 + 1.
+# Schimbul de căldură: izolația casei și pompa de căldură
+@cuvinte conductivitate termică, rezistență termică, polistiren, pierderi de căldură, COP, pompă de căldură, aer condiționat, radiator, eficiență energetică, coeficient global
+## Pe scurt
+Căldura trece prin pereți cu atât mai repede cu cât materialul conduce mai bine, peretele este mai subțire și diferența de temperatură este mai mare. Pompa de căldură mută căldura, nu o produce, de aceea livrează mai multă energie decât consumă.
+## Definiții
+Conductivitatea termică λ se măsoară în W/(m·K); izolanții au λ mic, în jur de 0,04.
+Rezistența termică a unui strat este grosimea împărțită la conductivitate.
+COP este raportul dintre căldura livrată și energia electrică consumată.
+## Formule
+P = λ·A·ΔT/d
+R = d/λ; straturile se adună: R = R₁ + R₂
+COP = Q/W
+## Exemplu rezolvat
+Un perete de 20 m² are 25 cm de cărămidă cu λ = 0,5. În casă sunt 20 °C, afară 0 °C. Ce putere se pierde și cât scade cu 10 cm de polistiren (λ = 0,04)?
+R₁ = 0,25/0,5 = 0,5; P = 20·20/0,5 = 800 W.
+R₂ = 0,10/0,04 = 2,5; total 3.
+P = 400/3 ≈ 133 W, de 6 ori mai puțin.
+## Greșeli frecvente
+Un COP de 4 nu încalcă legea conservării energiei: restul căldurii vine de afară.
+Haina nu încălzește, ci încetinește pierderea căldurii corpului.
+Dublarea grosimii izolației înjumătățește pierderile prin acel strat, nu le anulează.
+## Întrebări
+? O pompă de căldură consumă 1 kWh și livrează 4 kWh. COP este
++ 4
+- 0,25
+- 5
+= Q/W.
+? Un izolant bun are λ
++ mic
+- mare
+- egal cu 1
+= Conduce greu căldura.
+? Rezistența termică pentru 8 cm cu λ = 0,04 este
++ 2 m²·K/W
+- 0,5 m²·K/W
+- 3,2 m²·K/W
+= 0,08/0,04.
+? Dacă diferența de temperatură se dublează, pierderea
++ se dublează
+- rămâne la fel
+- se înjumătățește
+= P este proporțională cu ΔT.
+? De unde ia căldura o pompă aer-apă iarna?
++ din aerul de afară
+- numai din rețeaua electrică
+- din gaz
+= Și aerul rece conține energie.

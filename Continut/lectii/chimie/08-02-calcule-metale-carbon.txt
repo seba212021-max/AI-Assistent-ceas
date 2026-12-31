@@ -1,0 +1,142 @@
+@materie Chimie
+@clasa VIII
+@capitol Calcule chimice
+# Molul, masa molară și calcule pe ecuație
+@cuvinte mol, masă moleculară, conservarea masei, numărul lui Avogadro, reactant, produs, raport de masă, compoziție procentuală
+## Pe scurt
+Molul este cantitatea de substanță care conține 6,022·10²³ particule. Masa unui mol, în grame, are aceeași valoare cu masa moleculară. Într-o reacție, masa reactanților este egală cu masa produșilor.
+## Definiții
+Masa moleculară este suma maselor atomilor din formulă.
+Coeficienții ecuației arată raportul în moli dintre substanțe.
+Compoziția procentuală arată câte grame din fiecare element sunt în 100 g de substanță.
+## Formule
+n = m/M
+%element = (masa elementului din formulă / masa moleculară) · 100
+## Exemplu rezolvat
+Câtă apă se formează din arderea a 8 g de hidrogen?
+2H₂ + O₂ → 2H₂O.
+n(H₂) = 8/2 = 4 moli, deci se formează 4 moli de apă.
+m = 4·18 = 72 g.
+## Greșeli frecvente
+Înainte de orice calcul, ecuația trebuie egalată.
+Se păstrează masa și numărul atomilor, nu numărul moleculelor.
+Indicele din formulă nu se modifică la egalare, doar coeficientul din față.
+## Întrebări
+? Masa molară a CO₂ este
++ 44 g/mol
+- 28 g/mol
+- 56 g/mol
+= 12 + 2·16.
+? 36 g de apă înseamnă
++ 2 moli
+- 18 moli
+- 0,5 moli
+= 36/18.
+? Procentul de oxigen din apă este aproximativ
++ 88,9%
+- 33,3%
+- 11,1%
+= 16/18.
+? Din 12 g de carbon și 32 g de oxigen se obțin
++ 44 g de CO₂
+- 32 g de CO₂
+- 20 g de CO₂
+= Masa se conservă.
+? În ecuația N₂ + 3H₂ → 2NH₃, 1 mol de azot dă
++ 2 moli de amoniac
+- 1 mol de amoniac
+- 3 moli de amoniac
+= Raportul este 1 la 2.
+@capitol Metale și nemetale
+# Metale: seria activității și ruginirea
+@cuvinte fier, aluminiu, cupru, zinc, coroziune, rugină, aliaj, oțel, bronz, alamă, reacție de substituție, hidrogen, metale nobile, galvanizare
+## Pe scurt
+Metalele conduc curentul și căldura, au luciu și se pot prelucra. Un metal mai activ scoate un metal mai puțin activ din sarea lui. Metalele aflate înaintea hidrogenului în seria activității scot hidrogenul din acizi.
+## Definiții
+Seria activității, simplificat: K, Ca, Na, Mg, Al, Zn, Fe, Ni, Sn, Pb, H, Cu, Hg, Ag, Au.
+Coroziunea este distrugerea metalului de către mediu; rugina apare pe fier în prezența apei și a oxigenului.
+Aliajele sunt amestecuri cu metale: oțelul din fier și carbon, bronzul din cupru și staniu, alama din cupru și zinc.
+## Formule
+Zn + 2HCl → ZnCl₂ + H₂
+Fe + CuSO₄ → FeSO₄ + Cu
+## Exemplu rezolvat
+Un cui de fier stă într-o soluție albastră de sulfat de cupru. Ce se întâmplă?
+Fierul este mai activ decât cuprul, deci îl înlocuiește.
+Cuiul se acoperă cu un strat roșiatic de cupru, iar albastrul soluției se deschide.
+## Greșeli frecvente
+Cuprul nu scoate hidrogen din acidul clorhidric, fiindcă este după hidrogen în serie.
+Aluminiul este activ, dar pare rezistent: se acoperă cu un strat subțire de oxid protector.
+Acidul se toarnă în apă, niciodată apa în acid.
+## Întrebări
+? Care metal nu reacționează cu acidul clorhidric diluat?
++ cuprul
+- zincul
+- magneziul
+= Este după hidrogen.
+? Bronzul conține
++ cupru și staniu
+- cupru și zinc
+- fier și carbon
+= Alama are zinc.
+? Ce îi trebuie fierului ca să ruginească?
++ apă și oxigen
+- doar apă
+- doar lumină
+= Lipsa unuia oprește ruginirea.
+? Zn + CuSO₄ dă
++ ZnSO₄ + Cu
+- nu reacționează
+- ZnCu + SO₄
+= Zincul este mai activ.
+? De ce se vopsesc podurile de fier?
++ ca aerul și apa să nu ajungă la metal
+- ca să fie mai ușoare
+- ca să conducă mai bine
+= Stratul oprește coroziunea.
+# Nemetale și carbonul: de la gaze la combustibili
+@cuvinte oxigen, hidrogen, clor, sulf, carbon, diamant, grafit, dioxid de carbon, monoxid de carbon, metan, combustibil, arderi, ozon, identificarea gazelor
+## Pe scurt
+Nemetalele sunt de obicei slabe conducătoare și au stări diferite. Oxigenul întreține arderea, hidrogenul arde, dioxidul de carbon tulbură apa de var. Carbonul formează diamantul, grafitul și mii de compuși organici.
+## Definiții
+Alotropia este existența aceluiași element în mai multe forme: diamant și grafit, oxigen și ozon.
+Combustibilii fosili sunt cărbunele, petrolul și gazul metan.
+Arderea completă a carbonului dă CO₂, cea incompletă dă CO, un gaz toxic fără miros.
+## Formule
+C + O₂ → CO₂; 2C + O₂ → 2CO
+CH₄ + 2O₂ → CO₂ + 2H₂O
+CO₂ + Ca(OH)₂ → CaCO₃ + H₂O
+## Exemplu rezolvat
+Ai trei eprubete cu oxigen, hidrogen și dioxid de carbon. Cum le deosebești?
+Apropii un chibrit aprins: hidrogenul arde cu un pocnet.
+Oxigenul reaprinde o așchie care abia mai arde.
+Dioxidul de carbon stinge flacăra și tulbură apa de var.
+## Greșeli frecvente
+Diamantul și grafitul sunt formate din același element; diferă așezarea atomilor.
+CO și CO₂ nu sunt același gaz: primul e foarte toxic, al doilea este cel expirat.
+Oxigenul nu arde, ci întreține arderea.
+## Întrebări
+? Ce gaz tulbură apa de var?
++ dioxidul de carbon
+- oxigenul
+- azotul
+= Se formează carbonat de calciu, insolubil.
+? Forma carbonului care conduce curentul este
++ grafitul
+- diamantul
+- ozonul
+= Are electroni mobili între straturi.
+? Cel mai mult gaz din aer este
++ azotul
+- oxigenul
+- dioxidul de carbon
+= Circa 78%.
+? Ardere fără destul aer înseamnă pericol de
++ monoxid de carbon
+- ozon
+- hidrogen
+= De aceea coșul trebuie să tragă bine.
+? Gazul de la aragaz este în principal
++ metan
+- butan și azot
+- hidrogen
+= CH₄, în rețeaua de gaz natural.

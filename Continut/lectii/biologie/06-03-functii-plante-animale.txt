@@ -1,0 +1,134 @@
+@materie Biologie
+@clasa V
+@capitol Lumea vie
+# Regnurile lumii vii și cum lucrează un biolog
+@cuvinte clasificare, bacterii, protiste, ciuperci, plante, animale, specie, microscop, lupă, observație, experiment, ierbar, mucegai, drojdie, licheni
+## Pe scurt
+Viețuitoarele sunt grupate după asemănări în cinci regnuri: monere (bacterii), protiste, fungi (ciuperci), plante și animale. Specia cuprinde indivizi asemănători care pot avea împreună urmași fertili.
+## Definiții
+Bacteriile au o singură celulă, fără nucleu adevărat.
+Ciupercile nu fac fotosinteză; se hrănesc cu materie organică.
+Lichenii sunt asocierea dintre o ciupercă și o algă.
+Experimentul compară o probă cu o alta, martor, în care un singur lucru este diferit.
+## Exemplu rezolvat
+Vrei să afli dacă fasolea are nevoie de lumină ca să crească verde.
+Pui boabe la fel, în pământ la fel, cu aceeași apă. O oală stă la lumină, alta în dulap.
+Singura diferență este lumina, deci diferența dintre plante se datorează ei.
+## Greșeli frecvente
+Ciupercile nu sunt plante: nu au clorofilă.
+Nu toate bacteriile sunt dăunătoare; unele fac iaurtul sau trăiesc folositor în intestin.
+Balena este mamifer, nu pește.
+## Întrebări
+? Din ce regn face parte drojdia?
++ fungi
+- plante
+- bacterii
+= Este o ciupercă unicelulară.
+? Ce nu au bacteriile?
++ nucleu adevărat
+- material genetic
+- membrană
+= Materialul genetic este liber în celulă.
+? Lichenul este format din
++ ciupercă și algă
+- mușchi și ferigă
+- două bacterii
+= Fiecare îi oferă celeilalte ceva.
+? Calul și măgarul sunt specii diferite pentru că
++ urmașul lor, catârul, este de obicei steril
+- au culori diferite
+- mănâncă altceva
+= Urmașii fertili definesc specia.
+? La ce folosește proba martor?
++ la comparație
+- la rezerve
+- la hrănirea plantelor
+= Arată ce s-ar întâmpla fără schimbarea făcută.
+@clasa VI
+@capitol Funcțiile fundamentale
+# Hrănirea și respirația la plante și animale
+@cuvinte autotrof, heterotrof, fotosinteză la gimnaziu, stomate, branhii, trahee, plămâni, digestie, rumegătoare, stomac, prădător, parazit, respirație prin piele
+## Pe scurt
+Plantele verzi își produc singure hrana prin fotosinteză, animalele o iau din mediu. Toate viețuitoarele respiră ziua și noaptea, ca să scoată energie din hrană.
+## Definiții
+Organismele autotrofe își fac hrana, cele heterotrofe o primesc gata făcută.
+Stomatele sunt deschideri din frunză prin care trec gazele și vaporii de apă.
+Peștii respiră prin branhii, insectele prin trahee, broasca prin plămâni și piele.
+Rumegătoarele au stomacul cu patru camere și bacterii care digeră celuloza.
+## Exemplu rezolvat
+De ce nu ținem multe plante într-un dormitor mic, închis, noaptea?
+Noaptea plantele doar respiră: consumă oxigen și elimină dioxid de carbon.
+Cantitatea este mică față de a unui om, deci câteva ghivece nu sunt un pericol.
+## Greșeli frecvente
+Plantele respiră tot timpul, nu numai noaptea; ziua fotosinteza ascunde schimbul invers de gaze.
+Hrana plantei nu vine din pământ: din sol ia apă și săruri, iar zaharurile le face în frunză.
+Peștele nu respiră apă, ci oxigenul dizolvat în ea.
+## Întrebări
+? Ce organisme sunt autotrofe?
++ plantele verzi
+- ciupercile
+- animalele
+= Fac fotosinteză.
+? Prin ce respiră insectele?
++ trahee
+- branhii
+- plămâni
+= Tuburi care duc aerul direct la țesuturi.
+? Pe unde intră dioxidul de carbon în frunză?
++ prin stomate
+- prin nervuri
+- prin pețiol
+= Sunt mai ales pe fața de jos.
+? De ce poate vaca să digere iarba?
++ are bacterii care descompun celuloza
+- are dinți foarte mari
+- bea multă apă
+= Bacteriile trăiesc în primele camere ale stomacului.
+? Ce gaz elimină o plantă la întuneric?
++ dioxid de carbon
+- oxigen
+- azot
+= Este doar respirație.
+# Circulația, excreția și mișcarea la viețuitoare
+@cuvinte sevă brută, sevă elaborată, sânge, inimă, două camere, patru camere, transpirația plantelor, rinichi, sensibilitate, tropism, floarea soarelui, locomoție, scheletul animalelor
+## Pe scurt
+În plante, seva brută urcă din rădăcină, iar seva elaborată duce zaharurile din frunze. La animale, sângele transportă gaze și hrană. Excreția scoate substanțele nefolositoare.
+## Definiții
+Seva brută este apă cu săruri minerale; seva elaborată conține substanțe organice.
+Peștii au inima cu două camere, amfibienii, de exemplu broasca, cu trei, păsările și mamiferele cu patru.
+Tropismul este mișcarea de creștere a plantei spre un stimul sau în sens opus lui.
+Organele de excreție la vertebrate sunt rinichii.
+## Exemplu rezolvat
+Pui o garoafă albă într-un vas cu apă colorată în albastru. A doua zi petalele sunt albăstrui. De ce?
+Apa urcă prin vasele lemnoase din tulpină până la petale.
+O trage în sus evaporarea apei din frunze și petale.
+## Greșeli frecvente
+Seva brută nu conține zahăr; zahărul circulă în seva elaborată.
+Păsările și mamiferele au sânge cald, adică temperatură constantă; reptilele și peștii nu.
+Plantele se mișcă, dar încet: se orientează spre lumină.
+## Întrebări
+? Câte camere are inima unui pește?
++ două
+- trei
+- patru
+= Un atriu și un ventricul.
+? Ce duce seva brută?
++ apă și săruri minerale
+- zaharuri
+- oxigen
+= Urcă din rădăcină.
+? Tulpina care se îndoaie spre fereastră arată
++ fototropism
+- transpirație
+- excreție
+= Crește spre lumină.
+? Ce animal are temperatură constantă a corpului?
++ vrabia
+- șopârla
+- crapul
+= Păsările și mamiferele.
+? Ce organ filtrează sângele la vertebrate?
++ rinichiul
+- plămânul
+- stomacul
+= Produce urina.

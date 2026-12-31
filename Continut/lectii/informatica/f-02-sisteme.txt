@@ -1,0 +1,134 @@
+@materie Informatică
+@clasa Facultate
+@capitol Sisteme de calcul
+# Procese, fire de execuție și blocaje
+@cuvinte sistem de operare, thread, proces, planificare, mutex, semafor, deadlock, race condition, secțiune critică, context switch, concurență, paralelism
+## Pe scurt
+Un proces este un program în execuție, cu memoria lui. Firele din același proces împart memoria, deci accesul la datele comune trebuie sincronizat. Altfel apar condiții de cursă sau blocaje.
+## Definiții
+Condiția de cursă: rezultatul depinde de ordinea în care rulează firele.
+Secțiunea critică este porțiunea de cod care folosește date comune.
+Mutexul lasă un singur fir să intre; semaforul lasă cel mult un număr dat.
+Blocajul (deadlock) apare când fiecare fir așteaptă o resursă ținută de altul.
+## Exemplu rezolvat
+Două fire execută de câte 1000 de ori contor = contor + 1, fără mutex. De ce poate ieși mai puțin de 2000?
+Operația are trei pași: citește, adună, scrie.
+Ambele fire pot citi 41 și scrie amândouă 42, deci se pierde o adunare.
+Un mutex în jurul operației repară problema.
+## Greșeli frecvente
+Concurența înseamnă sarcini care se întrepătrund; paralelismul înseamnă sarcini care rulează chiar în același timp.
+Un mutex uitat blocat oprește toate celelalte fire.
+Blocajele se evită dacă toate firele cer resursele în aceeași ordine.
+## Întrebări
+? Ce împart firele aceluiași proces?
++ memoria alocată dinamic
+- stiva
+- registrele
+= Fiecare fir are stiva și registrele lui.
+? Firul A ține resursa 1 și cere 2; firul B ține 2 și cere 1. Este
++ blocaj
+- cursă fără efect
+- planificare corectă
+= Așteptare circulară.
+? Un semafor inițializat cu 3 permite
++ cel mult 3 fire simultan
+- exact 3 procese
+- 3 secunde de așteptare
+= Contorul scade la fiecare intrare.
+? Ce face un context switch?
++ salvează starea unui fir și o încarcă pe a altuia
+- șterge memoria
+- compilează programul
+= Costă timp, deci nu se face prea des.
+? Cum eviți simplu un blocaj între două mutexuri?
++ le blochezi mereu în aceeași ordine
+- folosești mai multe fire
+- le deblochezi înainte de folosire
+= Dispare așteptarea circulară.
+# Memoria: ierarhie, cache și memorie virtuală
+@cuvinte RAM, cache, registru, SSD, paginare, page fault, localitate, stivă, heap, pointer, scurgere de memorie, garbage collector, adresă virtuală, mmap
+## Pe scurt
+Memoria este organizată pe trepte: registre, cache, RAM, disc. Cu cât este mai rapidă, cu atât este mai mică. Memoria virtuală dă fiecărui proces propriul spațiu de adrese, împărțit în pagini.
+## Definiții
+Localitatea temporală: o dată folosită va fi probabil folosită din nou curând. Localitatea spațială: vor fi folosite și datele vecine.
+Page fault apare când pagina cerută nu este în RAM și trebuie adusă.
+Stiva păstrează variabilele locale; heap-ul păstrează memoria alocată la cerere.
+Scurgerea de memorie este memoria alocată și niciodată eliberată.
+## Formule
+Timp mediu de acces = timp cache + rata de ratare · penalizare
+## Exemplu rezolvat
+Accesul în cache durează 2 ns, o ratare costă în plus 100 ns, iar 5% din accese ratează. Care e timpul mediu?
+2 + 0,05 · 100 = 7 ns.
+## Greșeli frecvente
+Parcurgerea unei matrice pe coloane este mai lentă în C++ decât pe linii, fiindcă strică localitatea.
+Un pointer către o variabilă locală nu mai este valid după ieșirea din funcție.
+Mai mult RAM nu grăbește un program care încape deja în memorie.
+## Întrebări
+? Care este cea mai rapidă memorie?
++ registrele
+- RAM
+- SSD
+= Sunt în procesor.
+? Page fault înseamnă că
++ pagina nu este în RAM
+- programul are o eroare de sintaxă
+- discul este plin
+= Sistemul o aduce de pe disc.
+? Variabilele locale stau de obicei pe
++ stivă
+- heap
+- disc
+= Dispar la ieșirea din funcție.
+? Cache 1 ns, ratare 10% cu 50 ns penalizare. Media este
++ 6 ns
+- 51 ns
+- 5 ns
+= 1 + 5.
+? Memoria alocată și neeliberată se numește
++ scurgere
+- paginare
+- localitate
+= Programul crește până rămâne fără memorie.
+@capitol Baze de date
+# Tranzacții, normalizare și indecși
+@cuvinte ACID, tranzacție, commit, rollback, forme normale, 1NF 2NF 3NF, cheie primară, cheie străină, index, B-tree, redundanță, bază de date relațională
+## Pe scurt
+O tranzacție este un grup de operații care se execută toate sau deloc. Normalizarea elimină datele repetate. Indecșii grăbesc căutarea, dar încetinesc scrierea.
+## Definiții
+ACID: atomicitate, consistență, izolare, durabilitate.
+Forma normală 1: valori atomice în fiecare câmp. Forma normală 2: niciun câmp nu depinde doar de o parte a cheii. Forma normală 3: câmpurile nu depind unele de altele, ci numai de cheie.
+Cheia străină leagă un rând de cheia primară a altui tabel.
+## Exemplu rezolvat
+Transferi 100 de lei între două conturi. De ce e nevoie de tranzacție?
+Se scad 100 din primul cont, apoi se adaugă la al doilea.
+Dacă pană apare între pași, banii ar dispărea. Cu o tranzacție, totul se anulează (rollback).
+## Greșeli frecvente
+Un index pe fiecare coloană încetinește inserările și ocupă loc.
+Normalizarea completă nu este mereu cea mai rapidă la citire.
+NULL nu este egal cu nimic, nici cu alt NULL: se testează cu IS NULL.
+## Întrebări
+? „Totul sau nimic” este proprietatea
++ atomicitate
+- izolare
+- durabilitate
+= A din ACID.
+? Orașul depinde de codul poștal, nu de cheia elevului. Se încalcă forma normală
++ 3
+- 1
+- niciuna
+= Dependență tranzitivă.
+? Un index ajută cel mai mult la
++ căutare după coloana indexată
+- inserare
+- ștergerea tabelului
+= Evită parcurgerea întregului tabel.
+? Ce comandă anulează o tranzacție?
++ ROLLBACK
+- COMMIT
+- SELECT
+= COMMIT o confirmă.
+? Cheia străină din tabelul Note, id_elev, indică
++ un rând din tabelul Elevi
+- nota maximă
+- numele coloanei
+= Leagă cele două tabele.

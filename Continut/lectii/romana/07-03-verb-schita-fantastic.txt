@@ -1,0 +1,90 @@
+@materie Limba și literatura română
+@clasa VII
+@capitol Limbă și literatură
+# Moduri nepersonale și diateze ale verbului
+@cuvinte infinitiv, gerunziu, participiu, supin, diateza activă, diateza pasivă, diateza reflexivă, complement de agent, verb auxiliar, verb copulativ, predicat nominal
+## Pe scurt
+Modurile personale (indicativ, conjunctiv, condițional, imperativ) pot fi predicat. Cele nepersonale (infinitiv, gerunziu, participiu, supin) nu pot. Diateza arată raportul dintre subiect și acțiune.
+## Definiții
+Infinitiv: a merge. Gerunziu: mergând. Participiu: mers. Supin: de mers.
+Diateza activă: subiectul face acțiunea. Diateza pasivă: subiectul o suferă (este lăudat de profesor).
+Verbul copulativ leagă subiectul de numele predicativ: a fi, a deveni, a părea.
+Complementul de agent arată cine face acțiunea la pasiv și răspunde la „de către cine?”.
+## Exemplu rezolvat
+Trece la diateza pasivă: „Elevii citesc textul.”
+Complementul direct „textul” devine subiect.
+Verbul „a fi” la prezent plus participiul: „Textul este citit de elevi.”
+## Greșeli frecvente
+„Este citit” este un singur predicat verbal la pasiv, nu predicat nominal.
+Gerunziul se termină în -ând sau -ind, niciodată în -înd.
+„A fi” nu este mereu copulativ: în „Cartea este pe masă” înseamnă „se află”.
+## Întrebări
+? „Cântând” este la modul
++ gerunziu
+- participiu
+- infinitiv
+= Se termină în -ând.
+? În „Casa este vopsită de tata”, „de tata” este
++ complement de agent
+- complement direct
+- atribut
+= El face acțiunea.
+? Care verb este la un mod personal?
++ să plece
+- a pleca
+- plecând
+= Conjunctivul are persoane.
+? „Fratele meu este medic.” Predicatul este
++ nominal
+- verbal
+- lipsă
+= Verb copulativ și nume predicativ.
+? Supinul verbului „a scrie” este
++ de scris
+- scriind
+- să scrie
+= Prepoziție și forma participiului.
+# Schița, momentele subiectului și narațiunea fantastică
+@cuvinte expozițiune, intrigă, desfășurarea acțiunii, punct culminant, deznodământ, Caragiale, Vizită, povestire la persoana I, basm, elemente supranaturale, incipit, final, indici de timp și spațiu
+## Pe scurt
+Schița este o narațiune scurtă, cu puține personaje și un singur moment din viața lor. Acțiunea trece prin cinci momente ale subiectului. În textele fantastice, în lumea reală apare ceva inexplicabil.
+## Definiții
+Expozițiunea prezintă locul, timpul și personajele. Intriga este fapta care schimbă echilibrul.
+Punctul culminant este momentul de maximă tensiune; deznodământul arată cum se încheie.
+Naratorul la persoana I ia parte la întâmplări, cel la persoana a III-a povestește din afară.
+Caracterizarea poate fi directă (o spune cineva) sau indirectă (din fapte, limbaj, nume).
+## Exemplu rezolvat
+Un elev găsește o cheie. Încearcă toate ușile școlii, una se deschide spre o pivniță cu lumină. Care este intriga?
+Expozițiunea: elevul la școală.
+Intriga: găsirea cheii, fiindcă de aici pornește tot.
+Punctul culminant: deschiderea ușii.
+## Greșeli frecvente
+Rezumatul se scrie fără dialog și fără păreri personale.
+Basmul nu este text fantastic în sens strict: acolo magia este normală de la început.
+Autorul (omul) și naratorul (vocea) nu se confundă.
+## Întrebări
+? Fapta care pornește conflictul se numește
++ intrigă
+- expozițiune
+- deznodământ
+= După ea se schimbă situația inițială.
+? „Era un băiat leneș, zise vecinul” este caracterizare
++ directă
+- indirectă
+- prin nume
+= O spune un alt personaj.
+? Schița are de obicei
++ un singur episod
+- mai multe planuri narative
+- acte și scene
+= Este cea mai scurtă narațiune.
+? Ce tip de narator spune „am intrat și am văzut”?
++ la persoana I
+- obiectiv
+- la persoana a III-a
+= Participă la întâmplare.
+? În rezumat, verbele se pun de obicei la
++ persoana a III-a
+- persoana I
+- persoana a II-a
+= Se povestește din afară.

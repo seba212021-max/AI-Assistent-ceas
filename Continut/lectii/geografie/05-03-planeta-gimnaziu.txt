@@ -1,0 +1,94 @@
+@materie Geografie
+@clasa V
+@capitol Pământul, o planetă a vieții
+# Sistemul solar și mișcările Pământului
+@cuvinte planete, Mercur, Venus, Marte, Jupiter, Saturn, zi și noapte, anotimpuri, fus orar, ecuator, meridian, paralelă, latitudine, longitudine, an bisect, echinocțiu, solstițiu
+## Pe scurt
+Sistemul solar are opt planete. Pământul este a treia de la Soare. Rotația în jurul axei dă ziua și noaptea, iar revoluția în jurul Soarelui, împreună cu înclinarea axei, dă anotimpurile.
+## Definiții
+Ecuatorul împarte Pământul în emisfera nordică și cea sudică.
+Meridianul 0 trece prin Greenwich, lângă Londra.
+Latitudinea se măsoară de la Ecuator, longitudinea de la meridianul 0.
+La echinocții (aproximativ 20 martie și 23 septembrie) ziua este egală cu noaptea; la solstiții diferența este cea mai mare.
+## Formule
+Revoluția durează 365 de zile și circa 6 ore; o zi în plus la 4 ani
+15° de longitudine = 1 oră
+## Exemplu rezolvat
+Orașul A este la 30° longitudine estică, orașul B la 75° longitudine estică. La A este ora 12, după Soare. Cât este la B?
+Diferența: 75° − 30° = 45°, adică 45 : 15 = 3 ore.
+B este la est, deci este ora 15.
+## Greșeli frecvente
+Vara nu vine fiindcă suntem mai aproape de Soare: Pământul este cel mai aproape la începutul lui ianuarie.
+Soarele nu se mișcă pe cer în jurul nostru; se rotește Pământul, de la vest la est.
+Pluto este considerat din 2006 planetă pitică.
+## Întrebări
+? Ce produce ziua și noaptea?
++ rotația Pământului
+- revoluția
+- mișcarea Lunii
+= O rotație durează circa 24 de ore.
+? Cea mai mare planetă a Sistemului solar este
++ Jupiter
+- Saturn
+- Neptun
+= Este mai grea decât toate celelalte la un loc.
+? Pe 21 iunie, în emisfera nordică este
++ cea mai lungă zi
+- echinocțiu
+- cea mai scurtă zi
+= Solstițiul de vară.
+? Un punct de pe Ecuator are latitudinea
++ 0°
+- 90°
+- 180°
+= Polii au 90°.
+? Câte ore diferență dau 60° de longitudine?
++ 4
+- 6
+- 2
+= 60 : 15.
+# Vulcani, munți și învelișurile Pământului
+@cuvinte litosferă, atmosferă, hidrosferă, biosferă, magmă, lavă, crater, munți de încrețire, câmpie, podiș, deal, sol, straturile atmosferei, erupție, Etna, Vezuviu
+## Pe scurt
+Pământul are învelișuri: litosfera (roca), hidrosfera (apa), atmosfera (aerul), biosfera (viața). Formele mari de relief sunt munții, dealurile, podișurile și câmpiile.
+## Definiții
+Magma este rocă topită în adânc; ajunsă la suprafață se numește lavă.
+Vulcanul are vatră, coș și crater.
+Munții de încrețire apar când plăcile tectonice se ciocnesc.
+Troposfera este stratul de jos al atmosferei, unde se produc fenomenele vremii.
+## Formule
+Temperatura scade cu circa 6 °C la fiecare 1000 m altitudine
+## Exemplu rezolvat
+La poalele muntelui, la 500 m, sunt 20 °C. Cât este pe vârf, la 2500 m?
+Diferența de înălțime: 2000 m, deci 2 · 6 = 12 °C mai puțin.
+Pe vârf sunt aproximativ 8 °C.
+## Greșeli frecvente
+Altitudinea se măsoară de la nivelul mării, nu de la poalele muntelui.
+Un vulcan stins nu este același lucru cu unul adormit, care poate erupe din nou.
+Câmpiile nu sunt mereu la nivelul mării; contează să fie netede și joase față de împrejurimi.
+## Întrebări
+? Roca topită ajunsă la suprafață se numește
++ lavă
+- magmă
+- cenușă
+= În adânc se numește magmă.
+? Învelișul format din apă este
++ hidrosfera
+- atmosfera
+- biosfera
+= Oceane, mări, râuri, ghețari, ape subterane.
+? În ce strat se formează norii de ploaie?
++ în troposferă
+- în stratosferă
+- în mantaua Pământului
+= Acolo sunt aproape toți vaporii de apă.
+? Himalaya s-a format prin
++ ciocnirea a două plăci
+- erupții vulcanice
+- depunerea nisipului
+= Placa Indiană împinge placa Eurasiatică.
+? Urci 1000 m. Temperatura scade cu aproximativ
++ 6 °C
+- 1 °C
+- 20 °C
+= Este o valoare medie.
