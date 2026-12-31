@@ -1,0 +1,151 @@
+@materie Matematică
+@clasa X
+@capitol Numere reale și complexe
+# Puteri și radicali
+@cuvinte rădăcină pătrată, rădăcină de ordin n, exponent rațional, raționalizare, putere
+## Pe scurt
+Radicalul de ordin n al lui a este numărul care ridicat la puterea n dă a. El se scrie și ca putere cu exponent rațional: a^(1/n). La ordin par, a trebuie să fie pozitiv sau zero.
+## Definiții
+ⁿ√a = b înseamnă b^n = a, cu a, b ≥ 0 pentru n par.
+Puterea cu exponent rațional: a^(m/n) = ⁿ√(a^m), a > 0.
+Raționalizarea elimină radicalul de la numitor.
+## Formule
+a^m·a^n = a^(m+n)
+a^m/a^n = a^(m-n)
+(a^m)^n = a^(m·n)
+(ab)^n = a^n·b^n
+a^(-n) = 1/a^n
+a^0 = 1, a ≠ 0
+√(ab) = √a·√b, pentru a, b ≥ 0
+1/(√a - √b) = (√a + √b)/(a - b)
+## Exemplu rezolvat
+Raționalizăm 6/(√7 - 1). Înmulțim sus și jos cu √7 + 1.
+6(√7 + 1)/(7 - 1) = √7 + 1.
+## Greșeli frecvente
+√(a + b) nu este √a + √b.
+(a + b)² nu este a² + b².
+La înmulțirea puterilor cu aceeași bază se adună exponenții, nu se înmulțesc.
+## Întrebări
+? Cât este 8^(1/3)?
++ 2
+- 8/3
+- 24
+= 2³ = 8.
+? Cât este 2³·2⁴?
++ 2⁷
+- 2¹²
+- 4⁷
+= Se adună exponenții.
+? Cât este 5^(-2)?
+- -25
++ 1/25
+- -10
+= a^(-n) = 1/a^n.
+? Cum se raționalizează 1/√3?
++ √3/3
+- 3/√3
+- √3
+= Se amplifică cu √3.
+? Este adevărat √(9 + 16) = 3 + 4?
+- da
++ nu
+- doar pentru numere mari
+= √25 = 5.
+# Logaritmi
+@cuvinte logaritm, log, ln, lg, bază, argument, logaritm zecimal, logaritm natural, schimbarea bazei
+## Pe scurt
+Logaritmul în baza a din b este puterea la care ridicăm pe a ca să obținem b: log_a b = c înseamnă a^c = b. Trebuie a > 0, a ≠ 1 și b > 0.
+## Definiții
+log_a b este exponentul c pentru care a^c = b.
+lg b este logaritmul în baza 10.
+ln b este logaritmul în baza e ≈ 2,718.
+## Formule
+log_a 1 = 0, log_a a = 1
+log_a (x·y) = log_a x + log_a y
+log_a (x/y) = log_a x - log_a y
+log_a (x^n) = n·log_a x
+a^(log_a b) = b
+Schimbarea bazei: log_a b = log_c b/log_c a
+## Exemplu rezolvat
+Calculăm log_2 40 - log_2 5.
+= log_2 (40/5) = log_2 8 = 3.
+## Greșeli frecvente
+log(x + y) nu este log x + log y.
+Se uită condițiile de existență: argumentul este strict pozitiv.
+Logaritmul poate fi negativ: log_2 (1/2) = -1.
+## Întrebări
+? Cât este log_2 16?
++ 4
+- 8
+- 32
+= 2⁴ = 16.
+? Cât este lg 1000?
++ 3
+- 100
+- 10
+= 10³ = 1000.
+? Cât este log_3 (1/9)?
+- 2
++ -2
+- 1/2
+= 3^(-2) = 1/9.
+? Cu ce este egal log_a (xy)?
++ log_a x + log_a y
+- log_a x · log_a y
+- log_a (x + y)
+= Logaritmul transformă produsul în sumă.
+? Pentru ce x există log_5 (x - 2)?
++ x > 2
+- x ≥ 2
+- orice x
+= Argumentul trebuie să fie strict pozitiv.
+# Numere complexe
+@cuvinte unitatea imaginară, i, parte reală, parte imaginară, conjugat, modul, forma algebrică, forma trigonometrică, Moivre
+## Pe scurt
+Un număr complex are forma z = a + bi, unde i² = -1. a este partea reală, b este partea imaginară. Conjugatul lui este a - bi, iar modulul este √(a² + b²).
+## Definiții
+Unitatea imaginară i are proprietatea i² = -1.
+Conjugatul lui z = a + bi este a - bi.
+Modulul |z| este distanța de la punctul (a, b) la origine.
+Forma trigonometrică: z = r(cos t + i sin t), cu r = |z| și t argumentul.
+## Formule
+(a + bi) + (c + di) = (a + c) + (b + d)i
+(a + bi)(c + di) = (ac - bd) + (ad + bc)i
+|z| = √(a² + b²)
+z·conjugat(z) = |z|²
+i² = -1, i³ = -i, i⁴ = 1
+Moivre: [r(cos t + i sin t)]^n = r^n(cos nt + i sin nt)
+## Exemplu rezolvat
+Calculăm (1 + 2i)/(1 - i). Amplificăm cu conjugatul numitorului, 1 + i.
+(1 + 2i)(1 + i) = 1 + i + 2i + 2i² = -1 + 3i.
+Numitorul: 1 + 1 = 2. Rezultat: -1/2 + (3/2)i.
+## Greșeli frecvente
+i² este -1, nu 1.
+Partea imaginară este b, nu bi.
+Numerele complexe nu se pot ordona cu < și >.
+## Întrebări
+? Cât este i²?
+- 1
++ -1
+- i
+= Este definiția unității imaginare.
+? Care este conjugatul lui 3 - 4i?
++ 3 + 4i
+- -3 + 4i
+- 4 - 3i
+= Se schimbă semnul părții imaginare.
+? Care este modulul lui 3 + 4i?
++ 5
+- 7
+- 25
+= √(9 + 16).
+? Cât este i¹⁰?
++ -1
+- 1
+- i
+= i⁸ = 1, deci i¹⁰ = i² = -1.
+? Ce soluții are z² = -4?
+- nu are
++ 2i și -2i
+- 2 și -2
+= (2i)² = -4.

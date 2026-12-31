@@ -1,0 +1,149 @@
+@materie Matematică
+@clasa XII
+@capitol Integrale
+# Primitive
+@cuvinte primitivă, integrală nedefinită, antiderivată, tabel de integrale, integrarea prin părți, schimbare de variabilă
+## Pe scurt
+O primitivă a lui f este o funcție F a cărei derivată este f. Două primitive pe același interval diferă printr-o constantă. Integrala nedefinită este mulțimea tuturor primitivelor.
+## Definiții
+F este primitivă a lui f pe intervalul I dacă F'(x) = f(x) pentru orice x din I.
+Orice funcție continuă pe un interval are primitive.
+## Formule
+∫x^n dx = x^(n+1)/(n+1) + C, n ≠ -1
+∫1/x dx = ln|x| + C
+∫e^x dx = e^x + C
+∫a^x dx = a^x/ln a + C
+∫sin x dx = -cos x + C
+∫cos x dx = sin x + C
+∫1/cos²x dx = tg x + C
+∫1/(x² + a²) dx = (1/a)·arctg(x/a) + C
+∫1/(x² - a²) dx = (1/(2a))·ln|(x - a)/(x + a)| + C
+Prin părți: ∫f·g' dx = f·g - ∫f'·g dx
+Schimbare de variabilă: ∫f(u(x))·u'(x) dx = F(u(x)) + C
+## Exemplu rezolvat
+∫x·e^x dx. Alegem f = x și g' = e^x, deci f' = 1 și g = e^x.
+= x·e^x - ∫e^x dx = (x - 1)e^x + C.
+Verificare: ((x - 1)e^x)' = e^x + (x - 1)e^x = x·e^x.
+## Greșeli frecvente
+Se uită constanta C.
+Primitiva produsului nu este produsul primitivelor.
+Pentru n = -1 formula puterii nu se aplică: se obține ln|x|.
+## Întrebări
+? Care este o primitivă a lui 2x?
++ x²
+- 2
+- 2x²
+= (x²)' = 2x.
+? Cât este ∫cos x dx?
++ sin x + C
+- -sin x + C
+- cos x + C
+= (sin x)' = cos x.
+? Prin ce diferă două primitive ale aceleiași funcții pe un interval?
++ printr-o constantă
+- printr-un factor
+- prin nimic
+= Derivata unei constante este 0.
+? Cât este ∫1/x dx, pentru x > 0?
++ ln x + C
+- -1/x² + C
+- x + C
+= (ln x)' = 1/x.
+? Ce funcții au sigur primitive?
++ cele continue
+- toate
+- doar polinoamele
+= Continuitatea este suficientă.
+# Integrala definită
+@cuvinte Leibniz-Newton, integrabilă, proprietățile integralei, integrala Riemann, medie
+## Pe scurt
+Integrala definită de la a la b a lui f se calculează cu formula Leibniz-Newton: F(b) - F(a), unde F este o primitivă. Pentru f ≥ 0, ea este aria de sub grafic.
+## Definiții
+Formula Leibniz-Newton: ∫ de la a la b din f(x) dx = F(b) - F(a).
+O funcție continuă pe [a, b] este integrabilă pe [a, b].
+## Formule
+∫[a,b] (f + g) = ∫[a,b] f + ∫[a,b] g
+∫[a,b] k·f = k·∫[a,b] f
+∫[a,b] f = ∫[a,c] f + ∫[c,b] f
+∫[a,b] f = -∫[b,a] f
+Prin părți: ∫[a,b] f·g' = f·g|[a,b] - ∫[a,b] f'·g
+f impară: ∫[-a,a] f = 0
+f pară: ∫[-a,a] f = 2∫[0,a] f
+## Exemplu rezolvat
+∫ de la 1 la 3 din (2x + 1) dx. Primitiva F(x) = x² + x.
+F(3) - F(1) = 12 - 2 = 10.
+## Greșeli frecvente
+Scăderea inversă: este F(b) - F(a).
+La schimbarea de variabilă se schimbă și capetele.
+Integrala poate fi negativă, aria nu.
+## Întrebări
+? Cât este ∫ de la 0 la 2 din x dx?
++ 2
+- 4
+- 1
+= x²/2 între 0 și 2.
+? Cât este integrala lui x³ de la -1 la 1?
++ 0
+- 1/2
+- 2
+= Funcția este impară, intervalul simetric.
+? Care este formula Leibniz-Newton?
++ F(b) - F(a)
+- F(a) - F(b)
+- F(a) + F(b)
+= F este o primitivă a lui f.
+? Cât este ∫ de la 0 la 1 din e^x dx?
++ e - 1
+- e
+- 1
+= e¹ - e⁰.
+? Ce reprezintă integrala unei funcții pozitive?
++ aria de sub grafic
+- panta tangentei
+- lungimea graficului
+= Între grafic, axa Ox și dreptele x = a, x = b.
+# Aplicații ale integralei: arii și volume
+@cuvinte aria unei suprafețe, volumul corpului de rotație, subgrafic, lungimea arcului
+## Pe scurt
+Aria dintre două grafice este integrala diferenței lor. Volumul corpului obținut prin rotirea graficului în jurul axei Ox este π ori integrala lui f².
+## Definiții
+Subgraficul lui f ≥ 0 este mulțimea punctelor dintre axa Ox și grafic.
+Corpul de rotație se obține rotind subgraficul în jurul axei Ox.
+## Formule
+Aria subgraficului: A = ∫[a,b] |f(x)| dx
+Aria dintre grafice: A = ∫[a,b] |f(x) - g(x)| dx
+Volumul de rotație: V = π·∫[a,b] f²(x) dx
+Lungimea graficului: L = ∫[a,b] √(1 + f'(x)²) dx
+## Exemplu rezolvat
+Rotim f(x) = x, pe [0, 3], în jurul axei Ox. Obținem un con.
+V = π∫ de la 0 la 3 din x² dx = π·27/3 = 9π.
+Verificare cu formula conului: π·r²·h/3 = π·9·3/3 = 9π.
+## Greșeli frecvente
+La volum se uită ridicarea la pătrat sau factorul π.
+Când graficul trece sub axa Ox trebuie folosit modulul.
+## Întrebări
+? Ce arie are subgraficul lui f(x) = x² pe [0, 3]?
++ 9
+- 27
+- 3
+= x³/3 între 0 și 3.
+? Ce formulă dă volumul de rotație?
++ π∫f² dx
+- ∫f dx
+- 2π∫f dx
+= Secțiunea este un disc cu raza f(x).
+? Ce corp dă rotirea unei funcții constante pozitive pe [a, b]?
++ un cilindru
+- un con
+- o sferă
+= Raza este constantă.
+? Ce arie este între y = x și y = x² pe [0, 1]?
++ 1/6
+- 1/2
+- 1/3
+= 1/2 - 1/3.
+? De ce folosim modulul la arii?
++ aria nu poate fi negativă
+- ca să fie mai simplu
+- pentru că f este pară
+= Sub axă integrala este negativă.

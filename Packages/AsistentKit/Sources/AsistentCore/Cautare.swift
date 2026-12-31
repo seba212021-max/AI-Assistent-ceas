@@ -33,7 +33,7 @@ public final class Cautare {
         }
     }
 
-    struct Termen { var forme: [String]; var idf: Double; var df: Int; let original: String }
+    struct Termen { var forme: [String]; var rude: [String] = []; var idf: Double; var df: Int; let original: String }
 
     func df(_ t: String) -> Int {
         pachete.reduce(0) { $0 + ((try? $1.sql.unul("SELECT nr FROM vocab WHERE termen=?", [.text(t)]) { $0.int(0) }) ?? 0) }
@@ -61,6 +61,21 @@ public final class Cautare {
         return bun?.0
     }
 
+    /// Termenii din aceeași familie de cuvinte: raționalizez → raționalizare.
+    func rude(_ rad: String, _ forme: [String]) -> [(String, Int)] {
+        let f = Text.familie(rad)
+        guard f.utf8.count >= 4 else { return [] }
+        var r: [String: Int] = [:]
+        for p in pachete {
+            try? p.sql.ruleaza("SELECT termen, nr FROM vocab WHERE termen>=? AND termen<? LIMIT 400", [.text(f), .text(f + "{")]) {
+                let t = $0.text(0)
+                if t.utf8.count <= f.utf8.count + 6, !forme.contains(t), Text.familie(t) == f { r[t, default: 0] += $0.int(1) }
+                return true
+            }
+        }
+        return r.sorted { $0.value > $1.value }.prefix(8).map { ($0.key, $0.value) }
+    }
+
     /// Termenii cu sens ai întrebării, corectați și ponderați după raritate.
     func pregateste(_ q: String) -> (termeni: [Termen], corecturi: [String: String]) {
         var cuv = Text.cuvinte(q).filter { !Text.goale.contains($0) }
@@ -71,9 +86,13 @@ public final class Cautare {
             let forme = Text.variante(w)
             guard vazute.insert(forme[0]).inserted else { continue }
             var cu = forme.map { ($0, df($0)) }
-            if cu[0].1 == 0, !cu.contains(where: { $0.1 > 0 }), let c = corecteaza(forme[0]) { cu = [(c, df(c))]; corecturi[w] = c }
+            if !cu.contains(where: { $0.1 > 0 }), rude(forme[0], forme).isEmpty, let c = corecteaza(forme[0]) { cu = [(c, df(c))]; corecturi[w] = c }
             let total = cu.reduce(0) { $0 + $1.1 }
-            r.append(Termen(forme: cu.map(\.0), idf: log(1 + (n - Double(min(Double(total), n)) + 0.5) / (Double(total) + 0.5)), df: total, original: w))
+            let ru = rude(forme[0], forme)
+            let tot = total + ru.reduce(0) { $0 + $1.1 }
+            var idf = log(1 + (n - min(Double(tot), n) + 0.5) / (Double(tot) + 0.5))
+            if Text.usoare.contains(w) { idf *= 0.35 }
+            r.append(Termen(forme: cu.map(\.0), rude: ru.map(\.0), idf: idf, df: tot, original: w))
         }
         return (r, corecturi)
     }
@@ -119,7 +138,7 @@ public final class Cautare {
                 return true
             }
         }
-        func grup(_ t: Termen) -> String { t.forme.count == 1 ? "\"\(t.forme[0])\"" : "(" + t.forme.map { "\"\($0)\"" }.joined(separator: " OR ") + ")" }
+        func grup(_ t: Termen) -> String { let f = t.forme + t.rude; return f.count == 1 ? "\"\(f[0])\"" : "(" + f.map { "\"\($0)\"" }.joined(separator: " OR ") + ")" }
         let rari = termeni.sorted { $0.idf > $1.idf }
         ruleaza(rari.map(grup).joined(separator: " AND "), 25)
         if rari.count > 2 {   // fără câte unul dintre termeni, de la cel mai comun
@@ -141,23 +160,30 @@ public final class Cautare {
         let corp = Text.cuvinte(p.text).map(Text.radacina)
         let titluLista = Text.cuvinte(p.fisa.titlu).filter { !Text.goale.contains($0) }.map(Text.radacina)
         let titlu = Set(titluLista)
-        let cap = Set(Text.cuvinte(p.titlu + " " + p.fisa.capitol).map(Text.radacina))
+        let cap = Set(Text.cuvinte(p.titlu + " " + p.fisa.capitol + " " + p.fisa.cuvinte).map(Text.radacina))
         var poz: [String: [Int]] = [:]
-        let cautate = Set(termeni.flatMap(\.forme))
+        let cautate = Set(termeni.flatMap { $0.forme + $0.rude })
         for (i, w) in corp.enumerated() where cautate.contains(w) { poz[w, default: []].append(i) }
 
-        var acop = 0.0, putere = 0.0, inTitlu = 0.0
+        var acop = 0.0, putere = 0.0, inTitlu = 0.0, inCap = 0.0
         var pozitii: [(Int, Int)] = []
         let lung = Double(corp.count)
         for (k, t) in termeni.enumerated() {
-            let aparitii = t.forme.flatMap { poz[$0] ?? [] }
-            let laTitlu = t.forme.contains { titlu.contains($0) }, laCap = t.forme.contains { cap.contains($0) }
+            var aparitii = t.forme.flatMap { poz[$0] ?? [] }
+            var laTitlu = t.forme.contains { titlu.contains($0) }, laCap = t.forme.contains { cap.contains($0) }
+            var siguranta = 1.0
+            if aparitii.isEmpty, !laTitlu, !laCap {   // doar o rudă a cuvântului
+                aparitii = t.rude.flatMap { poz[$0] ?? [] }
+                laTitlu = t.rude.contains { titlu.contains($0) }; laCap = t.rude.contains { cap.contains($0) }
+                siguranta = 0.88
+            }
             for i in aparitii { pozitii.append((i, k)) }
-            let prezent = !aparitii.isEmpty ? 1.0 : laTitlu ? 0.95 : laCap ? 0.8 : 0
-            acop += t.idf * prezent
+            let prezent = !aparitii.isEmpty ? 1.0 : laTitlu ? 0.95 : laCap ? 0.88 : 0
+            acop += t.idf * prezent * siguranta
             let tf = Double(aparitii.count)
             putere += t.idf * (tf * 2.2 / (tf + 1.2 * (0.4 + 0.6 * lung / 130)))
             if laTitlu { inTitlu += t.idf }
+            if laCap { inCap += t.idf }
         }
         acop /= total; putere /= total * 2.2; inTitlu /= total
         // titlul e chiar subiectul întrebării
@@ -174,6 +200,7 @@ public final class Cautare {
             }
             apropiere = cel / total
         } else { apropiere = acop }
+        apropiere = max(apropiere, 0.9 * inCap / total)   // cuvintele-cheie ale lecției sunt alese de autor
         // începutul documentului definește de obicei subiectul
         let inceput = p.nr == 0 ? 0.05 : 0
         // acoperirea decide relevanța; restul doar ordonează

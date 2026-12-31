@@ -1,0 +1,135 @@
+@materie Matematică
+@clasa IX
+@capitol Șiruri
+# Progresia aritmetică
+@cuvinte rație, șir, termen general, sumă, progresii aritmetice, medie aritmetică
+## Pe scurt
+Într-o progresie aritmetică fiecare termen se obține din cel dinainte adunând același număr, numit rație. Termenul general este a_n = a_1 + (n - 1)r, iar suma primilor n termeni este S_n = (a_1 + a_n)·n/2.
+## Definiții
+Progresia aritmetică este un șir în care diferența a doi termeni consecutivi este constantă: a_(n+1) - a_n = r.
+Rația r este această diferență.
+Trei numere a, b, c sunt în progresie aritmetică dacă b = (a + c)/2.
+## Formule
+Termenul general: a_n = a_1 + (n - 1)·r
+Rația: r = a_(n+1) - a_n
+Suma: S_n = (a_1 + a_n)·n/2
+Suma cu rația: S_n = [2a_1 + (n - 1)r]·n/2
+## Exemplu rezolvat
+Fie a_1 = 3 și r = 4. Aflăm a_10 și S_10.
+a_10 = 3 + 9·4 = 39.
+S_10 = (3 + 39)·10/2 = 210.
+## Greșeli frecvente
+Se înmulțește rația cu n în loc de n - 1.
+Rația poate fi și negativă: atunci șirul scade.
+## Întrebări
+? Care este rația șirului 5, 8, 11, 14?
++ 3
+- 5
+- 8/5
+= 8 - 5 = 3.
+? a_1 = 2 și r = 5. Cât este a_4?
+- 20
++ 17
+- 22
+= 2 + 3·5 = 17.
+? Pentru ce x sunt 4, x, 10 în progresie aritmetică?
++ 7
+- 6
+- 14
+= x = (4 + 10)/2 = 7.
+? Cât este suma 1 + 2 + ... + 20?
+- 200
++ 210
+- 420
+= (1 + 20)·20/2 = 210.
+? a_1 = 10 și r = -2. Cât este a_6?
++ 0
+- 2
+- 20
+= 10 + 5·(-2) = 0.
+# Progresia geometrică
+@cuvinte rație, șir, termen general, sumă, progresii geometrice, medie geometrică
+## Pe scurt
+Într-o progresie geometrică fiecare termen se obține din cel dinainte înmulțind cu același număr nenul, rația q. Termenul general este b_n = b_1·q^(n-1).
+## Definiții
+Progresia geometrică este un șir cu b_1 ≠ 0 în care raportul a doi termeni consecutivi este constant: b_(n+1)/b_n = q.
+Trei numere nenule a, b, c sunt în progresie geometrică dacă b² = a·c.
+## Formule
+Termenul general: b_n = b_1·q^(n-1)
+Suma, pentru q ≠ 1: S_n = b_1·(q^n - 1)/(q - 1)
+Suma, pentru q = 1: S_n = n·b_1
+## Exemplu rezolvat
+Fie b_1 = 3 și q = 2. Aflăm b_5 și S_5.
+b_5 = 3·2^4 = 48.
+S_5 = 3·(2^5 - 1)/(2 - 1) = 3·31 = 93.
+## Greșeli frecvente
+Folosirea formulei sumei pentru q = 1, unde numitorul ar fi 0.
+Puterea este n - 1, nu n, în termenul general.
+Din b² = ac rezultă două valori posibile pentru b.
+## Întrebări
+? Care este rația șirului 2, 6, 18, 54?
++ 3
+- 4
+- 2
+= 6/2 = 3.
+? b_1 = 5 și q = 2. Cât este b_4?
+- 30
++ 40
+- 80
+= 5·2³ = 40.
+? Pentru ce x > 0 sunt 2, x, 8 în progresie geometrică?
++ 4
+- 5
+- 6
+= x² = 16.
+? Cât este 1 + 2 + 4 + 8 + 16?
+- 30
++ 31
+- 32
+= (2^5 - 1)/(2 - 1) = 31.
+? Ce sumă are o progresie cu b_1 = 7 și q = 1, pentru n = 3?
++ 21
+- 7
+- nu există
+= Toți termenii sunt 7.
+# Șiruri: monotonie și mărginire
+@cuvinte șir crescător, șir descrescător, șir mărginit, recurență, definit recurent, Fibonacci
+## Pe scurt
+Un șir este o listă infinită de numere, câte unul pentru fiecare număr natural. El poate fi dat printr-o formulă sau printr-o relație de recurență. Un șir este crescător dacă fiecare termen este cel puțin cât cel dinainte.
+## Definiții
+Șirul de numere reale este o funcție de la numerele naturale la R.
+Șir crescător: a_(n+1) ≥ a_n pentru orice n. Șir descrescător: a_(n+1) ≤ a_n.
+Șir mărginit: există m și M cu m ≤ a_n ≤ M pentru orice n.
+Recurența exprimă un termen cu ajutorul celor dinainte. Șirul lui Fibonacci: F_(n+2) = F_(n+1) + F_n.
+## Exemplu rezolvat
+Fie a_n = n/(n + 1). Calculăm a_(n+1) - a_n = (n + 1)/(n + 2) - n/(n + 1) = 1/((n + 1)(n + 2)) > 0.
+Șirul este strict crescător. Pentru că 0 ≤ a_n < 1, este și mărginit.
+## Greșeli frecvente
+Verificarea primilor termeni nu dovedește monotonia.
+Un șir care nu este crescător nu este obligatoriu descrescător: (-1)^n nu este niciuna.
+## Întrebări
+? Cum este șirul a_n = 3n + 1?
++ strict crescător
+- strict descrescător
+- constant
+= a_(n+1) - a_n = 3 > 0.
+? Este mărginit șirul a_n = 1/n, n ≥ 1?
++ da
+- nu
+- doar inferior
+= 0 < 1/n ≤ 1.
+? Care termen urmează în șirul lui Fibonacci 1, 1, 2, 3, 5, 8?
+- 11
++ 13
+- 16
+= 5 + 8 = 13.
+? Ce este o recurență?
++ o relație care dă un termen din termenii dinainte
+- suma termenilor
+- ultimul termen
+= De exemplu a_(n+1) = 2a_n + 1.
+? Șirul (-1)^n este...
+- crescător
+- descrescător
++ nici crescător, nici descrescător
+= Termenii alternează între -1 și 1, dar șirul este mărginit.

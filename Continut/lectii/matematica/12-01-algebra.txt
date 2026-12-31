@@ -1,0 +1,137 @@
+@materie Matematică
+@clasa XII
+@capitol Structuri algebrice și polinoame
+# Legi de compoziție și grupuri
+@cuvinte grup, grup abelian, asociativitate, comutativitate, element neutru, element simetrizabil, simetric, morfism, izomorfism, monoid, parte stabilă, subgrup
+## Pe scurt
+O lege de compoziție combină două elemente ale unei mulțimi și dă un element din aceeași mulțime. Un grup are o lege asociativă, cu element neutru și cu simetric pentru fiecare element. Dacă legea este și comutativă, grupul este abelian.
+## Definiții
+Asociativitate: (x * y) * z = x * (y * z).
+Element neutru e: x * e = e * x = x.
+Simetricul x' : x * x' = x' * x = e.
+Comutativitate: x * y = y * x.
+Morfism de grupuri: f(x * y) = f(x) ∘ f(y). Izomorfismul este un morfism bijectiv.
+## Exemplu rezolvat
+Pe R definim x * y = x + y - 3. Căutăm elementul neutru.
+x + e - 3 = x, deci e = 3.
+Simetricul: x + x' - 3 = 3, deci x' = 6 - x, care există pentru orice x.
+Legea este asociativă și comutativă, deci (R, *) este grup abelian.
+## Greșeli frecvente
+Elementul neutru nu este mereu 0 sau 1.
+(Z, ·) nu este grup: 2 nu are invers întreg.
+Trebuie verificat întâi că rezultatul rămâne în mulțime.
+## Întrebări
+? Care este grup?
++ (Z, +)
+- (N, +)
+- (Z, ·)
+= Orice întreg are opus în Z.
+? x * y = x + y + 2. Care este elementul neutru?
+- 0
++ -2
+- 2
+= x + e + 2 = x.
+? Ce este un grup abelian?
++ un grup comutativ
+- un grup finit
+- un grup cu două elemente
+= Legea verifică x * y = y * x.
+? Ce este un izomorfism?
++ un morfism bijectiv
+- orice funcție
+- un element neutru
+= Cele două grupuri au aceeași structură.
+? Ce simetric are 5 în (Z, +)?
++ -5
+- 1/5
+- 5
+= 5 + (-5) = 0.
+# Inele și corpuri
+@cuvinte inel, corp, distributivitate, clase de resturi, Z_n, divizori ai lui zero, elemente inversabile
+## Pe scurt
+Un inel are două operații: față de adunare este grup abelian, înmulțirea este asociativă cu element unitate și este distributivă față de adunare. Un corp este un inel în care orice element nenul are invers.
+## Definiții
+Inel: (A, +) grup abelian, (A, ·) monoid, a(b + c) = ab + ac și (b + c)a = ba + ca.
+Corp: inel cu 1 ≠ 0 în care orice element nenul este inversabil.
+Divizor al lui zero: a ≠ 0 pentru care există b ≠ 0 cu ab = 0 sau ba = 0.
+Z_n este mulțimea claselor de resturi modulo n.
+## Exemplu rezolvat
+În Z_6: 2·3 = 6 = 0, deci 2 și 3 sunt divizori ai lui zero și Z_6 nu este corp.
+Elementele inversabile din Z_6 sunt cele prime cu 6: 1 și 5, pentru că 5·5 = 25 = 1.
+Z_n este corp exact când n este număr prim.
+## Greșeli frecvente
+Z este inel, dar nu corp.
+În Z_n, ecuațiile se pot rezolva încercând toate clasele.
+## Întrebări
+? Care este corp?
++ Z_7
+- Z_8
+- Z
+= 7 este prim.
+? Cât este 4 + 5 în Z_6?
++ 3
+- 9
+- 0
+= 9 dă restul 3 la împărțirea cu 6.
+? Ce elemente sunt inversabile în Z_8?
++ 1, 3, 5, 7
+- 2, 4, 6
+- toate
+= Cele prime cu 8.
+? Ce este un divizor al lui zero?
++ un element nenul care înmulțit cu altul nenul dă 0
+- numărul 0
+- un element inversabil
+= Un element inversabil nu poate fi divizor al lui zero.
+? Care este inversul lui 3 în Z_7?
++ 5
+- 3
+- 4
+= 3·5 = 15 = 1 în Z_7.
+# Polinoame
+@cuvinte grad, rădăcini, teorema împărțirii cu rest, Bezout, Horner, Viète, polinom ireductibil, rădăcini raționale, rest
+## Pe scurt
+Un polinom este o expresie f = a_n X^n + ... + a_1 X + a_0. Restul împărțirii la X - a este f(a), deci a este rădăcină exact când X - a divide pe f. Relațiile lui Viète leagă rădăcinile de coeficienți.
+## Definiții
+Gradul este cel mai mare exponent cu coeficient nenul.
+Teorema împărțirii cu rest: f = g·q + r, cu grad r < grad g.
+Teorema lui Bezout: a este rădăcină a lui f dacă și numai dacă X - a divide pe f.
+Un polinom cu coeficienți reali care are rădăcina a + bi o are și pe a - bi.
+## Formule
+Viète, gradul 3, aX³ + bX² + cX + d: x1 + x2 + x3 = -b/a
+x1x2 + x1x3 + x2x3 = c/a
+x1x2x3 = -d/a
+Rădăcinile raționale p/q: p divide termenul liber, q divide coeficientul dominant
+## Exemplu rezolvat
+f = X³ - 6X² + 11X - 6. Încercăm divizorii lui 6: f(1) = 1 - 6 + 11 - 6 = 0.
+Împărțim la X - 1: X² - 5X + 6, cu rădăcinile 2 și 3.
+f = (X - 1)(X - 2)(X - 3). Suma rădăcinilor este 6 = -b/a.
+## Greșeli frecvente
+Semnele din relațiile lui Viète alternează.
+Restul împărțirii la X + a este f(-a), nu f(a).
+## Întrebări
+? Care este restul împărțirii lui X² + 1 la X - 2?
++ 5
+- 3
+- 1
+= f(2) = 5.
+? Cât este suma rădăcinilor lui X³ - 4X² + X + 6?
++ 4
+- -4
+- 6
+= -b/a = 4.
+? Cât este produsul rădăcinilor lui X³ - 4X² + X + 6?
+- 6
++ -6
+- 1
+= -d/a = -6.
+? Un polinom real are rădăcina 2 + i. Ce altă rădăcină are?
++ 2 - i
+- -2 + i
+- 2
+= Rădăcinile complexe vin în perechi conjugate.
+? Când divide X - a pe f?
++ când f(a) = 0
+- când f(0) = a
+- mereu
+= Teorema lui Bezout.

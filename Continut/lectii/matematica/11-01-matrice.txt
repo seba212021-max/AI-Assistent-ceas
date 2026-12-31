@@ -1,0 +1,149 @@
+@materie Matematică
+@clasa XI
+@capitol Algebră liniară
+# Matrice
+@cuvinte adunarea matricelor, înmulțirea matricelor, transpusa, matricea unitate, linii, coloane, tabel, matrici
+## Pe scurt
+O matrice este un tabel de numere cu m linii și n coloane. Matricele de același tip se adună element cu element. Produsul A·B se face linie cu coloană și există numai dacă A are atâtea coloane câte linii are B.
+## Definiții
+Matricea de tip (m, n) are m linii și n coloane. Elementul a_ij este pe linia i și coloana j.
+Matricea pătratică are același număr de linii și coloane.
+Matricea unitate I are 1 pe diagonala principală și 0 în rest.
+Transpusa se obține schimbând liniile cu coloanele.
+## Formule
+(A + B)_ij = a_ij + b_ij
+(A·B)_ij = suma produselor dintre linia i din A și coloana j din B
+A·I = I·A = A
+(A·B)·C = A·(B·C)
+transpusa(A·B) = transpusa(B)·transpusa(A)
+## Exemplu rezolvat
+A are liniile (1, 2) și (3, 4). B are liniile (0, 1) și (1, 0).
+A·B: linia 1: 1·0 + 2·1 = 2 și 1·1 + 2·0 = 1. Linia 2: 3·0 + 4·1 = 4 și 3·1 + 4·0 = 3.
+A·B are liniile (2, 1) și (4, 3).
+B·A are liniile (3, 4) și (1, 2), deci A·B ≠ B·A.
+## Greșeli frecvente
+Înmulțirea matricelor nu este comutativă.
+Produsul nu se face element cu element.
+Din A·B = 0 nu rezultă A = 0 sau B = 0.
+## Întrebări
+? Ce tip are produsul unei matrice (2, 3) cu una (3, 4)?
++ (2, 4)
+- (3, 3)
+- nu există
+= Rămân liniile primei și coloanele celei de-a doua.
+? Este înmulțirea matricelor comutativă?
+- da
++ nu, în general
+- doar pentru 3 linii
+= A·B poate fi diferit de B·A.
+? Ce are matricea unitate pe diagonala principală?
++ 1
+- 0
+- 2
+= În rest are 0.
+? Când se pot aduna două matrice?
++ când au același tip
+- mereu
+- când sunt pătratice
+= Se adună element cu element.
+? Ce face transpunerea?
++ schimbă liniile cu coloanele
+- schimbă semnele
+- inversează matricea
+= Elementul a_ij ajunge pe poziția ji.
+# Determinanți
+@cuvinte determinant, regula lui Sarrus, regula triunghiului, minor, complement algebric, dezvoltare după linie, det
+## Pe scurt
+Determinantul este un număr asociat unei matrice pătratice. Pentru ordinul 2, cu liniile (a, b) și (c, d), este ad - bc. Pentru ordinul 3 se folosește regula lui Sarrus. O matrice este inversabilă dacă determinantul ei este nenul.
+## Definiții
+Minorul unui element este determinantul rămas după ce tăiem linia și coloana lui.
+Complementul algebric este minorul înmulțit cu (-1)^(i+j).
+Matricea singulară are determinantul 0.
+## Formule
+Ordinul 2: det = ad - bc
+det(A·B) = det A·det B
+det(transpusa A) = det A
+det(k·A) = k^n·det A, pentru ordinul n
+Determinantul Vandermonde: (b - a)(c - a)(c - b)
+## Exemplu rezolvat
+Matricea cu liniile (3, 2) și (1, 4): det = 3·4 - 2·1 = 10.
+Pentru că 10 ≠ 0, matricea este inversabilă.
+Dacă liniile ar fi (3, 2) și (6, 4), det = 12 - 12 = 0: liniile sunt proporționale.
+## Greșeli frecvente
+det(A + B) nu este det A + det B.
+det(2A) nu este 2·det A; la ordinul 2 este 4·det A.
+Regula lui Sarrus se aplică numai la ordinul 3.
+## Întrebări
+? Cât este determinantul matricei cu liniile (2, 1) și (5, 3)?
++ 1
+- 11
+- 6
+= 6 - 5 = 1.
+? Când este inversabilă o matrice pătratică?
++ când determinantul este diferit de 0
+- când determinantul este 0
+- când are doar numere pozitive
+= Este condiția necesară și suficientă pe numere reale.
+? Ce se întâmplă cu determinantul dacă două linii sunt egale?
++ este 0
+- este 1
+- se dublează
+= Liniile sunt proporționale.
+? det A = 3, ordin 2. Cât este det(2A)?
+- 6
++ 12
+- 9
+= 2²·3.
+? Ce se întâmplă când schimbăm două linii între ele?
++ se schimbă semnul
+- nu se schimbă nimic
+- devine 0
+= Determinantul își schimbă semnul.
+# Matricea inversă și sisteme liniare
+@cuvinte inversa, adjuncta, Cramer, sistem de ecuații, rang, compatibil determinat, nedeterminat, incompatibil, Rouché, Kronecker-Capelli, Rouche
+## Pe scurt
+Dacă det A ≠ 0, matricea are inversă: A⁻¹ = adjuncta/det A. Un sistem cu tot atâtea ecuații câte necunoscute și determinant nenul are soluție unică, dată de regula lui Cramer.
+## Definiții
+Inversa A⁻¹ verifică A·A⁻¹ = A⁻¹·A = I.
+Adjuncta este transpusa matricei complemenților algebrici.
+Rangul este ordinul celui mai mare minor nenul.
+Sistem compatibil determinat: o soluție. Compatibil nedeterminat: o infinitate. Incompatibil: nicio soluție.
+## Formule
+A⁻¹ = (1/det A)·A*
+Ordinul 2: A⁻¹ are liniile (d, -b) și (-c, a), împărțite la ad - bc
+Cramer: x = Δx/Δ, y = Δy/Δ, z = Δz/Δ
+Kronecker-Capelli: sistemul este compatibil dacă rangul matricei este egal cu rangul matricei extinse
+## Exemplu rezolvat
+x + 2y = 5 și 3x + 4y = 11. Δ = 4 - 6 = -2.
+Δx = 5·4 - 2·11 = -2, deci x = 1. Δy = 11 - 15 = -4, deci y = 2.
+Verificare: 1 + 4 = 5 și 3 + 8 = 11.
+## Greșeli frecvente
+Aplicarea regulii lui Cramer când Δ = 0.
+Din AX = B rezultă X = A⁻¹B, nu BA⁻¹.
+Un sistem omogen are mereu cel puțin soluția nulă.
+## Întrebări
+? Când folosim regula lui Cramer?
++ când Δ ≠ 0
+- când Δ = 0
+- oricând
+= Se împarte la Δ.
+? Ce soluție are sigur orice sistem omogen?
++ soluția nulă
+- x = 1
+- niciuna
+= Toate necunoscutele egale cu 0.
+? Ce este A·A⁻¹?
++ matricea unitate
+- matricea nulă
+- det A
+= Este definiția inversei.
+? Rangul matricei este 2, al celei extinse este 3. Cum este sistemul?
+- compatibil determinat
+- compatibil nedeterminat
++ incompatibil
+= Rangurile trebuie să fie egale pentru compatibilitate.
+? x + y = 4, x - y = 2. Cât este x?
++ 3
+- 1
+- 2
+= Adunăm: 2x = 6.

@@ -50,6 +50,7 @@ public struct FisaDocument: Hashable, Sendable, Identifiable {
     public var id: String { "\(pachet)#\(doc)" }
     public let pachet: String, doc: Int, cheie: String, titlu: String, tip: TipDocument
     public let materie: String, clasa: String, capitol: String, url: String, data: String, sursa: Sursa
+    public let cuvinte: String     // termeni de căutare care nu apar în text
 }
 
 /// Un pasaj găsit sau citit.
@@ -92,11 +93,11 @@ public final class Pachet {
 
     // MARK: Citire
 
-    static let campuriFisa = "d.id, d.cheie, d.titlu, d.tip, d.materie, d.clasa, d.capitol, d.url, d.data, s.nume, s.licenta, s.url, s.data"
+    static let campuriFisa = "d.id, d.cheie, d.titlu, d.tip, d.materie, d.clasa, d.capitol, d.url, d.data, s.nume, s.licenta, s.url, s.data, d.cuvinte"
     func fisa(_ r: BazaSQL.Rand, _ k: Int32 = 0) -> FisaDocument {
         FisaDocument(pachet: id, doc: r.int(k), cheie: r.text(k + 1), titlu: r.text(k + 2), tip: TipDocument(rawValue: r.text(k + 3)) ?? .articol,
                      materie: r.text(k + 4), clasa: r.text(k + 5), capitol: r.text(k + 6), url: r.text(k + 7), data: r.text(k + 8),
-                     sursa: Sursa(nume: r.text(k + 9), licenta: r.text(k + 10), url: r.text(k + 11), data: r.text(k + 12)))
+                     sursa: Sursa(nume: r.text(k + 9), licenta: r.text(k + 10), url: r.text(k + 11), data: r.text(k + 12)), cuvinte: r.text(k + 13))
     }
     func text(_ d: Data, _ marime: Int) -> String {
         Zip.desface(d, dictionar: dictionar, marime: marime).map { String(decoding: $0, as: UTF8.self) } ?? ""
@@ -169,7 +170,7 @@ public final class Constructor {
         CREATE TABLE meta(cheie TEXT PRIMARY KEY, val TEXT) WITHOUT ROWID;
         CREATE TABLE dictionar(val BLOB);
         CREATE TABLE sursa(id INTEGER PRIMARY KEY, nume TEXT, licenta TEXT, url TEXT, data TEXT);
-        CREATE TABLE document(id INTEGER PRIMARY KEY, cheie TEXT UNIQUE, titlu TEXT, tip TEXT, materie TEXT, clasa TEXT, capitol TEXT, ordine INTEGER, url TEXT, data TEXT, sursa INTEGER);
+        CREATE TABLE document(id INTEGER PRIMARY KEY, cheie TEXT UNIQUE, titlu TEXT, tip TEXT, materie TEXT, clasa TEXT, capitol TEXT, ordine INTEGER, url TEXT, data TEXT, sursa INTEGER, cuvinte TEXT);
         CREATE TABLE pasaj(id INTEGER PRIMARY KEY, doc INTEGER, nr INTEGER, titlu TEXT, marime INTEGER, text BLOB);
         CREATE TABLE intrebare(id INTEGER PRIMARY KEY, doc INTEGER, text TEXT, variante TEXT, corect INTEGER, explicatie TEXT);
         CREATE TABLE retras(cheie TEXT PRIMARY KEY) WITHOUT ROWID;
@@ -212,8 +213,8 @@ public final class Constructor {
             try sql.ruleaza("INSERT INTO sursa(nume,licenta,url,data) VALUES(?,?,?,?)", [.text(d.sursa.nume), .text(d.sursa.licenta), .text(d.sursa.url), .text(d.sursa.data)])
             sid = sql.ultimulID; surse[d.sursa] = sid
         }
-        try sql.ruleaza("INSERT INTO document(cheie,titlu,tip,materie,clasa,capitol,ordine,url,data,sursa) VALUES(?,?,?,?,?,?,?,?,?,?)",
-                        [.text(d.cheie), .text(d.titlu), .text(d.tip.rawValue), .text(d.materie), .text(d.clasa), .text(d.capitol), .numar(d.ordine), .text(d.url), .text(d.data), .numar(sid)])
+        try sql.ruleaza("INSERT INTO document(cheie,titlu,tip,materie,clasa,capitol,ordine,url,data,sursa,cuvinte) VALUES(?,?,?,?,?,?,?,?,?,?,?)",
+                        [.text(d.cheie), .text(d.titlu), .text(d.tip.rawValue), .text(d.materie), .text(d.clasa), .text(d.capitol), .numar(d.ordine), .text(d.url), .text(d.data), .numar(sid), .text(d.cuvinte)])
         let doc = sql.ultimulID
         let titlu = Text.pentruIndex(d.titlu)
         var nr = 0

@@ -1,0 +1,184 @@
+@materie Matematică
+@clasa IX
+@capitol Mulțimi și numere reale
+# Mulțimea numerelor reale
+@cuvinte transformarea fracțiilor periodice, zecimale, fracție periodică, naturale, întregi, raționale, iraționale, N, Z, Q, R, aproximare, rotunjire
+## Pe scurt
+Numerele reale cuprind numerele raționale și pe cele iraționale. Avem incluziunile N ⊂ Z ⊂ Q ⊂ R. Un număr rațional se scrie ca fracție a/b, iar unul irațional are o infinitate de zecimale care nu se repetă periodic.
+## Definiții
+N este mulțimea numerelor naturale: 0, 1, 2, 3...
+Z este mulțimea numerelor întregi: ..., -2, -1, 0, 1, 2...
+Q este mulțimea numerelor raționale, care se pot scrie a/b cu a, b întregi și b ≠ 0.
+Numerele iraționale, ca √2 și π, nu se pot scrie ca fracție.
+R este reuniunea numerelor raționale și iraționale.
+## Exemplu rezolvat
+Scriem 0,(3) ca fracție. Notăm x = 0,333... Atunci 10x = 3,333... Scădem: 9x = 3, deci x = 1/3.
+Prin urmare 0,(3) este număr rațional.
+## Greșeli frecvente
+√4 nu este irațional: √4 = 2.
+22/7 este doar o aproximare a lui π, nu valoarea lui.
+Orice întreg este și rațional: 5 = 5/1.
+## Întrebări
+? Care număr este irațional?
+- 0,25
++ √2
+- √9
+= √9 = 3 și 0,25 = 1/4 sunt raționale.
+? Ce fracție este 0,(3)?
++ 1/3
+- 3/10
+- 33/100
+= 0,333... = 3/9 = 1/3.
+? Care incluziune este corectă?
++ Z ⊂ Q
+- Q ⊂ Z
+- R ⊂ Q
+= Orice întreg n se scrie n/1.
+? Este π număr rațional?
+- da
++ nu
+- doar aproximativ
+= π are o infinitate de zecimale fără perioadă.
+? Cărei mulțimi îi aparține -7?
+- N
++ Z
+- numerelor iraționale
+= -7 este întreg negativ.
+# Modulul unui număr real
+@cuvinte valoare absolută, |x|, distanță, inegalitatea triunghiului, ecuații cu modul
+## Pe scurt
+Modulul lui x, notat |x|, este distanța de la x la 0 pe axa numerelor. El este mereu mai mare sau egal cu 0. |x| = x pentru x ≥ 0 și |x| = -x pentru x < 0.
+## Definiții
+Modulul sau valoarea absolută: |x| = x, dacă x ≥ 0; |x| = -x, dacă x < 0.
+Distanța dintre numerele a și b pe axă este |a - b|.
+## Formule
+|x·y| = |x|·|y|
+|x/y| = |x|/|y|, y ≠ 0
+|x + y| ≤ |x| + |y|
+|x| = a, cu a > 0, înseamnă x = a sau x = -a
+|x| < a, cu a > 0, înseamnă -a < x < a
+√(x²) = |x|
+## Exemplu rezolvat
+Rezolvăm |x - 3| = 5.
+x - 3 = 5 dă x = 8. x - 3 = -5 dă x = -2.
+Soluțiile sunt -2 și 8, aflate la distanța 5 de numărul 3.
+## Greșeli frecvente
+√(x²) nu este x, ci |x|.
+|x| = -4 nu are soluții, pentru că modulul nu este negativ.
+La |x| = a se uită a doua soluție, -a.
+## Întrebări
+? Cât este |-7|?
++ 7
+- -7
+- 0
+= Modulul este distanța până la 0.
+? Ce soluții are |x| = 3?
+- doar 3
++ 3 și -3
+- niciuna
+= Ambele numere sunt la distanța 3 de 0.
+? Ce soluții are |x| = -2?
+- 2
+- -2
++ niciuna
+= Modulul nu poate fi negativ.
+? Ce înseamnă |x| < 4?
++ -4 < x < 4
+- x < 4
+- x > 4
+= x este la distanță mai mică de 4 față de 0.
+? Cât este √((-5)²)?
+- -5
++ 5
+- 25
+= √(x²) = |x| = 5.
+# Partea întreagă și partea fracționară
+@cuvinte [x], {x}, parte întreagă
+## Pe scurt
+Partea întreagă a lui x, notată [x], este cel mai mare număr întreg mai mic sau egal cu x. Partea fracționară este {x} = x - [x] și se află mereu între 0 inclusiv și 1 exclusiv.
+## Definiții
+[x] este întregul k pentru care k ≤ x < k + 1.
+{x} = x - [x], cu 0 ≤ {x} < 1.
+## Formule
+x = [x] + {x}
+[x + n] = [x] + n, pentru n întreg
+x - 1 < [x] ≤ x
+## Exemplu rezolvat
+Pentru x = 3,7: [x] = 3 și {x} = 0,7.
+Pentru x = -2,3: cel mai mare întreg mai mic sau egal este -3, deci [x] = -3 și {x} = -2,3 + 3 = 0,7.
+## Greșeli frecvente
+La numere negative partea întreagă nu se obține tăind zecimalele: [-2,3] = -3, nu -2.
+Partea fracționară nu este niciodată negativă.
+## Întrebări
+? Cât este [4,9]?
++ 4
+- 5
+- 4,9
+= 4 ≤ 4,9 < 5.
+? Cât este [-1,5]?
+- -1
++ -2
+- 1
+= Cel mai mare întreg mai mic sau egal cu -1,5 este -2.
+? Cât este {2,25}?
++ 0,25
+- 2
+- 0,75
+= 2,25 - 2 = 0,25.
+? În ce interval este {x}?
++ [0, 1)
+- (0, 1)
+- [-1, 1]
+= Poate fi 0, la numerele întregi, dar nu 1.
+? Cât este {-0,4}?
+- 0,4
++ 0,6
+- -0,4
+= [-0,4] = -1, deci -0,4 + 1 = 0,6.
+# Inducția matematică
+@cuvinte suma primelor n numere, suma pătratelor, suma cuburilor, metoda inducției, demonstrație prin inducție, pas de inducție, verificare
+## Pe scurt
+Inducția matematică demonstrează că o propoziție P(n) este adevărată pentru toate numerele naturale de la un n0 încolo. Are doi pași: verificarea pentru n0 și demonstrarea că din P(k) rezultă P(k+1).
+## Definiții
+Etapa de verificare: arătăm că P(n0) este adevărată.
+Etapa de demonstrație: presupunem P(k) adevărată și demonstrăm P(k + 1).
+## Formule
+1 + 2 + ... + n = n(n + 1)/2
+1² + 2² + ... + n² = n(n + 1)(2n + 1)/6
+1³ + 2³ + ... + n³ = [n(n + 1)/2]²
+1 + 3 + 5 + ... + (2n - 1) = n²
+## Exemplu rezolvat
+Demonstrăm 1 + 2 + ... + n = n(n + 1)/2.
+Verificare: n = 1, 1 = 1·2/2, adevărat.
+Presupunem adevărat pentru k. Adunăm k + 1: k(k + 1)/2 + (k + 1) = (k + 1)(k + 2)/2.
+Este chiar formula pentru k + 1, deci este adevărată pentru orice n ≥ 1.
+## Greșeli frecvente
+Omiterea verificării primului caz.
+Folosirea lui P(k + 1) în propria demonstrație.
+Verificarea câtorva valori nu este o demonstrație.
+## Întrebări
+? Câți pași are inducția matematică?
+- unul
++ doi
+- patru
+= Verificarea și demonstrația trecerii de la k la k + 1.
+? Cât este 1 + 2 + ... + 100?
++ 5050
+- 5000
+- 10100
+= 100·101/2 = 5050.
+? Ce presupunem în pasul al doilea?
++ că P(k) este adevărată
+- că P(k + 1) este adevărată
+- că P(0) este falsă
+= Din P(k) demonstrăm P(k + 1).
+? Cât este 1 + 3 + 5 + 7 + 9?
+- 20
++ 25
+- 30
+= Suma primelor 5 numere impare este 5².
+? Cât este 1² + 2² + 3² + 4²?
++ 30
+- 20
+- 100
+= 4·5·9/6 = 30.

@@ -1,0 +1,198 @@
+@materie Matematică
+@clasa IX
+@capitol Vectori și trigonometrie
+# Vectori în plan
+@cuvinte segment orientat, adunarea vectorilor, regula triunghiului, regula paralelogramului, coliniari, versor, coordonate, modul
+## Pe scurt
+Un vector are lungime, direcție și sens. Doi vectori se adună cu regula triunghiului sau a paralelogramului. În coordonate, adunăm componentele.
+## Definiții
+Vectorul este mulțimea segmentelor orientate cu aceeași lungime, direcție și sens.
+Vectorii coliniari au aceeași direcție: u = k·v.
+Versorul este un vector de lungime 1.
+Vectorul AB are coordonatele (x_B - x_A, y_B - y_A).
+## Formule
+Adunarea: AB + BC = AC
+Lungimea: |v| = √(x² + y²)
+Coliniaritatea: x1/x2 = y1/y2
+Mijlocul segmentului: r_M = (r_A + r_B)/2
+Centrul de greutate: r_G = (r_A + r_B + r_C)/3
+## Exemplu rezolvat
+A(1, 2), B(4, 6). Vectorul AB = (3, 4).
+Lungimea: √(9 + 16) = 5.
+Vectorul BA = (-3, -4) are aceeași lungime și sens opus.
+## Greșeli frecvente
+Coordonatele lui AB sunt B minus A, nu A minus B.
+Lungimea sumei nu este suma lungimilor, în general.
+## Întrebări
+? Cât este AB + BC?
++ AC
+- CA
+- BA
+= Regula triunghiului.
+? Ce lungime are vectorul (6, 8)?
+- 14
++ 10
+- 48
+= √(36 + 64) = 10.
+? A(2, 1), B(5, 3). Ce coordonate are AB?
++ (3, 2)
+- (7, 4)
+- (-3, -2)
+= B minus A.
+? Sunt coliniari (1, 2) și (3, 6)?
++ da
+- nu
+- doar dacă sunt perpendiculari
+= Al doilea este de 3 ori primul.
+? Ce lungime are un versor?
++ 1
+- 0
+- 10
+= Este vectorul unitate.
+# Funcții trigonometrice și cercul trigonometric
+@cuvinte sinus, cosinus, tangentă, cotangentă, radiani, grade, sin, cos, tg, ctg, valori, tabel trigonometric
+## Pe scurt
+Pe cercul de rază 1, punctul corespunzător unghiului x are coordonatele (cos x, sin x). Tangenta este sin x/cos x. Relația de bază este sin²x + cos²x = 1.
+## Definiții
+Radianul este unghiul la centru care prinde un arc cu lungimea egală cu raza. 180° = π radiani.
+Într-un triunghi dreptunghic, sinusul este cateta opusă supra ipotenuză, cosinusul este cateta alăturată supra ipotenuză.
+tg x = sin x/cos x, ctg x = cos x/sin x.
+## Formule
+sin²x + cos²x = 1
+sin 30° = 1/2, cos 30° = √3/2, tg 30° = √3/3
+sin 45° = cos 45° = √2/2, tg 45° = 1
+sin 60° = √3/2, cos 60° = 1/2, tg 60° = √3
+sin(-x) = -sin x, cos(-x) = cos x
+sin(π - x) = sin x, cos(π - x) = -cos x
+sin(π/2 - x) = cos x
+## Exemplu rezolvat
+sin x = 3/5 și x este în cadranul II. Aflăm cos x.
+cos²x = 1 - 9/25 = 16/25, deci cos x = ±4/5.
+În cadranul II cosinusul este negativ: cos x = -4/5.
+## Greșeli frecvente
+Alegerea semnului fără să ne uităm la cadran.
+Amestecarea gradelor cu radianii.
+sin²x înseamnă (sin x)², nu sin(x²).
+## Întrebări
+? Cât este sin 30°?
++ 1/2
+- √3/2
+- √2/2
+= √3/2 este cos 30°.
+? Câte grade are π/3 radiani?
+- 30
++ 60
+- 90
+= 180/3.
+? Cât este sin²x + cos²x?
++ 1
+- 0
+- sin 2x
+= Este relația fundamentală.
+? Ce semn are cos în cadranul II?
+- plus
++ minus
+- zero
+= Abscisa punctelor este negativă.
+? Cât este tg 45°?
++ 1
+- √3
+- 0
+= sin 45° = cos 45°.
+# Formule trigonometrice
+@cuvinte sumă, diferență, unghi dublu, sin 2x, cos 2x, transformarea sumelor în produse, sin(a+b)
+## Pe scurt
+Formulele pentru suma și diferența unghiurilor permit calculul unor valori noi din cele cunoscute. Din ele rezultă formulele unghiului dublu: sin 2x = 2 sin x cos x și cos 2x = cos²x - sin²x.
+## Definiții
+Formulele de adunare exprimă sin(a + b) și cos(a + b) prin sinusul și cosinusul unghiurilor a și b.
+Formulele unghiului dublu sunt cazul a = b.
+## Formule
+sin(a + b) = sin a cos b + cos a sin b
+sin(a - b) = sin a cos b - cos a sin b
+cos(a + b) = cos a cos b - sin a sin b
+cos(a - b) = cos a cos b + sin a sin b
+tg(a + b) = (tg a + tg b)/(1 - tg a tg b)
+sin 2x = 2 sin x cos x
+cos 2x = cos²x - sin²x = 2cos²x - 1 = 1 - 2sin²x
+sin a + sin b = 2 sin((a + b)/2) cos((a - b)/2)
+cos a + cos b = 2 cos((a + b)/2) cos((a - b)/2)
+## Exemplu rezolvat
+Calculăm sin 75° = sin(45° + 30°).
+= sin 45° cos 30° + cos 45° sin 30° = √2/2·√3/2 + √2/2·1/2 = (√6 + √2)/4.
+## Greșeli frecvente
+sin(a + b) nu este sin a + sin b.
+La cos(a + b) semnul din mijloc este minus.
+## Întrebări
+? Cât este sin 2x?
++ 2 sin x cos x
+- 2 sin x
+- sin²x
+= Se pune a = b = x în sin(a + b).
+? Cu ce este egal cos 2x?
++ 2cos²x - 1
+- 2cos x
+- 1 + 2sin²x
+= Din cos²x - sin²x și sin²x = 1 - cos²x.
+? Care este formula pentru cos(a + b)?
++ cos a cos b - sin a sin b
+- cos a cos b + sin a sin b
+- cos a + cos b
+= Semnul se schimbă față de argument.
+? Dacă sin x = 1/2 și cos x = √3/2, cât este sin 2x?
++ √3/2
+- 1
+- 1/4
+= 2·1/2·√3/2.
+? Este adevărat sin(30° + 60°) = sin 30° + sin 60°?
+- da
++ nu
+- doar aproximativ
+= Stânga este 1, dreapta este aproximativ 1,37.
+# Teorema sinusurilor și teorema cosinusului
+@cuvinte triunghi oarecare, aria triunghiului, Heron, rezolvarea triunghiurilor, raza cercului circumscris, raza cercului înscris
+## Pe scurt
+În orice triunghi, a/sin A = b/sin B = c/sin C = 2R și a² = b² + c² - 2bc cos A. Cu ele aflăm laturi și unghiuri care lipsesc.
+## Definiții
+a, b, c sunt laturile opuse unghiurilor A, B, C.
+R este raza cercului circumscris, r este raza cercului înscris, p este semiperimetrul.
+## Formule
+Teorema sinusurilor: a/sin A = b/sin B = c/sin C = 2R
+Teorema cosinusului: a² = b² + c² - 2bc cos A
+Cosinusul unghiului: cos A = (b² + c² - a²)/(2bc)
+Aria: S = (b·c·sin A)/2
+Aria, Heron: S = √(p(p - a)(p - b)(p - c)), p = (a + b + c)/2
+R = abc/(4S), r = S/p
+## Exemplu rezolvat
+b = 5, c = 8, A = 60°. Aflăm a.
+a² = 25 + 64 - 2·5·8·1/2 = 49, deci a = 7.
+Aria: 5·8·sin 60°/2 = 10√3.
+## Greșeli frecvente
+Unghiul din teorema cosinusului este cel dintre laturile cunoscute.
+Pentru A = 90° teorema devine Pitagora, pentru că cos 90° = 0.
+În formula lui Heron p este semiperimetrul, nu perimetrul.
+## Întrebări
+? Când folosim teorema cosinusului?
++ când știm două laturi și unghiul dintre ele
+- când știm doar un unghi
+- doar la triunghiuri dreptunghice
+= Aflăm a treia latură.
+? Cât este a/sin A?
++ 2R
+- R
+- r
+= R este raza cercului circumscris.
+? Ce arie are triunghiul cu laturile 3, 4, 5?
++ 6
+- 12
+- 10
+= p = 6, √(6·3·2·1) = 6.
+? Ce devine teorema cosinusului pentru A = 90°?
++ teorema lui Pitagora
+- teorema sinusurilor
+- formula lui Heron
+= Termenul cu cosinus dispare.
+? b = 4, c = 6, A = 30°. Ce arie are triunghiul?
++ 6
+- 12
+- 24
+= 4·6·(1/2)/2 = 6.

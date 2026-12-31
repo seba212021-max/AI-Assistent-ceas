@@ -152,11 +152,7 @@ public final class Depozit: @unchecked Sendable {
         var r = radacina, v = URLResourceValues(); v.isExcludedFromBackup = true; try? r.setResourceValues(v)
         #endif
         spatiuLiber = { [radacina] in
-            #if os(Linux)
-            return ((try? FileManager.default.attributesOfFileSystem(forPath: radacina.path))?[.systemFreeSize] as? NSNumber)?.intValue ?? 0
-            #else
-            return Int((try? radacina.resourceValues(forKeys: [.volumeAvailableCapacityForImportantUsageKey]))?.volumeAvailableCapacityForImportantUsage ?? 0)
-            #endif
+            ((try? FileManager.default.attributesOfFileSystem(forPath: radacina.path))?[.systemFreeSize] as? NSNumber)?.intValue ?? 0
         }
         curata()
     }

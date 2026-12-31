@@ -1,0 +1,242 @@
+@materie Matematică
+@clasa XI
+@capitol Analiză matematică
+# Limite de șiruri și numărul e
+@cuvinte convergent, divergent, limita șirului, epsilon, criteriul cleștelui, Weierstrass, nedeterminare
+## Pe scurt
+Un șir are limita L dacă termenii lui se apropie oricât de mult de L. Un șir monoton și mărginit este convergent. Limita șirului (1 + 1/n)^n este numărul e ≈ 2,718.
+## Definiții
+Șir convergent: are limită finită.
+Șir divergent: nu are limită sau are limită infinită.
+Teorema lui Weierstrass: orice șir monoton și mărginit este convergent.
+Criteriul cleștelui: dacă a_n ≤ b_n ≤ c_n și a_n, c_n au aceeași limită L, atunci b_n → L.
+Cazurile de nedeterminare: ∞ - ∞, 0·∞, ∞/∞, 0/0, 1^∞, 0^0, ∞^0.
+## Formule
+lim 1/n = 0
+lim q^n = 0, pentru |q| < 1
+lim (1 + 1/n)^n = e
+La raport de polinoame de același grad, limita este raportul coeficienților dominanți
+## Exemplu rezolvat
+lim (3n² + n)/(2n² + 5). Împărțim cu n²: (3 + 1/n)/(2 + 5/n²) → 3/2.
+## Greșeli frecvente
+∞ - ∞ nu este 0.
+1^∞ nu este 1: este caz de nedeterminare.
+Mărginit nu înseamnă convergent: (-1)^n.
+## Întrebări
+? Cât este limita lui 5/n?
++ 0
+- 5
+- ∞
+= Numitorul crește nemărginit.
+? Cât este limita lui (4n + 1)/(2n - 3)?
++ 2
+- 4
+- ∞
+= Raportul coeficienților dominanți este 4/2.
+? Ce garantează convergența?
+- doar mărginirea
++ monotonia și mărginirea împreună
+- doar monotonia
+= Este teorema lui Weierstrass.
+? Care este caz de nedeterminare?
++ 1^∞
+- 2^∞
+- 0 + ∞
+= 2^∞ = ∞ și 0 + ∞ = ∞.
+? Cât este aproximativ e?
++ 2,718
+- 3,1416
+- 1,618
+= Este limita lui (1 + 1/n)^n.
+# Limite de funcții și asimptote
+@cuvinte limită laterală, limite remarcabile, asimptotă orizontală, asimptotă verticală, asimptotă oblică, L'Hospital
+## Pe scurt
+Funcția f are limita L în punctul a dacă valorile ei se apropie de L când x se apropie de a. Limita există dacă limitele laterale sunt egale. Asimptotele sunt dreptele de care se apropie graficul.
+## Definiții
+Limita laterală la stânga folosește doar x < a, cea la dreapta doar x > a.
+Asimptota orizontală y = L: limita la infinit este L, finită.
+Asimptota verticală x = a: o limită laterală în a este infinită.
+Asimptota oblică y = mx + n: m = lim f(x)/x, n = lim (f(x) - mx), cu m ≠ 0 și ambele finite.
+## Formule
+lim sin x/x = 1, când x → 0
+lim tg x/x = 1, când x → 0
+lim ln(1 + x)/x = 1, când x → 0
+lim (e^x - 1)/x = 1, când x → 0
+lim (1 + x)^(1/x) = e, când x → 0
+L'Hospital: lim f/g = lim f'/g', în cazurile 0/0 și ∞/∞
+## Exemplu rezolvat
+f(x) = (x² + 1)/x. În x = 0 are asimptotă verticală.
+m = lim (x² + 1)/x² = 1. n = lim ((x² + 1)/x - x) = lim 1/x = 0.
+Asimptota oblică este y = x.
+## Greșeli frecvente
+Aplicarea regulii lui L'Hospital când nu este 0/0 sau ∞/∞.
+La L'Hospital se derivează separat numărătorul și numitorul, nu fracția.
+Spre aceeași parte nu există și asimptotă orizontală, și oblică.
+## Întrebări
+? Cât este limita lui sin x/x când x → 0?
++ 1
+- 0
+- nu există
+= Este o limită remarcabilă.
+? Când există limita unei funcții într-un punct?
++ când limitele laterale sunt egale
+- când funcția este definită în punct
+- când f(a) = 0
+= Valoarea în punct nu contează.
+? Ce asimptotă verticală are f(x) = 1/(x - 2)?
++ x = 2
+- y = 2
+- x = 0
+= Numitorul se anulează în 2.
+? Ce asimptotă orizontală are f(x) = (2x + 1)/(x + 3)?
++ y = 2
+- y = 1/3
+- x = -3
+= Raportul coeficienților dominanți.
+? Când se poate aplica L'Hospital?
++ la 0/0 și ∞/∞
+- oricând
+- doar la polinoame
+= Celelalte nedeterminări se aduc întâi la aceste forme.
+# Funcții continue
+@cuvinte continuitate, discontinuitate, speța întâi, speța a doua, proprietatea lui Darboux, Weierstrass, prelungire prin continuitate
+## Pe scurt
+O funcție este continuă în a dacă limita ei în a este egală cu f(a). O funcție continuă pe un interval ia toate valorile dintre două valori ale ei. De aceea, dacă își schimbă semnul, se anulează undeva.
+## Definiții
+Continuitate în a: limita la stânga = limita la dreapta = f(a).
+Discontinuitate de speța întâi: limitele laterale există și sunt finite, dar funcția nu este continuă.
+Discontinuitate de speța a doua: cel puțin o limită laterală este infinită sau nu există.
+Proprietatea lui Darboux: funcția ia orice valoare intermediară.
+Teorema lui Weierstrass: o funcție continuă pe [a, b] este mărginită și își atinge minimul și maximul.
+## Exemplu rezolvat
+f(x) = x + a pentru x ≤ 1 și f(x) = 3x pentru x > 1. Aflăm a pentru continuitate.
+Limita la stânga și f(1): 1 + a. Limita la dreapta: 3.
+1 + a = 3, deci a = 2.
+## Greșeli frecvente
+Verificarea doar a unei limite laterale.
+Schimbarea semnului garantează o rădăcină doar dacă funcția este continuă pe interval.
+## Întrebări
+? Când este continuă f în a?
++ când limita în a este f(a)
+- când f(a) = 0
+- când f este crescătoare
+= Limitele laterale și valoarea trebuie să coincidă.
+? f continuă pe [0, 1], f(0) = -2, f(1) = 3. Ce rezultă?
++ f are cel puțin o rădăcină în (0, 1)
+- f este crescătoare
+- f(1/2) = 0
+= Proprietatea lui Darboux.
+? Funcțiile polinomiale sunt continue pe...
++ R
+- doar [0, ∞)
+- doar pe numere întregi
+= Funcțiile elementare sunt continue pe domeniul lor.
+? Limitele laterale sunt 1 și 4. Ce fel de discontinuitate este?
++ speța întâi
+- speța a doua
+- funcția este continuă
+= Sunt finite și diferite.
+? Ce garantează Weierstrass pe [a, b]?
++ existența minimului și a maximului
+- derivabilitatea
+- monotonia
+= Pentru funcții continue pe interval închis și mărginit.
+# Derivata
+@cuvinte derivabilitate, tangentă la grafic, formule de derivare, derivate, funcție compusă, derivarea produsului, derivarea câtului, viteză
+## Pe scurt
+Derivata lui f în x0 este limita raportului (f(x) - f(x0))/(x - x0) când x → x0. Geometric, este panta tangentei la grafic. Fizic, este viteza de variație.
+## Definiții
+f este derivabilă în x0 dacă limita raportului există și este finită.
+Tangenta la grafic în x0: y - f(x0) = f'(x0)(x - x0).
+Orice funcție derivabilă într-un punct este continuă în acel punct.
+## Formule
+(c)' = 0, (x^n)' = n·x^(n-1)
+(√x)' = 1/(2√x)
+(1/x)' = -1/x²
+(e^x)' = e^x, (a^x)' = a^x·ln a
+(ln x)' = 1/x
+(sin x)' = cos x, (cos x)' = -sin x
+(tg x)' = 1/cos²x
+(arctg x)' = 1/(1 + x²), (arcsin x)' = 1/√(1 - x²)
+(f + g)' = f' + g'
+(f·g)' = f'·g + f·g'
+(f/g)' = (f'·g - f·g')/g²
+(f(u))' = f'(u)·u'
+## Exemplu rezolvat
+f(x) = x²·e^x. Aplicăm regula produsului.
+f'(x) = 2x·e^x + x²·e^x = x(x + 2)e^x.
+Tangenta în x0 = 0: f(0) = 0, f'(0) = 0, deci y = 0.
+## Greșeli frecvente
+Derivata produsului nu este produsul derivatelor.
+La funcții compuse se uită derivata funcției din interior: (sin 2x)' = 2cos 2x.
+Continuitatea nu implică derivabilitatea: |x| în 0.
+## Întrebări
+? Care este derivata lui x³?
++ 3x²
+- x²
+- 3x
+= (x^n)' = n·x^(n-1).
+? Care este derivata lui ln x?
++ 1/x
+- e^x
+- x
+= Pentru x > 0.
+? Care este derivata lui sin 3x?
+- cos 3x
++ 3cos 3x
+- -3cos 3x
+= Se înmulțește cu derivata lui 3x.
+? Ce reprezintă f'(x0) geometric?
++ panta tangentei
+- aria de sub grafic
+- ordonata punctului
+= Tangenta în punctul (x0, f(x0)).
+? Unde nu este derivabilă |x|?
++ în 0
+- în 1
+- nicăieri
+= Derivatele laterale sunt -1 și 1.
+# Studiul funcțiilor cu ajutorul derivatelor
+@cuvinte punct critic, punct de extrem, maxim, minim, Fermat, Rolle, Lagrange, convexă, concavă, punct de inflexiune, derivata a doua, reprezentarea grafică
+## Pe scurt
+Semnul primei derivate arată monotonia: f' > 0 înseamnă crescătoare, f' < 0 înseamnă descrescătoare. Semnul derivatei a doua arată convexitatea. Unde f' se anulează și își schimbă semnul este un punct de extrem.
+## Definiții
+Punct critic: punct în care f'(x) = 0.
+Teorema lui Fermat: într-un punct de extrem din interiorul intervalului, unde f este derivabilă, f' = 0.
+Teorema lui Rolle: f continuă pe [a, b], derivabilă pe (a, b), f(a) = f(b) implică existența unui c cu f'(c) = 0.
+Teorema lui Lagrange: există c în (a, b) cu f(b) - f(a) = f'(c)(b - a).
+Funcție convexă: f'' ≥ 0. Funcție concavă: f'' ≤ 0. Punct de inflexiune: se schimbă convexitatea.
+## Exemplu rezolvat
+f(x) = x³ - 3x. f'(x) = 3x² - 3, zerouri -1 și 1.
+f' este pozitivă pe (-∞, -1), negativă pe (-1, 1), pozitivă pe (1, ∞).
+x = -1 este maxim local, f(-1) = 2. x = 1 este minim local, f(1) = -2.
+f''(x) = 6x, deci x = 0 este punct de inflexiune.
+## Greșeli frecvente
+f'(x0) = 0 nu garantează un extrem: x³ în 0.
+Extremele pot fi și la capetele intervalului, unde f' nu este obligatoriu 0.
+## Întrebări
+? Ce înseamnă f' > 0 pe un interval?
++ f este strict crescătoare
+- f este pozitivă
+- f este convexă
+= Semnul derivatei arată monotonia.
+? Ce spune teorema lui Fermat?
++ în extremele interioare derivata este 0
+- orice punct critic este extrem
+- f(a) = f(b)
+= Doar dacă funcția este derivabilă acolo.
+? Ce arată f'' > 0?
++ funcția este convexă
+- funcția este crescătoare
+- funcția este pozitivă
+= Derivata a doua arată convexitatea.
+? f(x) = x² - 4x. Unde este minimul?
++ în x = 2
+- în x = 4
+- în x = 0
+= f'(x) = 2x - 4 = 0.
+? Are f(x) = x³ un extrem în 0?
+- da, minim
+- da, maxim
++ nu
+= f' = 3x² nu își schimbă semnul.

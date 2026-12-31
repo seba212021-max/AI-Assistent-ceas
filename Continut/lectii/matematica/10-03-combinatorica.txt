@@ -1,0 +1,190 @@
+@materie Matematică
+@clasa X
+@capitol Combinatorică și probabilități
+# Permutări, aranjamente, combinări
+@cuvinte factorial, n!, P_n, numărare, combinări de n luate câte k, aranjamente de n luate câte k, regula produsului
+## Pe scurt
+Permutările numără ordonările a n elemente: n!. Aranjamentele numără alegerile ordonate de k elemente din n. Combinările numără alegerile în care ordinea nu contează.
+## Definiții
+n factorial: n! = 1·2·3·...·n, iar 0! = 1.
+Permutare: o ordonare a tuturor celor n elemente.
+Aranjament: o submulțime ordonată cu k elemente.
+Combinare: o submulțime cu k elemente, fără ordine.
+## Formule
+Permutări: P_n = n!
+Aranjamente: A(n, k) = n!/(n - k)!
+Combinări: C(n, k) = n!/(k!(n - k)!)
+C(n, k) = C(n, n - k)
+C(n, 0) + C(n, 1) + ... + C(n, n) = 2^n
+## Exemplu rezolvat
+Din 10 elevi alegem 3. Câte echipe sunt? Ordinea nu contează: C(10, 3) = 10·9·8/6 = 120.
+Dacă alegem președinte, secretar și casier, ordinea contează: A(10, 3) = 10·9·8 = 720.
+## Greșeli frecvente
+Confundarea aranjamentelor cu combinările: întrebarea este dacă ordinea contează.
+0! este 1, nu 0.
+## Întrebări
+? Cât este 5!?
+- 25
++ 120
+- 60
+= 1·2·3·4·5.
+? În câte moduri se așază 4 cărți pe raft?
++ 24
+- 16
+- 4
+= 4! = 24.
+? Cât este C(5, 2)?
++ 10
+- 20
+- 7
+= 5·4/2.
+? Alegi 2 delegați din 6, fără funcții. Ce folosești?
++ combinări
+- aranjamente
+- permutări
+= Ordinea nu contează.
+? Cât este A(5, 2)?
+- 10
++ 20
+- 25
+= 5·4.
+# Binomul lui Newton
+@cuvinte dezvoltare binomială, coeficienți binomiali, triunghiul lui Pascal, termen general
+## Pe scurt
+Binomul lui Newton dezvoltă (a + b)^n ca sumă de n + 1 termeni, cu coeficienții C(n, k). Termenul de rang k + 1 este C(n, k)·a^(n-k)·b^k.
+## Definiții
+Coeficienții binomiali sunt numerele C(n, 0), C(n, 1), ..., C(n, n).
+Triunghiul lui Pascal aranjează acești coeficienți; fiecare este suma celor doi de deasupra.
+## Formule
+(a + b)^n = Σ C(n, k)·a^(n-k)·b^k, k de la 0 la n
+Termenul general: T_(k+1) = C(n, k)·a^(n-k)·b^k
+Suma coeficienților binomiali: 2^n
+C(n, k) = C(n - 1, k) + C(n - 1, k - 1)
+## Exemplu rezolvat
+Aflăm coeficientul lui x² în (x + 3)^4.
+T_(k+1) = C(4, k)·x^(4-k)·3^k. Vrem 4 - k = 2, deci k = 2.
+C(4, 2)·3² = 6·9 = 54.
+## Greșeli frecvente
+Termenul T_(k+1) conține C(n, k), nu C(n, k + 1).
+La (a - b)^n semnele alternează.
+## Întrebări
+? Câți termeni are (a + b)^7?
+- 7
++ 8
+- 14
+= n + 1 termeni.
+? Care este suma coeficienților binomiali pentru n = 5?
++ 32
+- 25
+- 10
+= 2⁵.
+? Ce coeficienți are (a + b)³?
++ 1, 3, 3, 1
+- 1, 2, 2, 1
+- 1, 1, 1, 1
+= Este linia a treia din triunghiul lui Pascal.
+? Care este coeficientul lui x în (x + 2)³?
++ 12
+- 6
+- 8
+= C(3, 2)·2² = 12.
+? Ce semn are ultimul termen din (a - b)⁵?
++ minus
+- plus
+- depinde de a
+= (-b)⁵ = -b⁵.
+# Probabilități și statistică
+@cuvinte probabilitate, cazuri favorabile, cazuri posibile, eveniment, medie, mediană, modul, dispersie, frecvență, evenimente independente
+## Pe scurt
+Când toate cazurile sunt la fel de posibile, probabilitatea este numărul cazurilor favorabile împărțit la numărul cazurilor posibile. Ea este mereu între 0 și 1.
+## Definiții
+Evenimentul este o mulțime de rezultate posibile ale unui experiment.
+Evenimentul sigur are probabilitatea 1, cel imposibil are probabilitatea 0.
+Evenimentele independente nu se influențează unul pe altul.
+Media este suma valorilor împărțită la numărul lor; mediana este valoarea din mijloc a șirului ordonat; modul este valoarea cea mai frecventă.
+## Formule
+P(A) = cazuri favorabile/cazuri posibile
+P(non A) = 1 - P(A)
+P(A ∪ B) = P(A) + P(B) - P(A ∩ B)
+A și B independente: P(A ∩ B) = P(A)·P(B)
+Media ponderată: (x1·n1 + x2·n2 + ...)/(n1 + n2 + ...)
+## Exemplu rezolvat
+Aruncăm două zaruri. Care este probabilitatea sumei 7?
+Cazuri posibile: 36. Favorabile: (1,6), (2,5), (3,4), (4,3), (5,2), (6,1), adică 6.
+P = 6/36 = 1/6.
+## Greșeli frecvente
+(1,6) și (6,1) sunt cazuri diferite.
+O probabilitate mai mare decât 1 este semn de greșeală.
+Zarul nu are memorie: după trei de 6 la rând, probabilitatea rămâne 1/6.
+## Întrebări
+? Care este probabilitatea unui număr par la zar?
++ 1/2
+- 1/3
+- 1/6
+= 2, 4 și 6, deci 3 din 6.
+? P(A) = 0,3. Cât este P(non A)?
++ 0,7
+- 0,3
+- 1,3
+= 1 - 0,3.
+? Care este probabilitatea a două steme la două aruncări de monedă?
+- 1/2
++ 1/4
+- 1/3
+= 1/2·1/2, evenimente independente.
+? Care este mediana lui 3, 9, 4, 7, 5?
+- 4
++ 5
+- 5,6
+= Șirul ordonat este 3, 4, 5, 7, 9.
+? Ce probabilitate are evenimentul imposibil?
++ 0
+- 1
+- -1
+= Nu există cazuri favorabile.
+# Procente, dobânzi și TVA
+@cuvinte matematici financiare, dobândă simplă, dobândă compusă, reducere, scumpire, profit, buget, credit
+## Pe scurt
+p% dintr-o sumă S înseamnă S·p/100. La dobânda simplă se calculează mereu din suma inițială. La dobânda compusă dobânda se adaugă la sumă și produce la rândul ei dobândă.
+## Definiții
+Dobânda este suma plătită pentru folosirea unor bani împrumutați sau depuși.
+TVA este taxa pe valoarea adăugată, inclusă în prețul de vânzare.
+## Formule
+p% din S = S·p/100
+Dobânda simplă după n ani: D = S·p·n/100
+Suma cu dobândă compusă: S_n = S·(1 + p/100)^n
+Prețul după reducere: S·(1 - p/100)
+Prețul fără TVA: preț/(1 + cota/100)
+## Exemplu rezolvat
+Depunem 1000 lei, cu 10% pe an, 2 ani.
+Dobândă simplă: 1000·10·2/100 = 200, total 1200 lei.
+Dobândă compusă: 1000·1,1² = 1210 lei.
+## Greșeli frecvente
+O scumpire de 10% urmată de o reducere de 10% nu readuce prețul inițial: 100 → 110 → 99.
+TVA se scoate prin împărțire, nu scăzând cota din prețul final.
+## Întrebări
+? Cât este 20% din 350?
++ 70
+- 35
+- 17,5
+= 350·20/100.
+? Un produs de 200 lei se reduce cu 15%. Cât costă?
++ 170
+- 185
+- 30
+= 200·0,85.
+? 100 lei cresc cu 10%, apoi scad cu 10%. Cât rămâne?
+- 100
++ 99
+- 101
+= 110·0,9 = 99.
+? Ce sumă dau 500 lei cu 4% dobândă simplă, după 3 ani?
++ 560
+- 520
+- 620
+= Dobânda este 500·4·3/100 = 60.
+? Ce dobândă aduce mai mult pe mai mulți ani, la aceeași rată?
+- simplă
++ compusă
+- sunt egale
+= Se plătește dobândă și la dobânda adunată.

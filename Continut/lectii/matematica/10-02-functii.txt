@@ -1,0 +1,132 @@
+@materie Matematică
+@clasa X
+@capitol Funcții și ecuații
+# Funcții injective, surjective și bijective
+@cuvinte injectivitate, surjectivitate, bijectivitate, funcție inversă, inversabilă, f^-1
+## Pe scurt
+O funcție este injectivă dacă valori diferite au imagini diferite. Este surjectivă dacă fiecare element din codomeniu este atins. Dacă este și injectivă, și surjectivă, este bijectivă și are inversă.
+## Definiții
+Injectivă: din f(x1) = f(x2) rezultă x1 = x2.
+Surjectivă: pentru orice y din B există x din A cu f(x) = y, adică Im f = B.
+Bijectivă: injectivă și surjectivă.
+Funcția inversă f⁻¹: B → A are f⁻¹(y) = x dacă f(x) = y.
+## Exemplu rezolvat
+f: R → R, f(x) = 2x + 3. Injectivă: 2x1 + 3 = 2x2 + 3 dă x1 = x2.
+Surjectivă: din y = 2x + 3 rezultă x = (y - 3)/2, real pentru orice y.
+Deci este bijectivă și f⁻¹(y) = (y - 3)/2.
+## Greșeli frecvente
+f⁻¹(x) nu înseamnă 1/f(x).
+Injectivitatea și surjectivitatea depind de domeniu și de codomeniu: x² nu este injectivă pe R, dar este pe [0, ∞).
+## Întrebări
+? Când are inversă o funcție?
+- când este crescătoare
++ când este bijectivă
+- când este pară
+= Bijectivitatea este condiția necesară și suficientă.
+? Este injectivă f: R → R, f(x) = x²?
+- da
++ nu
+- doar în 0
+= f(2) = f(-2).
+? Care este inversa lui f(x) = x + 5?
++ x - 5
+- 1/(x + 5)
+- 5 - x
+= Din y = x + 5 rezultă x = y - 5.
+? Ce înseamnă surjectivă?
++ imaginea este tot codomeniul
+- domeniul este R
+- nu are zerouri
+= Fiecare y este atins.
+? O funcție strict monotonă este sigur...
++ injectivă
+- surjectivă
+- pară
+= Valori diferite dau imagini diferite.
+# Funcția exponențială și funcția logaritmică
+@cuvinte exponențială, a la x, logaritm, monotonie, grafic, asimptotă
+## Pe scurt
+Funcția exponențială f(x) = a^x și funcția logaritmică g(x) = log_a x sunt inverse una alteia. Ambele cresc dacă a > 1 și scad dacă 0 < a < 1.
+## Definiții
+Funcția exponențială: f: R → (0, ∞), f(x) = a^x, cu a > 0, a ≠ 1.
+Funcția logaritmică: g: (0, ∞) → R, g(x) = log_a x, cu a > 0, a ≠ 1.
+Graficul lui a^x trece prin (0, 1), iar al lui log_a x prin (1, 0).
+## Formule
+a^x > 0 pentru orice x real
+a > 1: a^x < a^y înseamnă x < y
+0 < a < 1: a^x < a^y înseamnă x > y
+Aceleași reguli se aplică logaritmilor
+## Exemplu rezolvat
+Rezolvăm (1/2)^x > 8.
+8 = (1/2)^(-3). Baza 1/2 este mai mică decât 1, deci sensul se schimbă: x < -3.
+## Greșeli frecvente
+Se păstrează sensul inegalității când baza este între 0 și 1.
+Domeniul logaritmului este (0, ∞), nu R.
+## Întrebări
+? Prin ce punct trece mereu graficul lui a^x?
++ (0, 1)
+- (1, 0)
+- (0, 0)
+= a^0 = 1.
+? Cum este f(x) = 3^x?
++ strict crescătoare
+- strict descrescătoare
+- constantă
+= Baza este mai mare decât 1.
+? Care este domeniul lui log_2 x?
+- R
++ (0, ∞)
+- [0, ∞)
+= Logaritmul lui 0 nu există.
+? Care este inversa lui 5^x?
++ log_5 x
+- x^5
+- 5^(-x)
+= Logaritmul anulează exponențiala cu aceeași bază.
+? Rezolvă 2^x < 16.
++ x < 4
+- x > 4
+- x < 8
+= 16 = 2⁴ și baza este mai mare decât 1.
+# Ecuații exponențiale, logaritmice și iraționale
+@cuvinte ecuație cu radicali, ecuație exponențială, ecuație logaritmică, condiții de existență, substituție
+## Pe scurt
+La ecuațiile exponențiale aducem ambii membri la aceeași bază. La cele logaritmice punem condiții de existență și folosim proprietățile. La cele iraționale ridicăm la putere și verificăm soluțiile.
+## Definiții
+Ecuația exponențială are necunoscuta la exponent.
+Ecuația logaritmică are necunoscuta în argumentul sau în baza logaritmului.
+Ecuația irațională are necunoscuta sub radical.
+## Exemplu rezolvat
+√(x + 7) = x + 1. Condiții: x + 7 ≥ 0 și x + 1 ≥ 0, deci x ≥ -1.
+Ridicăm la pătrat: x + 7 = x² + 2x + 1, adică x² + x - 6 = 0, cu soluțiile 2 și -3.
+-3 nu respectă condiția. Soluția este x = 2. Verificare: √9 = 3.
+## Greșeli frecvente
+Nu se verifică soluțiile după ridicarea la pătrat.
+Se uită condiția ca argumentul logaritmului să fie pozitiv.
+La substituția t = a^x se uită condiția t > 0.
+## Întrebări
+? Ce soluție are 3^x = 81?
++ 4
+- 27
+- 3
+= 81 = 3⁴.
+? Ce soluție are log_2 x = 5?
+- 10
++ 32
+- 25
+= x = 2⁵.
+? Ce soluție are √x = 6?
++ 36
+- 6
+- 12
+= x = 6².
+? Ce trebuie făcut după ridicarea la pătrat?
++ verificarea soluțiilor
+- împărțirea la 2
+- schimbarea semnului
+= Pot apărea soluții străine.
+? Ce soluție are √x = -3?
+- 9
+- -9
++ nu are soluții
+= Radicalul de ordin 2 nu este negativ.

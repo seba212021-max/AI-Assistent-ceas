@@ -1,3 +1,4 @@
 cât face 12 ori 13 => 156
 15% din 240 => 36
 2x + 3 = 11 => x = 4
+cat este sin 30 de grade => 0,5

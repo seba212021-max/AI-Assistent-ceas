@@ -1,0 +1,89 @@
+@materie Matematică
+@clasa IX
+@capitol Funcții
+# Noțiunea de funcție
+@cuvinte domeniu, codomeniu, lege de corespondență, imagine, grafic, funcții numerice, compunerea funcțiilor
+## Pe scurt
+O funcție f: A → B asociază fiecărui element din A exact un element din B. A este domeniul, B este codomeniul. Mulțimea valorilor efectiv luate este imaginea funcției.
+## Definiții
+Domeniul de definiție este mulțimea A pe care este definită funcția.
+Codomeniul este mulțimea B în care funcția ia valori.
+Imaginea este Im f = {f(x) | x ∈ A}.
+Graficul este mulțimea punctelor (x, f(x)).
+Compunerea: (g ∘ f)(x) = g(f(x)).
+## Exemplu rezolvat
+Fie f(x) = 2x + 1 și g(x) = x². Calculăm (g ∘ f)(3).
+f(3) = 7, apoi g(7) = 49.
+Invers, (f ∘ g)(3) = f(9) = 19. Compunerea nu este comutativă.
+## Greșeli frecvente
+Un element din domeniu nu poate avea două imagini.
+La g ∘ f se aplică întâi f, apoi g.
+Imaginea poate fi mai mică decât codomeniul.
+## Întrebări
+? f(x) = 3x - 2. Cât este f(4)?
++ 10
+- 14
+- 12
+= 12 - 2 = 10.
+? Ce este domeniul unei funcții?
++ mulțimea pe care este definită
+- mulțimea valorilor
+- graficul
+= Valorile sunt în codomeniu.
+? f(x) = x + 1, g(x) = 2x. Cât este (g ∘ f)(2)?
++ 6
+- 5
+- 7
+= f(2) = 3, g(3) = 6.
+? Câte imagini are un element din domeniu?
++ exact una
+- cel mult două
+- oricâte
+= Aceasta este condiția din definiția funcției.
+? Ce puncte formează graficul?
++ (x, f(x))
+- (f(x), x)
+- (x, x)
+= Abscisa este x, ordonata este f(x).
+# Proprietăți ale funcțiilor: paritate, monotonie, periodicitate
+@cuvinte funcție pară, funcție impară, crescătoare, descrescătoare, perioadă, simetrie, mărginită
+## Pe scurt
+O funcție este pară dacă f(-x) = f(x) și impară dacă f(-x) = -f(x). Este crescătoare dacă valorile cresc odată cu x. Este periodică dacă valorile se repetă după un T fix.
+## Definiții
+Funcția pară are graficul simetric față de axa Oy, de exemplu x².
+Funcția impară are graficul simetric față de origine, de exemplu x³.
+Strict crescătoare: din x1 < x2 rezultă f(x1) < f(x2).
+Periodică: există T ≠ 0 cu f(x + T) = f(x) pentru orice x.
+## Exemplu rezolvat
+Studiem paritatea lui f(x) = x³ - x.
+f(-x) = (-x)³ - (-x) = -x³ + x = -(x³ - x) = -f(x).
+Funcția este impară.
+## Greșeli frecvente
+O funcție poate să nu fie nici pară, nici impară: x² + x.
+Domeniul trebuie să fie simetric față de 0 ca să vorbim de paritate.
+## Întrebări
+? Cum este f(x) = x⁴ + 1?
++ pară
+- impară
+- nici pară, nici impară
+= f(-x) = f(x).
+? Față de ce este simetric graficul unei funcții impare?
+- axa Oy
++ origine
+- axa Ox
+= f(-x) = -f(x).
+? Cum este f(x) = x² + x?
+- pară
+- impară
++ nici pară, nici impară
+= f(1) = 2, f(-1) = 0.
+? Ce perioadă principală are sin x?
+- π
++ 2π
+- 1
+= sin(x + 2π) = sin x.
+? Ce înseamnă strict descrescătoare?
++ x1 < x2 implică f(x1) > f(x2)
+- f(x) < 0
+- x1 < x2 implică f(x1) < f(x2)
+= Valorile scad când x crește.

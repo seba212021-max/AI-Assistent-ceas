@@ -1,0 +1,52 @@
+@materie Matematică
+@clasa X
+@capitol Geometrie analitică
+# Dreapta în plan
+@cuvinte ecuația dreptei, pantă, paralele, perpendiculare, distanța dintre două puncte, mijloc, distanța de la un punct la o dreaptă, coordonate, reper cartezian
+## Pe scurt
+O dreaptă se scrie y = mx + n sau ax + by + c = 0, unde m este panta. Două drepte sunt paralele dacă au aceeași pantă și perpendiculare dacă produsul pantelor este -1.
+## Definiții
+Panta m este tangenta unghiului făcut de dreaptă cu sensul pozitiv al axei Ox.
+Ecuația generală a dreptei: ax + by + c = 0, cu a și b nu ambele 0.
+## Formule
+Distanța AB = √((x_B - x_A)² + (y_B - y_A)²)
+Mijlocul: ((x_A + x_B)/2, (y_A + y_B)/2)
+Panta: m = (y_B - y_A)/(x_B - x_A)
+Dreapta prin A cu panta m: y - y_A = m(x - x_A)
+Paralele: m1 = m2
+Perpendiculare: m1·m2 = -1
+Distanța de la punct la dreaptă: |a·x0 + b·y0 + c|/√(a² + b²)
+## Exemplu rezolvat
+Scriem dreapta prin A(1, 2) și B(3, 6).
+m = (6 - 2)/(3 - 1) = 2. y - 2 = 2(x - 1), deci y = 2x.
+Perpendiculara pe ea prin A are panta -1/2: y - 2 = -(x - 1)/2.
+## Greșeli frecvente
+Dreptele verticale x = k nu au pantă.
+La perpendicularitate, produsul pantelor este -1, nu 1.
+La pantă se păstrează aceeași ordine a punctelor sus și jos.
+## Întrebări
+? Ce distanță este între (0, 0) și (3, 4)?
++ 5
+- 7
+- 25
+= √(9 + 16).
+? Care este mijlocul segmentului cu capetele (2, 4) și (6, 0)?
++ (4, 2)
+- (8, 4)
+- (2, -2)
+= Media coordonatelor.
+? Ce pantă are dreapta y = -3x + 5?
++ -3
+- 5
+- 3
+= m este coeficientul lui x.
+? Ce pantă are o dreaptă perpendiculară pe y = 2x?
+- 2
+- -2
++ -1/2
+= 2·(-1/2) = -1.
+? Ce dreaptă este paralelă cu y = 4x + 1?
++ y = 4x - 7
+- y = -4x + 1
+- y = x/4
+= Are aceeași pantă.
