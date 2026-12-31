@@ -23,6 +23,8 @@ Repo de referință: [`joc-dungeon`](https://github.com/seba212021-max/joc-dunge
 5. **Conținut pe loturi**: IX-XII, apoi V-VIII, apoi facultate; legislație; Wikipedia.
 6. **Optimizare** și experimentul vocal (făcut, nu a trecut: `Evaluare/voce/RAPORT.md`).
 
+Întrebările dificile sunt în `tests/`, cu regulile și momentul rulării: o parte după etapa 2, restul după etapa 5.
+
 Starea reală a conținutului e în `COVERAGE.md`, iar ce se poate verifica doar pe ceas, în `TESTE_PE_CEAS.md`.
 
 ## Decizii

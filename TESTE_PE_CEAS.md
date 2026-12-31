@@ -39,3 +39,34 @@ Sunt două, amândouă experimentale. Instalează întâi LFM2.5 350M (pentru el
 | 19 | Instalezi din nou aplicația peste, după descărcare | Datele au rămas | |
 | 20 | Cu Wikipedia instalată, întrebi „cine a compus rapsodia română” | Notezi cât durează până apare răspunsul | |
 | 21 | Lași ceasul peste noapte după 5 zile de la ultima verificare | Data ultimei verificări s-a schimbat | |
+
+## Testul de rezistență
+
+Fă-l întâi fără AI, apoi, după publicarea modelelor, cu „Formulare cu AI” pornit. Înainte: ceasul descărcat de pe încărcător și ținut la mână, nivelul bateriei între 60% și 90%, nicio altă aplicație pornită.
+
+### 20 de întrebări la rând
+
+Pune-le una după alta, fără pauză: ce este mitoza, ce este fotosinteza, ce este un silogism, legea lui Ohm, teorema lui Pitagora, ce este un atom, cine a fost Mihai Viteazul, ce este inflația, ce este o metaforă, ce este ADN-ul, 15% din 240, x²-9=0, 5 km în m, ce este un algoritm, Marea Unire, ce este democrația, clima României, ce este un acid, ce este memoria, ce este un vector.
+
+Bateria o citești din Centrul de control, restul din **Setări > Diagnostic**.
+
+| Nr. | Ce notezi | Fără AI | Cu AI |
+| --- | --- | --- | --- |
+| 22 | Memoria „Folosită” înainte și după cele 20 de întrebări | | |
+| 23 | Memoria „Vârf” la final. Cu AI, ținta este sub 260 MB | | |
+| 24 | Temperatura din Diagnostic la întrebările 1, 10 și 20 și dacă ceasul s-a încălzit la mână | | |
+| 25 | Cât durează răspunsul la întrebările 1 și 20 (și tokeni/s, cu AI) | | |
+| 26 | Bateria înainte și după, plus câte minute a durat | | |
+| 27 | Dacă aplicația s-a închis singură și la a câta întrebare | | |
+
+### Situații dificile
+
+| Nr. | Ce faci | Ce trebuie să vezi | Rezultat |
+| --- | --- | --- | --- |
+| 28 | Pornești modul avion, închizi aplicația de tot, o redeschizi și pui 5 dintre întrebările de mai sus | Răspunsuri cu sursă, fără mesaj de eroare despre internet | |
+| 29 | În mod avion, apeși **Actualizează informațiile** | Un mesaj clar că nu e internet. Datele vechi merg în continuare | |
+| 30 | Sub 20% baterie, pui 5 întrebări, apoi repeți cu modul consum redus pornit | Răspunde la toate. Notezi dacă e mai lent | |
+| 31 | Pui o întrebare și cobori imediat mâna. O ridici după 10 secunde | Răspunsul e întreg sau continuă; aplicația nu s-a închis | |
+| 32 | La fel, dar o ridici după 2 minute | Conversația e tot acolo | |
+| 33 | După publicarea datelor: pornești o actualizare și oprești Wi-Fi la jumătate. Închizi aplicația, pornești Wi-Fi și o redeschizi | Datele vechi au mers tot timpul. Actualizarea se reia și se termină | |
+| 34 | La fel, dar repornești ceasul în timpul actualizării | Aplicația pornește cu datele vechi sau cu cele noi, niciodată fără date | |
