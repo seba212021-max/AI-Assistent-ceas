@@ -1,0 +1,346 @@
+@materie Viața de zi cu zi
+@clasa 
+@capitol Drepturile tale la cumpărături
+# Cumpărături online: retur, garanție, reclamație
+@cuvinte retur, returnez, returnare, cumpărat de pe net, comandă online, zile, bani înapoi, drept de retragere, magazin online, garanție, produs defect, reclamație, ANPC, consumator, colet, factură, bon
+## Pe scurt
+La cumpărăturile de la distanță ai, de regulă, 14 zile de la primire ca să te răzgândești, fără să dai explicații. La un produs defect ai garanția legală de conformitate, de regulă 2 ani, fie că ai cumpărat online sau din magazin.
+## Definiții
+Dreptul de retragere: în Uniunea Europeană, consumatorul poate renunța în 14 zile la o cumpărare făcută la distanță (Directiva 2011/83/UE, preluată în România prin OUG 34/2014).
+Excepții: produse făcute la comandă, produse care se strică repede, produse sigilate care nu se returnează din motive de igienă dacă le-ai desigilat, bilete cu dată fixă.
+Garanția legală de conformitate: vânzătorul repară, înlocuiește sau dă banii înapoi pentru defecte care existau la livrare (OUG 140/2021).
+ANPC este autoritatea la care se fac reclamațiile.
+## Ce faci
+1. Citești pagina de retur: cine plătește transportul și la ce adresă trimiți.
+2. Anunți vânzătorul în scris, în 14 zile, că renunți. Păstrezi mesajul.
+3. Trimiți produsul în cel mult 14 zile după anunț, în stare bună, cu dovada expedierii.
+4. Vânzătorul dă banii înapoi în 14 zile de la anunț, dar poate aștepta până primește produsul sau dovada trimiterii.
+5. Dacă refuză: reclamație scrisă la vânzător, apoi la ANPC.
+## Exemplu rezolvat
+Ai primit o pereche de pantofi luni, 3 martie, și nu îți plac.
+Poți anunța returul până pe 17 martie. Îi probezi, dar nu îi porți pe stradă.
+Plătești transportul la întoarcere dacă magazinul a scris asta dinainte.
+## Greșeli frecvente
+Dreptul de 14 zile nu există automat la cumpărăturile făcute în magazin; acolo depinde de politica lui.
+Eticheta ruptă sau haina purtată pot micșora suma primită înapoi.
+Garanția comercială oferită de magazin nu o înlocuiește pe cea legală.
+Regulile se pot schimba; pentru o situație importantă citește textul actual al legii.
+## Întrebări
+? Cât timp ai ca să te răzgândești la o carte comandată pe internet?
++ de regulă 14 zile de la primire
+- 2 zile
+- un an
+= Este dreptul de retragere la cumpărarea de la distanță.
+? Trebuie să explici de ce returnezi?
++ nu
+- da, cu acte
+- doar la haine
+= Dreptul de retragere nu cere un motiv.
+? Ce produs nu se returnează de obicei?
++ unul făcut la comandă
+- un tricou
+- o carte sigilată
+= Produsele personalizate sunt o excepție.
+? Unde reclami un magazin care refuză returul legal?
++ la ANPC
+- la 112
+- la primărie
+= Întâi îi scrii vânzătorului.
+? Garanția legală de conformitate este de regulă de
++ 2 ani
+- 14 zile
+- 10 ani
+= Ea acoperă defectele existente la livrare.
+@capitol Siguranță online
+# Fraude: mesaje false, colete, conturi furate
+@cuvinte phishing, SMS fals, mesaj fals, colet, link, bancă, cod de verificare, curier, WhatsApp, premiu, ai câștigat, cont spart, parolă, date card, înșelătorie, țeapă, fraudă
+## Pe scurt
+Un mesaj care te grăbește și îți cere bani, parole sau datele cardului este probabil o fraudă. Nu deschizi linkul. Verifici singur, în aplicația oficială sau la numărul de pe site-ul firmei.
+## Definiții
+Phishing: mesaj sau site care imită o firmă ca să îți fure datele.
+Autentificarea în doi pași cere, pe lângă parolă, un cod sau o confirmare de pe telefon.
+CVV este codul de pe spatele cardului. Cu numărul, data și CVV se pot face plăți.
+## Ce faci
+1. Te oprești și te uiți la semne: grabă, link ciudat, greșeli, sume mici cerute „ca să deblochezi” ceva.
+2. Nu deschizi linkul și nu răspunzi. Cauți coletul sau contul direct în aplicația oficială.
+3. Dacă ai dat datele cardului: suni imediat banca și blochezi cardul.
+4. Dacă ai dat parola: o schimbi peste tot unde ai folosit-o și activezi autentificarea în doi pași.
+5. Raportezi la 1911, numărul Directoratului Național de Securitate Cibernetică, sau la poliție.
+## Exemplu rezolvat
+Primești: „Contul tău va fi închis în 2 ore. Confirmă aici.”
+Semne: grabă, amenințare, link.
+Nu apeși. Deschizi aplicația băncii: acolo nu apare nimic. Ștergi mesajul și îl raportezi.
+## Greșeli frecvente
+„Sunt doar câțiva lei”: suma mică e momeala, ținta sunt datele cardului.
+Codul primit prin SMS spus altcuiva. Banca nu îl cere niciodată.
+Aceeași parolă peste tot: un singur site spart le deschide pe toate.
+## Întrebări
+? Un e-mail îți cere o taxă vamală pentru un pachet. Ce faci?
++ caut pachetul în aplicația oficială, fără să apăs pe link
+- plătesc, e puțin
+- trimit datele cardului prin mesaj
+= Taxele false sunt o fraudă frecventă.
+? Cineva de la „bancă” îți cere codul primit prin SMS.
++ nu îl spun și închid
+- îl spun repede
+- îl postez
+= Codul aprobă plăți sau intrări în cont.
+? Ai scris datele cardului pe un site fals. Primul pas?
++ sun banca și blochez cardul
+- aștept o lună
+- schimb poza de profil
+= Fiecare minut contează.
+? Semnul cel mai des întâlnit al unei fraude este
++ graba
+- un mesaj politicos
+- culoarea albastră
+= Graba te împiedică să verifici.
+? Autentificarea în doi pași ajută pentru că
++ parola singură nu mai ajunge
+- internetul merge mai repede
+- nu mai ai nevoie de parolă
+= Hoțul are nevoie și de telefonul tău.
+# Parole și date personale
+@cuvinte parolă puternică, manager de parole, cont, confidențialitate, GDPR, poze, bullying, hărțuire, șantaj, rețele sociale, Telefonul Copilului
+## Pe scurt
+O parolă bună este lungă și diferită la fiecare cont. Datele tale personale se dau doar când e nevoie. Ce pui pe internet poate rămâne acolo.
+## Definiții
+O parolă puternică are cel puțin 12-14 caractere; o frază din patru-cinci cuvinte la întâmplare este bună.
+Managerul de parole le ține minte criptat și ți le completează.
+Datele cu caracter personal sunt informațiile care te pot identifica: nume, adresă, CNP, fotografie.
+Regulamentul general privind protecția datelor (GDPR) îți dă dreptul să ceri accesul la date, corectarea și ștergerea lor.
+## Ce faci
+1. Folosești parole diferite, ținute într-un manager de parole.
+2. Pornești autentificarea în doi pași la e-mail, rețele și bancă.
+3. Dacă cineva te hărțuiește sau te șantajează: nu plătești și nu răspunzi, salvezi capturi, blochezi și spui unui adult.
+4. Pentru copii și adolescenți, ajutor gratuit la Telefonul Copilului, 116 111.
+## Exemplu rezolvat
+Parola „Ana2010” se ghicește ușor: nume și an.
+„tractor-lămâie-orbită-nisip” e lungă și greu de ghicit.
+O folosești la un singur cont.
+## Greșeli frecvente
+Data nașterii sau numele animalului ca parolă.
+Poza buletinului trimisă pe chat.
+Răspunsul la un șantaj cu bani: cererile continuă.
+## Întrebări
+? Care parolă e cea mai bună?
++ o frază lungă din cuvinte la întâmplare
+- 123456
+- numele meu și anul
+= Lungimea contează cel mai mult.
+? De ce nu folosești aceeași parolă peste tot?
++ dacă un site e spart, cad toate conturile
+- se tocește
+- e interzis prin lege
+= Atacatorii încearcă parola furată pe alte site-uri.
+? Cineva te șantajează cu o poză. Ce faci?
++ nu plătesc, salvez dovezi și spun unui adult
+- plătesc
+- șterg tot și tac
+= Dovezile ajută poliția.
+? CNP-ul este
++ o dată cu caracter personal
+- o parolă
+- un număr public
+= Se dă doar când e nevoie.
+? Ce este un manager de parole?
++ un program care le păstrează criptat
+- un angajat
+- o foaie lipită pe monitor
+= Ții minte o singură parolă, cea principală.
+@capitol Tehnologie acasă
+# Nu merge internetul: ce verifici, pe rând
+@cuvinte Wi-Fi, wifi, laptop, telefon, router, nu se conectează, fără internet, net lent, repornește, parolă rețea, driver, adresă IP, DNS, semnal, bluetooth
+## Pe scurt
+Cauți de la simplu la complicat și schimbi un singur lucru o dată. Dacă un dispozitiv merge și altul nu, routerul și abonamentul sunt bune: problema e la dispozitivul care nu merge.
+## Definiții
+Routerul împarte internetul dispozitivelor din casă.
+Adresa IP identifică dispozitivul în rețea. DNS transformă numele unui site în adresă.
+Driverul este programul prin care sistemul folosește o piesă, de exemplu placa Wi-Fi.
+## Ce faci
+1. Verifici modul avion și butonul Wi-Fi de pe dispozitiv. Îl repornești.
+2. Uiți rețeaua și te conectezi din nou, cu parola scrisă atent.
+3. Încerci un alt loc, mai aproape de router, și altă rețea, de exemplu punctul de acces al telefonului.
+4. Dacă merge pe altă rețea, repornești routerul: îl scoți din priză 30 de secunde.
+5. Dacă nu merge pe nicio rețea: actualizezi driverul plăcii Wi-Fi sau resetezi setările de rețea.
+6. Dacă nu merge niciun dispozitiv: suni furnizorul.
+## Exemplu rezolvat
+Consola nu are internet, dar calculatorul are.
+Deci routerul merge. Oprești și pornești Wi-Fi pe consolă: nimic. Uiți rețeaua și pui parola din nou: merge.
+Cauza era o parolă veche salvată.
+## Greșeli frecvente
+Schimbi cinci setări deodată și nu mai știi care a ajutat.
+Resetezi routerul din butonul mic: se șterg setările. Repornirea din priză e altceva.
+Data și ora greșite pe laptop: site-urile sigure nu se mai deschid.
+## Întrebări
+? Televizorul are internet, dar tableta nu. Unde cauți întâi?
++ la tabletă
+- la furnizor
+- la cablul din stradă
+= Dacă un dispozitiv are internet, rețeaua funcționează.
+? Primul lucru de încercat este
++ repornirea și verificarea modului avion
+- reinstalarea sistemului
+- un laptop nou
+= Se începe cu ce e simplu și nu strică nimic.
+? De ce schimbi un singur lucru o dată?
++ ca să afli cauza
+- ca să dureze mai mult
+- nu contează
+= Așa știi ce a rezolvat problema.
+? Repornirea routerului înseamnă
++ îl scot din priză 30 de secunde
+- apăs lung pe butonul de resetare
+- îi schimb parola
+= Resetarea șterge setările.
+? Niciun dispozitiv nu are internet, nici după repornire. Ce faci?
++ sun furnizorul
+- schimb tastatura
+- cumpăr alt telefon
+= Problema e la rețea, nu la dispozitive.
+# Telefon și calculator: probleme obișnuite
+@cuvinte telefon lent, memorie plină, spațiu, se descarcă bateria, căzut în apă, nu pornește, ecran negru, se încălzește, virus, copie de siguranță, backup, actualizare
+## Pe scurt
+Multe probleme dispar după repornire, eliberarea spațiului și actualizări. Înainte de orice reparație faci o copie a datelor.
+## Definiții
+Copia de siguranță (backup) este a doua copie a datelor, ținută în alt loc.
+Regula 3-2-1: trei copii, pe două feluri de suport, una în afara casei.
+Programul malițios este un program care fură date sau strică sistemul.
+## Ce faci
+1. Merge greu: repornești, ștergi ce nu folosești, lași liber cel puțin 10% din spațiu, faci actualizările.
+2. Bateria ține puțin: scazi luminozitatea și cauți în setări aplicația care consumă mult.
+3. Telefon căzut în apă: îl oprești imediat, nu îl încarci, îl ștergi și îl duci la service. Orezul ajută puțin.
+4. Nu pornește: îl încarci 30 de minute cu alt cablu, apoi încerci repornirea forțată.
+5. Se încălzește tare sau bateria se umflă: îl oprești și îl duci la service. Nu înțepi bateria.
+## Exemplu rezolvat
+Laptopul a devenit foarte lent.
+Repornire: tot lent. Spațiu liber: 1 GB din 256. Muți filmele pe un hard extern și ștergi fișierele temporare.
+Acum sistemul are loc și merge normal.
+## Greșeli frecvente
+„Am pozele în telefon, sunt în siguranță”: fără copie, se pierd odată cu telefonul.
+Telefonul ud pus la încărcat: scurtcircuit.
+Programe luate din locuri necunoscute „ca să accelereze” calculatorul.
+## Întrebări
+? Telefonul a căzut în apă. Ce NU faci?
++ nu îl pun la încărcat
+- nu îl opresc
+- nu îl șterg
+= Curentul și apa produc scurtcircuit.
+? Ce faci înainte de o reparație?
++ o copie de siguranță
+- îl vând
+- șterg contactele
+= Datele se pot pierde la service.
+? O baterie umflată
++ e periculoasă și se duce la service
+- se înțeapă
+- se încarcă mai mult
+= Se poate aprinde.
+? Regula 3-2-1 înseamnă
++ trei copii, două suporturi, una în altă parte
+- trei parole
+- trei antivirusuri
+= Așa un singur accident nu șterge tot.
+? Un calculator cu discul aproape plin
++ merge mai greu
+- merge mai repede
+- se oprește definitiv
+= Sistemul are nevoie de spațiu temporar.
+@capitol Bani
+# Buget, economii, rate și credite
+@cuvinte bani de buzunar, buget, cheltuieli, economisesc, datorie, credit, dobândă, DAE, card de credit, rate fără dobândă, bacșiș, preț pe kilogram, reducere falsă, salariu net, salariu brut
+## Pe scurt
+Un buget compară ce intră cu ce iese. Economisești punând deoparte la început, nu ce rămâne la sfârșit. La un credit compari DAE și suma totală, nu doar rata lunară.
+## Definiții
+DAE, dobânda anuală efectivă, cuprinde dobânda și comisioanele; cu ea compari creditele.
+Salariul brut este cel dinaintea contribuțiilor și impozitului; netul este ce primești.
+Prețul pe unitate (lei/kg, lei/l) arată care ambalaj e mai ieftin.
+Fondul de urgență este o rezervă pentru câteva luni de cheltuieli.
+## Formule
+Cost în plus la rate = număr de rate · rata − prețul întreg
+Preț pe unitate = preț / cantitate
+Reduceri succesive: se înmulțesc factorii, nu se adună procentele
+## Exemplu rezolvat
+Căști: 300 lei sau 10 rate a 36 lei.
+În rate: 10 · 36 = 360 lei.
+Plătești cu 60 lei mai mult, adică 20% din preț.
+## Greșeli frecvente
+Două reduceri de 20% și 10% fac 28%, nu 30%.
+Rata mică pe mulți ani poate însemna un cost total mare.
+Un preț „redus de la” o sumă la care produsul nu s-a vândut niciodată.
+## Întrebări
+? Cu ce compari două credite?
++ cu DAE și cu suma totală de plată
+- doar cu rata lunară
+- cu numele băncii
+= DAE cuprinde și comisioanele.
+? 1 kg cu 12 lei sau 400 g cu 5 lei?
++ 1 kg, la 12 lei/kg
+- 400 g, la 5 lei
+- sunt la fel
+= 400 g cu 5 lei înseamnă 12,50 lei/kg.
+? Când pui bani deoparte?
++ la începutul lunii
+- când rămâne ceva
+- niciodată
+= Ce rămâne la sfârșit este de obicei nimic.
+? Salariul net este
++ ce primești în mână
+- salariul înainte de taxe
+- un bonus
+= Din brut se scad contribuțiile și impozitul.
+? Două reduceri, 50% și încă 50%, înseamnă
++ plătești un sfert din preț
+- gratis
+- jumătate din preț
+= 0,5 · 0,5 = 0,25.
+@capitol Învățat
+# Cum înveți ca să ții minte
+@cuvinte test, examen, teză, bacalaureat, cum învăț, memorie, concentrare, pomodoro, repetiție spațiată, stres, emoții, somn, timp puțin, plan de învățat
+## Pe scurt
+Ții minte ce scoți din memorie, nu ce recitești. Metoda bună: citești scurt, închizi cartea, spui sau scrii ce ai reținut, apoi verifici. Repeți după o zi, după trei și după o săptămână.
+## Definiții
+Reactualizarea activă: încerci să îți amintești fără să te uiți.
+Repetiția spațiată: aceleași lucruri, la intervale tot mai mari.
+Tehnica Pomodoro: 25 de minute de lucru, 5 de pauză.
+Uitarea este rapidă în prima zi; o repetare scurtă o încetinește mult.
+## Ce faci
+1. Scrii lista capitolelor și le notezi: știu, pe jumătate, nu știu.
+2. Începi cu cele care valorează cele mai multe puncte și pe care nu le știi.
+3. Pentru fiecare: 10 minute citit, 10 minute exerciții sau întrebări, 2 minute rezumat din cap.
+4. În seara dinainte recapitulezi și dormi cel puțin 7-8 ore.
+5. La test: citești tot subiectul, începi cu ce știi și lași 5 minute pentru verificare.
+## Exemplu rezolvat
+Ai test la biologie peste trei zile, din patru capitole.
+Ziua 1: capitolele 1 și 2, cu întrebări. Ziua 2: repeți greșelile, apoi 3 și 4.
+Ziua 3: un test întreg cu ceasul în față, apoi doar ce ai greșit.
+## Greșeli frecvente
+Sublinierea și recititul dau impresia că știi.
+Noaptea albă: somnul fixează ce ai învățat.
+Telefonul pe masă, chiar cu fața în jos, îți fură din atenție.
+## Întrebări
+? Ce te ajută cel mai mult să ții minte?
++ să îți amintești fără să te uiți în carte
+- să recitești de cinci ori
+- să subliniezi tot
+= Efortul de a-ți aminti întărește memoria.
+? Când repeți prima dată?
++ a doua zi
+- după o lună
+- niciodată
+= Uitarea e cea mai rapidă la început.
+? Ai doar două ore. Cu ce începi?
++ cu ce nu știi și valorează multe puncte
+- cu ce știi deja
+- cu desenul copertei
+= Timpul puțin se pune unde aduce mai mult.
+? O noapte nedormită înainte de test
++ scade memoria și atenția
+- ajută
+- nu schimbă nimic
+= Somnul fixează cunoștințele.
+? Pomodoro înseamnă
++ 25 de minute de lucru, apoi pauză scurtă
+- trei ore fără oprire
+- învățat doar noaptea
+= Pauzele scurte păstrează atenția.

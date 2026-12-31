@@ -8,7 +8,12 @@ import WatchKit
 @MainActor @Observable
 final class Descarcari: NSObject {
     nonisolated static let sesiuneID = "ro.asistent.ceas.descarcari"
-    static let adresa = URL(string: "https://github.com/seba212021-max/AI-Assistent-ceas/releases/download/date/manifest.json")!
+    static var adresa: URL {
+        #if targetEnvironment(simulator)
+        if let a = UserDefaults.standard.string(forKey: "adresa"), let u = URL(string: a) { return u }   // serverul de probă din CI
+        #endif
+        return URL(string: "https://github.com/seba212021-max/AI-Assistent-ceas/releases/download/date/manifest.json")!
+    }
 
     enum Stare: Equatable { case nimic, activ, pauza, eroare(String) }
     private(set) var stare: Stare = .nimic
@@ -22,6 +27,8 @@ final class Descarcari: NSObject {
     @ObservationIgnored private var coada: [PachetLa] = []
     @ObservationIgnored private var esecuri: [String: Int] = [:]
     @ObservationIgnored private var partial: [Int: Int] = [:]
+    /// Bucățile se verifică una după alta, în afara firului interfeței; trezirea din fundal așteaptă ultima.
+    @ObservationIgnored private var verificari: Task<Void, Never>?
     @ObservationIgnored private var sesiuneGata: Task<URLSession, Never>?
     /// Crearea sesiunii de fundal așteaptă un serviciu al sistemului, uneori câteva secunde: niciodată pe firul interfeței.
     private var sesiune: URLSession {
@@ -67,13 +74,15 @@ final class Descarcari: NSObject {
         let m = try await Descarcator(depozit, TransportURL(URLSession(configuration: c))).manifest(Descarcari.adresa)
         try JSONEncoder().encode(m).write(to: fisierManifest, options: .atomic)
         manifest = m
+        if stare != .activ { depozit.curataDescarcari(pastreaza: Set(m.pachete.map(\.fisier))) }
         UserDefaults.standard.set(Date(), forKey: "ultimaVerificare")
         return depozit.deAdus(m, alese: alese)
     }
 
     /// La deschidere și din fundal: dacă au trecut 5 zile, aduce noutățile mici. Pachetele mari se confirmă de utilizator.
+    /// O descărcare pusă pe pauză sau oprită de o eroare nu se înlocuiește: utilizatorul hotărăște când o reia.
     func verificaDacaTrebuie() async {
-        guard stare != .activ, Calendar5.trebuie(ultima: ultimaVerificare), let p = try? await verifica() else { return }
+        guard stare == .nimic, Calendar5.trebuie(ultima: ultimaVerificare), let p = try? await verifica() else { return }
         let mici = p.filter { $0.octeti < 30_000_000 && $0.fel != .model }
         if !mici.isEmpty { porneste(mici) }
     }
@@ -87,21 +96,13 @@ final class Descarcari: NSObject {
             : "The watch is not charging. Put it on the charger, on Wi-Fi, before you start: the download uses a lot of battery."
     }
 
-    /// Doar pentru capturile din simulator: o listă de pachete inventată, fără rețea și fără scriere pe disc.
-    func demonstratie(activ: Bool) {
-        func p(_ id: String, _ nume: String, _ fel: PachetLa.Fel, _ mb: Int) -> PachetLa { PachetLa(id: id, nume: nume, fel: fel, versiune: "demo", octeti: mb * 1_000_000, sha256: "", recomandat: false, parti: []) }
-        manifest = Manifest(data: "2026-12-31", pachete: [p("demo-ro", "Wikipedia in Romanian", .date, 1000), p("demo-en", "Wikipedia in English, essentials", .date, 48), p("demo-model", "AI model (experimental)", .model, 250)],
-                            noutati: [Noutate(data: "2026-12-31", titlu: "Exemplu de noutate", materie: "Istorie")])
-        if activ { stare = .activ; acum = "Wikipedia in Romanian"; total = 1_000_000_000; descarcati = 420_000_000 }
-    }
-
     // MARK: Pornire, pauză, reluare
 
     func porneste(_ p: [PachetLa]) {
         guard !p.isEmpty else { return }
         coada = p; esecuri = [:]; partial = [:]
         total = p.reduce(0) { $0 + $1.octeti }
-        do { for x in p { try depozit.verificaSpatiul(x) } } catch { stare = .eroare(error.localizedDescription); return }
+        do { try depozit.verificaSpatiul(p) } catch { stare = .eroare(error.localizedDescription); return }
         UserDefaults.standard.set(true, forKey: "descarcareActiva")
         UserDefaults.standard.set(p.map(\.fisier), forKey: "descarcareCoada")
         stare = .activ
@@ -157,12 +158,21 @@ final class Descarcari: NSObject {
     fileprivate func sosit(_ id: String, _ fisier: URL, _ cod: Int) {
         let c = id.split(separator: "|")
         guard c.count == 2, let i = Int(c[1]), let p = coada.first(where: { $0.fisier == c[0] }) ?? manifest?.pachete.first(where: { $0.fisier == c[0] }), p.parti.indices.contains(i) else { try? FileManager.default.removeItem(at: fisier); return }
-        do {
-            guard cod == 200 else { try? FileManager.default.removeItem(at: fisier); throw EroareDate.retea("The server answered \(cod).") }
-            try depozit.primeste(p, i, fisier)
-            descarcati = coada.reduce(0) { $0 + depozit.progres($1) }
-            if try depozit.lipsa(p).isEmpty { instaleaza(p) }
-        } catch { esec(id, error) }
+        guard cod == 200 else { try? FileManager.default.removeItem(at: fisier); return esec(id, EroareDate.retea("The server answered \(cod).")) }
+        guard depozit.active[p.id]?.versiune != p.versiune else { try? FileManager.default.removeItem(at: fisier); return }
+        let d = depozit, inainte = verificari
+        verificari = Task.detached(priority: .utility) { [weak self] in
+            await inainte?.value
+            do {
+                try d.primeste(p, i, fisier)
+                let gata = try d.lipsa(p).isEmpty
+                await self?.lipita(p, gata)
+            } catch { await self?.esec(id, error) }
+        }
+    }
+    private func lipita(_ p: PachetLa, _ gata: Bool) {
+        descarcati = coada.reduce(0) { $0 + depozit.progres($1) }
+        if gata, coada.contains(where: { $0.fisier == p.fisier }) || depozit.active[p.id]?.versiune != p.versiune { instaleaza(p) }
     }
     fileprivate func esec(_ id: String, _ e: Error) {
         guard stare == .activ else { return }
@@ -171,7 +181,7 @@ final class Descarcari: NSObject {
         else { Task { try? await Task.sleep(for: .seconds(3 * esecuri[id]!)); await cere() } }
     }
     /// Când sistemul trezește aplicația pentru bucățile sosite.
-    func evenimenteFundal() async { _ = await sesiune; await cere() }
+    func evenimenteFundal() async { _ = await sesiune; await cere(); await verificari?.value }
 }
 
 extension Descarcari: URLSessionDownloadDelegate {

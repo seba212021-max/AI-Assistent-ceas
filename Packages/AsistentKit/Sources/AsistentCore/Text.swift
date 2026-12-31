@@ -180,10 +180,20 @@ public enum Text {
 
     /// Cuvinte cu același înțeles într-o întrebare.
     static let unitati: Set<String> = ["km", "kilometri", "m", "metri", "cm", "centimetri", "mm", "kg", "kilograme", "g", "grame", "l", "litri", "ml", "grade", "secunde", "minute", "newtoni", "n", "volti", "v", "amperi", "wati", "w"]
+    /// Prescurtările din mesaje, scrise întreg înainte de orice altceva.
+    static let slang: [String: String] = ["cn": "cine", "fst": "fost", "pt": "pentru", "ptr": "pentru", "ptc": "pentru că", "dc": "de ce", "k": "ca", "kre": "care", "cr": "care", "csf": "ce faci", "f": "foarte", "ff": "foarte", "bn": "bine", "tre": "trebuie", "tb": "trebuie", "vb": "vorbești", "nush": "nu știu", "nustiu": "nu știu", "cv": "ceva", "cnv": "cineva", "sal": "salut", "ms": "mulțumesc", "mersi": "mulțumesc", "dak": "dacă", "dk": "dacă", "cum": "cum", "inv": "învăț", "lb": "limba", "rom": "română", "cls": "clasa", "nr": "număr", "sec": "secolul", "ex": "exemplu"]
+    public static func desfaPrescurtari(_ q: String) -> String {
+        guard q.split(separator: " ").count > 1, !q.contains("="), q.range(of: #"\d ?(?:k|f|ms|sec)\b"#, options: .regularExpression) == nil else { return q }
+        return q.split(separator: " ", omittingEmptySubsequences: false).map { w in
+            let c = w.lowercased(); let gol = c.trimmingCharacters(in: .punctuationCharacters)
+            guard let x = slang[gol], c.count == gol.count || c.hasPrefix(gol), w.allSatisfy({ !$0.isUppercase }) else { return String(w) }
+            return x + c.dropFirst(gol.count)
+        }.joined(separator: " ")
+    }
     static let sinonime: [String: [String]] = {
         var r: [String: [String]] = [:]
         for g in ["batalie lupta confruntare infrangere victorie", "aparut publicat aparitie publicare", "calculator computer", "medic doctor", "automobil masina", "pret cost", "elev scolar", "deces moarte murit mort", "nascut nastere", "conducator domnitor domn voievod rege", "scriitor autor",
-                  "sofer conducator", "salariu remuneratie", "munca serviciu", "concediere concediat demis", "inalt inaltime altitudine", "adanc adancime", "lung lungime", "populatie locuitori", "viteza rapiditate", "marime dimensiune", "amenda sanctiune", "chirie inchiriere locatiune", "zis spus afirmat"] {
+                  "sofer conducator", "salariu remuneratie", "munca serviciu", "concediere concediat demis", "inalt inaltime altitudine", "adanc adancime", "lung lungime", "populatie locuitori", "viteza rapiditate", "marime dimensiune", "presedinte prezidential prezidentiala", "parlament parlamentar", "fura furt furat", "ucis omorat asasinat", "tara stat", "sangerare hemoragie", "arsura ars oparit", "amenda sanctiune", "chirie inchiriere locatiune", "zis spus afirmat"] {
             let w = g.split(separator: " ").map { radacina(String($0)) }
             for x in w { r[x, default: []] += w.filter { $0 != x } }
         }
@@ -229,7 +239,7 @@ public enum Text {
     }
 
     /// Întrebări despre viața celui care întreabă sau despre o alegere de moment: o enciclopedie nu are cum să răspundă.
-    static let personale: Set<String> = ["imi", "ma", "mie", "mi", "ne", "eu", "tu", "iti", "te"]
+    static let personale: Set<String> = ["imi", "ma", "mie", "mi", "ne", "eu", "tu", "iti", "te", "iubita", "iubit", "vecinul", "vecina", "loto"]
     /// „câți bani am în cont”, „ce mesaj am primit”, „cum mă cheamă”, „ce temperatură e afară”: răspunsul nu poate fi într-o bază de cunoștințe.
     /// „Câte zile de concediu am”, „ce drepturi am” rămân întrebări despre lege.
     static func deMoment(_ q: String) -> Bool {
@@ -258,9 +268,9 @@ public enum Text {
         let r = String(orig).trimmingCharacters(in: .whitespaces)
         return !gasit || cuvinte(r).isEmpty ? q : r
     }
-    static let rugaminte = #"\b(?:te rog|ajuta-?\s?ma|vreau sa (?:stiu|inteleg|aflu)|(?:spune|zi|explica|arata|povesteste|aminteste|da|descrie)[- ]?(?:mi|ne)|(?:poti|ai putea|vrei) sa[- ]?(?:mi|imi|ne|ma)\s+\w+|(?:imi|ne) (?:poti|spui|explici|zici|arati|povestesti)(?: (?:spune|explica|zice|arata|povesti))?|(?:cate )?ceva (?=despre))\b"#
+    static let rugaminte = #"(?<!\bse )\b(?:te rog|ajuta-?\s?ma|vreau sa (?:stiu|inteleg|aflu)|(?:spune|zi|explica|arata|povesteste|aminteste|da|descrie)[- ]?(?:mi|ne)|(?:poti|ai putea|vrei) sa[- ]?(?:mi|imi|ne|ma)\s+\w+|(?:imi|ne) (?:poti|spui|explici|zici|arati|povestesti)(?: (?:spune|explica|zice|arata|povesti))?|(?:cate )?ceva (?=despre))\b"#
     /// Cereri practice, fără legătură cu materia sau cu enciclopedia.
-    static let practice: Set<String> = ["recomanzi", "cumpar", "cumpara", "repar", "instalez", "conectez", "resetez", "parca", "parchez", "slabesc"]
+    static let practice: Set<String> = ["recomanzi", "cumpar", "cumpara", "repar", "instalez", "conectez", "resetez", "parca", "parchez", "slabesc", "asortez", "cuceresc"]
 
     /// Textul pregătit pentru index: rădăcinile, despărțite prin spațiu.
     public static func pentruIndex(_ s: String) -> String { cuvinte(s).map(radacina).joined(separator: " ") }

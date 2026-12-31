@@ -12,16 +12,41 @@ say "$N $W"; sim boot "$W" || true; LIM=420 sim bootstatus "$W" -b >/dev/null ||
 LIM=180 sim install "$W" "$DD/Build/Products/Release-watchsimulator/AsistentWatch.app"
 for k in 1 2 3; do LIM=200 sim launch "$W" $ID >/dev/null && break; say "prima lansare a expirat ($k)"; done
 sleep 12; k=0
-for s in ${SCENE:-acasa raspuns calcul nustiu lectie sursa materii clase quiz bac carduri formule cronologie istoric favorite date date-pachete date-progres setari diagnostic orb-asteapta orb-cauta orb-gandeste orb-raspunde orb-nuStie orb-actualizeaza}; do
+for s in ${SCENE:-acasa raspuns calcul nustiu lectie sursa materii clase quiz bac carduri formule cronologie istoric favorite statistici bunvenit nesigur urgenta date setari diagnostic orb-asteapta orb-cauta orb-gandeste orb-raspunde orb-nuStie orb-actualizeaza}; do
   k=$((k+1)); LIM=90 sim launch --terminate-running-process "$W" $ID -ecran "$s" >/dev/null || { say "$s: lansare eșuată"; continue; }
   sleep 5; sim io "$W" screenshot "$OUT/$(printf %02d $k)-$s.png" >/dev/null 2>&1 && say "$s" || say "$s: captură eșuată"
 done
 # aceleași ecrane cu textul cel mai mare din setările obișnuite
 if [ -z "${SCENE:-}" ]; then
-  for s in acasa raspuns lectie quiz date-pachete setari; do
+  for s in acasa raspuns lectie quiz bunvenit statistici setari; do
     LIM=90 sim launch --terminate-running-process "$W" $ID -ecran "$s" -text mare >/dev/null || { say "mare-$s: lansare eșuată"; continue; }
     sleep 5; sim io "$W" screenshot "$OUT/mare-$s.png" >/dev/null 2>&1 && say "mare-$s" || say "mare-$s: captură eșuată"
   done
+fi
+# descărcare adevărată în simulator: server local, fișiere adevărate, internet încet, aplicația închisă la jumătate
+if [ -n "${DATE_PROBA:-}" ]; then
+  A="http://127.0.0.1:8790/manifest.json"; M=$(python3 -c "import json,sys;print(sum(p['octeti'] for p in json.load(open(sys.argv[1]))['pachete']))" "$DATE_PROBA/manifest.json")
+  python3 tests/server_date.py "$DATE_PROBA" 8790 --rata $((M / 50)) > "$OUT/server.txt" & SRV=$!
+  foto() { sim io "$W" screenshot "$OUT/descarcare-$1.png" >/dev/null 2>&1 && say "descarcare-$1" || say "descarcare-$1: captură eșuată"; }
+  LIM=90 sim launch --terminate-running-process "$W" $ID -ecran date-real -adresa "$A" >/dev/null; sleep 16; foto 1-in-curs
+  sim terminate "$W" $ID || true; sleep 3
+  LIM=90 sim launch "$W" $ID -ecran date -adresa "$A" >/dev/null; sleep 6; foto 2-dupa-repornire
+  CD=$(sim get_app_container "$W" $ID data); AJ="$CD/Library/Application Support/Asistent"
+  for _ in $(seq 60); do [ -f "$AJ/activ.json" ] && break; sleep 3; done; sleep 3; foto 3-gata
+  kill $SRV; cat "$OUT/server.txt"
+  # fără server: datele instalate rămân, iar butonul de actualizare spune ce s-a întâmplat
+  LIM=90 sim launch --terminate-running-process "$W" $ID -ecran date-real -adresa "$A" >/dev/null; sleep 6; foto 4-fara-internet
+  LIM=90 sim launch --terminate-running-process "$W" $ID -ecran diagnostic >/dev/null; sleep 5; foto 5-diagnostic
+  python3 - "$AJ" "$DATE_PROBA/manifest.json" <<'PY' | tee "$OUT/descarcare.txt"
+import hashlib, json, os, sys
+a = json.load(open(sys.argv[1] + "/activ.json")); m = json.load(open(sys.argv[2])); ok = True
+for p in m["pachete"]:
+    f = os.path.join(sys.argv[1], "Pachete", a.get(p["id"], {}).get("fisier", "-")); s = hashlib.sha256(open(f, "rb").read()).hexdigest() if os.path.exists(f) else "lipsește"
+    ok &= s == p["sha256"]; print(p["id"], p["versiune"], p["octeti"], "octeți", len(p["parti"]), "bucăți", s, "CORECT" if s == p["sha256"] else "GREȘIT")
+t = [(os.path.getsize(os.path.join(d, x)), os.path.relpath(os.path.join(d, x), sys.argv[1])) for d, _, l in os.walk(sys.argv[1]) for x in l]
+print("pe ceas, în Application Support:", sum(n for n, _ in t), "octeți"); [print("  ", n, x) for n, x in sorted(t, reverse=True)]
+sys.exit(not ok)
+PY
 fi
 find ~/Library/Logs/DiagnosticReports -name 'AsistentWatch*' 2>/dev/null | head -3 | while read -r f; do cp "$f" "$OUT/"; done
 if ls "$OUT"/*.ips >/dev/null 2>&1; then echo "Aplicația s-a închis singură"; python3 - "$OUT"/*.ips <<'PY'

@@ -108,6 +108,7 @@ public final class Pachet {
         sql = try BazaSQL(cale)
         var m: [String: String] = [:]
         try sql.ruleaza("SELECT cheie, val FROM meta") { m[$0.text(0)] = $0.text(1); return true }
+        if let s = Int(m["schema"] ?? ""), s > Pachet.schema { throw EroareDate.versiune(m["nume"] ?? "?") }
         guard m["schema"] == String(Pachet.schema), let id = m["id"] else { throw EroareSQL(cod: 0, text: "pachet necunoscut") }
         self.id = id
         nume = m["nume"] ?? id

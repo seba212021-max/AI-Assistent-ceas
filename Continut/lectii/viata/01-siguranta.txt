@@ -1,0 +1,382 @@
+@materie Viața de zi cu zi
+@clasa 
+@capitol Prim ajutor
+# Când suni la 112 și ce spui
+@cuvinte urgență, ambulanță, pompieri, poliție, durere în piept, respir greu, leșin, inconștient, infarct, accident vascular, AVC, față strâmbă, vorbire încurcată, brațe amorțite, sângerare mare, apel, foc, arde blocul, ce număr sun
+## Pe scurt
+112 este numărul unic pentru urgențe: ambulanță, pompieri, poliție. Suni când viața, sănătatea sau siguranța cuiva este în pericol. Apelul e gratuit și merge și fără credit.
+## Definiții
+Semne care cer 112 imediat: durere sau apăsare puternică în piept, respirație grea, pierderea cunoștinței, sângerare care nu se oprește, convulsii, față strâmbă, braț care cade sau vorbire încurcată apărute brusc.
+Infarctul dă de obicei o durere sau o apăsare în piept care ține peste câteva minute și poate merge spre braț, gât sau maxilar.
+Accidentul vascular cerebral se recunoaște după față, braț și vorbire. Contează fiecare minut și ora la care au început semnele.
+## Ce faci
+1. Suni la 112 și spui ce s-a întâmplat, unde ești și câte persoane au nevoie de ajutor.
+2. La durere în piept sau respirație grea: te așezi, desfaci hainele strâmte și nu faci efort. Nu conduci singur la spital.
+3. Rămâi la telefon și faci ce îți spune dispecerul. Nu închizi primul.
+4. Dacă persoana nu mai răspunde și nu respiră normal, începi compresiile pe piept.
+## Exemplu rezolvat
+Bunicul are brusc gura strâmbă și vorbește încurcat.
+Este un posibil accident vascular: suni la 112 imediat.
+Spui ora la care au început semnele, adresa și vârsta. Nu îi dai mâncare, apă sau medicamente.
+## Greșeli frecvente
+Să aștepți să treacă o durere puternică în piept.
+Să închizi înainte ca dispecerul să aibă adresa.
+Să suni la 112 pentru informații sau în glumă: ocupi linia cuiva aflat în pericol.
+## Întrebări
+? Ce număr suni pentru ambulanță, pompieri și poliție?
++ 112
+- 118
+- 911
+= 112 este numărul unic de urgență în Uniunea Europeană.
+? Cineva are brusc gura strâmbă și vorbește încurcat. Ce faci?
++ sun la 112 și rețin ora la care a început
+- îl las să doarmă
+- îi dau o aspirină
+= Pot fi semnele unui accident vascular cerebral.
+? Când închizi un apel la 112?
++ când îmi spune dispecerul
+- după ce spun problema
+- după zece secunde
+= Dispecerul poate avea nevoie de detalii sau îți poate da indicații.
+? Ce spui la 112 mai întâi?
++ ce s-a întâmplat și unde
+- numele școlii
+- ce medicamente ai acasă
+= Fără adresă, ajutorul nu poate porni.
+? O durere puternică în piept care ține de zece minute cere
++ 112
+- așteptare până mâine
+- exerciții fizice
+= Poate fi un infarct.
+# Arsuri: apă fierbinte, flacără, soare
+@cuvinte ars, opărit, opărire, lichid fierbinte, vărsat, mână, picior, flacără, abur, aragaz, bășici, fier de călcat, gheață, pastă de dinți, arsură chimică
+## Pe scurt
+O arsură se răcește imediat sub apă curentă rece, dar nu înghețată, circa 20 de minute. Apa oprește căldura care intră în piele. Gheața, pasta de dinți, uleiul și untul fac rău.
+## Definiții
+Arsura de gradul I: pielea e roșie și dureroasă.
+Arsura de gradul II: apar bășici.
+Arsura de gradul III: pielea e albă, maronie sau carbonizată și poate să nu doară.
+## Ce faci
+1. Îndepărtezi sursa de căldură și scoți inelele sau ceasul din zona arsă, înainte să se umfle.
+2. Ții zona sub apă rece curentă circa 20 de minute.
+3. Acoperi lejer cu un pansament steril sau cu folie alimentară curată. Nu spargi bășicile.
+4. Mergi la medic dacă arsura e mai mare decât palma, are bășici mari, e la față, mâini, încheieturi sau zona intimă, ori e a unui copil mic. Dacă e întinsă sau adâncă, suni la 112.
+## Exemplu rezolvat
+Îți torni ceai fierbinte pe mână.
+Scoți brățara, ții mâna sub robinet 20 de minute, apoi o acoperi cu un pansament curat.
+Dacă apar bășici mari, arăți arsura unui medic.
+## Greșeli frecvente
+Gheața pusă direct pe arsură poate leza pielea.
+Pasta de dinți, uleiul și untul țin căldura și pot infecta rana.
+Hainele lipite de piele nu se trag.
+## Întrebări
+? Primul gest după ce te-ai opărit la mână?
++ o țin sub apă curentă circa 20 de minute
+- pun gheață
+- pun pastă de dinți
+= Apa rece curentă oprește afectarea pielii.
+? Ce faci cu bășicile?
++ le las întregi
+- le sparg cu un ac
+- le frec cu alcool
+= Bășica apără rana de microbi.
+? Când mergi la medic?
++ când arsura e la față sau mai mare decât palma
+- niciodată
+- doar dacă e vară
+= Arsurile întinse sau din zone delicate au nevoie de îngrijire.
+? Cu ce acoperi arsura după răcire?
++ pansament steril sau folie curată
+- vată
+- unt
+= Vata se lipește de rană.
+? De ce scoți inelul de pe mâna arsă?
++ degetul se poate umfla
+- ruginește
+- nu trebuie scos
+= Umflarea poate opri circulația în deget.
+# Sângerări, tăieturi și fracturi
+@cuvinte sânge, sângerează, curge sânge, tăiat, deget, tăietură, mână ruptă, picior rupt, gleznă, scrântit, rană, compresie, garou, nas care sângerează, epistaxis, os rupt, entorsă, luxație, pansament, tetanos, căzut
+## Pe scurt
+O sângerare se oprește prin apăsare directă și continuă pe rană. O fractură se lasă nemișcată. La o sângerare puternică sau la o fractură deschisă suni la 112.
+## Definiții
+Compresia directă înseamnă să apeși tare pe rană cu o pânză curată, fără să ridici mereu ca să te uiți.
+Fractura este ruperea unui os. Fractura deschisă are și rană.
+Entorsa este întinderea sau ruperea ligamentelor unei încheieturi.
+## Ce faci
+1. La sângerare: apeși tare cu o pânză curată, cel puțin 10 minute fără pauză. Dacă se îmbibă, pui alta deasupra.
+2. Dacă sângele țâșnește sau nu se oprește, suni la 112 și continui să apeși.
+3. La nas: stai cu capul puțin aplecat în față și strângi nările 10-15 minute.
+4. La fractură: nu miști membrul și nu încerci să îndrepți osul. Pui ceva rece învelit într-un prosop.
+## Exemplu rezolvat
+Te tai la deget cu cuțitul.
+Speli scurt cu apă curată, apeși 10 minute cu o compresă, apoi pui pansament.
+Dacă marginile rănii stau depărtate sau rana e murdară, mergi la medic. El verifică și vaccinul antitetanos.
+## Greșeli frecvente
+Capul dat pe spate la sângerarea din nas: sângele curge în gât.
+Scoaterea unui obiect înfipt adânc: poate porni sângerarea. Se lasă pe loc.
+Mișcarea cuiva care se poate să fi lovit coloana.
+## Întrebări
+? Cum oprești o sângerare de la o tăietură?
++ apăsând direct pe rană
+- ținând rana în jos
+- cu apă caldă
+= Apăsarea închide vasele de sânge.
+? Cum stai când îți curge sânge din nas?
++ aplecat puțin în față
+- cu capul pe spate
+- întins pe spate
+= Așa sângele nu ajunge în gât.
+? Ce faci cu un ciob înfipt adânc?
++ îl las pe loc și cer ajutor
+- îl scot repede
+- îl împing
+= El poate opri o sângerare mare.
+? Un os rupt se
++ ține nemișcat
+- îndreaptă pe loc
+- masează
+= Mișcarea poate răni vasele și nervii.
+? Când suni la 112 pentru o sângerare?
++ când sângele țâșnește sau nu se oprește
+- la orice zgârietură
+- niciodată
+= Pierderea mare de sânge pune viața în pericol.
+# Leșin, înec cu mâncare, lovitură la cap, otrăvire
+@cuvinte leșinat, inconștient, poziția laterală de siguranță, se îneacă, Heimlich, nu poate vorbi, comoție, vomită, a înghițit, detergent, medicamente, baterie, intoxicație, ciuperci, insolație, curentat, electrocutat
+## Pe scurt
+Întâi verifici dacă persoana răspunde și respiră. Dacă respiră, o așezi pe o parte. Dacă nu respiră normal, suni la 112 și începi resuscitarea.
+## Definiții
+Poziția laterală de siguranță: persoana stă pe o parte, cu capul puțin pe spate, ca să nu se înece.
+Înecul grav cu mâncare: persoana nu poate tuși, vorbi sau respira.
+Comoția este tulburarea creierului după o lovitură la cap.
+## Ce faci
+1. Leșin: o întinzi, îi ridici picioarele, aerisești. Dacă nu își revine într-un minut, suni la 112.
+2. Se îneacă și nu poate tuși: 5 lovituri între omoplați, apoi 5 apăsări puternice deasupra buricului, pe rând. Sub un an nu se apasă pe burtă, ci pe piept.
+3. Lovitură la cap: dacă vomită, e somnoros, confuz sau a leșinat, suni la 112.
+4. A înghițit o substanță sau o baterie: nu provoci vărsături. Suni la 112 și ții ambalajul la îndemână.
+5. Electrocutare: întâi oprești curentul de la tablou, abia apoi atingi persoana.
+## Exemplu rezolvat
+Un coleg se îneacă cu un măr și se ține cu mâinile de gât.
+Îl întrebi dacă poate tuși. Nu poate: îi dai 5 lovituri între omoplați.
+Dacă nu iese, faci 5 compresii abdominale și repeți. Altcineva sună la 112.
+## Greșeli frecvente
+Apă dată unei persoane inconștiente: se poate îneca.
+Vărsături provocate după detergent: substanța arde a doua oară.
+Cineva cu lovitură la cap lăsat singur în prima zi.
+## Întrebări
+? Un copil a înghițit detergent. Ce nu faci?
++ nu îi provoc vărsături
+- nu sun la 112
+- nu păstrez ambalajul
+= Substanța ar arde din nou esofagul.
+? Ce faci întâi la o persoană electrocutată?
++ opresc curentul
+- o trag cu mâna
+- îi dau apă
+= Altfel te electrocutezi și tu.
+? Cum așezi pe cineva inconștient care respiră?
++ pe o parte
+- pe spate, cu o pernă
+- pe scaun
+= Pe o parte, căile respiratorii rămân libere.
+? Se îneacă și nu poate tuși. Începi cu
++ cinci lovituri între omoplați
+- un pahar cu apă
+- plimbare
+= Apoi se alternează cu apăsări deasupra buricului.
+? După o lovitură la cap, semn de alarmă este
++ vărsătura sau somnolența
+- foamea
+- setea
+= Pot arăta o afectare a creierului.
+@capitol Pericole în casă
+# Miros de gaz, monoxid de carbon și incendiu
+@cuvinte miros de gaz, scurgere de gaz, aragaz, centrală, sobă, monoxid, intoxicație, foc, fum, ia foc, ulei aprins, tigaie, stingător, evacuare
+## Pe scurt
+La miros de gaz nu aprinzi și nu stingi nimic: o scânteie poate provoca explozia. Închizi robinetul, deschizi geamurile, ieși și suni de afară la 112. Monoxidul de carbon nu are miros, deci ai nevoie de detector și de coș curat.
+## Definiții
+Gazul natural nu are miros; mirosul vine de la o substanță adăugată ca să observi scurgerea.
+Monoxidul de carbon apare la arderea fără destul aer. Dă durere de cap, amețeală, greață și somn.
+Fumul omoară mai des decât flacăra: aerul respirabil rămâne aproape de podea.
+## Ce faci
+1. Miros de gaz: nu atingi întrerupătoare, prize, sonerie sau telefon în casă și nu aprinzi foc.
+2. Închizi robinetul de gaz și deschizi ferestrele, dacă poți face asta fără risc.
+3. Ieși cu toată lumea, pe scări, și suni de afară la 112 și la distribuitorul de gaze.
+4. Incendiu: ieși, închizi ușile după tine, mergi aplecat sub fum, nu folosești liftul și nu te întorci după lucruri.
+5. Ulei aprins în tigaie: oprești focul și acoperi cu un capac. Nu arunci apă.
+## Exemplu rezolvat
+Intri în bucătărie și simți gaz.
+Nu aprinzi lumina. Închizi robinetul, deschizi geamul, îi scoți pe toți afară și abia de acolo suni.
+Te întorci doar după ce specialiștii spun că e sigur.
+## Greșeli frecvente
+Să verifici scurgerea cu bricheta. Se verifică numai cu apă și săpun, de către un instalator autorizat.
+Apă pe ulei aprins: focul sare.
+Coșul sobei necurățat și geamurile lipite cu bandă: crește riscul de monoxid.
+## Întrebări
+? Miroase a gaz și e întuneric. Aprinzi lumina?
++ nu, scânteia poate provoca o explozie
+- da, ca să văd
+- da, dar repede
+= Orice întrerupător face o scânteie mică.
+? De unde suni după ce ai simțit gaz?
++ de afară
+- de lângă aragaz
+- din lift
+= Telefonul se folosește departe de gaz.
+? Monoxidul de carbon
++ nu are miros
+- miroase a ouă stricate
+- se vede ca un fum verde
+= De aceea e nevoie de detector.
+? Uleiul din tigaie a luat foc. Ce faci?
++ pun un capac
+- arunc apă
+- mut tigaia pe balcon
+= Fără aer, focul se stinge.
+? Cum treci printr-un hol cu fum?
++ aplecat, aproape de podea
+- în picioare, alergând
+- cu liftul
+= Aerul mai curat e jos.
+# Curentul electric în casă
+@cuvinte priză, scânteie, priză arsă, miros de ars, siguranță, tablou electric, disjunctor, prelungitor, electrician, curentat, scurtcircuit, ștecher
+## Pe scurt
+O priză care se încălzește, miroase a ars sau face scântei nu se mai folosește. Oprești siguranța din tablou și chemi un electrician. Curentul de la priză poate opri inima.
+## Definiții
+Siguranța întrerupe curentul când trece prea mult.
+Diferențialul întrerupe curentul când o parte se scurge prin alt drum, de exemplu prin corpul unui om.
+Scurtcircuitul este legătura directă dintre faze și nul: apar căldură și scântei.
+## Ce faci
+1. Nu atingi priza și nu tragi de cablu dacă vezi scântei sau fum.
+2. Oprești siguranța acelui circuit sau siguranța generală.
+3. Scoți ștecherul abia după ce ai oprit curentul.
+4. Chemi un electrician autorizat. Dacă apare foc, ieși și suni la 112. Nu arunci apă.
+## Exemplu rezolvat
+Priza de la birou trosnește când bagi încărcătorul.
+Oprești siguranța camerei, scoți încărcătorul și pui o bandă pe priză, ca să nu o folosească nimeni.
+Un electrician schimbă priza și verifică firele.
+## Greșeli frecvente
+Mai multe prelungitoare legate unul de altul: cablul se încălzește.
+Aparate atinse cu mâna udă.
+O siguranță care cade mereu, repornită la nesfârșit: ea arată o problemă.
+## Întrebări
+? Priza de la frigider s-a înnegrit și trosnește. Primul pas?
++ opresc siguranța din tablou
+- o ating să văd dacă e caldă
+- arunc apă
+= Fără curent, pericolul scade.
+? Cine repară o priză arsă?
++ un electrician autorizat
+- oricine are o șurubelniță
+- poștașul
+= O legătură slabă poate porni un incendiu.
+? Cu ce NU stingi un aparat aflat în priză?
++ cu apă
+- cu stingător cu pulbere
+- oprind curentul
+= Apa conduce curentul.
+? Ce rol are diferențialul?
++ oprește curentul când se scurge prin corp sau pământ
+- mărește tensiunea
+- măsoară consumul
+= El poate salva viața unui om.
+? Un prelungitor fierbinte înseamnă
++ prea multe aparate sau un contact slab
+- că merge bine
+- economie de curent
+= Se scoate din priză.
+# Substanțe de curățenie care nu se amestecă
+@cuvinte clor, înălbitor, hipoclorit, detartrant, acid clorhidric, oțet, amoniac, soluție de geamuri, desfundat țevi, sodă caustică, amestec, gaz toxic, etichetă
+## Pe scurt
+Produsele de curățenie nu se amestecă. Clorul cu un acid (detartrant, oțet) degajă clor gazos, iar clorul cu amoniac degajă cloramine. Amândouă sunt toxice când le respiri.
+## Definiții
+Înălbitorul conține hipoclorit de sodiu, o substanță bazică.
+Detartrantul conține un acid care dizolvă calcarul.
+Soluția pentru țevi conține adesea sodă caustică, ce arde pielea și ochii.
+## Ce faci
+1. Folosești un singur produs, apoi speli bine cu apă înainte de altul.
+2. Aerisești și porți mănuși.
+3. Dacă s-au amestecat și simți un miros înțepător: ieși imediat la aer, lași ușa închisă și ferestrele deschise, nu te întorci.
+4. Dacă tușești, te ustură ochii sau respiri greu, suni la 112. Stropii din ochi se clătesc cu apă 15 minute.
+## Exemplu rezolvat
+Vrei să cureți vasul de toaletă cu clor, dar mama a pus deja detartrant.
+Nu torni clorul. Clătești de mai multe ori cu apă și folosești un singur produs.
+## Greșeli frecvente
+„Două produse curăță mai bine decât unul”: pot face gaz toxic.
+Substanțe mutate în sticle de suc: cineva le poate bea.
+Apă turnată peste sodă concentrată: stropește. Se pune substanța în apă, încet.
+## Întrebări
+? Ce apare dacă pui oțet peste înălbitor?
++ clor gazos, toxic
+- oxigen curat
+- doar spumă
+= La fel se întâmplă cu orice produs acid.
+? Înălbitor cu soluție pe bază de amoniac?
++ nu se amestecă
+- se amestecă pentru miros
+- se amestecă doar la cald
+= Apar cloramine, gaze iritante.
+? Ce faci dacă simți un miros înțepător după ce ai curățat?
++ ies la aer
+- mai pun clor
+- închid geamul
+= Gazul irită plămânii.
+? O substanță caustică a sărit în ochi. Ce faci?
++ clătesc cu apă 15 minute și merg la medic
+- frec ochiul
+- pun picături la întâmplare
+= Clătirea imediată contează cel mai mult.
+? Unde ții produsele de curățenie?
++ în ambalajul lor, departe de copii
+- în sticle de apă
+- lângă mâncare
+= Eticheta spune ce conțin.
+# Cutremur, furtună și inundație
+@cuvinte cutremur, seism, unde stau, adăpost, ascund, bloc, etaj, scări, lift, masă, perete de rezistență, geamuri, rucsac de urgență, RO-ALERT, fulger, trăsnet, inundații, evacuare
+## Pe scurt
+La cutremur te adăpostești pe loc: sub o masă solidă sau lângă un perete de rezistență, departe de geamuri și mobilă înaltă. Nu fugi pe scări și nu folosești liftul. Ieși după ce se oprește mișcarea.
+## Definiții
+Replicile sunt cutremurele care urmează după cel principal.
+RO-ALERT este sistemul prin care primești mesaje de avertizare pe telefon.
+Rucsacul de urgență conține apă, mâncare uscată, lanternă, baterie, medicamente, acte și bani.
+## Ce faci
+1. În timpul cutremurului: te lași jos, te acoperi și te ții de masă. În pat, îți acoperi capul cu perna.
+2. După: închizi gazul, apa și curentul, te încalți și cobori pe scări, dacă sunt întregi.
+3. Afară: stai departe de clădiri, stâlpi și fire.
+4. Dacă ești blocat: bați în țeavă și dai mesaje scurte, ca să cruți bateria.
+5. Pe furtună cu fulgere: intri într-o clădire sau în mașină. Nu stai sub un copac singur.
+## Exemplu rezolvat
+Ești în clasă, la etajul 2, când începe cutremurul.
+Nu ai timp să cobori: scările sunt partea care cedează ușor.
+Te bagi sub bancă și te ții de picioarele ei. După ce se oprește, ieși cu profesorul, pe scări.
+## Greșeli frecvente
+Fuga pe scări sau spre lift în timpul mișcării.
+Statul în tocul unei uși obișnuite: nu e mai sigur decât sub o masă solidă.
+Trecerea cu mașina printr-o apă care curge: 30-60 cm o pot lua la vale.
+## Întrebări
+? Unde stai în timpul unui cutremur?
++ sub o masă solidă, departe de geamuri
+- în lift
+- pe scări
+= Majoritatea rănilor vin de la obiecte care cad.
+? Când cobori din bloc?
++ după ce se oprește mișcarea
+- imediat ce simt cutremurul
+- cu liftul, după un minut
+= În timpul mișcării scările sunt periculoase.
+? Ce închizi după un cutremur puternic?
++ gazul, apa și curentul
+- doar televizorul
+- nimic
+= Scurgerile pot provoca incendii.
+? Pe furtună, cel mai rău loc este
++ sub un copac singur
+- în mașină
+- într-o casă
+= Trăsnetul lovește des obiectele înalte.
+? Ce pui în rucsacul de urgență?
++ apă, lanternă, medicamente, acte
+- doar un joc
+- mâncare care se strică
+= Trebuie să ajungă pentru câteva zile.

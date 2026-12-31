@@ -20,7 +20,7 @@ struct AsistentApp: App {
 }
 
 enum Destinatie: Hashable {
-    case conversatie, materii, quiz, carduri, bac, formule, cronologie, fapte, istoric, favorite, date, setari, diagnostic
+    case conversatie, materii, quiz, carduri, bac, formule, cronologie, fapte, istoric, favorite, statistici, date, setari, diagnostic
     case materie(String), clasa(String, String), capitol(String, String, String)
 }
 
@@ -45,6 +45,7 @@ struct Radacina: View {
                     case .fapte: Fapte()
                     case .istoric: Istoric()
                     case .favorite: Favorite()
+                    case .statistici: Statistici()
                     case .date: EcranDate()
                     case .setari: Setari()
                     case .diagnostic: Diagnostic()
@@ -52,6 +53,7 @@ struct Radacina: View {
                 }
                 .navigationDestination(for: FisaDocument.self) { EcranLectie(fisa: $0) }
                 .navigationDestination(for: Pasaj.self) { EcranSursa(pasaj: $0) }
+                .sheet(isPresented: $m.intampina) { BunVenit() }
         }
     }
 }

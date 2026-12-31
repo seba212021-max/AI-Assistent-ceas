@@ -9,6 +9,7 @@ struct Acasa: View {
     var body: some View {
         ScrollView {
             VStack(spacing: 10) {
+                if let a = model.avertisment { Button { model.avertisment = nil } label: { Card(culoare: .orange) { Label(a, systemImage: "exclamationmark.triangle.fill").font(.footnote) } }.buttonStyle(Apasat()).accessibilityHint("Hides the message") }
                 Orb(stare: model.descarcari.stare == .activ && model.orb == .asteapta ? .actualizeaza : model.orb, progres: model.descarcari.progres)
                     .frame(height: 104)
                     .onTapGesture { model.vibreaza(.click); sugestii = Sugestii.alege(3) }
@@ -34,6 +35,7 @@ struct Acasa: View {
                     dala("Flashcards", "rectangle.on.rectangle.angled.fill", 0xFF7AC6, .carduri); dala("Bac mode", "graduationcap.fill", 0xFF9F2E, .bac)
                     dala("Formulas", "function", 0xA06BFF, .formule); dala("Timeline", "calendar", 0xE8A24C, .cronologie)
                     dala("Recents", "clock.fill", 0x37B6E9, .istoric); dala("Favorites", "star.fill", 0xF2C94C, .favorite)
+                    dala("Statistics", "chart.bar.fill", 0x3DDC6B, .statistici); dala("Fun facts", "sparkles", 0xF2C94C, .fapte)
                     dala("Data", "arrow.down.circle.fill", 0x2BD9C4, .date); dala("Settings", "gearshape.fill", 0x9FB3C8, .setari)
                 }
             }
@@ -52,6 +54,31 @@ struct Acasa: View {
             .background(RoundedRectangle(cornerRadius: 20, style: .continuous).fill(Color(hex: c).opacity(0.15)))
         }.buttonStyle(Apasat())
     }
+}
+
+/// Prima pornire: profilul, clasa și ce mai e de descărcat. Lecțiile vin cu aplicația, deci se poate începe imediat.
+struct BunVenit: View {
+    @Environment(Model.self) private var model
+    @Environment(\.dismiss) private var inchide
+    var body: some View {
+        @Bindable var m = model
+        NavigationStack {
+            ScrollView {
+                VStack(spacing: 10) {
+                    Orb(stare: .asteapta).frame(height: 76)
+                    Text("Welcome").font(.system(.title3, design: .rounded, weight: .bold))
+                    Text("Ask in Romanian. Lessons, calculations and the Constitution work without internet.").font(.footnote).foregroundStyle(.secondary).multilineTextAlignment(.center)
+                    Picker("Profile", selection: $m.profil) { ForEach(Profil.allCases) { Text($0.nume).tag($0) } }.pickerStyle(.navigationLink)
+                    Picker("Grade", selection: $m.clasa) { Text("All of high school").tag(""); ForEach(Profil.clase, id: \.self) { Text(Interfata.clasa($0)).tag($0) } }.pickerStyle(.navigationLink)
+                    Button { gata() } label: { Pastila(text: "Start", simbol: "arrow.right", culoare: Color(hex: 0x3DDC6B)) }.buttonStyle(Apasat())
+                    Button { gata(); model.drum.append(Destinatie.date) } label: { Pastila(text: "Get Wikipedia", simbol: "arrow.down.circle.fill", culoare: Color(hex: 0x2BD9C4)) }.buttonStyle(Apasat())
+                    Text("Optional: about 1 GB, on Wi-Fi and on the charger. You can do it later from Data.").font(.caption2).foregroundStyle(.secondary).multilineTextAlignment(.center)
+                }.padding(.horizontal, 6).padding(.bottom, 12)
+            }
+        }
+        .onDisappear { UserDefaults.standard.set(true, forKey: "intampinat") }
+    }
+    private func gata() { UserDefaults.standard.set(true, forKey: "intampinat"); inchide() }
 }
 
 /// Câmpul de întrebare: deschide tastatura ceasului.

@@ -27,9 +27,12 @@ public struct PachetLa: Codable, Sendable, Equatable, Identifiable {
     public var octeti: Int, sha256: String
     public var recomandat: Bool
     public var parti: [Parte]
+    /// Formatul bazei. Una mai nouă decât știe aplicația nici nu se descarcă.
+    public var schema: Int?
+    public var potrivit: Bool { (schema ?? 1) <= Pachet.schema }
     public var fisier: String { "\(id)@\(versiune).\(fel == .model ? "gguf" : "db")" }
-    public init(id: String, nume: String, fel: Fel, versiune: String, descriere: String = "", octeti: Int, sha256: String, recomandat: Bool = true, parti: [Parte]) {
-        self.id = id; self.nume = nume; self.fel = fel; self.versiune = versiune; self.descriere = descriere; self.octeti = octeti; self.sha256 = sha256; self.recomandat = recomandat; self.parti = parti
+    public init(id: String, nume: String, fel: Fel, versiune: String, descriere: String = "", octeti: Int, sha256: String, recomandat: Bool = true, parti: [Parte], schema: Int? = nil) {
+        self.id = id; self.nume = nume; self.fel = fel; self.versiune = versiune; self.descriere = descriere; self.octeti = octeti; self.sha256 = sha256; self.recomandat = recomandat; self.parti = parti; self.schema = schema
     }
 }
 public struct Parte: Codable, Sendable, Equatable {
@@ -38,13 +41,14 @@ public struct Parte: Codable, Sendable, Equatable {
 }
 
 public enum EroareDate: Error, Equatable, LocalizedError {
-    case spatiu(lipsesc: Int), corupt(String), retea(String), manifest(String)
+    case spatiu(lipsesc: Int), corupt(String), retea(String), manifest(String), versiune(String)
     public var errorDescription: String? {
         switch self {
         case .spatiu(let n): "Not enough space on the watch. You need \(Marime.text(n)) more."
         case .corupt(let f): "The file \(f) arrived damaged. It will be downloaded again."
         case .retea(let m): "Connection interrupted. \(m)"
         case .manifest(let m): "The data list cannot be read. \(m)"
+        case .versiune(let n): "“\(n)” needs a newer version of the app. Install the latest build, then update again."
         }
     }
 }
@@ -217,17 +221,22 @@ public final class Depozit: @unchecked Sendable {
     public func progres(_ p: PachetLa) -> Int {
         blocat { (try? lipsa(p)).map { l in p.parti.enumerated().reduce(0) { $0 + (l.contains($1.offset) ? 0 : $1.element.octeti) } } ?? 0 }
     }
-    public func verificaSpatiul(_ p: PachetLa) throws {
-        let ramas = p.octeti - progres(p) + (p.parti.map(\.octeti).max() ?? 0) * 2 + rezerva
+    public func verificaSpatiul(_ p: PachetLa) throws { try verificaSpatiul([p]) }
+    /// Locul pentru toată coada. Versiunile vechi se șterg abia după instalare, deci nu se scad.
+    public func verificaSpatiul(_ l: [PachetLa]) throws {
+        let ramas = l.reduce(0) { $0 + $1.octeti - progres($1) } + (l.flatMap(\.parti).map(\.octeti).max() ?? 0) * 2 + rezerva
         let liber = spatiuLiber()
         if liber < ramas { throw EroareDate.spatiu(lipsesc: ramas - liber) }
     }
 
     /// Primește o bucată descărcată: o verifică și o lipește. Fișierul e mutat, nu copiat.
     public func primeste(_ p: PachetLa, _ i: Int, _ fisier: URL) throws {
+        let q = p.parti[i]
+        // suma se face în afara lacătului: durează, iar interfața citește și ea starea
+        guard marime(fisier) == q.octeti, try Suma.fisier(fisier) == q.sha256 else { try? fm.removeItem(at: fisier); throw EroareDate.corupt("\(p.nume), part \(i + 1)") }
         try blocat {
-            let q = p.parti[i]
-            guard marime(fisier) == q.octeti, try Suma.fisier(fisier) == q.sha256 else { try? fm.removeItem(at: fisier); throw EroareDate.corupt("\(p.nume), part \(i + 1)") }
+            // o bucată întârziată a unui pachet deja instalat nu mai deschide un dosar de lucru
+            guard active[p.id]?.fisier != p.fisier else { try? fm.removeItem(at: fisier); return }
             var n = try stare(p)
             guard i >= n else { try? fm.removeItem(at: fisier); return }
             try? fm.removeItem(at: bucata(p, i))
@@ -246,10 +255,14 @@ public final class Depozit: @unchecked Sendable {
 
     /// Ultimul pas: suma întregului fișier, deschiderea lui de probă, apoi comutarea. Versiunea veche dispare doar la sfârșit.
     public func instaleaza(_ p: PachetLa, proba: (URL) throws -> Bool = Depozit.proba) throws {
+        guard active[p.id]?.fisier != p.fisier else { return }
+        guard try lipsa(p).isEmpty else { throw EroareDate.retea("Download not finished.") }
+        let f = intreg(p)
+        do {
+            guard marime(f) == p.octeti, try Suma.fisier(f) == p.sha256 else { throw EroareDate.corupt(p.nume) }
+            do { guard try proba(f) else { throw EroareDate.corupt(p.nume) } } catch let e as EroareDate { if case .versiune = e { throw EroareDate.versiune(p.nume) }; throw e }
+        } catch { renunta(p); throw error }
         try blocat {
-            guard try lipsa(p).isEmpty else { throw EroareDate.retea("Download not finished.") }
-            let f = intreg(p)
-            guard marime(f) == p.octeti, try Suma.fisier(f) == p.sha256, try proba(f) else { try? fm.removeItem(at: dosar(p)); throw EroareDate.corupt(p.nume) }
             let tinta = pachete.appendingPathComponent(p.fisier)
             var a = active
             let vechi = a[p.id]
@@ -267,15 +280,18 @@ public final class Depozit: @unchecked Sendable {
         let cap = try h.read(upToCount: 16) ?? Data()
         if cap.prefix(4) == Data("GGUF".utf8) { return true }
         guard cap == Data("SQLite format 3\0".utf8) else { return false }
-        guard let p = try? Pachet(cale: u.path) else { return false }
-        return p.pasaje >= 0
+        do { return try Pachet(cale: u.path).pasaje >= 0 } catch let e as EroareDate { throw e } catch { return false }
     }
     public func renunta(_ p: PachetLa) { blocat { try? fm.removeItem(at: dosar(p)) } }
+    /// Șterge dosarele de lucru ale versiunilor care nu mai sunt în listă: altfel ar ocupa locul degeaba, pentru totdeauna.
+    public func curataDescarcari(pastreaza: Set<String>) {
+        blocat { for f in (try? fm.contentsOfDirectory(atPath: descarcari.path)) ?? [] where !pastreaza.contains(f) { try? fm.removeItem(at: descarcari.appendingPathComponent(f)) } }
+    }
 
     /// Ce e de adus: pachetele alese care lipsesc sau au altă versiune.
     public func deAdus(_ m: Manifest, alese: Set<String>) -> [PachetLa] {
         let a = active
-        return m.pachete.filter { (alese.contains($0.id) || $0.fel == .noutati) && a[$0.id]?.versiune != $0.versiune }
+        return m.pachete.filter { $0.potrivit && (alese.contains($0.id) || $0.fel == .noutati) && a[$0.id]?.versiune != $0.versiune }
     }
 }
 

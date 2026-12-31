@@ -6,8 +6,8 @@ Bucățile au numele „id@versiune.NNN”, deci o versiune nouă nu atinge buc�
 Cu --uscat scrie bucățile și manifestul într-un folder, fără să publice (pentru teste).
 """
 import datetime, hashlib, json, os, shutil, subprocess, sys, time
-DEPOZIT = os.environ.get("GITHUB_REPOSITORY", "seba212021-max/AI-Assistent-ceas"); ETICHETA = "date"; BUCATA = 32 * 1024 * 1024
-BAZA = f"https://github.com/{DEPOZIT}/releases/download/{ETICHETA}/"
+DEPOZIT = os.environ.get("GITHUB_REPOSITORY", "seba212021-max/AI-Assistent-ceas"); ETICHETA = "date"; BUCATA = int(os.environ.get("ASISTENT_BUCATA", 32 * 1024 * 1024)); SCHEMA = 1   # Pachet.schema
+BAZA = os.environ.get("ASISTENT_BAZA") or f"https://github.com/{DEPOZIT}/releases/download/{ETICHETA}/"
 
 def gh(*a, ok=True):
     for k in range(4):
@@ -27,7 +27,7 @@ def imparte(p, folder):
             with open(c, "wb") as o: o.write(d)
             parti.append({"url": BAZA + nume.replace("@", "%40"), "octeti": len(d), "sha256": hashlib.sha256(d).hexdigest()}); cai.append(c); n += 1
     return {"id": p["id"], "nume": p["nume"], "fel": p["fel"], "versiune": p["versiune"], "descriere": p.get("descriere", ""), "octeti": os.path.getsize(p["fisier"]),
-            "sha256": tot.hexdigest(), "recomandat": p.get("recomandat", True), "parti": parti}, cai
+            "sha256": tot.hexdigest(), "recomandat": p.get("recomandat", True), "parti": parti, "schema": p.get("schema", SCHEMA)}, cai
 
 def main():
     conf = json.load(open(sys.argv[1], encoding="utf8")); uscat = sys.argv[3] if len(sys.argv) > 3 and sys.argv[2] == "--uscat" else None

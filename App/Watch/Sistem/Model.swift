@@ -6,7 +6,7 @@ import WatchKit
 
 /// O întrebare și răspunsul ei, așa cum se văd în conversație.
 struct Schimb: Identifiable {
-    enum Fel { case calcul, sursa, model, necunoscut }
+    enum Fel { case calcul, sursa, model, mesaj, nesigur, necunoscut }
     let id = UUID()
     let intrebare: String
     var fel: Fel = .sursa
@@ -28,6 +28,8 @@ final class Model {
     var drum = NavigationPath()
     var materii: [(materie: String, documente: Int)] = []
     var fapt: Pasaj?
+    var avertisment: String?          // o problemă pe care utilizatorul trebuie să o știe
+    var intampina = false             // ecranul de la prima pornire
     var stat = MotorAI.Statistica()
     var motivFaraAI: String?          // de ce nu răspunde modelul acum
     var genereaza = false
@@ -58,8 +60,11 @@ final class Model {
         foloseste = u.bool(forKey: "folosesteModel"); vibratii = u.bool(forKey: "vibratii"); profil = Profil(rawValue: u.string(forKey: "profil") ?? "") ?? .mateInfo; clasa = u.string(forKey: "clasa") ?? ""
         let radacina = URL.applicationSupportDirectory.appending(path: "Asistent")
         // fără aceste două fișiere aplicația nu are ce arăta; un eșec aici înseamnă disc plin
-        depozit = (try? Depozit(radacina: radacina)) ?? (try! Depozit(radacina: URL.temporaryDirectory.appending(path: "Asistent")))
-        utilizator = (try? Utilizator(cale: radacina.appending(path: "utilizator.db").path)) ?? (try! Utilizator(cale: ":memory:"))
+        var probleme: [String] = []
+        if let d = try? Depozit(radacina: radacina) { depozit = d } else { depozit = try! Depozit(radacina: URL.temporaryDirectory.appending(path: "Asistent")); probleme.append("The watch storage cannot be written. Free some space, then reopen the app.") }
+        if let x = try? Utilizator(cale: radacina.appending(path: "utilizator.db").path) { utilizator = x } else { utilizator = try! Utilizator(cale: ":memory:"); probleme.append("History and progress cannot be saved right now.") }
+        if !probleme.isEmpty { avertisment = probleme.joined(separator: " ") }
+        intampina = !u.bool(forKey: "intampinat") && u.string(forKey: "ecran") == nil
         descarcari = Descarcari(depozit: depozit)
         descarcari.laInstalare = { [weak self] in Task { await self?.deschideDatele() } }
         urmaresteMemoria()
@@ -72,6 +77,8 @@ final class Model {
     func deschideDatele() async {
         let cai = depozit.active.filter { $0.value.fel != .model }.keys.sorted().compactMap { depozit.cale($0) }
         await biblioteca.deschide(cai)
+        let rele = await biblioteca.nedeschise
+        if !rele.isEmpty { avertisment = "Some data could not be opened: \(rele.joined(separator: ", ")). Update the app or download it again from Data." }
         materii = await biblioteca.materii()
         fapt = await biblioteca.faptulZilei(Int(Date().timeIntervalSince1970 + Double(TimeZone.current.secondsFromGMT())) / 86400)
     }
@@ -103,19 +110,19 @@ final class Model {
         let q = q.trimmingCharacters(in: .whitespacesAndNewlines)
         guard !q.isEmpty else { return }
         opreste()
-        let inainte = schimburi.last?.intrebare
+        let inainte = schimburi.suffix(6).map(\.intrebare)
         schimburi.append(Schimb(intrebare: q))
         if schimburi.count > 20 { schimburi.removeFirst() }
         let id = schimburi.last!.id
         vibreaza(.start); pune(.cauta)
-        lucru = Task { await raspunde(id, Asamblare.completeaza(q, dupa: inainte)) }
+        lucru = Task { await raspunde(id, q, dupa: inainte) }
     }
     func opreste() { motor.cereOprire(); lucru?.cancel(); genereaza = false }
     private func schimba(_ id: UUID, _ f: (inout Schimb) -> Void) { if let i = schimburi.firstIndex(where: { $0.id == id }) { f(&schimburi[i]) } }
 
-    private func raspunde(_ id: UUID, _ q: String) async {
+    private func raspunde(_ id: UUID, _ scris: String, dupa inainte: [String]) async {
         let inceput = ContinuousClock.now
-        let r = await biblioteca.raspunde(q)
+        let (r, q) = await biblioteca.raspunde(scris, dupa: inainte)
         // căutarea e de obicei instantanee; orbul are nevoie de o clipă ca trecerea să se vadă
         let ramas = Duration.milliseconds(420) - (ContinuousClock.now - inceput)
         if ramas > .zero { try? await Task.sleep(for: ramas) }
@@ -124,6 +131,12 @@ final class Model {
         case .calcul(let c):
             schimba(id) { $0.fel = .calcul; $0.text = c.rezultat; $0.pasi = c.pasi; $0.gata = true }
             incheie(id, .raspunde)
+        case .mesaj(let t, let a):
+            schimba(id) { $0.fel = .mesaj; $0.text = t; $0.apropiate = a; $0.gata = true }
+            incheie(id, .raspunde)
+        case .aproape(let g, let extras):   // fără AI: un text nesigur nu se reformulează
+            schimba(id) { $0.fel = .nesigur; $0.gasite = g.gasite; $0.corecturi = g.corecturi; $0.text = Asamblare.nesigur + "\n\n" + extras; $0.gata = true }
+            incheie(id, .nuStie)
         case .necunoscut(let a, let c, let m):
             schimba(id) { $0.fel = .necunoscut; $0.text = m.isEmpty ? "Nu am informația asta." : "Nu am informația asta. " + m; $0.apropiate = a; $0.corecturi = c; $0.gata = true }
             incheie(id, .nuStie)
@@ -184,7 +197,7 @@ final class Model {
             guard let p = s.gasite.first?.pasaj else { return }
             // fără model: secțiunea potrivită din lecție sau pasajul întreg
             let toate = await biblioteca.citeste(p.fisa).pasaje
-            let text = stil == .simplu ? (toate.first { $0.titlu == "Pe scurt" } ?? toate.first ?? p).text : p.text
+            let text = stil == .simplu ? Asamblare.simplu(p, toate) : Asamblare.detalii(p, toate)
             schimba(s.id) { $0.text = text }
             await formuleaza(s.id, s.intrebare, s.gasite, stil)
         }

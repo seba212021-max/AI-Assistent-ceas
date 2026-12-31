@@ -3,6 +3,10 @@ import Foundation
 public enum Raspuns: Sendable {
     case calcul(RezultatCalcul)
     case gasit(Rezultat, extras: String)
+    /// Nimic sigur, dar un text apropiat: se arată cu avertisment, nu ca răspuns.
+    case aproape(Rezultat, extras: String)
+    /// Ce spune robotul singur: cere lămuriri, verifică un calcul, face un plan.
+    case mesaj(String, apropiate: [FisaDocument])
     case necunoscut(apropiate: [FisaDocument], corecturi: [String: String], motiv: String)
 }
 
@@ -19,15 +23,58 @@ public enum Asamblare {
             return .gasit(r, extras: x.text)
         }
         // „Când a fost Caragiale președinte?”: un pasaj despre președinți care nu pomenește numele nu e un răspuns
-        let nume = Text.numeProprii(q)
-        if !nume.isEmpty { r.gasite.removeAll { g in !Text.pomeneste(nume, [g.pasaj.fisa.titlu, g.pasaj.titlu, g.pasaj.text, g.pasaj.fisa.cuvinte].joined(separator: " ")) } }
-        if let f = Text.fapta(q) { r.gasite.removeAll { !Text.spuneCine(f, $0.pasaj.fisa.titlu + "\n" + $0.pasaj.titlu + "\n" + $0.pasaj.text) } }
+        let nume = Text.numeProprii(q), fapta = Text.fapta(q)
+        func nuRaspunde(_ g: Gasit) -> Bool {
+            !nume.isEmpty && !Text.pomeneste(nume, [g.pasaj.fisa.titlu, g.pasaj.titlu, g.pasaj.text, g.pasaj.fisa.cuvinte].joined(separator: " "))
+                || fapta.map { !Text.spuneCine($0, g.pasaj.fisa.titlu + "\n" + g.pasaj.titlu + "\n" + g.pasaj.text) } ?? false
+        }
+        r.gasite.removeAll(where: nuRaspunde); r.aproape.removeAll(where: nuRaspunde)
         guard let prim = r.gasite.first else {
             // la vreme sau la „ce am făcut ieri”, subiectele apropiate ar fi doar potriviri de cuvinte
             if let m = Text.dinAfaraBazei(q) { return .necunoscut(apropiate: [], corecturi: [:], motiv: m) }
+            if let a = r.aproape.first { var x = r; x.gasite = r.aproape; return .aproape(x, extras: complet(q, a, in: c)) }
             return .necunoscut(apropiate: r.apropiate, corecturi: r.corecturi, motiv: "")
         }
-        return .gasit(r, extras: extras(q, prim.pasaj))
+        return .gasit(r, extras: complet(q, prim, in: c))
+    }
+    public static let nesigur = "Nu am un răspuns sigur. Cel mai apropiat text pe care îl am spune:"
+
+    /// Extrasul din pasajul cel mai bun, întregit cu propoziții din același document pentru părțile de întrebare rămase fără răspuns.
+    static func complet(_ q: String, _ g: Gasit, in c: Cautare) -> String {
+        let p = g.pasaj; var prim = extras(q, p); guard p.fisa.tip == .lectie else { return prim }
+        // la o situație practică contează pașii, nu definiția
+        if p.fisa.materie == Urgente.materie, !Cautare.cereDefinitie(q), Text.faraDiacritice(q).range(of: #"^\W*(?:pot|se poate|de ce|cat|in cat|cand|e adevarat|trebuie)\b"#, options: .regularExpression) == nil {
+            let d = c.document(p); if let pasi = d.first(where: { $0.titlu == "Ce faci" }), let s = d.first(where: { $0.titlu == "Pe scurt" }).flatMap({ Text.propozitii($0.text).first }) { return s + "\n" + pasi.text }
+        }
+        let titlu = Set(Text.cuvinte(p.fisa.titlu).map(Text.radacina)), nq = " " + Text.cuvinte(q).joined(separator: " ") + " "
+        var cer: [Set<String>] = []
+        for w in Text.cuvinte(q) where !Text.goale.contains(w) && !w.allSatisfy({ $0.isNumber }) {
+            let f = Set(Text.variante(w)).union(Text.sinonime[Text.radacina(w)] ?? []); if f.isDisjoint(with: titlu) { cer.append(f) }
+        }
+        func acopera(_ s: String) -> Set<Int> { let r = Set(Text.cuvinte(s).map(Text.radacina)); return Set(cer.indices.filter { !cer[$0].isDisjoint(with: r) }) }
+        let vreaNumar = [" cand ", " an ", " anul ", " anii ", " data ", " datele ", " cat ", " cati ", " cate ", " altitudinea "].contains(where: nq.contains)
+        var lipsa = Set(cer.indices).subtracting(acopera(prim)), text = prim, areNumar = !vreaNumar || prim.contains(where: \.isNumber)
+        guard !lipsa.isEmpty || !areNumar else { return prim }
+        // un răspuns de quiz acoperă un singur lucru; la „autorul, anul și tipul” e mai bun rezumatul
+        if p.nr >= Pachet.nrIntrebari, cer.count > 1, lipsa.count * 2 >= cer.count, let s = c.document(p).first(where: { $0.titlu == "Pe scurt" }) { prim = extras(q, s); text = prim; lipsa = Set(cer.indices).subtracting(acopera(prim)); areNumar = !vreaNumar || prim.contains(where: { $0.isNumber }) }
+        var prop: [String] = []
+        for x in c.document(p) where x.nr != p.nr && x.titlu != "Exemplu rezolvat" {
+            let l = x.nr >= Pachet.nrIntrebari ? [x.text] : Text.propozitii(x.text).flatMap { $0.split(separator: "\n").map { String($0) } }
+            prop += l.filter { $0.count < 260 && !prim.contains($0) }
+        }
+        func nota(_ s: String) -> Double {
+            let a = acopera(s), noi = Double(a.intersection(lipsa).count)
+            let numar: Double = !areNumar && !(a.isEmpty && !cer.isEmpty) && s.contains(where: { $0.isNumber }) ? 0.9 : 0
+            return noi + numar + 0.2 * Double(a.count) - Double(s.count) / 800
+        }
+        for _ in 0..<2 {
+            guard !lipsa.isEmpty || !areNumar else { break }
+            var bun: (String, Double) = ("", 0.95)
+            for s in prop where !text.contains(s) { let n = nota(s); if n > bun.1 { bun = (s, n) } }
+            guard !bun.0.isEmpty, text.count + bun.0.count < 520 else { break }
+            text += "\n" + bun.0; lipsa.subtract(acopera(bun.0)); if bun.0.contains(where: { $0.isNumber }) { areNumar = true }
+        }
+        return text
     }
 
     /// O continuare („dar în 1918?”, „și la plante?”) primește subiectul întrebării dinainte.
@@ -51,15 +98,18 @@ public enum Asamblare {
         guard prop.count > 1 else { return p.text }
         let nq = Text.faraDiacritice(q)
         let vreaNumar = ["cand", "in ce an", "cat ", "cati ", "cate ", "ce data"].contains { nq.contains($0) }
-        var note: [(Int, Double)] = []
+        var note: [(Int, Double)] = [], potriviri: [Int] = []
         for (i, s) in prop.enumerated() {
             let r = Set(Text.cuvinte(s).map(Text.radacina))
             var n = Double(r.intersection(caut).count) - 0.35 * Double(r.intersection(caut).intersection(titlu).count)
             if vreaNumar, s.contains(where: \.isNumber) { n += 0.8 }
             if i == 0 { n += 0.6 }
             n -= Double(s.count) / 900
-            note.append((i, n))
+            note.append((i, n)); potriviri.append(r.intersection(caut).count)
         }
+        // în liste („Greșeli frecvente”, cronologii) rândurile vecine nu au legătură între ele
+        let lista = ["Greșeli frecvente", "Cronologie", "Definiții", "Formule", "De reținut"].contains(p.titlu) || p.text.split(separator: "\n").count > 2 && !p.text.contains("? ")
+        if lista, let m = potriviri.max(), m > 0 { let b = note.filter { potriviri[$0.0] * 2 >= m }; if !b.isEmpty { note = b } }
         var alese: [Int] = [], lung = 0
         for (i, _) in note.sorted(by: { $0.1 > $1.1 }) {
             if !alese.isEmpty, lung + prop[i].count > maxim { continue }

@@ -45,7 +45,7 @@ Orice întreg este și rațional: 5 = 5/1.
 - numerelor iraționale
 = -7 este întreg negativ.
 # Modulul unui număr real
-@cuvinte valoare absolută, |x|, distanță, inegalitatea triunghiului, ecuații cu modul, modul mai mic decât, modul mai mare, inegalitate, negativ devine pozitiv, bare, x mai mic decât 3
+@cuvinte valoare absolută, proprietățile modulului, valoare absolută, |x|, distanță, inegalitatea triunghiului, ecuații cu modul, modul mai mic decât, modul mai mare, inegalitate, negativ devine pozitiv, bare, x mai mic decât 3
 ## Pe scurt
 Modulul lui x, notat |x|, este distanța de la x la 0 pe axa numerelor. El este mereu mai mare sau egal cu 0. |x| = x pentru x ≥ 0 și |x| = -x pentru x < 0.
 ## Definiții

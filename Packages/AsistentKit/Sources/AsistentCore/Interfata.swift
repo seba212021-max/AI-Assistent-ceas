@@ -5,7 +5,7 @@ public enum Interfata {
         "Matematică": "Mathematics", "Informatică": "Computer Science", "Fizică": "Physics", "Chimie": "Chemistry", "Biologie": "Biology",
         "Istorie": "History", "Geografie": "Geography", "Limba și literatura română": "Romanian", "Limba engleză": "English", "Limba franceză": "French",
         "Logică": "Logic", "Psihologie": "Psychology", "Economie": "Economics", "Filosofie": "Philosophy", "Educație civică": "Civics",
-        "Legislație": "Law texts", "Cultură generală": "General knowledge", "Fapte interesante": "Fun facts", "Medicină": "Medicine", "Drept": "Law", "Inginerie": "Engineering",
+        "Legislație": "Law texts", "Cultură generală": "General knowledge", "Fapte interesante": "Fun facts", "Medicină": "Medicine", "Drept": "Law", "Inginerie": "Engineering", "Viața de zi cu zi": "Everyday life",
     ]
     public static func materie(_ m: String) -> String { materii[m] ?? m }
 

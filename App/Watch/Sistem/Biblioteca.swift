@@ -6,16 +6,19 @@ actor Biblioteca {
     private var cautare = Cautare()
     private(set) var versiuni: [(nume: String, versiune: String, pasaje: Int)] = []
 
+    /// Pachete instalate care nu s-au putut deschide; utilizatorul trebuie să afle, nu doar să primească mai puține răspunsuri.
+    private(set) var nedeschise: [String] = []
+
     /// Pachetul de start din aplicație se folosește dacă nu există unul descărcat cu același nume sau dacă acela e mai vechi.
     func deschide(_ cai: [URL]) {
-        var p: [Pachet] = []
-        for u in cai { if let x = try? Pachet(cale: u.path) { p.append(x) } }
+        var p: [Pachet] = []; nedeschise = []
+        for u in cai { if let x = try? Pachet(cale: u.path) { p.append(x) } else { nedeschise.append(u.lastPathComponent.components(separatedBy: "@")[0]) } }
         if let s = Bundle.main.url(forResource: "start", withExtension: "db"), let x = try? Pachet(cale: s.path), !p.contains(where: { $0.id == x.id && $0.versiune >= x.versiune }) { p.removeAll { $0.id == x.id }; p.append(x) }
         cautare.pune(p)
         versiuni = p.map { ($0.nume, $0.versiune, $0.pasaje) }
     }
 
-    func raspunde(_ q: String) -> Raspuns { Asamblare.raspunde(q, in: cautare) }
+    func raspunde(_ q: String, dupa inainte: [String]) -> (Raspuns, String) { Dialog.raspunde(q, dupa: inainte, in: cautare) }
 
     func materii() -> [(materie: String, documente: Int)] {
         var r: [String: Int] = [:]

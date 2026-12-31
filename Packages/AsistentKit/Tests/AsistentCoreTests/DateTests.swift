@@ -120,6 +120,46 @@ final class DateTests: XCTestCase {
         do { try await descarcator(d, s).aduce(p); XCTFail("trebuia să refuze") } catch let e as EroareDate { guard case .spatiu(let n) = e else { return XCTFail() }; XCTAssertGreaterThan(n, 0) }
         XCTAssertTrue(s.cereri.isEmpty, "nu descarcă nimic dacă nu e loc")
     }
+    /// Două pachete care încap separat, dar nu împreună.
+    func testSpatiulSeVerificaPeTotal() throws {
+        let s = ServerFals(), d = try depozit(), a = publica(try baza("1"), "1", pe: s), b = publica(try baza("1", id: "fizica"), "1", pe: s, id: "fizica")
+        d.spatiuLiber = { a.octeti + 25_000 }
+        XCTAssertNoThrow(try d.verificaSpatiul(a)); XCTAssertNoThrow(try d.verificaSpatiul(b))
+        XCTAssertThrowsError(try d.verificaSpatiul([a, b])) { guard case .spatiu? = $0 as? EroareDate else { return XCTFail("\($0)") } }
+    }
+    /// O versiune depășită, descărcată pe jumătate, nu ocupă locul pentru totdeauna; cea din listă rămâne.
+    func testResturileVersiunilorVechiDispar() async throws {
+        let s = ServerFals(), d = try depozit(), p1 = publica(try baza("1"), "1", pe: s), p2 = publica(try baza("2"), "2", pe: s)
+        s.cadeDupa = 2; try? await descarcator(d, s).aduce(p1); s.cadeDupa = 4; try? await descarcator(d, s).aduce(p2)
+        d.curataDescarcari(pastreaza: [p2.fisier])
+        XCTAssertFalse(FileManager.default.fileExists(atPath: d.dosar(p1).path)); XCTAssertGreaterThan(d.progres(p2), 0)
+    }
+    /// O bucată sosită după instalare nu reface dosarul de lucru.
+    func testBucataIntarziata() async throws {
+        let s = ServerFals(), d = try depozit(), p = publica(try baza("1"), "1", pe: s)
+        try await descarcator(d, s).aduce(p)
+        try d.primeste(p, 0, try await s.adu(URL(string: p.parti[0].url)!)); try d.instaleaza(p)
+        XCTAssertFalse(FileManager.default.fileExists(atPath: d.dosar(p).path)); XCTAssertNotNil(d.cale("biologie"))
+    }
+    /// O bază făcută pentru o aplicație mai nouă: mesaj clar, nu „fișier stricat”, iar versiunea veche rămâne.
+    func testVersiuneNouaIncompatibila() async throws {
+        let s = ServerFals(), d = try depozit(), p1 = publica(try baza("1"), "1", pe: s)
+        try await descarcator(d, s).aduce(p1)
+        let f = dir.appendingPathComponent("nou.db"); try baza("2").write(to: f)
+        do { let q = try BazaSQL(f.path, .scriere); try q.executa("PRAGMA journal_mode=DELETE; UPDATE meta SET val='2' WHERE cheie='schema'") }
+        var p2 = publica(try Data(contentsOf: f), "2", pe: s)
+        do { try await descarcator(d, s).aduce(p2); XCTFail("trebuia să refuze") } catch { XCTAssertEqual(error as? EroareDate, .versiune("Biologie")) }
+        XCTAssertEqual(try Pachet(cale: d.cale("biologie")!.path).versiune, "1")
+        p2.schema = 2
+        XCTAssertTrue(d.deAdus(Manifest(data: "", pachete: [p2]), alese: ["biologie"]).isEmpty, "nici nu se descarcă")
+    }
+    func testStatisticiPeZile() throws {
+        let u = try Utilizator(cale: ":memory:"), acum = Date(timeIntervalSince1970: 1_800_000_000); var c = Calendar(identifier: .gregorian); c.timeZone = TimeZone(identifier: "Europe/Bucharest")!
+        for (z, bun) in [(0, true), (0, false), (2, true), (9, true)] { try u.noteazaTest(materie: "Fizică", corect: bun, moment: acum.addingTimeInterval(-86400 * Double(z))) }
+        let r = try u.peZile(7, acum: acum, calendar: c); XCTAssertEqual(r.map(\.total), [0, 0, 0, 0, 1, 0, 2]); XCTAssertEqual(r.last?.corecte, 1)
+        try u.raspundeCard("a", materie: "Fizică", .usor, acum: acum); try u.raspundeCard("b", materie: "Fizică", .gresit, acum: acum)
+        XCTAssertTrue(try u.carduri(acum: acum.addingTimeInterval(3600)) == (1, 2))
+    }
     func testAnulareSiReluare() async throws {
         let s = ServerFals(), d = try depozit(), p = publica(try baza("1"), "1", pe: s)
         let t = Task { try await descarcator(d, s).aduce(p) { n in if n > 20_000 { withUnsafeCurrentTask { $0?.cancel() } } } }

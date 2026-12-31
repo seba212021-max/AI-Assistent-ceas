@@ -7,6 +7,7 @@ for f in sorted(glob.glob(f"Evaluare/{d}/*.txt")):
         l = l.strip()
         if not l or l[0] == "#": continue
         if fel.startswith("fara-raspuns"): q, t = l, "-"
-        elif fel == "calcule": q, t = l.rsplit(" => ", 1); t = "=" + t
+        elif " => " in l:   # răspunsul exact al motorului de calcul
+            q, t = l.rsplit(" => ", 1); t = "=" + t
         else: q, t = [x.strip() for x in l.rsplit(" = ", 1)]
         print(f"{fel}-{i+1}", fel, q, t, sep="\t")

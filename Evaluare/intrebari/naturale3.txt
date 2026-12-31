@@ -7,7 +7,7 @@ de ce se aude vocea mea inapoi la munte = Unde mecanice și sunetul
 de ce depinde perioada unui pendul = Oscilații și pendul
 ce particule are lumina = Efectul fotoelectric și fizica cuantică
 ce e timpul de injumatatire = Nucleul atomic și radioactivitatea
-cat timp cade o piatra de la 20 de metri = Mișcarea rectilinie uniformă și uniform variată
+cat timp cade o piatra de la 20 de metri => t = 2,019 s, v = 19,809 m/s
 de ce cadem in fata cand franeaza autobuzul = Principiile mecanicii: legile lui Newton
 care e formula energiei cinetice = Lucrul mecanic, puterea și energia
 ce este o ciocnire elastica = Impulsul și ciocnirile
@@ -94,7 +94,7 @@ cum ordonez un vector = Sortare și căutare binară
 ce e o functie care se apeleaza singura = Subprograme și recursivitate
 drumul cel mai scurt intr-un graf = Grafuri și arbori
 de ce se scumpesc lucrurile = Banii, inflația și șomajul
-in cate moduri pot aseza 5 carti pe raft = Permutări, aranjamente, combinări
+in cate moduri pot aseza 5 carti pe raft => 120
 care e sansa sa dau 6 cu zarul = Probabilități și statistică
 derivata lui sinus = Derivata
 cum aflu varful parabolei = Funcția de gradul al II-lea și parabola

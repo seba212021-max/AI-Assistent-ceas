@@ -25,7 +25,7 @@ struct Conversatie: View {
 struct RandSchimb: View {
     @Environment(Model.self) private var model
     let s: Schimb, ultimul: Bool
-    private var culoare: Color { switch s.fel { case .calcul: Color(hex: 0x4C8DFF); case .necunoscut: Color(hex: 0xFF9F2E); default: s.gasite.first?.pasaj.fisa.tema.culoare ?? .accent } }
+    private var culoare: Color { switch s.fel { case .calcul: Color(hex: 0x4C8DFF); case .necunoscut, .nesigur: Color(hex: 0xFF9F2E); case .mesaj: .accent; default: s.gasite.first?.pasaj.fisa.tema.culoare ?? .accent } }
 
     var body: some View {
         VStack(alignment: .leading, spacing: 8) {
@@ -61,13 +61,13 @@ struct RandSchimb: View {
                 if !s.nota.isEmpty { Text(s.nota).foregroundStyle(.tertiary) }
             }.font(.caption2).padding(.horizontal, 4)
         }
-        if s.fel == .necunoscut, !s.apropiate.isEmpty {
+        if [.necunoscut, .mesaj].contains(s.fel), !s.apropiate.isEmpty {
             Text("Related topics").font(.system(.footnote, design: .rounded, weight: .semibold)).foregroundStyle(.secondary)
             ForEach(s.apropiate) { f in NavigationLink(value: f) { Rand(titlu: f.titlu, detaliu: Interfata.materie(f.materie), simbol: f.tema.simbol, culoare: f.tema.culoare) }.buttonStyle(Apasat()) }
         }
     }
     private func eticheta(_ f: FisaDocument) -> String {
-        let cum = f.tip == .lege ? "Exact text" : s.fel == .model ? "Worded by AI from the source" : "Text from the source"
+        let cum = f.tip == .lege ? "Exact text" : s.fel == .model ? "Worded by AI from the source" : s.fel == .nesigur ? "Closest text, may not answer" : "Text from the source"
         return [cum, f.sursa.nume, f.data.isEmpty ? "" : "version \(f.data)"].filter { !$0.isEmpty }.joined(separator: " · ")
     }
 

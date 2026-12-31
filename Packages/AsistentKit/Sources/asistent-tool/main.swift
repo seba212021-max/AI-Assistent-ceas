@@ -56,6 +56,17 @@ do {
     case "nume" where a.count == 2:   // nume <pachet.db> : adaugă tabelul titlu → articol unui pachet mai vechi
         let s = try BazaSQL(a[1], .scriere); try s.executa("DROP TABLE IF EXISTS nume; BEGIN"); try Constructor.nume(s); try s.executa("COMMIT")
         print("\(try s.unul("SELECT count(*) FROM nume") { $0.int(0) } ?? 0) nume")
+    case "descarca" where a.count == 3 || a.count == 4:   // descarca <manifest.json de pe net> <dosar> [octeți liberi] : același cod ca pe ceas, cu fișiere și rețea adevărate
+        guard let u = URL(string: a[1]) else { throw EroareDate.manifest(a[1]) }
+        let d = try Depozit(radacina: URL(fileURLWithPath: a[2])); if a.count == 4, let n = Int(a[3]) { d.spatiuLiber = { n } }
+        var x = Descarcator(d, TransportURL()); x.pauzaIntreIncercari = 100_000_000
+        let descarcator = x, m = try await descarcator.manifest(u); d.curataDescarcari(pastreaza: Set(m.pachete.map(\.fisier)))
+        do {
+            let l = d.deAdus(m, alese: Set(m.pachete.map(\.id))); try d.verificaSpatiul(l)
+            for p in l { print("\(p.id): reiau de la \(d.progres(p)) din \(p.octeti)"); try await descarcator.aduce(p); print("\(p.id): instalat \(p.versiune)") }
+        } catch { print("EROARE: \(error.localizedDescription)"); for (k, v) in d.active.sorted(by: { $0.key < $1.key }) { print("rămâne \(k) \(v.versiune)") }; exit(3) }
+        for k in d.active.keys.sorted() { let v = d.active[k]!, s = try Suma.fisier(d.cale(k)!); print("activ \(k) \(v.versiune) \(s == v.sha256 ? "sumă corectă" : "SUMĂ GREȘITĂ")") }
+
     case "calcul":   // întrebări pe intrare, câte una pe linie → ce spune motorul de calcul
         while let l = readLine() { let r = Calcul.rezolva(l) ?? Probleme.rezolva(l) ?? Silogism.verifica(l); print(l + "\t" + (r.map { $0.rezultat + "\t" + $0.pasi.joined(separator: " | ") } ?? "-")) }
     case "radacini":   // text pe intrare, câte o propoziție pe linie → rădăcinile, fără cuvinte de legătură
@@ -78,11 +89,16 @@ do {
         let l = try lectii(a[1], ""); var rele = 0
         for d in l { let x = Lectie.lipsuri(d); if !x.isEmpty { rele += 1; print("\(d.cheie): lipsesc \(x.joined(separator: ", "))") } }
         print("\(l.count) lecții, \(rele) incomplete"); if rele > 0 { exit(1) }
+    case "scoruri" where a.count == 2:   // întrebări pe intrare → cele mai bune pasaje, fără prag
+        let c = Cautare(try a[1].split(separator: ",").map { try Pachet(cale: String($0)) }); c.prag = 0; c.pragArticol = 0
+        while let l = readLine() { print("## \(l)"); for g in c.cauta(l, limita: 6).gasite { print(String(format: "%.2f %.2f", g.scor, g.acoperire), g.pasaj.fisa.titlu, "|", g.pasaj.titlu, "|", g.pasaj.text.prefix(110).replacingOccurrences(of: "\n", with: " ")) } }
     case "intreaba" where a.count >= 3:   // intreaba <db,db> <întrebare>
         let c = Cautare(try a[1].split(separator: ",").map { try Pachet(cale: String($0)) }), q = a[2...].joined(separator: " ")
         switch Asamblare.raspunde(q, in: c) {
         case .calcul(let r): print("CALCUL \(r.rezultat)\n" + r.pasi.joined(separator: "\n"))
         case .necunoscut(let x, let k, let m): print("NU ȘTIU. \(m) Apropiate: \(x.map(\.titlu)) \(k)")
+        case .mesaj(let t, _): print(t)
+        case .aproape(let r, let e): print(Asamblare.nesigur + "\n" + e + "\n"); for g in r.gasite { print(String(format: "%.3f %.2f", g.scor, g.acoperire), g.pasaj.fisa.materie, "|", g.pasaj.fisa.titlu, "|", g.pasaj.titlu) }
         case .gasit(let r, let e): print(e + "\n"); for g in r.gasite { print(String(format: "%.3f %.2f", g.scor, g.acoperire), g.pasaj.fisa.materie, "|", g.pasaj.fisa.titlu, "|", g.pasaj.titlu) }; print(r.corecturi)
         }
     case "lant" where a.count == 3 || a.count == 4:   // lant <db,db> <replici.jsonl> [raspunsuri model.jsonl] : ce ajunge pe ecran, ca în aplicație
@@ -92,13 +108,17 @@ do {
         let linii = { (f: String) in try String(contentsOfFile: f, encoding: .utf8).split(separator: "\n").map { Data($0.utf8) } }
         let model = a.count == 4 ? Dictionary(try linii(a[3]).compactMap { try? JSONDecoder().decode(M.self, from: $0) }.map { ($0.id, $0.raspuns) }, uniquingKeysWith: { $1 }) : [:]
         for l in try linii(a[2]) {
-            let x = try JSONDecoder().decode(L.self, from: l); var inainte: String?
+            let x = try JSONDecoder().decode(L.self, from: l); var inainte: [String] = []
             for (i, r) in x.replici.enumerated() {
-                let q = Asamblare.completeaza(r, dupa: inainte), id = "\(x.id)#\(i + 1)", t0 = Date(), raspuns = Asamblare.raspunde(q, in: c), ms = Date().timeIntervalSince(t0) * 1000; inainte = r
+                let id = "\(x.id)#\(i + 1)", t0 = Date(), (raspuns, q) = Dialog.raspunde(r, dupa: inainte, in: c), ms = Date().timeIntervalSince(t0) * 1000; inainte.append(r)
                 var o: [String: Any] = ["id": id, "intrebare": r, "completata": q, "cautare_ms": (ms * 10).rounded() / 10]
                 switch raspuns {
                 case .calcul(let y): o["fel"] = "calcul"; o["ecran"] = y.rezultat; o["pasi"] = y.pasi
                 case .necunoscut(let ap, _, let m): o["fel"] = "nu știu"; o["ecran"] = m.isEmpty ? "Nu am informația asta." : "Nu am informația asta. " + m; o["apropiate"] = ap.map(\.titlu)
+                case .mesaj(let t, let ap): o["fel"] = "mesaj"; o["ecran"] = t; o["apropiate"] = ap.map(\.titlu)
+                case .aproape(let g, let extras):
+                    o["fel"] = "nesigur"; o["ecran"] = Asamblare.nesigur + "\n" + extras
+                    o["pasaje"] = g.gasite.prefix(5).map { ["titlu": $0.pasaj.fisa.titlu, "sectiune": $0.pasaj.titlu, "scor": String(format: "%.2f", $0.scor), "text": $0.pasaj.text] }
                 case .gasit(let g, let extras):
                     o["pasaje"] = g.gasite.prefix(5).map { ["titlu": $0.pasaj.fisa.titlu, "sectiune": $0.pasaj.titlu, "scor": String(format: "%.2f", $0.scor), "text": $0.pasaj.text] }
                     o["fel"] = "sursă"; o["ecran"] = extras; o["fara_model"] = extras
@@ -118,12 +138,14 @@ do {
         var peFel: [String: (bune: Int, prima: Int, total: Int)] = [:], timp = 0.0
         for l in try String(contentsOfFile: a[2], encoding: .utf8).split(separator: "\n") where !l.hasPrefix("#") {
             let k = l.split(separator: "\t", omittingEmptySubsequences: false).map(String.init); guard k.count >= 4 else { continue }
-            let t0 = Date(), r = Asamblare.raspunde(k[2], in: c); timp += Date().timeIntervalSince(t0)
+            let t0 = Date(), r = Dialog.raspunde(k[2], dupa: [], in: c).0; timp += Date().timeIntervalSince(t0)
             var bun = false, prima = false, detaliu = ""
             switch r {
             case .calcul(let x): bun = k[3] == "=" + x.rezultat.replacingOccurrences(of: "\u{202F}", with: " "); prima = bun; detaliu = "calcul \(x.rezultat)"
             case .necunoscut(let ap, _, _): bun = k[3] == "-"; prima = bun; detaliu = "nu știu; apropiate: " + ap.prefix(2).map(\.titlu).joined(separator: " / ")
-            case .gasit(let g, _):
+            case .mesaj: bun = k[3] == "-"; prima = bun; detaliu = "mesaj"   // cere lămuriri, nu inventează
+            case .aproape where k[3] == "-": bun = true; prima = true   // spune că nu are un răspuns sigur
+            case .gasit(let g, _), .aproape(let g, _):
                 let tinte = k[3].split(separator: "|").map { Text.faraDiacritice($0.trimmingCharacters(in: .whitespaces)) }
                 let i = g.gasite.prefix(5).firstIndex { x in tinte.contains { Text.faraDiacritice(x.pasaj.fisa.titlu) == $0 } }
                 bun = i != nil; prima = i == 0; detaliu = g.gasite.prefix(3).map { "\($0.pasaj.fisa.titlu) (\(String(format: "%.2f", $0.scor)))" }.joined(separator: " / ")

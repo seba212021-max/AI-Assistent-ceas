@@ -47,6 +47,58 @@ struct Favorite: View {
     private func ia() { l = (try? model.utilizator.favorite()) ?? [] }
 }
 
+/// Ce ai exersat: ultimele 7 zile, cardurile și materiile, de la cea mai slabă.
+struct Statistici: View {
+    @Environment(Model.self) private var model
+    @State private var l: [Utilizator.Statistica] = []
+    @State private var zile: [(zi: Date, corecte: Int, total: Int)] = []
+    @State private var carduri = (scadente: 0, total: 0)
+    @State private var incarcat = false
+    var body: some View {
+        let total = l.reduce(0) { $0 + $1.total }, bune = l.reduce(0) { $0 + $1.corecte }, maxim = max(1, zile.map(\.total).max() ?? 1)
+        ScrollView {
+            VStack(alignment: .leading, spacing: 10) {
+                if incarcat, total == 0 {
+                    Text("Nothing here yet. Answer a quiz or a few flashcards and your progress shows up.").font(.footnote).foregroundStyle(.secondary)
+                    NavigationLink(value: Destinatie.quiz) { Pastila(text: "Start a quiz", simbol: "checkmark.seal.fill", culoare: Color(hex: 0x3DDC6B)) }.buttonStyle(Apasat())
+                } else if incarcat {
+                    HStack(alignment: .firstTextBaseline) {
+                        Text("\(100 * bune / max(1, total))%").font(.system(.title, design: .rounded, weight: .bold)).monospacedDigit()
+                        Text("correct of \(total) answers").font(.footnote).foregroundStyle(.secondary)
+                    }
+                    Card(culoare: Color(hex: 0x3DDC6B)) {
+                        VStack(alignment: .leading, spacing: 6) {
+                            Text("Last 7 days").font(.caption2.weight(.semibold)).foregroundStyle(.secondary)
+                            HStack(alignment: .bottom, spacing: 6) {
+                                ForEach(zile, id: \.zi) { z in
+                                    VStack(spacing: 3) {
+                                        RoundedRectangle(cornerRadius: 4).fill(z.total == 0 ? Color.white.opacity(0.12) : Color(hex: 0x3DDC6B)).frame(height: z.total == 0 ? 4 : 8 + 40 * Double(z.total) / Double(maxim))
+                                        Text(z.zi.formatted(.dateTime.weekday(.narrow).locale(Locale(identifier: "en_GB")))).font(.caption2).foregroundStyle(.secondary)
+                                    }.frame(maxWidth: .infinity).accessibilityElement(children: .ignore).accessibilityLabel("\(z.zi.formatted(.dateTime.weekday(.wide).locale(Locale(identifier: "en_GB")))): \(z.total) answers")
+                                }
+                            }.frame(height: 66, alignment: .bottom)
+                        }
+                    }
+                    NavigationLink(value: Destinatie.carduri) { Rand(titlu: "Flashcards", detaliu: "\(carduri.scadente) to review of \(carduri.total)", simbol: "rectangle.on.rectangle.angled.fill", culoare: Color(hex: 0xFF7AC6)) }.buttonStyle(Apasat())
+                    Text("Weakest first").font(.system(.headline, design: .rounded)).padding(.top, 4)
+                    ForEach(l) { s in
+                        let t = Materie.pentru(s.materie), p = Double(s.corecte) / Double(max(1, s.total))
+                        VStack(alignment: .leading, spacing: 4) {
+                            HStack { Text(Interfata.materie(s.materie)).font(.system(.subheadline, design: .rounded, weight: .medium)).lineLimit(1).minimumScaleFactor(0.8); Spacer(); Text("\(Int(p * 100))% · \(s.total)").font(.footnote).monospacedDigit().foregroundStyle(.secondary) }
+                            ProgressView(value: p).tint(t.culoare)
+                        }.accessibilityElement(children: .combine)
+                    }
+                }
+            }.padding(.horizontal, 4).padding(.bottom, 12)
+        }
+        .navigationTitle("Statistics").onAppear {
+            let u = model.utilizator
+            l = ((try? u.statistici()) ?? []).sorted { $0.corecte * $1.total < $1.corecte * $0.total }
+            zile = (try? u.peZile()) ?? []; carduri = (try? u.carduri()) ?? (0, 0); incarcat = true
+        }
+    }
+}
+
 /// Descărcarea și actualizarea datelor.
 struct EcranDate: View {
     @Environment(Model.self) private var model
@@ -76,7 +128,7 @@ struct EcranDate: View {
                 if !mesaj.isEmpty { Text(mesaj).font(.footnote).foregroundStyle(Color(hex: 0x2BD9C4)) }
                 if let m = d.manifest {
                     Text("Packages").font(.system(.headline, design: .rounded)).padding(.top, 4)
-                    ForEach(m.pachete.filter { $0.fel != .noutati }) { p in
+                    ForEach(m.pachete.filter { $0.fel != .noutati && $0.potrivit }) { p in
                         let are = active[p.id] != nil, pus = alese.contains(p.id)
                         Button { if pus { alese.remove(p.id) } else { alese.insert(p.id) }; d.alese = alese; model.vibreaza(.click) } label: {
                             HStack { VStack(alignment: .leading, spacing: 1) { Text(p.nume).font(.system(.subheadline, design: .rounded, weight: .semibold)); Text(Marime.text(p.octeti) + (are ? " · on watch" : "")).font(.caption2).foregroundStyle(.secondary) }; Spacer()
@@ -84,6 +136,7 @@ struct EcranDate: View {
                                 .frame(minHeight: 44).padding(.horizontal, 12).background(RoundedRectangle(cornerRadius: 18).fill(.white.opacity(0.07)))
                         }.buttonStyle(Apasat())
                     }
+                    if m.pachete.contains(where: { !$0.potrivit }) { Text("Some packages need a newer version of the app. Install the latest build, then update again.").font(.footnote).foregroundStyle(.orange) }
                     let aduse = model.depozit.deAdus(m, alese: alese), sterse = active.keys.filter { k in m.pachete.contains { $0.id == k && $0.fel != .noutati } && !alese.contains(k) }
                     if d.stare != .activ, !aduse.isEmpty { Button { intreabaPornire = true } label: { Pastila(text: "Download \(Marime.text(aduse.reduce(0) { $0 + $1.octeti }))", simbol: "arrow.down", culoare: Color(hex: 0x3DDC6B)) }.buttonStyle(Apasat()) }
                     if !sterse.isEmpty { Button { for k in sterse { try? model.depozit.sterge(k) }; Task { await model.deschideDatele() } } label: { Pastila(text: "Delete unchecked", simbol: "trash", culoare: Color(hex: 0xFF5D73)) }.buttonStyle(Apasat()) }

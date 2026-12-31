@@ -68,6 +68,19 @@ public final class Utilizator {
     public struct Statistica: Identifiable, Hashable, Sendable { public var id: String { materie }; public let materie: String, corecte: Int, total: Int }
     public func statistici() throws -> [Statistica] { try sql.toate("SELECT materie,sum(corect),count(*) FROM test GROUP BY materie ORDER BY count(*) DESC") { Statistica(materie: $0.text(0), corecte: $0.int(1), total: $0.int(2)) } }
 
+    /// Răspunsurile din ultimele `n` zile, de la cea mai veche la azi. Zilele se numără în fusul ceasului.
+    public func peZile(_ n: Int = 7, acum: Date = Date(), calendar: Calendar = .current) throws -> [(zi: Date, corecte: Int, total: Int)] {
+        let azi = calendar.startOfDay(for: acum), zile = (0..<n).reversed().compactMap { calendar.date(byAdding: .day, value: -$0, to: azi) }
+        guard let prima = zile.first else { return [] }
+        var r = zile.map { (zi: $0, corecte: 0, total: 0) }
+        try sql.ruleaza("SELECT moment,corect FROM test WHERE moment>=?", [.real(prima.timeIntervalSince1970)]) {
+            let z = calendar.startOfDay(for: Date(timeIntervalSince1970: $0.real(0))); if let i = zile.firstIndex(of: z) { r[i].total += 1; r[i].corecte += $0.int(1) }
+            return true
+        }
+        return r
+    }
+    public func carduri(acum: Date = Date()) throws -> (scadente: Int, total: Int) { try sql.unul("SELECT coalesce(sum(scadenta<=?),0),count(*) FROM card", [.real(acum.timeIntervalSince1970)]) { ($0.int(0), $0.int(1)) } ?? (0, 0) }
+
     /// Șterge tot ce ține de utilizator. Datele descărcate rămân.
     public func stergeTot() throws { try sql.executa("DELETE FROM istoric; DELETE FROM favorit; DELETE FROM card; DELETE FROM test; VACUUM;") }
 }

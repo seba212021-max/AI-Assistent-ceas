@@ -23,6 +23,14 @@ jobs:
         run: |
           swift run --package-path Packages/AsistentKit -c release asistent-tool lectii Continut/lectii start.db "$(date +%Y.%m.%d)"
           ls -la start.db
+      - name: Descărcarea cap-coadă, cu întreruperi
+        run: |
+          mkdir -p build && cp start.db build/start.db
+          python3 tests/descarcare_reala.py build/start.db
+          echo '{"pachete":[{"id":"lectii","nume":"Lessons (test server)","fel":"date","versiune":"9999.01.01","fisier":"build/start.db"}]}' > build/proba.json
+          ASISTENT_BAZA=http://127.0.0.1:8790/ ASISTENT_BUCATA=400000 python3 scripts/date/publica.py build/proba.json --uscat build/proba
+      - uses: actions/upload-artifact@v4
+        with: { name: proba, path: build/proba }
       - uses: actions/upload-artifact@v4
         with: { name: start, path: start.db }
   aplicatie:
@@ -57,9 +65,15 @@ jobs:
         run: |
           set -o pipefail
           xcodebuild -project App/Asistent.xcodeproj -scheme AsistentWatch -configuration Release -destination 'generic/platform=watchOS Simulator' -derivedDataPath build/sim ARCHS=arm64 CODE_SIGNING_ALLOWED=NO build 2>&1 | tee build-sim.log | grep -E 'error:|BUILD|\*\*' || { tail -60 build-sim.log; exit 1; }
-      - name: Capturi la 46 mm
-        timeout-minutes: 25
-        run: scripts/capturi.sh build/sim capturi
+      - uses: actions/download-artifact@v4
+        with: { name: proba, path: build/proba }
+      - name: Capturi la 46 mm și descărcarea adevărată în simulator
+        timeout-minutes: 30
+        env: { DATE_PROBA: build/proba }
+        run: |
+          # numai în varianta de simulator: adresa locală, fără HTTPS, a serverului de probă
+          plutil -insert NSAppTransportSecurity -json '{"NSAllowsLocalNetworking":true}' build/sim/Build/Products/Release-watchsimulator/AsistentWatch.app/Info.plist
+          scripts/capturi.sh build/sim capturi
       - uses: actions/upload-artifact@v4
         if: always()
         with: { name: capturi, path: capturi }

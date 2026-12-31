@@ -1,6 +1,6 @@
-nu mai respira ce fac = Primul ajutor: resuscitare și hemoragii
-copilul se ineaca cu mancare = Înecul cu mâncare, arsurile și leșinul
+nu mai respira ce fac = Primul ajutor: resuscitare și hemoragii | Leșin, înec cu mâncare, lovitură la cap, otrăvire
+copilul se ineaca cu mancare = Înecul cu mâncare, arsurile și leșinul | Leșin, înec cu mâncare, lovitură la cap, otrăvire
 ce pun pe o arsura = Înecul cu mâncare, arsurile și leșinul
-a lesinat cineva ce fac = Înecul cu mâncare, arsurile și leșinul | Primul ajutor: resuscitare și hemoragii
+a lesinat cineva ce fac = Înecul cu mâncare, arsurile și leșinul | Primul ajutor: resuscitare și hemoragii | Leșin, înec cu mâncare, lovitură la cap, otrăvire
 durere in piept si in brat = Diabetul, hipertensiunea și infarctul
 cum opresc o sangerare = Primul ajutor: resuscitare și hemoragii

@@ -10,6 +10,7 @@ public struct Gasit: Sendable, Identifiable {
 
 public struct Rezultat: Sendable {
     public var gasite: [Gasit]               // relevante, în ordine
+    public var aproape: [Gasit] = []         // sub prag, dar destul de aproape cât să fie arătate cu avertisment
     public var apropiate: [FisaDocument]     // subiecte de arătat când nu există răspuns
     public var corecturi: [String: String]   // cuvânt scris greșit → termenul folosit
     public var termeni: [String]
@@ -23,7 +24,11 @@ public final class Cautare {
     public var prag = 0.62
     /// Enciclopedia are de o mie de ori mai multe pasaje, deci mai multe potriviri din întâmplare.
     public var pragArticol = 0.72
+    /// Lecțiile „Viața de zi cu zi” folosesc cuvinte obișnuite (telefon, sun, fac), deci cer o potrivire mai bună.
+    public var pragPractic = 0.72
 
+    /// Între aceste valori și prag, textul se arată cu „Nu am un răspuns sigur”.
+    static let pragAproape = 0.42, acoperireAproape = 0.58
     static let enciclopedie = 0.7   // lecția bate articolul la potriviri apropiate
     static let minimExact = 0.35   // cât din întrebare trebuie să se potrivească exact ca vecinii să conteze
     static let increderea = 0.9   // cât contează un cuvânt cu sens apropiat
@@ -108,7 +113,7 @@ public final class Cautare {
         if parere { cuv.append("bun") }
         // „niciun sau nici un”, „se spune mi-ar place”: întrebări despre cum e corect, făcute numai din cuvinte de legătură
         if are(#"^\W*(?:nici ?un|nici ?o)\W+(?:sau|ori)\b"#) { cuv = ["scrierea", "corecta", "niciun"] }
-        else if are(#"\bse (?:spune|zice)\b.*\bsau\b"#) { cuv += ["greseli", "exprimare"] }
+        else if are(#"\bse (?:spune|zice)\b.*\bsau\b"#) { cuv = ["greseli", "frecvente", "exprimare"] }
         // „cineva nu respiră”: „nu” nu se caută, dar aici schimbă tot; răspunsul trebuie să fie primul ajutor
         if are(#"\bnu (?:mai )?(?:respir|are puls|isi revine|își revine)"#) { cuv += ["prim", "ajutor", "resuscitare"] }
         let n = Double(max(1, pachete.reduce(0) { $0 + $1.pasaje }))
@@ -144,7 +149,7 @@ public final class Cautare {
         Text.faraDiacritice(q).range(of: #"^\W*(?:ce|cine)\s+(?:e|i|este|sunt|era|erau|a fost|au fost|inseamna)\b|^\W*ce-i\b|\bce inseamna\b|^\W*(?:defineste|definitia)\b|\bdespre\b|^\W*(?:what|who) (?:is|was|are|were)\b"#, options: [.regularExpression, .caseInsensitive]) != nil
     }
 
-    public func cauta(_ intrebare: String, limita: Int = 5, materie: String? = nil) -> Rezultat {
+    public func cauta(_ intrebare: String, limita: Int = 5, materie: String? = nil, praguri: Double? = nil) -> Rezultat {
         let q = Text.faraRugaminte(intrebare), definitie = Cautare.cereDefinitie(q), cine = q.range(of: #"^\W*(?:[Cc]ine|[Ww]ho)\b"#, options: .regularExpression) != nil
         var (termeni, corecturi) = pregateste(q)
         var rez = Rezultat(gasite: [], apropiate: [], corecturi: corecturi, termeni: termeni.map(\.original))
@@ -187,11 +192,16 @@ public final class Cautare {
             bune.append(g)
             if bune.count >= max(limita, 8) { break }
         }
-        rez.gasite = Array(bune.filter { $0.scor >= (practica ? 2 * prag : $0.pasaj.fisa.tip == .articol ? pragArticol : prag) }.prefix(limita))
+        func pragul(_ g: Gasit) -> Double { praguri ?? (g.pasaj.fisa.materie == Urgente.materie ? pragPractic : practica ? 2 * prag : g.pasaj.fisa.tip == .articol ? pragArticol : prag) }
+        rez.gasite = Array(bune.filter { $0.scor >= pragul($0) }.prefix(limita))
+        if rez.gasite.isEmpty, !personala { rez.aproape = Array(bune.filter { $0.scor >= Cautare.pragAproape && $0.acoperire >= Cautare.acoperireAproape }.prefix(limita)) }
         var vazute = Set<String>()
         rez.apropiate = bune.map(\.pasaj.fisa).filter { vazute.insert($0.id).inserted }.prefix(4).map { $0 }
         return rez
     }
+
+    /// Toate pasajele documentului din care vine pasajul.
+    public func document(_ p: Pasaj) -> [Pasaj] { pachete.first { $0.id == p.fisa.pachet }.flatMap { try? $0.pasaje(doc: p.fisa.doc) } ?? [p] }
 
     /// Articolele al căror nume întreg apare în întrebare, cu rădăcinile numelui. Numele lung îl înlocuiește pe cel cuprins în el.
     private func numite(_ p: Pachet, _ q: String) -> [Int: Set<String>] {
@@ -267,7 +277,7 @@ public final class Cautare {
         let titluLista = Text.cuvinte(p.fisa.titlu).filter { !Text.goale.contains($0) }.map(Text.radacina)
         let titlu = numit.isEmpty ? Set(titluLista) : numit   // o redirecționare valorează cât titlul
         // „Definiții”, „Formule” sunt titluri în orice lecție, deci spun puțin despre subiect
-        let general = Lectie.sectiuniCerute.contains(p.titlu) || p.titlu == "Formule" || p.titlu == "Întrebare și răspuns"
+        let general = Lectie.sectiuniCerute.contains(p.titlu) || ["Formule", "Întrebare și răspuns", "Ce faci", "Mai simplu", "De reținut"].contains(p.titlu)
         let cap = Set(Text.cuvinte((general ? "" : p.titlu) + " " + p.fisa.capitol + " " + p.fisa.cuvinte).map(Text.radacina))
         let materie = Set(Text.cuvinte(p.fisa.materie + (general ? " " + p.titlu : "")).map(Text.radacina))
         var poz: [String: [Int]] = [:]
