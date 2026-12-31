@@ -1,0 +1,217 @@
+@materie Biologie
+@clasa XI
+@capitol Funcțiile de relație la om
+# Neuronul și sinapsa
+@cuvinte dendrite, axon, corp celular, impuls nervos, mediator chimic, neurotransmițător, teacă de mielină, potențial de acțiune, celule gliale
+## Pe scurt
+Neuronul este celula care primește, prelucrează și transmite informații. Are corp celular, dendrite, care primesc, și axon, care transmite. Legătura dintre doi neuroni se numește sinapsă.
+## Definiții
+Dendritele conduc impulsul spre corpul celular.
+Axonul conduce impulsul de la corpul celular spre alt neuron sau spre un organ.
+Teaca de mielină izolează axonul și mărește viteza impulsului.
+Sinapsa chimică transmite impulsul cu ajutorul unui mediator chimic, de exemplu acetilcolina.
+Celulele gliale hrănesc, susțin și apără neuronii.
+## Exemplu rezolvat
+Drumul impulsului: dendrite → corp celular → axon → butoni terminali → mediator chimic → neuronul următor.
+Sensul este unic la sinapsa chimică, pentru că doar butonii terminali eliberează mediator.
+## Greșeli frecvente
+Inversarea rolurilor: dendritele aduc, axonul duce.
+Un nerv nu este un neuron, ci un mănunchi de fibre nervoase.
+## Întrebări
+? Ce prelungire conduce impulsul de la corpul celular?
++ axonul
+- dendrita
+- mielina
+= Dendritele aduc impulsul spre corpul celular.
+? Ce este sinapsa?
++ legătura dintre doi neuroni
+- corpul neuronului
+- un tip de mușchi
+= Există și sinapse între neuron și mușchi.
+? Ce rol are teaca de mielină?
++ izolează și mărește viteza impulsului
+- produce sânge
+- digeră grăsimi
+= Impulsul sare de la o strangulație la alta.
+? Ce rol au celulele gliale?
++ susțin și hrănesc neuronii
+- contractă mușchii
+- transportă oxigen
+= Sunt mai numeroase sau comparabile ca număr cu neuronii.
+? Prin ce trece informația în sinapsa chimică?
++ printr-un mediator chimic
+- prin sânge
+- prin lumină
+= De exemplu acetilcolina.
+# Sistemul nervos
+@cuvinte encefal, creier, măduva spinării, cerebel, trunchi cerebral, emisfere cerebrale, nervi, reflex, arc reflex, simpatic, parasimpatic, bulb
+## Pe scurt
+Sistemul nervos central este format din encefal și măduva spinării. Sistemul nervos periferic este format din nervi și ganglioni. Reflexul este răspunsul rapid al organismului la un stimul și parcurge arcul reflex.
+## Definiții
+Emisferele cerebrale controlează gândirea, vorbirea, mișcările voluntare și senzațiile conștiente.
+Cerebelul coordonează mișcările și echilibrul.
+Trunchiul cerebral controlează funcții vitale: respirația și bătăile inimii.
+Arcul reflex are cinci părți: receptor, cale aferentă, centru nervos, cale eferentă, efector.
+Sistemul simpatic pregătește corpul pentru efort; parasimpaticul pentru odihnă și digestie.
+## Exemplu rezolvat
+Atingem o sobă fierbinte. Receptorii din piele sesizează căldura.
+Calea aferentă duce impulsul la măduva spinării, iar calea eferentă îl duce la mușchii brațului.
+Mâna se retrage înainte să simțim conștient durerea, pentru că centrul reflexului este în măduvă.
+## Greșeli frecvente
+Creierul mare nu este tot encefalul: encefalul cuprinde și cerebelul, trunchiul cerebral și diencefalul.
+Măduva spinării nu este același lucru cu măduva osoasă.
+## Întrebări
+? Ce parte coordonează echilibrul?
++ cerebelul
+- măduva spinării
+- hipofiza
+= Cerebelul coordonează mișcările fine și postura.
+? Care este ordinea în arcul reflex?
++ receptor, cale aferentă, centru, cale eferentă, efector
+- efector, centru, receptor
+- centru, receptor, mușchi
+= Informația merge de la receptor la efector.
+? Ce sistem crește ritmul inimii în pericol?
++ simpaticul
+- parasimpaticul
+- digestivul
+= Pregătește reacția de luptă sau fugă.
+? Din ce este format sistemul nervos central?
++ encefal și măduva spinării
+- nervi și ganglioni
+- creier și mușchi
+= Nervii și ganglionii sunt periferici.
+? Unde este centrul reflexului de retragere a mâinii?
++ în măduva spinării
+- în cerebel
+- în piele
+= De aceea reacția este foarte rapidă.
+# Organele de simț: ochiul și urechea
+@cuvinte analizator, retină, cristalin, cornee, conuri, bastonașe, miopie, hipermetropie, timpan, melc, cohlee, ciocan, nicovală, scăriță, văz, auz
+## Pe scurt
+Ochiul formează imaginea pe retină, unde celulele cu conuri văd culorile, iar cele cu bastonașe văd la lumină slabă. Urechea transformă vibrațiile sonore în impulsuri nervoase, în melcul membranos.
+## Definiții
+Corneea și cristalinul îndreaptă lumina spre retină.
+Cristalinul își schimbă forma ca să vedem clar la distanțe diferite; procesul se numește acomodare.
+Pata galbenă este zona de vedere maximă. Pata oarbă, locul de ieșire a nervului optic, nu are celule receptoare.
+Urechea externă: pavilion și conduct auditiv. Urechea medie: timpanul și oscioarele ciocan, nicovală, scăriță. Urechea internă: melcul, pentru auz, și canalele semicirculare cu vestibulul, pentru echilibru.
+## Exemplu rezolvat
+Un elev nu vede tabla, dar citește bine de aproape: are miopie.
+Imaginea se formează în fața retinei. Se corectează cu lentile divergente.
+La hipermetropie imaginea s-ar forma în spatele retinei și se corectează cu lentile convergente.
+## Greșeli frecvente
+Conurile văd culorile, bastonașele nu.
+Urechea nu servește doar la auz, ci și la echilibru.
+Imaginea de pe retină este răsturnată; creierul o interpretează corect.
+## Întrebări
+? Ce celule disting culorile?
++ cele cu conuri
+- cele cu bastonașe
+- cele gliale
+= Conurile funcționează la lumină bună.
+? Ce lentile corectează miopia?
++ divergente
+- convergente
+- plane
+= Imaginea se formează prea în față.
+? Care sunt oscioarele urechii?
++ ciocan, nicovală, scăriță
+- radius, ulna, humerus
+- cornee, cristalin, iris
+= Ele transmit vibrațiile de la timpan.
+? Unde se formează imaginea la ochiul normal?
++ pe retină
+- pe cornee
+- pe iris
+= Retina conține celulele receptoare.
+? Ce parte a urechii ajută la echilibru?
++ canalele semicirculare și vestibulul
+- timpanul
+- pavilionul
+= Se află în urechea internă.
+# Glandele endocrine
+@cuvinte hormoni, hipofiză, tiroidă, insulină, glucagon, pancreas, suprarenale, adrenalină, cortizol, diabet zaharat, gușă, nanism, gigantism, tiroxină
+## Pe scurt
+Glandele endocrine produc hormoni, pe care îi eliberează direct în sânge. Hormonii reglează creșterea, metabolismul și înmulțirea. Hipofiza controlează multe dintre celelalte glande.
+## Definiții
+Hormonul este o substanță care ajunge prin sânge la organele-țintă și le modifică activitatea.
+Hipofiza produce hormonul de creștere și hormoni care stimulează alte glande.
+Tiroida produce tiroxina, care stimulează metabolismul; are nevoie de iod.
+Pancreasul endocrin produce insulina, care scade glicemia, și glucagonul, care o crește.
+Suprarenalele produc adrenalina și cortizolul.
+## Exemplu rezolvat
+După o masă bogată în zahăr, glicemia crește. Pancreasul eliberează insulină.
+Insulina ajută celulele să ia glucoza, iar ficatul o depozitează ca glicogen. Glicemia scade.
+Când insulina lipsește sau nu acționează bine, apare diabetul zaharat.
+## Greșeli frecvente
+Insulina scade glicemia; glucagonul o crește.
+Glandele endocrine nu au canal; glandele salivare sunt exocrine.
+Pancreasul este glandă mixtă: și endocrină, și exocrină.
+## Întrebări
+? Ce hormon scade glicemia?
++ insulina
+- glucagonul
+- adrenalina
+= Este produsă de pancreas.
+? Ce element este necesar tiroidei?
++ iodul
+- fierul
+- calciul
+= Lipsa iodului poate duce la gușă.
+? Ce glandă produce hormonul de creștere?
++ hipofiza
+- tiroida
+- pancreasul
+= Excesul în copilărie duce la gigantism.
+? Unde eliberează hormonii glandele endocrine?
++ în sânge
+- în stomac
+- la suprafața pielii
+= De aceea se numesc glande cu secreție internă.
+? Ce boală apare la lipsa insulinei?
++ diabetul zaharat
+- gușa
+- miopia
+= Glicemia rămâne crescută.
+# Sistemul osos și sistemul muscular
+@cuvinte schelet, oase, articulații, mușchi, biceps, triceps, femur, coloană vertebrală, vertebre, contracție, craniu, coaste, stern
+## Pe scurt
+Scheletul adultului are aproximativ 206 oase și susține corpul, apără organele și participă la mișcare. Mușchii scheletici sunt prinși de oase și le mișcă prin contracție.
+## Definiții
+Scheletul capului cuprinde neurocraniul și viscerocraniul. Scheletul trunchiului cuprinde coloana vertebrală, coastele și sternul.
+Coloana vertebrală are regiunile cervicală, toracală, lombară, sacrală și coccigiană.
+Articulația este legătura dintre două sau mai multe oase.
+Mușchii antagoniști au acțiuni opuse, de exemplu bicepsul și tricepsul.
+## Exemplu rezolvat
+Îndoim cotul: bicepsul se contractă și tricepsul se relaxează.
+Întindem cotul: tricepsul se contractă și bicepsul se relaxează.
+Mușchii doar trag, nu împing, de aceea lucrează în perechi.
+## Greșeli frecvente
+Copilul are mai multe oase decât adultul, pentru că unele se unesc în timp.
+Inima are țesut muscular, dar nu este mușchi scheletic și nu se contractă la voință.
+## Întrebări
+? Aproximativ câte oase are un adult?
+- 106
++ 206
+- 306
+= Numărul scade față de cel de la naștere, prin unirea unor oase.
+? Care este cel mai lung os al corpului?
++ femurul
+- humerusul
+- tibia
+= Este osul coapsei.
+? Ce mușchi îndoaie cotul?
++ bicepsul brahial
+- tricepsul
+- cvadricepsul
+= Tricepsul este antagonistul lui.
+? Câte vertebre cervicale are omul?
+- 5
++ 7
+- 12
+= Sunt 7 cervicale, 12 toracale și 5 lombare.
+? Ce este o articulație?
++ legătura dintre oase
+- un mușchi
+- un nerv
+= Unele articulații sunt mobile, altele fixe.

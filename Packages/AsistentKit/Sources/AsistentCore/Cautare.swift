@@ -33,7 +33,7 @@ public final class Cautare {
         }
     }
 
-    struct Termen { var forme: [String]; var rude: [String] = []; var idf: Double; var df: Int; let original: String }
+    struct Termen { var forme: [String]; var rude: [String] = []; var idf: Double; var df: Int; let original: String; var nume = false }
 
     func df(_ t: String) -> Int {
         pachete.reduce(0) { $0 + ((try? $1.sql.unul("SELECT nr FROM vocab WHERE termen=?", [.text(t)]) { $0.int(0) }) ?? 0) }
@@ -61,6 +61,16 @@ public final class Cautare {
         return bun?.0
     }
 
+    /// Cuvintele scrise cu majusculă în interiorul propoziției, fără diacritice.
+    static func numeProprii(_ s: String) -> Set<String> {
+        var r = Set<String>(), inceput = true
+        for w in s.split(whereSeparator: { $0 == " " || $0.isNewline }) {
+            if !inceput, let c = w.first(where: \.isLetter), c.isUppercase { r.formUnion(Text.cuvinte(String(w))) }
+            inceput = w.last.map { ".!?:".contains($0) } ?? false
+        }
+        return r
+    }
+
     /// Termenii din aceeași familie de cuvinte: raționalizez → raționalizare.
     func rude(_ rad: String, _ forme: [String]) -> [(String, Int)] {
         let f = Text.familie(rad)
@@ -78,6 +88,7 @@ public final class Cautare {
 
     /// Termenii cu sens ai întrebării, corectați și ponderați după raritate.
     func pregateste(_ q: String) -> (termeni: [Termen], corecturi: [String: String]) {
+        let nume = Cautare.numeProprii(q)
         var cuv = Text.cuvinte(q).filter { !Text.goale.contains($0) }
         if cuv.isEmpty { cuv = Text.cuvinte(q) }
         let n = Double(max(1, pachete.reduce(0) { $0 + $1.pasaje }))
@@ -92,7 +103,7 @@ public final class Cautare {
             let tot = total + ru.reduce(0) { $0 + $1.1 }
             var idf = log(1 + (n - min(Double(tot), n) + 0.5) / (Double(tot) + 0.5))
             if Text.usoare.contains(w) { idf *= 0.35 }
-            r.append(Termen(forme: cu.map(\.0), rude: ru.map(\.0), idf: idf, df: tot, original: w))
+            r.append(Termen(forme: cu.map(\.0), rude: ru.map(\.0), idf: idf, df: tot, original: w, nume: nume.contains(w)))
         }
         return (r, corecturi)
     }
@@ -165,10 +176,15 @@ public final class Cautare {
         let cautate = Set(termeni.flatMap { $0.forme + $0.rude })
         for (i, w) in corp.enumerated() where cautate.contains(w) { poz[w, default: []].append(i) }
 
+        // un nume propriu din întrebare trebuie să fie nume și în pasaj: „Mariei” nu e „mare”
+        let proprii: Set<String> = termeni.contains(where: \.nume)
+            ? Set((p.fisa.titlu + " " + p.titlu + " " + p.fisa.capitol + " " + p.fisa.cuvinte + " " + p.fisa.materie + " " + p.text).split(whereSeparator: { !$0.isLetter && !$0.isNumber })
+                .filter { $0.first!.isUppercase || $0.first!.isNumber }.flatMap { Text.cuvinte(String($0)) }.map(Text.radacina)) : []
         var acop = 0.0, putere = 0.0, inTitlu = 0.0, inCap = 0.0
         var pozitii: [(Int, Int)] = []
         let lung = Double(corp.count)
         for (k, t) in termeni.enumerated() {
+            if t.nume, !t.forme.contains(where: { proprii.contains($0) }) { continue }
             var aparitii = t.forme.flatMap { poz[$0] ?? [] }
             var laTitlu = t.forme.contains { titlu.contains($0) }, laCap = t.forme.contains { cap.contains($0) }
             var siguranta = 1.0

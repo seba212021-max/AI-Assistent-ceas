@@ -1,0 +1,94 @@
+@materie Biologie
+@clasa IX
+@capitol Celula
+# Structura celulei
+@cuvinte celulă procariotă, eucariotă, membrană celulară, citoplasmă, nucleu, organite, mitocondrie, cloroplast, ribozomi, perete celular, vacuolă
+## Pe scurt
+Celula este unitatea de bază a vieții. Celula eucariotă are membrană, citoplasmă cu organite și nucleu delimitat de o membrană. Celula procariotă, ca bacteriile, nu are nucleu delimitat.
+## Definiții
+Membrana celulară înconjoară celula și controlează schimburile cu mediul.
+Citoplasma este conținutul dintre membrană și nucleu.
+Nucleul conține materialul genetic, ADN-ul.
+Mitocondriile produc energie prin respirație celulară.
+Ribozomii sintetizează proteine.
+Cloroplastele, prezente la plante și alge, fac fotosinteza.
+Peretele celular dă rezistență celulelor de plante, ciuperci și bacterii.
+## Exemplu rezolvat
+Comparăm o celulă de frunză cu una din ficatul omului.
+Comune: membrană, citoplasmă, nucleu, mitocondrii, ribozomi.
+Numai în frunză: perete celular din celuloză, cloroplaste, vacuolă mare.
+Numai în celula animală: centrozomul cu centrioli.
+## Greșeli frecvente
+Plantele au și mitocondrii, nu doar cloroplaste: și ele respiră.
+Bacteriile au ADN, dar nu au nucleu delimitat de membrană.
+Virusurile nu sunt celule.
+## Întrebări
+? Care organit produce energie prin respirație celulară?
++ mitocondria
+- ribozomul
+- vacuola
+= Mitocondriile sunt centralele energetice ale celulei.
+? Ce lipsește celulei procariote?
+- membrana
++ nucleul delimitat de membrană
+- ADN-ul
+= Materialul genetic se află direct în citoplasmă.
+? Unde se face fotosinteza?
++ în cloroplaste
+- în mitocondrii
+- în nucleu
+= Cloroplastele conțin clorofilă.
+? Ce fac ribozomii?
++ sintetizează proteine
+- depozitează apă
+- digeră bacterii
+= Ei traduc informația genetică în proteine.
+? Din ce este făcut peretele celular la plante?
++ din celuloză
+- din chitină
+- din calciu
+= Chitina este în peretele celular al ciupercilor.
+# Diviziunea celulară: mitoza și meioza
+@cuvinte ciclul celular, cromozomi, cromatide, fus de diviziune, haploid, diploid, crossing-over, gameți, profază, metafază, anafază, telofază, interfază
+## Pe scurt
+Prin mitoză, o celulă-mamă dă două celule identice, cu același număr de cromozomi. Prin meioză, o celulă diploidă dă patru celule haploide, cu numărul de cromozomi redus la jumătate, din care se formează gameții.
+## Definiții
+Mitoza este diviziunea prin care se formează două celule-fiice identice genetic; ajută la creștere și refacere.
+Meioza este diviziunea din care rezultă patru celule haploide; are două diviziuni succesive.
+Celula diploidă (2n) are perechi de cromozomi; la om 2n = 46. Celula haploidă (n) are un singur set; la om n = 23.
+Fazele mitozei: profaza, metafaza, anafaza, telofaza.
+Crossing-over este schimbul de gene între cromozomii pereche, în profaza I a meiozei.
+## Exemplu rezolvat
+O celulă din piele, cu 46 de cromozomi, se divide prin mitoză: rezultă 2 celule cu 46 de cromozomi.
+O celulă din testicul, cu 46 de cromozomi, se divide prin meioză: rezultă 4 celule cu 23 de cromozomi.
+La fecundație, 23 + 23 = 46, deci numărul speciei se păstrează.
+## Greșeli frecvente
+Meioza nu reduce cromozomii la sfert, ci la jumătate.
+ADN-ul se dublează o singură dată, înaintea meiozei I, nu și între cele două diviziuni.
+Interfaza nu este o fază a mitozei, ci perioada dintre diviziuni.
+## Întrebări
+? Câte celule rezultă prin mitoză dintr-o celulă?
++ 2
+- 4
+- 8
+= Cele două celule sunt identice.
+? Câte celule rezultă prin meioză dintr-o celulă?
+- 2
++ 4
+- 1
+= Sunt două diviziuni succesive.
+? Câți cromozomi are un ovul uman?
++ 23
+- 46
+- 92
+= Gameții sunt haploizi.
+? În ce fază cromozomii se așază în mijlocul celulei?
+- profază
++ metafază
+- telofază
+= Formează placa metafazică.
+? Ce rol are mitoza?
++ creșterea și refacerea țesuturilor
+- formarea gameților
+- digestia
+= Gameții se formează după meioză.

@@ -165,7 +165,7 @@ public enum Text {
         return String(decoding: b, as: UTF8.self)
     }
     /// Cuvinte care spun ce fel de răspuns se cere, nu despre ce; cântăresc puțin.
-    static let usoare: Set<String> = Set("rezolv rezolva calculez calculeaza calcula transform transforma demonstrez demonstreaza demonstra formula formule teorema proprietati proprietatile regula reguli regulile legea legile fac scriu scrie afla gasesc tipuri tipurile feluri cauze cauzele caracteristici caracteristicile rol rolul importanta exemple lista principalele principale definitia notiunea intalnesc verific verifica".split(separator: " ").map(String.init))
+    static let usoare: Set<String> = Set("rezolv rezolva calculez calculeaza calcula transform transforma demonstrez demonstreaza demonstra formula formule teorema proprietati proprietatile regula reguli regulile legea legile fac scriu scrie afla gasesc tipuri tipurile feluri cauze cauzele caracteristici caracteristicile rol rolul importanta exemple lista principalele principale definitia notiunea intalnesc verific verifica structura alcatuirea alcatuit inventat descoperit introdus diferenta diferentele deosebirea asemanari rezumat".split(separator: " ").map(String.init))
 
     /// Textul pregătit pentru index: rădăcinile, despărțite prin spațiu.
     public static func pentruIndex(_ s: String) -> String { cuvinte(s).map(radacina).joined(separator: " ") }

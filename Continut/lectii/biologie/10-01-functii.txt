@@ -1,0 +1,133 @@
+@materie Biologie
+@clasa X
+@capitol Țesuturi și funcții de nutriție
+# Țesuturi vegetale și animale
+@cuvinte țesut epitelial, conjunctiv, muscular, nervos, meristematic, parenchim, xilem, floem, lemnos, liberian
+## Pe scurt
+Un țesut este un grup de celule cu aceeași origine, formă și funcție. La plante sunt țesuturi embrionare și definitive. La animale sunt patru tipuri: epitelial, conjunctiv, muscular și nervos.
+## Definiții
+Țesutul meristematic are celule care se divid și asigură creșterea plantei.
+Vasele lemnoase (xilem) duc seva brută, apă și săruri, de la rădăcină la frunze.
+Vasele liberiene (floem) duc seva elaborată, substanțe organice, de la frunze la toată planta.
+Țesutul epitelial acoperă și secretă; cel conjunctiv leagă, susține și hrănește; cel muscular se contractă; cel nervos primește și transmite informații.
+## Exemplu rezolvat
+Sângele, osul și cartilajul sunt țesuturi conjunctive: au celule, fibre și o substanță fundamentală.
+La sânge substanța fundamentală este lichidă (plasma), la cartilaj este semidură, la os este dură.
+## Greșeli frecvente
+Inversarea vaselor: lemnoasele duc seva brută, liberienele seva elaborată.
+Sângele este un țesut conjunctiv, nu unul separat.
+## Întrebări
+? Ce transportă vasele lemnoase?
++ seva brută
+- seva elaborată
+- oxigenul
+= Apă și săruri minerale din rădăcină.
+? Ce tip de țesut este sângele?
++ conjunctiv
+- epitelial
+- nervos
+= Substanța fundamentală este plasma.
+? Ce țesut asigură creșterea plantei?
++ meristematic
+- de apărare
+- conducător
+= Celulele lui se divid.
+? Ce proprietate are țesutul muscular?
++ se contractă
+- secretă hormoni
+- depozitează apă
+= Așa produce mișcarea.
+? Prin ce circulă seva elaborată?
+- vase lemnoase
++ vase liberiene
+- stomate
+= Duce substanțele organice făcute în frunze.
+# Fotosinteza
+@cuvinte clorofilă, dioxid de carbon, glucoză, lumină, cloroplaste, stomate, nutriție autotrofă, ecuația fotosintezei
+## Pe scurt
+Fotosinteza este procesul prin care plantele verzi fac substanțe organice din dioxid de carbon și apă, cu ajutorul luminii și al clorofilei. Se eliberează oxigen.
+## Definiții
+Fotosinteza are loc în cloroplaste, mai ales în frunze.
+Clorofila este pigmentul verde care absoarbe lumina.
+Stomatele sunt deschideri ale frunzei prin care intră dioxidul de carbon și ies oxigenul și vaporii de apă.
+Organismul autotrof își face singur substanțele organice.
+## Formule
+6CO₂ + 6H₂O + lumină → C₆H₁₂O₆ + 6O₂
+## Exemplu rezolvat
+Punem o ramură de ciuma apelor în apă, la lumină. Apar bule de gaz: oxigen.
+La întuneric bulele se opresc, deci lumina este necesară.
+Dacă adăugăm puțin bicarbonat, sursă de dioxid de carbon, bulele sunt mai dese.
+## Greșeli frecvente
+Planta respiră și ziua, și noaptea, nu doar noaptea.
+Hrana plantei nu vine din sol: din sol ia apă și săruri, iar substanțele organice le face singură.
+Oxigenul eliberat provine din apă, nu din dioxidul de carbon.
+## Întrebări
+? Ce gaz eliberează planta prin fotosinteză?
++ oxigen
+- dioxid de carbon
+- azot
+= Dioxidul de carbon este consumat.
+? Unde are loc fotosinteza?
++ în cloroplaste
+- în rădăcină
+- în mitocondrii
+= Cloroplastele conțin clorofilă.
+? Ce substanțe intră în fotosinteză?
++ dioxid de carbon și apă
+- oxigen și glucoză
+- azot și apă
+= Rezultă glucoză și oxigen.
+? Prin ce intră dioxidul de carbon în frunză?
++ prin stomate
+- prin nervuri
+- prin rădăcină
+= Stomatele se deschid și se închid.
+? Ce factor este necesar neapărat fotosintezei?
++ lumina
+- vântul
+- sunetul
+= Energia luminii este transformată în energie chimică.
+# Respirația și fermentația
+@cuvinte respirație aerobă, anaerobă, ATP, energie, fermentație alcoolică, fermentație lactică, drojdie
+## Pe scurt
+Respirația aerobă arde substanțele organice cu ajutorul oxigenului și eliberează energie, dioxid de carbon și apă. Fermentația este descompunerea incompletă, fără oxigen, și dă mult mai puțină energie.
+## Definiții
+Respirația celulară aerobă are loc mai ales în mitocondrii.
+ATP este substanța în care celula păstrează energia pentru folosire rapidă.
+Fermentația alcoolică, făcută de drojdii, produce alcool etilic și dioxid de carbon.
+Fermentația lactică, făcută de bacterii lactice, produce acid lactic; așa se obține iaurtul.
+## Formule
+C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O + energie
+Fermentația alcoolică: C₆H₁₂O₆ → 2C₂H₅OH + 2CO₂ + energie
+## Exemplu rezolvat
+Aluatul crește pentru că drojdia fermentează zahărul și produce dioxid de carbon.
+Bulele de gaz rămân prinse în aluat și îl umflă. Alcoolul se evaporă la coacere.
+## Greșeli frecvente
+Respirația nu înseamnă doar inspirație și expirație: ea are loc în fiecare celulă.
+Mușchiul obosit face și fermentație lactică, atunci când oxigenul nu ajunge.
+## Întrebări
+? Ce rezultă din respirația aerobă?
++ dioxid de carbon, apă și energie
+- oxigen și glucoză
+- alcool
+= Este procesul invers fotosintezei, ca bilanț.
+? Ce produc drojdiile din zahăr, fără oxigen?
++ alcool și dioxid de carbon
+- acid lactic
+- oxigen
+= Este fermentația alcoolică.
+? Ce proces dă mai multă energie dintr-o moleculă de glucoză?
++ respirația aerobă
+- fermentația
+- sunt egale
+= Descompunerea este completă.
+? Ce bacterii transformă laptele în iaurt?
++ bacteriile lactice
+- cele nitrificatoare
+- drojdiile
+= Produc acid lactic.
+? În ce organite are loc mai ales respirația aerobă?
++ în mitocondrii
+- în ribozomi
+- în vacuole
+= Acolo se produce cea mai mare parte din ATP.

@@ -1,0 +1,262 @@
+@materie Biologie
+@clasa XI
+@capitol Funcțiile de nutriție și reproducere la om
+# Digestia și absorbția
+@cuvinte sistem digestiv, tub digestiv, stomac, intestin subțire, ficat, bilă, pancreas, enzime, amilază, pepsină, lipază, vilozități intestinale, salivă
+## Pe scurt
+Digestia transformă alimentele în substanțe simple, cu ajutorul enzimelor. Ea începe în gură, continuă în stomac și se termină în intestinul subțire. Absorbția are loc mai ales prin vilozitățile intestinului subțire.
+## Definiții
+Tubul digestiv: gură, faringe, esofag, stomac, intestin subțire, intestin gros.
+Glandele anexe: glandele salivare, ficatul, pancreasul.
+Amilaza digeră amidonul, pepsina digeră proteinele, lipaza digeră grăsimile.
+Bila, produsă de ficat, emulsionează grăsimile și nu conține enzime.
+Vilozitățile intestinale măresc suprafața de absorbție.
+## Exemplu rezolvat
+Urmărim o bucată de pâine cu unt.
+Amidonul este atacat de amilaza salivară, apoi de cea pancreatică, și devine glucoză.
+Grăsimea este emulsionată de bilă și descompusă de lipază în acizi grași și glicerol.
+Glucoza trece în sânge, iar o mare parte din grăsimi trece în limfă.
+## Greșeli frecvente
+Bila nu este o enzimă.
+Bila este produsă de ficat, nu de vezica biliară; vezica doar o depozitează.
+În intestinul gros se absoarbe mai ales apă, nu nutrienți.
+## Întrebări
+? Unde se absorb mai ales substanțele hrănitoare?
++ în intestinul subțire
+- în stomac
+- în esofag
+= Vilozitățile dau o suprafață foarte mare.
+? Ce organ produce bila?
++ ficatul
+- vezica biliară
+- stomacul
+= Vezica biliară o depozitează.
+? Ce enzimă digeră proteinele în stomac?
++ pepsina
+- amilaza
+- lipaza
+= Lucrează în mediu acid.
+? Ce substanță începe să fie digerată în gură?
++ amidonul
+- proteinele
+- grăsimile
+= Saliva conține amilază.
+? În ce se descompun proteinele?
++ în aminoacizi
+- în glucoză
+- în acizi grași
+= Aminoacizii sunt apoi folosiți la sinteza proteinelor proprii.
+# Inima și circulația sângelui
+@cuvinte sistem circulator, atrii, ventricule, artere, vene, capilare, circulația mare, circulația mică, aortă, tensiune arterială, puls, sistolă, diastolă, valve
+## Pe scurt
+Inima are patru camere: două atrii și două ventricule. Circulația mică duce sângele la plămâni și înapoi. Circulația mare duce sângele oxigenat la tot corpul și îl aduce înapoi încărcat cu dioxid de carbon.
+## Definiții
+Arterele duc sângele de la inimă. Venele aduc sângele la inimă. Capilarele fac schimburile cu țesuturile.
+Circulația mică: ventricul drept → artera pulmonară → plămâni → vene pulmonare → atriul stâng.
+Circulația mare: ventricul stâng → aortă → organe → vene cave → atriul drept.
+Sistola este contracția, diastola este relaxarea inimii.
+## Exemplu rezolvat
+Un globul roșu pleacă din atriul drept. Trece în ventriculul drept, artera pulmonară, capilarele plămânilor, unde ia oxigen.
+Se întoarce prin venele pulmonare în atriul stâng, trece în ventriculul stâng și pleacă prin aortă spre corp.
+## Greșeli frecvente
+Nu toate arterele au sânge oxigenat: artera pulmonară duce sânge cu mult dioxid de carbon.
+Atriile primesc sângele, ventriculele îl pompează.
+## Întrebări
+? Câte camere are inima omului?
+- 2
+- 3
++ 4
+= Două atrii și două ventricule.
+? Din ce cameră pleacă aorta?
++ din ventriculul stâng
+- din atriul drept
+- din ventriculul drept
+= De aceea ventriculul stâng are peretele cel mai gros.
+? Unde se încarcă sângele cu oxigen?
++ în plămâni
+- în ficat
+- în inimă
+= Este rolul circulației mici.
+? Ce vase aduc sângele la inimă?
+- arterele
++ venele
+- capilarele
+= Arterele îl duc de la inimă.
+? Ce sânge duce artera pulmonară?
++ neoxigenat
+- oxigenat
+- limfă
+= Îl duce spre plămâni pentru oxigenare.
+# Sângele, grupele sanguine și imunitatea
+@cuvinte hematii, eritrocite, leucocite, trombocite, plasmă, hemoglobină, Rh, donator universal, primitor universal, anticorpi, vaccin, transfuzie, coagulare
+## Pe scurt
+Sângele are plasmă și elemente figurate: hematii, leucocite și trombocite. Grupele sunt 0, A, B și AB, la care se adaugă factorul Rh. Imunitatea este capacitatea organismului de a se apăra de microbi.
+## Definiții
+Hematiile transportă oxigen cu ajutorul hemoglobinei, care conține fier.
+Leucocitele apără organismul. Trombocitele ajută la oprirea sângerării.
+Antigenul este substanța străină recunoscută de organism. Anticorpul este proteina care se leagă de antigen.
+Vaccinul conține microbi slăbiți, inactivați sau părți din ei și antrenează imunitatea.
+## Formule
+Grupa 0: poate dona hematii la toate grupele
+Grupa AB: poate primi hematii de la toate grupele
+Rh negativ primește doar sânge Rh negativ
+## Exemplu rezolvat
+Un pacient are grupa A. De la cine poate primi hematii?
+El are anticorpi anti-B, deci nu poate primi B sau AB.
+Poate primi A și 0, cu condiția ca și Rh-ul să fie compatibil.
+## Greșeli frecvente
+Donatorul universal este grupa 0, nu AB.
+Vaccinul previne, serul cu anticorpi tratează.
+Antibioticele nu acționează asupra virusurilor.
+## Întrebări
+? Ce celule transportă oxigenul?
++ hematiile
+- leucocitele
+- trombocitele
+= Conțin hemoglobină.
+? Care grupă este donator universal de hematii?
++ 0
+- AB
+- A
+= Hematiile ei nu au antigenele A și B.
+? Ce rol au trombocitele?
++ participă la coagulare
+- transportă oxigen
+- produc hormoni
+= Ajută la formarea cheagului.
+? Ce element chimic conține hemoglobina?
++ fier
+- iod
+- calciu
+= Lipsa fierului poate duce la anemie.
+? Ce fac anticorpii?
++ se leagă de antigene
+- digeră alimente
+- transportă dioxid de carbon
+= Așa ajută la neutralizarea microbilor.
+# Respirația la om
+@cuvinte sistem respirator, plămâni, alveole, trahee, bronhii, diafragmă, laringe, inspirație, expirație, capacitate vitală, schimb de gaze
+## Pe scurt
+Aerul trece prin nas, faringe, laringe, trahee și bronhii și ajunge în alveolele plămânilor. Acolo oxigenul trece în sânge, iar dioxidul de carbon trece în aer. Diafragma este principalul mușchi al inspirației.
+## Definiții
+Alveolele pulmonare sunt săculeți cu perete foarte subțire, înconjurați de capilare.
+Inspirația: diafragma se contractă și coboară, volumul cutiei toracice crește, aerul intră.
+Expirația: diafragma se relaxează, volumul scade, aerul iese.
+Capacitatea vitală este cantitatea maximă de aer expirată după o inspirație forțată.
+## Exemplu rezolvat
+Calculăm debitul respirator: 16 respirații pe minut a câte 500 ml.
+16 · 500 = 8000 ml, adică 8 litri pe minut în repaus.
+La efort cresc și numărul, și adâncimea respirațiilor.
+## Greșeli frecvente
+Plămânii nu au mușchi proprii care să îi umfle; ei urmează mișcările cutiei toracice.
+Aerul expirat conține și oxigen, aproximativ 16%.
+## Întrebări
+? Unde are loc schimbul de gaze?
++ în alveole
+- în trahee
+- în laringe
+= Peretele lor este foarte subțire.
+? Care este principalul mușchi al inspirației?
++ diafragma
+- bicepsul
+- inima
+= Se contractă și coboară.
+? Ce gaz trece din sânge în alveole?
++ dioxidul de carbon
+- oxigenul
+- azotul
+= Este eliminat prin expirație.
+? În ce organ se află corzile vocale?
++ în laringe
+- în faringe
+- în bronhii
+= Laringele este organul vocii.
+? Ce se întâmplă la inspirație cu volumul cutiei toracice?
++ crește
+- scade
+- rămâne la fel
+= Presiunea din plămâni scade și aerul intră.
+# Excreția și rinichii
+@cuvinte rinichi, nefron, urină, uree, glomerul, vezică urinară, uretere, filtrare, reabsorbție, sistem excretor, sistem urinar
+## Pe scurt
+Rinichii curăță sângele de substanțe toxice, mai ales de uree, și formează urina. Unitatea lor de lucru este nefronul. Urina ajunge prin uretere în vezica urinară și este eliminată prin uretră.
+## Definiții
+Nefronul este unitatea structurală și funcțională a rinichiului.
+Filtrarea are loc în glomerul: rezultă urina primară, aproximativ 180 de litri pe zi.
+Reabsorbția recuperează apa, glucoza și sărurile utile.
+Secreția adaugă în urină substanțe care trebuie eliminate.
+## Exemplu rezolvat
+Din 180 de litri de urină primară se elimină aproximativ 1,5 litri de urină finală.
+Se reabsorb deci 178,5 litri, adică peste 99%.
+Dacă în urină apare glucoză, medicul verifică dacă pacientul are diabet.
+## Greșeli frecvente
+Urina primară nu este urina eliminată.
+Ureea este produsă de ficat, nu de rinichi; rinichii doar o elimină.
+Ureterele leagă rinichii de vezică, uretra leagă vezica de exterior.
+## Întrebări
+? Care este unitatea funcțională a rinichiului?
++ nefronul
+- neuronul
+- alveola
+= Fiecare rinichi are aproximativ un milion de nefroni.
+? Unde se formează ureea?
++ în ficat
+- în rinichi
+- în stomac
+= Din descompunerea aminoacizilor.
+? Ce proces recuperează apa și glucoza?
++ reabsorbția
+- filtrarea
+- secreția
+= Are loc în tubii nefronului.
+? Ce conduct duce urina de la rinichi la vezică?
++ ureterul
+- uretra
+- aorta
+= Există câte unul pentru fiecare rinichi.
+? Ce substanță nu apare normal în urină?
++ glucoza
+- ureea
+- apa
+= Prezența ei poate arăta diabet.
+# Reproducerea la om
+@cuvinte sistem reproducător, ovare, testicule, ovul, spermatozoid, fecundație, uter, ciclu menstrual, ovulație, sarcină, contracepție, testosteron, estrogen, progesteron
+## Pe scurt
+Sistemul reproducător produce gameți și hormoni sexuali. Ovarele produc ovule, estrogen și progesteron, iar testiculele produc spermatozoizi și testosteron. Fecundația are loc de obicei în trompa uterină, iar embrionul se dezvoltă în uter.
+## Definiții
+Fecundația este unirea ovulului cu spermatozoidul; rezultă zigotul.
+Ciclul menstrual durează în medie 28 de zile; ovulația are loc de obicei în jurul zilei a 14-a.
+Placenta asigură schimburile dintre mamă și făt.
+Contracepția cuprinde metodele de prevenire a sarcinii; prezervativul protejează și împotriva multor infecții cu transmitere sexuală.
+## Exemplu rezolvat
+Un ciclu de 28 de zile începe pe 1 martie. Ovulația este estimată în jurul zilei a 14-a, adică 14 martie.
+Este doar o estimare: ciclurile variază, de aceea metoda calendarului nu este sigură.
+## Greșeli frecvente
+Sângele mamei nu se amestecă direct cu al fătului.
+Fecundația nu are loc de obicei în uter, ci în trompă.
+## Întrebări
+? Unde are loc de obicei fecundația?
++ în trompa uterină
+- în uter
+- în ovar
+= Zigotul ajunge apoi în uter.
+? Ce hormon produc testiculele?
++ testosteron
+- insulină
+- progesteron
+= Determină și caracterele sexuale secundare.
+? Ce este zigotul?
++ celula rezultată din fecundație
+- un ovul nefecundat
+- placenta
+= Are 46 de cromozomi.
+? Ce rol are placenta?
++ schimburile dintre mamă și făt
+- produce ovule
+- filtrează urina
+= Prin ea trec oxigenul și substanțele hrănitoare.
+? Ce metodă protejează și de infecții cu transmitere sexuală?
++ prezervativul
+- calendarul
+- pilula
+= Pilula previne sarcina, nu infecțiile.

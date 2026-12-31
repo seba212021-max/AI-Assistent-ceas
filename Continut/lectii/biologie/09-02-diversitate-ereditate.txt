@@ -1,0 +1,135 @@
+@materie Biologie
+@clasa IX
+@capitol Diversitatea lumii vii și ereditatea
+# Clasificarea viețuitoarelor
+@cuvinte taxonomie, regn, încrengătură, clasă, ordin, familie, gen, specie, Linné, nomenclatura binară, bacterii, protiste, fungi, plante, animale, virusuri
+## Pe scurt
+Viețuitoarele sunt grupate după asemănări în unități tot mai largi: specie, gen, familie, ordin, clasă, încrengătură, regn. Cele cinci regnuri sunt Monera, Protista, Fungi, Plantae și Animalia. Numele științific are două cuvinte: genul și specia.
+## Definiții
+Taxonomia este știința clasificării viețuitoarelor.
+Specia cuprinde indivizi asemănători care se pot înmulți între ei și dau urmași fertili.
+Nomenclatura binară, introdusă de Carl Linné, folosește numele genului și al speciei, de exemplu Homo sapiens.
+Virusurile sunt entități fără structură celulară, care se înmulțesc numai în celule vii.
+## Exemplu rezolvat
+Încadrăm câinele: regn Animalia, încrengătura Cordate, clasa Mamifere, ordinul Carnivore, familia Canide, genul Canis, specia Canis lupus.
+Câinele domestic este subspecia Canis lupus familiaris.
+## Greșeli frecvente
+Ciupercile nu sunt plante: nu fac fotosinteză și au regnul lor, Fungi.
+Balena este mamifer, nu pește.
+Catârul nu este o specie, pentru că este de regulă steril.
+## Întrebări
+? Care este unitatea de bază a clasificării?
++ specia
+- familia
+- regnul
+= Celelalte unități grupează specii.
+? Din ce regn fac parte bacteriile?
++ Monera
+- Fungi
+- Plantae
+= Sunt organisme procariote.
+? Cine a introdus nomenclatura binară?
+- Darwin
++ Linné
+- Mendel
+= Carl Linné, naturalist suedez din secolul al XVIII-lea.
+? Ce arată primul cuvânt din „Homo sapiens”?
++ genul
+- specia
+- familia
+= Al doilea cuvânt arată specia.
+? De ce virusurile nu sunt celule?
++ nu au citoplasmă și metabolism propriu
+- sunt prea mari
+- nu au material genetic
+= Au material genetic, dar se înmulțesc doar în celule vii.
+# Legile lui Mendel
+@cuvinte ereditate, dominant, recesiv, genotip, fenotip, homozigot, heterozigot, alele, monohibridare, dihibridare, segregare, raport 3:1, 9:3:3:1, mazăre
+## Pe scurt
+Mendel a arătat că însușirile se transmit prin factori ereditari, numiți azi gene, câte unul de la fiecare părinte. Prima lege este legea purității gameților. A doua este legea segregării independente a perechilor de caractere.
+## Definiții
+Genotipul este ansamblul genelor. Fenotipul este ansamblul însușirilor vizibile.
+Alelele sunt variante ale aceleiași gene.
+Homozigot: două alele identice, AA sau aa. Heterozigot: alele diferite, Aa.
+Dominant este caracterul care apare și la heterozigot; recesiv este cel care apare doar la aa.
+Legea purității gameților: un gamet are un singur factor din pereche.
+Legea segregării independente: perechile de caractere se transmit independent una de alta.
+## Exemplu rezolvat
+Încrucișăm două plante heterozigote cu bobul galben, Aa × Aa.
+Gameții: A și a de la fiecare. Urmașii: AA, Aa, Aa, aa.
+Raport genotipic 1:2:1. Raport fenotipic 3 galbene : 1 verde.
+La dihibridare, AaBb × AaBb, raportul fenotipic este 9:3:3:1.
+## Greșeli frecvente
+Dominant nu înseamnă mai frecvent sau mai bun.
+Raportul 3:1 apare la fenotip, nu la genotip.
+Un părinte cu caracterul dominant poate avea copil cu caracterul recesiv, dacă ambii părinți au alela recesivă.
+## Întrebări
+? Ce genotip are un individ heterozigot?
+- AA
++ Aa
+- aa
+= Are două alele diferite.
+? Ce raport fenotipic dă Aa × Aa?
++ 3:1
+- 1:1
+- 9:3:3:1
+= Trei urmași din patru au cel puțin o alelă dominantă.
+? Ce plantă a studiat Mendel?
++ mazărea
+- porumbul
+- trandafirul
+= A urmărit șapte perechi de caractere la mazăre.
+? Când apare un caracter recesiv în fenotip?
++ la homozigotul recesiv
+- la heterozigot
+- mereu
+= La heterozigot este ascuns de cel dominant.
+? Ce raport dă Aa × aa?
++ 1:1
+- 3:1
+- 1:2:1
+= Jumătate Aa, jumătate aa.
+# Ereditatea la om și bolile genetice
+@cuvinte determinarea sexului, XX, XY, hemofilie, daltonism, albinism, sindrom Down, grupe sanguine, mutații, trisomia 21
+## Pe scurt
+Omul are 46 de cromozomi: 44 autozomi și 2 cromozomi ai sexului, XX la femeie și XY la bărbat. Spermatozoidul decide sexul copilului. Bolile genetice apar prin mutații ale genelor sau ale cromozomilor.
+## Definiții
+Mutația este o modificare a materialului genetic.
+Autozomii sunt cromozomii care nu determină sexul; heterozomii sunt X și Y.
+Hemofilia și daltonismul sunt boli recesive legate de cromozomul X.
+Sindromul Down este cauzat de un cromozom 21 în plus (trisomia 21).
+Albinismul este lipsa pigmentului melanină, recesivă, autozomală.
+## Exemplu rezolvat
+Mama este purtătoare de daltonism, tatăl are vedere normală.
+Mama: X normal și X cu gena bolii. Tatăl: X normal și Y.
+Fiicele au vedere normală, jumătate pot fi purtătoare. Fiii au risc de 50% să fie daltoniști, pentru că au un singur X.
+## Greșeli frecvente
+Mama nu decide sexul copilului: ea dă mereu un cromozom X.
+Tatăl nu transmite fiului boli legate de X, pentru că îi dă cromozomul Y.
+Nu toate mutațiile sunt dăunătoare.
+## Întrebări
+? Ce cromozomi ai sexului are bărbatul?
+- XX
++ XY
+- YY
+= Cromozomul Y vine de la tată.
+? Ce cauzează sindromul Down?
++ un cromozom 21 în plus
+- lipsa cromozomului X
+- o infecție
+= Se numește și trisomia 21.
+? De ce este daltonismul mai frecvent la bărbați?
++ au un singur cromozom X
+- au doi cromozomi Y
+- văd mai rar culorile
+= Nu au un al doilea X care să ascundă gena.
+? Câți autozomi are o celulă umană obișnuită?
+- 46
++ 44
+- 22
+= La ei se adaugă cei doi cromozomi ai sexului.
+? Ce este o mutație?
++ o modificare a materialului genetic
+- o boală infecțioasă
+- o vitamină
+= Poate fi neutră, folositoare sau dăunătoare.
