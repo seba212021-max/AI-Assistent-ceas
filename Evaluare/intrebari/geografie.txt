@@ -22,3 +22,4 @@ din ce este format aerul = Atmosfera și clima
 cum calculez distanta pe harta cu scara = Relief, ape și harta
 ce este latitudinea = Relief, ape și harta
 cel mai mare ocean = Relief, ape și harta
+care e capitala mongoliei = Africa, Asia și America: repere

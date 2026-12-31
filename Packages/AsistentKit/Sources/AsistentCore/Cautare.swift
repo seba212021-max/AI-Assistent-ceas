@@ -57,6 +57,7 @@ public final class Cautare {
             let n = df(s)
             guard n > 0 else { continue }
             // prima literă e rar greșită
+            guard x.first == c.first || c.count >= 8 else { continue }
             let v = Double(n) * (x.first == c.first ? 1 : 0.05)
             if v > (bun?.1 ?? 0) { bun = (s, v) }
         }
@@ -107,7 +108,7 @@ public final class Cautare {
             let forme = Text.variante(w)
             guard vazute.insert(forme[0]).inserted else { continue }
             var cu = forme.map { ($0, df($0)) }
-            if !cu.contains(where: { $0.1 > 0 }), rude(forme[0], forme).isEmpty, let c = corecteaza(forme[0]) { cu = [(c, df(c))]; corecturi[w] = c }
+            if !cu.contains(where: { $0.1 > 0 }), !forme.contains(where: { fundal[$0] != nil }), rude(forme[0], forme).isEmpty, let c = corecteaza(forme[0]) { cu = [(c, df(c))]; corecturi[w] = c }
             let total = cu.reduce(0) { $0 + $1.1 }
             if (Text.momente.contains(w) && !scriere) || zile.contains(w) || parere && ["bun", "buna", "buni", "bune"].contains(w) { r.append(Termen(forme: ["\u{1}"], idf: 0.75 * log(1 + n), df: 0, original: w)); continue }
             let ru = rude(forme[0], forme) + (Text.sinonime[forme[0]] ?? []).filter { !forme.contains($0) }.map { ($0, df($0)) }.filter { $0.1 > 0 }
