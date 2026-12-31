@@ -27,7 +27,7 @@ Notarea este automată, deci aproximativă. Gramatica nu are notă separată: am
 | Qwen3 0.6B, IQ2_M | Apache 2.0 | 332 MB | 29% | 64% | 19% | 0 din 20 | 171 MB | 10 |
 | LFM2.5 350M, Q4_K_M | LFM 1.0 | 229 MB | 25% | 51% | 14% | 0 din 20 | 42 MB | 17 |
 | Falcon H1 0.5B, Q3_K_M | Falcon | 253 MB | 37% | 17% | 10% | 0 din 20 | 74 MB | 15 |
-| Qwen3.5 0.8B, IQ2_M | Apache 2.0 | 372 MB | @Q35@ |
+| Qwen3.5 0.8B, IQ2_M | Apache 2.0 | 372 MB | 37% | 3% | 2% | **9 din 20** | 136 MB | 7 |
 | *Fără model: propozițiile potrivite din lecție* | - | 0 | 97% | prin definiție | **96%** | - | 0 | instantaneu |
 
 Viteza este orientativă: trei procese rulau deodată. LFM2.5 230M a răspuns în engleză la 30% dintre întrebări.
@@ -46,8 +46,9 @@ Aplicația arată formularea modelului doar dacă tot ce spune se regăsește î
 | Qwen3 0.6B | 67 | 33 (49%) | 65 | 5 din 20 |
 | LFM2.5 350M | 58 | 28 (48%) | 58 | 6 din 20 |
 | Falcon H1 0.5B | 37 | 23 (62%) | 35 | 2 din 20 |
+| Qwen3.5 0.8B | 14 | 9 | 14 | 0 din 20 |
 
-Niciun model nu recunoaște că pasajul nu răspunde. De aceea refuzul îl decide căutarea, nu modelul.
+Doar Qwen3.5 recunoaște uneori că pasajul nu răspunde, dar comprimat la 2 biți inventează în aproape toate celelalte răspunsuri. De aceea refuzul îl decide căutarea, nu modelul.
 
 ## Mostre
 

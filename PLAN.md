@@ -21,7 +21,7 @@ Repo de referință: [`joc-dungeon`](https://github.com/seba212021-max/joc-dunge
 3. **Descărcări și actualizări**: reluare, SHA-256, instalare atomică, workflow la 5 zile.
 4. **Interfața**: orbul, chat, răsfoire, quiz, flashcarduri, istoric, favorite.
 5. **Conținut pe loturi**: IX-XII, apoi V-VIII, apoi facultate; legislație; Wikipedia.
-6. **Optimizare** și experimentul vocal.
+6. **Optimizare** și experimentul vocal (făcut, nu a trecut: `Evaluare/voce/RAPORT.md`).
 
 Starea reală a conținutului e în `COVERAGE.md`, iar ce se poate verifica doar pe ceas, în `TESTE_PE_CEAS.md`.
 
