@@ -1,0 +1,179 @@
+@materie Logică
+@clasa IX
+@capitol Termeni, definiție, clasificare
+# Termenii logici
+@cuvinte noțiune, intensiune, extensiune, sferă, conținut, termen vag, termen vid, general, singular
+## Pe scurt
+Un termen este un cuvânt sau un grup de cuvinte care numește ceva și poate fi subiect sau predicat într-o propoziție. El are intensiune, adică proprietățile, și extensiune, adică obiectele la care se referă. Când adăugăm proprietăți, extensiunea de obicei scade.
+## Definiții
+Termenul este unitatea logică exprimată printr-un cuvânt sau o expresie care se referă la unul sau mai multe obiecte.
+Intensiunea unui termen este ansamblul proprietăților pe care le exprimă.
+Extensiunea unui termen este mulțimea obiectelor la care se aplică.
+Termenul vid nu are niciun obiect în extensiune, de exemplu „pătrat rotund”.
+Termenul vag nu are limite precise, de exemplu „om înalt”.
+## Exemplu rezolvat
+Comparăm „triunghi” și „triunghi isoscel”.
+Intensiune: „triunghi isoscel” are în plus proprietatea „are două laturi egale”.
+Extensiune: toate triunghiurile isoscele sunt triunghiuri, dar nu și invers, deci extensiunea este mai mică.
+Aceasta este legea raportului invers: intensiune mai mare, extensiune mai mică.
+## Greșeli frecvente
+Inversarea noțiunilor: intensiunea se referă la proprietăți, extensiunea la obiecte.
+Un termen vid nu este lipsit de sens: „inorog” are intensiune, dar nu are obiecte reale.
+Termenul singular se referă la un singur obiect, de exemplu „Dunărea”.
+## Întrebări
+? Ce este extensiunea unui termen?
+- proprietățile lui
++ mulțimea obiectelor la care se referă
+- numărul de litere
+= Proprietățile formează intensiunea.
+? Care termen este vid?
+- oraș
++ cerc pătrat
+- planetă
+= Niciun obiect nu poate fi și cerc, și pătrat.
+? Ce se întâmplă cu extensiunea când adăugăm o proprietate?
++ scade sau rămâne la fel
+- crește mereu
+- devine infinită
+= Mai multe condiții lasă de obicei mai puține obiecte.
+? Ce fel de termen este „om tânăr”?
+- vid
++ vag
+- singular
+= Nu există o limită precisă între tânăr și netânăr.
+? Care termen este singular?
++ capitala României
+- capitală
+- oraș european
+= Se referă la un singur obiect, București.
+# Raporturi între termeni
+@cuvinte identitate, ordonare, încrucișare, contradicție, contrarietate, gen, specie, concordanță, opoziție, cercuri Euler
+## Pe scurt
+Doi termeni pot fi în raport de concordanță, când au obiecte comune, sau de opoziție, când nu au. Concordanța înseamnă identitate, ordonare sau încrucișare. Opoziția înseamnă contradicție sau contrarietate.
+## Definiții
+Identitatea: termenii au exact aceeași extensiune, de exemplu „triunghi echilateral” și „triunghi echiunghiular”.
+Ordonarea: extensiunea unuia este inclusă în a celuilalt; termenul mai larg este genul, cel mai restrâns este specia.
+Încrucișarea: termenii au și obiecte comune, și obiecte diferite, de exemplu „elev” și „sportiv”.
+Contradicția: nu au obiecte comune și împreună acoperă tot universul discuției, de exemplu „par” și „impar” la numere întregi.
+Contrarietatea: nu au obiecte comune, dar nu acoperă tot, de exemplu „alb” și „negru”.
+## Exemplu rezolvat
+Stabilim raportul dintre „pisică” și „mamifer”.
+Orice pisică este mamifer, dar nu orice mamifer este pisică.
+Extensiunea lui „pisică” este inclusă în extensiunea lui „mamifer”: raport de ordonare. „Mamifer” este gen, „pisică” este specie.
+## Greșeli frecvente
+Confundarea contradicției cu contrarietatea: la contrarietate există și o a treia posibilitate.
+Confundarea părții cu specia: „roată” nu este specie a lui „mașină”, ci parte a ei.
+## Întrebări
+? În ce raport sunt „elev” și „sportiv”?
+- identitate
++ încrucișare
+- contradicție
+= Unii elevi sunt sportivi, alții nu, iar unii sportivi nu sunt elevi.
+? În ce raport sunt „par” și „impar” pentru numerele întregi?
++ contradicție
+- contrarietate
+- ordonare
+= Orice număr întreg este fie par, fie impar.
+? În ce raport sunt „roșu” și „verde”?
+- contradicție
++ contrarietate
+- încrucișare
+= Un obiect poate să nu fie nici roșu, nici verde.
+? Care este genul în perechea „trandafir” și „floare”?
+- trandafir
++ floare
+- niciunul
+= Genul are extensiunea mai mare.
+? Când sunt doi termeni identici din punct de vedere logic?
++ când au aceeași extensiune
+- când încep cu aceeași literă
+- când au un obiect comun
+= Identitatea se referă la aceleași obiecte.
+# Definiția
+@cuvinte definit, definitor, gen proxim, diferență specifică, definiție circulară, reguli de definire, definirea
+## Pe scurt
+Definiția precizează înțelesul unui termen. Ea are trei părți: definitul, definitorul și relația de definire. Cea mai cunoscută formă este definiția prin gen proxim și diferență specifică.
+## Definiții
+Definitul (A) este termenul de lămurit.
+Definitorul (B) este expresia prin care lămurim.
+Relația de definire leagă cele două părți și se notează „=df”.
+Genul proxim este clasa cea mai apropiată care cuprinde definitul, iar diferența specifică este proprietatea care îl deosebește de celelalte specii.
+Regulile definirii: să fie adecvată (nici prea largă, nici prea îngustă), să nu fie circulară, să fie afirmativă când se poate, să fie clară și precisă.
+## Exemplu rezolvat
+„Pătratul este dreptunghiul cu toate laturile egale.”
+Definit: pătratul. Gen proxim: dreptunghi. Diferență specifică: are toate laturile egale.
+Verificare: orice pătrat îndeplinește condiția și nimic altceva nu o îndeplinește, deci definiția este adecvată.
+## Greșeli frecvente
+Definiția prea largă: „Pasărea este un animal care zboară” cuprinde și liliacul.
+Definiția prea îngustă: aceeași definiție lasă afară struțul.
+Definiția circulară: „Logica este știința gândirii logice.”
+Definiția negativă: „Pisica este un animal care nu este câine.”
+## Întrebări
+? Ce este definitorul?
+- termenul de definit
++ expresia prin care definim
+- autorul definiției
+= Termenul de lămurit se numește definit.
+? Ce greșeală are „Bunătatea este însușirea omului bun”?
++ este circulară
+- este prea largă
+- este negativă
+= Definitorul folosește chiar termenul definit.
+? Care este genul proxim în „Triunghiul este poligonul cu trei laturi”?
+- trei laturi
++ poligon
+- triunghi
+= „Cu trei laturi” este diferența specifică.
+? Ce greșeală are „Mamiferul este un animal cu patru picioare”?
+- este circulară
++ nu este adecvată
+- este negativă
+= Balena este mamifer fără patru picioare, iar șopârla are patru picioare și nu este mamifer.
+? Câte componente are o definiție?
+- două
++ trei
+- cinci
+= Definit, definitor și relația de definire.
+# Clasificarea
+@cuvinte criteriu, clase, diviziune, împărțire, dihotomică, reguli de clasificare
+## Pe scurt
+Clasificarea grupează obiecte în clase după asemănări și deosebiri, pe baza unui criteriu. O clasificare corectă cuprinde toate obiectele, nu pune un obiect în două clase și folosește un singur criteriu pe fiecare treaptă.
+## Definiții
+Clasificarea este operația prin care obiectele sunt grupate în clase după un criteriu.
+Obiectele clasificării sunt elementele grupate.
+Criteriul este proprietatea după care facem gruparea.
+Regulile: să fie completă, clasele să fie disjuncte, criteriul să fie unic pe fiecare treaptă, clasele să fie omogene.
+## Exemplu rezolvat
+Clasificăm triunghiurile după laturi: echilaterale, isoscele care nu sunt echilaterale, oarecare.
+Completă: orice triunghi intră undeva. Disjunctă: niciunul nu intră în două clase. Criteriu unic: egalitatea laturilor.
+Dacă am spune „echilaterale, dreptunghice, oarecare”, am amesteca două criterii, laturile și unghiurile.
+## Greșeli frecvente
+Amestecarea criteriilor: „cărți scumpe, cărți noi, romane”.
+Omiterea unor obiecte.
+Clase care se suprapun.
+## Întrebări
+? Ce este criteriul unei clasificări?
++ proprietatea după care grupăm
+- numărul claselor
+- lista obiectelor
+= Toate clasele de pe aceeași treaptă folosesc același criteriu.
+? Ce greșeală are „oameni: tineri, bătrâni, sportivi”?
+- nu are obiecte
++ amestecă criteriile
+- este prea lungă
+= Vârsta și practicarea sportului sunt criterii diferite.
+? Când este completă o clasificare?
++ când fiecare obiect intră într-o clasă
+- când are cel puțin zece clase
+- când are un titlu
+= Niciun obiect nu trebuie să rămână pe dinafară.
+? Ce înseamnă că două clase sunt disjuncte?
++ nu au obiecte comune
+- au același nume
+- sunt egale
+= Un obiect nu poate fi în ambele.
+? Ce este o clasificare dihotomică?
+- una cu zece clase
++ una cu două clase la fiecare pas
+- una greșită
+= De exemplu: numere pare și numere impare.

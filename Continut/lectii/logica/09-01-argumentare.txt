@@ -1,0 +1,133 @@
+@materie Logică
+@clasa IX
+@capitol Argumentare și comunicare
+# Ce studiază logica
+@cuvinte corectitudine, gândire, raționament, formă logică, obiectul logicii, Aristotel, întemeiat, fondator
+## Pe scurt
+Logica studiază formele și regulile gândirii corecte. Ea nu spune dacă o afirmație despre lume este adevărată, ci dacă o concluzie decurge corect din premise. Întemeietorul ei este considerat Aristotel.
+## Definiții
+Logica este știința care studiază raționamentele și condițiile în care ele sunt corecte.
+Forma logică este structura unui raționament, fără conținutul lui concret.
+Un raționament este valid dacă, atunci când premisele sunt adevărate, concluzia este obligatoriu adevărată.
+## Exemplu rezolvat
+Toți oamenii sunt muritori. Socrate este om. Deci Socrate este muritor.
+Forma este: Toți M sunt P. S este M. Deci S este P.
+Dacă schimbăm termenii, forma rămâne corectă: Toate păsările au pene. Vrabia este pasăre. Deci vrabia are pene.
+## Greșeli frecvente
+Confundarea adevărului cu validitatea: adevărul se spune despre propoziții, validitatea despre raționamente.
+Un raționament valid poate avea premise false și concluzie falsă.
+O concluzie adevărată nu dovedește că raționamentul este valid.
+## Întrebări
+? Ce studiază logica?
++ regulile gândirii corecte
+- emoțiile
+- originea limbilor
+= Logica se ocupă de forma raționamentelor și de corectitudinea lor.
+? Despre ce se spune că este valid?
+- despre un cuvânt
++ despre un raționament
+- despre o propoziție
+= Propozițiile sunt adevărate sau false; raționamentele sunt valide sau nevalide.
+? Cine este considerat întemeietorul logicii?
+- Platon
++ Aristotel
+- Descartes
+= Aristotel a făcut prima teorie sistematică a silogismului.
+? Poate un raționament valid să aibă o premisă falsă?
++ da
+- nu
+- doar dacă are o singură premisă
+= Validitatea depinde de formă, nu de adevărul premiselor.
+? Ce este forma logică?
+- subiectul discuției
++ structura raționamentului, fără conținut
+- numărul de cuvinte
+= Aceeași formă poate avea conținuturi diferite.
+# Argumentul și structura lui
+@cuvinte premisă, premise, concluzie, teză, indicatori, argumentare
+## Pe scurt
+Un argument este format din premise și o concluzie. Premisele sunt motivele aduse, iar concluzia este ideea susținută. Cuvinte ca „deoarece” anunță o premisă, iar „deci” anunță concluzia.
+## Definiții
+Argumentul este un ansamblu de propoziții în care unele, numite premise, sunt aduse în sprijinul alteia, numită concluzie.
+Premisa este propoziția care oferă un temei.
+Concluzia este propoziția susținută de premise.
+Indicatorii de premisă sunt: deoarece, pentru că, întrucât, având în vedere că.
+Indicatorii de concluzie sunt: deci, prin urmare, așadar, în concluzie, rezultă că.
+## Exemplu rezolvat
+„Ar trebui să luăm umbrela, pentru că norii sunt negri și prognoza anunță ploaie.”
+Concluzia: ar trebui să luăm umbrela.
+Premisa 1: norii sunt negri. Premisa 2: prognoza anunță ploaie.
+Indicatorul „pentru că” arată unde încep premisele. Concluzia este aici prima, nu ultima.
+## Greșeli frecvente
+Credința că ultima propoziție este mereu concluzia.
+Confundarea argumentului cu explicația: explicația spune de ce s-a întâmplat ceva acceptat deja, argumentul convinge că ceva este adevărat.
+O simplă înșiruire de afirmații, fără legătură de susținere, nu este un argument.
+## Întrebări
+? Din ce este format un argument?
++ din premise și concluzie
+- din întrebări și răspunsuri
+- din definiții și exemple
+= Premisele susțin concluzia.
+? Ce anunță cuvântul „deoarece”?
++ o premisă
+- o concluzie
+- o definiție
+= După „deoarece” urmează motivul.
+? Care este un indicator de concluzie?
+- întrucât
++ prin urmare
+- fiindcă
+= „Prin urmare” introduce ideea susținută.
+? Unde poate apărea concluzia într-un argument?
+- doar la sfârșit
+- doar la început
++ oriunde
+= Ordinea propozițiilor nu decide rolul lor.
+? „Pământul este rotund. Afară plouă.” Este un argument?
+- da
++ nu
+- da, dar fals
+= Niciuna dintre propoziții nu o susține pe cealaltă.
+# Comunicarea și argumentarea
+@cuvinte emițător, receptor, mesaj, cod, canal, context, persuasiune, manipulare, situația de argumentare
+## Pe scurt
+Argumentarea este o formă de comunicare prin care încercăm să convingem pe cineva cu motive. Ea are un emițător, un receptor și un mesaj. Convingerea prin argumente se deosebește de manipulare, care ascunde intenția sau folosește trucuri.
+## Definiții
+Comunicarea este transmiterea unui mesaj de la un emițător la un receptor, printr-un canal și cu ajutorul unui cod comun, într-un context.
+Argumentarea este activitatea prin care cineva aduce temeiuri ca să convingă un auditoriu de o teză.
+Persuasiunea este influențarea convingerilor cuiva; poate folosi argumente sau emoții.
+Manipularea este influențarea cuiva fără ca el să își dea seama, în interesul celui care manipulează.
+## Exemplu rezolvat
+Un elev cere profesorului mutarea testului: „Avem deja două teste în aceeași zi, iar regulamentul permite unul singur.”
+Emițător: elevul. Receptor: profesorul. Teza: testul trebuie mutat. Temeiuri: numărul testelor și regulamentul.
+Dacă elevul ar spune „Toată lumea v-ar urî altfel”, ar face presiune emoțională, nu ar argumenta.
+## Greșeli frecvente
+Ignorarea auditoriului: un argument bun pentru un specialist poate fi neclar pentru un începător.
+Confundarea persuasiunii cu manipularea: persuasiunea poate fi onestă.
+Tonul ridicat nu înlocuiește temeiurile.
+## Întrebări
+? Cine transmite mesajul într-o comunicare?
++ emițătorul
+- receptorul
+- canalul
+= Receptorul este cel care primește mesajul.
+? Ce este codul în comunicare?
+- locul discuției
++ sistemul de semne comun, de exemplu limba
+- vocea vorbitorului
+= Fără un cod comun mesajul nu se înțelege.
+? Ce are specific argumentarea?
+- folosește doar emoții
++ aduce temeiuri pentru o teză
+- evită concluziile
+= Scopul este să convingă prin motive.
+? Ce este manipularea?
++ influențare ascunsă, în interesul celui care o face
+- orice discuție
+- o demonstrație
+= Cel manipulat nu își dă seama de intenție.
+? Ce este auditoriul?
++ cei cărora li se adresează argumentarea
+- premisele
+- subiectul discuției
+= Argumentarea se adaptează auditoriului.

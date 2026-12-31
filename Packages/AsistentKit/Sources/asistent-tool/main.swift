@@ -60,7 +60,7 @@ do {
             case .calcul(let x): bun = k[3] == "=" + x.rezultat.replacingOccurrences(of: "\u{202F}", with: " "); prima = bun; detaliu = "calcul \(x.rezultat)"
             case .necunoscut(let ap, _): bun = k[3] == "-"; prima = bun; detaliu = "nu știu; apropiate: " + ap.prefix(2).map(\.titlu).joined(separator: " / ")
             case .gasit(let g, _):
-                let tinte = k[3].split(separator: "|").map { Text.faraDiacritice(String($0)) }
+                let tinte = k[3].split(separator: "|").map { Text.faraDiacritice($0.trimmingCharacters(in: .whitespaces)) }
                 let i = g.gasite.prefix(5).firstIndex { x in tinte.contains { Text.faraDiacritice(x.pasaj.fisa.titlu) == $0 } }
                 bun = i != nil; prima = i == 0; detaliu = g.gasite.prefix(3).map { "\($0.pasaj.fisa.titlu) (\(String(format: "%.2f", $0.scor)))" }.joined(separator: " / ")
             }

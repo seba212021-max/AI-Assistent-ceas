@@ -1,0 +1,139 @@
+@materie Logică
+@clasa IX
+@capitol Propoziții compuse și inferențe
+# Propozițiile compuse și operatorii logici
+@cuvinte conjuncție, disjuncție, implicație, echivalență, negație, tabel de adevăr, funcții de adevăr, conectori logici
+## Pe scurt
+Propozițiile simple se leagă prin operatori logici: negația, conjuncția, disjuncția, implicația și echivalența. Valoarea propoziției compuse se află din valorile componentelor, cu un tabel de adevăr.
+## Definiții
+Negația ~p este adevărată când p este falsă.
+Conjuncția p & q („și”) este adevărată doar când ambele sunt adevărate.
+Disjuncția neexclusivă p ∨ q („sau”) este falsă doar când ambele sunt false.
+Disjuncția exclusivă p w q („ori, ori”) este adevărată când exact una este adevărată.
+Implicația p → q („dacă, atunci”) este falsă doar când p este adevărată și q falsă.
+Echivalența p ≡ q este adevărată când p și q au aceeași valoare.
+## Formule
+De Morgan: ~(p & q) ≡ (~p ∨ ~q)
+De Morgan: ~(p ∨ q) ≡ (~p & ~q)
+Implicația: (p → q) ≡ (~p ∨ q)
+Contrapoziția: (p → q) ≡ (~q → ~p)
+## Exemplu rezolvat
+„Dacă plouă, atunci iau umbrela.” Când este falsă?
+p = plouă, q = iau umbrela.
+p adevărată și q falsă: plouă, dar nu iau umbrela. Doar atunci promisiunea este încălcată.
+Dacă nu plouă, implicația este adevărată, indiferent ce fac.
+## Greșeli frecvente
+Negarea conjuncției cu altă conjuncție: negația lui „p și q” este „nu p sau nu q”.
+Inversarea implicației: din „dacă p, atunci q” nu rezultă „dacă q, atunci p”.
+## Întrebări
+? Când este adevărată conjuncția p & q?
++ când ambele sunt adevărate
+- când cel puțin una este adevărată
+- când ambele sunt false
+= Este suficientă o componentă falsă ca să fie falsă.
+? Când este falsă implicația p → q?
+- p falsă, q adevărată
++ p adevărată, q falsă
+- p falsă, q falsă
+= În celelalte trei cazuri este adevărată.
+? Cu ce este echivalentă ~(p & q)?
+- ~p & ~q
++ ~p ∨ ~q
+- p ∨ q
+= Este legea lui De Morgan.
+? Care este contrapoziția lui „Dacă este pătrat, atunci are patru laturi”?
++ Dacă nu are patru laturi, atunci nu este pătrat
+- Dacă are patru laturi, atunci este pătrat
+- Dacă nu este pătrat, atunci nu are patru laturi
+= p → q este echivalentă cu ~q → ~p.
+? Când este falsă disjuncția neexclusivă p ∨ q?
+- când una este falsă
++ când ambele sunt false
+- niciodată
+= Este de ajuns o componentă adevărată.
+# Modus ponens și modus tollens
+@cuvinte inferențe ipotetico-categorice, inferențe disjunctive, afirmarea consecventului, negarea antecedentului, tollendo ponens, dilema
+## Pe scurt
+Din „dacă p, atunci q” și p rezultă q: modus ponens. Din „dacă p, atunci q” și non-q rezultă non-p: modus tollens. Celelalte două combinații, afirmarea consecventului și negarea antecedentului, sunt nevalide.
+## Definiții
+Antecedentul este p, iar consecventul este q în implicația p → q.
+Modus ponendo ponens: p → q, p, deci q.
+Modus tollendo tollens: p → q, ~q, deci ~p.
+Modus tollendo ponens: p ∨ q, ~p, deci q.
+Modus ponendo tollens: p w q, p, deci ~q.
+## Exemplu rezolvat
+„Dacă are febră, atunci este bolnav. Nu este bolnav.”
+Avem p → q și ~q, deci ~p: nu are febră. Este modus tollens, valid.
+„Dacă are febră, atunci este bolnav. Este bolnav. Deci are febră.” Este afirmarea consecventului, nevalidă: poate fi bolnav fără febră.
+## Greșeli frecvente
+Afirmarea consecventului: din p → q și q nu rezultă p.
+Negarea antecedentului: din p → q și ~p nu rezultă ~q.
+La „sau” neexclusiv, din p nu rezultă ~q.
+## Întrebări
+? Ce formă are modus ponens?
++ p → q, p, deci q
+- p → q, q, deci p
+- p → q, ~p, deci ~q
+= Se afirmă antecedentul și se obține consecventul.
+? Ce rezultă din „Dacă plouă, strada este udă” și „Strada nu este udă”?
++ nu plouă
+- plouă
+- nimic
+= Este modus tollens.
+? Ce rezultă din „Dacă plouă, strada este udă” și „Strada este udă”?
+- plouă
+- nu plouă
++ nimic sigur
+= Strada poate fi udă din alt motiv.
+? p ∨ q este adevărată și p este falsă. Ce rezultă?
++ q
+- ~q
+- nimic
+= Este modus tollendo ponens.
+? Cum se numește p în „dacă p, atunci q”?
++ antecedent
+- consecvent
+- mediu
+= q este consecventul.
+# Inducția
+@cuvinte raționament inductiv, inducție completă, inducție incompletă, analogie, generalizare, probabil, deducție
+## Pe scurt
+Deducția duce de la premise la o concluzie sigură, dacă premisele sunt adevărate. Inducția duce la o concluzie doar probabilă, de obicei o generalizare făcută din câteva cazuri. Inducția completă, în care verificăm toate cazurile, dă o concluzie sigură.
+## Definiții
+Raționamentul inductiv este cel în care premisele susțin concluzia doar cu un grad de probabilitate.
+Inducția completă examinează toate elementele unei clase finite.
+Inducția incompletă examinează doar o parte și generalizează.
+Analogia trece de la asemănări cunoscute între două obiecte la o altă asemănare probabilă.
+## Exemplu rezolvat
+Verificăm lunile anului: fiecare are cel puțin 28 de zile. Concluzia „Toate lunile au cel puțin 28 de zile” este sigură: inducție completă, 12 cazuri din 12.
+Am văzut 100 de lebede albe. Concluzia „Toate lebedele sunt albe” este doar probabilă și este chiar falsă: există lebede negre în Australia.
+## Greșeli frecvente
+Generalizarea pripită: din două cazuri tragem concluzii despre toate.
+Eșantionul nereprezentativ: întrebăm doar prietenii.
+Confundarea inducției matematice, care este o metodă deductivă, cu inducția obișnuită.
+## Întrebări
+? Ce fel de concluzie dă inducția incompletă?
+- sigură
++ probabilă
+- mereu falsă
+= Un singur contraexemplu o poate infirma.
+? Când este completă inducția?
++ când sunt verificate toate cazurile
+- când are zece premise
+- când concluzia este adevărată
+= Este posibilă doar la clase finite.
+? Ce este analogia?
++ trecerea de la asemănări cunoscute la una probabilă
+- o clasificare
+- un silogism
+= Concluzia prin analogie nu este sigură.
+? Ce greșeală este în „Doi vecini fumează, deci toți vecinii fumează”?
+- argument circular
++ generalizare pripită
+- mediu nedistribuit
+= Numărul cazurilor este prea mic.
+? Care raționament oferă concluzie sigură din premise adevărate?
++ deducția validă
+- inducția incompletă
+- analogia
+= Aceasta este deosebirea dintre deducție și inducție.

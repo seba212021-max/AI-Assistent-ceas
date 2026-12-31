@@ -1,0 +1,188 @@
+@materie Logică
+@clasa IX
+@capitol Propoziții categorice și raționamente
+# Propozițiile categorice
+@cuvinte universală afirmativă, universală negativă, particulară, SaP, SeP, SiP, SoP, cantitate, calitate, subiect logic, predicat logic, distribuit
+## Pe scurt
+O propoziție categorică afirmă sau neagă ceva despre un subiect. Sunt patru tipuri: universală afirmativă (SaP), universală negativă (SeP), particulară afirmativă (SiP) și particulară negativă (SoP).
+## Definiții
+Propoziția categorică exprimă un raport între doi termeni: subiectul logic S și predicatul logic P.
+Universală afirmativă, SaP: Toți S sunt P.
+Universală negativă, SeP: Niciun S nu este P.
+Particulară afirmativă, SiP: Unii S sunt P.
+Particulară negativă, SoP: Unii S nu sunt P.
+Un termen este distribuit când propoziția se referă la toată extensiunea lui. Subiectul este distribuit în universale, iar predicatul în negative.
+## Exemplu rezolvat
+„Unele păsări nu zboară.”
+Subiect logic: păsări. Predicat logic: ființe care zboară.
+Cantitatea: particulară. Calitatea: negativă. Formula: SoP.
+Este distribuit doar predicatul.
+## Greșeli frecvente
+„Unii” nu înseamnă „doar unii”: în logică înseamnă „cel puțin unul”.
+„Nu toți S sunt P” este SoP, nu SeP.
+Subiectul logic nu este același lucru cu subiectul gramatical.
+## Întrebări
+? Ce tip este „Niciun pește nu este mamifer”?
+- SaP
++ SeP
+- SoP
+= Se referă la toți peștii și neagă, deci este universală negativă.
+? Cum se notează „Unii S sunt P”?
+- SaP
++ SiP
+- SoP
+= Este particulară afirmativă.
+? În ce propoziții este distribuit predicatul?
++ în cele negative
+- în cele universale
+- în toate
+= În SeP și SoP predicatul este distribuit.
+? Ce tip este „Nu toți elevii sunt atenți”?
+- SeP
++ SoP
+- SiP
+= Înseamnă că unii elevi nu sunt atenți.
+? Ce înseamnă „unii” în logică?
++ cel puțin unul, poate chiar toți
+- exact jumătate
+- doar câțiva, nu toți
+= De aceea SiP nu exclude SaP.
+# Pătratul logic
+@cuvinte contradicție, contrarietate, subcontrarietate, subalternare, pătratul lui Boethius, raporturi între propoziții
+## Pe scurt
+Pătratul logic arată raporturile dintre SaP, SeP, SiP și SoP cu același subiect și predicat. Contradictoriile au mereu valori opuse. Dintr-o universală adevărată rezultă particulara de aceeași calitate.
+## Definiții
+Contradicția: a cu o, e cu i. Nu pot fi nici ambele adevărate, nici ambele false.
+Contrarietatea: a cu e. Nu pot fi ambele adevărate, dar pot fi ambele false.
+Subcontrarietatea: i cu o. Nu pot fi ambele false, dar pot fi ambele adevărate.
+Subalternarea: de la a la i și de la e la o. Dacă universala este adevărată, particulara este adevărată; dacă particulara este falsă, universala este falsă.
+## Exemplu rezolvat
+Știm că SaP „Toți elevii au promovat” este falsă.
+Contradictoria SoP „Unii elevi nu au promovat” este adevărată.
+Contrara SeP „Niciun elev nu a promovat” este nedeterminată: poate fi adevărată sau falsă.
+Subalterna SiP este tot nedeterminată.
+## Greșeli frecvente
+Negarea lui „Toți” cu „Niciunul”: negația corectă este „Unii nu”.
+Din falsitatea universalei nu rezultă nimic sigur despre particulară.
+## Întrebări
+? Care este contradictoria lui „Toți S sunt P”?
+- Niciun S nu este P
++ Unii S nu sunt P
+- Unii S sunt P
+= a și o au mereu valori de adevăr opuse.
+? SaP este adevărată. Ce este SeP?
+- adevărată
++ falsă
+- nedeterminată
+= Contrarele nu pot fi ambele adevărate.
+? SiP este falsă. Ce este SaP?
++ falsă
+- adevărată
+- nedeterminată
+= Dacă nici măcar unii nu sunt, atunci nu sunt toți.
+? Pot fi ambele adevărate „Unii S sunt P” și „Unii S nu sunt P”?
++ da
+- nu
+- doar dacă S este vid
+= Sunt subcontrare.
+? SaP este falsă. Ce știm despre SeP?
+- este adevărată
+- este falsă
++ nimic sigur
+= Contrarele pot fi ambele false.
+# Conversiunea și obversiunea
+@cuvinte raționamente imediate, conversă, obversă, inferențe imediate, conversiune prin accident, contrapoziție
+## Pe scurt
+Raționamentele imediate scot o concluzie dintr-o singură premisă. Conversiunea inversează subiectul și predicatul. Obversiunea schimbă calitatea propoziției și neagă predicatul.
+## Definiții
+Conversiunea: S devine predicat și P devine subiect, fără ca un termen nedistribuit în premisă să apară distribuit în concluzie.
+Obversiunea: propoziția afirmativă devine negativă sau invers, iar predicatul este înlocuit cu contradictoriul lui.
+## Formule
+Conversiunea lui SeP: PeS
+Conversiunea lui SiP: PiS
+Conversiunea lui SaP: PiS (prin accident)
+SoP nu are conversă validă
+Obversiunea lui SaP: Se(non-P)
+Obversiunea lui SeP: Sa(non-P)
+Obversiunea lui SiP: So(non-P)
+Obversiunea lui SoP: Si(non-P)
+## Exemplu rezolvat
+Premisa: „Toți câinii sunt mamifere” (SaP).
+Conversa corectă: „Unele mamifere sunt câini” (PiS).
+Obversa: „Niciun câine nu este non-mamifer” (Se non-P).
+## Greșeli frecvente
+Conversiunea simplă a lui SaP: din „Toți câinii sunt mamifere” nu rezultă „Toate mamiferele sunt câini”.
+Conversiunea lui SoP: din „Unele animale nu sunt câini” nu rezultă „Unii câini nu sunt animale”.
+La obversiune nu se inversează termenii.
+## Întrebări
+? Care este conversa lui „Niciun S nu este P”?
++ Niciun P nu este S
+- Unii S sunt P
+- Toți P sunt S
+= SeP se convertește simplu în PeS.
+? Care este conversa validă a lui „Toți S sunt P”?
+- Toți P sunt S
++ Unii P sunt S
+- Niciun P nu este S
+= P nu este distribuit în premisă, deci nu poate fi distribuit în concluzie.
+? Care propoziție nu are conversă validă?
+- SeP
+- SiP
++ SoP
+= S ar deveni distribuit fără să fie distribuit în premisă.
+? Care este obversa lui „Toți S sunt P”?
++ Niciun S nu este non-P
+- Unii S sunt P
+- Toți P sunt S
+= Se schimbă calitatea și se neagă predicatul.
+? Câte premise are un raționament imediat?
++ una
+- două
+- trei
+= De aceea se numește imediat: fără termen de mijloc.
+# Silogismul
+@cuvinte termen mediu, termen major, termen minor, figuri silogistice, moduri, Barbara, legile silogismului, premisa majoră, premisa minoră
+## Pe scurt
+Silogismul este un raționament cu două premise și o concluzie, în care apar exact trei termeni. Termenul mediu leagă premisele și nu apare în concluzie. Modul cel mai cunoscut este Barbara: MaP, SaM, deci SaP.
+## Definiții
+Termenul minor S este subiectul concluziei.
+Termenul major P este predicatul concluziei.
+Termenul mediu M apare în ambele premise și lipsește din concluzie.
+Premisa majoră conține P, premisa minoră conține S.
+Figura silogistică este dată de poziția termenului mediu. Există patru figuri.
+Legile generale: exact trei termeni; M distribuit cel puțin o dată; un termen distribuit în concluzie trebuie distribuit în premisă; din două negative nu rezultă nimic; din două afirmative nu rezultă o negativă; din două particulare nu rezultă nimic; concluzia urmează partea mai slabă, adică particulara și negativa.
+## Exemplu rezolvat
+Toate metalele conduc curentul. Cuprul este metal. Deci cuprul conduce curentul.
+S = cupru, P = conduc curentul, M = metal.
+M este subiect în majoră și predicat în minoră, deci figura I.
+M este distribuit în majoră. Silogismul este valid, modul Barbara (aaa-1).
+## Greșeli frecvente
+Mediul nedistribuit: „Toate pisicile sunt mamifere. Toți câinii sunt mamifere. Deci toți câinii sunt pisici.”
+Patru termeni: un cuvânt folosit cu două înțelesuri.
+Concluzie universală din premisă particulară.
+## Întrebări
+? Câți termeni are un silogism corect?
+- doi
++ trei
+- patru
+= Minorul, majorul și mediul.
+? Care termen nu apare în concluzie?
+- termenul minor
+- termenul major
++ termenul mediu
+= Mediul doar leagă premisele.
+? Ce rezultă din două premise negative?
++ nicio concluzie validă
+- o concluzie negativă
+- o concluzie afirmativă
+= Este una dintre legile generale ale silogismului.
+? Ce formă are modul Barbara?
++ MaP, SaM, deci SaP
+- MeP, SaM, deci SeP
+- PaM, SeM, deci SeP
+= Toate cele trei propoziții sunt universale afirmative.
+? O premisă este particulară și silogismul este valid. Cum este concluzia?
+- universală
++ particulară
+- vidă
+= Concluzia urmează partea mai slabă.

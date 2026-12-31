@@ -1,0 +1,182 @@
+@materie Logică
+@clasa IX
+@capitol Evaluarea argumentelor
+# Verificarea validității cu diagrame Venn
+@cuvinte diagrame Venn, cercuri, validitate, metoda diagramelor, hașurare
+## Pe scurt
+Diagrama Venn verifică dacă un silogism este valid. Desenăm trei cercuri pentru S, P și M și reprezentăm numai premisele. Silogismul este valid dacă în desen apare deja și concluzia.
+## Definiții
+Hașurarea unei zone arată că zona este vidă.
+Semnul x într-o zonă arată că există cel puțin un obiect acolo.
+SaP: se hașurează partea din S aflată în afara lui P. SeP: se hașurează partea comună. SiP: x în partea comună. SoP: x în S, în afara lui P.
+## Exemplu rezolvat
+Verificăm: MeP, SiM, deci SoP.
+MeP: hașurăm zona comună lui M și P.
+SiM: punem x în zona comună lui S și M, în partea rămasă nehașurată, adică în afara lui P.
+Citim concluzia: există x în S și în afara lui P, deci SoP. Silogismul este valid (modul Ferio).
+## Greșeli frecvente
+Desenarea concluziei: se reprezintă numai premisele.
+Punerea lui x înainte de hașurare: întâi se reprezintă premisa universală.
+Dacă x poate sta în două zone, se pune pe linia dintre ele, iar concluzia nu este sigură.
+## Întrebări
+? Ce reprezentăm în diagrama Venn a unui silogism?
++ doar premisele
+- doar concluzia
+- premisele și concluzia
+= Concluzia trebuie să se citească singură din desen.
+? Ce arată o zonă hașurată?
++ zona este vidă
+- zona are un element
+- nu știm nimic
+= Prezența unui element se arată cu x.
+? Ce premisă se reprezintă prima?
++ premisa universală
+- premisa particulară
+- nu contează niciodată
+= Hașurarea arată unde nu mai poate sta x.
+? Cum se reprezintă „Niciun S nu este P”?
++ hașurăm partea comună lui S și P
+- punem x în partea comună
+- hașurăm tot S
+= Partea comună trebuie să fie vidă.
+? Câte cercuri folosim pentru un silogism?
+- două
++ trei
+- patru
+= Câte unul pentru fiecare termen.
+# Erori de argumentare
+@cuvinte sofisme, erori formale, erori neformale, atac la persoană, ad hominem, argument circular, falsă dilemă, om de paie, panta alunecoasă, apel la autoritate, apel la popularitate, post hoc
+## Pe scurt
+O eroare de argumentare este un raționament care pare corect, dar nu este. Erorile formale țin de structura raționamentului. Erorile neformale țin de conținut, de limbaj sau de lipsa legăturii dintre premise și concluzie.
+## Definiții
+Sofismul este o eroare făcută intenționat, ca să înșele. Paralogismul este o eroare neintenționată.
+Atacul la persoană: criticăm omul, nu argumentul.
+Argumentul circular: concluzia este deja folosită ca premisă.
+Falsa dilemă: sunt prezentate doar două variante, deși există mai multe.
+Omul de paie: deformăm ideea adversarului ca să o combatem ușor.
+Apelul la popularitate: ceva este adevărat pentru că mulți cred asta.
+Cauza falsă, post hoc: ceva a urmat după altceva, deci a fost cauzat de el.
+Panta alunecoasă: un prim pas ar duce inevitabil la un dezastru, fără dovadă.
+## Exemplu rezolvat
+„Nu asculta sfatul lui despre economie: s-a îmbrăcat ridicol.”
+Concluzia: sfatul este greșit. Premisa: îmbrăcămintea. Premisa nu are legătură cu sfatul.
+Eroarea este atacul la persoană. Corect ar fi să discutăm chiar sfatul.
+## Greșeli frecvente
+Orice apel la autoritate nu este o eroare: părerea unui specialist în domeniul lui contează.
+Dacă un argument este greșit, concluzia nu este automat falsă.
+## Întrebări
+? „Ori ești cu noi, ori ești împotriva noastră.” Ce eroare este?
++ falsă dilemă
+- argument circular
+- atac la persoană
+= Există și alte poziții posibile.
+? „E adevărat, pentru că toată lumea crede asta.” Ce eroare este?
+- post hoc
++ apel la popularitate
+- om de paie
+= Numărul celor care cred nu dovedește adevărul.
+? Ce este sofismul?
++ o eroare de argumentare intenționată
+- o definiție corectă
+- un silogism valid
+= Paralogismul este eroarea neintenționată.
+? „Am purtat șosetele norocoase și am luat 10, deci șosetele m-au ajutat.” Ce eroare este?
++ cauză falsă
+- atac la persoană
+- falsă dilemă
+= Că au urmat unul după altul nu dovedește o legătură de cauză.
+? „Este bun pentru că este cel mai bun.” Ce eroare este?
++ argument circular
+- pantă alunecoasă
+- apel la autoritate
+= Premisa repetă concluzia.
+# Demonstrația și combaterea
+@cuvinte teză de demonstrat, fundament, demonstrație directă, demonstrație indirectă, reducere la absurd, contraexemplu, contraargument, refutare
+## Pe scurt
+Demonstrația arată că o propoziție este adevărată, plecând de la propoziții deja acceptate și folosind raționamente valide. Poate fi directă sau indirectă, prin reducere la absurd. Combaterea arată că o teză este falsă sau slab susținută.
+## Definiții
+Demonstrația are trei elemente: teza de demonstrat, fundamentul (premisele) și procesul de demonstrare.
+Demonstrația directă pleacă de la premise și ajunge la teză.
+Reducerea la absurd presupune că teza este falsă și ajunge la o contradicție.
+Contraexemplul este un caz care infirmă o propoziție universală.
+Contraargumentul este un argument îndreptat împotriva unei teze sau a unui argument.
+## Exemplu rezolvat
+Teza: nu există un cel mai mare număr natural.
+Presupunem că există și îl notăm n. Atunci n + 1 este natural și mai mare decât n.
+Contradicție, deci presupunerea este falsă și teza este adevărată.
+Combatere prin contraexemplu: „Toate numerele prime sunt impare” este falsă, pentru că 2 este prim și par.
+## Greșeli frecvente
+Demonstrarea altei teze decât cea cerută.
+Folosirea tezei ca premisă.
+Câteva exemple nu demonstrează o propoziție universală, dar un singur contraexemplu o infirmă.
+## Întrebări
+? Ce presupunem la reducerea la absurd?
+- că teza este adevărată
++ că teza este falsă
+- că premisele sunt false
+= Din presupunere ajungem la o contradicție.
+? Câte contraexemple infirmă o propoziție universală?
++ unul
+- cel puțin zece
+- toate
+= „Toți” este infirmat de un singur caz contrar.
+? Care este un contraexemplu la „Toate păsările zboară”?
+- vrabia
++ struțul
+- liliacul
+= Struțul este pasăre și nu zboară. Liliacul nu este pasăre.
+? Care sunt elementele demonstrației?
++ teza, fundamentul și procesul de demonstrare
+- subiectul și predicatul
+- emițătorul și receptorul
+= Fundamentul cuprinde premisele acceptate.
+? Ce este un contraargument?
++ un argument împotriva unei teze
+- o premisă repetată
+- o definiție
+= Într-o dezbatere răspundem la contraargumente.
+# Dezbaterea și eseul argumentativ
+@cuvinte dezbatere, moțiune, afirmator, negator, eseu, eseu argumentativ, structura eseului, dialog, interviu, discurs public
+## Pe scurt
+Dezbaterea este o discuție cu reguli, între o echipă care susține o teză și una care o combate. Eseul argumentativ este forma scrisă: teză, argumente, contraargument și concluzie.
+## Definiții
+Moțiunea este tema dezbaterii, formulată ca propoziție care poate fi susținută sau combătută.
+Echipa afirmatoare susține moțiunea, echipa negatoare o combate.
+Eseul argumentativ este un text în care autorul susține un punct de vedere cu argumente.
+Structura eseului: introducere cu teza, cuprins cu argumente și răspuns la un contraargument, încheiere cu concluzia.
+## Exemplu rezolvat
+Teza: „Uniforma școlară este utilă.”
+Argument: reduce diferențele vizibile dintre elevi. Exemplu: nu se mai compară hainele scumpe.
+Contraargument: limitează exprimarea personală. Răspuns: exprimarea rămâne posibilă prin activități și accesorii permise.
+Concluzie: avantajele sunt mai mari decât limitările.
+## Greșeli frecvente
+Teza neclară sau schimbată pe parcurs.
+Argumente fără exemple sau dovezi.
+Ignorarea contraargumentelor.
+Atacarea persoanei în locul ideii.
+## Întrebări
+? Ce este moțiunea?
++ tema dezbaterii, formulată ca propoziție
+- concluzia arbitrului
+- timpul de vorbire
+= Echipele o susțin sau o combat.
+? Unde apare teza într-un eseu argumentativ clasic?
++ în introducere
+- doar în titlu
+- în notele de subsol
+= Este reluată apoi în concluzie.
+? De ce este bine să incluzi un contraargument?
++ arată că ai analizat și poziția opusă
+- mărește numărul de cuvinte
+- ascunde teza
+= Răspunsul la contraargument întărește teza.
+? Ce face echipa negatoare?
+- susține moțiunea
++ combate moțiunea
+- cronometrează
+= Echipa afirmatoare o susține.
+? Ce urmează după un argument bun într-un eseu?
++ un exemplu sau o dovadă
+- o temă nouă
+- o insultă
+= Dovezile fac argumentul convingător.

@@ -72,7 +72,7 @@ public enum Text {
     iar ii il imi in inca insa intr intre isi iti iata la le li lor lui l m ma mai mea mei mele meu mi mie mod multa multe multi mult ne nici nimic niste noi nostru noastra nu o ori orice \
     pana parca pe pentru peste poate pot poti prea prin printr printre putea s sa sale sau se si sunt sub suntem sunteti ta tale tau te ti tot toata toate toti totusi tu un una unde unei unele uneia unii unor unui unul \
     va vei veti vom vor voi vrea vreau vreo vrei v x i d n zi zice zici spune spuneti explica explicami arata aratami descrie defineste definitie inseamna numeste numesc numeau intelege intelegi stii stiu afla rog mersi salut buna \
-    care anume oare exact simplu pascurt scurt detalii exemplu aia aceasta acest acesta acestea acestei acestui aceste acestia acel acela acele acelea acolo aici cand folosit folosesc foloseste functioneaza reprezinta intrebare raspunde ajuta
+    care anume oare ocupa trebuie exact simplu pascurt scurt detalii exemplu aia aceasta acest acesta acestea acestei acestui aceste acestia acel acela acele acelea acolo aici cand folosit folosesc foloseste functioneaza reprezinta intrebare raspunde ajuta
     """.split(whereSeparator: { $0 == " " || $0 == "\n" }).map(String.init))
 
     // MARK: Rădăcina cuvântului
