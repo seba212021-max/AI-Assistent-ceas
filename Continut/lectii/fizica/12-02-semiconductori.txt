@@ -1,0 +1,49 @@
+@materie Fizică
+@clasa XII
+@capitol Fizică modernă
+# Semiconductori: dioda, tranzistorul și LED-ul
+@cuvinte semiconductor, siliciu, diodă, tranzistor, LED, joncțiune pn, dopare, tip n, tip p, celulă solară, cip, procesor, cum funcționează un LED, redresare, electronică
+## Pe scurt
+Semiconductorii, ca siliciul, conduc curentul mai slab decât metalele, dar conductivitatea lor poate fi controlată prin impurități. Dioda lasă curentul într-un singur sens. Tranzistorul este un întrerupător comandat electric: miliarde se află într-un procesor.
+## Definiții
+Doparea este adăugarea controlată de impurități.
+Semiconductorul de tip n are electroni liberi în plus; cel de tip p are goluri, adică locuri lipsă de electroni.
+Joncțiunea pn este contactul dintre cele două tipuri și baza diodei.
+LED-ul este o diodă care emite lumină când trece curentul în sens direct.
+## Formule
+Tensiune de deschidere: circa 0,6-0,7 V la dioda de siliciu, circa 2-3 V la LED-uri
+Rezistența în serie cu un LED: R = (U sursă - U LED)/I
+Energia fotonului emis ≈ e·U
+## Exemplu rezolvat
+Un LED de 2 V și 20 mA este alimentat la 5 V.
+R = (5 - 2)/0,02 = 150 Ω. Fără rezistență, curentul ar crește prea mult și LED-ul s-ar arde.
+## Greșeli frecvente
+La metale rezistența crește cu temperatura; la semiconductori puri scade.
+Golul nu este o particulă reală, ci lipsa unui electron care se comportă ca o sarcină pozitivă.
+LED-ul montat invers nu luminează.
+## Întrebări
+? Ce face o diodă?
++ lasă curentul să treacă într-un singur sens
+- mărește tensiunea
+- produce curent
+= Este folosită la redresare.
+? Cu ce element se fac cele mai multe cipuri?
++ siliciu
+- cupru
+- carbon
+= Este ieftin și abundent.
+? LED de 3 V și 10 mA la o sursă de 9 V. R este...
++ 600 Ω
+- 900 Ω
+- 60 Ω
+= (9 - 3)/0,01.
+? Ce purtători sunt în plus în tipul n?
++ electronii
+- golurile
+- protonii
+= n vine de la negativ.
+? Rezistența unui semiconductor pur, când îl încălzești...
++ scade
+- crește
+- rămâne la fel
+= Apar mai mulți purtători liberi.

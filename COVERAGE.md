@@ -2,24 +2,24 @@
 
 Fișier generat cu `scripts/coverage.py` din lecțiile care există cu adevărat.
 
-**Total: 294 de lecții** la clasele V-XII și facultate (introductiv). O lecție are explicație, definiții, un exemplu rezolvat, greșeli frecvente și 5 întrebări.
+**Total: 304 de lecții** la clasele V-XII și facultate (introductiv). O lecție are explicație, definiții, un exemplu rezolvat, greșeli frecvente și 5 întrebări.
 
 **Nicio materie nu este marcată completă.** Lista capitolelor nu a fost încă comparată punct cu punct cu programele oficiale, iar lecțiile nu au fost verificate de un profesor.
 
 ## Lecții pe materii și clase
 
 | Materie | V | VI | VII | VIII | IX | X | XI | XII | Facultate |
-| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
 | Limba și literatura română | 2 | 1 | 2 | 2 | 4 | 2 | 11 | 3 | lipsă |
 | Matematică | 5 | 4 | 5 | 4 | 18 | 11 | 8 | 6 | 3 |
 | Informatică | 2 | 1 | 1 | 1 | 4 | 4 | 3 | 2 | 3 |
-| Istorie | 1 | 1 | 2 | 1 | 3 | 3 | 4 | 14 | 2 |
-| Geografie | 1 | 1 | 1 | 1 | 4 | 1 | 1 | 5 | lipsă |
-| Fizică | lipsă | 2 | 2 | 1 | 5 | 4 | 4 | 1 | 1 |
+| Istorie | 2 | 2 | 2 | 1 | 3 | 3 | 4 | 14 | 2 |
+| Geografie | 1 | 1 | 1 | 1 | 4 | 2 | 2 | 5 | lipsă |
+| Fizică | lipsă | 3 | 2 | 1 | 5 | 4 | 4 | 2 | 1 |
 | Chimie | lipsă | lipsă | 2 | 2 | 5 | 3 | 1 | 2 | 2 |
-| Biologie | 1 | 1 | 1 | 1 | 5 | 3 | 11 | 3 | 2 |
-| Limba engleză | 1 | 1 | 1 | 1 | 4 | 1 | 1 | lipsă | lipsă |
-| Limba franceză | lipsă | 1 | lipsă | 1 | 3 | 1 | 1 | lipsă | lipsă |
+| Biologie | 1 | 2 | 2 | 1 | 5 | 3 | 11 | 3 | 2 |
+| Limba engleză | 1 | 1 | 1 | 1 | 4 | 1 | 1 | 1 | lipsă |
+| Limba franceză | 1 | 1 | lipsă | 1 | 3 | 1 | 1 | lipsă | lipsă |
 | Logică | lipsă | lipsă | lipsă | lipsă | 18 | lipsă | lipsă | lipsă | lipsă |
 | Psihologie | lipsă | lipsă | lipsă | lipsă | lipsă | 5 | lipsă | lipsă | 3 |
 | Economie | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă | 5 | lipsă | 3 |
@@ -111,7 +111,9 @@ Unele materii nu se predau în toate clasele (de exemplu Logica, doar în a IX-a
 | Clasa | Capitol | Lecții |
 | --- | --- | --- |
 | V | Începuturile | Preistoria și Orientul antic |
+| V | Geto-dacii și romanii | Dacia: Burebista, Decebal și cucerirea romană |
 | VI | Lumea modernă timpurie | Marile imperii și monarhia absolută |
+| VI | Europa modernă timpurie | Reforma: Luther, Calvin și Contrareforma |
 | VII | Lumea și românii în secolele XX și XXI | Lumea între războaie și Holocaustul; De la căderea comunismului la Uniunea Europeană |
 | VIII | Istoria românilor, recapitulare | Linia timpului: istoria românilor pe scurt |
 | IX | Antichitatea și Evul Mediu | Civilizația greacă și democrația ateniană; Roma antică: republică și imperiu; Feudalismul și Evul Mediu |
@@ -134,7 +136,8 @@ Unele materii nu se predau în toate clasele (de exemplu Logica, doar în a IX-a
 | VIII | România | Carpații, dealurile și câmpiile României |
 | IX | Terra, planeta oamenilor | Pământul în Univers și mișcările lui; Structura Pământului și plăcile tectonice; Atmosfera și clima; Relief, ape și harta |
 | X | Geografie umană | Populația lumii: natalitate, migrații, orașe |
-| XI | Mediul și problemele lumii | Schimbările climatice și efectul de seră |
+| X | Geografie economică | Resurse, agricultură, industrie și servicii |
+| XI | Mediul și problemele lumii | Schimbările climatice și efectul de seră; Hazarde naturale: cutremure, inundații, uragane |
 | XII | România și Uniunea Europeană | România: așezare și relief; Clima României; Apele României; Populația și orașele României; Uniunea Europeană: state și instituții |
 
 ### Fizică
@@ -142,12 +145,13 @@ Unele materii nu se predau în toate clasele (de exemplu Logica, doar în a IX-a
 | Clasa | Capitol | Lecții |
 | --- | --- | --- |
 | VI | Mărimi și fenomene | Mărimi fizice, măsurare, densitate; Căldura și temperatura; schimbarea stării |
+| VI | Fenomene electrice și magnetice | Magneți, electrizare și fulger |
 | VII | Mecanică și fluide | Pârghii, scripeți și momentul forței; Presiunea și legea lui Arhimede |
 | VIII | Electricitate și căldură | Circuite electrice simple, serie și paralel |
 | IX | Mecanică și optică | Mișcarea rectilinie uniformă și uniform variată; Principiile mecanicii: legile lui Newton; Lucrul mecanic, puterea și energia; Impulsul și ciocnirile; Reflexia și refracția luminii |
 | X | Termodinamică și electricitate | Gazul ideal și transformările lui; Principiile termodinamicii și motoarele termice; Curentul electric și legea lui Ohm; Electromagnetism și inducție |
 | XI | Oscilații, unde și fizică modernă | Oscilații și pendul; Unde mecanice și sunetul; Efectul fotoelectric și fizica cuantică; Nucleul atomic și radioactivitatea |
-| XII | Fizică modernă | Atomul lui Bohr și spectrele |
+| XII | Fizică modernă | Atomul lui Bohr și spectrele; Semiconductori: dioda, tranzistorul și LED-ul |
 | Facultate | Fizică modernă, introducere | Relativitatea restrânsă |
 
 ### Chimie
@@ -169,7 +173,9 @@ Unele materii nu se predau în toate clasele (de exemplu Logica, doar în a IX-a
 | --- | --- | --- |
 | V | Mediul de viață | Mediul de viață și adaptările viețuitoarelor |
 | VI | Plante și animale | Organele plantei: rădăcină, tulpină, frunză, floare |
+| VI | Lumea vie | Nevertebrate și vertebrate |
 | VII | Sănătatea omului | Alimentație sănătoasă și igienă |
+| VII | Sănătatea corpului | Pubertatea și schimbările corpului |
 | VIII | Evoluție și mediu | Evoluția viețuitoarelor și selecția naturală |
 | IX | Celula | Structura celulei; Diviziunea celulară: mitoza și meioza |
 | IX | Diversitatea lumii vii și ereditatea | Clasificarea viețuitoarelor; Legile lui Mendel; Ereditatea la om și bolile genetice |
@@ -190,11 +196,13 @@ Unele materii nu se predau în toate clasele (de exemplu Logica, doar în a IX-a
 | IX | Timpuri și structuri | Present simple și present continuous; Past simple și present perfect; If clauses: propozițiile condiționale; Passive voice și reported speech |
 | X | Vocabulary | Phrasal verbs și cuvinte înșelătoare |
 | XI | Advanced grammar and writing | Opinion essay și conectori |
+| XII | Exam skills | Word formation și competențele lingvistice la Bac |
 
 ### Limba franceză
 
 | Clasa | Capitol | Lecții |
 | --- | --- | --- |
+| V | Vocabulaire | Les nombres, les couleurs, la famille |
 | VI | Les bases | Être, avoir și prezentarea |
 | VIII | Grammaire | Les verbes en -er, -ir, -re et l'impératif |
 | IX | Timpuri și structuri | Le présent de l'indicatif; Le passé composé et l'imparfait; L'article, le futur et les pronoms |

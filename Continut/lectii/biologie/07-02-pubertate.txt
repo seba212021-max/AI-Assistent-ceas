@@ -1,0 +1,46 @@
+@materie Biologie
+@clasa VII
+@capitol Sănătatea corpului
+# Pubertatea și schimbările corpului
+@cuvinte pubertate, adolescență, hormoni, menstruație, ciclu menstrual, coșuri, acnee, îngroșarea vocii, creștere, estrogen, testosteron, schimbări la pubertate, igienă, când încep să cresc
+## Pe scurt
+Pubertatea este perioada în care corpul copilului devine corp de adult. Începe de obicei între 8 și 13 ani la fete și între 9 și 14 ani la băieți. Schimbările sunt pornite de hormoni și fiecare are ritmul lui.
+## Definiții
+Hormonii sunt substanțe care circulă prin sânge și dau comenzi organelor.
+Estrogenul este un hormon important la fete, testosteronul la băieți; ambele sexe îi au pe amândoi, în cantități diferite.
+Menstruația este eliminarea lunară a mucoasei uterului, când ovulul nu a fost fecundat.
+Caracterele sexuale secundare sunt trăsăturile care apar la pubertate: păr pe corp, sâni, voce groasă.
+## Formule
+Ciclul menstrual: în medie 28 de zile; la adolescente variază mai mult, de la 21 la 45 de zile
+## Exemplu rezolvat
+Un băiat de 13 ani observă că vocea îi „sare” de la subțire la groasă. Este normal?
+Da. Laringele crește, iar corzile vocale se lungesc. În câteva luni vocea se stabilizează.
+## Greșeli frecvente
+Coșurile nu apar doar din lipsă de igienă: hormonii fac glandele pielii mai active. Stoarcerea lor lasă semne.
+Faptul că altcineva crește mai repede nu înseamnă că ceva este în neregulă. Dacă schimbările nu au început până la 13 ani la fete sau 14 la băieți, se întreabă medicul.
+## Întrebări
+? Ce pornește schimbările de la pubertate?
++ hormonii
+- vitaminele
+- somnul
+= Comanda vine de la creier, prin hipofiză.
+? De ce se îngroașă vocea?
++ crește laringele
+- cresc plămânii
+- se schimbă dinții
+= Corzile vocale devin mai lungi.
+? Ce este menstruația?
++ eliminarea lunară a mucoasei uterului
+- o boală
+- o hemoragie periculoasă
+= Este un proces normal.
+? De ce apar coșurile?
++ glandele pielii devin mai active
+- din cauza apei
+- doar din lipsă de săpun
+= Hormonii cresc producția de sebum.
+? Cât durează în medie un ciclu menstrual?
++ 28 de zile
+- 7 zile
+- 60 de zile
+= La adolescente variază mai mult.

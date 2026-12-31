@@ -14,7 +14,7 @@ n = sum(len(x) for a in d.values() for b in a.values() for x in b.values())
 o = ["# Acoperirea conținutului", "", "Fișier generat cu `scripts/coverage.py` din lecțiile care există cu adevărat.", "",
      f"**Total: {n} de lecții** la clasele V-XII și facultate (introductiv). O lecție are explicație, definiții, un exemplu rezolvat, greșeli frecvente și 5 întrebări.", "",
      "**Nicio materie nu este marcată completă.** Lista capitolelor nu a fost încă comparată punct cu punct cu programele oficiale, iar lecțiile nu au fost verificate de un profesor.", "",
-     "## Lecții pe materii și clase", "", "| Materie | " + " | ".join(ROM) + " |", "| --- |" + " ---: |" * 8]
+     "## Lecții pe materii și clase", "", "| Materie | " + " | ".join(ROM) + " |", "| --- |" + " ---: |" * len(ROM)]
 extra = [m for m in d if m not in MATERII]
 for m in MATERII + extra:
     o.append(f"| {m} | " + " | ".join(str(sum(len(x) for x in d[m][c].values()) or "lipsă") if m in d else "lipsă" for c in ROM) + " |")

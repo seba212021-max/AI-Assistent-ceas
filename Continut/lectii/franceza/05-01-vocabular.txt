@@ -1,0 +1,51 @@
+@materie Limba franceză
+@clasa V
+@capitol Vocabulaire
+# Les nombres, les couleurs, la famille
+@cuvinte numere în franceză, culori în franceză, familia în franceză, un deux trois, rouge, bleu, mère, père, frère, sœur, zilele săptămânii în franceză, lundi, salut, merci
+## Pe scurt
+Primele cuvinte utile în franceză: numerele, culorile, familia și zilele săptămânii. În franceză fiecare substantiv are gen: un frère (un frate), une sœur (o soră).
+## Definiții
+Articolul nehotărât: un la masculin, une la feminin, des la plural.
+Articolul hotărât: le la masculin, la la feminin, l' înainte de vocală, les la plural.
+Culoarea stă după substantiv și se acordă: une robe verte.
+## Formule
+0-10: zéro, un, deux, trois, quatre, cinq, six, sept, huit, neuf, dix
+11-20: onze, douze, treize, quatorze, quinze, seize, dix-sept, dix-huit, dix-neuf, vingt
+Culori: rouge roșu, bleu albastru, vert verde, jaune galben, noir negru, blanc alb
+Familie: mère mamă, père tată, frère frate, sœur soră, grand-mère bunică
+Zile: lundi, mardi, mercredi, jeudi, vendredi, samedi, dimanche
+## Exemplu rezolvat
+„Am o soră și doi frați. Mașina tatălui meu este neagră.”
+J'ai une sœur et deux frères. La voiture de mon père est noire.
+Voiture este feminin, deci noir devine noire.
+## Greșeli frecvente
+Zilele și lunile se scriu cu literă mică.
+Blanc are femininul blanche.
+70 se spune soixante-dix (60 + 10), 80 quatre-vingts (4 × 20), 90 quatre-vingt-dix.
+## Întrebări
+? Cum se spune 15?
++ quinze
+- cinq
+- cinquante
+= Cinquante înseamnă 50.
+? Ce înseamnă „jaune”?
++ galben
+- verde
+- tânăr
+= Tânăr se spune jeune.
+? Care este forma corectă?
++ une robe verte
+- une robe vert
+- un robe verte
+= Robe este feminin.
+? Ce zi vine după „mardi”?
++ mercredi
+- jeudi
+- lundi
+= Marți, apoi miercuri.
+? Ce înseamnă „quatre-vingts”?
++ 80
+- 24
+- 90
+= De patru ori douăzeci.

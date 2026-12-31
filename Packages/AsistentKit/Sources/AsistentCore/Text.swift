@@ -200,7 +200,7 @@ public enum Text {
         if are(#"\b(?:drept\w*|voie|concedi\w*|obligat\w*|nevoie|varsta minima)\b"#) { return false }
         return are(#"^(?:la |cu |de |pe |in |din )?(?:ce|cat|cata|cati|cate|unde|cand|care|cine)\b.*\bam\b"#)
             || are(#"\bma (?:cheama|numesc)\b|\bcine m a\b"#)
-            || are(#"\b(?:e|este|i) afara$|^cum ajung (?:la|in|pana) "#)
+            || are(#"\b(?:e|este|i) afara$|^cum ajung (?:la|in|pana) |^cat costa\b|\bo sa (?:iau|fac|am|fiu|primesc|castig)\b"#)
             || are(#"\b(?:anul|saptamana|luna|vara|iarna) (?:acesta|asta|aceasta|viitor|viitoare)\b"#)
     }
     /// „Spune-mi cine a fost X”, „poți să-mi explici Y”: rugămintea nu face întrebarea personală.

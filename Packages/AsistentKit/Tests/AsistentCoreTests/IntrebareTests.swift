@@ -16,7 +16,7 @@ final class IntrebareTests: XCTestCase {
     }
 
     func testIntrebarileDeMoment() {
-        for q in ["câți bani am în cont", "ce mesaj am primit", "Cum mă cheamă?", "ce temperatură e afară", "cine câștigă alegerile anul viitor", "cum ajung la gară"] { XCTAssertTrue(Text.deMoment(q), q) }
+        for q in ["câți bani am în cont", "ce mesaj am primit", "Cum mă cheamă?", "ce temperatură e afară", "cine câștigă alegerile anul viitor", "cum ajung la gară", "cât costă benzina", "ce notă o să iau la bac"] { XCTAssertTrue(Text.deMoment(q), q) }
         for q in ["câte zile de concediu am pe an", "ce drepturi am la muncă", "de ce e frig afară iarna", "am 3 mere și mănânc unul", "ce este un amper", "când a murit Cuza"] { XCTAssertFalse(Text.deMoment(q), q) }
     }
 

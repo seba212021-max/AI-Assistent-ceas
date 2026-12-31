@@ -1,0 +1,46 @@
+@materie Geografie
+@clasa X
+@capitol Geografie economică
+# Resurse, agricultură, industrie și servicii
+@cuvinte resurse naturale, petrol, cărbune, agricultură, industrie, servicii, sectoare economice, turism, energie nucleară, hidrocentrală, OPEC, regenerabile, sectorul primar, sectorul terțiar
+## Pe scurt
+Economia are trei sectoare: primar (agricultură, minerit), secundar (industrie și construcții) și terțiar (servicii). În țările bogate, cei mai mulți oameni lucrează în servicii. Resursele pot fi regenerabile sau epuizabile.
+## Definiții
+Resursa epuizabilă se consumă mai repede decât se formează: petrol, gaze, cărbune.
+Resursa regenerabilă se reface: apă, vânt, lumină solară, păduri folosite cu măsură.
+Agricultura intensivă obține mult pe o suprafață mică, cu mașini și îngrășăminte; cea extensivă folosește suprafețe mari.
+## Formule
+Randament agricol = producție/suprafață (tone/ha)
+Balanța comercială = export - import
+## Exemplu rezolvat
+O fermă obține 540 t de grâu de pe 120 ha. Randamentul este 540/120 = 4,5 t/ha.
+O altă fermă obține 900 t de pe 300 ha, adică 3 t/ha: produce mai mult în total, dar mai puțin intensiv.
+## Greșeli frecvente
+Energia nucleară are emisii mici de CO₂, dar uraniul nu este regenerabil.
+O țară bogată în resurse nu este automat dezvoltată: contează industria, educația și instituțiile.
+## Întrebări
+? Din ce sector face parte turismul?
++ terțiar
+- primar
+- secundar
+= Este un serviciu.
+? Care resursă este epuizabilă?
++ gazul natural
+- vântul
+- lumina solară
+= Se formează în milioane de ani.
+? 200 t de porumb de pe 25 ha înseamnă un randament de...
++ 8 t/ha
+- 5 t/ha
+- 80 t/ha
+= 200/25.
+? Export 50, import 65. Balanța comercială este...
++ -15
+- 15
+- 115
+= Deficit comercial.
+? Ce caracterizează o economie dezvoltată?
++ ponderea mare a serviciilor
+- lipsa industriei
+- doar agricultura
+= Sectorul terțiar domină.

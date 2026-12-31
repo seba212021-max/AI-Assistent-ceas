@@ -1,0 +1,50 @@
+@materie Limba engleză
+@clasa XII
+@capitol Exam skills
+# Word formation și competențele lingvistice la Bac
+@cuvinte word formation, prefix, sufix, competențe lingvistice, bac engleză oral, un-, -ness, -tion, use of English, transformări, nivel B2, CEFR, cum mă pregătesc la bac la engleză
+## Pe scurt
+În engleză formezi cuvinte noi cu prefixe, care schimbă sensul (happy - unhappy), și sufixe, care schimbă clasa cuvântului (happy - happiness). Proba de competențe lingvistice de la Bac nu dă notă, ci un nivel de limbă.
+## Definiții
+Prefixul stă în față: un-, in-, im-, dis-, re-, mis-.
+Sufixul stă la sfârșit: -ness, -tion, -ment, -ful, -less, -ly, -able.
+Cadrul european (CEFR) are nivelurile A1, A2, B1, B2, C1, C2.
+## Formule
+adjectiv → substantiv: kind - kindness; able - ability
+verb → substantiv: decide - decision; develop - development
+adjectiv → adverb: quick - quickly; good - well
+Negații: possible - impossible; legal - illegal; regular - irregular; honest - dishonest
+## Exemplu rezolvat
+Completează: „Her ___ (decide) was surprising.”
+Înaintea golului stă un posesiv, deci lipsește un substantiv: decision.
+„He drives very ___ (care).” După verb trebuie adverb: carefully, sau carelessly dacă sensul cere negativ.
+## Greșeli frecvente
+Hard este și adjectiv și adverb; hardly înseamnă „abia”.
+-ful are un singur l: useful; adverbul are doi: usefully.
+La oral, răspunsul scurt „yes” sau „no” pierde punctaj: adaugi un motiv și un exemplu.
+## Întrebări
+? Substantivul din „happy” este...
++ happiness
+- happily
+- unhappy
+= y devine i înainte de -ness.
+? Negativul lui „possible” este...
++ impossible
+- unpossible
+- dispossible
+= Înainte de p se folosește im-.
+? She sings ___ (beautiful).
++ beautifully
+- beauty
+- beautiful
+= Verbul cere adverb.
+? Ce înseamnă „I can hardly hear you”?
++ abia te aud
+- te aud foarte tare
+- nu vreau să te aud
+= Hardly înseamnă „abia”.
+? Care este cel mai înalt nivel european?
++ C2
+- A1
+- B2
+= Ordinea este A1, A2, B1, B2, C1, C2.

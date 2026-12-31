@@ -1,0 +1,49 @@
+@materie Fizică
+@clasa VI
+@capitol Fenomene electrice și magnetice
+# Magneți, electrizare și fulger
+@cuvinte magnet, poli magnetici, busolă, electrizare, sarcină electrică, fulger, trăsnet, paratrăsnet, electricitate statică, conductor, izolator, de ce mă curentez, furtună, balon frecat de păr
+## Pe scurt
+Magneții atrag fierul și au doi poli: nord și sud. Polii diferiți se atrag, cei la fel se resping. Prin frecare, corpurile se pot electriza. Fulgerul este o descărcare electrică uriașă.
+## Definiții
+Polii magnetici sunt capetele magnetului, unde forța este cea mai mare.
+Electrizarea este trecerea de electroni de la un corp la altul.
+Conductorul lasă curentul să treacă: cupru, apă cu săruri, corpul omului.
+Izolatorul nu îl lasă: plastic, sticlă, cauciuc, lemn uscat.
+Trăsnetul este fulgerul care ajunge la pământ.
+## Formule
+Sarcini de același semn se resping; de semne contrare se atrag
+Distanța până la furtună: 3 secunde între fulger și tunet ≈ 1 km
+## Exemplu rezolvat
+Vezi fulgerul și auzi tunetul după 6 secunde. La ce distanță este furtuna?
+Sunetul parcurge circa 340 m într-o secundă: 6 · 340 ≈ 2.040 m, adică aproximativ 2 km.
+## Greșeli frecvente
+Un magnet tăiat în două nu dă un pol nord și un pol sud separate, ci doi magneți întregi.
+Nu toate metalele sunt atrase de magnet: aluminiul și cuprul nu sunt.
+La furtună nu te adăpostești sub un copac izolat și nu stai în apă.
+## Întrebări
+? Ce fac doi poli nord apropiați?
++ se resping
+- se atrag
+- nimic
+= Polii de același fel se resping.
+? Care material este izolator?
++ plasticul
+- cuprul
+- fierul
+= De aceea cablurile sunt îmbrăcate în plastic.
+? Auzi tunetul la 9 secunde după fulger. Furtuna este la aproximativ...
++ 3 km
+- 9 km
+- 1 km
+= 3 secunde pentru fiecare kilometru.
+? Ce obții când tai un magnet în două?
++ doi magneți întregi
+- un pol nord și un pol sud
+- două bucăți fără magnetism
+= Fiecare are ambii poli.
+? Ce trece de la un corp la altul prin frecare?
++ electroni
+- protoni
+- atomi întregi
+= Protonii rămân în nucleu.

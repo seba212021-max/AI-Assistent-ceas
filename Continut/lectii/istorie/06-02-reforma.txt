@@ -1,0 +1,50 @@
+@materie Istorie
+@clasa VI
+@capitol Europa modernă timpurie
+# Reforma: Luther, Calvin și Contrareforma
+@cuvinte Reforma protestantă, Martin Luther, 95 de teze, protestanți, catolici, indulgențe, Calvin, Henric al VIII-lea, anglicanism, Contrareformă, Conciliul de la Trento, iezuiți, Biblia, religie
+## Pe scurt
+În 1517, călugărul german Martin Luther a criticat vânzarea iertării păcatelor de către Biserica Catolică. Mișcarea, numită Reforma, a dus la apariția bisericilor protestante. Biserica Catolică a răspuns prin Contrareformă.
+## Definiții
+Indulgențele erau documente prin care Biserica promitea iertarea pedepselor pentru păcate, adesea în schimbul banilor.
+Protestantismul reunește bisericile apărute prin Reformă: luterană, calvină și altele.
+Biserica Anglicană s-a desprins de Roma în vremea regelui Henric al VIII-lea al Angliei.
+Contrareforma este reînnoirea Bisericii Catolice și lupta ei cu protestantismul.
+## Cronologie
+1517: cele 95 de teze ale lui Luther
+1534: regele Angliei devine capul Bisericii Angliei
+1545-1563: Conciliul de la Trento
+1555: Pacea de la Augsburg
+1568: Edictul de la Turda, despre toleranța religioasă în Transilvania
+## Exemplu rezolvat
+De ce s-a răspândit Reforma atât de repede?
+Tiparul multiplica textele lui Luther în câteva săptămâni. Biblia a fost tradusă în germană, deci putea fi citită de mai mulți oameni. Unii principi au susținut Reforma ca să fie mai independenți de papă și de împărat.
+## Greșeli frecvente
+Luther nu a vrut la început să creeze o biserică nouă, ci să o corecteze pe cea veche.
+Ortodocșii nu s-au despărțit de catolici prin Reformă, ci prin Marea Schismă din 1054.
+## Întrebări
+? Cine a scris cele 95 de teze?
++ Martin Luther
+- Jean Calvin
+- Henric al VIII-lea
+= În 1517, la Wittenberg.
+? Ce critica Luther?
++ vânzarea indulgențelor
+- tiparul
+- marile descoperiri
+= Iertarea nu poate fi cumpărată, spunea el.
+? Ce invenție a ajutat Reforma?
++ tiparul
+- telescopul
+- busola
+= Textele s-au răspândit repede.
+? Ce a fost Contrareforma?
++ răspunsul Bisericii Catolice la Reformă
+- o revoltă țărănească
+- un război cu otomanii
+= A avut în centru Conciliul de la Trento.
+? Când a avut loc Marea Schismă?
++ în 1054
+- în 1517
+- în 1453
+= Între Biserica de Apus și cea de Răsărit.

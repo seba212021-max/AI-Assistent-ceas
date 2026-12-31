@@ -98,6 +98,69 @@ def formula(s):
     s = re.sub(r"\{([A-Za-z0-9+\-]{1,3})\}", r"\1", s)
     return re.sub(r"\s+", " ", s.replace("\\,", " ").replace("\\;", " ").replace("\\!", "").replace("\\", "").replace("{", "(").replace("}", ")").replace("&", "")).strip()
 
+# Câmpurile păstrate din infocasete, cu numele afișat. Funcțiile de moment (primar, președinte) lipsesc intenționat: se învechesc.
+CAMPURI = {}
+for nume, chei in {
+    "Data nașterii": "data_nașterii datanașterii data_nasterii dată_naștere birth_date nascut născut", "Locul nașterii": "locul_nașterii loculnașterii loc_naștere birth_place",
+    "Data decesului": "data_decesului datadecesului dată_deces death_date decedat", "Locul decesului": "locul_decesului loculdecesului loc_deces death_place", "Naționalitate": "naționalitate",
+    "Ocupație": "ocupație profesiune ocupatie occupation", "Domnie": "domnie reign", "Predecesor": "predecesor", "Succesor": "succesor", "Părinți": "părinți",
+    "Capitala": "capitala capitală capital", "Limbi oficiale": "limbi_oficiale limba_oficială limbă_oficială official_languages", "Moneda": "moneda monedă currency", "Continent": "continent",
+    "Populație": "populație populatie populație_totală population pop einwohner population_total populația", "Recensământ": "recensământ recensamant recensământ_an an_recensământ population_as_of",
+    "Suprafață (km²)": "suprafață_totală_km2 suprafață_km2 area_total_km2 fläche", "Suprafață": "suprafață suprafața", "Densitate": "densitate", "Altitudine (m)": "altitudine elevation_m höhe altitudine_m", "Prima atestare": "atestare",
+    "Înălțime": "înălțime altitudine_maximă înălțimea height elevation", "Lungime (km)": "lungime length_km", "Izvor": "izvor zonă-izvor zona-izvor", "Vărsare": "vărsare punct-vărsare", "Țări străbătute": "țări-traversate țări-bazin", "Adâncime maximă": "adâncime-max adâncime_maximă depth_max",
+    "Autor": "autor", "Regizor": "regizor", "Scenarist": "scenarist", "Compozitor": "compozitor", "Premieră": "premiera premieră", "Data apariției": "data_apariției data_publicării lansat lansare", "Gen": "gen", "Durată": "durată", "Creat de": "creator dezvoltator",
+    "Fondat": "fondat fondată data_fondării înființat fondare", "Fondatori": "fondator fondatori", "Sediu": "sediu", "Stadion": "stadion", "Arhitect": "arhitect", "Construit": "construit an_construcție",
+    "Simbol": "simbol_chimic", "Număr atomic": "număr_atomic număratomic", "Masă atomică": "masă_atomică masăatomică", "Formula chimică": "formula_chimică formulă_chimică formula", "Punct de topire": "punct_de_topire", "Punct de fierbere": "punct_de_fierbere", "Densitatea substanței": "densitatea",
+    "Rază": "rază rază_medie raza_ecuatorială raza_medie", "Diametru": "diametru diametru_ecuatorial", "Masă": "masă masa", "Perioadă orbitală": "perioadă_orbitală per_orbitală perioada_orbitală", "Sateliți": "sateliți", "Dată eveniment": "data dată_luptă", "Rezultat": "rezultat",
+}.items():
+    for k in chei.split(): CAMPURI[k] = nume
+
+def simplu(v):
+    v = REF.sub("", COMENT.sub("", v))
+    v = re.sub(r"<br[^>]*>", ", ", re.sub(r"<sup>\s*[\d*]\s*</sup>", " ", v, flags=re.I), flags=re.I)
+    for _ in range(5):
+        u = SABLON.sub(sablon, v)
+        if u == v: break
+        v = u
+    for _ in range(3): v = INTERN.sub(lambda m: "" if FISIER.match(m.group(1)) else (m.group(2).split("|")[-1] or m.group(1).split("#")[0]), v)
+    v = html.unescape(html.unescape(ETICH.sub("", EXTERN.sub(r"\1", v)))).replace("\u00a0", " ")
+    v = re.sub(r"'{2,5}|\([\s,;–-]*\)", "", v); v = re.sub(r"\s+", " ", v); v = re.sub(r"\s+([,;.)])", r"\1", v)
+    return re.sub(r"(,\s*){2,}", ", ", v).strip(" ,;*")
+
+def infocaseta(t):
+    """„Populație: 1.716.961. Altitudine (m): 70.” din prima infocasetă a articolului, sau gol."""
+    m = re.search(r"\{\{\s*(?:infocaset|cutie|infobox|caset[aă]|info)", t[:20000], re.I)
+    if not m: return ""
+    i, n, r, start = m.start(), 0, [], None; capat = min(len(t), i + 30000)
+    while i < capat:   # desparte la „|” doar pe primul nivel
+        d = t[i:i + 2]
+        if d in ("{{", "[["): n += 1; i += 2; continue
+        if d in ("}}", "]]"):
+            n -= 1
+            if n == 0:
+                if start is not None: r.append(t[start:i])
+                break
+            i += 2; continue
+        if t[i] == "|" and n == 1:
+            if start is not None: r.append(t[start:i])
+            start = i + 1
+        i += 1
+    else: return ""
+    gasite = {}
+    for x in r:
+        k, e, v = x.partition("=")
+        nume = CAMPURI.get(re.sub(r"\s+", "_", k.strip().lower().replace("ş", "ș").replace("ţ", "ț")))
+        if not e or not nume or nume in gasite or not v.strip() or len(v) > 1500: continue
+        v = simplu(v)
+        if not v or len(v) > 160 or "{{" in v or "|" in v or "http" in v or not re.search(r"\w", v): continue
+        if re.fullmatch(r"\d{5,}", v): v = f"{int(v):,}".replace(",", ".")
+        if re.fullmatch(r"\d{1,3}(,\d{3})+", v):   # „1,808”: mii scrise englezește sau zecimale? doar la populație e sigur
+            if nume != "Populație": continue
+            v = v.replace(",", ".")
+        gasite[nume] = v
+    if len(gasite) < 2: return ""
+    return "\n".join(f"{k}: {v}{'' if v.endswith('.') else '.'}" for k, v in gasite.items())
+
 def pagini(cale):
     ns = None; f = bz2.open(cale, "rb") if cale.endswith(".bz2") else sys.stdin.buffer if cale == "-" else open(cale, "rb")
     ctx = ET.iterparse(f, events=("start", "end")); _, rad = next(ctx); p = rad.tag[:rad.tag.index("}") + 1]
@@ -111,6 +174,7 @@ def lucreaza(x):
     titlu, idp, text, limba = x
     try: s = curata(text, limba)
     except Exception as e: return idp, titlu, None, 0
+    if s and limba == "ro" and (d := infocaseta(text)): s.insert(1, {"titlu": "Date principale", "text": d})
     dez = bool(re.search(r"\{\{\s*(dezambiguizare|disambig|dezamb)", text, re.I))
     return idp, titlu, s, dez
 

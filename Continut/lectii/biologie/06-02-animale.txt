@@ -1,0 +1,51 @@
+@materie Biologie
+@clasa VI
+@capitol Lumea vie
+# Nevertebrate și vertebrate
+@cuvinte animale, vertebrate, nevertebrate, pești, amfibieni, reptile, păsări, mamifere, insecte, arahnide, păianjen, balenă, liliac, coloană vertebrală, sânge rece, sânge cald, grupe de animale, clase de animale
+## Pe scurt
+Vertebratele au coloană vertebrală: pești, amfibieni, reptile, păsări și mamifere. Nevertebratele nu au: viermi, moluște, insecte, păianjeni, crustacee. Cele mai multe specii de animale sunt nevertebrate.
+## Definiții
+Peștii respiră prin branhii și au înotătoare.
+Amfibienii, ca broasca, trăiesc în apă ca larve și respiră ca adulți prin plămâni și piele.
+Reptilele au piele cu solzi și respiră prin plămâni.
+Păsările au pene și depun ouă cu coajă tare.
+Mamiferele au păr și își hrănesc puii cu lapte.
+Artropodele au schelet extern și picioare articulate: insecte, arahnide, crustacee.
+## Formule
+Insecte: 3 perechi de picioare; arahnide: 4 perechi; rac: 5 perechi
+Temperatură constantă a corpului: păsări și mamifere
+## Exemplu rezolvat
+În ce grupă intră balena?
+Trăiește în apă, dar respiră prin plămâni, naște pui vii și îi hrănește cu lapte. Este mamifer, nu pește.
+Liliacul zboară, dar are blană și alăptează: tot mamifer.
+## Greșeli frecvente
+Păianjenul nu este insectă: are 8 picioare și corpul din două părți.
+Pinguinul este pasăre, deși nu zboară.
+Șarpele are coloană vertebrală, deci este vertebrat.
+## Întrebări
+? Câte picioare are o insectă?
++ 6
+- 8
+- 10
+= Trei perechi.
+? Din ce grupă face parte balena?
++ mamifere
+- pești
+- amfibieni
+= Își alăptează puii.
+? Cum respiră peștii?
++ prin branhii
+- prin plămâni
+- prin trahei
+= Branhiile iau oxigenul din apă.
+? Care animal are temperatura corpului constantă?
++ vrabia
+- șopârla
+- broasca
+= Păsările și mamiferele au temperatură constantă.
+? Ce au în comun toate vertebratele?
++ coloana vertebrală
+- penele
+- patru picioare
+= De aici vine numele.
