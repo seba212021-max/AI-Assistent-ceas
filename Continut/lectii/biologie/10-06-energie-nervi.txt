@@ -1,0 +1,90 @@
+@materie Biologie
+@clasa X
+@capitol Funcțiile fundamentale: respirația
+# De la glucoză la ATP: glicoliza, ciclul Krebs și lanțul respirator
+@cuvinte glicoliză, ATP, câte molecule de ATP, câștig net, ciclul Krebs, lanț respirator, mitocondrie, citoplasmă, acid piruvic, piruvat, NADH, fosforilare oxidativă, respirație aerobă, bilanț energetic, 36, 38, 30, 32
+## Pe scurt
+Dintr-o moleculă de glucoză, glicoliza dă un câștig net de 2 ATP, în citoplasmă, fără oxigen. Respirația aerobă completă dă în total aproximativ 30-32 ATP. Manualele mai vechi scriu 36-38, pentru că foloseau valori teoretice mai mari.
+## Definiții
+Glicoliza rupe glucoza în două molecule de acid piruvic. Folosește 2 ATP și produce 4, deci rămân 2.
+Ciclul Krebs are loc în matricea mitocondriei, eliberează CO₂ și dă încă 2 ATP.
+Lanțul respirator este pe membrana internă a mitocondriei; aici se formează cel mai mult ATP și se consumă oxigenul.
+Fermentația reface NAD⁺ fără oxigen; câștigul rămâne doar cele 2 ATP din glicoliză.
+## Formule
+C₆H₁₂O₆ + 6O₂ → 6CO₂ + 6H₂O + energie (circa 30-32 ATP)
+## Exemplu rezolvat
+De câte ori câștigă mai mult o celulă care are oxigen?
+Cu oxigen: circa 30 ATP. Fără oxigen: 2 ATP. 30 : 2 = 15, deci de aproximativ 15 ori mai mult.
+De aceea mușchiul care rămâne fără oxigen obosește repede.
+## Greșeli frecvente
+Glicoliza nu are loc în mitocondrie, ci în citoplasmă.
+4 ATP este producția glicolizei, nu câștigul: doi s-au consumat la început.
+## Întrebări
+? Unde are loc glicoliza?
++ în citoplasmă
+- în nucleu
+- în mitocondrie
+= Abia acidul piruvic intră în mitocondrie.
+? În ce etapă se formează cel mai mult ATP?
++ în lanțul respirator
+- în glicoliză
+- în ciclul Krebs
+= Acolo se folosește și oxigenul.
+? Ce gaz eliberează ciclul Krebs?
++ dioxid de carbon
+- oxigen
+- azot
+= Vine din atomii de carbon ai glucozei.
+? Câte molecule de ATP rămân celulei din fermentație?
++ 2
+- 36
+- 0
+= Doar cele din glicoliză.
+? Ce rol are oxigenul în respirația celulară?
++ primește electronii la capătul lanțului respirator
+- rupe glucoza în citoplasmă
+- formează CO₂ în plămâni
+= Împreună cu H⁺ formează apă.
+# Nervii cranieni și sistemul nervos vegetativ
+@cuvinte nervi cranieni, 12 perechi, nervul vag, perechea X, optic, olfactiv, facial, trigemen, parasimpatic, simpatic, vegetativ, autonom, stres, digestie, ritmul inimii, inervație
+## Pe scurt
+Omul are 12 perechi de nervi cranieni: senzitivi, motori și micști. Nervul vag, perechea X, este mixt și duce comenzi parasimpatice spre inimă, plămâni și organele digestive. Sistemul nervos vegetativ lucrează fără voia noastră: simpaticul pregătește corpul de efort, parasimpaticul îl liniștește.
+## Definiții
+Nervii senzitivi sunt I olfactiv, II optic și VIII vestibulocohlear.
+Nervii motori sunt III oculomotor, IV trohlear, VI abducens, XI accesor și XII hipoglos.
+Nervii micști sunt V trigemen, VII facial, IX glosofaringian și X vag.
+Simpaticul crește pulsul, dilată pupila și încetinește digestia.
+Parasimpaticul scade pulsul, micșorează pupila și ajută digestia.
+## Exemplu rezolvat
+Te sperii, apoi te calmezi. Ce se întâmplă?
+La sperietură acționează simpaticul: inima bate repede, pupilele se măresc.
+După aceea, prin nervul vag, parasimpaticul rărește bătăile inimii și repornește digestia.
+## Greșeli frecvente
+Nervul vag nu rămâne în cap: ajunge până în abdomen.
+Simpaticul și parasimpaticul nu se comandă voluntar.
+## Întrebări
+? Câte perechi de nervi cranieni are omul?
++ 12
+- 31
+- 10
+= 31 este numărul perechilor de nervi spinali.
+? Ce fel de nerv este vagul?
++ mixt
+- doar senzitiv
+- doar motor
+= Are și fibre senzitive, și motorii.
+? Ce face parasimpaticul cu ritmul inimii?
++ îl scade
+- îl crește
+- îl oprește
+= Acționează prin nervul vag.
+? Ce nerv duce informația de la ochi?
++ optic
+- facial
+- hipoglos
+= Este perechea a II-a.
+? Ce se întâmplă cu pupila când acționează simpaticul?
++ se mărește
+- se micșorează
+- rămâne la fel
+= Intră mai multă lumină.

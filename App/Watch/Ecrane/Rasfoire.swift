@@ -56,20 +56,22 @@ struct EcranLectie: View {
     @State private var pasaje: [Pasaj] = []
     @State private var intrebari = 0
     @State private var favorit = false
+    @State private var arata = 30      // articolele lungi se deschid pe bucăți
     var body: some View {
         let c = fisa.tema.culoare
         ScrollView {
-            LazyVStack(alignment: .leading, spacing: 12) {
+            VStack(alignment: .leading, spacing: 12) {
                 VStack(alignment: .leading, spacing: 3) {
                     if !fisa.loc.isEmpty { Text(fisa.loc).font(.caption2).foregroundStyle(.secondary) }
                     Text(fisa.titlu).font(.system(.title3, design: .rounded, weight: .bold)).foregroundStyle(c)
                 }
-                ForEach(Array(pasaje.enumerated()), id: \.offset) { i, p in
+                ForEach(Array(pasaje.prefix(arata).enumerated()), id: \.offset) { i, p in
                     VStack(alignment: .leading, spacing: 6) {
                         if !p.titlu.isEmpty, p.titlu != fisa.titlu, i == 0 || pasaje[i - 1].titlu != p.titlu { Text(p.titlu).font(.system(.headline, design: .rounded)) }
                         if ["Formule", "Greșeli frecvente"].contains(p.titlu) { Card(culoare: p.titlu == "Formule" ? c : Color(hex: 0xFF9F2E)) { TextLectie(text: p.text, culoare: c) } } else { TextLectie(text: p.text, culoare: c) }
                     }
                 }
+                if pasaje.count > arata { Button { arata += 30 } label: { Pastila(text: "Show more", simbol: "chevron.down", culoare: c) }.buttonStyle(Apasat()) }
                 if intrebari > 0 { NavigationLink { Quiz(titlu: fisa.titlu) { await $0.quizLectie(fisa) } } label: { Pastila(text: "Test yourself (\(intrebari))", simbol: "checkmark.seal.fill", culoare: c) }.buttonStyle(Apasat()) }
                 InfoSursa(f: fisa)
             }.padding(.horizontal, 6).padding(.bottom, 12)
@@ -86,20 +88,21 @@ struct EcranLectie: View {
 struct Adunate: View {
     @Environment(Model.self) private var model
     let titlu: String, sectiune: String, gol: String
+    var intai = ""          // materia care stă prima, oricare ar fi profilul
     @State private var p: [Pasaj]?
     var body: some View {
-        let grupe = model.profil.ordoneaza(Dictionary(grouping: p ?? [], by: \.fisa.materie).sorted { $0.key < $1.key }) { $0.key }
-        ScrollView {
-            LazyVStack(alignment: .leading, spacing: 10) {
-                if let p, p.isEmpty { Text(gol).font(.footnote).foregroundStyle(.secondary) }
-                ForEach(grupe, id: \.key) { g in
-                    let t = Materie.pentru(g.key)
-                    Label(Interfata.materie(g.key), systemImage: t.simbol).font(.system(.headline, design: .rounded)).foregroundStyle(t.culoare)
+        let grupe = model.profil.ordoneaza(Dictionary(grouping: p ?? [], by: \.fisa.materie).sorted { $0.key < $1.key }) { $0.key }.sorted { $0.key == intai && $1.key != intai }
+        List {
+            if let p, p.isEmpty { Text(gol).font(.footnote).foregroundStyle(.secondary).listRowBackground(Color.clear) }
+            ForEach(grupe, id: \.key) { g in
+                let t = Materie.pentru(g.key)
+                Section {
                     ForEach(g.value) { x in
-                        NavigationLink(value: x.fisa) { Card(culoare: t.culoare) { VStack(alignment: .leading, spacing: 5) { Text(x.fisa.titlu).font(.system(.footnote, design: .rounded, weight: .bold)); TextLectie(text: x.text, culoare: t.culoare).font(.footnote) } } }.buttonStyle(Apasat())
+                        NavigationLink(value: x.fisa) { VStack(alignment: .leading, spacing: 5) { Text(x.fisa.titlu).font(.system(.footnote, design: .rounded, weight: .bold)); TextLectie(text: x.text, culoare: t.culoare).font(.footnote) }.padding(.vertical, 6) }
+                            .listRowBackground(RoundedRectangle(cornerRadius: 20, style: .continuous).fill(t.culoare.opacity(0.14)))
                     }
-                }
-            }.padding(.horizontal, 4).padding(.bottom, 10)
+                } header: { Label(Interfata.materie(g.key), systemImage: t.simbol).font(.system(.headline, design: .rounded)).foregroundStyle(t.culoare).textCase(nil) }
+            }
         }
         .overlay { if p == nil { ProgressView() } }
         .navigationTitle(titlu).task { if p == nil { p = await model.biblioteca.sectiuni(sectiune) } }

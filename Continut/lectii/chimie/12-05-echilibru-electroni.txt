@@ -1,0 +1,92 @@
+@materie Chimie
+@clasa XII
+@capitol Echilibrul chimic
+# Cum se deplasează echilibrul: presiune, temperatură, concentrație
+@cuvinte deplasarea echilibrului, principiul lui Le Châtelier, presiune mare, temperatură mare, sinteza amoniacului, reacție exotermă, reacție endotermă, număr de moli de gaz, reactanți, produși, Haber, randament, influența presiunii, influența temperaturii
+## Pe scurt
+Un sistem la echilibru se opune schimbării. Presiunea mai mare deplasează echilibrul spre partea cu mai puțini moli de gaz. Temperatura mai mare îl deplasează în sensul reacției endoterme. O concentrație mai mare de reactant îl deplasează spre produși.
+## Definiții
+Reacția exotermă degajă căldură; încălzirea o împinge înapoi, spre reactanți.
+Reacția endotermă absoarbe căldură; încălzirea o ajută, spre produși.
+Dacă numărul de moli de gaz este același în ambele părți, presiunea nu schimbă echilibrul.
+Constanta de echilibru se schimbă doar cu temperatura.
+## Formule
+N₂ + 3H₂ ⇌ 2NH₃: 4 moli de gaz → 2 moli de gaz, exotermă
+Presiune mai mare: spre NH₃. Temperatură mai mare: spre N₂ și H₂
+## Exemplu rezolvat
+2SO₂ + O₂ ⇌ 2SO₃, exotermă. Ce condiții dau mai mult SO₃?
+În stânga sunt 3 moli de gaz, în dreapta 2: presiunea mare ajută.
+Reacția degajă căldură: temperatura mică ajută, dar nu prea mică, altfel reacția e lentă. Catalizatorul V₂O₅ o grăbește.
+## Greșeli frecvente
+Catalizatorul grăbește atingerea echilibrului, nu mărește cantitatea de produs.
+Substanțele solide și lichide nu se numără la efectul presiunii.
+## Întrebări
+? Spre ce se deplasează N₂O₄ ⇌ 2NO₂ când crește presiunea?
++ spre N₂O₄
+- spre NO₂
+- nu se schimbă
+= Este partea cu mai puțini moli de gaz.
+? Ce face încălzirea unei reacții exoterme aflate la echilibru?
++ o deplasează spre reactanți
+- o deplasează spre produși
+- nu are efect
+= Sistemul se opune consumând căldura.
+? H₂ + I₂ ⇌ 2HI, toate gaze. Ce face presiunea?
++ nu schimbă echilibrul
+- îl deplasează spre HI
+- îl deplasează spre H₂
+= Sunt 2 moli de gaz în ambele părți.
+? Ce schimbă valoarea constantei de echilibru?
++ temperatura
+- catalizatorul
+- presiunea
+= Celelalte schimbă doar compoziția sau viteza.
+? Dacă scoți mereu produsul din vas, echilibrul se deplasează...
++ spre produși
+- spre reactanți
+- deloc
+= Sistemul încearcă să refacă produsul scos.
+# Configurația electronică: ordinea substraturilor și excepțiile
+@cuvinte configurație electronică, substrat, orbital, 1s 2s 2p 3s 3p 4s 3d, crom, cupru, excepții, substrat semiocupat, substrat complet, regula lui Hund, principiul lui Pauli, metale tranziționale, electroni de valență, stabilitate
+## Pe scurt
+Electronii ocupă orbitalii în ordinea energiei: 1s, 2s, 2p, 3s, 3p, 4s, 3d, 4p. Cromul și cuprul sunt excepții: un electron trece din 4s în 3d, fiindcă substratul d pe jumătate ocupat (d⁵) sau complet (d¹⁰) este mai stabil. Cromul este [Ar]3d⁵4s¹, iar cuprul [Ar]3d¹⁰4s¹.
+## Definiții
+Principiul lui Pauli: un orbital are cel mult doi electroni, cu spin opus.
+Regula lui Hund: orbitalii cu aceeași energie primesc întâi câte un electron.
+Numărul maxim de electroni: s are 2, p are 6, d are 10, f are 14.
+## Formule
+Fe (Z = 26): [Ar]3d⁶4s²; Fe²⁺: [Ar]3d⁶; Fe³⁺: [Ar]3d⁵
+Pe stratul n încap cel mult 2n² electroni
+## Exemplu rezolvat
+Scriem configurația manganului, Z = 25.
+[Ar] are 18 electroni, deci mai rămân 7: doi merg în 4s și cinci în 3d.
+Rezultă [Ar]3d⁵4s²: substratul d este deja semiocupat, deci nu e nevoie de excepție.
+## Greșeli frecvente
+La ionizare pleacă întâi electronii din 4s, nu cei din 3d.
+4s se ocupă înaintea lui 3d, deși are numărul stratului mai mare.
+## Întrebări
+? Câți electroni încap într-un substrat p?
++ 6
+- 2
+- 10
+= Are 3 orbitali a câte 2 electroni.
+? Ce configurație are cuprul, Z = 29?
++ [Ar]3d¹⁰4s¹
+- [Ar]3d⁹4s²
+- [Ar]3d⁸4s³
+= Substratul d complet este mai stabil.
+? Ce spune regula lui Hund?
++ orbitalii de aceeași energie primesc întâi câte un electron
+- fiecare strat are 8 electroni
+- electronii stau în nucleu
+= Astfel se resping mai puțin.
+? Ce electroni pierde întâi fierul?
++ pe cei din 4s
+- pe cei din 3d
+- pe cei din 1s
+= Fe²⁺ rămâne cu 3d⁶.
+? Câți electroni încap cel mult pe stratul 3?
++ 18
+- 8
+- 32
+= 2·3² = 18.

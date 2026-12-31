@@ -1,0 +1,139 @@
+@materie Informatică
+@clasa XI
+@capitol Grafuri și metode de programare
+# Drumuri minime în grafuri: Dijkstra, Bellman-Ford, Floyd-Warshall
+@cuvinte drum minim, cel mai scurt drum, Dijkstra, Bellman-Ford, Floyd-Warshall, Roy-Floyd, costuri negative, muchii negative, ciclu negativ, coadă de priorități, GPS, distanță minimă, graf ponderat, relaxare
+## Pe scurt
+Pentru drumul minim dintr-un nod se folosește Dijkstra, dacă toate costurile sunt pozitive sau zero. Dacă există costuri negative, se folosește Bellman-Ford, care este mai lent, dar corect. Floyd-Warshall află drumurile minime între toate perechile de noduri.
+## Definiții
+Relaxarea unei muchii înseamnă să verifici dacă drumul prin ea este mai scurt decât cel știut: d[v] = min(d[v], d[u] + cost).
+Dijkstra alege mereu nodul nevizitat cu distanța cea mai mică și nu se mai întoarce la el; de aceea nu suportă costuri negative.
+Bellman-Ford relaxează toate muchiile de V - 1 ori și descoperă și ciclurile negative.
+Ciclul negativ are suma costurilor sub zero; dacă există, drumul minim nu mai are sens.
+## Formule
+Dijkstra cu coadă de priorități: O((V + E)·log V)
+Bellman-Ford: O(V·E)
+Floyd-Warshall: O(V³)
+Fără costuri, BFS dă drumul cu cele mai puține muchii: O(V + E)
+## Exemplu rezolvat
+Muchii: A→B cost 4, A→C cost 5, C→B cost -3.
+Dijkstra fixează B la distanța 4, apoi C la 5, și nu mai schimbă B.
+Corect este drumul A→C→B, cu costul 2. Bellman-Ford îl găsește la a doua trecere.
+## Greșeli frecvente
+Nu se repară Dijkstra adunând o constantă la toate muchiile: drumurile cu mai multe muchii ar crește mai mult.
+BFS nu ține cont de costuri.
+## Întrebări
+? Ce algoritm folosești dacă graful are costuri negative, dar fără ciclu negativ?
++ Bellman-Ford
+- Dijkstra
+- BFS
+= Dijkstra poate da un rezultat greșit.
+? Ce complexitate are Floyd-Warshall?
++ O(V³)
+- O(V)
+- O(E·log V)
+= Are trei bucle după noduri.
+? De câte ori relaxează Bellman-Ford toate muchiile?
++ V - 1
+- E
+- de două ori
+= Un drum simplu are cel mult V - 1 muchii.
+? Ce află Floyd-Warshall?
++ drumurile minime între toate perechile de noduri
+- arborele de cost minim
+- gradul nodurilor
+= Rezultatul este o matrice de distanțe.
+? Ce este un ciclu negativ?
++ un ciclu cu suma costurilor sub zero
+- un ciclu cu număr impar de muchii
+- un ciclu fără noduri
+= Parcurs la nesfârșit, ar micșora mereu costul.
+# Quicksort și merge sort: cum lucrează și cât durează
+@cuvinte quicksort, merge sort, sortare rapidă, interclasare, pivot, partiționare, cazul cel mai rău, cazul mediu, cazul defavorabil, divide et impera, stabil, sortare stabilă, n log n, sortări eficiente
+## Pe scurt
+Quicksort alege un pivot, pune elementele mai mici în stânga și pe cele mai mari în dreapta, apoi sortează părțile. În medie face O(n log n) pași, dar în cazul cel mai rău, când pivotul este mereu cel mai mic sau cel mai mare element, ajunge la O(n²). Merge sort împarte șirul în două și interclasează; face mereu O(n log n), dar cere memorie în plus.
+## Definiții
+Pivotul este elementul față de care se împarte șirul.
+Interclasarea unește două șiruri deja ordonate într-unul singur, în timp liniar.
+O sortare stabilă păstrează ordinea dintre elementele egale. Merge sort este stabilă, quicksort de obicei nu.
+## Formule
+Quicksort: medie O(n log n), cel mai rău O(n²), memorie O(log n) în medie
+Merge sort: O(n log n) mereu, memorie O(n)
+## Exemplu rezolvat
+Șirul 1, 2, 3, 4, 5 cu pivotul mereu primul element.
+Pivotul 1 lasă la dreapta 4 elemente, pivotul 2 lasă 3 și tot așa: 4 + 3 + 2 + 1 = 10 comparații, adică n(n - 1)/2.
+Cu pivotul din mijloc sau ales la întâmplare, șirul se împarte aproape egal și cazul rău devine foarte rar.
+## Greșeli frecvente
+Un șir deja sortat nu este ușor pentru quicksort cu pivotul la capăt: este chiar cazul cel mai rău.
+În C++ „sort” nu garantează ordinea elementelor egale; pentru asta există „stable_sort”.
+## Întrebări
+? Când ajunge quicksort la O(n²)?
++ când pivotul împarte mereu șirul foarte inegal
+- când șirul are elemente negative
+- când n este impar
+= De exemplu pe un șir sortat, cu pivotul la capăt.
+? Ce complexitate are merge sort în cazul cel mai rău?
++ O(n log n)
+- O(n²)
+- O(n)
+= Împarte mereu în jumătăți.
+? Ce dezavantaj are merge sort?
++ cere memorie în plus
+- nu merge pe numere negative
+- este O(n³)
+= Are nevoie de un șir auxiliar.
+? Ce este interclasarea?
++ unirea a două șiruri ordonate
+- alegerea pivotului
+- ștergerea dublurilor
+= Se compară primele elemente rămase.
+? Cum eviți de obicei cazul rău la quicksort?
++ alegi pivotul la întâmplare
+- sortezi șirul de două ori
+- dublezi memoria
+= Astfel împărțirea este de regulă echilibrată.
+# Numărarea arborilor și a grafurilor
+@cuvinte câți arbori, câte grafuri, arbori etichetați, formula lui Cayley, graf complet, număr de muchii, noduri numerotate, arbore parțial, arbori binari, numerele lui Catalan
+## Pe scurt
+Cu n noduri numerotate se pot forma n^(n-2) arbori diferiți (formula lui Cayley) și 2^(n(n-1)/2) grafuri neorientate. Un arbore cu n noduri are mereu n - 1 muchii, iar graful complet are n(n-1)/2.
+## Definiții
+Doi arbori etichetați sunt diferiți dacă există două noduri legate într-unul și nelegate în celălalt.
+Arborele parțial al unui graf conex conține toate nodurile lui și n - 1 dintre muchii.
+Numărul formelor de arbori binari cu n noduri este numărul lui Catalan: 1, 2, 5, 14, 42.
+## Formule
+Arbori etichetați: n^(n-2)
+Muchii în graful complet: n(n-1)/2
+Grafuri neorientate: 2^(n(n-1)/2)
+Grafuri orientate, fără bucle: 2^(n(n-1))
+Catalan: C_n = (2n)!/(n!·(n+1)!)
+## Exemplu rezolvat
+Câți arbori etichetați au 4 noduri? 4^(4-2) = 16.
+Verificare: 4 stele, câte una pentru fiecare centru, și 4!/2 = 12 lanțuri. 4 + 12 = 16.
+## Greșeli frecvente
+Fără etichete se numără doar formele: cu 4 noduri sunt numai două, steaua și lanțul.
+## Întrebări
+? Câți arbori etichetați au 3 noduri?
++ 3
+- 1
+- 6
+= 3^(3-2) = 3.
+? Câte muchii are graful complet cu 6 noduri?
++ 15
+- 30
+- 6
+= 6·5/2 = 15.
+? Câte grafuri neorientate se pot face cu 3 noduri numerotate?
++ 8
+- 3
+- 6
+= Sunt 3 muchii posibile, deci 2³ = 8.
+? Câte muchii are un arbore cu 20 de noduri?
++ 19
+- 20
+- 40
+= Mereu n - 1.
+? Câte forme de arbori binari au 3 noduri?
++ 5
+- 3
+- 6
+= Este al treilea număr al lui Catalan.

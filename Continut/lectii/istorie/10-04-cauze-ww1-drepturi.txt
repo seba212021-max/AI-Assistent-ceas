@@ -1,0 +1,91 @@
+@materie Istorie
+@clasa X
+@capitol Lumea între 1789 și 1914
+# Criza din iulie 1914: cum a devenit un atentat război general
+@cuvinte criza din iulie, atentatul de la Sarajevo, Gavrilo Princip, Franz Ferdinand, ultimatum, Austro-Ungaria, Serbia, alianțe, mobilizare, Tripla Alianță, Antanta, Rusia, Germania, cauzele primului război mondial, reacție în lanț, de ce a început
+## Pe scurt
+Atentatul din 28 iunie 1914 a fost pretextul. Austro-Ungaria a acuzat Serbia și i-a declarat război, cu sprijinul Germaniei. Rusia a mobilizat pentru Serbia, iar alianțele au tras în conflict, una după alta, marile puteri. În câteva zile, criza locală a devenit război european.
+## Definiții
+Alianța obligă statele să se ajute la război: Tripla Alianță (Germania, Austro-Ungaria, Italia) și Antanta (Franța, Rusia, Marea Britanie).
+Mobilizarea pregătește armata de luptă; odată pornită, vecinii se grăbeau să facă la fel.
+Cauzele adânci au fost rivalitatea dintre puteri, naționalismul, cursa înarmărilor și sistemul de alianțe.
+## Cronologie
+28 iunie 1914: Franz Ferdinand este ucis la Sarajevo de Gavrilo Princip
+23 iulie: ultimatumul austro-ungar către Serbia
+28 iulie: Austro-Ungaria declară război Serbiei
+1 august: Germania declară război Rusiei
+3 august: Germania declară război Franței
+4 august: Germania intră în Belgia, iar Marea Britanie îi declară război
+## Exemplu rezolvat
+Arată lanțul de la atentat la intrarea Marii Britanii.
+Atentat → război Austro-Ungaria - Serbia → Rusia mobilizează → Germania declară război Rusiei și Franței → Germania trece prin Belgia neutră → Marea Britanie intră în război.
+## Greșeli frecvente
+Pretextul nu este cauza: fără tensiunile vechi, atentatul ar fi putut rămâne o criză locală.
+Italia, deși în Tripla Alianță, a rămas neutră în 1914 și a trecut de partea Antantei în 1915.
+## Întrebări
+? Cui i-a declarat război Austro-Ungaria la 28 iulie 1914?
++ Serbiei
+- Rusiei
+- Italiei
+= După un ultimatum acceptat doar în parte.
+? De ce a intrat Marea Britanie în război?
++ Germania a încălcat neutralitatea Belgiei
+- a fost atacată de Serbia
+- avea alianță cu Austro-Ungaria
+= La 4 august 1914.
+? Ce stat a mobilizat pentru a sprijini Serbia?
++ Rusia
+- Italia
+- Turcia
+= Germania a văzut mobilizarea ca pe o amenințare.
+? Ce este mobilizarea?
++ pregătirea armatei pentru luptă
+- semnarea păcii
+- retragerea trupelor
+= Era greu de oprit odată începută.
+? Ce stat din Tripla Alianță a rămas neutru în 1914?
++ Italia
+- Germania
+- Austro-Ungaria
+= A intrat în 1915, de partea Antantei.
+# Declarația drepturilor omului și ale cetățeanului
+@cuvinte Declarația Drepturilor Omului și ale Cetățeanului, 26 august 1789, Revoluția Franceză, libertate, egalitate, proprietate, suveranitatea națiunii, separarea puterilor, Adunarea Națională Constituantă, iluminism, drepturi naturale
+## Pe scurt
+Declarația Drepturilor Omului și ale Cetățeanului a fost adoptată la 26 august 1789 de Adunarea Națională Constituantă a Franței. Spune că oamenii se nasc liberi și egali în drepturi și că puterea vine de la națiune, nu de la rege.
+## Definiții
+Drepturile naturale, după Declarație, sunt libertatea, proprietatea, siguranța și împotrivirea la asuprire.
+Suveranitatea națiunii înseamnă că puterea aparține poporului, nu unei persoane.
+Privilegiile erau drepturi speciale ale nobilimii și clerului; fuseseră desființate în noaptea de 4 august 1789.
+## Exemplu rezolvat
+Comparăm Declarația din 1789 cu cea a ONU.
+1789: document francez, despre om și cetățean, scris în revoluție.
+10 decembrie 1948: Declarația Universală a Drepturilor Omului, adoptată de ONU după al Doilea Război Mondial, pentru toate popoarele.
+## Greșeli frecvente
+Nu se confundă cu Declarația de Independență a SUA, din 4 iulie 1776.
+Femeile nu au primit atunci aceleași drepturi politice; Olympe de Gouges a cerut acest lucru în 1791.
+## Întrebări
+? Când a fost adoptată Declarația franceză?
++ 26 august 1789
+- 14 iulie 1789
+- 10 decembrie 1948
+= La 14 iulie căzuse Bastilia.
+? De la cine vine puterea, după Declarație?
++ de la națiune
+- de la rege
+- de la Biserică
+= Este ideea de suveranitate a națiunii.
+? Cine a adoptat Declarația?
++ Adunarea Națională Constituantă
+- regele
+- Napoleon
+= Regele a acceptat-o mai târziu, sub presiune.
+? Ce s-a desființat la 4 august 1789?
++ privilegiile nobilimii și ale clerului
+- monarhia
+- armata
+= A fost sfârșitul vechii ordini feudale.
+? Ce organizație a adoptat Declarația Universală din 1948?
++ ONU
+- NATO
+- Uniunea Europeană
+= La Paris, la 10 decembrie 1948.

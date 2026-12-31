@@ -1,0 +1,48 @@
+@materie Chimie
+@clasa X
+@capitol Hidrocarburi
+# Adiția la alchene: regula lui Markovnikov și efectul peroxizilor
+@cuvinte adiție, propenă, etenă, butenă, HCl, HBr, acid bromhidric, acid clorhidric, Markovnikov, anti-Markovnikov, peroxizi, Kharasch, 2-bromopropan, 1-bromopropan, 2-cloropropan, hidrogenare, bromurare, apă de brom, produs principal
+## Pe scurt
+Alchenele adiționează H₂, Br₂, HX sau apă la legătura dublă. La alchenele nesimetrice, hidrogenul din HX se leagă la carbonul dublei legături cu mai mulți hidrogeni, iar halogenul la celălalt (regula lui Markovnikov). Cu peroxizi, doar HBr se adiționează invers.
+## Definiții
+Adiția este reacția în care se rupe legătura π și se leagă doi atomi sau două grupe, fără să se elimine nimic.
+Produsul principal este cel care se formează în cantitatea cea mai mare.
+Efectul peroxizilor (Kharasch): în prezența lor, HBr se adiționează anti-Markovnikov.
+## Formule
+CH₃-CH=CH₂ + HX → CH₃-CHX-CH₃ (2-halogenopropan)
+CH₃-CH=CH₂ + HBr, cu peroxizi → CH₃-CH₂-CH₂Br (1-bromopropan)
+CH₂=CH₂ + H₂O → CH₃-CH₂-OH
+## Exemplu rezolvat
+Ce se formează din 1-butenă și HCl?
+CH₃-CH₂-CH=CH₂: carbonul 1 are doi hidrogeni, carbonul 2 are unul.
+Hidrogenul merge la carbonul 1, clorul la carbonul 2: rezultă 2-clorobutan.
+## Greșeli frecvente
+Peroxizii nu schimbă adiția HCl sau HI, ci numai pe cea a HBr.
+La alchenele simetrice, ca etena, regula nu are ce să aleagă.
+## Întrebări
+? Unde se leagă hidrogenul, după Markovnikov?
++ la carbonul cu mai mulți hidrogeni
+- la carbonul cu mai puțini hidrogeni
+- la orice carbon, la fel de des
+= Halogenul merge la carbonul mai substituit.
+? Ce se obține din etenă și apă, cu acid sulfuric?
++ etanol
+- metanol
+- etan
+= Este o adiție de apă.
+? Ce hidracid reacționează altfel cu peroxizi?
++ HBr
+- HCl
+- HI
+= Este efectul Kharasch.
+? Ce arată decolorarea apei de brom?
++ prezența unei legături multiple
+- prezența unui alcan
+- prezența apei
+= Bromul se adiționează la legătura dublă sau triplă.
+? Ce se obține din propenă și H₂, cu nichel?
++ propan
+- propină
+- propanol
+= Este hidrogenare.

@@ -9,7 +9,7 @@ struct AsistentApp: App {
     var body: some Scene {
         WindowGroup {
             Radacina().environment(model).preferredColorScheme(.dark).tint(.accent).dynamicTypeSize(Demo.text)
-                .task { await model.deschideDatele(); Demo.porneste(model) }
+                .task { await model.deschideDatele(); Demo.porneste(model); await Voce.comuna.cauta() }
         }
         .onChange(of: faza) { _, f in
             if f == .active { model.activ(true) } else if f == .background { model.activ(false); Model.programeazaVerificarea() }
@@ -41,7 +41,7 @@ struct Radacina: View {
                     case .bac: AlegeQuiz(bac: true)
                     case .carduri: Carduri()
                     case .formule: Adunate(titlu: "Formulas", sectiune: "Formule", gol: "Formulas come from the downloaded lessons.")
-                    case .cronologie: Adunate(titlu: "Timeline", sectiune: "Cronologie", gol: "The timeline comes from the history lessons.")
+                    case .cronologie: Adunate(titlu: "Timeline", sectiune: "Cronologie", gol: "The timeline comes from the history lessons.", intai: "Istorie")
                     case .fapte: Fapte()
                     case .istoric: Istoric()
                     case .favorite: Favorite()

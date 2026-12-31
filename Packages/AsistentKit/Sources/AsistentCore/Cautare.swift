@@ -111,7 +111,11 @@ public final class Cautare {
     /// Termenii cu sens ai întrebării, corectați și ponderați după raritate.
     func pregateste(_ q: String) -> (termeni: [Termen], corecturi: [String: String]) {
         let nume = Cautare.numeProprii(q)
-        var cuv = Text.cuvinte(q).filter { !Text.goale.contains($0) }
+        // „un copil de 13 ani”: vârsta e un caz anume, lecția spune regula pe intervale
+        // la fel clasa: „fracțiile pentru clasa a V-a”; iar „să fii cetățean” nu e o întrebare despre „fii”
+        var faraVarsta = q.replacingOccurrences(of: #"(?i)\b(?:de|la|are|am|avea) \d{1,2} (?:de )?ani\b|\b(?:unul|una|altul|alta) de \d{1,2}\b|\b(?:pentru|la|de|din|în|in) (?:un elev (?:de|din) )?clasa a? ?(?:[ivx]+|\d{1,2})(?:-?a)?\b"#, with: " ", options: .regularExpression)
+        if !q.contains("„"), !q.contains("\"") { faraVarsta = faraVarsta.replacingOccurrences(of: #"(?i)\b(?:să|sa) fii\b"#, with: " ", options: .regularExpression) }
+        var cuv = Text.cuvinte(Text.cuFormule(faraVarsta.contains(where: \.isLetter) ? faraVarsta : q)).filter { !Text.goale.contains($0) }
         if Text.inEngleza(q) { cuv.removeAll(where: Text.goaleEngleza.contains) }
         if cuv.isEmpty { cuv = Text.cuvinte(q) }
         // „se scrie sau sau s-au?”: întrebarea e despre cratimă, iar cuvintele în sine sunt de legătură

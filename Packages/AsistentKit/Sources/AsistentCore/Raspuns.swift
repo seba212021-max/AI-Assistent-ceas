@@ -60,8 +60,25 @@ public enum Asamblare {
             r.gasite.removeAll { !bun($0) }; r.aproape.removeAll { !bun($0) }
             if r.gasite.isEmpty { return .necunoscut(apropiate: r.apropiate.filter { $0.materie == Urgente.materie }, corecturi: r.corecturi, motiv: "Nu am un sfat sigur pentru asta. Spune-i unui părinte sau întreabă medicul ori farmacistul; dacă e grav, sună la 112.") }
         }
-        // exemplul lucrat dintr-o lecție nu trece înaintea rezumatului ei, dacă și rezumatul are tot ce s-a întrebat
-        if let g = r.gasite.first, g.pasaj.titlu == "Exemplu rezolvat", !Text.cuvinte(q).contains("exemplu"), let i = r.gasite.firstIndex(where: { $0.pasaj.fisa.cheie == g.pasaj.fisa.cheie && ["Pe scurt", "Definiții"].contains($0.pasaj.titlu) && $0.acoperire >= g.acoperire - 0.05 }) { r.gasite.insert(r.gasite.remove(at: i), at: 0) }
+        // un quiz din aceeași lecție despre altceva („merge sort” la o întrebare despre „quicksort”): rezumatul, dacă îl are
+        if let g = r.gasite.first, g.pasaj.fisa.tip == .lectie, g.pasaj.nr >= Pachet.nrIntrebari, let w = r.ponderi.max(by: { $0.pondere < $1.pondere }), w.forme.isDisjoint(with: Text.cuvinte(g.pasaj.text).map(Text.radacina)),
+           let y = c.document(g.pasaj).first(where: { $0.titlu == "Pe scurt" && !w.forme.isDisjoint(with: Text.cuvinte($0.text).map(Text.radacina)) }) {
+            r.gasite.insert(Gasit(pasaj: y, scor: g.scor, acoperire: g.acoperire), at: 0)
+        }
+        // între articole de lege apropiate contează titlul; iar un articol care doar pomenește cuvintele nu trece înaintea unei lecții despre ele
+        if let g = r.gasite.first, g.pasaj.fisa.tip == .lege {
+            func titlul(_ x: Gasit) -> Double { let t = Set(Text.cuvinte(x.pasaj.fisa.titlu + " " + x.pasaj.titlu).map(Text.radacina)); return r.ponderi.reduce(0) { $0 + ($1.forme.isDisjoint(with: t) ? 0 : $1.pondere) } }
+            if let i = r.gasite.indices.filter({ r.gasite[$0].pasaj.fisa.tip == .lege && r.gasite[$0].scor >= g.scor - 0.12 }).max(by: { r.gasite[$0].scor + 0.2 * titlul(r.gasite[$0]) < r.gasite[$1].scor + 0.2 * titlul(r.gasite[$1]) }), i > 0 { r.gasite.insert(r.gasite.remove(at: i), at: 0) }
+            else if titlul(g) < 0.3, Text.faraDiacritice(q).range(of: #"\b(?:constituti|articol|art\.|lege[ai])"#, options: .regularExpression) == nil, let i = r.gasite.firstIndex(where: { $0.pasaj.fisa.tip == .lectie && $0.scor >= g.scor - 0.12 && titlul($0) >= 0.3 }) { r.gasite.insert(r.gasite.remove(at: i), at: 0) }
+        }
+        // exemplul lucrat dintr-o lecție nu trece înaintea rezumatului ei, dacă și rezumatul are tot ce s-a întrebat; la „de ce”, nici definițiile
+        if let g = r.gasite.first, g.pasaj.fisa.tip == .lectie, !Text.cuvinte(q).contains("exemplu") {
+            let cauza = Cautare.asteptat(q) == .cauza
+            if g.pasaj.titlu == "Exemplu rezolvat" || cauza && ["Definiții", "Cronologie", "Greșeli frecvente"].contains(g.pasaj.titlu) && !Cautare.areRaspuns(extras(q, g.pasaj), .cauza, q) {
+                if let i = r.gasite.firstIndex(where: { $0.pasaj.fisa.cheie == g.pasaj.fisa.cheie && ($0.pasaj.titlu == "Pe scurt" || !cauza && $0.pasaj.titlu == "Definiții") && $0.acoperire >= g.acoperire - 0.05 }) { r.gasite.insert(r.gasite.remove(at: i), at: 0) }
+                else if cauza, let y = c.document(g.pasaj).first(where: { $0.titlu == "Pe scurt" }), g.acoperire >= 0.6 { r.gasite.insert(Gasit(pasaj: y, scor: g.scor, acoperire: g.acoperire), at: 0) }
+            }
+        }
         // „Când a fost Caragiale președinte?”: un pasaj despre președinți care nu pomenește numele nu e un răspuns
         let nume = Text.numeProprii(q), fapta = Text.fapta(q)
         func nuRaspunde(_ g: Gasit) -> Bool {
@@ -159,7 +176,7 @@ public enum Asamblare {
             var bun: (String, Double) = ("", 0.95)
             for s in prop where !text.contains(s) { let n = nota(s); if n > bun.1 { bun = (s, n) } }
             guard !bun.0.isEmpty, text.count + bun.0.count < 520 else { break }
-            text += "\n" + bun.0; lipsa.subtract(acopera(bun.0)); if bun.0.contains(where: { $0.isNumber }) { areNumar = true }
+            text = acopera(bun.0).count > acopera(prim).count && text == prim ? bun.0 + "\n" + prim : text + "\n" + bun.0; lipsa.subtract(acopera(bun.0)); if bun.0.contains(where: { $0.isNumber }) { areNumar = true }
         }
         return text
     }
@@ -192,12 +209,14 @@ public enum Asamblare {
         guard prop.count > 1 else { return p.text }
         let nq = Text.faraDiacritice(q)
         let vreaNumar = ["cand", "in ce an", "cat ", "cati ", "cate ", "ce data"].contains { nq.contains($0) }
+        let vreaLista = nq.range(of: #"(?i)\b(?:cele|care sunt) (?:doua|trei|patru|cinci|sase|sapte|opt|noua|zece|\d+)\b"#, options: .regularExpression) != nil
         var note: [(Int, Double)] = [], potriviri: [Int] = []
         for (i, s) in prop.enumerated() {
             let r = Set(Text.cuvinte(s).map(Text.radacina))
             var n = Double(r.intersection(caut).count) - 0.35 * Double(r.intersection(caut).intersection(titlu).count)
             if vreaNumar, s.contains(where: \.isNumber) { n += 0.8 }
             if i == 0 { n += 0.6 }
+            if vreaLista, s.filter({ $0 == "," }).count + (s.contains(" și ") ? 1 : 0) >= 2 { n += 1.2 }
             n -= Double(s.count) / 900
             note.append((i, n)); potriviri.append(r.intersection(caut).count)
         }

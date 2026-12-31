@@ -45,10 +45,10 @@ final class ButoaneTests: XCTestCase {
         apasa("Details"); sleep(2); XCTAssertNotEqual(simplu, textePeEcran, "„Details” nu schimbă textul"); poza("detalii")
         apasa("View source"); vede("License"); poza("sursa")
         apasa("Open all"); vede("Pe scurt")
-        let stea = app.buttons["Add to favorites"]; XCTAssertTrue(stea.waitForExistence(timeout: 10)); stea.tap()
-        XCTAssertTrue(app.buttons["Remove from favorites"].waitForExistence(timeout: 5)); poza("lectie-favorita")
+        let stea = app.buttons.matching(identifier: "Add to favorites").firstMatch; XCTAssertTrue(stea.waitForExistence(timeout: 10)); stea.tap()
+        XCTAssertTrue(app.buttons.matching(identifier: "Remove from favorites").firstMatch.waitForExistence(timeout: 5)); poza("lectie-favorita")
         app.terminate(); porneste("favorite"); vede("Mitoza"); apasa("Mitoza"); vede("Pe scurt")
-        app.buttons["Remove from favorites"].tap()
+        app.buttons.matching(identifier: "Remove from favorites").firstMatch.tap()
         app.terminate(); porneste("favorite"); vede("Tap the star")
     }
     func testSugestiaDePeEcranulPrincipal() {
@@ -93,6 +93,16 @@ final class ButoaneTests: XCTestCase {
         for n in ["Easy", "Hard", "Wrong"] { app.scrollViews.buttons.firstMatch.tap(); vede("Answer"); apasa(n); vede("Tap to flip") }
         poza("carduri")
     }
+    /// Prinde blocajul găsit la audit: aplicația rămânea la „Searching…” sau îngheța la derularea unei lecții.
+    func testNuSeBlocheaza() {
+        for i in 0..<12 {
+            porneste(i % 3 == 2 ? "lectie" : "raspuns"); vede(i % 3 == 2 ? "Pe scurt" : "View source", 25)
+            for _ in 0..<4 { app.swipeUp(velocity: .fast) }
+            for _ in 0..<2 { app.swipeDown(velocity: .fast) }
+            XCTAssertTrue(app.navigationBars.firstMatch.waitForExistence(timeout: 10), "aplicația nu mai răspunde, încercarea \(i + 1)")
+            app.terminate()
+        }
+    }
     func testFaptNou() {
         porneste(); vede("Ask", 25); apasa("Fun facts"); vede("Another one"); let a = textePeEcran
         apasa("Another one"); sleep(2); XCTAssertNotEqual(a, textePeEcran)
@@ -110,7 +120,7 @@ final class ButoaneTests: XCTestCase {
     func testPrimaPornire() {
         porneste("bunvenit"); vede("Welcome", 25); apasa("Profile"); sleep(1); poza("profil")
         app.cells.element(boundBy: 1).tap(); sleep(1)
-        apasa("Start"); vede("Ask"); XCTAssertFalse(text("Welcome").exists)
+        apasa("Start"); XCTAssertTrue(text("Welcome").waitForNonExistence(timeout: 15), "ecranul de întâmpinare nu se închide"); XCTAssertTrue(gaseste("Ask").waitForExistence(timeout: 10)); poza("dupa-intampinare")
     }
     func testScrisDeLaTastatura() {
         porneste(); vede("Ask", 25); apasa("Ask")

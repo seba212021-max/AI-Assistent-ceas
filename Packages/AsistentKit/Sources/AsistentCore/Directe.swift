@@ -100,7 +100,7 @@ extension Cautare {
     static func asteptat(_ q: String) -> Asteptat {
         let t = Text.cuvinte(Text.faraRugaminte(q)).joined(separator: " ")
         if t.range(of: #"^(?:de |cu |pe |la )?cine\b(?! (?:e|este|a fost) (?:un|o) )"#, options: .regularExpression) != nil { return .om }
-        if t.range(of: #"^(?:in ce an|cand|din ce an|in ce ani|in ce perioada|in ce secol)\b(?! (?:se|folosesc|folosim|este corect|scriu|trebuie|un|o|punem|pun)\b)"#, options: .regularExpression) != nil { return .an }
+        if t.range(of: #"^(?:in ce an|cand|din ce an|in ce ani|in ce perioada|in ce secol)\b(?! (?:se|folosesc|folosim|este corect|scriu|trebuie|un|o|punem|pun|ajunge|apare|apar|scade|creste|merge|poate|pot|este|sunt|e|are|au|avem|dau|da|cere|cer|spui|spunem|schimba|devine|iau|ia)\b)"#, options: .regularExpression) != nil { return .an }
         if t.range(of: #"^(?:de |la |cu |in |pe )?(?:cat|cati|cate|cata)\b (?!de ce)"#, options: .regularExpression) != nil { return .numar }
         if t.range(of: #"^(?:de ce(?! (?:are|au|am|ai|avem|aveti) nevoie| depinde| tine| se ocupa| e vorba| sufera| animal| culoare)|din ce cauza|din ce motiv|cum (?:de|se face ca))\b"#, options: .regularExpression) != nil { return .cauza }
         return .orice
@@ -224,7 +224,7 @@ extension Cautare {
 
     /// Răspunsurile scurte, cele mai exacte întâi.
     func direct(_ q: String) -> (gasit: Gasit, text: String)? {
-        for f in [traducere, autorul, viata, durata, procedeu, rolul, definitie, deosebire, superlativ, intaiul, sectiune, cerere] as [(String) -> (gasit: Gasit, text: String)?] { if let x = f(q) { return x } }
+        for f in [traducere, autorul, viata, durata, inAnul, citat, alegere, procedeu, rolul, definitie, deosebire, superlativ, intaiul, sectiune, cerere] as [(String) -> (gasit: Gasit, text: String)?] { if let x = f(q) { return x } }
         return nil
     }
     /// „Cum se calculează media aritmetică?”: lecția care are chiar subiectul în titlu sau printre cuvintele-cheie, nu una care îl pomenește.
@@ -266,18 +266,85 @@ extension Cautare {
         }
         return bun.map { (Gasit(pasaj: $0.1, scor: 1.2, acoperire: 1), $0.2) }
     }
+    /// Locul din lecții care le pune față în față: o lecție cu amândouă în titlu sau o propoziție care le compară.
+    func fataInFata(_ a: [String], _ b: [String]) -> (gasit: Gasit, text: String)? {
+        for p in pachete where !p.enciclopedie {
+            var doc: Int?; try? p.sql.ruleaza("SELECT id, titlu FROM document WHERE tip='lectie'") { let t = Set(Text.cuvinte($0.text(1)).map(Text.radacina)); if (a + b).allSatisfy(t.contains) { doc = $0.int(0) }; return doc == nil }
+            if let doc, let y = (try? p.pasaje(doc: doc))?.first(where: { $0.titlu == "Pe scurt" }) { return (Gasit(pasaj: y, scor: 1.2, acoperire: 1), Asamblare.extras((a + b).joined(separator: " "), y, maxim: 360)) }
+            var bun: (Double, Pasaj, String)?
+            try? p.sql.ruleaza("SELECT rowid FROM cauta WHERE cauta MATCH ? LIMIT 80", [.text((a + b).map { "\"\($0)\"" }.joined(separator: " AND "))]) { r in
+                guard let y = try? p.pasaj(r.int(0)), y.nr < Pachet.nrIntrebari, y.titlu != "Exemplu rezolvat" else { return true }
+                for l in y.text.split(separator: "\n") { for s in Text.propozitii(String(l)) {
+                    let w = Set(Text.cuvinte(s).map(Text.radacina)); guard (a + b).allSatisfy(w.contains), s.range(of: #"(?i)diferen|deoseb|, iar |, dar |; | nu "#, options: .regularExpression) != nil else { continue }
+                    let n = min(Double(s.count), 160) / 160 + (y.titlu == "Greșeli frecvente" ? 0 : 0.4); if n > (bun?.0 ?? 0) { bun = (n, y, s) }
+                } }
+                return true
+            }
+            if let bun { return (Gasit(pasaj: bun.1, scor: 1.2, acoperire: 1), bun.2) }
+        }
+        return nil
+    }
+    /// „TCP sau UDP pentru…?”, „mitoza față de meioză?”: o alegere sau o comparație între două noțiuni.
+    func alegere(_ q: String) -> (gasit: Gasit, text: String)? {
+        let t = Text.cuvinte(Text.faraRugaminte(q)).joined(separator: " ")
+        guard let g = Calcul.gaseste(#"^(?:rezultatul |compara |ce e mai bun |folosesc )?([a-z0-9]+(?: [a-z]+)?) (?:sau|fata de|versus|vs|comparativ cu) (?:cea |cel )?([a-z0-9]+(?: [a-z]+)?)(?: (?:pentru|la|cand|in|si) .+)?$"#, t) else { return nil }
+        let a = Text.cuvinte(g[1]).filter { !Text.goale.contains($0) }.map(Text.radacina), b = Text.cuvinte(g[2]).filter { !Text.goale.contains($0) }.map(Text.radacina)
+        guard !a.isEmpty, !b.isEmpty, a != b else { return nil }
+        return fataInFata(a, b)
+    }
+    /// „Cine era regele României în 1935?”: rândul „Nume: 1930-1940” dintr-o lecție, dacă anul cade înăuntru.
+    func inAnul(_ q: String) -> (gasit: Gasit, text: String)? {
+        guard let g = Calcul.gaseste(#"^cine (?:era|a fost|conducea|domnea) ?(?:pe atunci )?([a-z]*)(?: (?:al |a |in |la )?([a-z ]+?))? (?:in|la|prin) (?:anul )?(\d{3,4})$"#, Text.cuvinte(q).joined(separator: " ")), let an = Int(g[3]) else { return nil }
+        let sefi = ["conducator", "domnitor", "rege", "presedinte"].map(Text.radacina)
+        var rol = Set(Text.variante(g[1]) + (Text.sinonime[Text.radacina(g[1])] ?? [])), loc = Text.cuvinte(g[2]).filter { !Text.goale.contains($0) }.map(Text.radacina)
+        // „cine conducea România în 1970”: după „conducea” vine țara, nu funcția
+        if rol.isDisjoint(with: sefi) { guard loc.isEmpty, !g[1].isEmpty else { return nil }; loc = [Text.radacina(g[1])]; rol = Set(sefi) }
+        let cere = ([" (" + rol.sorted().map { "\"\($0)\"" }.joined(separator: " OR ") + ")"] + loc.map { "\"\($0)\"" }).joined(separator: " AND ")
+        for p in pachete where !p.enciclopedie {
+            var bun: (Pasaj, String)?
+            try? p.sql.ruleaza("SELECT rowid FROM cauta WHERE cauta MATCH ? ORDER BY bm25(cauta, 6.0, 3.0, 1.0) LIMIT 120", [.text(cere)]) { r in
+                guard let y = try? p.pasaj(r.int(0)), y.nr < Pachet.nrIntrebari else { return true }
+                let t = Set(Text.cuvinte(y.fisa.titlu + " " + y.titlu + " " + y.text).map(Text.radacina)); guard !rol.isDisjoint(with: t) else { return true }
+                for l in y.text.split(separator: "\n") {
+                    guard let m = Calcul.gaseste(#"^\W*([^:]{3,90}): (\d{3,4})\s*[-–]\s*(\d{3,4})"#, String(l)), let x = Int(m[2]), let z = Int(m[3]), x <= an, an <= z else { continue }
+                    if an == z, bun == nil { bun = (y, String(l)); continue }   // la schimbare contează cel care a urmat
+                    bun = (y, String(l)); return false
+                }
+                return true
+            }
+            if let bun { return (Gasit(pasaj: bun.0, scor: 1.2, acoperire: 1), bun.1) }
+        }
+        return nil
+    }
+    /// „Autorul, anul și tipul romanului „Ion”?”: titlul dintre ghilimele e subiectul, nu un cuvânt oarecare.
+    func citat(_ q: String) -> (gasit: Gasit, text: String)? {
+        guard let g = Calcul.gaseste(#"[„"“«]([^„”"“»]{2,60})[”"“»]"#, q), g[1].first!.isUppercase, Text.faraDiacritice(q).range(of: #"\b(corect|scrie|cuvantul|cuvinte|inseamna)\b"#, options: .regularExpression) == nil else { return nil }
+        let titlu = Text.cuvinte(g[1]).joined(separator: " "); guard !titlu.isEmpty else { return nil }
+        for p in pachete where !p.enciclopedie {
+            var doc: Int?; try? p.sql.ruleaza("SELECT id, titlu FROM document WHERE tip='lectie'") {
+                if let x = Calcul.gaseste(#"„([^”]+)”"#, $0.text(1)), Text.cuvinte(x[1]).joined(separator: " ") == titlu { doc = $0.int(0) }; return doc == nil }
+            guard let doc, let d = try? p.pasaje(doc: doc) else { continue }
+            let rest = q.replacingOccurrences(of: g[0], with: " "), cer = Text.cuvinte(rest).filter { !Text.goale.contains($0) && !["romanul", "romanului", "poezia", "poeziei", "opera", "operei", "nuvela", "nuvelei", "comedia", "basmul", "poemul", "drama"].contains($0) }.map { Set(Text.variante($0) + (Text.sinonime[Text.radacina($0)] ?? [])) }
+            let multe = cer.count >= 2 && Text.faraDiacritice(q).contains(" si ") || cer.isEmpty
+            func nota(_ y: Pasaj) -> Double {
+                let r = Set(Text.cuvinte(y.text).map(Text.radacina)), n = Double(cer.filter { !$0.isDisjoint(with: r) }.count)
+                return n + (y.titlu == "Pe scurt" ? (multe ? 1.2 : 0.4) : y.titlu == "Exemplu rezolvat" ? -0.5 : 0)
+            }
+            guard let y = d.max(by: { nota($0) < nota($1) }) else { continue }
+            let x = Gasit(pasaj: y, scor: 1.2, acoperire: 1)
+            // titlul lecției „Liviu Rebreanu: „Ion”” spune autorul
+            if Text.cuvinte(rest).contains(where: { $0.hasPrefix("autor") }) || Calcul.gaseste(#"^cine a scris"#, Text.cuvinte(q).joined(separator: " ")) != nil, let a = Calcul.gaseste(#"^(.{4,40}?): „"#, y.fisa.titlu) {
+                return (x, "Autorul: \(a[1]).\n" + (cer.count > 1 ? Asamblare.extras(rest, d.first { $0.titlu == "Pe scurt" } ?? y, maxim: 300) : Text.propozitii((d.first { $0.titlu == "Pe scurt" } ?? y).text).first ?? ""))
+            }
+            return (x, multe && y.titlu == "Pe scurt" ? Asamblare.extras(rest, y, maxim: 420) : Asamblare.complet(rest, x, in: self))
+        }
+        return nil
+    }
     /// „Care e diferența dintre X și Y?”: dacă nicio lecție nu le pune față în față, se dau cele două definiții.
     func deosebire(_ q: String) -> (gasit: Gasit, text: String)? {
         guard let g = Calcul.gaseste(#"^(?:care (?:e|este) |ce )?(?:diferenta|deosebirea|deosebiri|diferente)(?: \w+)? (?:dintre|intre) (.+?) si (.+)$"#, Text.cuvinte(Text.faraRugaminte(q)).joined(separator: " ")) else { return nil }
         let a = Text.cuvinte(g[1]).filter { !Text.goale.contains($0) }.map(Text.radacina), b = Text.cuvinte(g[2]).filter { !Text.goale.contains($0) }.map(Text.radacina); guard !a.isEmpty, !b.isEmpty else { return nil }
-        for p in pachete where !p.enciclopedie {
-            var este = false; try? p.sql.ruleaza("SELECT titlu FROM document") { let t = Set(Text.cuvinte($0.text(0)).map(Text.radacina)); este = (a + b).allSatisfy(t.contains); return !este }
-            if !este { try? p.sql.ruleaza("SELECT rowid FROM cauta WHERE cauta MATCH ? LIMIT 80", [.text((a + b).map { "\"\($0)\"" }.joined(separator: " AND "))]) { r in
-                if let y = try? p.pasaj(r.int(0)) { este = Text.propozitii(y.text).contains { s in let w = Set(Text.cuvinte(s).map(Text.radacina)); return (a + b).allSatisfy(w.contains) && s.range(of: #"(?i)diferen|deoseb|, iar |, dar | nu "#, options: .regularExpression) != nil } }
-                return !este
-            } }
-            if este { return nil }
-        }
+        if let x = fataInFata(a, b) { return x }
         guard let u = definitie("ce este " + g[1]), let v = definitie("ce este " + g[2]), u.gasit.pasaj.fisa.tip == .lectie || v.gasit.pasaj.fisa.tip == .lectie else { return nil }
         return (u.gasit, u.text + "\n" + v.text)
     }

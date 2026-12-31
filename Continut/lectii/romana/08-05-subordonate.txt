@@ -1,0 +1,95 @@
+@materie Limba și literatura română
+@clasa VIII
+@capitol Sintaxa frazei
+# Felurile subordonatelor: subiectivă, predicativă, completivă, atributivă, circumstanțiale
+@cuvinte subordonata subiectivă, subordonata predicativă, completivă directă, completivă indirectă, atributivă, circumstanțială, de loc, de timp, de mod, cauzală, finală, expresii impersonale, e bine, trebuie să, este important, ce fel de propoziție, întrebarea subordonatei, analiza frazei
+## Pe scurt
+O subordonată ține locul unei părți de propoziție și primește aceeași întrebare ca ea. Subiectiva ține locul subiectului, predicativa pe al numelui predicativ, completiva pe al complementului, iar atributiva pe al atributului.
+## Definiții
+Subordonata subiectivă răspunde la „cine?” sau „ce?” și stă pe lângă verbe și expresii impersonale: trebuie, se pare, e bine, e clar, este necesar, este important.
+Subordonata predicativă stă după verbul copulativ „a fi”, „a deveni”, „a părea”: Dorința lui este să plece.
+Completiva directă răspunde la „ce?” sau „pe cine?” pe lângă un verb personal: Știu că vii.
+Completiva indirectă răspunde la „cui?”, „despre ce?”, „la ce?”, „de ce?” pe lângă verb: Mă gândesc să plec.
+Atributiva răspunde la „care?”, „ce fel de?” și determină un substantiv sau un pronume.
+Circumstanțialele arată locul, timpul, modul, cauza, scopul, condiția: unde, când, cum, pentru că, ca să, dacă.
+## Ce faci
+1. Subliniezi predicatele; numărul lor este numărul propozițiilor.
+2. Găsești elementul de relație: că, să, dacă, care, unde, când.
+3. Pui întrebarea de la cuvântul din regentă. Dacă regenta este o expresie impersonală, fără subiect, subordonata e subiectivă.
+## Exemplu rezolvat
+„E clar/1 că a înțeles/2.” și „El spune/1 că a înțeles/2.”
+În prima frază, „e clar” este impersonal: ce e clar? că a înțeles. Subordonată subiectivă.
+În a doua, „spune” are subiectul „el”: ce spune? că a înțeles. Completivă directă.
+## Greșeli frecvente
+Și subiectiva, și completiva directă răspund la „ce?”. Te uiți dacă verbul regent are deja subiect.
+După „trebuie” urmează o subiectivă, nu o completivă directă.
+## Întrebări
+? Ce subordonată este în „Se cuvine să mulțumești”?
++ subiectivă
+- completivă directă
+- atributivă
+= „Se cuvine” este impersonal, iar subordonata îi este subiect.
+? Ce subordonată este în „Problema este că plouă”?
++ predicativă
+- subiectivă
+- cauzală
+= Stă după verbul copulativ „este” și arată ce este problema.
+? Ce subordonată determină un substantiv?
++ atributiva
+- completiva directă
+- subiectiva
+= De exemplu: omul care cântă.
+? Ce subordonată este în „Aud că ai câștigat”?
++ completivă directă
+- subiectivă
+- finală
+= Eu aud. Ce aud? Că ai câștigat.
+? Ce arată subordonata circumstanțială de timp?
++ când are loc acțiunea
+- cui i se adresează acțiunea
+- cum este un lucru
+= Începe adesea cu „când”, „până”, „după ce”.
+# Pronumele relativ și „pe care”; alte greșeli de exprimare
+@cuvinte pronume relativ, care, pe care, complement direct, cartea pe care, fata pe care, dezacord, acord, cacofonie, pleonasm, decât, numai, a fi, fi sau fii, să fii, nu fi, cel mai bine plătiți, din punct de vedere, exprimare corectă, greșeli de limbă
+## Pe scurt
+Când „care” este complement direct, se spune „pe care” și se reia cu un pronume: „filmul pe care l-am văzut”. „Decât” se folosește doar cu verb la negativ. „Fii” se scrie cu doi i la imperativ afirmativ și după „să”; după „nu”, imperativul este „nu fi”.
+## Definiții
+Pronumele relativ (care, cine, ce, cât) leagă subordonata de un cuvânt din regentă și are rol de parte de propoziție.
+„Care” fără „pe” este subiect: omul care vine. „Pe care” este complement direct: omul pe care îl aștept.
+Pleonasmul repetă inutil aceeași idee: „a urca sus”, „a reveni din nou”.
+Dezacordul este lipsa acordului dintre subiect și predicat sau dintre substantiv și adjectiv.
+Verbul „a fi”: „fii cuminte”, „să fii cuminte”, dar „nu fi obraznic”, „ar fi”, „va fi”, „a fi”.
+## Exemplu rezolvat
+Corectăm: „Bluza care am cumpărat-o e mică și costă decât 50 de lei.”
+„Bluza” suferă acțiunea de a cumpăra, deci este complement direct: „Bluza pe care am cumpărat-o”.
+Verbul „costă” nu este negativ: „costă numai 50 de lei” sau „nu costă decât 50 de lei”.
+## Greșeli frecvente
+„Ca și” nu se folosește ca să eviți o cacofonie: „ca profesor”, nu „ca și profesor”.
+„Datorită” se spune la cauze bune, „din cauza” la cele rele.
+„Cel mai bine plătiți actori”, nu „cei mai bine plătiți”: „cel” nu se schimbă, pentru că ține de adverb.
+## Întrebări
+? Care formă este corectă?
++ „prietenii pe care îi am”
+- „prietenii care îi am”
+- „prietenii pe care am”
+= Este complement direct, deci cere „pe” și reluarea cu „îi”.
+? Cum se scrie: „Să ... atent!”?
++ fii
+- fi
+- fiii
+= După „să”, la persoana a II-a singular, sunt doi i.
+? Care formă este corectă?
++ „Nu am decât o soră”
+- „Am decât o soră”
+- „Decât am o soră”
+= „Decât” cere verb negativ.
+? Ce greșeală este în „a coborî jos”?
++ pleonasm
+- cacofonie
+- dezacord
+= Coborârea este mereu în jos.
+? „Omul ... a sunat” se completează cu...
++ care
+- pe care
+- căruia
+= Omul face acțiunea, deci pronumele este subiect.

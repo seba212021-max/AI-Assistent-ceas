@@ -1,0 +1,48 @@
+@materie Fizică
+@clasa IX
+@capitol Atracția gravitațională
+# Sateliți și imponderabilitate: de ce plutesc obiectele pe orbită
+@cuvinte imponderabilitate, astronauți, plutesc, stația spațială internațională, ISS, cădere liberă, orbită, satelit, viteză orbitală, gravitație în spațiu, greutate aparentă, lift, microgravitație, prima viteză cosmică, zero g
+## Pe scurt
+Pe orbită gravitația nu dispare: la 400 km înălțime este cam 90% din cea de la sol. Stația și oamenii din ea cad împreună spre Pământ, dar înaintează atât de repede încât îl ocolesc mereu. Fiind în aceeași cădere liberă, nimic nu îi apasă pe podea și plutesc.
+## Definiții
+Imponderabilitatea este starea în care corpul nu apasă pe niciun suport, deși gravitația acționează.
+Greutatea aparentă este forța cu care apeși pe podea sau pe cântar.
+Prima viteză cosmică, circa 7,9 km/s, este viteza unui satelit aflat foarte aproape de Pământ.
+## Formule
+g la înălțimea h: g_h = g₀·R²/(R + h)²
+Viteza pe orbită: v = √(G·M/(R + h))
+Greutatea aparentă în lift: N = m(g + a) la urcare accelerată, N = m(g - a) la coborâre accelerată
+## Exemplu rezolvat
+Cât este g la 1.000 km înălțime? R = 6.370 km.
+g_h = 9,8·(6370/7370)² = 9,8·0,747 ≈ 7,3 m/s².
+Este încă trei sferturi din valoarea de la sol.
+## Greșeli frecvente
+Nu e adevărat că în spațiu, lângă Pământ, „nu există gravitație”: fără ea, satelitul ar pleca în linie dreaptă.
+Masa nu se schimbă pe orbită; doar greutatea aparentă devine zero.
+## Întrebări
+? De ce nu cade un satelit pe Pământ?
++ cade mereu, dar viteza îl face să ocolească planeta
+- nu există gravitație acolo
+- îl susține aerul
+= Mișcarea pe orbită este o cădere continuă.
+? Ce arată cântarul într-un lift care cade liber?
++ zero
+- greutatea normală
+- dublul greutății
+= a = g, deci N = m(g - g) = 0.
+? Ce se întâmplă cu masa unui om pe orbită?
++ rămâne aceeași
+- devine zero
+- se dublează
+= Masa nu depinde de loc.
+? Cât este prima viteză cosmică?
++ circa 7,9 km/s
+- circa 340 m/s
+- circa 300.000 km/s
+= Este viteza pentru o orbită joasă.
+? Când apeși mai tare pe podeaua unui lift?
++ când urcă accelerând
+- când coboară accelerând
+- când stă pe loc
+= N = m(g + a).

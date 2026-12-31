@@ -1,0 +1,43 @@
+@materie Geografie
+@clasa V
+@capitol Terra în Univers
+# Ziua și anul pe alte planete
+@cuvinte cât durează o zi, cât durează un an, rotație, revoluție, Mercur, Venus, Marte, Jupiter, Saturn, Uranus, Neptun, zi mai lungă decât anul, planeta cu cea mai scurtă zi, rotație inversă, perioadă de rotație
+## Pe scurt
+Rotația este învârtirea unei planete în jurul axei, iar revoluția este drumul în jurul Soarelui. Jupiter se rotește cel mai repede, în aproape 10 ore. Venus se rotește cel mai încet: o rotație durează circa 243 de zile terestre, mai mult decât anul ei, de circa 225 de zile.
+## Definiții
+Durata rotației: Mercur 59 de zile, Venus 243 de zile, Pământ 23 h 56 min, Marte 24 h 37 min, Jupiter 9 h 56 min, Saturn circa 10,7 h, Uranus 17 h, Neptun 16 h.
+Durata anului: Mercur 88 de zile, Venus 225 de zile, Pământ 365 de zile, Marte 687 de zile, Jupiter 12 ani, Saturn 29 de ani, Uranus 84 de ani, Neptun 165 de ani.
+Rotația retrogradă este învârtirea în sens invers față de majoritatea planetelor; o au Venus și Uranus.
+## Exemplu rezolvat
+Câți ani pe Marte are un copil de 11 ani tereștri?
+11 · 365 = 4.015 zile. 4.015 : 687 ≈ 5,8. Pe Marte ar avea aproape 6 ani.
+## Greșeli frecvente
+Cu cât planeta este mai departe de Soare, cu atât anul ei este mai lung, nu ziua.
+Pământul se rotește în 23 h 56 min; ziua de 24 h ține cont și de mișcarea în jurul Soarelui.
+## Întrebări
+? Ce planetă se rotește cel mai repede?
++ Jupiter
+- Venus
+- Marte
+= Are nevoie de mai puțin de 10 ore.
+? Ce planetă are anul cel mai scurt?
++ Mercur
+- Neptun
+- Pământ
+= Este cea mai apropiată de Soare.
+? Cum se numește drumul unei planete în jurul Soarelui?
++ revoluție
+- rotație
+- eclipsă
+= Rotația este în jurul axei.
+? Cât durează o zi pe Marte?
++ puțin peste 24 de ore
+- 10 ore
+- 243 de zile
+= Seamănă cu ziua de pe Pământ.
+? Ce are neobișnuit rotația planetei Venus?
++ este inversă și foarte lentă
+- este cea mai rapidă
+- nu există
+= Acolo Soarele răsare în vest.

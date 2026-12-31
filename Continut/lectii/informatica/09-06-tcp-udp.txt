@@ -1,0 +1,44 @@
+@materie Informatică
+@clasa IX
+@capitol Rețele de calculatoare
+# TCP și UDP: când contează siguranța și când viteza
+@cuvinte TCP, UDP, protocol, port, pachet, transmisie video, apel video, apel vocal, jocuri online, streaming, descărcare, e-mail, întârziere, latență, pierderi de pachete, transport
+## Pe scurt
+TCP verifică fiecare pachet, retrimite ce s-a pierdut și păstrează ordinea; se folosește la pagini web, e-mail și fișiere. UDP trimite fără confirmare, deci întârzierea este mică, dar unele pachete se pot pierde; se folosește la apeluri audio și video în direct, jocuri online și DNS.
+## Definiții
+Protocolul este un set de reguli după care comunică două programe.
+Latența este timpul până ajunge un pachet la destinație.
+Portul este numărul care arată cărui program îi sunt destinate datele: 443 pentru HTTPS, 53 pentru DNS.
+## Exemplu rezolvat
+Alegem protocolul pentru două aplicații.
+Un document trimis colegilor: niciun octet nu are voie să lipsească, deci TCP.
+O convorbire în direct: un cadru pierdut nu se mai observă după o clipă, dar o pauză deranjează, deci UDP.
+## Greșeli frecvente
+UDP nu este „mai prost”: aplicația poate corecta singură ce o interesează.
+Filmele de pe platforme se încarcă dinainte și merg de obicei prin TCP sau prin QUIC; apelurile în direct folosesc UDP.
+## Întrebări
+? Ce protocol retrimite pachetele pierdute?
++ TCP
+- UDP
+- IP
+= TCP așteaptă confirmări.
+? De ce folosesc jocurile online UDP?
++ pentru întârziere mică
+- pentru criptare
+- pentru că trimite fișiere mai mari
+= O poziție veche nu mai folosește la nimic, deci nu merită retrimisă.
+? Ce protocol este potrivit pentru copierea unui fișier?
++ TCP
+- UDP
+- DNS
+= Fișierul trebuie să ajungă întreg.
+? Ce este latența?
++ timpul până ajunge un pachet
+- mărimea fișierului
+- numărul de calculatoare
+= Se măsoară în milisecunde.
+? Ce arată portul?
++ programul căruia îi sunt destinate datele
+- orașul serverului
+- viteza conexiunii
+= Adresa IP arată calculatorul, portul arată programul.

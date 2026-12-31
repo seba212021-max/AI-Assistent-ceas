@@ -491,6 +491,14 @@ public enum Probleme {
         let r = (1 << b) + v; return R(rezultat: w(r), pasi: ["\(-v) în binar: \(w(-v))", "Biții inversați: \(w((1 << b) - 1 + v))", "Plus 1: \(w(r))"])
     }
     static func numarare(_ p: Problema) -> R? {
+        // grafuri și arbori cu n noduri numerotate
+        if p.are("nodur|varfur"), p.are("cati|cate"), p.m.count == 1, let n = p.m.first?.n, n >= 1, n <= 30, n == n.rounded(), !p.are("grad|binar|frunz|componente|regulat|izolat") {
+            let k = Int(n)
+            if p.are("arbor"), p.are("etichetat|diferit|distinct|exista|formeaza|numerotat"), !p.are("muchi"), k >= 2 { return R(rezultat: Calcul.scrie(pow(n, n - 2)), pasi: ["Formula lui Cayley, pentru noduri numerotate: n^(n − 2)", "\(k)^\(k - 2) = \(Calcul.scrie(pow(n, n - 2)))"]) }
+            if p.are("muchi"), p.are("arbor") { return R(rezultat: "\(k - 1)", pasi: ["Un arbore cu n noduri are n − 1 muchii."]) }
+            if p.are("muchi"), p.are("graf\\w* complet") { return R(rezultat: "\(k * (k - 1) / 2)", pasi: ["n(n − 1)/2 = \(k) · \(k - 1) / 2"]) }
+            if p.are("grafuri neorientate"), k <= 11 { let e = k * (k - 1) / 2; return R(rezultat: Calcul.scrie(pow(2, Double(e))), pasi: ["Muchii posibile: \(k) · \(k - 1) / 2 = \(e)", "Fiecare muchie există sau nu: 2^\(e)"]) }
+        }
         if p.are("cautar\\w+ binar"), p.are("comparat|pasi|cate|cat"), let n = p.m.map(\.n).max(), n >= 1 { let k = Int(floor(log2(n))) + 1; return R(rezultat: "Cel mult \(k)", pasi: ["⌊log₂ n⌋ + 1 = ⌊\(s(log2(n), 2))⌋ + 1 = \(k)", "La fiecare pas rămâne cel mult jumătate din elemente."]) }
         if let g = p.g(#"cate numere(?: naturale)?(?: pare| impare)?(?: sunt)?(?: exista)?(?: au)?(?: de)?(?: exact)? (\d+|doua|trei|patru|cinci|sase) cifre"#), !p.are("pare|impare|divizib|suma|formate"), let k = Int(g[1]) ?? ["doua": 2, "trei": 3, "patru": 4, "cinci": 5, "sase": 6][g[1]], k >= 1, k <= 15 {
             if p.are("distinct|diferite") { guard k <= 10 else { return R(rezultat: "0", pasi: ["Există doar 10 cifre."]) }; let f = [9] + (0..<(k - 1)).map { 9 - $0 }; return R(rezultat: Calcul.scrie(Double(f.reduce(1, *))), pasi: ["Prima cifră nu poate fi 0: 9 variante. Apoi câte una mai puțin.", f.map(String.init).joined(separator: " · ") + " = \(Calcul.scrie(Double(f.reduce(1, *))))"]) }

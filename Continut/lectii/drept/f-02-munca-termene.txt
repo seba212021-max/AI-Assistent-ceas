@@ -1,0 +1,87 @@
+@materie Drept
+@clasa Facultate
+@capitol Dreptul muncii și termenele
+# Contractul de muncă: probă, concediu, program, demisie
+@cuvinte Codul muncii, contract individual de muncă, perioadă de probă, concediu de odihnă, 20 de zile, zile lucrătoare, 90 de zile, 120 de zile, preaviz, demisie, concediere, ore suplimentare, 40 de ore, angajat, angajator, salariat, funcție de conducere, funcție de execuție
+## Pe scurt
+Contractul de muncă se încheie în scris, de regulă pe durată nedeterminată. Concediul de odihnă este de cel puțin 20 de zile lucrătoare pe an. Perioada de probă este de cel mult 90 de zile calendaristice pentru funcții de execuție și 120 pentru funcții de conducere.
+## Definiții
+Perioada de probă verifică dacă angajatul se potrivește postului; în timpul ei, oricare parte poate încheia contractul printr-o notificare scrisă, fără preaviz.
+Preavizul este timpul dintre anunț și plecare. La demisie: cel mult 20 de zile lucrătoare la execuție și 45 la conducere.
+Timpul normal de lucru este de 8 ore pe zi și 40 de ore pe săptămână. Sub 18 ani este de 6 ore pe zi și 30 pe săptămână.
+Se poate munci de la 16 ani; la 15 ani numai cu acordul părinților.
+## Exemplu rezolvat
+O contabilă este angajată la 1 martie, cu 90 de zile de probă. Până când durează?
+Se numără zilele calendaristice, cu tot cu sâmbete și duminici.
+31 de zile în martie, 30 în aprilie și 29 în mai: proba se încheie la 29 mai.
+## Greșeli frecvente
+Concediul se numără în zile lucrătoare, proba în zile calendaristice.
+Lecția rezumă Codul muncii după surse consultate la 31 decembrie 2026, nu este textul oficial. Înainte de o decizie, verifici legea în vigoare sau întrebi Inspecția Muncii.
+## Întrebări
+? Câte zile lucrătoare de concediu are cel puțin un salariat pe an?
++ 20
+- 10
+- 30
+= Contractul poate prevedea mai multe.
+? În ce fel de zile se numără perioada de probă?
++ calendaristice
+- lucrătoare
+- bancare
+= Intră și weekendurile.
+? Câte ore pe săptămână are programul normal?
++ 40
+- 48
+- 30
+= 8 ore pe zi, 5 zile.
+? De la ce vârstă poți munci fără acordul părinților?
++ 16 ani
+- 18 ani
+- 14 ani
+= La 15 ani este nevoie de acordul lor.
+? În perioada de probă, contractul se poate încheia...
++ printr-o notificare scrisă, fără preaviz
+- doar în instanță
+- doar cu acordul ambelor părți
+= Motivarea nu este obligatorie.
+# Prescripția: cât timp poți cere un drept în instanță
+@cuvinte prescripție extinctivă, termen general, 3 ani, Codul civil, termen de prescripție, datorie veche, drept la acțiune, 10 ani, suspendare, întrerupere, creanță, proces, instanță
+## Pe scurt
+Prescripția extinctivă înseamnă că, după un anumit timp, nu mai poți obține în instanță obligarea celuilalt. Termenul general din Codul civil este de 3 ani, dacă legea nu prevede altul.
+## Definiții
+Termenele speciale sunt excepții: de exemplu 10 ani pentru anumite drepturi reale și pentru repararea unor prejudicii grave.
+Suspendarea oprește curgerea termenului o vreme; întreruperea îl face să înceapă de la zero, de exemplu când datornicul recunoaște datoria.
+Termenul curge, de regulă, de când ai aflat sau trebuia să afli că dreptul s-a născut.
+## Exemplu rezolvat
+Un împrumut trebuia înapoiat la 10 mai 2024. Până când se poate cere în instanță?
+Termenul general: 3 ani, deci până la 10 mai 2027.
+Dacă la 1 martie 2026 datornicul recunoaște în scris datoria, termenul reîncepe de atunci.
+## Greșeli frecvente
+O datorie prescrisă, plătită de bunăvoie, rămâne plătită.
+Judecătorul nu aplică prescripția singur în materie civilă; trebuie să o ceară cel interesat.
+Prescripția penală are alte termene. Lecția rezumă legea după surse consultate la 31 decembrie 2026, nu este textul oficial.
+## Întrebări
+? Cât este termenul general de prescripție în Codul civil?
++ 3 ani
+- 1 an
+- 30 de ani
+= Se aplică dacă legea nu prevede altul.
+? Ce efect are întreruperea?
++ termenul începe din nou de la zero
+- termenul se înjumătățește
+- dreptul dispare
+= De exemplu prin recunoașterea datoriei.
+? Ce se pierde prin prescripție?
++ dreptul de a obține obligarea în instanță
+- cetățenia
+- proprietatea asupra casei
+= Datoria poate fi plătită în continuare de bunăvoie.
+? De când curge de obicei termenul?
++ de când ai aflat sau trebuia să afli de dreptul tău
+- de la naștere
+- de la proces
+= Regula protejează pe cel care nu putea ști.
+? Cine invocă prescripția într-un proces civil?
++ partea interesată
+- judecătorul, mereu
+- martorul
+= Instanța nu o aplică din oficiu.
