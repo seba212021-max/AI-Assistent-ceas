@@ -10,16 +10,18 @@ struct Atribut {
     var propozitie: String? = nil   // rezerva: propoziția din articol care conține așa ceva
     var feluri: [String] = []   // ce fel de operă se caută întâi: „Titanic (film din 1997)”
 
+    var inainte: [String] = []   // „Mureșul” poate fi și județ: întâi articolul „Râul Mureș”
+
     static let toate: [Atribut] = [
         .init(cere: #"\bdensitat\w+( populatiei)?"#, campuri: ["Densitate"]),
         .init(cere: #"\bpopulati\w+|\bcati (?:locuitori|oameni)( (?:are|traiesc|locuiesc|sunt))?|\bnumarul de locuitori"#, campuri: ["Populație", "Populație (estimare)"], alaturi: ["Recensământ"], propozitie: #"\d.*locuitori|populați.*\d{3}"#),
-        .init(cere: #"\bsuprafat\w+|\bcat de (?:mare|intins\w*)\b"#, campuri: ["Suprafață (km²)", "Suprafață"], propozitie: #"suprafaț.*\d"#),
+        .init(cere: #"\bsuprafat\w+|\bcat de (?:mare|intins\w*)\b"#, campuri: ["Suprafață (km²)", "Suprafață", "Diametru", "Rază"], propozitie: #"suprafaț.*\d"#),
         .init(cere: #"\b(?:la ce )?altitudin\w+|\bla ce inaltime\b"#, campuri: ["Altitudine (m)", "Înălțime"], propozitie: #"altitudin.*\d"#),
         .init(cere: #"\binaltime\w*|\bcat de inalt\w*"#, campuri: ["Înălțime", "Altitudine (m)"], propozitie: #"(?:înălțime|altitudine|înalt).*\d+.{0,12}\bm|\d+.{0,12}\bm.*(?:înălțime|înalt)"#),
-        .init(cere: #"\blungim\w+|\bcat de lung\w*|\bcati (?:km|kilometri)( are)?"#, campuri: ["Lungime (km)"], propozitie: #"(?:lungime|lung).*\d"#),
+        .init(cere: #"\blungim\w+|\bcat de lung\w*|\bcati (?:km|kilometri)( are)?"#, campuri: ["Lungime (km)"], propozitie: #"(?:lungime|lung).*\d"#, inainte: ["raul"]),
         .init(cere: #"\badancim\w+|\bcat de adanc\w*"#, campuri: ["Adâncime maximă"], propozitie: #"adânc.*\d"#),
-        .init(cere: #"\b(?:de )?unde izvora\w+|\bizvorul\b"#, campuri: ["Izvor"], alaturi: ["Altitudinea izvorului (m)"], propozitie: #"izvor(?:ăște|ul|ește|asc)"#),
-        .init(cere: #"\b(?:in ce|unde) se varsa\b"#, campuri: ["Vărsare"], propozitie: #"se varsă|vărsare"#),
+        .init(cere: #"\b(?:de )?unde izvora\w+|\bizvorul\b"#, campuri: ["Izvor"], alaturi: ["Altitudinea izvorului (m)"], propozitie: #"izvor(?:ăște|ul|ește|asc)"#, inainte: ["raul"]),
+        .init(cere: #"\b(?:in ce|unde) se varsa\b"#, campuri: ["Vărsare"], propozitie: #"se varsă|vărsare"#, inainte: ["raul"]),
         .init(cere: #"\bmoned\w+"#, campuri: ["Moneda"], propozitie: #"moned"#),
         .init(cere: #"\bce limba (?:oficiala|se vorbeste)|\blimb\w+ oficial\w+"#, campuri: ["Limbi oficiale"], propozitie: #"limb[aăi]\w* oficial"#),
         .init(cere: #"\bcapital[ae]\b"#, campuri: ["Capitala"], propozitie: #"capital[aă]"#),
@@ -74,7 +76,9 @@ extension Cautare {
     func atribut(_ intrebare: String) -> (gasit: Gasit, text: String, sigur: Bool)? {
         let q = Text.faraRugaminte(intrebare)
         guard let (a, rest) = Atribut.potrivit(q) else { return nil }
-        let w = Text.cuvinte(rest).filter { !Text.goale.contains($0) }
+        let tot = Text.cuvinte(rest), w = tot.filter { !Text.goale.contains($0) }
+        // „cel bun” face parte din nume, „e” și „lui” de la început nu
+        let intreg = tot.drop { Text.goale.contains($0) || Atribut.trecatoare.contains($0) }.joined(separator: " ")
         guard !w.isEmpty, w.count <= 6 else { return nil }
         // întâi numele cu tot cu „lacul”, „turnul”, apoi fără ele
         let scurt = w.filter { !Atribut.trecatoare.contains($0) }
@@ -82,7 +86,7 @@ extension Cautare {
             let cheie = nume.map(Text.radacina).joined(separator: " ")
             var rezerva: (Gasit, String, Bool)?
             for p in pachete where p.enciclopedie {
-                for d in (a.feluri.isEmpty ? [] : p.numit(cheie, feluri: a.feluri)) + p.numit(cheie).reversed() where !p.ascunse.contains(d) {
+                for d in (a.feluri.isEmpty ? [] : p.numit(cheie, feluri: a.feluri)) + p.intocmai(intreg) + a.inainte.flatMap { p.numit(Text.radacina($0) + " " + cheie) } + p.numit(cheie).reversed() where !p.ascunse.contains(d) {
                     guard let pas = try? p.pasaje(doc: d), let titlu = pas.first?.fisa.titlu else { continue }
                     if let x = pas.first(where: { $0.titlu == Atribut.sectiune }) {
                         let v = Atribut.valori(pas.filter { $0.titlu == Atribut.sectiune }.map(\.text).joined(separator: "\n"))

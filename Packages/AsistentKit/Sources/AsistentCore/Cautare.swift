@@ -201,6 +201,16 @@ public final class Cautare {
                 for d in p.numit(r[i..<(i + n)].joined(separator: " ")) { gasite.append((i..<(i + n), d)) }
             }
         }
+        // titlurile cu aceeași rădăcină cu altul se recunosc doar scrise întocmai
+        let tot = Text.cuvinte(q)
+        for n in stride(from: min(6, tot.count), through: 1, by: -1) {
+            for i in 0...(tot.count - n) {
+                let f = Array(tot[i..<(i + n)]), sens = f.filter { !Text.goale.contains($0) }
+                guard let prim = sens.first, !(sens.count == 1 && Text.usoare.contains(prim)), !Text.goale.contains(f[0]), !Text.goale.contains(f[n - 1]) else { continue }
+                guard let d = p.intocmai(f.joined(separator: " ")).first, let a = c.firstIndex(of: prim), a + sens.count <= c.count else { continue }
+                gasite.insert((a..<(a + sens.count), d), at: 0)
+            }
+        }
         return Dictionary(gasite.prefix(6).map { ($0.1, Set(r[$0.0])) }, uniquingKeysWith: { $0.union($1) })
     }
 

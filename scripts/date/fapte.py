@@ -22,7 +22,7 @@ def main():
                 for q in prop(p):
                     q = q.strip()
                     if not 60 <= len(q) <= 230 or not (CEL.search(q) and LOC.search(q) or ALT.search(q)) or RAU.search(q) or INC.match(q): continue
-                    if q[-1] != "." or q.count("(") != q.count(")") or "()" in q or q.count("„") != q.count("”") or re.search(r"[\[\]{}|=<>]|Q\d{4}|\bde\s*,|,\s*,|\bde\s*\.", q): continue
+                    if q[-1] != "." or q.count("(") != q.count(")") or "()" in q or q.count("„") != q.count("”") or re.search(r"[\[\]{}|=<>]|Q\d{4}|\bde\s*,|,\s*,|\bde\s*\.|\b(?:de|la|în|circa|aproximativ|cu|are)\s*(?:;|\.$)|\(în\s*[;)]|;\s*în\s*[;)]|,\s*în\)|\bde (?:și|deasupra)\b|\b(?:aproximativ|circa)\s*,", q): continue
                     u = plat(q)
                     if not cap or not any(w[:6] in u for w in cap): continue      # subiectul trebuie numit în propoziție
                     k = hashlib.md5(u.encode()).hexdigest()

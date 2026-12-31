@@ -20,14 +20,19 @@ SABLON = re.compile(r"\{\{([^{}]*)\}\}", re.S)
 FISIER = re.compile(r"^\s*:?(fișier|fişier|imagine|file|image|categorie|category|media|wikt|commons|s|d)\s*:", re.I)
 
 LUNI = "ianuarie februarie martie aprilie mai iunie iulie august septembrie octombrie noiembrie decembrie".split()
-LIMBI = set("de hu fr en it la pl es eu uk sr-latn sr sv pt ru bg tr el gr he ar cs sk hr sl sq nl da no fi et lv lt ja zh ko fa hy ka ga cy ca gl ro rum".split())
+LIMBI = set("de hu fr en it la pl es eu uk sr-latn sr sv pt ru bg tr el gr he ar cs sk hr sl sq nl da no fi et lv lt ja zh ko fa hy ka ga cy ca gl ro rum tk uz az be mk bs af eo sw vi th id ms mn kk is mt lb br fo ur bn ta yi ku ps tt ab os rmy lat grc".split())
+NUME_LIMBI = dict(x.split(":") for x in "en:engleză fr:franceză de:germană hu:maghiară it:italiană la:latină es:spaniolă pl:poloneză eu:bască uk:ucraineană sr:sârbă sr-latn:sârbă sv:suedeză pt:portugheză ru:rusă bg:bulgară tr:turcă el:greacă gr:greacă he:ebraică ar:arabă cs:cehă sk:slovacă hr:croată sl:slovenă sq:albaneză nl:olandeză da:daneză no:norvegiană fi:finlandeză et:estonă lv:letonă lt:lituaniană ja:japoneză zh:chineză ko:coreeană fa:persană hy:armeană ka:georgiană ga:irlandeză cy:galeză ca:catalană gl:galiciană ro:română yi:idiș be:belarusă mk:macedoneană uz:uzbecă tk:turkmenă kk:kazahă mn:mongolă is:islandeză vi:vietnameză".split())
 MASURI = {"km2": "km²", "km²": "km²", "m2": "m²", "m3": "m³", "km3": "km³", "sqmi": "mile pătrate", "oilbbl": "barili de petrol", "ft": "ft", "c": "°C", "f": "°F", "km/h": "km/h", "ha": "ha"}
 
 TARI = dict(x.split(":") for x in "ROM:România ROU:România MDA:Moldova FRA:Franța DEU:Germania GER:Germania ITA:Italia ESP:Spania PRT:Portugalia GBR:Regatul_Unit ENG:Anglia SCO:Scoția IRL:Irlanda USA:Statele_Unite CAN:Canada MEX:Mexic BRA:Brazilia ARG:Argentina RUS:Rusia UKR:Ucraina POL:Polonia CZE:Cehia SVK:Slovacia HUN:Ungaria AUT:Austria CHE:Elveția SUI:Elveția BEL:Belgia NLD:Olanda NED:Olanda DNK:Danemarca SWE:Suedia NOR:Norvegia FIN:Finlanda GRC:Grecia GRE:Grecia TUR:Turcia BGR:Bulgaria BUL:Bulgaria SRB:Serbia HRV:Croația CRO:Croația SVN:Slovenia CHN:China JPN:Japonia KOR:Coreea_de_Sud IND:India AUS:Australia NZL:Noua_Zeelandă EGY:Egipt ISR:Israel ZAF:Africa_de_Sud KAZ:Kazahstan MNG:Mongolia".replace(" ", "\n").split("\n"))
 TARI = {k: v.replace("_", " ") for k, v in TARI.items()}
 
+ENGLEZA = False   # pus de curata(): în engleză numerele și lunile rămân cum sunt scrise
+MONTHS = "January February March April May June July August September October November December".split()
+
 def numar(x):   # în șabloane numerele sunt scrise englezește: 4000000, 12.5
     x = x.replace("\u2212", "-")
+    if ENGLEZA: return x
     if re.fullmatch(r"-?\d{5,}", x): return f"{int(x):,}".replace(",", ".")
     if re.fullmatch(r"-?\d+\.\d{1,2}", x): return x.replace(".", ",")
     if re.fullmatch(r"\d{1,3}(,\d{3})+(\.\d+)?", x): return x.replace(",", "§").replace(".", ",").replace("§", ".")
@@ -35,7 +40,7 @@ def numar(x):   # în șabloane numerele sunt scrise englezește: 4000000, 12.5
 
 def data_text(z):
     z = [int(x) for x in z]
-    if len(z) >= 2 and 1 <= z[1] <= 12: return (f"{z[2]} " if len(z) > 2 and 1 <= z[2] <= 31 else "") + f"{LUNI[z[1] - 1]} {z[0]}"
+    if len(z) >= 2 and 1 <= z[1] <= 12: return (f"{z[2]} " if len(z) > 2 and 1 <= z[2] <= 31 else "") + f"{(MONTHS if ENGLEZA else LUNI)[z[1] - 1]} {z[0]}"
     return str(z[0]) if z else ""
 
 def sablon(m):
@@ -47,12 +52,14 @@ def sablon(m):
     if n in ("convert", "conv", "convertește", "cvt", "conversie", "unitate", "unități", "unit", "val", "num", "dim"):
         if n == "val":
             z = dict(x.split("=", 1) for x in p[1:] if "=" in x); return ((numar(a[0]) if a else "") + (f"·10^{z['e'].strip()}" if "e" in z else "") + " " + z.get("u", z.get("ul", "")).strip()).strip()
+        if len(a) > 2 and re.fullmatch(r"[\d.,]+", a[1]): return f"{numar(a[0])}–{numar(a[1])} {MASURI.get(a[2].lower(), a[2])}"
         if len(a) > 2 and a[1] in ("-", "–", "to", "și", "x", "by"): return f"{numar(a[0])}{'–' if a[1] in ('-', '–', 'to') else ' ' + a[1] + ' '}{numar(a[2])} " + (MASURI.get(a[3].lower(), a[3]) if len(a) > 3 else "")
         return " ".join([numar(a[0])] + [MASURI.get(x.lower(), x) for x in a[1:2]]) if a else ""
     if n == "plural" and a and len(a) >= 3:
         try: k = int(re.sub(r"\D", "", a[0]))
         except ValueError: return ""
         return numar(a[0]) + " " + (a[1] if k == 1 else a[2] if len(a) < 4 or 1 <= k % 100 <= 19 else a[3])
+    if n in LIMBI and a: return ((NUME_LIMBI.get(n, "") + " ").lstrip() if not ENGLEZA else "") + a[0]   # „din {{fr|menhir}}” se citește „din franceză menhir”
     if n in LIMBI or n in ("nc", "sic", "jud", "partid", "grafem", "afi", "sms", "hms", "uss", "legend"): return a[-1] if n == "legend" and a else a[0] if a else ""
     if n in ("unbulleted list", "ubl", "ublist", "plainlist", "flatlist", "hlist", "listă simplă"): return ", ".join(x.strip(" *\n").replace("\n*", ", ") for x in a if x.strip(" *\n"))
     if n.upper() in TARI and len(n) == 3: return TARI[n.upper()]
@@ -83,6 +90,7 @@ def tabele(t):   # {| ... |}, și imbricate
     return "".join(r)
 
 def curata(t, limba):
+    global ENGLEZA; ENGLEZA = limba == "en"
     t = COMENT.sub("", t); t = REF.sub("", t)
     t = re.sub(r"<math[^>]*>(.*?)</math>", lambda m: " " + formula(m.group(1)) + " ", t, flags=re.S | re.I)
     t = BLOC.sub("", t)
@@ -207,6 +215,12 @@ def principale(r):
     for x in subd.values():   # „Țară: România”, „Județ: Cluj”
         a, b = x.get("tip", ""), x.get("nume", "")
         if 2 < len(a) < 30 and 1 < len(b) < 60 and "|" not in a + b and "{" not in a + b: gasite.setdefault(a[0].upper() + a[1:], b)
+    om = "Data nașterii" in gasite or "Ocupație" in gasite
+    for nume, u in {"Înălțime": "cm" if om else "m", "Adâncime maximă": "m", "Suprafață": "km²", "Volum": "km³", "Densitate": "kg/m³" if element else "loc./km²"}.items():
+        v = gasite.get(nume, "")   # numere fără unitate în infocasetă
+        if re.fullmatch(r"[\d.,]+", v): gasite[nume] = v + " " + ("m" if u == "cm" and re.match(r"[12][.,]", v) else u)
+    for nume in ("Punct de topire", "Punct de fierbere"):
+        if re.search(r"(?:^|, )[\d.,]+$", gasite.get(nume, "")): gasite[nume] += " K"
     if len(gasite) < 2: return ""
     return "\n".join(f"{k}: {v}{'' if v.endswith('.') else '.'}" for k, v in gasite.items())
 

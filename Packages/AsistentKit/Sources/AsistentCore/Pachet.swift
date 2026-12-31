@@ -90,6 +90,11 @@ public final class Pachet {
     static let feluri: Set<String> = ["film", "serial", "roman", "carte", "piesa", "poezie", "nuvela", "opera", "cantec", "album", "limbaj", "planeta", "element", "oras"]
     /// Articolul cu exact acest titlu sau cu o redirecționare așa. Cheia: rădăcinile, fără cuvintele de legătură.
     /// Un singur cuvânt poate fi și numele de familie al cuiva cunoscut; acela stă sub cheia cu „~”.
+    /// Titlul scris întocmai (fără diacritice), pentru numele care au aceeași rădăcină cu altul.
+    func intocmai(_ nume: String) -> [Int] {
+        guard areNume else { return [] }
+        return ((try? sql.unul("SELECT doc FROM nume WHERE cheie=?", [.text("=" + nume)]) { $0.int(0) }) ?? nil).map { [$0] } ?? []
+    }
     func numit(_ cheie: String, feluri f: [String] = []) -> [Int] {
         guard areNume else { return [] }
         if !f.isEmpty { return f.compactMap { try? sql.unul("SELECT doc FROM nume WHERE cheie=?", [.text(cheie + " ~" + $0)]) { $0.int(0) } } }
@@ -296,7 +301,12 @@ public final class Constructor {
         try sql.executa("CREATE TABLE nume(cheie TEXT PRIMARY KEY, doc INTEGER) WITHOUT ROWID")
         var alese: [String: Int] = [:]
         func cheie(_ s: String) -> String { let c = Text.cuvinte(s).filter { !Text.goale.contains($0) }.map(Text.radacina); return c.count > 6 ? "" : c.joined(separator: " ") }
-        func pune(_ s: String, _ doc: Int) { let c = cheie(s); if c.utf8.count > 1, alese[c] == nil { alese[c] = doc } }
+        func pune(_ s: String, _ doc: Int) {
+            let c = cheie(s)
+            guard let alt = alese[c] else { if c.utf8.count > 1 { alese[c] = doc }; return }
+            // „Luna” și „Luni” au aceeași rădăcină: al doilea rămâne găsibil după forma întocmai
+            if alt != doc { let e = "=" + Text.cuvinte(s).joined(separator: " "); if e.utf8.count > 3, e.utf8.count < 60, alese[e] == nil { alese[e] = doc } }
+        }
         for trecere in 0..<3 {
             try sql.ruleaza(trecere == 1 ? "SELECT id, titlu, cuvinte FROM document WHERE tip='articol' AND cuvinte<>''" : "SELECT id, titlu FROM document WHERE tip='articol'") {
                 let t = $0.text(1), d = $0.int(0)
