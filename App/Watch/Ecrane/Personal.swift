@@ -95,7 +95,7 @@ struct EcranDate: View {
             }.padding(.horizontal, 4).padding(.bottom, 12)
         }
         .navigationTitle("Date").onAppear { alese = d.alese }
-        .confirmationDialog("Ține ceasul pe încărcător și pe Wi-Fi. Descărcarea continuă și cu ecranul stins.", isPresented: $intreabaPornire, titleVisibility: .visible) {
+        .confirmationDialog(Descarcari.intrebarePornire, isPresented: $intreabaPornire, titleVisibility: .visible) {
             Button("Pornește") { if let m = d.manifest { d.porneste(model.depozit.deAdus(m, alese: alese)) } }
         }
     }

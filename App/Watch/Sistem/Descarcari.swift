@@ -78,6 +78,23 @@ final class Descarcari: NSObject {
         if !mici.isEmpty { porneste(mici) }
     }
 
+    /// Pentru descărcările mari: întrebarea ține cont de starea reală a bateriei.
+    static var intrebarePornire: String {
+        let c = WKInterfaceDevice.current(); c.isBatteryMonitoringEnabled = true
+        let peIncarcator = c.batteryState == .charging || c.batteryState == .full
+        return peIncarcator
+            ? "Ceasul e pe încărcător. Lasă-l acolo, pe Wi-Fi: descărcarea continuă și cu ecranul stins."
+            : "Ceasul nu e pe încărcător. Pune-l la încărcat, pe Wi-Fi, înainte să pornești: descărcarea consumă multă baterie."
+    }
+
+    /// Doar pentru capturile din simulator: o listă de pachete inventată, fără rețea și fără scriere pe disc.
+    func demonstratie(activ: Bool) {
+        func p(_ id: String, _ nume: String, _ fel: PachetLa.Fel, _ mb: Int) -> PachetLa { PachetLa(id: id, nume: nume, fel: fel, versiune: "demo", octeti: mb * 1_000_000, sha256: "", recomandat: false, parti: []) }
+        manifest = Manifest(data: "2026-12-31", pachete: [p("demo-ro", "Wikipedia în română", .date, 1000), p("demo-en", "Articole esențiale în engleză", .date, 48), p("demo-model", "Model AI (experimental)", .model, 250)],
+                            noutati: [Noutate(data: "2026-12-31", titlu: "Exemplu de noutate", materie: "Istorie")])
+        if activ { stare = .activ; acum = "Wikipedia în română"; total = 1_000_000_000; descarcati = 420_000_000 }
+    }
+
     // MARK: Pornire, pauză, reluare
 
     func porneste(_ p: [PachetLa]) {

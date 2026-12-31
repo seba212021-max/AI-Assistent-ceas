@@ -12,7 +12,7 @@ say "$N $W"; sim boot "$W" || true; LIM=420 sim bootstatus "$W" -b >/dev/null ||
 LIM=180 sim install "$W" "$DD/Build/Products/Release-watchsimulator/AsistentWatch.app"
 for k in 1 2 3; do LIM=200 sim launch "$W" $ID >/dev/null && break; say "prima lansare a expirat ($k)"; done
 sleep 12; k=0
-for s in ${SCENE:-acasa raspuns calcul nustiu lectie sursa materii clase quiz bac carduri formule cronologie istoric favorite date setari diagnostic orb-asteapta orb-cauta orb-gandeste orb-raspunde orb-nuStie orb-actualizeaza}; do
+for s in ${SCENE:-acasa raspuns calcul nustiu lectie sursa materii clase quiz bac carduri formule cronologie istoric favorite date date-pachete date-progres setari diagnostic orb-asteapta orb-cauta orb-gandeste orb-raspunde orb-nuStie orb-actualizeaza}; do
   k=$((k+1)); LIM=90 sim launch --terminate-running-process "$W" $ID -ecran "$s" >/dev/null || { say "$s: lansare eșuată"; continue; }
   sleep 5; sim io "$W" screenshot "$OUT/$(printf %02d $k)-$s.png" >/dev/null 2>&1 && say "$s" || say "$s: captură eșuată"
 done

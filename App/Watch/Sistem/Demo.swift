@@ -23,6 +23,8 @@ import SwiftUI
         case "istoric": du(.istoric)
         case "favorite": du(.favorite)
         case "date": du(.date)
+        case "date-pachete": m.descarcari.demonstratie(activ: false); du(.date)
+        case "date-progres": m.descarcari.demonstratie(activ: true); du(.date)
         case "setari": du(.setari)
         case "diagnostic": du(.diagnostic)
         case let s where s.hasPrefix("orb-"): m.pune(StareOrb(rawValue: String(s.dropFirst(4))) ?? .asteapta)
