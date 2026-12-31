@@ -1,0 +1,49 @@
+@materie Geografie
+@clasa VI
+@capitol Europa
+# Clima, apele și popoarele Europei
+@cuvinte Europa, climă mediteraneană, climă oceanică, climă continentală, Volga, Dunăre, Rin, Sena, Tamisa, Peninsula Iberică, Peninsula Italică, popoare latine, slave, germanice, limbi europene, fiorduri, taiga, tundră
+## Pe scurt
+Vestul Europei are climă oceanică, blândă și ploioasă; sudul are climă mediteraneană, cu veri uscate; estul are climă continentală, cu ierni reci. Cele mai lungi fluvii sunt Volga și Dunărea. Popoarele fac parte mai ales din grupurile latin, germanic și slav.
+## Definiții
+Clima oceanică: ierni blânde, veri răcoroase, ploi tot anul.
+Clima mediteraneană: veri calde și uscate, ierni blânde și ploioase.
+Clima continentală: diferență mare între vară și iarnă.
+Fiordul este un golf lung și îngust, săpat de ghețar și umplut de mare, ca în Norvegia.
+## Formule
+Volga: circa 3.530 km, cel mai lung fluviu din Europa; Dunărea: 2.850 km
+Popoare latine: români, italieni, francezi, spanioli, portughezi
+Popoare slave: ruși, ucraineni, polonezi, cehi, sârbi, bulgari
+Popoare germanice: germani, englezi, olandezi, suedezi, norvegieni
+## Exemplu rezolvat
+De ce este iarna mai blândă la Londra decât la Moscova, deși latitudinile sunt apropiate?
+Londra este lângă ocean, încălzit de Curentul Atlanticului de Nord. Moscova este departe de ocean, deci aerul se răcește mult iarna.
+## Greșeli frecvente
+Maghiarii, finlandezii și estonienii nu sunt slavi; vorbesc limbi fino-ugrice.
+Dunărea nu este cel mai lung fluviu din Europa, ci al doilea.
+## Întrebări
+? Care este cel mai lung fluviu din Europa?
++ Volga
+- Dunărea
+- Rinul
+= Are circa 3.530 km.
+? Unde sunt veri uscate și ierni ploioase?
++ în Grecia
+- în Irlanda
+- în Finlanda
+= Este climă mediteraneană.
+? Care popor este latin?
++ portughezii
+- polonezii
+- suedezii
+= Limba lor vine din latină.
+? Ce este un fiord?
++ un golf îngust săpat de ghețar
+- o insulă
+- un deșert
+= Norvegia are multe fiorduri.
+? De ce are Moscova ierni reci?
++ este departe de ocean
+- este la malul mării
+- este la ecuator
+= Climă continentală.

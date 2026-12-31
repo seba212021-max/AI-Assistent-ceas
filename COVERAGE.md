@@ -2,7 +2,7 @@
 
 Fișier generat cu `scripts/coverage.py` din lecțiile care există cu adevărat.
 
-**Total: 315 de lecții** la clasele V-XII și facultate (introductiv). O lecție are explicație, definiții, un exemplu rezolvat, greșeli frecvente și 5 întrebări.
+**Total: 324 de lecții** la clasele V-XII și facultate (introductiv). O lecție are explicație, definiții, un exemplu rezolvat, greșeli frecvente și 5 întrebări.
 
 **Nicio materie nu este marcată completă.** Lista capitolelor nu a fost încă comparată punct cu punct cu programele oficiale, iar lecțiile nu au fost verificate de un profesor.
 
@@ -10,16 +10,16 @@ Fișier generat cu `scripts/coverage.py` din lecțiile care există cu adevărat
 
 | Materie | V | VI | VII | VIII | IX | X | XI | XII | Facultate |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Limba și literatura română | 3 | 2 | 2 | 2 | 4 | 2 | 11 | 3 | lipsă |
+| Limba și literatura română | 3 | 2 | 2 | 2 | 4 | 3 | 11 | 3 | lipsă |
 | Matematică | 5 | 4 | 5 | 4 | 18 | 11 | 8 | 6 | 3 |
-| Informatică | 2 | 1 | 1 | 2 | 4 | 4 | 3 | 2 | 3 |
+| Informatică | 2 | 2 | 1 | 2 | 4 | 4 | 3 | 2 | 3 |
 | Istorie | 2 | 2 | 2 | 2 | 3 | 3 | 4 | 14 | 3 |
-| Geografie | 1 | 1 | 2 | 2 | 4 | 2 | 2 | 5 | lipsă |
+| Geografie | 2 | 2 | 2 | 2 | 4 | 2 | 2 | 5 | lipsă |
 | Fizică | lipsă | 3 | 2 | 1 | 5 | 4 | 4 | 2 | 3 |
-| Chimie | lipsă | lipsă | 2 | 2 | 5 | 3 | 1 | 2 | 3 |
-| Biologie | 1 | 2 | 2 | 1 | 5 | 3 | 11 | 3 | 3 |
-| Limba engleză | 1 | 1 | 1 | 1 | 4 | 1 | 1 | 1 | lipsă |
-| Limba franceză | 1 | 1 | lipsă | 1 | 3 | 1 | 1 | lipsă | lipsă |
+| Chimie | lipsă | lipsă | 2 | 2 | 5 | 3 | 2 | 2 | 3 |
+| Biologie | 2 | 2 | 2 | 2 | 5 | 3 | 11 | 3 | 3 |
+| Limba engleză | 1 | 1 | 1 | 1 | 4 | 2 | 1 | 1 | lipsă |
+| Limba franceză | 1 | 1 | 1 | 1 | 3 | 1 | 1 | lipsă | lipsă |
 | Logică | lipsă | lipsă | lipsă | lipsă | 18 | lipsă | lipsă | lipsă | lipsă |
 | Psihologie | lipsă | lipsă | lipsă | lipsă | lipsă | 5 | lipsă | lipsă | 3 |
 | Economie | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă | 5 | lipsă | 3 |
@@ -61,6 +61,7 @@ Unele materii nu se predau în toate clasele (de exemplu Logica, doar în a IX-a
 | VIII | Evaluarea Națională | Cum arată Evaluarea Națională la română |
 | IX | Noțiuni de teorie literară | Genurile literare: epic, liric, dramatic; Figurile de stil; Prozodie: rimă, ritm, măsură; Moduri de expunere și perspectiva narativă |
 | X | Limbă și comunicare corectă | Greșeli frecvente de exprimare; Scrierea corectă cu cratimă și „i” |
+| X | Marii clasici și Junimea | Junimea, Titu Maiorescu și marii clasici |
 | XI | Poezia | Mihai Eminescu: „Luceafărul”; Curentele literare: de la romantism la postmodernism; George Bacovia: „Plumb”; Lucian Blaga: „Eu nu strivesc corola de minuni a lumii”; Tudor Arghezi: „Testament” |
 | XI | Proza | Liviu Rebreanu: „Ion”; Camil Petrescu: „Ultima noapte de dragoste, întâia noapte de război”; George Călinescu: „Enigma Otiliei”; Marin Preda: „Moromeții”; Ioan Slavici: „Moara cu noroc”; Ion Creangă: „Povestea lui Harap-Alb” |
 | XII | Dramaturgie și pregătirea examenului | I.L. Caragiale: „O scrisoare pierdută”; Cum se scrie eseul de la Bacalaureat; Texte nonliterare și stilurile limbii |
@@ -100,6 +101,7 @@ Unele materii nu se predau în toate clasele (de exemplu Logica, doar în a IX-a
 | --- | --- | --- |
 | V | Calculatorul | Componentele calculatorului: hardware și software; Internet și siguranța online |
 | VI | Algoritmi și programare vizuală | Scratch: blocuri, repetiții și decizii |
+| VI | Prezentări și comunicare online | Prezentări bune, e-mail și căutare pe internet |
 | VII | Prelucrarea informației | Calcul tabelar: celule, formule, grafice |
 | VIII | Pagini web și programare | Pagini web: HTML și CSS |
 | VIII | Programare | Primul program în Python și C++: citire, decizie, repetiție |
@@ -136,7 +138,8 @@ Unele materii nu se predau în toate clasele (de exemplu Logica, doar în a IX-a
 | Clasa | Capitol | Lecții |
 | --- | --- | --- |
 | V | Terra | Continentele și oceanele |
-| VI | Europa | Europa: țări, capitale, relief |
+| V | Orizontul local și harta | Orientarea, harta și scara |
+| VI | Europa | Europa: țări, capitale, relief; Clima, apele și popoarele Europei |
 | VII | Continente | Africa, Asia și America: repere |
 | VII | Țările lumii | China, India, Japonia, SUA și Brazilia: repere |
 | VIII | România | Carpații, dealurile și câmpiile României |
@@ -171,6 +174,7 @@ Unele materii nu se predau în toate clasele (de exemplu Logica, doar în a IX-a
 | IX | Chimie generală | Structura atomului și tabelul periodic; Legături chimice; Soluții și concentrații; Acizi, baze și pH; Reacții redox și electroliză |
 | X | Chimie organică | Alcani, alchene, alchine; Alcooli, acizi carboxilici și grăsimi; Zaharide și proteine |
 | XI | Reacții în chimia organică | Izomeria și tipurile de reacții organice |
+| XI | Compuși organici în viața de zi cu zi | Polimeri, săpunuri și medicamente |
 | XII | Termochimie și cinetică | Termochimie: reacții exoterme și endoterme; Viteza de reacție și echilibrul chimic |
 | Facultate | Chimie generală | Orbitali, hibridizare și forma moleculelor |
 | Facultate | Chimie analitică | Titrarea, soluțiile tampon și spectroscopia |
@@ -181,11 +185,13 @@ Unele materii nu se predau în toate clasele (de exemplu Logica, doar în a IX-a
 | Clasa | Capitol | Lecții |
 | --- | --- | --- |
 | V | Mediul de viață | Mediul de viață și adaptările viețuitoarelor |
+| V | Grupuri de viețuitoare și mediul lor | Pădurea, balta și pajiștea: cine trăiește unde |
 | VI | Plante și animale | Organele plantei: rădăcină, tulpină, frunză, floare |
 | VI | Lumea vie | Nevertebrate și vertebrate |
 | VII | Sănătatea omului | Alimentație sănătoasă și igienă |
 | VII | Sănătatea corpului | Pubertatea și schimbările corpului |
 | VIII | Evoluție și mediu | Evoluția viețuitoarelor și selecția naturală |
+| VIII | Ereditate și mediu | De ce semănăm cu părinții: gene, cromozomi și variabilitate |
 | IX | Celula | Structura celulei; Diviziunea celulară: mitoza și meioza |
 | IX | Diversitatea lumii vii și ereditatea | Clasificarea viețuitoarelor; Legile lui Mendel; Ereditatea la om și bolile genetice |
 | X | Țesuturi și funcții de nutriție | Țesuturi vegetale și animale; Fotosinteza; Respirația și fermentația |
@@ -205,6 +211,7 @@ Unele materii nu se predau în toate clasele (de exemplu Logica, doar în a IX-a
 | VIII | Grammar | Viitorul: will, going to, present continuous |
 | IX | Timpuri și structuri | Present simple și present continuous; Past simple și present perfect; If clauses: propozițiile condiționale; Passive voice și reported speech |
 | X | Vocabulary | Phrasal verbs și cuvinte înșelătoare |
+| X | Grammar and writing | Relative clauses, gerund și infinitive |
 | XI | Advanced grammar and writing | Opinion essay și conectori |
 | XII | Exam skills | Word formation și competențele lingvistice la Bac |
 
@@ -214,6 +221,7 @@ Unele materii nu se predau în toate clasele (de exemplu Logica, doar în a IX-a
 | --- | --- | --- |
 | V | Vocabulaire | Les nombres, les couleurs, la famille |
 | VI | Les bases | Être, avoir și prezentarea |
+| VII | La vie quotidienne | Verbes pronominaux, l'heure et la négation |
 | VIII | Grammaire | Les verbes en -er, -ir, -re et l'impératif |
 | IX | Timpuri și structuri | Le présent de l'indicatif; Le passé composé et l'imparfait; L'article, le futur et les pronoms |
 | X | Grammaire | Les pronoms relatifs et la comparaison |

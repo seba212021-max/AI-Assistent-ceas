@@ -1,0 +1,48 @@
+@materie Geografie
+@clasa V
+@capitol Orizontul local și harta
+# Orientarea, harta și scara
+@cuvinte puncte cardinale, busolă, nord, sud, est, vest, scară, legendă, plan, hartă, distanță pe hartă, cum mă orientez, Steaua Polară, globul geografic, Google Maps
+## Pe scurt
+Punctele cardinale sunt nord, est, sud și vest. Harta este desenul micșorat al unei părți din Pământ, văzută de sus. Scara arată de câte ori a fost micșorată realitatea, iar legenda explică semnele.
+## Definiții
+Planul arată un loc mic, cu multe detalii; harta arată un teritoriu mare.
+Scara numerică 1:100.000 înseamnă că 1 cm pe hartă este 100.000 cm pe teren, adică 1 km.
+Busola are un ac magnetizat care arată nordul.
+Globul este modelul micșorat al Pământului.
+## Formule
+Distanța reală = distanța pe hartă × numitorul scării
+100.000 cm = 1 km
+La amiază, în România, Soarele este spre sud; umbra arată nordul
+## Exemplu rezolvat
+Două orașe sunt la 6 cm pe o hartă cu scara 1:500.000. Distanța reală: 6 · 500.000 = 3.000.000 cm = 30 km, în linie dreaptă.
+## Greșeli frecvente
+1:25.000 este o scară mai mare decât 1:1.000.000 și are mai multe detalii.
+Distanța în linie dreaptă este mai scurtă decât drumul.
+Nu ține busola lângă telefon sau obiecte de fier.
+## Întrebări
+? Ce arată legenda hărții?
++ înțelesul semnelor
+- povestea locului
+- distanța dintre orașe
+= Fiecare culoare și semn are un sens.
+? La scara 1:100.000, 5 cm înseamnă...
++ 5 km
+- 50 km
+- 500 m
+= 1 cm este 1 km.
+? Unde este Soarele la amiază, în România?
++ spre sud
+- spre nord
+- spre est
+= Răsare la est și apune la vest.
+? Ce arată acul busolei?
++ nordul
+- estul
+- drumul cel mai scurt
+= Este atras de polul magnetic.
+? Care hartă are mai multe detalii?
++ 1:25.000
+- 1:500.000
+- 1:5.000.000
+= Numitor mai mic, micșorare mai mică.

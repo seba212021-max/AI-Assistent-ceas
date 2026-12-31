@@ -1,0 +1,49 @@
+@materie Biologie
+@clasa VIII
+@capitol Ereditate și mediu
+# De ce semănăm cu părinții: gene, cromozomi și variabilitate
+@cuvinte ereditate, gene, cromozomi, variabilitate, gemeni, ADN, dominant, recesiv, 46 de cromozomi, XX, XY, băiat sau fată, asemănare cu părinții, mutație, de ce semăn cu mama
+## Pe scurt
+Moștenim jumătate din informația genetică de la mamă și jumătate de la tată. Ea se află în gene, pe cromozomi. Omul are 46 de cromozomi. Combinația diferită a genelor face ca frații să semene, dar să nu fie identici.
+## Definiții
+Ereditatea este transmiterea caracterelor de la părinți la urmași.
+Variabilitatea este deosebirea dintre indivizii aceleiași specii.
+Gena este o porțiune de ADN care poartă o informație.
+Mutația este o schimbare în ADN; poate fi fără efect, dăunătoare sau, rar, folositoare.
+## Formule
+Celule obișnuite: 46 de cromozomi (23 de perechi)
+Ovul și spermatozoid: câte 23
+XX = fată; XY = băiat
+## Exemplu rezolvat
+Care este șansa ca un copil să fie băiat?
+Mama dă mereu X. Tatăl dă X sau Y, fiecare în jumătate din cazuri. Șansa este de aproximativ 50% la fiecare naștere, oricâți băieți sunt deja în familie.
+## Greșeli frecvente
+Gemenii identici provin din același ovul fecundat; gemenii diferiți sunt ca doi frați obișnuiți.
+Musculatura obținută la sală nu se transmite copiilor.
+Mediul contează: înălțimea depinde și de gene, și de alimentație.
+## Întrebări
+? Câți cromozomi are o celulă obișnuită a omului?
++ 46
+- 23
+- 48
+= 23 de perechi.
+? Cine determină sexul copilului?
++ spermatozoidul tatălui
+- ovulul mamei
+- alimentația
+= Poartă X sau Y.
+? Ce este variabilitatea?
++ deosebirea dintre indivizi
+- creșterea în înălțime
+- o boală
+= Nu există doi oameni complet identici ca viață și aspect.
+? Gemenii identici provin din...
++ un singur ovul fecundat
+- două ovule
+- doi tați
+= De aceea au aproape același ADN.
+? Unde se află genele?
++ pe cromozomi
+- în plasmă
+- în piele, doar
+= În nucleul celulelor.

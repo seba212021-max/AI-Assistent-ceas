@@ -1,0 +1,49 @@
+@materie Limba engleză
+@clasa X
+@capitol Grammar and writing
+# Relative clauses, gerund și infinitive
+@cuvinte relative clauses, who, which, that, whose, where, gerund, infinitive, enjoy doing, want to do, stop doing, stop to do, propoziții relative în engleză, verb plus ing
+## Pe scurt
+Propozițiile relative dau detalii despre un cuvânt: the boy who lives next door. După unele verbe se pune forma în -ing (enjoy reading), după altele infinitivul cu to (want to read). Câteva își schimbă sensul.
+## Definiții
+Who este pentru oameni, which pentru lucruri, that pentru ambele, whose arată posesia, where locul.
+Relativa cu virgule dă o informație în plus și nu acceptă that.
+Gerund înseamnă verb cu -ing folosit ca substantiv.
+## Formule
+-ing: enjoy, avoid, finish, mind, suggest, keep; după prepoziții: good at swimming
+to + verb: want, decide, hope, plan, agree, learn, promise
+stop smoking = a te lăsa de fumat; stop to smoke = a te opri ca să fumezi
+remember doing = îți amintești că ai făcut; remember to do = nu uiți să faci
+## Exemplu rezolvat
+Unește: „This is the girl. Her brother won the race.”
+This is the girl whose brother won the race. Este vorba de posesie, deci whose.
+## Greșeli frecvente
+„I look forward to hear” este greșit; corect: I look forward to hearing from you.
+Nu dubla subiectul: „the man who he came” este greșit.
+Whose nu este who's (who is).
+## Întrebări
+? I enjoy ___ music.
++ listening to
+- to listen to
+- listen
+= Enjoy cere -ing.
+? The house ___ I was born is old.
++ where
+- which
+- who
+= Este vorba de loc.
+? She decided ___ medicine.
++ to study
+- studying
+- study
+= Decide cere to.
+? „He stopped to eat” înseamnă...
++ s-a oprit ca să mănânce
+- a încetat să mănânce
+- nu mănâncă niciodată
+= Stop to do arată scopul.
+? My dad, ___ is a pilot, travels a lot.
++ who
+- that
+- which
+= Relativa cu virgule nu acceptă that.

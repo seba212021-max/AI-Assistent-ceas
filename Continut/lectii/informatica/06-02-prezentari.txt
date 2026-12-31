@@ -1,0 +1,50 @@
+@materie Informatică
+@clasa VI
+@capitol Prezentări și comunicare online
+# Prezentări bune, e-mail și căutare pe internet
+@cuvinte PowerPoint, prezentare, slide, e-mail, căutare Google, sursă sigură, parolă, atașament, animație, tranziție, cum fac o prezentare, referat, plagiat, cuvinte cheie
+## Pe scurt
+O prezentare bună are puțin text, imagini clare și o idee pe pagină. Când cauți pe internet, folosește cuvinte cheie și compară mai multe surse. La e-mail scrie un subiect clar.
+## Definiții
+Diapozitivul (slide) este o pagină a prezentării.
+Tranziția este efectul de trecere între pagini; animația mișcă un element din pagină.
+Atașamentul este un fișier trimis împreună cu mesajul.
+Plagiatul este folosirea textului altcuiva ca și cum ar fi al tău.
+## Formule
+Căutare exactă: "text între ghilimele"
+Pe un singur site: cuvinte site:edu.ro
+Taste: F5 pornește prezentarea, Esc o oprește, Ctrl + Z anulează
+## Exemplu rezolvat
+Ai de făcut o prezentare despre vulcani, în 5 minute.
+Pagini: titlu; ce este un vulcan; tipuri; un exemplu, Vezuviu; de ce ne interesează; surse. Pe fiecare pagină, cel mult 5 rânduri scurte și o imagine. Restul se spune cu voce tare.
+## Greșeli frecvente
+Paginile pline de text citit cu voce tare plictisesc.
+Primul rezultat al căutării poate fi reclamă.
+Imaginile au autori: scrie de unde le-ai luat.
+Nu deschide atașamente de la necunoscuți.
+## Întrebări
+? Ce tastă pornește prezentarea în PowerPoint?
++ F5
+- F1
+- Enter
+= Esc o oprește.
+? Cum cauți o expresie exactă?
++ între ghilimele
+- cu majuscule
+- cu semnul întrebării
+= Motorul caută cuvintele în acea ordine.
+? Ce este plagiatul?
++ prezentarea textului altcuiva ca fiind al tău
+- citarea sursei
+- un tip de fișier
+= Sursa trebuie menționată.
+? Câte idei principale pun pe un diapozitiv?
++ una
+- zece
+- cât încap
+= Se urmărește mai ușor.
+? Ce faci cu un atașament de la un necunoscut?
++ nu îl deschid
+- îl deschid repede
+- îl trimit colegilor
+= Poate conține un virus.

@@ -1,0 +1,49 @@
+@materie Limba și literatura română
+@clasa X
+@capitol Marii clasici și Junimea
+# Junimea, Titu Maiorescu și marii clasici
+@cuvinte Junimea, Titu Maiorescu, Convorbiri literare, forme fără fond, marii clasici, Eminescu, Creangă, Caragiale, Slavici, 1863, Iași, spirit critic, În contra direcției de astăzi, O cercetare critică
+## Pe scurt
+Junimea a fost o societate culturală înființată la Iași în 1863. Titu Maiorescu, criticul ei, a cerut valoare și adevăr în literatură. Revista Convorbiri literare i-a publicat pe Eminescu, Creangă, Caragiale și Slavici, numiți marii clasici.
+## Definiții
+„Formele fără fond” sunt instituții sau mode copiate din afară, fără conținut potrivit societății.
+Spiritul critic înseamnă judecarea unei opere după valoare, nu după intenții patriotice.
+Marii clasici sunt patru scriitori care au dat modele: Eminescu în poezie, Caragiale în teatru, Creangă și Slavici în proză.
+## Cronologie
+1863: se înființează Junimea
+1867: apare Convorbiri literare
+1868: Maiorescu publică „În contra direcției de astăzi în cultura română”
+1870: Eminescu publică „Venere și Madonă” în Convorbiri
+1884: premiera piesei „O scrisoare pierdută”
+## Exemplu rezolvat
+Cum legi teoria formelor fără fond de Caragiale?
+În „O scrisoare pierdută” există alegeri, partide și discursuri, dar personajele le folosesc pentru interese personale. Forma este modernă, fondul nu. Râsul lui Caragiale arată tocmai această nepotrivire.
+## Greșeli frecvente
+„Clasici” înseamnă aici „de valoare durabilă”, nu că ar aparține curentului clasicist: Eminescu este romantic.
+Junimea nu a fost partid politic, deși mulți membri au făcut politică.
+## Întrebări
+? Unde s-a înființat Junimea?
++ la Iași
+- la București
+- la Cluj
+= În 1863.
+? Cine a formulat teoria „formelor fără fond”?
++ Titu Maiorescu
+- Ion Creangă
+- George Călinescu
+= În studiul din 1868.
+? Ce revistă a avut Junimea?
++ Convorbiri literare
+- Dacia literară
+- Contimporanul
+= Dacia literară a apărut în 1840, cu Kogălniceanu.
+? Care dintre ei este dramaturgul marilor clasici?
++ I.L. Caragiale
+- Mihai Eminescu
+- Ion Creangă
+= A scris comedii și drama „Năpasta”.
+? Cărui curent îi aparține Eminescu?
++ romantismului
+- clasicismului
+- simbolismului
+= Este considerat ultimul mare romantic european.

@@ -103,4 +103,4 @@ ce e un atac la persoana = Erori de argumentare
 negatia lui daca p atunci q = Propozițiile compuse și operatorii logici
 de ce rugineste fierul = Reacții redox și electroliză
 ce ph are lamaia = Acizi, baze și pH
-din ce e facut plasticul = Alcani, alchene, alchine
+din ce e facut plasticul = Alcani, alchene, alchine | Polimeri, săpunuri și medicamente

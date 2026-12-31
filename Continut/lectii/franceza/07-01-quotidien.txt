@@ -1,0 +1,48 @@
+@materie Limba franceză
+@clasa VII
+@capitol La vie quotidienne
+# Verbes pronominaux, l'heure et la négation
+@cuvinte verbe pronominale, se lever, se laver, ora în franceză, quelle heure est-il, negația, ne pas, programul zilei în franceză, je me lève, il est midi, ne jamais, ne rien
+## Pe scurt
+Verbele pronominale au un pronume în față: je me lève (mă trezesc). Negația se face cu ne ... pas, în jurul verbului. Ora se spune cu il est: il est huit heures.
+## Definiții
+Pronumele reflexive: me, te, se, nous, vous, se.
+Ne devine n' înainte de vocală: je n'aime pas.
+Alte negații: ne ... jamais (niciodată), ne ... rien (nimic), ne ... plus (nu mai).
+## Formule
+je me lève, tu te lèves, il se lève, nous nous levons, vous vous levez, ils se lèvent
+Ora: il est dix heures et quart (10:15); et demie (10:30); onze heures moins le quart (10:45)
+Negația: subiect + ne + verb + pas
+## Exemplu rezolvat
+„Nu mă trezesc niciodată la șase.” Je ne me lève jamais à six heures.
+Ordinea: ne stă înaintea pronumelui me, jamais după verb.
+## Greșeli frecvente
+După negație, un, une, des devin de: je n'ai pas de frère.
+Midi este 12 ziua, minuit este 12 noaptea; nu se pune heures după ele.
+La nous și vous pronumele se repetă: nous nous levons.
+## Întrebări
+? Cum se spune „mă spăl”?
++ je me lave
+- je lave
+- je se lave
+= La persoana I, pronumele este me.
+? 7:30 se spune...
++ sept heures et demie
+- sept heures et quart
+- huit heures moins le quart
+= Demie înseamnă jumătate.
+? Negativul lui „J'ai un chien”:
++ Je n'ai pas de chien
+- Je n'ai pas un chien
+- Je ne pas ai chien
+= un devine de.
+? Ce înseamnă „ne ... jamais”?
++ niciodată
+- nimic
+- nu mai
+= Rien este nimic, plus este nu mai.
+? Forma corectă la „nous”:
++ nous nous levons
+- nous levons
+- nous se levons
+= Verb pronominal.

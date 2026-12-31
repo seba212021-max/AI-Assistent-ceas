@@ -1,0 +1,48 @@
+@materie Biologie
+@clasa V
+@capitol Grupuri de viețuitoare și mediul lor
+# Pădurea, balta și pajiștea: cine trăiește unde
+@cuvinte pădure, baltă, pajiște, lanț trofic, producători, consumatori, descompunători, urs, lup, căprioară, broască, stuf, nufăr, fag, stejar, cine pe cine mănâncă, mediul acvatic, ciuperci
+## Pe scurt
+Într-un loc trăiesc împreună plante, animale, ciuperci și bacterii, legate prin hrană. Plantele își fac hrana, animalele o mănâncă, iar ciupercile și bacteriile descompun resturile.
+## Definiții
+Producătorii sunt plantele verzi și algele.
+Consumatorii sunt animalele: ierbivore, carnivore și omnivore.
+Descompunătorii, ca ciupercile și bacteriile, transformă resturile în substanțe folosite din nou de plante.
+Lanțul trofic arată cine pe cine mănâncă.
+## Formule
+Lanț în pădure: frunză → omidă → pițigoi → uliu
+Lanț în baltă: alge → purice de apă → pește mic → știucă
+## Exemplu rezolvat
+Ce s-ar întâmpla dacă ar dispărea lupii dintr-o pădure?
+Căprioarele s-ar înmulți, ar mânca lăstarii tineri, iar pădurea s-ar reface greu. Fiecare verigă contează.
+## Greșeli frecvente
+Ciupercile nu sunt plante: nu au clorofilă și nu fac fotosinteză.
+Săgeata din lanțul trofic arată spre cel care mănâncă.
+Ursul este omnivor: mănâncă și fructe, și carne.
+## Întrebări
+? Cine face hrana într-un ecosistem?
++ plantele verzi
+- lupii
+- ciupercile
+= Prin fotosinteză.
+? Ce sunt ciupercile de pe un trunchi putred?
++ descompunători
+- producători
+- ierbivore
+= Se hrănesc cu resturi.
+? În lanțul „iarbă → iepure → vulpe”, iepurele este...
++ consumator
+- producător
+- descompunător
+= Mănâncă iarbă.
+? Ce animal este omnivor?
++ ursul
+- căprioara
+- lupul
+= Mănâncă plante și animale.
+? Unde trăiește nufărul?
++ în baltă
+- pe munte
+- în deșert
+= Are rădăcina în mâl și frunze plutitoare.

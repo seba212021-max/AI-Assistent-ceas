@@ -1,0 +1,49 @@
+@materie Chimie
+@clasa XI
+@capitol Compuși organici în viața de zi cu zi
+# Polimeri, săpunuri și medicamente
+@cuvinte polimer, monomer, polietilenă, PVC, cauciuc, nailon, plastic, reciclare, săpun, detergent, saponificare, aspirină, esterificare, PET, coduri plastic, de ce spală săpunul, din ce e făcut plasticul, material plastic
+## Pe scurt
+Polimerii sunt molecule uriașe formate din unități mici, numite monomeri, legate în lanț. Plasticul este făcut din polimeri, obținuți mai ales din petrol. Și cauciucul, amidonul și proteinele sunt polimeri. Săpunul curăță pentru că un capăt al moleculei iubește apa, iar celălalt grăsimea.
+## Definiții
+Polimerizarea unește molecule cu legătură dublă, fără să rămână alt produs.
+Policondensarea unește molecule și elimină una mică, de obicei apă.
+Saponificarea este reacția unei grăsimi cu o bază tare, din care rezultă săpun și glicerină.
+Partea hidrofilă a moleculei se amestecă cu apa, partea hidrofobă cu grăsimea.
+## Formule
+n CH₂=CH₂ → (-CH₂-CH₂-)n (polietilenă)
+Clorură de vinil → PVC; tetrafluoroetenă → teflon
+Grad de polimerizare n = M polimer/M monomer
+Acid salicilic + anhidridă acetică → aspirină + acid acetic
+## Exemplu rezolvat
+O polietilenă are masa molară medie 56.000 g/mol. Etena are 28 g/mol, deci n = 56.000/28 = 2.000 de unități.
+## Greșeli frecvente
+„Biodegradabil” nu înseamnă că dispare repede oriunde: multe cer condiții speciale.
+Săpunul face puțină spumă în apă dură, pentru că ionii de calciu îl precipită; detergenții rezistă mai bine.
+Polimerii nu sunt toți artificiali: celuloza, amidonul, proteinele și ADN-ul sunt naturali.
+## Întrebări
+? Care este monomerul polietilenei?
++ etena
+- metanul
+- benzenul
+= Are legătură dublă.
+? M = 42.000 g/mol, monomer propenă (42 g/mol). n este...
++ 1.000
+- 100
+- 42
+= 42.000/42.
+? Ce rezultă din grăsime și NaOH?
++ săpun și glicerină
+- plastic
+- alcool etilic
+= Reacția se numește saponificare.
+? Ce polimer este natural?
++ celuloza
+- PVC-ul
+- teflonul
+= Este în pereții celulelor plantelor.
+? De ce scoate săpunul grăsimea?
++ are o parte care se leagă de grăsime și una de apă
+- topește grăsimea
+- o transformă în apă
+= Grăsimea este prinsă în micele și luată de apă.
