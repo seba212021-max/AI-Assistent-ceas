@@ -1,0 +1,246 @@
+@materie Istorie
+@clasa XII
+@capitol Popoare și spații istorice
+# Romanitatea românilor
+@cuvinte etnogeneza românilor, daci, romani, Dacia, Traian, Decebal, romanizare, retragerea aureliană, Aurelian, teoria imigraționistă, Roesler, Grigore Ureche, Miron Costin, Dimitrie Cantemir, Școala Ardeleană, latinitate, formarea poporului român
+## Pe scurt
+Poporul român s-a format prin romanizarea dacilor după cucerirea Daciei de către Traian, în anii 101-102 și 105-106. Româna este o limbă romanică. Ideea originii romane a fost susținută de umaniști, cronicari și Școala Ardeleană și contestată de teoria imigraționistă a lui Roesler.
+## Definiții
+Romanizarea este procesul prin care populația din Dacia a preluat limba latină și civilizația romană.
+Etnogeneza este procesul de formare a unui popor.
+Teoria imigraționistă, susținută de Robert Roesler în lucrarea din 1871, afirmă că românii s-ar fi format la sud de Dunăre și ar fi venit târziu la nord.
+Teoria continuității afirmă că populația romanizată a rămas la nord de Dunăre și după retragerea aureliană.
+## Cronologie
+101-102: primul război dacic al lui Traian
+105-106: al doilea război dacic; Dacia devine provincie romană
+271-275: retragerea armatei și a administrației romane sub împăratul Aurelian
+secolele VII-XI: diferite surse, printre care cele bizantine, îi menționează pe vlahi
+1871: Robert Roesler publică „Studii românești”
+## Exemplu rezolvat
+Subiect: prezintă un argument pentru continuitatea daco-romanilor la nord de Dunăre.
+Argument arheologic: descoperirile de la Bratei și obiecte creștine, precum donariul de la Biertan din secolul al IV-lea, arată o populație de limbă latină după 275.
+Concluzie: viața romanizată a continuat după retragerea aureliană.
+## Greșeli frecvente
+Retragerea aureliană a privit armata și administrația, nu toată populația.
+Dacia nu a fost cucerită toată: au rămas dacii liberi.
+Slavii au influențat limba română, dar baza ei este latină.
+## Întrebări
+? Când a devenit Dacia provincie romană?
++ 106
+- 271
+- 88
+= După al doilea război dacic al lui Traian.
+? Ce împărat a retras armata din Dacia?
+- Traian
++ Aurelian
+- Constantin
+= Retragerea a avut loc între 271 și 275.
+? Cine a susținut teoria imigraționistă în secolul al XIX-lea?
++ Robert Roesler
+- Miron Costin
+- Nicolae Iorga
+= Istoricii români i-au răspuns, de exemplu A.D. Xenopol.
+? Ce este romanizarea?
++ preluarea limbii latine și a civilizației romane
+- cucerirea militară
+- creștinarea
+= Procesul a dus la formarea populației daco-romane.
+? Ce cronicar a scris „de la Râm ne tragem”?
++ Grigore Ureche
+- Ion Neculce
+- Dimitrie Cantemir
+= În „Letopisețul Țării Moldovei”.
+@capitol Statul și politica
+# Autonomii locale și formarea statelor medievale
+@cuvinte voievodate, Gelu, Glad, Menumorut, Litovoi, Seneslau, Basarab I, Posada, Dragoș, Bogdan, descălecat, întemeierea Țării Românești, întemeierea Moldovei, Diploma cavalerilor ioaniți, cnezate
+## Pe scurt
+Statele medievale românești s-au format prin unirea cnezatelor și voievodatelor. Țara Românească s-a afirmat sub Basarab I, după victoria de la Posada din 1330. Moldova și-a câștigat independența sub Bogdan, în jurul anului 1359.
+## Definiții
+Cnezatul și voievodatul sunt formațiuni politice locale din Evul Mediu timpuriu.
+Descălecatul este tradiția despre venirea unui întemeietor din Transilvania sau din Maramureș.
+Domnul era conducătorul statului medieval, în Țara Românească și în Moldova.
+## Cronologie
+sec. IX-X: Gelu, Glad și Menumorut, menționați în „Gesta Hungarorum”
+1247: Diploma cavalerilor ioaniți menționează formațiunile lui Litovoi, Seneslau, Ioan și Farcaș
+1330: Basarab I îl învinge la Posada pe regele Carol Robert de Anjou
+aprox. 1359: Bogdan I întemeiază Moldova independentă
+1359: este recunoscută Mitropolia Țării Românești
+## Exemplu rezolvat
+Subiect: menționează două formațiuni politice din secolul al XIII-lea și sursa lor.
+Voievodatele lui Litovoi și Seneslau, menționate în Diploma cavalerilor ioaniți, dată în 1247 de regele Bela al IV-lea.
+## Greșeli frecvente
+Dragoș a întemeiat o marcă de apărare supusă Ungariei; independența este legată de Bogdan.
+Victoria de la Posada a fost împotriva regelui Ungariei, nu a otomanilor.
+## Întrebări
+? Când a fost lupta de la Posada?
++ 1330
+- 1386
+- 1247
+= Basarab I l-a învins pe Carol Robert de Anjou.
+? Cine este legat de independența Moldovei?
+- Dragoș
++ Bogdan I
+- Litovoi
+= Bogdan a venit din Maramureș.
+? Ce document menționează voievodatele lui Litovoi și Seneslau?
++ Diploma cavalerilor ioaniți
+- Gesta Hungarorum
+- Tratatul de la Brașov
+= Este din 1247.
+? Ce izvor vorbește despre Gelu, Glad și Menumorut?
++ Gesta Hungarorum
+- Diploma ioaniților
+- Letopisețul lui Ureche
+= Autorul este cunoscut ca Anonymus.
+? Cum se numea conducătorul Moldovei medievale?
++ domn
+- rege
+- principe elector
+= Domnul era numit și voievod.
+# Mircea cel Bătrân, Vlad Țepeș și Iancu de Hunedoara
+@cuvinte Rovine, Baiazid, Mahomed al II-lea, Belgrad, atacul de noapte, Târgoviște, cruciade târzii, rezistența antiotomană, Dracula
+## Pe scurt
+În secolele XIV-XV, Mircea cel Bătrân, Iancu de Hunedoara și Vlad Țepeș au luptat împotriva expansiunii otomane. Cele mai cunoscute confruntări sunt Rovine, Belgrad (1456) și atacul de noapte din 1462.
+## Definiții
+Cruciada târzie este acțiunea militară creștină îndreptată împotriva otomanilor, în secolele XIV-XV.
+Tributul era suma plătită sultanului în schimbul păcii și al păstrării autonomiei.
+## Cronologie
+1386-1418: domnia lui Mircea cel Bătrân
+1394 sau 1395: lupta de la Rovine, împotriva lui Baiazid I
+1395: Tratatul de la Brașov cu Sigismund de Luxemburg
+1396: cruciada de la Nicopole, înfrângerea creștinilor
+1456: Iancu de Hunedoara apără Belgradul împotriva lui Mahomed al II-lea
+1462: campania lui Mahomed al II-lea împotriva lui Vlad Țepeș; atacul de noapte
+## Exemplu rezolvat
+Subiect: numește o acțiune militară și o acțiune diplomatică a lui Mircea cel Bătrân.
+Militară: lupta de la Rovine împotriva lui Baiazid I.
+Diplomatică: Tratatul de la Brașov din 1395 cu Sigismund de Luxemburg, o alianță antiotomană de la egal la egal.
+## Greșeli frecvente
+Iancu de Hunedoara a fost voievod al Transilvaniei și guvernator al Ungariei, nu rege; rege a devenit fiul lui, Matei Corvin.
+Vlad Țepeș a domnit în Țara Românească, nu în Transilvania.
+## Întrebări
+? Cu cine a încheiat Mircea cel Bătrân Tratatul de la Brașov?
++ cu Sigismund de Luxemburg
+- cu Baiazid
+- cu Ștefan cel Mare
+= În anul 1395.
+? Ce oraș a apărat Iancu de Hunedoara în 1456?
++ Belgrad
+- Constantinopol
+- Viena
+= A oprit înaintarea lui Mahomed al II-lea.
+? Cine a condus atacul de noapte din 1462?
++ Vlad Țepeș
+- Mircea cel Bătrân
+- Mihai Viteazul
+= Atacul a avut loc lângă Târgoviște.
+? Cine a fost fiul lui Iancu de Hunedoara, rege al Ungariei?
++ Matei Corvin
+- Sigismund
+- Carol Robert
+= A domnit între 1458 și 1490.
+? Împotriva cărui sultan a fost lupta de la Rovine?
++ Baiazid I
+- Soliman Magnificul
+- Mahomed al II-lea
+= Baiazid era numit Fulgerul.
+# Ștefan cel Mare
+@cuvinte Vaslui, Podul Înalt, Războieni, Valea Albă, Baia, Codrii Cosminului, Moldova, Putna, Cetatea Albă, Chilia, domnie
+## Pe scurt
+Ștefan cel Mare a domnit în Moldova între 1457 și 1504. A învins armata otomană la Vaslui, în 1475, a fost înfrânt la Războieni în 1476 și a păstrat ființa statului prin lupte și prin diplomație. A ctitorit numeroase biserici și mănăstiri, printre care Putna.
+## Definiții
+Ctitor este cel care întemeiază o biserică sau o mănăstire.
+Suzeranitatea este autoritatea unui conducător mai puternic asupra altuia, numit vasal.
+## Cronologie
+1457: începutul domniei
+1467: lupta de la Baia, împotriva lui Matei Corvin
+10 ianuarie 1475: victoria de la Vaslui (Podul Înalt), împotriva otomanilor
+1475: tratatul cu Matei Corvin
+1476: înfrângerea de la Războieni (Valea Albă)
+1484: otomanii cuceresc Chilia și Cetatea Albă
+1485: Ștefan depune omagiu regelui Poloniei la Colomeea
+1497: victoria din Codrii Cosminului, împotriva polonilor
+1504: moartea lui Ștefan cel Mare
+## Exemplu rezolvat
+Subiect: argumentează rolul lui Ștefan în cruciada târzie.
+Fapt 1: victoria de la Vaslui din 1475 împotriva armatei lui Soliman Pașa.
+Fapt 2: scrisoarea către principii creștini, prin care cere ajutor împotriva otomanilor.
+Concluzie: Ștefan a legat apărarea Moldovei de apărarea creștinătății.
+## Greșeli frecvente
+La Războieni a fost înfrânt, nu victorios.
+Lupta de la Codrii Cosminului a fost împotriva polonilor, nu a otomanilor.
+## Întrebări
+? Cât a domnit Ștefan cel Mare?
++ 47 de ani
+- 27 de ani
+- 10 ani
+= Din 1457 până în 1504.
+? Când a fost bătălia de la Vaslui?
++ 1475
+- 1476
+- 1497
+= Pe 10 ianuarie 1475.
+? Pe cine a învins în Codrii Cosminului?
+- pe otomani
++ pe poloni
+- pe tătari
+= În 1497, armata regelui Ioan Albert.
+? Ce cetăți au luat otomanii în 1484?
++ Chilia și Cetatea Albă
+- Suceava și Neamț
+- Hotin și Tighina
+= Erau porturi importante.
+? Unde este înmormântat Ștefan cel Mare?
++ la Mănăstirea Putna
+- la Voroneț
+- la Curtea de Argeș
+= Putna este prima lui ctitorie importantă.
+# Mihai Viteazul
+@cuvinte Călugăreni, Șelimbăr, Unirea din 1600, Sinan Pașa, Alba Iulia, Andrei Báthory, Sigismund Báthory, Câmpia Turzii, Basta, Liga Sfântă, prima unire
+## Pe scurt
+Mihai Viteazul, domnul Țării Românești între 1593 și 1601, a luptat împotriva otomanilor și a unit pentru scurt timp Țara Românească, Transilvania și Moldova, în anul 1600. A fost ucis la Câmpia Turzii în 1601.
+## Definiții
+Liga Sfântă a fost o alianță antiotomană creată la inițiativa papei Clement al VIII-lea.
+Unirea din 1600 a fost o unire politică, sub același domn, care a durat câteva luni.
+## Cronologie
+1593: începutul domniei
+1594: revolta antiotomană
+1595, mai: Tratatul de la Alba Iulia cu Sigismund Báthory
+23 august 1595: lupta de la Călugăreni, împotriva lui Sinan Pașa
+28 octombrie 1599: victoria de la Șelimbăr; intrarea în Alba Iulia, la 1 noiembrie
+mai 1600: cucerirea Moldovei; Mihai se intitulează domn al celor trei țări
+septembrie 1600: înfrângerea de la Mirăslău
+9 august 1601: Mihai este ucis la Câmpia Turzii, din ordinul generalului Basta
+## Exemplu rezolvat
+Subiect: prezintă o cauză și o urmare a unirii din 1600.
+Cauză: nevoia unui front comun împotriva otomanilor, după ce Andrei Báthory și Ieremia Movilă aveau politici ostile lui Mihai.
+Urmare: unirea a devenit simbol pentru generația de la 1848 și pentru mișcarea națională.
+## Greșeli frecvente
+Unirea din 1600 nu este „Mica Unire”; aceasta este din 1859.
+După Călugăreni Mihai s-a retras temporar, deși lupta a fost un succes tactic.
+## Întrebări
+? Când a fost bătălia de la Călugăreni?
++ 1595
+- 1600
+- 1475
+= Pe 23 august 1595.
+? Prin ce victorie a cucerit Transilvania?
++ Șelimbăr
+- Călugăreni
+- Rovine
+= L-a învins pe Andrei Báthory în 1599.
+? Ce țări a unit Mihai Viteazul?
++ Țara Românească, Transilvania și Moldova
+- Moldova și Dobrogea
+- Banatul și Oltenia
+= În anul 1600.
+? Unde a fost ucis Mihai Viteazul?
++ la Câmpia Turzii
+- la Târgoviște
+- la Alba Iulia
+= Pe 9 august 1601.
+? Cine a ordonat uciderea lui?
++ generalul Basta
+- Sinan Pașa
+- Matei Corvin
+= Giorgio Basta era general în slujba Habsburgilor.

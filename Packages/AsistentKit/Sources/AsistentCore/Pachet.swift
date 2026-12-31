@@ -251,6 +251,7 @@ public final class Constructor {
 public struct IntrebareQuiz: Identifiable, Hashable, Sendable {
     public let id: String            // cheia lecției + „#” + numărul întrebării
     public let intrebare: Intrebare, fisa: FisaDocument
+    public init(id: String, intrebare: Intrebare, fisa: FisaDocument) { self.id = id; self.intrebare = intrebare; self.fisa = fisa }
 }
 
 extension Pachet {

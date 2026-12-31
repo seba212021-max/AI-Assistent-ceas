@@ -13,7 +13,8 @@ final class Descarcari: NSObject {
     enum Stare: Equatable { case nimic, activ, pauza, eroare(String) }
     private(set) var stare: Stare = .nimic
     private(set) var manifest: Manifest?
-    private(set) var descarcati = 0, total = 0
+    private(set) var descarcati = 0
+    private(set) var total = 0
     private(set) var acum: String?
     var laInstalare: () -> Void = {}
 

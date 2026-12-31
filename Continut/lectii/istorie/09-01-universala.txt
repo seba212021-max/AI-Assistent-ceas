@@ -1,0 +1,155 @@
+@materie Istorie
+@clasa IX
+@capitol Antichitatea și Evul Mediu
+# Civilizația greacă și democrația ateniană
+@cuvinte Atena, Sparta, polis, Pericle, Clistene, Solon, ecclesia, ostracism, războaiele medice, războiul peloponesiac, Alexandru cel Mare, elenism, Grecia antică
+## Pe scurt
+Grecia antică era împărțită în orașe-state, numite polisuri. La Atena s-a format democrația, în care cetățenii votau legile în adunare. Femeile, sclavii și străinii nu aveau drepturi politice.
+## Definiții
+Polisul este orașul-stat grecesc, format din oraș și teritoriul din jur.
+Ecclesia era adunarea cetățenilor atenieni.
+Ostracismul era votul prin care un cetățean considerat periculos era alungat pentru zece ani.
+Elenismul este perioada de după cuceririle lui Alexandru cel Mare, când cultura greacă s-a răspândit în Orient.
+## Cronologie
+594 î.Hr.: reformele lui Solon
+508-507 î.Hr.: reformele lui Clistene
+490 î.Hr.: bătălia de la Marathon
+480 î.Hr.: Termopile și Salamina
+461-429 î.Hr.: epoca lui Pericle
+431-404 î.Hr.: războiul peloponesiac dintre Atena și Sparta
+336-323 î.Hr.: domnia lui Alexandru cel Mare
+## Exemplu rezolvat
+Comparăm Atena și Sparta.
+Atena: democrație, comerț, artă și filosofie. Sparta: oligarhie cu doi regi, societate militară.
+Asemănare: în ambele, sclavii sau hiloții nu aveau drepturi.
+## Greșeli frecvente
+Democrația ateniană era directă și limitată, nu universală ca azi.
+Grecia antică nu a fost un singur stat.
+## Întrebări
+? Ce era polisul?
++ un oraș-stat
+- un templu
+- o armată
+= Fiecare avea legi și conducere proprii.
+? Cine nu avea drepturi politice la Atena?
++ femeile, sclavii și străinii
+- cetățenii săraci
+- soldații
+= Cetățeni erau doar bărbații liberi cu părinți atenieni.
+? Când a fost bătălia de la Marathon?
++ 490 î.Hr.
+- 480 î.Hr.
+- 323 î.Hr.
+= Atenienii i-au învins pe perși.
+? Între cine a fost războiul peloponesiac?
++ Atena și Sparta
+- Grecia și Persia
+- Roma și Cartagina
+= A fost câștigat de Sparta.
+? Ce a răspândit Alexandru cel Mare în Orient?
++ cultura greacă
+- creștinismul
+- democrația modernă
+= Perioada se numește elenistică.
+# Roma antică: republică și imperiu
+@cuvinte Iulius Cezar, Octavian Augustus, senat, consuli, patricieni, plebei, războaiele punice, Cartagina, Hannibal, căderea Imperiului Roman, drept roman, Imperiul Roman
+## Pe scurt
+Roma a fost pe rând regat, republică și imperiu. În republică, puterea era împărțită între magistrați, Senat și adunări. Octavian Augustus a devenit primul împărat în anul 27 î.Hr. Imperiul de Apus a căzut în 476.
+## Definiții
+Patricienii erau familiile vechi și bogate; plebeii erau ceilalți cetățeni.
+Consulii erau cei doi magistrați supremi, aleși pentru un an.
+Principatul este forma de conducere creată de Augustus, în care împăratul păstra aparența republicii.
+Pax Romana este perioada de pace și prosperitate din primele două secole ale imperiului.
+## Cronologie
+753 î.Hr.: întemeierea legendară a Romei
+509 î.Hr.: începutul republicii
+264-146 î.Hr.: războaiele punice cu Cartagina
+44 î.Hr.: asasinarea lui Iulius Cezar
+27 î.Hr.: Octavian primește titlul de Augustus
+212: Edictul lui Caracalla extinde cetățenia
+313: Edictul de la Milano permite creștinismul
+395: împărțirea definitivă a imperiului
+476: sfârșitul Imperiului Roman de Apus
+## Exemplu rezolvat
+De ce a căzut Imperiul Roman de Apus? Cauze interne: criză economică, lupte pentru putere.
+Cauze externe: atacurile popoarelor migratoare.
+În 476, Odoacru l-a înlăturat pe ultimul împărat, Romulus Augustulus.
+## Greșeli frecvente
+Iulius Cezar nu a fost împărat, ci dictator.
+Imperiul de Răsărit, numit bizantin, a continuat până în 1453.
+## Întrebări
+? Cine a fost primul împărat roman?
+- Iulius Cezar
++ Octavian Augustus
+- Nero
+= Din anul 27 î.Hr.
+? Cu ce oraș a purtat Roma războaiele punice?
++ Cartagina
+- Atena
+- Sparta
+= Generalul cartaginez cel mai cunoscut este Hannibal.
+? Când a căzut Imperiul Roman de Apus?
++ 476
+- 395
+- 1453
+= În 1453 a căzut Constantinopolul.
+? Ce a permis Edictul de la Milano?
++ practicarea creștinismului
+- cetățenia tuturor
+- sclavia
+= A fost dat în 313 de Constantin și Licinius.
+? Câți consuli avea republica romană?
+- unul
++ doi
+- zece
+= Erau aleși pentru un an.
+# Feudalismul și Evul Mediu
+@cuvinte vasal, senior, feud, cavaler, Carol cel Mare, cruciade, biserică, marea schismă, Bizanț, Constantinopol, ciuma neagră, Evul Mediu
+## Pe scurt
+Evul Mediu este perioada dintre căderea Imperiului Roman de Apus, în 476, și sfârșitul secolului al XV-lea. Societatea feudală se baza pe relația dintre senior și vasal și pe munca țăranilor. Biserica avea un rol foarte important.
+## Definiții
+Feudul era pământul dat de senior vasalului în schimbul credinței și al serviciului militar.
+Vasalul era nobilul care depunea jurământ de credință unui senior.
+Cruciadele au fost expediții militare creștine, începute pentru cucerirea Ierusalimului.
+Marea Schismă din 1054 a despărțit Biserica Catolică de Biserica Ortodoxă.
+## Cronologie
+800: Carol cel Mare este încoronat împărat
+1054: Marea Schismă
+1096-1099: prima cruciadă
+1215: Magna Charta în Anglia
+1337-1453: Războiul de 100 de ani
+1347-1351: ciuma neagră
+1453: otomanii cuceresc Constantinopolul
+## Exemplu rezolvat
+Un nobil primește un domeniu de la rege și jură credință. El este vasal al regelui.
+Dacă dă o parte din domeniu altui cavaler, devine senior al acestuia.
+Același om poate fi deci și vasal, și senior.
+## Greșeli frecvente
+Evul Mediu nu a fost doar o epocă întunecată: au apărut universitățile și catedralele gotice.
+Țăranii nu erau vasali; vasalitatea lega nobili.
+## Întrebări
+? Ce era feudul?
++ pământul dat vasalului
+- o armă
+- un impozit
+= În schimb, vasalul oferea sprijin militar.
+? Când a avut loc Marea Schismă?
++ 1054
+- 1453
+- 800
+= S-au despărțit Biserica Catolică și cea Ortodoxă.
+? Când au cucerit otomanii Constantinopolul?
++ 1453
+- 1204
+- 1492
+= Sub sultanul Mahomed al II-lea.
+? Cine a fost încoronat împărat în anul 800?
++ Carol cel Mare
+- Augustus
+- Constantin
+= La Roma, de către papa Leon al III-lea.
+? Ce document englez din 1215 limita puterea regelui?
++ Magna Charta
+- Bill of Rights
+- Codul lui Iustinian
+= A fost acceptat de regele Ioan fără Țară.

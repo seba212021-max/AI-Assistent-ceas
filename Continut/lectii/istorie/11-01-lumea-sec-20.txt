@@ -1,0 +1,202 @@
+@materie Istorie
+@clasa XI
+@capitol Lumea în secolul XX
+# Primul Război Mondial
+@cuvinte Franz Ferdinand, Sarajevo, Antanta, Puterile Centrale, Tripla Alianță, tranșee, Versailles, 1914, 1918, Societatea Națiunilor
+## Pe scurt
+Primul Război Mondial a durat din 1914 până în 1918. S-au luptat Antanta și Puterile Centrale. Pretextul a fost asasinarea arhiducelui Franz Ferdinand la Sarajevo. Războiul a fost câștigat de Antanta.
+## Definiții
+Antanta era alianța dintre Franța, Marea Britanie și Rusia, la care s-au adăugat alte state.
+Puterile Centrale erau Germania, Austro-Ungaria, Imperiul Otoman și Bulgaria.
+Războiul de tranșee este lupta din poziții fixe, cu pierderi mari și înaintări mici.
+## Cronologie
+28 iunie 1914: asasinatul de la Sarajevo
+28 iulie 1914: Austro-Ungaria declară război Serbiei
+1916: bătăliile de la Verdun și Somme
+1917: intră în război SUA; revoluția din Rusia
+11 noiembrie 1918: armistițiul
+28 iunie 1919: Tratatul de la Versailles cu Germania
+## Exemplu rezolvat
+Deosebim cauza de pretext. Cauze: rivalitatea dintre puteri, naționalismul, cursa înarmărilor, sistemul de alianțe.
+Pretext: atentatul de la Sarajevo.
+Fără alianțe, conflictul ar fi putut rămâne local.
+## Greșeli frecvente
+Italia făcea parte din Tripla Alianță, dar a intrat în război de partea Antantei, în 1915.
+Atentatul nu este cauza profundă, ci pretextul.
+## Întrebări
+? Ce eveniment a declanșat războiul?
++ asasinatul de la Sarajevo
+- revoluția rusă
+- invadarea Poloniei
+= A fost ucis moștenitorul tronului Austro-Ungariei.
+? Când s-a semnat armistițiul?
++ 11 noiembrie 1918
+- 28 iunie 1919
+- 8 mai 1945
+= Pe 28 iunie 1919 s-a semnat Tratatul de la Versailles.
+? Care stat făcea parte din Puterile Centrale?
++ Germania
+- Franța
+- Rusia
+= Alături de Austro-Ungaria, Imperiul Otoman și Bulgaria.
+? Când au intrat SUA în război?
++ 1917
+- 1914
+- 1941
+= Au ajutat decisiv Antanta.
+? Ce organizație a apărut după război pentru menținerea păcii?
++ Societatea Națiunilor
+- ONU
+- NATO
+= ONU a apărut după al Doilea Război Mondial.
+# Totalitarismul: fascism, nazism, comunism
+@cuvinte Hitler, Mussolini, Stalin, Lenin, ideologii totalitare, partid unic, propagandă, gulag, lagăre, dictatură, regim totalitar
+## Pe scurt
+Regimurile totalitare controlează toate domeniile vieții: politică, economie, cultură și viața privată. Exemplele principale din secolul XX sunt fascismul în Italia, nazismul în Germania și stalinismul în URSS.
+## Definiții
+Totalitarismul este regimul cu partid unic, conducător cu putere absolută, propagandă și poliție politică.
+Fascismul, condus de Benito Mussolini, punea statul mai presus de individ.
+Nazismul, condus de Adolf Hitler, se baza pe rasism și antisemitism.
+Comunismul stalinist desființa proprietatea privată și urmărea controlul total al partidului.
+## Cronologie
+1917: bolșevicii condusi de Lenin iau puterea în Rusia
+1922: Mussolini ajunge la putere, după „Marșul asupra Romei”; se formează URSS
+aprox. 1929: Stalin controlează singur puterea
+30 ianuarie 1933: Hitler devine cancelar
+1935: legile rasiale de la Nürnberg
+1936-1938: Marea Teroare din URSS
+## Exemplu rezolvat
+Trăsături comune: partid unic, cult al conducătorului, cenzură, poliție politică.
+Deosebire: nazismul punea accent pe rasă, comunismul pe lupta de clasă.
+## Greșeli frecvente
+Autoritarismul nu este identic cu totalitarismul: cel autoritar nu urmărește controlul întregii vieți.
+Hitler a ajuns cancelar pe cale legală, apoi a desființat democrația.
+## Întrebări
+? Când a devenit Hitler cancelar?
++ 1933
+- 1922
+- 1939
+= Pe 30 ianuarie 1933.
+? Cine a condus Italia fascistă?
++ Benito Mussolini
+- Francisco Franco
+- Iosif Stalin
+= Era numit „Il Duce”.
+? Ce trăsătură au în comun regimurile totalitare?
++ partidul unic
+- alegerile libere
+- presa liberă
+= Opoziția este interzisă.
+? Cum se numea sistemul sovietic de lagăre?
++ Gulag
+- Gestapo
+- Securitate
+= Gestapo era poliția politică nazistă.
+? Pe ce se baza ideologia nazistă?
++ pe rasism și antisemitism
+- pe egalitatea popoarelor
+- pe pluralism
+= Ea a dus la Holocaust.
+# Al Doilea Război Mondial
+@cuvinte Hitler, Polonia, Pearl Harbor, Stalingrad, Normandia, Hiroshima, Nagasaki, Axa, Aliați, Holocaust, ONU, 1939, 1945, Pactul Ribbentrop-Molotov
+## Pe scurt
+Al Doilea Război Mondial a început la 1 septembrie 1939, când Germania a atacat Polonia, și s-a încheiat în 1945. Aliații au învins puterile Axei: Germania, Italia și Japonia. A fost cel mai distrugător conflict din istorie.
+## Definiții
+Axa era alianța dintre Germania, Italia și Japonia.
+Aliații principali erau Marea Britanie, URSS, SUA, Franța și China.
+Pactul Ribbentrop-Molotov, din 23 august 1939, a împărțit prin protocolul secret zonele de influență dintre Germania și URSS.
+Holocaustul a fost uciderea a aproximativ șase milioane de evrei de către Germania nazistă și colaboratorii ei.
+## Cronologie
+23 august 1939: Pactul Ribbentrop-Molotov
+1 septembrie 1939: Germania atacă Polonia
+iunie 1940: Franța capitulează
+22 iunie 1941: Germania atacă URSS
+7 decembrie 1941: atacul japonez de la Pearl Harbor
+februarie 1943: victoria sovietică de la Stalingrad
+6 iunie 1944: debarcarea din Normandia
+8-9 mai 1945: capitularea Germaniei
+6 și 9 august 1945: bombele atomice de la Hiroshima și Nagasaki
+2 septembrie 1945: capitularea Japoniei
+## Exemplu rezolvat
+De ce a fost Stalingrad un punct de cotitură? Germania a pierdut o armată întreagă și inițiativa pe frontul de est.
+După el, URSS a trecut la ofensivă până la Berlin.
+## Greșeli frecvente
+Războiul din Europa s-a încheiat în mai, iar cel din Pacific în septembrie 1945.
+SUA au intrat în război în decembrie 1941, nu în 1939.
+## Întrebări
+? Când a început al Doilea Război Mondial?
++ 1 septembrie 1939
+- 22 iunie 1941
+- 28 iunie 1914
+= Prin atacul Germaniei asupra Poloniei.
+? Ce a determinat intrarea SUA în război?
++ atacul de la Pearl Harbor
+- căderea Franței
+- debarcarea din Normandia
+= Pe 7 decembrie 1941.
+? Când a fost debarcarea din Normandia?
++ 6 iunie 1944
+- 8 mai 1945
+- 23 august 1944
+= Se numește și Ziua Z.
+? Ce state formau Axa?
++ Germania, Italia și Japonia
+- Germania, URSS și SUA
+- Franța, Italia și China
+= Li s-au alăturat și alte state.
+? Ce organizație a fost creată în 1945?
++ ONU
+- NATO
+- Societatea Națiunilor
+= Carta ONU a intrat în vigoare pe 24 octombrie 1945.
+# Războiul Rece
+@cuvinte Cortina de Fier, Planul Marshall, NATO, Pactul de la Varșovia, Zidul Berlinului, criza rachetelor din Cuba, Gorbaciov, perestroika, glasnost, Reagan, bipolarism, SUA și URSS
+## Pe scurt
+Războiul Rece a fost rivalitatea dintre SUA și URSS, din 1947 până în 1991, fără un conflict direct între ele. Lumea era împărțită în două blocuri militare: NATO și Pactul de la Varșovia. S-a încheiat odată cu destrămarea URSS.
+## Definiții
+Cortina de Fier este expresia folosită de Winston Churchill pentru linia care despărțea Europa în două.
+Planul Marshall a fost ajutorul economic american pentru refacerea Europei.
+Perestroika și glasnost sunt politicile de reformă și transparență ale lui Mihail Gorbaciov.
+Destinderea este perioada de relaxare a relațiilor, mai ales în anii 1970.
+## Cronologie
+1947: Doctrina Truman și Planul Marshall
+1948-1949: blocada Berlinului
+1949: se înființează NATO
+1950-1953: războiul din Coreea
+1955: se înființează Pactul de la Varșovia
+1961: este construit Zidul Berlinului
+1962: criza rachetelor din Cuba
+9 noiembrie 1989: cade Zidul Berlinului
+26 decembrie 1991: încetează să existe URSS
+## Exemplu rezolvat
+De ce se numește „rece”? Cele două superputeri nu s-au luptat direct.
+S-au confruntat prin propagandă, spionaj, cursa înarmărilor și războaie în alte țări, ca Vietnam și Coreea.
+## Greșeli frecvente
+România a făcut parte din Pactul de la Varșovia, nu din NATO, în acea perioadă.
+Zidul Berlinului a împărțit orașul Berlin, nu toată Europa.
+## Întrebări
+? Când a căzut Zidul Berlinului?
++ 9 noiembrie 1989
+- 26 decembrie 1991
+- 13 august 1961
+= În 1961 a fost construit.
+? Ce alianță condusă de SUA a fost creată în 1949?
++ NATO
+- Pactul de la Varșovia
+- ONU
+= Alianța militară sovietică a apărut în 1955.
+? Ce a fost criza din 1962?
++ criza rachetelor din Cuba
+- blocada Berlinului
+- criza Suezului
+= A adus lumea aproape de un război nuclear.
+? Ce lider sovietic a lansat perestroika?
++ Mihail Gorbaciov
+- Iosif Stalin
+- Nikita Hrușciov
+= A condus URSS din 1985 până în 1991.
+? Ce a fost Planul Marshall?
++ ajutor economic american pentru Europa
+- un plan de război
+- un tratat de dezarmare
+= A fost anunțat în 1947.

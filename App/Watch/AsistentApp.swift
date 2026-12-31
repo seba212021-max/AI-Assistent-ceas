@@ -1,3 +1,4 @@
+import AsistentCore
 import SwiftUI
 import WatchKit
 

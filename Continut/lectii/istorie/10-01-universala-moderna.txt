@@ -1,0 +1,145 @@
+@materie Istorie
+@clasa X
+@capitol Epoca modernă
+# Renașterea, umanismul și marile descoperiri geografice
+@cuvinte Leonardo da Vinci, Michelangelo, Columb, Magellan, Vasco da Gama, Gutenberg, tipar, America, Florența, Reforma, Martin Luther
+## Pe scurt
+Renașterea a început în Italia, în secolul al XIV-lea, și a redescoperit cultura antică. Umanismul punea omul în centru. Marile descoperiri geografice au legat Europa de America, Africa și Asia pe mare.
+## Definiții
+Umanismul este mișcarea culturală care pune în centrul atenției omul și studiază autorii antici.
+Reforma este mișcarea religioasă începută de Martin Luther, din care au apărut bisericile protestante.
+Colonizarea este ocuparea și exploatarea unor teritorii de către state străine.
+## Cronologie
+aprox. 1450: Johannes Gutenberg folosește tiparul cu litere mobile
+1492: Cristofor Columb ajunge în America
+1498: Vasco da Gama ajunge pe mare în India
+1517: Martin Luther publică cele 95 de teze
+1519-1522: expediția lui Magellan face înconjurul Pământului
+## Exemplu rezolvat
+De ce a fost important tiparul? Cărțile au devenit mai ieftine și mai multe.
+Urmare: ideile umaniste și cele ale Reformei s-au răspândit repede.
+## Greșeli frecvente
+Columb credea că a ajuns în Asia, nu pe un continent nou.
+Magellan a murit pe drum, în 1521; expediția a fost terminată de Juan Sebastián Elcano.
+## Întrebări
+? În ce an a ajuns Columb în America?
++ 1492
+- 1517
+- 1453
+= Prima insulă a fost în Bahamas.
+? Cine a pictat „Mona Lisa”?
++ Leonardo da Vinci
+- Michelangelo
+- Rafael
+= Tabloul se află la muzeul Luvru.
+? Cine a început Reforma?
++ Martin Luther
+- Gutenberg
+- papa Leon al X-lea
+= În 1517, la Wittenberg.
+? Unde a început Renașterea?
++ în Italia
+- în Franța
+- în Anglia
+= Florența a fost un centru important.
+? Cine a dezvoltat tiparul cu litere mobile în Europa?
++ Johannes Gutenberg
+- Galileo Galilei
+- Vasco da Gama
+= La Mainz, în jurul anului 1450.
+# Revoluția Franceză și Napoleon
+@cuvinte Bastilia, Ludovic al XVI-lea, Declarația drepturilor omului, Robespierre, iacobini, teroare, Napoleon Bonaparte, Waterloo, Codul civil, 14 iulie 1789, Franța
+## Pe scurt
+Revoluția Franceză a început în 1789 și a înlăturat monarhia absolută. A adus ideile de libertate, egalitate și drepturi ale cetățeanului. Napoleon Bonaparte a luat puterea în 1799 și a devenit împărat în 1804.
+## Definiții
+Vechiul Regim este societatea franceză dinainte de 1789, împărțită în trei stări: clerul, nobilimea și starea a treia.
+Monarhia absolută este regimul în care regele are toată puterea.
+Teroarea este perioada 1793-1794, cu execuții în masă, sub iacobini.
+## Cronologie
+14 iulie 1789: cucerirea Bastiliei
+26 august 1789: Declarația drepturilor omului și ale cetățeanului
+1792: este proclamată republica
+ianuarie 1793: regele Ludovic al XVI-lea este executat
+1793-1794: Teroarea
+1799: lovitura de stat a lui Napoleon
+1804: Napoleon devine împărat; Codul civil
+1812: campania din Rusia
+18 iunie 1815: înfrângerea de la Waterloo
+## Exemplu rezolvat
+Cauze ale revoluției: criza financiară, privilegiile nobilimii și clerului, recoltele slabe, ideile iluministe.
+Starea a treia plătea cele mai multe impozite, dar avea puțină putere.
+Urmare: desființarea privilegiilor, în august 1789.
+## Greșeli frecvente
+Revoluția nu a adus imediat republica; aceasta a fost proclamată abia în 1792.
+Napoleon nu a murit la Waterloo, ci pe insula Sfânta Elena, în 1821.
+## Întrebări
+? Când a fost cucerită Bastilia?
++ 14 iulie 1789
+- 18 iunie 1815
+- 4 iulie 1776
+= Este ziua națională a Franței.
+? Cine a devenit împărat al Franței în 1804?
++ Napoleon Bonaparte
+- Robespierre
+- Ludovic al XVI-lea
+= S-a încoronat la Paris.
+? Unde a fost înfrânt definitiv Napoleon?
++ la Waterloo
+- la Austerlitz
+- la Moscova
+= În 1815.
+? Cine alcătuia starea a treia?
++ burghezia, țăranii și muncitorii
+- nobilimea
+- clerul
+= Era marea majoritate a populației.
+? Ce document din 1789 proclama libertatea și egalitatea în drepturi?
++ Declarația drepturilor omului și ale cetățeanului
+- Codul civil
+- Magna Charta
+= A fost adoptată pe 26 august 1789.
+# Revoluția industrială
+@cuvinte mașina cu abur, James Watt, Anglia, fabrici, urbanizare, cale ferată, muncitori, capitalism, industrializare, Stephenson
+## Pe scurt
+Revoluția industrială a început în Anglia, în a doua jumătate a secolului al XVIII-lea. Munca manuală a fost înlocuită treptat de mașini, mai ales de mașina cu abur. Orașele au crescut și a apărut clasa muncitoare.
+## Definiții
+Industrializarea este trecerea de la producția manuală la producția cu mașini, în fabrici.
+Urbanizarea este creșterea orașelor și a numărului de locuitori ai lor.
+Capitalismul este sistemul economic bazat pe proprietate privată și piață.
+## Cronologie
+1769: James Watt brevetează mașina cu abur îmbunătățită
+1825: prima cale ferată publică cu locomotivă cu abur, Stockton-Darlington
+a doua jumătate a secolului al XIX-lea: a doua revoluție industrială, cu oțel, electricitate și motor cu ardere internă
+## Exemplu rezolvat
+De ce a început în Anglia? Avea cărbune și fier, capital, porturi și colonii.
+Urmări pozitive: produse mai ieftine și transport rapid.
+Urmări negative: muncă îndelungată, inclusiv a copiilor, și poluare.
+## Greșeli frecvente
+James Watt nu a inventat prima mașină cu abur, ci a îmbunătățit-o mult pe cea a lui Newcomen.
+Revoluția industrială a fost un proces lung, nu un eveniment.
+## Întrebări
+? Unde a început revoluția industrială?
++ în Anglia
+- în Germania
+- în SUA
+= În a doua jumătate a secolului al XVIII-lea.
+? Ce invenție este simbolul ei?
++ mașina cu abur
+- telefonul
+- calculatorul
+= Îmbunătățită de James Watt.
+? Ce este urbanizarea?
++ creșterea orașelor
+- construirea de castele
+- plecarea la sat
+= Oamenii s-au mutat lângă fabrici.
+? Ce combustibil a fost esențial la început?
++ cărbunele
+- petrolul
+- uraniul
+= Alimenta mașinile cu abur.
+? Ce a adus a doua revoluție industrială?
++ electricitatea și motorul cu ardere internă
+- roata
+- tiparul
+= În a doua jumătate a secolului al XIX-lea.

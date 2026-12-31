@@ -33,7 +33,7 @@ public final class Cautare {
         }
     }
 
-    struct Termen { var forme: [String]; var rude: [String] = []; var idf: Double; var df: Int; let original: String; var nume = false }
+    struct Termen { var forme: [String]; var rude: [String] = []; var idf: Double; var df: Int; let original: String; var nume = false; var corectat = false }
 
     func df(_ t: String) -> Int {
         pachete.reduce(0) { $0 + ((try? $1.sql.unul("SELECT nr FROM vocab WHERE termen=?", [.text(t)]) { $0.int(0) }) ?? 0) }
@@ -99,11 +99,13 @@ public final class Cautare {
             var cu = forme.map { ($0, df($0)) }
             if !cu.contains(where: { $0.1 > 0 }), rude(forme[0], forme).isEmpty, let c = corecteaza(forme[0]) { cu = [(c, df(c))]; corecturi[w] = c }
             let total = cu.reduce(0) { $0 + $1.1 }
-            let ru = rude(forme[0], forme)
+            if Text.momente.contains(w) { r.append(Termen(forme: ["\u{1}"], idf: 0.6 * log(1 + n), df: 0, original: w)); continue }
+            let ru = rude(forme[0], forme) + (Text.sinonime[forme[0]] ?? []).filter { !forme.contains($0) }.map { ($0, df($0)) }.filter { $0.1 > 0 }
             let tot = total + ru.reduce(0) { $0 + $1.1 }
             var idf = log(1 + (n - min(Double(tot), n) + 0.5) / (Double(tot) + 0.5))
             if Text.usoare.contains(w) { idf *= 0.35 }
-            r.append(Termen(forme: cu.map(\.0), rude: ru.map(\.0), idf: idf, df: tot, original: w, nume: nume.contains(w)))
+            if nume.contains(w) { idf = max(idf, 0.6 * log(1 + n)) }
+            r.append(Termen(forme: cu.map(\.0), rude: ru.map(\.0), idf: idf, df: tot, original: w, nume: nume.contains(w), corectat: corecturi[w] != nil))
         }
         return (r, corecturi)
     }
@@ -157,6 +159,8 @@ public final class Cautare {
                 ruleaza(rari.enumerated().filter { $0.offset != k }.map { grup($0.element) }.joined(separator: " AND "), 12)
             }
         }
+        // cel mai rar termen singur: un nume scris o singură dată e adesea chiar răspunsul
+        if rari.count > 1 { ruleaza(grup(rari[0]), 12) }
         if ids.count < 25 {
             // un termen aflat în peste 4% din pasaje nu ajută singur și ar citi tot indexul
             let utili = rari.filter { Double($0.df) < max(400, Double(p.pasaje) * 0.04) }
@@ -187,7 +191,7 @@ public final class Cautare {
             if t.nume, !t.forme.contains(where: { proprii.contains($0) }) { continue }
             var aparitii = t.forme.flatMap { poz[$0] ?? [] }
             var laTitlu = t.forme.contains { titlu.contains($0) }, laCap = t.forme.contains { cap.contains($0) }
-            var siguranta = 1.0
+            var siguranta = t.corectat ? 0.92 : 1.0
             if aparitii.isEmpty, !laTitlu, !laCap {   // doar o rudă a cuvântului
                 aparitii = t.rude.flatMap { poz[$0] ?? [] }
                 laTitlu = t.rude.contains { titlu.contains($0) }; laCap = t.rude.contains { cap.contains($0) }
