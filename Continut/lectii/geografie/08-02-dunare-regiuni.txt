@@ -1,0 +1,48 @@
+@materie Geografie
+@clasa VIII
+@capitol Regiunile României
+# Dunărea, Delta, Marea Neagră și regiunile istorice
+@cuvinte Dunărea, Delta Dunării, Marea Neagră, litoral, Dobrogea, Moldova, Muntenia, Oltenia, Transilvania, Banat, Crișana, Maramureș, Bucovina, Chilia, Sulina, Sfântu Gheorghe, Porțile de Fier, vecinii României, județe
+## Pe scurt
+Dunărea intră în România la Baziaș și se varsă în Marea Neagră printr-o deltă cu trei brațe. România are regiuni istorice precum Transilvania, Moldova, Muntenia, Oltenia, Dobrogea și Banat și este împărțită în 41 de județe, plus municipiul București.
+## Definiții
+Delta este uscatul format la vărsare din materialele aduse de fluviu.
+Delta Dunării este rezervație a biosferei, protejată de UNESCO.
+Marea Neagră este o mare aproape închisă, legată de Marea Marmara prin strâmtoarea Bosfor.
+## Formule
+Dunărea: 2.850 km în total, 1.075 km în România sau pe granița ei
+Brațe: Chilia (nord, cel mai lung), Sulina (canal navigabil), Sfântu Gheorghe (sud)
+Vecini: Ucraina, Republica Moldova, Ungaria, Serbia, Bulgaria
+## Exemplu rezolvat
+De ce se folosește brațul Sulina pentru vapoare, deși Chilia are mai multă apă?
+Sulina a fost îndreptat și adâncit în secolul al XIX-lea. Este mai scurt și destul de adânc pentru navele maritime.
+## Greșeli frecvente
+România se învecinează cu cinci state; cu Grecia sau Polonia nu are graniță.
+Bucureștiul nu este județ și nu face parte din județul Ilfov.
+Salinitatea Mării Negre este cam jumătate din cea a oceanului.
+## Întrebări
+? Care braț al Dunării este cel mai folosit de nave?
++ Sulina
+- Chilia
+- Sfântu Gheorghe
+= A fost transformat în canal.
+? Câte județe are România?
++ 41
+- 40
+- 52
+= Plus municipiul București.
+? În ce regiune se află litoralul?
++ Dobrogea
+- Moldova
+- Oltenia
+= Constanța și Tulcea sunt în Dobrogea.
+? Pe unde intră Dunărea în România?
++ Baziaș
+- Galați
+- Giurgiu
+= În județul Caraș-Severin.
+? Cu ce mare comunică direct Marea Neagră?
++ Marea Marmara
+- Marea Roșie
+- Marea Baltică
+= Prin Bosfor.

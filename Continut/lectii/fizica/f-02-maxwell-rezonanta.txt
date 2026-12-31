@@ -1,0 +1,96 @@
+@materie Fizică
+@clasa Facultate
+@capitol Electromagnetism și oscilații
+# Ecuațiile lui Maxwell
+@cuvinte Maxwell, unde electromagnetice, câmp electric, câmp magnetic, legea lui Gauss, legea lui Faraday, legea lui Ampère, curent de deplasare, viteza luminii, divergență, rotor, spectru electromagnetic, flux electric
+## Pe scurt
+Cele patru ecuații ale lui Maxwell descriu toate câmpurile electrice și magnetice. Din ele rezultă că un câmp electric variabil produce unul magnetic și invers, deci există unde electromagnetice care merg cu viteza luminii.
+## Definiții
+Legea lui Gauss: sarcinile electrice sunt sursele câmpului electric.
+Legea lui Gauss pentru magnetism: nu există sarcini magnetice izolate.
+Legea lui Faraday: un câmp magnetic variabil produce un câmp electric.
+Legea Ampère-Maxwell: curenții și câmpurile electrice variabile produc câmp magnetic.
+Curentul de deplasare este termenul adăugat de Maxwell, dat de variația câmpului electric.
+## Formule
+div E = ρ/ε₀
+div B = 0
+rot E = -∂B/∂t
+rot B = μ₀·J + μ₀·ε₀·∂E/∂t
+c = 1/√(μ₀·ε₀) ≈ 3·10⁸ m/s
+## Exemplu rezolvat
+Câmpul la distanța r de o sarcină punctiformă q: se alege o sferă de rază r. Fluxul este E·4πr² și este egal cu q/ε₀. Rezultă E = q/(4πε₀r²), adică legea lui Coulomb.
+## Greșeli frecvente
+Legea lui Gauss este mereu adevărată, dar dă ușor câmpul doar când există simetrie.
+Fluxul total zero nu înseamnă câmp zero în fiecare punct.
+Lumina nu are nevoie de un mediu ca să se propage.
+## Întrebări
+? Ce spune div B = 0?
++ nu există sarcini magnetice izolate
+- nu există câmp magnetic
+- câmpul magnetic este constant
+= Liniile de câmp magnetic sunt închise.
+? Ce a adăugat Maxwell la legea lui Ampère?
++ curentul de deplasare
+- sarcina electrică
+- rezistența
+= Termenul μ₀ε₀·∂E/∂t.
+? Cu ce este egală viteza luminii în vid?
++ 1/√(μ₀ε₀)
+- μ₀ε₀
+- √(μ₀/ε₀)
+= Așa a arătat Maxwell că lumina este undă electromagnetică.
+? Ce produce un câmp magnetic variabil?
++ un câmp electric
+- o sarcină
+- o masă
+= Este legea lui Faraday.
+? Fluxul electric printr-o suprafață închisă fără sarcini înăuntru este...
++ zero
+- infinit
+- egal cu câmpul
+= Liniile care intră și ies.
+# Oscilații amortizate, forțate și rezonanță
+@cuvinte rezonanță, oscilator amortizat, oscilații forțate, factor de calitate, frecvență proprie, pod, ecuație diferențială, amortizare critică, RLC, de ce se rup podurile
+## Pe scurt
+Un oscilator real pierde energie și se oprește: este amortizat. Dacă o forță periodică îl împinge aproape de frecvența lui proprie, amplitudinea crește mult: aceasta este rezonanța.
+## Definiții
+Frecvența proprie este cea cu care sistemul oscilează singur.
+Amortizarea critică aduce sistemul la echilibru cel mai repede, fără oscilații.
+Factorul de calitate Q arată cât de puțină energie se pierde într-o perioadă.
+## Formule
+m·x″ + b·x′ + k·x = F₀·cos(ωt)
+ω₀ = √(k/m); γ = b/(2m)
+γ < ω₀: oscilații amortizate; γ = ω₀: critic; γ > ω₀: supraamortizat
+Q ≈ ω₀/(2γ) la amortizare mică
+## Exemplu rezolvat
+m = 1 kg, k = 100 N/m, b = 2 kg/s. ω₀ = 10 rad/s, γ = 1 s⁻¹. Cum γ < ω₀, sistemul oscilează, cu ω = √(100 - 1) ≈ 9,95 rad/s. Q ≈ 10/2 = 5.
+## Greșeli frecvente
+Rezonanța nu creează energie: forța exterioară o furnizează, puțin câte puțin.
+Cu amortizare, maximul amplitudinii este puțin sub ω₀.
+Podul Tacoma Narrows (1940) a căzut din cauza unor oscilații întreținute de vânt, nu a unei rezonanțe simple.
+## Întrebări
+? Când apare rezonanța?
++ când frecvența forței este aproape de cea proprie
+- când nu există forță
+- când masa este zero
+= Energia se transferă cel mai bine atunci.
+? k = 400 N/m, m = 4 kg. Pulsația proprie este...
++ 10 rad/s
+- 100 rad/s
+- 20 rad/s
+= √(400/4).
+? Ce sistem revine cel mai repede fără să oscileze?
++ cel cu amortizare critică
+- cel neamortizat
+- cel slab amortizat
+= Se folosește la suspensii și uși.
+? Q mare înseamnă...
++ pierderi mici
+- pierderi mari
+- masă mare
+= Diapazonul are Q mare.
+? Ce circuit electric se comportă la fel?
++ RLC
+- doar cu rezistor
+- doar cu baterie
+= L joacă rolul masei, 1/C al constantei elastice, R al frecării.

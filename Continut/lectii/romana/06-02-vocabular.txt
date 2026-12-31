@@ -1,0 +1,52 @@
+@materie Limba și literatura română
+@clasa VI
+@capitol Vocabularul
+# Sinonime, antonime, omonime și formarea cuvintelor
+@cuvinte sinonime, antonime, omonime, paronime, cuvinte polisemantice, derivare, compunere, conversiune, sufix, prefix, familie lexicală, câmp lexical, neologisme, arhaisme, regionalisme, vocabular
+## Pe scurt
+Sinonimele au sens asemănător, antonimele sens opus, omonimele aceeași formă și sensuri fără legătură. Cuvintele noi se formează prin derivare, compunere și conversiune.
+## Definiții
+Sinonime: zăpadă - omăt - nea.
+Antonime: cald - rece.
+Omonime: lac (apă) - lac (de unghii).
+Paronimele au forme apropiate și sensuri diferite: a releva - a revela.
+Cuvântul polisemantic are mai multe sensuri legate între ele: gura omului, gura râului.
+Familia lexicală cuprinde cuvintele formate de la aceeași rădăcină: pădure, pădurar, pădurice, împăduri.
+Arhaismele sunt cuvinte vechi ieșite din uz: paharnic. Regionalismele se folosesc într-o zonă: barabule pentru cartofi.
+## Formule
+Derivare: prefix + rădăcină + sufix: ne + înțeles, copil + ăresc
+Compunere: floarea-soarelui, bunăvoință, CFR
+Conversiune: cuvântul își schimbă clasa: bolnav (adjectiv) - bolnavul (substantiv)
+## Exemplu rezolvat
+Cum s-a format „neîncrezător”?
+Baza este „încrede”. Cu sufixul -ător se obține „încrezător”, apoi cu prefixul ne- „neîncrezător”. Este derivare cu prefix și sufix.
+## Greșeli frecvente
+Omonimele nu sunt cuvinte polisemantice: la omonime sensurile nu au legătură.
+„A preveni” este „a evita”, iar „a avertiza” este sensul din „te previn că...”: contextul decide.
+Câmpul lexical grupează cuvinte după sens (culori: roșu, verde), familia lexicală după rădăcină.
+## Întrebări
+? Care este antonimul lui „harnic”?
++ leneș
+- muncitor
+- vesel
+= Antonimele au sens opus.
+? „Bancă” (scaun) și „bancă” (instituție) sunt...
++ omonime
+- sinonime
+- antonime
+= Aceeași formă, sensuri fără legătură.
+? Cum s-a format cuvântul „nefericit”?
++ prin derivare
+- prin compunere
+- prin conversiune
+= ne- este prefix.
+? Care cuvânt face parte din familia lui „floare”?
++ înflori
+- grădină
+- trandafir
+= Are aceeași rădăcină.
+? „Floarea-soarelui” este format prin...
++ compunere
+- derivare
+- conversiune
+= Două cuvinte unite.

@@ -1,0 +1,46 @@
+@materie Istorie
+@clasa Facultate
+@capitol Metodă și interpretare
+# Istoriografia: cum se schimbă felul în care scriem istoria
+@cuvinte istoriografie, școala Annales, Braudel, durata lungă, Ranke, pozitivism, marxism, microistorie, istorie orală, memorie și istorie, Pârvan, Iorga, Școala Ardeleană, școala critică, izvoare, anacronism
+## Pe scurt
+Istoriografia studiază felul în care a fost scrisă istoria. Aceeași perioadă poate fi privită prin fapte politice, prin economie, prin viața oamenilor obișnuiți sau prin memorie. Niciuna dintre abordări nu este completă singură.
+## Definiții
+Școala lui Ranke (secolul al XIX-lea) a pus accent pe documente și pe critica lor.
+Școala Annales, fondată în 1929 de Marc Bloch și Lucien Febvre, a studiat societatea, economia și mentalitățile.
+Durata lungă, la Fernand Braudel, este timpul lent al geografiei și al structurilor, față de timpul scurt al evenimentelor.
+Microistoria urmărește un caz mic, un sat sau un om, ca să înțeleagă o lume.
+Școala Ardeleană a susținut, în secolele XVIII-XIX, originea latină a românilor.
+## Exemplu rezolvat
+Cum ar studia două școli Revoluția Franceză?
+Istoria politică urmărește adunările, legile și conducătorii. O abordare socială întreabă ce mâncau oamenii, cât costa pâinea și cine deținea pământul. Împreună explică mai bine de ce a izbucnit în 1789.
+## Greșeli frecvente
+Memoria nu este același lucru cu istoria: amintirile sunt izvoare, dar trebuie comparate cu altele.
+Anacronismul judecă trecutul cu idei din prezent.
+„Obiectiv” nu înseamnă fără întrebări: istoricul alege ce studiază, dar trebuie să arate dovezile.
+## Întrebări
+? Cine a fondat școala Annales?
++ Marc Bloch și Lucien Febvre
+- Leopold von Ranke
+- Nicolae Iorga
+= În 1929, prin revista cu acest nume.
+? Ce înseamnă „durata lungă”?
++ schimbările lente, pe secole
+- domnia unui rege
+- un război lung
+= Conceptul este al lui Braudel.
+? Ce studiază microistoria?
++ cazuri mici, în detaliu
+- doar bătălii
+- istoria planetei
+= Un caz mic poate arăta o lume întreagă.
+? Ce a susținut Școala Ardeleană?
++ originea latină a românilor
+- unirea cu Rusia
+- desființarea școlilor
+= Samuil Micu, Gheorghe Șincai, Petru Maior.
+? Judecarea trecutului cu idei din prezent se numește...
++ anacronism
+- cronologie
+- arheologie
+= Trebuie evitată în analiză.

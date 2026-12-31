@@ -1,6 +1,6 @@
 # Raport de evaluare
 
-Ultima actualizare: 31 decembrie 2026. Conținut măsurat: 304 de lecții (clasele V-XII și un început de facultate), Constituția (156 de articole) și, separat, același conținut împreună cu Wikipedia în română completă (532.098 de articole, 1.920.574 de pasaje). Totul a rulat pe Linux, **nimic pe ceas**.
+Ultima actualizare: 31 decembrie 2026. Conținut măsurat: 315 lecții (clasele V-XII și un început de facultate), Constituția (156 de articole) și, separat, același conținut împreună cu Wikipedia în română completă (532.098 de articole, 1.920.574 de pasaje). Totul a rulat pe Linux, **nimic pe ceas**.
 
 ## Cât de bună este căutarea
 
@@ -17,10 +17,13 @@ Fiecare set a fost scris înainte de rulare; cifra este cea de la prima rulare, 
 | Set 3 (105 + 25) | 86 (81%) | - | 22 din 25 |
 | Set 4 (60 + 20), după vecini de sens și indexul de titluri | 48 (80%) | 54 (90%) | 14 din 20, cu Wikipedia 15 din 20 |
 | **Set 5 (60 + 25)**, cu 282 de lecții | **57 (95%)** | **57 (95%)** | 21 din 25, cu Wikipedia 20 din 25 |
+| **Set 6 (60 + 25)**, cu 304 lecții | **54 (90%)** | **52 (87%)** | 23 din 25, cu Wikipedia 19 din 25 |
 
-**Ținta de 90% este atinsă pe setul 5, dar setul are numai 60 de întrebări și sunt mai „școlare” decât cele din seturile 2-4**, deci pe întrebări vorbite rezultatul poate fi mai aproape de 80-90%. Cele trei greșeli au fost: combinările „6 din 49”, piramidele și „ce fac dacă cineva nu respiră”; au primit apoi vocabular și o regulă pentru urgențe (acum 60 din 60).
+**Pe seturile 5 și 6 împreună, corectul apare în primele 5 la 111 din 120 de întrebări (93%) cu lecțiile și la 109 din 120 (91%) cu Wikipedia.** Ținta de 90% este atinsă, dar la limită: seturile sunt mici, iar întrebările sunt mai „școlare” decât cele din seturile 2-4, unde prima rulare a dat circa 80%.
 
-**Întrebările fără răspuns nu sunt refuzate destul de des (80-84%): aici ținta nu este atinsă.** Regula pentru „câți bani am în cont” sau „cine câștigă la anul” a fost scrisă în același timp cu setul 5; fără ea erau 18 din 25.
+La setul 6, greșelile au fost: curcubeul, frigiderul, „ce a zis Socrate”, ruginirea mașinilor iarna, cum ții minte mai ușor și „cât înseamnă 1 hectar în metri pătrați” (aici răspunsul calculat, 10 000 m², era corect, dar setul aștepta lecția). Textele lipsă au fost adăugate după măsurare.
+
+**Întrebările fără răspuns: 44 din 50 (88%) refuzate cu lecțiile, 39 din 50 (78%) cu Wikipedia. Cerința „întrebările fără răspuns refuzate” nu este îndeplinită complet.** Unele „greșeli” cu Wikipedia sunt de fapt răspunsuri bune, pentru că enciclopedia chiar conține informația (cine a scris Harry Potter, cât cântărește un elefant african). Altele sunt greșeli adevărate, ca „ce rochie să port la nuntă”.
 
 ### Seturi de lucru (căutarea a fost reglată pe ele, deci arată prea bine)
 

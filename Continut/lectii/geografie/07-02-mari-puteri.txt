@@ -1,0 +1,47 @@
+@materie Geografie
+@clasa VII
+@capitol Țările lumii
+# China, India, Japonia, SUA și Brazilia: repere
+@cuvinte China, India, Japonia, SUA, Statele Unite, Brazilia, cele mai mari țări, cea mai populată țară, Beijing, New Delhi, Tokyo, Washington, Tibet, Gange, Mississippi, Amazon, cea mai mare țară din lume, Rusia
+## Pe scurt
+India și China au fiecare peste 1,4 miliarde de locuitori și sunt cele mai populate țări. Rusia are cea mai mare suprafață. SUA au cea mai mare economie, Japonia este un arhipelag foarte dezvoltat, iar Brazilia este cea mai mare țară din America de Sud.
+## Definiții
+Arhipelagul este un grup de insule: Japonia are patru insule mari, Hokkaido, Honshu, Shikoku și Kyushu.
+Musonul este vântul care își schimbă direcția după anotimp și aduce ploi în India vara.
+Megalopolisul este un șir de orașe mari unite între ele: Boston - Washington, Tokyo - Osaka.
+## Formule
+Rusia: circa 17 milioane km²; Canada circa 10; SUA și China circa 9,5; Brazilia 8,5
+Capitale: China - Beijing; India - New Delhi; Japonia - Tokyo; SUA - Washington; Brazilia - Brasília
+## Exemplu rezolvat
+De ce trăiesc puțini oameni în vestul Chinei?
+Acolo se află Podișul Tibet, foarte înalt și rece, și deșertul Taklamakan. Estul are câmpii fertile, ploi și porturi, deci acolo este cea mai mare parte a populației.
+## Greșeli frecvente
+Capitala Braziliei este Brasília, nu Rio de Janeiro. Capitala SUA este Washington, nu New York.
+Alaska face parte din SUA, deși nu se învecinează cu restul statelor.
+Rusia este cea mai întinsă țară, dar nu cea mai populată.
+## Întrebări
+? Care este capitala Braziliei?
++ Brasília
+- Rio de Janeiro
+- São Paulo
+= Orașul a fost construit special, în anii 1950.
+? Care țară are cea mai mare suprafață?
++ Rusia
+- China
+- Canada
+= Circa 17 milioane km².
+? Ce aduce ploile mari în India?
++ musonul de vară
+- crivățul
+- alizeul rece
+= Bate dinspre ocean spre uscat.
+? Din câte insule mari este formată Japonia?
++ patru
+- două
+- zece
+= Plus câteva mii de insule mici.
+? Ce fluviu străbate centrul SUA?
++ Mississippi
+- Amazon
+- Gange
+= Se varsă în Golful Mexic.

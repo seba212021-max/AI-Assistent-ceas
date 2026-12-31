@@ -1,0 +1,49 @@
+@materie Biologie
+@clasa Facultate
+@capitol Genetica populațiilor
+# Legea Hardy-Weinberg și mecanismele evoluției
+@cuvinte Hardy-Weinberg, frecvența alelelor, derivă genetică, mutație, selecție, flux genic, genetica populațiilor, speciație, p și q, purtători, efect de fondator, izolare
+## Pe scurt
+Într-o populație mare, fără selecție, mutații sau migrații și cu împerechere întâmplătoare, frecvențele genelor rămân constante. Orice abatere arată că populația evoluează.
+## Definiții
+Frecvența unei alele este proporția ei între toate alelele acelei gene din populație.
+Deriva genetică este schimbarea întâmplătoare a frecvențelor, puternică în populațiile mici.
+Fluxul genic este schimbul de gene prin migrație.
+Speciația este apariția unei specii noi, de obicei după izolarea unei populații.
+## Formule
+p + q = 1
+p² + 2pq + q² = 1
+p² = homozigoți dominanți; 2pq = heterozigoți; q² = homozigoți recesivi
+## Exemplu rezolvat
+O boală recesivă apare la 1 din 10.000 de oameni. q² = 0,0001, deci q = 0,01 și p = 0,99. Purtătorii sunt 2pq ≈ 0,0198, adică aproximativ 1 din 50.
+Purtătorii sunt de circa 200 de ori mai mulți decât bolnavii.
+## Greșeli frecvente
+O alelă dominantă nu este neapărat frecventă și nu crește de la sine.
+Evoluția se petrece la nivelul populației, nu al unui individ.
+Selecția nu are scop: păstrează ce s-a potrivit cu mediul.
+## Întrebări
+? q = 0,2. Ce proporție sunt homozigoții recesivi?
++ 4%
+- 20%
+- 40%
+= q² = 0,04.
+? p = 0,7. Heterozigoții sunt...
++ 42%
+- 49%
+- 21%
+= 2·0,7·0,3.
+? Unde acționează cel mai puternic deriva genetică?
++ în populațiile mici
+- în populațiile foarte mari
+- doar la plante
+= Întâmplarea contează mai mult la numere mici.
+? Ce înseamnă fluxul genic?
++ schimb de gene prin migrație
+- mutații multe
+- diviziunea celulei
+= Apropie populațiile între ele.
+? Ce arată abaterea de la echilibrul Hardy-Weinberg?
++ că acționează un factor evolutiv
+- că datele sunt sigur greșite
+- că specia dispare
+= Selecție, derivă, migrație sau împerechere neîntâmplătoare.

@@ -1,0 +1,55 @@
+@materie Informatică
+@clasa VIII
+@capitol Programare
+# Primul program în Python și C++: citire, decizie, repetiție
+@cuvinte primul program, hello world, variabilă, if, while, for, citire de la tastatură, input, cin, cout, print, paritate, program simplu, cum încep programarea, algoritm par impar
+## Pe scurt
+Un program citește date, le prelucrează și afișează rezultatul. Cu if alegi, cu for și while repeți. Aceleași idei se scriu puțin diferit în Python și în C++.
+## Definiții
+Variabila este un nume pentru o valoare păstrată în memorie.
+Instrucțiunea if execută un bloc doar dacă o condiție este adevărată.
+Bucla for repetă de un număr cunoscut de ori; while repetă cât timp condiția este adevărată.
+## Formule
+Python: n = int(input()); print(n)
+C++: int n; cin >> n; cout << n;
+Rest: n % 2 este 0 la numerele pare
+Python: for i in range(1, n + 1); C++: for (int i = 1; i <= n; i++)
+## Exemplu rezolvat
+Suma numerelor de la 1 la n, în Python:
+n = int(input())
+s = 0
+for i in range(1, n + 1):
+    s = s + i
+print(s)
+Pentru n = 4 afișează 10.
+## Greșeli frecvente
+range(1, n) se oprește la n - 1.
+În Python, spațiile de la începutul rândului fac parte din program.
+Un singur = atribuie; == compară.
+În C++, uitarea lui ; dă eroare de compilare.
+## Întrebări
+? Ce afișează print(7 % 2)?
++ 1
+- 3
+- 0
+= Este restul împărțirii lui 7 la 2.
+? Ce valori ia i în range(1, 4)?
++ 1, 2, 3
+- 1, 2, 3, 4
+- 0, 1, 2, 3
+= Capătul din dreapta nu este inclus.
+? Ce operator compară două valori?
++ ==
+- =
+- :=
+= Un singur = atribuie.
+? Ce instrucțiune alege între două variante?
++ if
+- for
+- print
+= Partea cealaltă se scrie după else.
+? Cum citești un număr întreg în Python?
++ int(input())
+- cin >> n
+- print(n)
+= input() dă text, int() îl transformă.

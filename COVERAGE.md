@@ -2,7 +2,7 @@
 
 Fișier generat cu `scripts/coverage.py` din lecțiile care există cu adevărat.
 
-**Total: 304 de lecții** la clasele V-XII și facultate (introductiv). O lecție are explicație, definiții, un exemplu rezolvat, greșeli frecvente și 5 întrebări.
+**Total: 315 de lecții** la clasele V-XII și facultate (introductiv). O lecție are explicație, definiții, un exemplu rezolvat, greșeli frecvente și 5 întrebări.
 
 **Nicio materie nu este marcată completă.** Lista capitolelor nu a fost încă comparată punct cu punct cu programele oficiale, iar lecțiile nu au fost verificate de un profesor.
 
@@ -10,14 +10,14 @@ Fișier generat cu `scripts/coverage.py` din lecțiile care există cu adevărat
 
 | Materie | V | VI | VII | VIII | IX | X | XI | XII | Facultate |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Limba și literatura română | 2 | 1 | 2 | 2 | 4 | 2 | 11 | 3 | lipsă |
+| Limba și literatura română | 3 | 2 | 2 | 2 | 4 | 2 | 11 | 3 | lipsă |
 | Matematică | 5 | 4 | 5 | 4 | 18 | 11 | 8 | 6 | 3 |
-| Informatică | 2 | 1 | 1 | 1 | 4 | 4 | 3 | 2 | 3 |
-| Istorie | 2 | 2 | 2 | 1 | 3 | 3 | 4 | 14 | 2 |
-| Geografie | 1 | 1 | 1 | 1 | 4 | 2 | 2 | 5 | lipsă |
-| Fizică | lipsă | 3 | 2 | 1 | 5 | 4 | 4 | 2 | 1 |
-| Chimie | lipsă | lipsă | 2 | 2 | 5 | 3 | 1 | 2 | 2 |
-| Biologie | 1 | 2 | 2 | 1 | 5 | 3 | 11 | 3 | 2 |
+| Informatică | 2 | 1 | 1 | 2 | 4 | 4 | 3 | 2 | 3 |
+| Istorie | 2 | 2 | 2 | 2 | 3 | 3 | 4 | 14 | 3 |
+| Geografie | 1 | 1 | 2 | 2 | 4 | 2 | 2 | 5 | lipsă |
+| Fizică | lipsă | 3 | 2 | 1 | 5 | 4 | 4 | 2 | 3 |
+| Chimie | lipsă | lipsă | 2 | 2 | 5 | 3 | 1 | 2 | 3 |
+| Biologie | 1 | 2 | 2 | 1 | 5 | 3 | 11 | 3 | 3 |
 | Limba engleză | 1 | 1 | 1 | 1 | 4 | 1 | 1 | 1 | lipsă |
 | Limba franceză | 1 | 1 | lipsă | 1 | 3 | 1 | 1 | lipsă | lipsă |
 | Logică | lipsă | lipsă | lipsă | lipsă | 18 | lipsă | lipsă | lipsă | lipsă |
@@ -52,7 +52,9 @@ Unele materii nu se predau în toate clasele (de exemplu Logica, doar în a IX-a
 | Clasa | Capitol | Lecții |
 | --- | --- | --- |
 | V | Gramatică | Substantivul: gen, număr, caz, articol; Verbul: moduri, timpuri, conjugări |
+| V | Textul literar | Textul narativ: autor, narator, personaje, acțiune |
 | VI | Gramatică | Adjectivul, pronumele și numeralul |
+| VI | Vocabularul | Sinonime, antonime, omonime și formarea cuvintelor |
 | VII | Gramatică | Părți de propoziție: subiect, predicat, atribut, complement |
 | VII | Comunicare și redactare | Cum scriu un rezumat, o scrisoare și o descriere |
 | VIII | Gramatică | Fraza: propoziții principale și subordonate |
@@ -100,6 +102,7 @@ Unele materii nu se predau în toate clasele (de exemplu Logica, doar în a IX-a
 | VI | Algoritmi și programare vizuală | Scratch: blocuri, repetiții și decizii |
 | VII | Prelucrarea informației | Calcul tabelar: celule, formule, grafice |
 | VIII | Pagini web și programare | Pagini web: HTML și CSS |
+| VIII | Programare | Primul program în Python și C++: citire, decizie, repetiție |
 | IX | Algoritmi și programare | Algoritmul și structurile de control; Divizibilitate: cmmdc, numere prime, cifre; Bazele limbajului C++; Bazele limbajului Python |
 | X | Structuri de date și subprograme | Tablouri unidimensionale (vectori); Sortare și căutare binară; Matrice (tablouri bidimensionale); Subprograme și recursivitate |
 | XI | Tehnici de programare și grafuri | Backtracking, Greedy, Divide et impera, programare dinamică; Stive, cozi și liste; Grafuri și arbori |
@@ -116,6 +119,7 @@ Unele materii nu se predau în toate clasele (de exemplu Logica, doar în a IX-a
 | VI | Europa modernă timpurie | Reforma: Luther, Calvin și Contrareforma |
 | VII | Lumea și românii în secolele XX și XXI | Lumea între războaie și Holocaustul; De la căderea comunismului la Uniunea Europeană |
 | VIII | Istoria românilor, recapitulare | Linia timpului: istoria românilor pe scurt |
+| VIII | Țările Române între Europa și Imperiul Otoman | Brâncoveanu, Cantemir și Tudor Vladimirescu |
 | IX | Antichitatea și Evul Mediu | Civilizația greacă și democrația ateniană; Roma antică: republică și imperiu; Feudalismul și Evul Mediu |
 | X | Epoca modernă | Renașterea, umanismul și marile descoperiri geografice; Revoluția Franceză și Napoleon; Revoluția industrială |
 | XI | Lumea în secolul XX | Primul Război Mondial; Totalitarismul: fascism, nazism, comunism; Al Doilea Război Mondial; Războiul Rece |
@@ -124,6 +128,7 @@ Unele materii nu se predau în toate clasele (de exemplu Logica, doar în a IX-a
 | XII | Statul român modern | Regimul fanariot și reformele din secolul al XVIII-lea; Revoluția de la 1848; Unirea din 1859 și domnia lui Cuza; Carol I, Constituția din 1866 și Independența; Marea Unire din 1918 |
 | XII | România în secolul XX | România interbelică; România în al Doilea Război Mondial; Regimul comunist în România; Revoluția din 1989 și România democratică |
 | Facultate | Metoda istoricului | Izvoarele istorice și critica lor |
+| Facultate | Metodă și interpretare | Istoriografia: cum se schimbă felul în care scriem istoria |
 | Facultate | Teme de istorie modernă | Naționalismul și formarea statelor naționale |
 
 ### Geografie
@@ -133,7 +138,9 @@ Unele materii nu se predau în toate clasele (de exemplu Logica, doar în a IX-a
 | V | Terra | Continentele și oceanele |
 | VI | Europa | Europa: țări, capitale, relief |
 | VII | Continente | Africa, Asia și America: repere |
+| VII | Țările lumii | China, India, Japonia, SUA și Brazilia: repere |
 | VIII | România | Carpații, dealurile și câmpiile României |
+| VIII | Regiunile României | Dunărea, Delta, Marea Neagră și regiunile istorice |
 | IX | Terra, planeta oamenilor | Pământul în Univers și mișcările lui; Structura Pământului și plăcile tectonice; Atmosfera și clima; Relief, ape și harta |
 | X | Geografie umană | Populația lumii: natalitate, migrații, orașe |
 | X | Geografie economică | Resurse, agricultură, industrie și servicii |
@@ -153,6 +160,7 @@ Unele materii nu se predau în toate clasele (de exemplu Logica, doar în a IX-a
 | XI | Oscilații, unde și fizică modernă | Oscilații și pendul; Unde mecanice și sunetul; Efectul fotoelectric și fizica cuantică; Nucleul atomic și radioactivitatea |
 | XII | Fizică modernă | Atomul lui Bohr și spectrele; Semiconductori: dioda, tranzistorul și LED-ul |
 | Facultate | Fizică modernă, introducere | Relativitatea restrânsă |
+| Facultate | Electromagnetism și oscilații | Ecuațiile lui Maxwell; Oscilații amortizate, forțate și rezonanță |
 
 ### Chimie
 
@@ -165,6 +173,7 @@ Unele materii nu se predau în toate clasele (de exemplu Logica, doar în a IX-a
 | XI | Reacții în chimia organică | Izomeria și tipurile de reacții organice |
 | XII | Termochimie și cinetică | Termochimie: reacții exoterme și endoterme; Viteza de reacție și echilibrul chimic |
 | Facultate | Chimie generală | Orbitali, hibridizare și forma moleculelor |
+| Facultate | Chimie analitică | Titrarea, soluțiile tampon și spectroscopia |
 | Facultate | Chimie fizică | Energia liberă: când are loc o reacție de la sine |
 
 ### Biologie
@@ -184,6 +193,7 @@ Unele materii nu se predau în toate clasele (de exemplu Logica, doar în a IX-a
 | XI | Funcțiile de nutriție și reproducere la om | Digestia și absorbția; Inima și circulația sângelui; Sângele, grupele sanguine și imunitatea; Respirația la om; Excreția și rinichii; Reproducerea la om |
 | XII | Genetică moleculară și ecologie umană | ADN și ARN; Sinteza proteinelor și codul genetic; Ecosistemul și relațiile trofice |
 | Facultate | Biochimie și biologie moleculară | Enzimele și viteza reacțiilor din celulă; Tehnici de biologie moleculară: PCR și editarea genelor |
+| Facultate | Genetica populațiilor | Legea Hardy-Weinberg și mecanismele evoluției |
 
 ### Limba engleză
 

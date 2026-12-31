@@ -1,0 +1,46 @@
+@materie Limba și literatura română
+@clasa V
+@capitol Textul literar
+# Textul narativ: autor, narator, personaje, acțiune
+@cuvinte narațiune, narator, personaj, autor, momentele subiectului, expozițiune, intrigă, desfășurarea acțiunii, punct culminant, deznodământ, basm, schiță, idee principală, plan simplu de idei, dialog, timp și spațiu
+## Pe scurt
+Textul narativ povestește întâmplări. Autorul este omul real care scrie, naratorul este vocea care povestește, iar personajele iau parte la acțiune. Întâmplările se petrec într-un timp și un loc.
+## Definiții
+Momentele subiectului: expozițiunea (cine, unde, când), intriga (ce declanșează acțiunea), desfășurarea acțiunii, punctul culminant (momentul cel mai tensionat), deznodământul (cum se termină).
+Ideea principală spune pe scurt ce se întâmplă într-un fragment.
+Dialogul redă cuvintele personajelor și se marchează cu linie de dialog.
+## Formule
+Autor ≠ narator ≠ personaj
+Persoana I: „am plecat”; persoana a III-a: „a plecat”
+## Exemplu rezolvat
+Text: „Într-o seară, Radu găsi în pod o cutie veche. O deschise și înlemni: înăuntru era harta bunicului.”
+Timpul: într-o seară. Locul: podul. Personajul: Radu. Întâmplarea: găsește o hartă. Naratorul povestește la persoana a III-a.
+## Greșeli frecvente
+La persoana I naratorul poate fi și personaj, dar tot nu este același lucru cu autorul.
+Ideea principală se scrie scurt, ca enunț sau titlu, nu ca o copie a textului.
+## Întrebări
+? Cine povestește întâmplările într-un text?
++ naratorul
+- editorul
+- cititorul
+= Autorul scrie, naratorul povestește.
+? Ce cuprinde expozițiunea?
++ locul, timpul și personajele
+- finalul
+- momentul cel mai tensionat
+= Este începutul acțiunii.
+? Cum se numește momentul de maximă tensiune?
++ punct culminant
+- intrigă
+- deznodământ
+= După el urmează deznodământul.
+? „Am urcat pe munte” este la persoana...
++ I
+- a II-a
+- a III-a
+= Vorbește „eu” sau „noi”.
+? Ce declanșează acțiunea?
++ intriga
+- titlul
+- deznodământul
+= După intrigă, situația de la început se schimbă.

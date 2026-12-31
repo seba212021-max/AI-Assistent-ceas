@@ -1,0 +1,49 @@
+@materie Chimie
+@clasa Facultate
+@capitol Chimie analitică
+# Titrarea, soluțiile tampon și spectroscopia
+@cuvinte titrare, soluție tampon, Henderson-Hasselbalch, pKa, punct de echivalență, indicator, spectroscopie, Beer-Lambert, absorbanță, cromatografie, chimie analitică, echivalent, biuretă
+## Pe scurt
+Chimia analitică răspunde la două întrebări: ce substanțe sunt într-o probă și cât din fiecare. Titrarea măsoară cantitatea cu o reacție, spectroscopia cu lumină, iar cromatografia separă amestecurile.
+## Definiții
+Titrarea: se adaugă o soluție de concentrație cunoscută până la punctul de echivalență.
+Soluția tampon își schimbă puțin pH-ul la adăugare de acid sau bază; conține un acid slab și baza lui conjugată.
+Absorbanța arată câtă lumină reține proba la o lungime de undă.
+Cromatografia separă componentele după cât de tare sunt reținute de un suport.
+## Formule
+Acid tare + bază tare, raport 1:1: C₁·V₁ = C₂·V₂
+pH = pKa + lg([A⁻]/[HA]) (Henderson-Hasselbalch)
+A = ε·l·c (legea Beer-Lambert)
+## Exemplu rezolvat
+25 mL de HCl se neutralizează cu 20 mL de NaOH 0,1 M. Concentrația acidului: 0,1·20/25 = 0,08 M.
+Un tampon are pKa = 4,76 și cantități egale de acid și bază conjugată: lg 1 = 0, deci pH = 4,76.
+## Greșeli frecvente
+La titrarea unui acid slab cu o bază tare, pH-ul la echivalență este peste 7.
+Legea Beer-Lambert este liniară doar la concentrații mici.
+Tamponul are capacitate limitată: după consumarea unei componente, pH-ul se schimbă brusc.
+## Întrebări
+? 10 mL de acid 1:1 consumă 30 mL de bază 0,1 M. Concentrația acidului este...
++ 0,3 M
+- 0,03 M
+- 3 M
+= 0,1·30/10.
+? Ce conține o soluție tampon?
++ un acid slab și baza lui conjugată
+- doar apă
+- un acid tare și sare de bucătărie
+= Împreună rețin variațiile de pH.
+? Când pH = pKa?
++ când acidul și baza conjugată sunt în cantități egale
+- la pH 7 mereu
+- când nu există acid
+= lg 1 = 0.
+? Dublezi concentrația într-o probă diluată. Absorbanța...
++ se dublează
+- scade la jumătate
+- rămâne la fel
+= A este proporțională cu c.
+? Ce face cromatografia?
++ separă un amestec
+- încălzește proba
+- măsoară masa
+= Componentele înaintează cu viteze diferite.
