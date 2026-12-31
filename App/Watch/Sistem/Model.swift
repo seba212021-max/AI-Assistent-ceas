@@ -165,6 +165,7 @@ final class Model {
         func direct(_ nota: String = "") { schimba(id) { $0.fel = .sursa; $0.gata = true; $0.nota = nota }; incheie(id, .raspunde) }
         guard let prim = g.first, prim.pasaj.fisa.tip != .lege, !(stil == .scurt && Asamblare.eValoare(prim)), foloseste, let u = caleModel, motivFaraAI == nil else { return direct() }
         let original = schimburi.first { $0.id == id }?.text ?? ""
+        if stil == .scurt, original.count < Asamblare.preaScurt { return direct() }
         do {
             pune(.gandeste); genereaza = true
             UserDefaults.standard.set(true, forKey: "modelInLucru")
@@ -183,9 +184,8 @@ final class Model {
             }
             guard !Task.isCancelled else { schimba(id) { $0.gata = true; $0.nota = "Stopped" }; return revino(dupa: 0) }
             // ce nu apare în sursă nu se arată: revine textul original
-            let final = scris.trimmingCharacters(in: .whitespacesAndNewlines)
-            let bun = Asamblare.seArata(final, q, g)
-            schimba(id) { if !bun { $0.text = original; $0.fel = .sursa }; $0.gata = true }
+            let final = Asamblare.faraEcou(scris, q), bun = Asamblare.seArata(final, q, g, original: stil == .scurt ? original : "")
+            schimba(id) { if bun { $0.text = final } else { $0.text = original; $0.fel = .sursa }; $0.gata = true }
             incheie(id, .raspunde)
         } catch {
             schimba(id) { $0.text = original }

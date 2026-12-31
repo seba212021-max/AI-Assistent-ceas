@@ -1,0 +1,48 @@
+@materie Geografie
+@clasa V
+@capitol Terra în Univers
+# Anotimpurile și calendarul: luni, zile, ani bisecți
+@cuvinte anotimpurile, lunile anului, câte zile are un an, câte zile are februarie, an bisect, solstițiu, echinocțiu, cea mai lungă zi, cea mai scurtă zi, primăvară, vară, toamnă, iarnă, săptămână, secol, mileniu, deceniu
+## Pe scurt
+Anotimpurile sunt primăvara, vara, toamna și iarna. Ele apar fiindcă axa Pământului este înclinată cu aproximativ 23,5°, deci pe parcursul anului fiecare emisferă primește diferit lumina Soarelui. Un an are 365 de zile, iar cel bisect 366.
+## Definiții
+Lunile anului sunt ianuarie, februarie, martie, aprilie, mai, iunie, iulie, august, septembrie, octombrie, noiembrie, decembrie.
+Lunile cu 30 de zile sunt aprilie, iunie, septembrie și noiembrie. Februarie are 28 de zile, iar în anii bisecți 29. Celelalte au 31.
+Anul bisect are 366 de zile. Este bisect anul care se împarte la 4, dar nu la 100, sau care se împarte la 400.
+Solstițiul de vară, în jur de 21 iunie, aduce cea mai lungă zi din emisfera nordică; solstițiul de iarnă, în jur de 21-22 decembrie, cea mai scurtă.
+Echinocțiile, în jur de 20 martie și 22-23 septembrie, au ziua și noaptea aproape egale.
+Deceniul are 10 ani, secolul 100 de ani, mileniul 1.000 de ani.
+## Exemplu rezolvat
+Au fost bisecți anii 1900, 2000 și 2024?
+1900 se împarte la 100, dar nu la 400: nu este bisect.
+2000 se împarte la 400: este bisect. 2024 se împarte la 4 și nu la 100: este bisect.
+## Greșeli frecvente
+Vara nu vine pentru că Pământul e mai aproape de Soare: în iulie este chiar cel mai departe.
+Când la noi e vară, în Australia e iarnă.
+Secolul al XX-lea este 1901-2000, nu 1900-1999.
+## Întrebări
+? De ce avem anotimpuri?
++ pentru că axa Pământului este înclinată
+- pentru că Soarele se răcește iarna
+- pentru că Luna acoperă Soarele
+= Înclinarea schimbă unghiul și durata luminii.
+? Câte zile are luna februarie într-un an bisect?
++ 29
+- 28
+- 30
+= În ceilalți ani are 28.
+? Care an este bisect?
++ 2028
+- 2100
+- 2027
+= 2028 se împarte la 4 și nu la 100.
+? Când este cea mai lungă zi la noi?
++ în jur de 21 iunie
+- pe 1 august
+- în jur de 21 decembrie
+= Este solstițiul de vară.
+? Câți ani are un secol?
++ 100
+- 10
+- 1.000
+= Zece secole fac un mileniu.

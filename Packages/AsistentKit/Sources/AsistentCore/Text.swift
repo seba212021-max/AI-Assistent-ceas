@@ -196,7 +196,7 @@ public enum Text {
         // „ADN-ul”, „PIB-ului”, „GPS-ul”: terminația nu e un cuvânt
         t = t.replacingOccurrences(of: #"(?<![\p{L}-])(\p{Lu}[\p{Lu}\d]+|(?i:adn|arn|pib|gps|ong|atp|tva|imc|cpu|ram|html|sql|usb|dvd|led|laser|bullying|online|site|link|blog|mouse|show|weekend|smartphone))-?(?:ului|ul|urile|urilor|uri|ii|ei|u)(?![\p{L}])"#, with: "$1", options: .regularExpression)
         // „gradul 2”, „gradul II” → „gradul al doilea”, cum scrie în lecții
-        for (a, b) in [(#"(?i)\b(grad(?:ul)?|gr\.?) (?:1|I|unu|întâi|intai)\b(?!\s*[/*+=-])"#, "gradul întâi"), (#"(?i)\b(grad(?:ul)?|gr\.?) (?:2|II|doi)\b(?!\s*[/*+=-])"#, "gradul al doilea")] { t = t.replacingOccurrences(of: a, with: b, options: .regularExpression) }
+        for (a, b) in [(#"(?i)\b(grad(?:ul)?|gr\.?) (?:1|I|unu|întâi|intai|întîi)\b(?!\s*[/*+=-])"#, "gradul întâi"), (#"(?i)\b(grad(?:ul)?|gr\.?) (?:2|al II-lea|II|doi)\b(?!\s*[/*+=-])"#, "gradul al doilea")] { t = t.replacingOccurrences(of: a, with: b, options: .regularExpression) }
         // „cum se numește omul care a inventat X” → „cine a inventat X”
         t = t.replacingOccurrences(of: #"(?i)^\W*(?:cum (?:se numește|se numeste|îl cheamă|il cheama)|care (?:e|este) numele) (?:omul|omului|persoana|persoanei|cel|celui|cea|celei|savantul|savantului|inventatorul|scriitorul|autorul) care (?=a\b|au\b)"#, with: "cine ", options: .regularExpression)
         // „cine o scris”, „cand o murit” → „a”; „cat ii”, „cine ii” → „e”

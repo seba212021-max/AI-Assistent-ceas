@@ -1,12 +1,12 @@
 @materie Matematică
 @clasa IX
-@capitol Funcția de gradul I
-# Funcția de gradul I
+@capitol Funcția de gradul întâi
+# Funcția de gradul întâi
 @cuvinte dreaptă, pantă, funcție liniară, funcție afină, grafic, monotonie, ax+b, crescătoare, liniară, intersecția cu axele, semn, tarif, proporțional
 ## Pe scurt
-Funcția de gradul I are forma f(x) = ax + b, cu a diferit de 0. Graficul ei este o dreaptă. Numărul a arată cât de repede urcă sau coboară dreapta, iar b arată unde taie axa Oy.
+Funcția de gradul întâi are forma f(x) = ax + b, cu a diferit de 0. Graficul ei este o dreaptă. Numărul a arată cât de repede urcă sau coboară dreapta, iar b arată unde taie axa Oy.
 ## Definiții
-Funcția de gradul I este funcția f: R → R, f(x) = ax + b, unde a și b sunt numere reale și a ≠ 0.
+Funcția de gradul întâi este funcția f: R → R, f(x) = ax + b, unde a și b sunt numere reale și a ≠ 0.
 Panta dreptei este numărul a: cu cât se schimbă f(x) când x crește cu 1.
 Zeroul funcției este valoarea x pentru care f(x) = 0.
 ## Formule
@@ -22,13 +22,13 @@ Pentru că a = 2 > 0, funcția este strict crescătoare.
 ## Greșeli frecvente
 Confundarea intersecțiilor: pe Oy avem x = 0, iar pe Ox avem f(x) = 0.
 Uitarea semnului: zeroul este -b/a, nu b/a.
-Dacă a = 0, funcția este constantă și nu mai este de gradul I.
+Dacă a = 0, funcția este constantă și nu mai este de gradul întâi.
 ## Întrebări
 ? Ce este graficul funcției f(x) = ax + b?
 - o parabolă
 + o dreaptă
 - un cerc
-= Orice funcție de gradul I are ca grafic o dreaptă.
+= Orice funcție de gradul întâi are ca grafic o dreaptă.
 ? Care este zeroul funcției f(x) = 3x - 12?
 + 4
 - -4

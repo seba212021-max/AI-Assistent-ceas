@@ -85,6 +85,14 @@ do {
                 if let r = try? JSONDecoder().decode(R.self, from: Data(l.utf8)), let x = dupa[r.id] { print(r.id, Asamblare.seArata(r.raspuns.trimmingCharacters(in: .whitespacesAndNewlines), x.intrebare, [g(x)]) ? 1 : 0, separator: "\t") }
             }
         }
+    case "filtru" where a.count == 2:   // filtru <rezultate cu model.jsonl> : aplică din nou filtrul din aplicație
+        for l in try String(contentsOfFile: a[1], encoding: .utf8).split(separator: "\n") {
+            guard var x = try JSONSerialization.jsonObject(with: Data(l.utf8)) as? [String: Any], let m = x["model"] as? String, let q = x["completata"] as? String, let f = x["fara_model"] as? String else { print(l); continue }
+            let g = (x["pasaje"] as? [[String: Any]] ?? []).map { p in Gasit(pasaj: Pasaj(fisa: FisaDocument(pachet: "", doc: 0, cheie: "", titlu: p["titlu"] as? String ?? "", tip: .lectie, materie: "", clasa: "", capitol: "", url: "", data: "", sursa: Sursa(nume: "", licenta: ""), cuvinte: ""), nr: 0, titlu: p["sectiune"] as? String ?? "", text: p["text"] as? String ?? ""), scor: 1, acoperire: 1) }
+            let curat = Asamblare.faraEcou(m, q), bun = Asamblare.seArata(curat, q, g, original: f)
+            x["model_acceptat"] = bun; x["fel"] = bun ? "model" : "sursă"; x["ecran"] = bun ? curat : f
+            print(String(decoding: try JSONSerialization.data(withJSONObject: x, options: .sortedKeys), as: UTF8.self))
+        }
     case "verifica" where a.count == 2:   // ce le lipsește lecțiilor
         let l = try lectii(a[1], ""); var rele = 0
         for d in l { let x = Lectie.lipsuri(d); if !x.isEmpty { rele += 1; print("\(d.cheie): lipsesc \(x.joined(separator: ", "))") } }
@@ -100,7 +108,7 @@ do {
         }
     case "intreaba" where a.count >= 3:   // intreaba <db,db> <întrebare>
         let c = Cautare(try a[1].split(separator: ",").map { try Pachet(cale: String($0)) }), q = a[2...].joined(separator: " ")
-        switch Asamblare.raspunde(q, in: c) {
+        switch Dialog.raspunde(q, dupa: [], in: c).0 {
         case .calcul(let r): print("CALCUL \(r.rezultat)\n" + r.pasi.joined(separator: "\n"))
         case .necunoscut(let x, let k, let m): print("NU ȘTIU. \(m) Apropiate: \(x.map(\.titlu)) \(k)")
         case .mesaj(let t, _): print(t)
@@ -129,10 +137,10 @@ do {
                     o["pasaje"] = g.gasite.prefix(5).map { ["titlu": $0.pasaj.fisa.titlu, "sectiune": $0.pasaj.titlu, "scor": String(format: "%.2f", $0.scor), "text": $0.pasaj.text] }
                     o["fel"] = "sursă"; o["ecran"] = extras; o["fara_model"] = extras
                     // aceleași condiții ca în Model.formuleaza
-                    if let prim = g.gasite.first, prim.pasaj.fisa.tip != .lege, !Asamblare.eValoare(prim) {
+                    if let prim = g.gasite.first, prim.pasaj.fisa.tip != .lege, !Asamblare.eValoare(prim), extras.count >= Asamblare.preaScurt {
                         o["sistem"] = Asamblare.sistem; o["mesaj"] = Asamblare.mesaj(q, g.gasite, stil: .scurt)
                         if let t = model[id]?.trimmingCharacters(in: .whitespacesAndNewlines) {
-                            o["model"] = t; let bun = Asamblare.seArata(t, q, g.gasite); o["model_acceptat"] = bun; if bun { o["ecran"] = t; o["fel"] = "model" }
+                            o["model"] = t; let curat = Asamblare.faraEcou(t, q), bun = Asamblare.seArata(curat, q, g.gasite, original: o["fara_model"] as? String ?? ""); o["model_acceptat"] = bun; if bun { o["ecran"] = curat; o["fel"] = "model" }
                         }
                     }
                 }

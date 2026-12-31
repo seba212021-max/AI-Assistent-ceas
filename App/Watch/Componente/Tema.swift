@@ -9,7 +9,7 @@ struct Materie {
         ("Istorie", 0xE8A24C, "building.columns.fill"), ("Geografie", 0x37B6E9, "globe.europe.africa.fill"), ("Limba și literatura română", 0xFF5D73, "book.fill"), ("Limba engleză", 0x6F8CFF, "textformat.abc"), ("Limba franceză", 0x5AA8FF, "character.bubble.fill"),
         ("Logică", 0xC98BFF, "arrow.triangle.branch"), ("Psihologie", 0xFF7AC6, "brain.head.profile.fill"), ("Economie", 0xF2C94C, "chart.line.uptrend.xyaxis"), ("Filosofie", 0xB6A6FF, "sparkle.magnifyingglass"), ("Educație civică", 0x62D2A2, "person.3.fill"),
         ("Legislație", 0xD9B26A, "text.book.closed.fill"), ("Cultură generală", 0x8FD14F, "lightbulb.fill"), ("Fapte interesante", 0xF2C94C, "sparkles"), ("Medicină", 0xFF6B6B, "cross.case.fill"), ("Drept", 0xD9B26A, "scalemass.fill"), ("Viața de zi cu zi", 0x4FD1C5, "house.fill"), ("Inginerie", 0xFFB057, "gearshape.2.fill"),
-        ("Arte vizuale", 0xFF8AB3, "paintpalette.fill"), ("Muzică", 0xC98BFF, "music.note"), ("Educație tehnologică", 0x8FB8C9, "hammer.fill"), ("Limba latină", 0xE8C39E, "scroll.fill")]
+        ("Arte vizuale", 0xFF8AB3, "paintpalette.fill"), ("Muzică", 0xC98BFF, "music.note"), ("Educație tehnologică", 0x8FB8C9, "hammer.fill"), ("Limba latină", 0xE8C39E, "scroll.fill"), ("Dicționar", 0x9FD8FF, "character.book.closed.fill")]
     static func pentru(_ n: String) -> Materie {
         let t = tabel.first { $0.0 == n } ?? tabel.first { n.hasPrefix($0.0) } ?? ("", 0x8E9BFF, "book.closed.fill")
         return Materie(culoare: Color(hex: t.1), simbol: t.2)

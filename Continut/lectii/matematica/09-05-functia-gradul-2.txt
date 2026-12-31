@@ -1,6 +1,6 @@
 @materie Matematică
 @clasa IX
-@capitol Funcția de gradul al II-lea
+@capitol Funcția de gradul al doilea
 # Ecuația de gradul al doilea
 @cuvinte delta, discriminant, rădăcini, soluții, gradul 2, formula de rezolvare, ecuația pătratică, x la pătrat, formulă, ax²+bx+c, minus b plus minus radical, soluție dublă, rezolvare, două soluții
 ## Pe scurt
@@ -94,12 +94,12 @@ Uitarea împărțirii la a când a ≠ 1.
 + semne opuse
 - ambele sunt zero
 = Produsul este negativ doar la semne diferite.
-# Funcția de gradul al II-lea și parabola
+# Funcția de gradul al doilea și parabola
 @cuvinte parabolă, vârf, maxim, minim, axă de simetrie, monotonie, grafic, funcția pătratică, gradul 2, x la pătrat, minus b pe 2a, brațe în sus, aruncare
 ## Pe scurt
 Funcția f(x) = ax² + bx + c, cu a ≠ 0, are ca grafic o parabolă. Dacă a > 0 parabola are ramurile în sus și un minim; dacă a < 0 are ramurile în jos și un maxim. Vârful este V(-b/2a, -Δ/4a).
 ## Definiții
-Parabola este graficul funcției de gradul al II-lea.
+Parabola este graficul funcției de gradul al doilea.
 Vârful V este punctul de minim, pentru a > 0, sau de maxim, pentru a < 0.
 Axa de simetrie este dreapta x = -b/(2a).
 ## Formule
@@ -114,7 +114,7 @@ Zerourile sunt 1 și 3. Funcția scade pe (-∞, 2] și crește pe [2, ∞).
 Semnul greșit la x_V: este -b/(2a).
 Se confundă minimul funcției, care este y_V, cu punctul în care se atinge, x_V.
 ## Întrebări
-? Ce este graficul funcției de gradul al II-lea?
+? Ce este graficul funcției de gradul al doilea?
 + o parabolă
 - o dreaptă
 - o hiperbolă
@@ -139,12 +139,12 @@ Se confundă minimul funcției, care este y_V, cu punctul în care se atinge, x_
 - (-∞, 1]
 - pe toată R
 = Vârful este în x = 1 și a > 0.
-# Semnul funcției de gradul al II-lea și inecuații
+# Semnul funcției de gradul al doilea și inecuații
 @cuvinte tabel de semn, inecuație de gradul al doilea, semn, inecuație, semn contrar lui a, interval, pozitiv, negativ, între rădăcini, x² mai mic
 ## Pe scurt
-Între rădăcini, funcția ax² + bx + c are semn contrar lui a; în afara lor are semnul lui a. Dacă Δ < 0, are peste tot semnul lui a. Așa rezolvăm inecuațiile de gradul al II-lea.
+Între rădăcini, funcția ax² + bx + c are semn contrar lui a; în afara lor are semnul lui a. Dacă Δ < 0, are peste tot semnul lui a. Așa rezolvăm inecuațiile de gradul al doilea.
 ## Definiții
-Inecuația de gradul al II-lea are forma ax² + bx + c > 0 (sau ≥, <, ≤), cu a ≠ 0.
+Inecuația de gradul al doilea are forma ax² + bx + c > 0 (sau ≥, <, ≤), cu a ≠ 0.
 Tabelul de semn arată semnul funcției pe intervalele formate de rădăcini.
 ## Exemplu rezolvat
 Rezolvăm x² - 5x + 6 < 0. Rădăcinile sunt 2 și 3, iar a = 1 > 0.

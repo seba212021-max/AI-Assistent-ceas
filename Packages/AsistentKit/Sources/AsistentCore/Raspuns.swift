@@ -41,6 +41,11 @@ public enum Asamblare {
         }
         var r = c.cauta(q)
         r.gasite.removeAll { !Cautare.quizPotrivit(q, $0.pasaj, r.ponderi) }; r.aproape.removeAll { !Cautare.quizPotrivit(q, $0.pasaj, r.ponderi) }
+        // „cine e premierul României”: fără numele din caseta țării, un text despre funcție nu spune cine o ocupă acum
+        if let (a, _) = Atribut.potrivit(Text.faraRugaminte(q)), a.inPrezent {
+            if let x = c.atribut(q), x.sigur { r.gasite = [x.gasit]; return .gasit(r, extras: x.text) }
+            return .necunoscut(apropiate: r.apropiate, corecturi: r.corecturi, motiv: "Nu am salvat cine ocupă funcția acum. Astfel de lucruri se schimbă, iar eu merg fără internet.")
+        }
         if let x = c.direct(q) {
             r.gasite = Array(([x.gasit] + r.gasite.filter { $0.pasaj.id != x.gasit.pasaj.id }).prefix(5)); return .gasit(r, extras: x.text)
         }
@@ -49,14 +54,14 @@ public enum Asamblare {
             r.gasite = Array(([x.gasit] + r.gasite.filter { $0.pasaj.id != x.gasit.pasaj.id }).prefix(5))
             return .gasit(r, extras: x.text)
         }
-        // „cine e premierul României”: fără numele din casetă, un text despre funcție nu spune cine o ocupă acum
-        if let (a, _) = Atribut.potrivit(Text.faraRugaminte(q)), a.inPrezent { return .necunoscut(apropiate: r.apropiate, corecturi: r.corecturi, motiv: "Nu am salvat cine ocupă funcția acum. Astfel de lucruri se schimbă, iar eu merg fără internet.") }
         // „mă doare…”: numai textele de sănătate pot răspunde
         if Text.boala(q) {
             func bun(_ g: Gasit) -> Bool { [Urgente.materie, "Medicină", "Biologie"].contains(g.pasaj.fisa.materie) }
             r.gasite.removeAll { !bun($0) }; r.aproape.removeAll { !bun($0) }
             if r.gasite.isEmpty { return .necunoscut(apropiate: r.apropiate.filter { $0.materie == Urgente.materie }, corecturi: r.corecturi, motiv: "Nu am un sfat sigur pentru asta. Spune-i unui părinte sau întreabă medicul ori farmacistul; dacă e grav, sună la 112.") }
         }
+        // exemplul lucrat dintr-o lecție nu trece înaintea rezumatului ei, dacă și rezumatul are tot ce s-a întrebat
+        if let g = r.gasite.first, g.pasaj.titlu == "Exemplu rezolvat", !Text.cuvinte(q).contains("exemplu"), let i = r.gasite.firstIndex(where: { $0.pasaj.fisa.cheie == g.pasaj.fisa.cheie && ["Pe scurt", "Definiții"].contains($0.pasaj.titlu) && $0.acoperire >= g.acoperire - 0.05 }) { r.gasite.insert(r.gasite.remove(at: i), at: 0) }
         // „Când a fost Caragiale președinte?”: un pasaj despre președinți care nu pomenește numele nu e un răspuns
         let nume = Text.numeProprii(q), fapta = Text.fapta(q)
         func nuRaspunde(_ g: Gasit) -> Bool {
@@ -251,9 +256,30 @@ public enum Asamblare {
 
     /// Se poate arăta răspunsul modelului? Aproape toate cuvintele vin din sursă, iar răspunsul spune ceva în plus față de întrebare.
     /// Pragul e ales pe Evaluare/model: modelele care încap pe ceas greșesc des, iar textul original e mereu la îndemână.
-    public static func seArata(_ raspuns: String, _ q: String, _ g: [Gasit]) -> Bool {
-        let rq = Set(Text.cuvinte(q).map(Text.radacina)), w = Text.cuvinte(raspuns).filter { !Text.goale.contains($0) }
-        return w.contains { !rq.contains(Text.radacina($0)) } && neacoperite(raspuns, q, g).isEmpty && fidelitate(raspuns, q, g) >= 0.85
+    /// Fiecare propoziție trebuie să semene cu o singură propoziție din sursă (altfel leagă lucruri nelegate) și răspunsul să păstreze miezul textului original.
+    /// Un răspuns deja scurt nu are ce câștiga din reformulare.
+    public static let preaScurt = 90
+    public static func seArata(_ raspuns: String, _ q: String, _ g: [Gasit], original: String = "") -> Bool {
+        func rad(_ s: String) -> Set<String> { Set(Text.cuvinte(s).filter { !Text.goale.contains($0) && ($0.count > 2 || $0.first!.isNumber) }.map(Text.radacina)) }
+        let rq = rad(q), nou = rad(raspuns).subtracting(rq)
+        guard !nou.isEmpty, original.isEmpty || original.count >= preaScurt, neacoperite(raspuns, q, g).isEmpty, fidelitate(raspuns, q, g) >= 0.85 else { return false }
+        // ce anume e negat: „nu își schimbă” și „nu se lungește” nu spun același lucru
+        func neg(_ s: String) -> Set<String> {
+            let w = Text.cuvinte(s)
+            return Set(w.indices.filter { ["nu", "n", "fara", "nici", "niciun", "nicio"].contains(w[$0]) }.compactMap { i in w[(i + 1)...].first { !Text.goale.contains($0) }.map(Text.radacina) })
+        }
+        let sursa = g.prefix(2).flatMap { x in Text.propozitii(x.pasaj.text.replacingOccurrences(of: "\n", with: ". ")).map { (rad($0), neg($0)) } }
+        for p in Text.propozitii(raspuns) {
+            let w = rad(p).subtracting(rq); if w.isEmpty { continue }
+            let n = neg(p); guard sursa.contains(where: { $0.1 == n && Double(w.intersection($0.0).count) >= 0.8 * Double(w.count) }) else { return false }
+        }
+        let miez = rad(Text.propozitii(original).first ?? "").subtracting(rq)
+        return miez.isEmpty || Double(miez.intersection(nou).count) >= 0.5 * Double(miez.count)
+    }
+    /// Modelele mici repetă întrebarea; repetarea nu e răspuns.
+    public static func faraEcou(_ raspuns: String, _ q: String) -> String {
+        let rq = Set(Text.cuvinte(q))
+        return Text.propozitii(raspuns.replacingOccurrences(of: "**", with: "")).filter { !$0.trimmingCharacters(in: .whitespacesAndNewlines).hasSuffix("?") || !Set(Text.cuvinte($0)).subtracting(rq).isEmpty && Set(Text.cuvinte($0)).subtracting(rq).count > 2 }.joined(separator: " ").trimmingCharacters(in: .whitespacesAndNewlines)
     }
 
     /// Cât din cuvintele cu sens ale răspunsului se regăsesc în sursă (0...1).

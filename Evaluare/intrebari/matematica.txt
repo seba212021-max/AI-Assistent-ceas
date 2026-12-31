@@ -12,11 +12,11 @@ ce este sirul lui fibonacci = Șiruri: monotonie și mărginire
 formula lui delta = Ecuația de gradul al doilea
 cum rezolv o ecuatie de gradul 2 = Ecuația de gradul al doilea
 relatiile lui viete = Relațiile lui Viète | Polinoame
-varful parabolei = Funcția de gradul al II-lea și parabola
-cum rezolv o inecuatie de gradul al doilea = Semnul funcției de gradul al II-lea și inecuații
+varful parabolei = Funcția de gradul al doilea și parabola
+cum rezolv o inecuatie de gradul al doilea = Semnul funcției de gradul al doilea și inecuații
 ce este domeniul unei functii = Noțiunea de funcție
 functie para si functie impara = Proprietăți ale funcțiilor: paritate, monotonie, periodicitate
-panta unei drepte = Funcția de gradul I | Dreapta în plan
+panta unei drepte = Funcția de gradul întâi | Dreapta în plan
 regula paralelogramului la vectori = Vectori în plan
 
 formula pentru sin 2x = Formule trigonometrice

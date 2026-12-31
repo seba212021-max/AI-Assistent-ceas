@@ -53,8 +53,8 @@ Să suni la 112 pentru informații sau în glumă: ocupi linia cuiva aflat în p
 ## Pe scurt
 O arsură se răcește imediat sub apă curentă rece, dar nu înghețată, circa 20 de minute. Apa oprește căldura care intră în piele. Gheața, pasta de dinți, uleiul și untul fac rău.
 ## Definiții
-Arsura de gradul I: pielea e roșie și dureroasă.
-Arsura de gradul II: apar bășici.
+Arsura de gradul întâi: pielea e roșie și dureroasă.
+Arsura de gradul al doilea: apar bășici.
 Arsura de gradul III: pielea e albă, maronie sau carbonizată și poate să nu doară.
 ## Ce faci
 1. Îndepărtezi sursa de căldură și scoți inelele sau ceasul din zona arsă, înainte să se umfle.

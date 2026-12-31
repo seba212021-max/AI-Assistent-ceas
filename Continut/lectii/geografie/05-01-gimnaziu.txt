@@ -4,7 +4,7 @@
 # Continentele și oceanele
 @cuvinte Asia, Africa, Europa, America, Australia, Antarctica, Pacific, Atlantic, Indian, Arctic, cel mai mare continent, câte continente, planeta albastră, cel mai mare ocean, cel mai adânc, Groapa Marianelor
 ## Pe scurt
-Aproximativ 71% din suprafața Pământului este acoperită de apă. Cel mai mare ocean este Pacificul, iar cel mai mare continent este Asia. Cel mai înalt vârf este Everest, iar cel mai adânc loc este Groapa Marianelor.
+Continentele sunt Asia, Africa, America de Nord, America de Sud, Antarctica, Europa și Australia (cu Oceania). Oceanele sunt Pacific, Atlantic, Indian, Arctic și Oceanul Sudic. Aproximativ 71% din suprafața Pământului este acoperită de apă. Cel mai mare ocean este Pacificul, iar cel mai mare continent este Asia. Cel mai înalt vârf este Everest, iar cel mai adânc loc este Groapa Marianelor.
 ## Definiții
 Continentul este o întindere mare de uscat, înconjurată de obicei de apă.
 Oceanul este o întindere foarte mare de apă sărată; marea este mai mică și este legată de un ocean.

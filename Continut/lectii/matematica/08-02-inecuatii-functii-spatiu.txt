@@ -1,10 +1,10 @@
 @materie Matematică
 @clasa VIII
 @capitol Intervale și inecuații
-# Intervale de numere reale și inecuații de gradul I
+# Intervale de numere reale și inecuații de gradul întâi
 @cuvinte interval, inecuație, mai mic, mai mare, reuniune, intersecție, mulțimea soluțiilor, paranteză rotundă, paranteză dreaptă, schimbă sensul
 ## Pe scurt
-Un interval cuprinde toate numerele reale dintre două capete. O inecuație de gradul I se rezolvă ca o ecuație, dar sensul semnului se inversează când împarți sau înmulțești cu un număr negativ.
+Un interval cuprinde toate numerele reale dintre două capete. O inecuație de gradul întâi se rezolvă ca o ecuație, dar sensul semnului se inversează când împarți sau înmulțești cu un număr negativ.
 ## Definiții
 Paranteza dreaptă arată că numărul de la capăt este cuprins, cea rotundă că nu este.
 Intersecția a două intervale cuprinde numerele comune, reuniunea pe cele din cel puțin unul.

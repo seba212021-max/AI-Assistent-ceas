@@ -48,7 +48,7 @@ Suma este 5√2.
 - -5
 - 25
 = Radicalul este mereu pozitiv.
-# Ecuația de gradul I și sisteme de două ecuații
+# Ecuația de gradul întâi și sisteme de două ecuații
 @cuvinte necunoscută, x, trec în partea cealaltă, rezolv ecuația, metoda substituției, metoda reducerii, probleme cu ecuații, aflu numărul, vârste
 ## Pe scurt
 Ecuația ax + b = 0, cu a ≠ 0, are soluția x = -b/a. Un termen trecut în cealaltă parte a egalului își schimbă semnul. Un sistem de două ecuații se rezolvă prin substituție sau prin reducere.

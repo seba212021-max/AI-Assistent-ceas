@@ -62,6 +62,17 @@ final class DialogTests: XCTestCase {
         }
         XCTAssertNotEqual(Dialog.raspunde("câte faze are?", dupa: ["ce este mitoza"], in: Self.c).1, "câte faze are?")
     }
+    func testFiltrulModelului() {
+        let t = "Vectorul propriu al unei matrice nu își schimbă direcția când se înmulțește cu matricea, doar se lungește sau se scurtează. Factorul este valoarea proprie. Grupa 0 este donator universal, iar grupa AB este primitor universal."
+        let f = FisaDocument(pachet: "", doc: 0, cheie: "", titlu: "Vector propriu", tip: .lectie, materie: "", clasa: "", capitol: "", url: "", data: "", sursa: Sursa(nume: "", licenta: ""), cuvinte: "")
+        let g = [Gasit(pasaj: Pasaj(fisa: f, nr: 0, titlu: "", text: t), scor: 1, acoperire: 1)], q = "ce este un vector propriu"
+        XCTAssertTrue(Asamblare.seArata("Vectorul propriu nu își schimbă direcția când se înmulțește cu matricea.", q, g, original: t))
+        XCTAssertFalse(Asamblare.seArata("Vectorul propriu își schimbă direcția când se înmulțește cu matricea.", q, g, original: t), "negația pierdută")
+        XCTAssertFalse(Asamblare.seArata("Vectorul propriu își schimbă direcția când se înmulțește cu matricea, dar nu se lungește.", q, g, original: t), "negația mutată")
+        XCTAssertFalse(Asamblare.seArata("Factorul este valoarea proprie.", q, g, original: t), "nu răspunde la întrebare")
+        XCTAssertFalse(Asamblare.seArata("Grupa 0 își schimbă direcția când se lungește.", q, g, original: t), "leagă lucruri nelegate")
+        XCTAssertEqual(Asamblare.faraEcou("**Nu** își schimbă direcția. Ce este un vector propriu?", q), "Nu își schimbă direcția.")
+    }
     func testContestareaUnuiCalcul() {
         let x = r("Greșit, e 40", dupa: ["Cât e 6x7?"]); XCTAssertEqual(x.fel, "mesaj"); XCTAssertTrue(x.text.contains("rămâne 42"), x.text)
         XCTAssertTrue(r("ești sigur?", dupa: ["Cât e 6x7?"]).text.contains("42"))
