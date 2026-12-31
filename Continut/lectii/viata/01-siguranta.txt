@@ -298,7 +298,7 @@ Soluția pentru țevi conține adesea sodă caustică, ce arde pielea și ochii.
 1. Folosești un singur produs, apoi speli bine cu apă înainte de altul.
 2. Aerisești și porți mănuși.
 3. Dacă s-au amestecat și simți un miros înțepător: ieși imediat la aer, lași ușa închisă și ferestrele deschise, nu te întorci.
-4. Dacă tușești, te ustură ochii sau respiri greu, suni la 112. Stropii din ochi se clătesc cu apă 15 minute.
+4. Dacă tușești, te ustură ochii sau respiri greu, suni la 112. Ochii stropiți se spală cu apă 15 minute.
 ## Exemplu rezolvat
 Vrei să cureți vasul de toaletă cu clor, dar mama a pus deja detartrant.
 Nu torni clorul. Clătești de mai multe ori cu apă și folosești un singur produs.
@@ -323,7 +323,7 @@ Apă turnată peste sodă concentrată: stropește. Se pune substanța în apă,
 - închid geamul
 = Gazul irită plămânii.
 ? O substanță caustică a sărit în ochi. Ce faci?
-+ clătesc cu apă 15 minute și merg la medic
++ îl spăl cu apă 15 minute și merg la medic
 - frec ochiul
 - pun picături la întâmplare
 = Clătirea imediată contează cel mai mult.
