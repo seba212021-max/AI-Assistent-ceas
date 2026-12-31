@@ -1,0 +1,43 @@
+@materie Informatică
+@clasa XII
+@capitol Baze de date
+# SQL: JOIN, GROUP BY, HAVING și subinterogări
+@cuvinte SQL, JOIN, INNER JOIN, LEFT JOIN, GROUP BY, HAVING, COUNT, AVG, SUM, subinterogare, cheie externă, agregare, ORDER BY, WHERE, interogare
+## Pe scurt
+JOIN leagă rândurile din două tabele după o cheie comună. GROUP BY adună rândurile în grupe, iar COUNT, SUM, AVG, MIN și MAX dau câte o valoare pe grupă. WHERE filtrează rânduri, HAVING filtrează grupe.
+## Definiții
+INNER JOIN păstrează doar rândurile cu pereche; LEFT JOIN păstrează toate rândurile din stânga.
+Cheia externă este o coloană care arată spre cheia primară a altui tabel.
+Subinterogarea este un SELECT scris în interiorul altuia.
+## Exemplu rezolvat
+Media notelor pe elev, doar cele peste 9:
+SELECT e.nume, AVG(n.nota) FROM elevi e JOIN note n ON n.id_elev = e.id GROUP BY e.id, e.nume HAVING AVG(n.nota) > 9 ORDER BY 2 DESC;
+## Greșeli frecvente
+Condițiile cu AVG sau COUNT nu se pun în WHERE, ci în HAVING.
+JOIN fără condiție leagă fiecare rând cu fiecare rând.
+## Întrebări
+? Ce filtrează HAVING?
++ grupele
+- rândurile, înainte de grupare
+- coloanele
+= Se aplică după GROUP BY.
+? Ce JOIN păstrează și elevii fără note?
++ LEFT JOIN, cu elevii în stânga
+- INNER JOIN
+- niciunul
+= Notele lipsă apar NULL.
+? Ce întoarce COUNT(*)?
++ numărul de rânduri
+- suma valorilor
+- media
+= Numără și rândurile cu NULL.
+? Ce este o cheie externă?
++ legătura spre alt tabel
+- parola bazei
+- primul rând
+= Ține datele consistente.
+? Ce face ORDER BY 2 DESC?
++ sortează descrescător după a doua coloană
+- ia două rânduri
+- șterge duplicate
+= Numărul arată coloana din SELECT.

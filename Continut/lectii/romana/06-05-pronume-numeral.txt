@@ -1,0 +1,83 @@
+@materie Limba și literatura română
+@clasa VI
+@capitol Partea de vorbire
+# Pronumele: personal, posesiv, demonstrativ, reflexiv
+@cuvinte pronume, pronume personal, de politețe, posesiv, demonstrativ, reflexiv, relativ, interogativ, nehotărât, negativ, persoană, caz, dumneavoastră, acesta, al meu, sine
+## Pe scurt
+Pronumele ține locul unui substantiv. Felurile lui: personal (eu, tu, el), de politețe (dumneavoastră), posesiv (al meu), demonstrativ (acesta, acela), reflexiv (se, își), interogativ și relativ (cine, care, ce), nehotărât (cineva) și negativ (nimeni).
+## Definiții
+Pronumele personal arată persoana: I vorbește, a II-a ascultă, a III-a este cea despre care se vorbește.
+Adjectivul pronominal stă lângă substantiv: „acest băiat”; pronumele îl înlocuiește: „acesta”.
+Pronumele de politețe arată respect: „dumneata”, „dumneavoastră”, „dumnealui”.
+## Exemplu rezolvat
+Ce este „care” în „Cartea care îmi place este nouă”?
+Pronume relativ: leagă propozițiile și ține locul substantivului „cartea”.
+## Greșeli frecvente
+„Ăsta” este forma vorbită; în scris folosești „acesta”.
+„Mi-l dă” se scrie cu cratimă, fiindcă sunt două pronume rostite împreună.
+## Întrebări
+? Ce fel de pronume este „acela”?
++ demonstrativ
+- posesiv
+- negativ
+= Arată depărtarea.
+? Ce este „meu” în „caietul meu”?
++ adjectiv pronominal posesiv
+- pronume personal
+- substantiv
+= Stă lângă substantiv.
+? Care este pronume negativ?
++ nimeni
+- cineva
+- acesta
+= Neagă existența.
+? La ce persoană este „noi”?
++ I
+- a II-a
+- a III-a
+= Persoana I, plural.
+? Ce fel de pronume este „se” în „se spală”?
++ reflexiv
+- interogativ
+- relativ
+= Acțiunea se întoarce la subiect.
+# Numeralul și gradele de comparație ale adjectivului
+@cuvinte numeral, cardinal, ordinal, colectiv, fracționar, multiplicativ, adjectiv, grade de comparație, pozitiv, comparativ, superlativ relativ, superlativ absolut, mai mare, cel mai, foarte
+## Pe scurt
+Numeralul arată un număr (cardinal: doi) sau ordinea (ordinal: al doilea). Adjectivul are trei grade: pozitiv (înalt), comparativ (mai înalt, la fel de înalt, mai puțin înalt) și superlativ: relativ (cel mai înalt) și absolut (foarte înalt).
+## Definiții
+Numeralul cardinal: unu, doi, douăzeci. Numeralul ordinal: primul, al doilea, a treia.
+Numeralul colectiv: amândoi, tustrei. Cel fracționar: o treime, un sfert.
+Superlativul relativ compară cu un grup; superlativul absolut nu compară.
+## Exemplu rezolvat
+„Ana este cea mai atentă dintre fete.” Ce grad are adjectivul?
+Superlativ relativ de superioritate: o compară cu celelalte fete.
+## Greșeli frecvente
+Nu au grade de comparație: „mort”, „optim”, „principal”, „unic”.
+„De” se pune de la 20 în sus: „19 lei”, dar „20 de lei”.
+## Întrebări
+? Ce este „al treilea”?
++ numeral ordinal
+- numeral cardinal
+- pronume
+= Arată ordinea.
+? „Foarte bun” este la gradul
++ superlativ absolut
+- comparativ
+- superlativ relativ
+= Nu compară cu altceva.
+? Care formă este corectă?
++ 21 de elevi
+- 21 elevi
+- 19 de elevi
+= De la 20 în sus se pune „de”.
+? „La fel de înalt” este comparativ de
++ egalitate
+- superioritate
+- inferioritate
+= Arată aceeași măsură.
+? Care adjectiv nu are grade de comparație?
++ unic
+- frumos
+- harnic
+= Sensul lui nu permite.

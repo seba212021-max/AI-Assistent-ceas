@@ -1,0 +1,44 @@
+@materie Geografie
+@clasa XI
+@capitol Mediul și oamenii
+# Poluarea și dezvoltarea durabilă
+@cuvinte poluare, aer, apă, sol, ploi acide, smog, plastic, reciclare, energie regenerabilă, dezvoltare durabilă, arii protejate, amprentă ecologică, defrișare, stratul de ozon
+## Pe scurt
+Poluarea este introducerea în mediu a unor substanțe sau forme de energie care îi fac rău. Dezvoltarea durabilă înseamnă să ne acoperim nevoile fără să le stricăm pe ale generațiilor viitoare. Soluții: energie regenerabilă, reciclare, transport comun, arii protejate.
+## Definiții
+Ploaia acidă apare când oxizii de sulf și de azot se combină cu apa din atmosferă.
+Smogul este amestecul de fum, gaze și ceață de deasupra orașelor.
+Stratul de ozon oprește ultravioletele; a fost subțiat de freoni.
+Eutrofizarea este înmulțirea algelor într-o apă cu prea multe îngrășăminte; oxigenul scade și mor peștii.
+## Exemplu rezolvat
+De ce este importantă ordinea „reduce, refolosește, reciclează”?
+Produsul care nu a fost făcut nu consumă energie deloc; reciclarea cere și ea energie și transport.
+## Greșeli frecvente
+Gaura din stratul de ozon și încălzirea globală sunt probleme diferite.
+Energie regenerabilă nu înseamnă fără efecte: și barajele schimbă râurile.
+## Întrebări
+? Ce gaze produc ploaia acidă?
++ oxizii de sulf și de azot
+- oxigenul și azotul
+- heliul
+= Dau acizi cu apa.
+? Ce a subțiat stratul de ozon?
++ freonii
+- vaporii de apă
+- praful
+= Au fost limitați prin Protocolul de la Montreal, 1987.
+? Ce este dezvoltarea durabilă?
++ creștere fără a strica viitorul
+- creștere cât mai rapidă
+- oprirea industriei
+= Definiția vine din raportul Brundtland, 1987.
+? Care este sursă regenerabilă?
++ vântul
+- cărbunele
+- petrolul
+= Nu se epuizează prin folosire.
+? Ce provoacă eutrofizarea?
++ excesul de îngrășăminte
+- apa rece
+- vântul
+= Algele se înmulțesc prea mult.

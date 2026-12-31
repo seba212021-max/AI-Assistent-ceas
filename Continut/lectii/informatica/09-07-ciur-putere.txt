@@ -1,0 +1,45 @@
+@materie Informatică
+@clasa IX
+@capitol Algoritmi elementari
+# Ciurul lui Eratostene și ridicarea rapidă la putere
+@cuvinte ciurul lui Eratostene, numere prime până la n, exponențiere rapidă, ridicare la putere în timp logaritmic, modulo, algoritm eficient, multipli, C++, Python
+## Pe scurt
+Ciurul găsește toate numerele prime până la n: pornind de la 2, se taie multiplii fiecărui număr rămas. Ridicarea rapidă la putere calculează a^n în circa log₂ n pași, prin ridicări la pătrat.
+## Definiții
+Ciurul lui Eratostene este un algoritm care elimină multiplii; ce rămâne este prim.
+Exponențierea rapidă folosește a^n = (a²)^(n/2) la n par și a · a^(n−1) la n impar.
+## Formule
+Ciur: O(n log log n)
+Putere rapidă: O(log n)
+## Exemplu rezolvat
+Calculăm 3^13: 13 = 8 + 4 + 1.
+3^13 = 3^8 · 3^4 · 3 = 6561 · 81 · 3 = 1.594.323, cu 5 înmulțiri în loc de 12.
+## Greșeli frecvente
+În ciur e destul să începi tăierea de la i·i și să te oprești la √n.
+La „ultimele cifre”, restul se ia după fiecare înmulțire, ca să nu depășești tipul.
+## Întrebări
+? Până la ce număr se caută i în ciurul pentru n = 100?
++ 10
+- 50
+- 100
+= √100 = 10.
+? Câte numere prime sunt până la 20?
++ 8
+- 7
+- 9
+= 2, 3, 5, 7, 11, 13, 17, 19.
+? De ce este rapidă exponențierea rapidă?
++ înjumătățește exponentul
+- folosește adunări
+- nu face înmulțiri
+= Numărul de pași este logaritmic.
+? Ce rămâne netăiat în ciur?
++ numerele prime
+- numerele pare
+- pătratele
+= Restul sunt multipli.
+? Câți pași cere aproximativ a^1000 cu metoda rapidă?
++ circa 10
+- 1000
+- 100
+= log₂ 1000 ≈ 10.

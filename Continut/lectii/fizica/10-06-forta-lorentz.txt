@@ -1,0 +1,47 @@
+@materie Fizică
+@clasa X
+@capitol Electromagnetism
+# Forța electromagnetică și forța Lorentz
+@cuvinte forță electromagnetică, forța Lorentz, câmp magnetic, inducție magnetică, tesla, regula mâinii stângi, conductor în câmp magnetic, motor electric, particulă încărcată, traiectorie circulară, spectrometru
+## Pe scurt
+Un conductor parcurs de curent, așezat în câmp magnetic, este împins cu forța F = B·I·l·sin α. O sarcină care se mișcă în câmp magnetic simte forța Lorentz, f = q·v·B·sin α, perpendiculară pe viteză. Pe aceasta se bazează motorul electric.
+## Definiții
+Inducția magnetică B arată cât de puternic este câmpul; se măsoară în tesla (T).
+Forța Lorentz schimbă direcția vitezei, nu mărimea ei, deci nu face lucru mecanic.
+Regula mâinii stângi: câmpul intră în palmă, degetele arată curentul, degetul mare arată forța.
+## Formule
+Forța electromagnetică: F = B · I · l · sin α
+Forța Lorentz: f = q · v · B · sin α
+Raza traiectoriei: r = m · v / (q · B)
+## Exemplu rezolvat
+Un fir de 0,2 m, cu 5 A, stă perpendicular pe un câmp de 0,4 T.
+F = 0,4 · 5 · 0,2 = 0,4 N.
+## Greșeli frecvente
+Dacă firul este paralel cu liniile de câmp, forța este zero.
+Pentru electron, sensul forței este opus celui dat de regulă pentru sarcina pozitivă.
+## Întrebări
+? Când este forța asupra firului maximă?
++ când firul este perpendicular pe câmp
+- când este paralel cu el
+- mereu la fel
+= sin 90° = 1.
+? Ce face forța Lorentz cu o particulă?
++ îi curbează traiectoria
+- îi crește energia
+- o oprește
+= Este perpendiculară pe viteză.
+? Care este unitatea inducției magnetice?
++ tesla
+- weber
+- henry
+= Weberul este pentru flux.
+? Ce aparat folosește forța electromagnetică?
++ motorul electric
+- becul
+- termometrul
+= Forța rotește bobina.
+? Cum se schimbă raza dacă dublezi viteza?
++ se dublează
+- se înjumătățește
+- nu se schimbă
+= r = mv/(qB).

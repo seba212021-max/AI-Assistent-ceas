@@ -1,0 +1,46 @@
+@materie Matematică
+@clasa X
+@capitol Funcții și ecuații
+# Compunerea, inversa și funcțiile arcsin, arccos, arctg
+@cuvinte funcție inversă, compunerea funcțiilor, arcsin, arccos, arctg, funcții trigonometrice inverse, bijectivă, f∘g, simetrie față de prima bisectoare
+## Pe scurt
+Compunerea f∘g înseamnă f(g(x)). O funcție are inversă doar dacă este bijectivă; graficele lor sunt simetrice față de dreapta y = x. Arcsin, arccos și arctg sunt inversele funcțiilor sin, cos, tg restrânse la intervale pe care sunt bijective.
+## Definiții
+arcsin: [−1, 1] → [−π/2, π/2].
+arccos: [−1, 1] → [0, π].
+arctg: R → (−π/2, π/2).
+## Formule
+arcsin x + arccos x = π/2
+(f∘g)⁻¹ = g⁻¹∘f⁻¹
+## Exemplu rezolvat
+Inversa lui f(x) = 2x + 3: y = 2x + 3, deci x = (y − 3)/2.
+f⁻¹(x) = (x − 3)/2. Verificare: f(f⁻¹(5)) = f(1) = 5.
+## Greșeli frecvente
+f⁻¹ nu este 1/f.
+arcsin(sin x) = x doar pentru x între −π/2 și π/2.
+## Întrebări
+? Cât este arcsin(1/2)?
++ π/6
+- π/3
+- 1/6
+= sin π/6 = 1/2.
+? Când are o funcție inversă?
++ când este bijectivă
+- când este pară
+- când e pozitivă
+= Fiecare valoare vine dintr-un singur x.
+? Cât este arccos(0)?
++ π/2
+- 0
+- π
+= cos π/2 = 0.
+? Dacă f(x) = x + 1 și g(x) = 2x, cât este (f∘g)(3)?
++ 7
+- 8
+- 6
+= g(3) = 6, f(6) = 7.
+? Față de ce dreaptă sunt simetrice graficele f și f⁻¹?
++ y = x
+- axa Ox
+- x = 1
+= Se schimbă x cu y.

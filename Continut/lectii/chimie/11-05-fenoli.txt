@@ -1,0 +1,46 @@
+@materie Chimie
+@clasa XI
+@capitol Compuși organici cu oxigen și azot
+# Alcooli și fenoli: proprietăți și deosebiri
+@cuvinte fenol, alcool, metanol, etanol, glicerol, hidroxil, aciditate, oxidare, esterificare, fermentație alcoolică, toxic, FeCl₃, sodiu, coniac, alcool primar, alcool secundar
+## Pe scurt
+Alcoolii au grupa OH legată de un carbon saturat, fenolii direct de nucleul benzenic. Fenolul este acid slab și reacționează cu NaOH, alcoolii nu. Prin oxidare, alcoolii primari dau aldehide și apoi acizi, iar cei secundari dau cetone.
+## Definiții
+Etanolul, C₂H₅OH, se obține prin fermentarea glucozei sau din etenă și apă.
+Metanolul, CH₃OH, este foarte toxic: poate duce la orbire și moarte.
+Glicerolul este un alcool cu trei grupe OH.
+## Formule
+Fermentație alcoolică: C₆H₁₂O₆ → 2 C₂H₅OH + 2 CO₂
+Fenol și bază: C₆H₅OH + NaOH → C₆H₅ONa + H₂O
+## Exemplu rezolvat
+Cât etanol dau teoretic 180 g de glucoză?
+180 g este 1 mol; se formează 2 moli de etanol, adică 2 · 46 = 92 g.
+## Greșeli frecvente
+Metanolul nu se deosebește după miros de etanol; băuturile din surse necunoscute pot ucide.
+Fenolul este mai acid decât alcoolii, dar mai slab decât acidul carbonic.
+## Întrebări
+? Care reacționează cu NaOH?
++ fenolul
+- etanolul
+- glicerolul
+= Fenolul are caracter acid.
+? Ce se obține prin oxidarea unui alcool secundar?
++ o cetonă
+- o aldehidă
+- un ester
+= Propan-2-olul dă acetona.
+? Ce gaz se degajă la fermentația alcoolică?
++ dioxid de carbon
+- oxigen
+- hidrogen
+= Din el vin și bulele aluatului.
+? Câte grupe OH are glicerolul?
++ 3
+- 1
+- 2
+= Este propan-1,2,3-triol.
+? Cu ce se recunoaște fenolul?
++ cu FeCl₃, dă culoare violetă
+- cu apă de var
+- cu amidon
+= Este o reacție de culoare.

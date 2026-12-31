@@ -1,0 +1,87 @@
+@materie Matematică
+@clasa VI
+@capitol Mulțimi și proporții
+# Mulțimi: apartenență, reuniune, intersecție, diferență
+@cuvinte mulțime, element, submulțime, reuniune, intersecție, diferență, cardinal, mulțimea vidă, aparține, diagrame Venn
+## Pe scurt
+O mulțime este o colecție de obiecte distincte. Reuniunea A∪B are elementele din A sau din B, intersecția A∩B pe cele comune, iar diferența A∖B pe cele din A care nu sunt în B. Numărul de elemente se numește cardinal.
+## Definiții
+Submulțimea are toate elementele în altă mulțime; mulțimea vidă, ∅, este submulțime a oricărei mulțimi.
+Mulțimi disjuncte sunt cele fără elemente comune.
+## Formule
+card(A∪B) = card A + card B − card(A∩B)
+O mulțime cu n elemente are 2ⁿ submulțimi
+## Exemplu rezolvat
+Într-o clasă, 15 elevi joacă fotbal, 12 baschet, 5 pe amândouă. Câți joacă măcar un sport?
+15 + 12 − 5 = 22.
+## Greșeli frecvente
+Un element se scrie o singură dată, chiar dacă apare în ambele mulțimi.
+{0} nu este mulțimea vidă: are un element, pe 0.
+## Întrebări
+? Cât este {1,2,3} ∩ {2,3,4}?
++ {2, 3}
+- {1, 4}
+- {1, 2, 3, 4}
+= Elementele comune.
+? Câte submulțimi are {a, b, c}?
++ 8
+- 6
+- 3
+= 2³ = 8.
+? Cât este {1,2,3} ∖ {2}?
++ {1, 3}
+- {2}
+- ∅
+= Se scoate 2.
+? Cum se numesc mulțimile fără elemente comune?
++ disjuncte
+- egale
+- infinite
+= Intersecția este vidă.
+? Ce cardinal are ∅?
++ 0
+- 1
+- nu are
+= Nu conține nimic.
+# Mărimi direct și invers proporționale
+@cuvinte direct proporțional, invers proporțional, regula de trei simplă, proporție, șir de rapoarte egale, împărțire în părți proporționale, muncitori, zile, factor de proporționalitate
+## Pe scurt
+Două mărimi sunt direct proporționale dacă raportul lor este constant: dublezi una, se dublează cealaltă. Sunt invers proporționale dacă produsul lor este constant: dublezi una, cealaltă se înjumătățește.
+## Definiții
+Direct proporționale: cantitatea și prețul total.
+Invers proporționale: numărul de muncitori și timpul lucrării, viteza și durata.
+## Formule
+Direct: x/a = y/b
+Invers: x · a = y · b
+## Exemplu rezolvat
+6 muncitori termină în 10 zile. În câte zile termină 4 muncitori, la fel de harnici?
+6 · 10 = 60 de zile de muncă, 60 : 4 = 15 zile.
+Împărțim 60 de lei direct proporțional cu 2 și 3: 60 : 5 = 12, deci 24 și 36 de lei.
+## Greșeli frecvente
+Înainte de regula de trei verifici dacă legătura este directă sau inversă.
+## Întrebări
+? 5 caiete costă 20 de lei. Cât costă 8?
++ 32 de lei
+- 28 de lei
+- 40 de lei
+= Un caiet costă 4 lei.
+? Viteza se dublează. Durata drumului
++ se înjumătățește
+- se dublează
+- rămâne la fel
+= Sunt invers proporționale.
+? 3 robinete umplu bazinul în 8 ore. 6 robinete, în
++ 4 ore
+- 16 ore
+- 8 ore
+= 3 · 8 = 24, 24 : 6 = 4.
+? Împărțim 50 direct proporțional cu 1 și 4. Partea mai mică este
++ 10
+- 12,5
+- 40
+= 50 : 5 = 10.
+? Care sunt direct proporționale?
++ kilogramele și prețul plătit
+- viteza și durata
+- muncitorii și zilele
+= Raportul este constant.

@@ -1,0 +1,172 @@
+@materie Fizică
+@clasa XII
+@capitol Fizică cuantică și nucleară
+# Dualismul undă-corpuscul: de Broglie și Heisenberg
+@cuvinte undă asociată, lungime de undă de Broglie, dualism, electron, difracția electronilor, principiul de nedeterminare, incertitudine, Heisenberg, constanta lui Planck, microscop electronic
+## Pe scurt
+Lumina și particulele se comportă și ca unde, și ca particule. Louis de Broglie a propus în 1924 că orice corp cu impuls are o undă asociată, cu λ = h/(mv). Heisenberg a arătat că poziția și impulsul unei particule nu pot fi cunoscute exact în același timp.
+## Definiții
+Unda asociată este unda care descrie comportarea unei particule; pentru corpurile mari este prea mică să se vadă.
+Principiul de nedeterminare: produsul incertitudinilor pentru poziție și impuls este cel puțin h/(4π).
+## Formule
+Lungimea de undă de Broglie: λ = h / (m·v)
+Nedeterminare: Δx · Δp ≥ h/(4π)
+Constanta lui Planck: h = 6,626·10⁻³⁴ J·s
+## Exemplu rezolvat
+Ce lungime de undă are un electron cu viteza de 10⁶ m/s (m = 9,1·10⁻³¹ kg)?
+λ = 6,626·10⁻³⁴ / (9,1·10⁻³¹ · 10⁶) ≈ 7,3·10⁻¹⁰ m, adică 0,73 nm, comparabilă cu distanța dintre atomi.
+## Greșeli frecvente
+Nedeterminarea nu vine din aparate proaste, ci din natura undelor.
+O minge are și ea undă asociată, dar de circa 10⁻³⁴ m, imposibil de observat.
+## Întrebări
+? Cine a propus că particulele au undă asociată?
++ Louis de Broglie
+- Isaac Newton
+- Niels Bohr
+= A propus ideea în 1924.
+? Ce se întâmplă cu λ când viteza crește?
++ scade
+- crește
+- nu se schimbă
+= λ este invers proporțională cu impulsul.
+? Ce mărimi leagă principiul lui Heisenberg?
++ poziția și impulsul
+- masa și sarcina
+- temperatura și presiunea
+= Nu pot fi cunoscute exact împreună.
+? Ce dovedește că electronii au proprietăți de undă?
++ difracția pe cristale
+- căderea lor liberă
+- sarcina negativă
+= Davisson și Germer au observat-o în 1927.
+? De ce vede microscopul electronic detalii mai mici decât cel optic?
++ lungimea de undă a electronilor este mai mică
+- electronii sunt colorați
+- folosește mai multă lumină
+= Detaliul vizibil este limitat de lungimea de undă.
+# Fisiunea, fuziunea și energia nucleară
+@cuvinte fisiune, fuziune, uraniu 235, reacție în lanț, reactor nuclear, defect de masă, energie de legătură, Soare, hidrogen, heliu, centrală nucleară, Cernavodă, moderator, bare de control
+## Pe scurt
+Fisiunea este ruperea unui nucleu greu în două mai ușoare; fuziunea este unirea unor nuclee ușoare. Amândouă eliberează energie, pentru că masa produșilor este puțin mai mică: E = Δm·c². Centralele folosesc fisiunea, iar Soarele fuziunea.
+## Definiții
+Defectul de masă este diferența dintre masa nucleonilor liberi și masa nucleului.
+Reacția în lanț apare când neutronii eliberați de o fisiune provoacă alte fisiuni.
+Moderatorul încetinește neutronii; barele de control îi absorb și reglează puterea.
+## Formule
+Energia eliberată: E = Δm · c²
+1 u corespunde la 931,5 MeV
+## Exemplu rezolvat
+La o reacție, masa scade cu 0,2 u. Ce energie se eliberează?
+E = 0,2 · 931,5 = 186,3 MeV, cam cât la fisiunea unui nucleu de uraniu 235.
+## Greșeli frecvente
+Un reactor nu este o bombă: combustibilul nu este destul de îmbogățit, iar reacția este controlată.
+Fuziunea cere temperaturi de milioane de grade, de aceea este greu de folosit pe Pământ.
+## Întrebări
+? Ce proces dă energia Soarelui?
++ fuziunea hidrogenului
+- fisiunea uraniului
+- arderea carbonului
+= Hidrogenul se transformă în heliu.
+? Ce se folosește în centralele nucleare?
++ fisiunea
+- fuziunea
+- sublimarea
+= Combustibilul obișnuit este uraniul.
+? Ce rol au barele de control?
++ absorb neutroni
+- produc neutroni
+- răcesc apa
+= Așa se reglează reacția.
+? Unde este centrala nucleară a României?
++ la Cernavodă
+- la Porțile de Fier
+- la Turceni
+= Folosește reactoare CANDU.
+? De unde vine energia eliberată?
++ din defectul de masă
+- din arderea aerului
+- din electronii liberi
+= O mică parte din masă devine energie.
+# Laserul: cum funcționează și unde se folosește
+@cuvinte laser, emisie stimulată, inversie de populație, lumină coerentă, monocromatică, fibră optică, cititor de coduri, chirurgie, rază laser, pompaj, cavitate rezonantă
+## Pe scurt
+Laserul produce lumină prin emisie stimulată: un foton face un atom excitat să emită un foton identic. Lumina lui are o singură culoare, este coerentă și formează un fascicul îngust. Se folosește în fibre optice, medicină, imprimante și măsurători.
+## Definiții
+Emisia stimulată este emiterea unui foton identic cu cel care a trecut pe lângă atomul excitat.
+Inversia de populație înseamnă mai mulți atomi pe nivelul excitat decât pe cel de jos; se obține prin pompaj.
+Lumina coerentă are fotonii în aceeași fază.
+## Formule
+Energia fotonului emis: h·ν = E₂ − E₁
+## Exemplu rezolvat
+Un laser emite la 620 nm. Ce energie are un foton?
+E ≈ 1240 / 620 = 2 eV.
+## Greșeli frecvente
+Laserul nu produce energie; transformă energia primită la pompaj.
+Chiar și un indicator laser mic poate răni ochiul.
+## Întrebări
+? Ce fenomen stă la baza laserului?
++ emisia stimulată
+- efectul fotoelectric
+- difuzia
+= Descrisă teoretic de Einstein în 1917.
+? Cum este lumina laser?
++ coerentă și monocromatică
+- albă
+- împrăștiată în toate direcțiile
+= De aceea fasciculul rămâne îngust.
+? Ce este pompajul?
++ excitarea atomilor cu energie din exterior
+- răcirea laserului
+- colorarea luminii
+= Fără el nu există inversie de populație.
+? Unde se folosește laserul?
++ în comunicațiile prin fibră optică
+- în becul cu incandescență
+- în compas
+= Semnalele merg ca impulsuri de lumină.
+? De ce nu privești în fascicul?
++ poate distruge retina
+- este rece
+- nu se vede nimic
+= Energia este concentrată pe o suprafață mică.
+# Particule elementare: quarkuri, leptoni și forțe
+@cuvinte particule elementare, quark, lepton, electron, neutrino, boson, foton, gluon, Higgs, model standard, antimaterie, pozitron, CERN, accelerator, forțe fundamentale
+## Pe scurt
+Protonii și neutronii sunt formați din quarkuri; electronul este o particulă elementară. Modelul standard are 6 quarkuri, 6 leptoni și bosonii care transmit forțele. În natură există patru forțe fundamentale: gravitațională, electromagnetică, nucleară tare și nucleară slabă.
+## Definiții
+Quarkul este o particulă elementară care nu apare liberă; protonul are doi quarkuri „up” și unul „down”.
+Leptonii sunt particule ca electronul, miuonul și neutrinii.
+Antiparticula are aceeași masă, dar sarcină opusă: pozitronul este antiparticula electronului.
+Bosonul Higgs este legat de masa particulelor; a fost confirmat la CERN în 2012.
+## Exemplu rezolvat
+Verificăm sarcina protonului: quarkul up are +2/3, iar down are −1/3.
+2/3 + 2/3 − 1/3 = +1, exact sarcina protonului.
+## Greșeli frecvente
+Protonul nu este elementar; electronul este, după ce știm acum.
+Gravitația nu este inclusă în modelul standard.
+## Întrebări
+? Din ce este format un proton?
++ trei quarkuri
+- doi electroni
+- un neutrin și un foton
+= Doi up și unul down.
+? Ce este pozitronul?
++ antiparticula electronului
+- un proton ușor
+- un quark
+= Are sarcina +e.
+? Ce forță ține quarkurile împreună?
++ forța nucleară tare
+- gravitația
+- forța de frecare
+= Este transmisă de gluoni.
+? Unde s-a confirmat bosonul Higgs?
++ la CERN
+- la NASA
+- la Cernavodă
+= În 2012, la acceleratorul LHC.
+? Câte forțe fundamentale cunoaștem?
++ patru
+- două
+- șapte
+= Gravitațională, electromagnetică, tare și slabă.

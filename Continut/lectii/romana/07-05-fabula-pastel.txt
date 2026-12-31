@@ -1,0 +1,43 @@
+@materie Limba și literatura română
+@clasa VII
+@capitol Specii literare
+# Fabula, balada și pastelul
+@cuvinte fabulă, morală, baladă, pastel, Grigore Alexandrescu, Vasile Alecsandri, personificare, alegorie, specii literare, „Câinele și cățelul”, „Iarna”
+## Pe scurt
+Fabula este o povestire scurtă, de obicei în versuri, în care animalele au purtări de oameni și care are o morală. Balada este epică, în versuri, cu fapte neobișnuite. Pastelul este o poezie lirică ce descrie un colț de natură.
+## Definiții
+Morala este învățătura fabulei, la început sau la sfârșit.
+Balada populară nu are autor cunoscut: „Miorița”, „Toma Alimoș”.
+Pastelul a fost introdus la noi de Vasile Alecsandri: „Iarna”, „Malul Siretului”.
+## Exemplu rezolvat
+„Câinele și cățelul”, de Grigore Alexandrescu: ce critică?
+Câinele Samson vorbește despre egalitate, dar se supără când cățelul Samurache îl crede. Se critică ipocrizia celor puternici.
+## Greșeli frecvente
+Animalele din fabulă nu sunt descrise ca în știință; ele reprezintă caractere omenești.
+Pastelul nu povestește, ci descrie.
+## Întrebări
+? Ce are o fabulă, mereu?
++ o morală
+- un rege
+- o hartă
+= Este învățătura textului.
+? Cine a scris „Câinele și cățelul”?
++ Grigore Alexandrescu
+- Vasile Alecsandri
+- Ion Creangă
+= Este cel mai cunoscut fabulist român.
+? Ce descrie un pastel?
++ natura
+- o bătălie
+- o ceartă
+= Este poezie lirică.
+? Balada este
++ epică
+- lirică
+- dramatică
+= Are narator și întâmplări.
+? Ce figură de stil domină în fabulă?
++ personificarea
+- repetiția
+- hiperbola
+= Animalele vorbesc și gândesc.

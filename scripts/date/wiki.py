@@ -13,7 +13,7 @@ COMENT = re.compile(r"<!--.*?-->", re.S)
 REF = re.compile(r"<ref[^>/]*/>|<ref[^>]*>.*?</ref>", re.S | re.I)
 BLOC = re.compile(r"<(gallery|math|timeline|score|syntaxhighlight|source|imagemap|div class=\"references[^>]*|graph|mapframe|templatestyles)\b[^>]*?(?:/>|>.*?</\1>)", re.S | re.I)
 ETICH = re.compile(r"</?[a-zA-Z][^<>]{0,400}>")
-INTERN = re.compile(r"\[\[([^\[\]|]*)\|?([^\[\]]*)\]\]")
+INTERN = re.compile(r"\[\[([^\[\]|]*)(?:\|([^\[\]]*))?\]\]")   # liniar: fără bara opțională, care făcea milioane de încercări la o legătură neînchisă
 EXTERN = re.compile(r"\[(?:https?:)?//[^\s\]]+\s*([^\]]*)\]")
 TITLU = re.compile(r"^(={2,6})\s*(.*?)\s*\1\s*$")
 SABLON = re.compile(r"\{\{([^{}]*)\}\}", re.S)
@@ -143,7 +143,7 @@ def tabele(t):   # {| ... |}, și imbricate
 
 def legatura(m):
     if FISIER.match(m.group(1)) or re.match(r"^[a-z]{2,3}(-[a-z]+)?:", m.group(1)): return ""
-    return m.group(2).split("|")[-1] or m.group(1).split("#")[0]
+    return (m.group(2) or "").split("|")[-1] or m.group(1).split("#")[0]
 
 def rest(l):
     """Curăță un rând de marcajele rămase din pagini scrise greșit: legături neînchise, antete de tabel, acolade."""

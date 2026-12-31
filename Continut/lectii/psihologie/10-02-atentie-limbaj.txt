@@ -1,0 +1,43 @@
+@materie Psihologie
+@clasa X
+@capitol Procese și activități psihice
+# Atenția, limbajul și voința
+@cuvinte atenție, voluntară, involuntară, postvoluntară, concentrare, distributivitate, limbaj, comunicare, voință, efort voluntar, deprindere, obișnuință, act voluntar
+## Pe scurt
+Atenția este orientarea și concentrarea minții asupra unui lucru. Poate fi involuntară, voluntară sau postvoluntară. Limbajul este folosirea limbii pentru a comunica și a gândi. Voința este mobilizarea efortului ca să treci peste obstacole spre un scop.
+## Definiții
+Atenția involuntară apare singură, la un zgomot; cea voluntară cere efort; cea postvoluntară continuă din interes.
+Însușirile atenției: concentrarea, stabilitatea, volumul, mobilitatea și distributivitatea.
+Deprinderea este o acțiune automatizată prin exercițiu; obișnuința este o deprindere devenită nevoie.
+## Exemplu rezolvat
+Etapele actului voluntar: apare scopul, se compară motivele, se ia hotărârea, se execută.
+Exemplu: vrei să înveți, dar și să te joci; alegi și începi, deși îți este greu.
+## Greșeli frecvente
+Oamenii nu fac bine două activități grele deodată; de fapt mută atenția repede între ele.
+Voința nu înseamnă doar să rabzi, ci și să pornești o acțiune.
+## Întrebări
+? Ce fel de atenție apare la un zgomot brusc?
++ involuntară
+- voluntară
+- postvoluntară
+= Nu cere efort.
+? Ce este deprinderea?
++ o acțiune automatizată prin exercițiu
+- un reflex înnăscut
+- o emoție
+= Mersul pe bicicletă este un exemplu.
+? Ce presupune voința?
++ efort pentru un scop
+- lipsa obstacolelor
+- noroc
+= Se vede la obstacole.
+? Ce înseamnă distributivitatea atenției?
++ mai multe activități simple deodată
+- concentrare pe un punct
+- oboseală
+= Merge când una este automatizată.
+? Câte obiecte cuprinde, în medie, atenția dintr-o privire?
++ 5-7
+- 1
+- 50
+= Este volumul atenției.

@@ -1,0 +1,43 @@
+@materie Educație civică
+@clasa VIII
+@capitol Europa și România
+# Uniunea Europeană: instituții și drepturile cetățenilor
+@cuvinte Uniunea Europeană, Parlamentul European, Comisia Europeană, Consiliul, Curtea de Justiție, drepturi, libera circulație, euro, Schengen, 2007, Bruxelles, Strasbourg, cetățean european
+## Pe scurt
+Uniunea Europeană are 27 de state. Parlamentul European este ales de cetățeni la 5 ani, Comisia Europeană propune legi și veghează la respectarea lor, iar Consiliul UE, cu miniștri din state, le adoptă împreună cu Parlamentul. România este membră din 1 ianuarie 2007.
+## Definiții
+Cetățeanul european poate călători, învăța, munci și locui în orice stat membru.
+Curtea de Justiție a UE, de la Luxemburg, explică și apără dreptul european.
+Spațiul Schengen este zona fără controale la frontierele interne.
+## Exemplu rezolvat
+Un student român vrea să învețe în Spania. Ce drept folosește?
+Libera circulație: plătește aceleași taxe ca studenții spanioli și poate cere o bursă Erasmus+.
+## Greșeli frecvente
+Consiliul Europei, de la Strasbourg, nu este o instituție a UE.
+Nu toate statele UE folosesc euro; România are leul.
+## Întrebări
+? Când a intrat România în UE?
++ 2007
+- 2004
+- 1989
+= La 1 ianuarie, împreună cu Bulgaria.
+? Cine propune legile europene?
++ Comisia Europeană
+- Curtea de Justiție
+- Banca Centrală
+= Parlamentul și Consiliul le adoptă.
+? La câți ani se aleg europarlamentarii?
++ 5
+- 4
+- 7
+= Prin vot direct.
+? Câte state are UE?
++ 27
+- 28
+- 50
+= Regatul Unit a ieșit în 2020.
+? Ce program ajută studiile în străinătate?
++ Erasmus+
+- Schengen
+- NATO
+= Oferă burse de mobilitate.

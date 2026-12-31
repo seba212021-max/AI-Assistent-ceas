@@ -1,0 +1,44 @@
+@materie Biologie
+@clasa X
+@capitol Sensibilitatea și mișcarea
+# Mișcările plantelor: tropisme și nastii
+@cuvinte tropism, nastie, fototropism, geotropism, gravitropism, hidrotropism, seismonastie, mimoza, floarea-soarelui, auxină, plante sensibile, tactisme, sensibilitate la plante
+## Pe scurt
+Plantele răspund la lumină, gravitație, apă și atingere. Tropismele sunt mișcări de creștere orientate după direcția stimulului. Nastiile sunt mișcări care nu depind de direcția lui, ca închiderea frunzelor de mimoză.
+## Definiții
+Fototropismul este orientarea după lumină: tulpina crește spre ea.
+Geotropismul este orientarea după gravitație: pozitiv la rădăcină, negativ la tulpină.
+Seismonastia este mișcarea la atingere sau lovire, ca la mimoză.
+Auxina este hormonul de creștere care se adună pe partea umbrită și o face să crească mai repede.
+## Exemplu rezolvat
+De ce se apleacă planta de la fereastră spre geam?
+Auxina se adună pe partea umbrită. Celulele de acolo se alungesc mai mult, iar tulpina se curbează spre lumină.
+## Greșeli frecvente
+Planta nu „vede” lumina și nu decide; este un răspuns de creștere.
+Tactismele sunt deplasări ale organismelor libere, nu mișcări ale plantelor fixate.
+## Întrebări
+? Cum crește rădăcina față de gravitație?
++ în sensul ei
+- împotriva ei
+- la întâmplare
+= Are geotropism pozitiv.
+? Ce este închiderea frunzelor de mimoză la atingere?
++ seismonastie
+- fototropism
+- tactism
+= Nu contează direcția atingerii.
+? Ce hormon produce curbarea spre lumină?
++ auxina
+- insulina
+- adrenalina
+= Grăbește alungirea celulelor.
+? Ce deosebește tropismul de nastie?
++ direcția stimulului contează la tropism
+- viteza
+- culoarea plantei
+= La nastie răspunsul e mereu la fel.
+? Cum se numește creșterea rădăcinii spre apă?
++ hidrotropism
+- fototropism
+- termonastie
+= „Hidro” înseamnă apă.

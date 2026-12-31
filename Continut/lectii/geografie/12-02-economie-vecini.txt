@@ -1,0 +1,44 @@
+@materie Geografie
+@clasa XII
+@capitol România și Europa
+# Economia României: resurse, industrie, agricultură, transport
+@cuvinte economia României, Dacia, Mioveni, Ford, Craiova, petrol, gaze, Ploiești, hidrocentrale, Porțile de Fier, Cernavodă, grâu, porumb, turism, autostrăzi, portul Constanța
+## Pe scurt
+România are gaze naturale în Podișul Transilvaniei, petrol în Subcarpați și câmpie, cărbune în Oltenia, sare la Slănic, Turda și Ocnele Mari. Industria auto este la Mioveni și Craiova. Agricultura dă grâu, porumb și floarea-soarelui, iar Constanța este cel mai mare port la Marea Neagră.
+## Definiții
+Resursele naturale sunt bogățiile folosite de om: cărbune, petrol, gaze, sare, păduri, ape, soluri.
+Sectorul terțiar, al serviciilor, are astăzi cei mai mulți angajați.
+## Formule
+Energie: hidrocentrala Porțile de Fier I, centrala nucleară de la Cernavodă, termocentrale în Oltenia, eoliene în Dobrogea
+## Exemplu rezolvat
+De ce sunt eolienele mai ales în Dobrogea?
+Relieful este deschis și jos, iar vântul bate des dinspre mare și din nord.
+## Greșeli frecvente
+Ploieștiul este oraș al rafinăriilor; petrolul se extrage în mai multe zone.
+Canalul Dunăre-Marea Neagră pleacă de la Cernavodă și ajunge la Agigea.
+## Întrebări
+? Unde se fabrică mașinile Dacia?
++ la Mioveni
+- la Craiova
+- la Iași
+= Lângă Pitești.
+? Care este cel mai mare port românesc?
++ Constanța
+- Galați
+- Tulcea
+= Este la Marea Neagră.
+? Unde este centrala nucleară?
++ la Cernavodă
+- la Turceni
+- la Bicaz
+= Folosește apa Dunării.
+? Ce resursă domină în Podișul Transilvaniei?
++ gazul natural
+- petrolul
+- cărbunele
+= Din gaz metan.
+? Ce culturi domină în Câmpia Română?
++ grâu și porumb
+- cartofi și ovăz
+- măslini
+= Solul este cernoziomul.

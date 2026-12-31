@@ -1,0 +1,43 @@
+@materie Filosofie
+@clasa XII
+@capitol Mari filosofi
+# Platon, Aristotel și Kant: idei de bază
+@cuvinte Platon, Aristotel, Kant, mitul peșterii, lumea ideilor, imperativul categoric, calea de mijloc, virtute, datorie, Socrate, Academia, Lyceum, Critica rațiunii pure
+## Pe scurt
+Platon spune că lucrurile sunt copii imperfecte ale Ideilor, iar mitul peșterii arată drumul spre adevăr. Aristotel pleacă de la experiență și vede virtutea ca pe o cale de mijloc. Kant cere să faci doar ce ai putea vrea să devină lege pentru toți.
+## Definiții
+Mitul peșterii: oameni legați văd doar umbre și le cred realitate; cel eliberat vede Soarele, adică Binele.
+Calea de mijloc: curajul stă între lașitate și nesăbuință.
+Imperativul categoric este o regulă morală fără condiții, spre deosebire de „dacă vrei X, fă Y”.
+## Exemplu rezolvat
+Este permis să minți ca să scapi de o pedeapsă, după Kant?
+Nu. Dacă toți ar minți la nevoie, nimeni nu ar mai crede promisiunile, deci regula se distruge singură.
+## Greșeli frecvente
+Socrate nu a scris nimic; îl știm mai ales de la Platon, elevul lui.
+Aristotel a fost elevul lui Platon și profesorul lui Alexandru Macedon.
+## Întrebări
+? Ce reprezintă umbrele din mitul peșterii?
++ aparențele
+- adevărul
+- zeii
+= Oamenii le iau drept realitate.
+? Ce este virtutea la Aristotel?
++ calea de mijloc între extreme
+- plăcerea
+- supunerea
+= Curajul este exemplul obișnuit.
+? Cine a formulat imperativul categoric?
++ Kant
+- Platon
+- Descartes
+= În etica datoriei.
+? Cine l-a învățat pe Aristotel?
++ Platon
+- Kant
+- Epicur
+= La Academia din Atena.
+? Ce spune imperativul categoric?
++ fă ce ar putea deveni lege pentru toți
+- fă ce îți place
+- fă ce aduce bani
+= Nu depinde de interese.

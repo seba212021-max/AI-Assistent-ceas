@@ -47,7 +47,7 @@ final class ButoaneTests: XCTestCase {
         apasa("Open all"); vede("Pe scurt")
         let stea = app.buttons.matching(identifier: "Add to favorites").firstMatch; XCTAssertTrue(stea.waitForExistence(timeout: 10)); stea.tap()
         XCTAssertTrue(app.buttons.matching(identifier: "Remove from favorites").firstMatch.waitForExistence(timeout: 5)); poza("lectie-favorita")
-        app.terminate(); porneste("favorite"); vede("Mitoza"); apasa("Mitoza"); vede("Pe scurt")
+        app.terminate(); porneste("favorite"); vede("Mitoza"); apasa("Diviziunea celulară"); vede("Pe scurt")
         app.buttons.matching(identifier: "Remove from favorites").firstMatch.tap()
         app.terminate(); porneste("favorite"); vede("Tap the star")
     }
@@ -120,7 +120,8 @@ final class ButoaneTests: XCTestCase {
     func testPrimaPornire() {
         porneste("bunvenit"); vede("Welcome", 25); apasa("Profile"); sleep(1); poza("profil")
         app.cells.element(boundBy: 1).tap(); sleep(1)
-        apasa("Start"); XCTAssertTrue(text("Welcome").waitForNonExistence(timeout: 15), "ecranul de întâmpinare nu se închide"); XCTAssertTrue(gaseste("Ask").waitForExistence(timeout: 10)); poza("dupa-intampinare")
+        apasa("Start"); sleep(2); poza("dupa-start"); XCTAssertTrue(text("Welcome").waitForNonExistence(timeout: 15), "ecranul de întâmpinare nu se închide"); XCTAssertTrue(gaseste("Ask").waitForExistence(timeout: 10)); poza("dupa-intampinare")
+        app.terminate(); porneste("bunvenit"); vede("Welcome", 25); apasa("Get Wikipedia"); vede("Update information"); poza("din-intampinare-la-date")
     }
     func testScrisDeLaTastatura() {
         porneste(); vede("Ask", 25); apasa("Ask")

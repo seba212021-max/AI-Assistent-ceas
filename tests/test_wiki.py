@@ -17,4 +17,11 @@ class Goluri(unittest.TestCase):
     def test_coduri(self):
         self.assertEqual(w.fara_coduri([{"titlu": "Date principale", "text": "Regizor: Q116028829.\nDistribuție: Q116455273, Polina Hromova."}])[0]["text"], "Distribuție: Polina Hromova.")
         self.assertEqual(w.fara_coduri([{"titlu": "", "text": "Avionul Q400 a zburat cu Q239652 la bord."}])[0]["text"], "Avionul Q400 a zburat cu … la bord.")
+
+class Viteza(unittest.TestCase):
+    def test_legatura_neinchisa(self):
+        """O listă lungă cu o legătură neînchisă a ținut extragerea blocată minute întregi."""
+        import time
+        t = time.time(); w.curata("[[" + "sat și oraș, " * 6000 + "\n[[Cluj|Clujul]] este [[oraș]].", "ro"); self.assertLess(time.time() - t, 3)
+        self.assertEqual(w.curata("[[Cluj-Napoca|Clujul]] este un [[oraș]] mare din România.", "ro")[0]["text"], "Clujul este un oraș mare din România.")
 unittest.main()

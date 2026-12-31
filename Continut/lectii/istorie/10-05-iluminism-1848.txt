@@ -1,0 +1,88 @@
+@materie Istorie
+@clasa X
+@capitol Epoca modernă
+# Iluminismul: ideile care au schimbat politica
+@cuvinte Iluminism, Voltaire, Montesquieu, Rousseau, Diderot, Enciclopedia, rațiune, separarea puterilor, contract social, despotism luminat, Locke, secolul al XVIII-lea, Kant
+## Pe scurt
+Iluminismul este un curent din secolul al XVIII-lea care punea rațiunea și libertatea deasupra tradiției. Montesquieu a cerut separarea puterilor, Rousseau a scris despre contractul social, Voltaire a apărat toleranța. Diderot și d'Alembert au publicat Enciclopedia.
+## Definiții
+Separarea puterilor: legislativă, executivă și judecătorească, în mâini diferite.
+Contractul social este ideea că puterea vine din acordul oamenilor.
+Despotismul luminat este domnia unui monarh absolut care face reforme, ca Iosif al II-lea sau Frederic al II-lea.
+## Exemplu rezolvat
+Unde se vede azi ideea lui Montesquieu?
+În constituții: Parlamentul face legile, Guvernul le aplică, instanțele judecă.
+## Greșeli frecvente
+Iluminiștii nu erau toți pentru republică; Voltaire admira monarhii luminați.
+„Contractul social” este de Rousseau, „Despre spiritul legilor” de Montesquieu.
+## Întrebări
+? Cine a scris „Despre spiritul legilor”?
++ Montesquieu
+- Rousseau
+- Voltaire
+= În 1748.
+? Ce este contractul social?
++ puterea vine din acordul oamenilor
+- o înțelegere comercială
+- o taxă
+= Este ideea lui Rousseau.
+? Cine a condus Enciclopedia?
++ Diderot
+- Napoleon
+- Luther
+= Împreună cu d'Alembert.
+? Ce punea Iluminismul pe primul loc?
++ rațiunea
+- tradiția
+- războiul
+= De aici „Secolul Luminilor”.
+? Cine a fost despot luminat?
++ Iosif al II-lea
+- Robespierre
+- Cromwell
+= A desființat iobăgia personală în 1785 în Transilvania.
+# Revoluțiile din 1848 în Europa
+@cuvinte 1848, primăvara popoarelor, Paris, Viena, Berlin, Budapesta, Metternich, Kossuth, naționalism, liberalism, a doua republică franceză, revoluții
+## Pe scurt
+În 1848, revoluțiile au cuprins Parisul, Viena, Berlinul, Budapesta, statele italiene și Țările Române. Cereau constituții, drepturi și unitate națională. Cele mai multe au fost înfrânte până în 1849, dar au grăbit unificările și sfârșitul iobăgiei.
+## Definiții
+Liberalismul cere libertăți, constituție și vot.
+Naționalismul cere ca fiecare popor să aibă statul lui.
+„Primăvara popoarelor” este numele dat acestor revoluții.
+## Cronologie
+februarie 1848: revoluție la Paris; Franța devine republică
+martie 1848: revoluții la Viena, Berlin și Budapesta; Metternich fuge
+iunie 1848: revoluția din Țara Românească, la Islaz și București
+august 1849: armata austriacă și cea rusă înfrâng revoluția maghiară
+## Exemplu rezolvat
+De ce au fost înfrânte?
+Revoluționarii aveau scopuri diferite, uneori opuse între popoare, iar armatele imperiale au rămas puternice.
+## Greșeli frecvente
+Revoluția din 1848 nu este Revoluția Franceză din 1789.
+A doua republică franceză a durat puțin: în 1852 Napoleon al III-lea a devenit împărat.
+## Întrebări
+? Cum se mai numesc revoluțiile din 1848?
++ primăvara popoarelor
+- toamna națiunilor
+- marea criză
+= Au izbucnit aproape împreună.
+? Unde a început valul?
++ în Italia și Franța
+- în Rusia
+- în Spania
+= Palermo în ianuarie, Paris în februarie.
+? Cine a condus revoluția maghiară?
++ Kossuth
+- Garibaldi
+- Metternich
+= Lajos Kossuth.
+? Cine a fugit de la Viena?
++ Metternich
+- Bismarck
+- Cuza
+= Era cancelarul Austriei.
+? Ce cereau liberalii?
++ constituție și libertăți
+- monarhie absolută
+- mai puține școli
+= Voiau să limiteze puterea regilor.

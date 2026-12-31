@@ -1,0 +1,86 @@
+@materie Biologie
+@clasa XI
+@capitol Funcțiile de relație și de nutriție
+# Pielea și analizatorul cutanat
+@cuvinte piele, epidermă, dermă, hipodermă, melanină, receptori, tact, durere, temperatură, corpusculi Meissner, Pacini, glande sudoripare, glande sebacee, păr, unghii
+## Pe scurt
+Pielea are trei straturi: epiderma, derma și hipoderma. Apără corpul, reglează temperatura prin transpirație și vase de sânge și simte atingerea, presiunea, temperatura și durerea. Melanina o apără de razele ultraviolete.
+## Definiții
+Epiderma este stratul de la suprafață; celulele ei se înnoiesc mereu și nu are vase de sânge.
+Derma are vase, nervi, glande și rădăcinile firelor de păr.
+Hipoderma conține grăsime și izolează termic.
+Corpusculii Meissner simt atingerea fină, iar Pacini presiunea puternică și vibrațiile.
+## Exemplu rezolvat
+De ce ne înroșim la față când e cald?
+Vasele din dermă se lărgesc, prin piele trece mai mult sânge și corpul pierde căldură.
+## Greșeli frecvente
+Durerea nu are un receptor cu capsulă: o simt terminații nervoase libere.
+Bronzul este o reacție de apărare, nu un semn de sănătate.
+## Întrebări
+? Ce strat al pielii nu are vase de sânge?
++ epiderma
+- derma
+- hipoderma
+= Se hrănește din dermă.
+? Ce rol are transpirația?
++ răcește corpul
+- încălzește corpul
+- hrănește pielea
+= Evaporarea ia căldură.
+? Ce pigment apără de ultraviolete?
++ melanina
+- hemoglobina
+- clorofila
+= Este produsă de melanocite.
+? Ce simt corpusculii Pacini?
++ presiunea și vibrațiile
+- gustul
+- lumina
+= Sunt așezați adânc.
+? Unde se află grăsimea pielii?
++ în hipodermă
+- în epidermă
+- în unghii
+= Izolează termic.
+# Metabolismul și vitaminele
+@cuvinte metabolism, anabolism, catabolism, metabolism bazal, calorii, vitamina C, vitamina D, vitamina A, vitamina B12, vitamina K, scorbut, rahitism, avitaminoză, hidrosolubile, liposolubile
+## Pe scurt
+Metabolismul este totalitatea reacțiilor chimice din organism: anabolismul construiește, catabolismul descompune și dă energie. Vitaminele sunt necesare în cantități mici; lipsa lor produce boli, ca scorbutul (C) sau rahitismul (D).
+## Definiții
+Metabolismul bazal este energia folosită în repaus complet, pentru inimă, respirație și temperatură.
+Vitaminele liposolubile sunt A, D, E și K; se depozitează în corp.
+Vitaminele hidrosolubile sunt C și grupul B; surplusul se elimină prin urină.
+## Formule
+Energie: 1 g de glucide sau proteine dă circa 4 kcal, 1 g de lipide circa 9 kcal
+## Exemplu rezolvat
+Câte kilocalorii dau 50 g de glucide, 20 g de proteine și 10 g de lipide?
+50 · 4 + 20 · 4 + 10 · 9 = 200 + 80 + 90 = 370 kcal.
+## Greșeli frecvente
+Vitaminele nu dau energie.
+Prea multă vitamină A sau D poate fi toxică, fiindcă se adună în corp.
+## Întrebări
+? Ce lipsă produce scorbutul?
++ vitamina C
+- vitamina D
+- vitamina K
+= Marinarii fără fructe se îmbolnăveau des.
+? Ce vitamină ajută la coagularea sângelui?
++ K
+- C
+- A
+= Ficatul o folosește pentru factorii de coagulare.
+? Ce vitamină se formează în piele la soare?
++ D
+- B12
+- E
+= Ajută la fixarea calciului.
+? Ce este catabolismul?
++ descompunerea cu eliberare de energie
+- sinteza de proteine
+- depozitarea apei
+= Anabolismul este sinteza.
+? Câte kcal dau 10 g de lipide?
++ circa 90
+- circa 40
+- circa 10
+= 10 · 9 = 90.

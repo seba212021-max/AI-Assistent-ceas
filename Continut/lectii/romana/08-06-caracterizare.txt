@@ -1,0 +1,42 @@
+@materie Limba și literatura română
+@clasa VIII
+@capitol Redactare și interpretare
+# Caracterizarea unui personaj, pas cu pas
+@cuvinte caracterizare, personaj, caracterizare directă, caracterizare indirectă, portret fizic, portret moral, trăsături, fapte, limbaj, nume, compunere, evaluare națională
+## Pe scurt
+Caracterizarea arată cum este un personaj și dovedește cu exemple din text. Directă: o fac naratorul, alte personaje sau personajul însuși. Indirectă: reiese din fapte, vorbe, gânduri, relații, nume și îmbrăcăminte.
+## Definiții
+Portretul fizic descrie înfățișarea; portretul moral descrie caracterul.
+Trăsătura este o însușire; fiecare trăsătură cere un exemplu din text.
+## Exemplu rezolvat
+Plan: 1. cine este personajul și în ce text apare; 2. două trăsături, fiecare cu exemplu; 3. cum îl vezi tu.
+Exemplu: „Este curajos, fiindcă intră singur în pădure, noaptea, să-și caute fratele.”
+## Greșeli frecvente
+Nu povesti tot textul; alege doar faptele care dovedesc trăsătura.
+Nu confunda autorul cu naratorul.
+## Întrebări
+? Când naratorul spune „era harnic”, caracterizarea este
++ directă
+- indirectă
+- inexistentă
+= Trăsătura este numită.
+? Din ce reiese caracterizarea indirectă?
++ din fapte și vorbe
+- din titlu, mereu
+- din numărul de pagini
+= Cititorul deduce trăsătura.
+? Ce trebuie lângă fiecare trăsătură?
++ un exemplu din text
+- o definiție
+- un desen
+= Exemplul o dovedește.
+? „Avea ochi albaștri” ține de portretul
++ fizic
+- moral
+- social
+= Descrie înfățișarea.
+? Ce greșeală apare des?
++ povestirea întregului text
+- folosirea exemplelor
+- împărțirea în alineate
+= Se cere interpretare, nu rezumat.

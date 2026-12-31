@@ -1,0 +1,129 @@
+@materie Informatică
+@clasa XI
+@capitol Grafuri și arbori
+# Arborele parțial de cost minim: Kruskal și Prim
+@cuvinte arbore parțial de cost minim, APM, Kruskal, Prim, păduri de mulțimi disjuncte, union find, muchii, sortare, graf ponderat, cost total, greedy
+## Pe scurt
+Un arbore parțial de cost minim leagă toate nodurile cu n − 1 muchii și cu suma costurilor cea mai mică. Kruskal ia muchiile în ordinea costului, dacă nu fac ciclu. Prim crește un singur arbore, adăugând mereu cea mai ieftină muchie spre un nod nou.
+## Definiții
+Mulțimile disjuncte (union-find) arată repede dacă două noduri sunt deja în aceeași componentă.
+Amândoi algoritmii sunt de tip greedy și dau același cost total.
+## Formule
+Kruskal: O(m log m)
+Prim cu heap: O(m log n)
+## Exemplu rezolvat
+Muchii: AB=1, BC=2, AC=3, CD=4. Kruskal ia AB, BC, sare AC (ar face ciclu), ia CD.
+Costul total: 1 + 2 + 4 = 7.
+## Greșeli frecvente
+Arborele de cost minim nu dă drumul cel mai scurt între două noduri; pentru asta se folosește Dijkstra.
+Dacă graful nu este conex, nu există arbore parțial, ci o pădure.
+## Întrebări
+? Câte muchii are un arbore parțial cu 10 noduri?
++ 9
+- 10
+- 45
+= Mereu n − 1.
+? Ce face Kruskal întâi?
++ sortează muchiile după cost
+- alege un nod de start
+- calculează drumuri
+= Apoi le ia pe rând.
+? Când sare Kruskal o muchie?
++ când face ciclu
+- când are cost mic
+- când e ultima
+= Capetele sunt deja legate.
+? Ce structură folosește Kruskal eficient?
++ mulțimi disjuncte
+- o stivă
+- o matrice de caractere
+= Verifică repede componentele.
+? Ce tehnică folosesc Prim și Kruskal?
++ greedy
+- backtracking
+- divide et impera
+= Aleg mereu cel mai mic cost posibil.
+# Grafuri conexe, bipartite, euleriene și hamiltoniene
+@cuvinte graf conex, componentă conexă, graf bipartit, graf eulerian, ciclu eulerian, graf hamiltonian, ciclu hamiltonian, grad, noduri de grad par, tare conex, turneu
+## Pe scurt
+Un graf este conex dacă între oricare două noduri există un lanț. Este eulerian dacă are un ciclu care trece o singură dată prin fiecare muchie, și hamiltonian dacă are un ciclu care trece o singură dată prin fiecare nod. Este bipartit dacă nodurile se împart în două grupe, fără muchii în interiorul lor.
+## Definiții
+Componenta conexă este o parte maximală de graf în care nodurile sunt legate între ele.
+Teorema lui Euler: un graf conex este eulerian exact când toate nodurile au grad par.
+Un graf este bipartit exact când nu are cicluri de lungime impară.
+## Formule
+Suma gradelor = 2 · numărul de muchii
+## Exemplu rezolvat
+Un graf conex are gradele 2, 4, 2, 2, 2. Este eulerian? Câte muchii are?
+Toate gradele sunt pare, deci da. Muchii: (2+4+2+2+2)/2 = 6.
+## Greșeli frecvente
+Pentru hamiltonian nu există o condiție simplă, necesară și suficientă, ca la eulerian.
+Eulerian ține de muchii, hamiltonian de noduri.
+## Întrebări
+? Când este eulerian un graf conex?
++ când toate gradele sunt pare
+- când are n − 1 muchii
+- când e bipartit
+= Este teorema lui Euler.
+? Ce vizitează un ciclu hamiltonian?
++ fiecare nod o dată
+- fiecare muchie o dată
+- doar frunzele
+= Primul nod se repetă la sfârșit.
+? Un triunghi este bipartit?
++ nu
+- da
+- numai dacă e orientat
+= Are un ciclu de lungime 3.
+? Suma gradelor este 14. Câte muchii sunt?
++ 7
+- 14
+- 28
+= Fiecare muchie se numără de două ori.
+? Cum afli componentele conexe?
++ cu parcurgeri BFS sau DFS
+- sortând nodurile
+- cu determinant
+= Fiecare parcurgere nouă dă o componentă.
+# Liste înlănțuite: noduri, inserare, ștergere
+@cuvinte listă înlănțuită, listă simplu înlănțuită, dublu înlănțuită, nod, pointer, adresă, inserare, ștergere, parcurgere, cap de listă, NULL, nullptr, alocare dinamică
+## Pe scurt
+Lista înlănțuită este formată din noduri; fiecare păstrează o valoare și adresa nodului următor. Inserarea și ștergerea sunt rapide când știi locul, dar accesul la elementul k cere parcurgere. Ultimul nod are adresa nullptr.
+## Definiții
+Nodul este o structură cu informație și legătură: struct Nod { int info; Nod* urm; };
+Lista dublu înlănțuită păstrează și adresa nodului precedent.
+Capul listei este adresa primului nod.
+## Formule
+Inserare la început: O(1); căutare: O(n); acces la poziția k: O(k)
+## Exemplu rezolvat
+Inserăm x după nodul p: nou->info = x; nou->urm = p->urm; p->urm = nou;
+Ordinea contează: dacă schimbi întâi p->urm, pierzi restul listei.
+## Greșeli frecvente
+La ștergere trebuie eliberată memoria cu delete, altfel apar scurgeri.
+p->urm dă eroare dacă p este nullptr.
+## Întrebări
+? Ce conține un nod?
++ valoarea și adresa următorului
+- numai valoarea
+- indicele său
+= Legătura ține lista împreună.
+? Cât costă inserarea la începutul listei?
++ O(1)
+- O(n)
+- O(n²)
+= Nu se mută alte elemente.
+? Ce are ultimul nod la „urm”?
++ nullptr
+- adresa primului, mereu
+- 0 elemente
+= Așa se vede sfârșitul.
+? De ce e mai lent accesul la elementul 100 decât la vector?
++ se parcurg nodurile pe rând
+- ocupă mai puțin
+- e sortată
+= Vectorul sare direct la adresă.
+? Ce aduce în plus lista dublu înlănțuită?
++ legătura spre nodul precedent
+- elemente sortate
+- două valori diferite
+= Se poate merge în ambele sensuri.

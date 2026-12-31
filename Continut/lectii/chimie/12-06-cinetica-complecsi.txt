@@ -1,0 +1,86 @@
+@materie Chimie
+@clasa XII
+@capitol Cinetică și combinații complexe
+# Legea vitezei, ordinul de reacție și ecuația lui Arrhenius
+@cuvinte legea vitezei, constantă de viteză, ordin de reacție, energie de activare, Arrhenius, temperatura și viteza, catalizator, regula van't Hoff, concentrație
+## Pe scurt
+Viteza unei reacții depinde de concentrații: v = k·[A]^x·[B]^y. Suma exponenților este ordinul total. Constanta k crește cu temperatura; ca regulă aproximativă, viteza crește de 2 până la 4 ori la fiecare 10 °C. Catalizatorul scade energia de activare.
+## Definiții
+Energia de activare este energia minimă necesară ca ciocnirile să ducă la reacție.
+Ordinul de reacție se află din experiment, nu din coeficienții ecuației.
+Constanta de viteză k are valoare fixă la o temperatură dată.
+## Formule
+Legea vitezei: v = k · [A]^x · [B]^y
+Arrhenius: k = A · e^(−Ea/(R·T))
+## Exemplu rezolvat
+Dacă [A] se dublează și viteza crește de 4 ori, care este ordinul în A?
+2^x = 4, deci x = 2: reacția este de ordinul doi în A.
+## Greșeli frecvente
+Coeficienții din ecuație nu sunt mereu ordinele de reacție.
+Catalizatorul grăbește atingerea echilibrului, dar nu îl deplasează.
+## Întrebări
+? Ce face un catalizator?
++ scade energia de activare
+- crește temperatura
+- deplasează echilibrul
+= Oferă alt drum de reacție.
+? Cum se află ordinul de reacție?
++ din experiment
+- din coeficienți
+- din masa molară
+= Se compară viteze la concentrații diferite.
+? De la 20 °C la 40 °C, cu factorul 2 la 10 °C, viteza crește de
++ 4 ori
+- 2 ori
+- 20 de ori
+= 2 · 2 = 4.
+? Dacă viteza nu depinde de [A], ordinul în A este
++ zero
+- unu
+- doi
+= Exponentul este 0.
+? Ce este energia de activare?
++ energia minimă pentru o ciocnire eficientă
+- căldura de reacție
+- energia produșilor
+= Ciocnirile mai slabe nu dau reacție.
+# Combinații complexe: ion central, liganzi, denumire
+@cuvinte combinații complexe, ligand, ion central, număr de coordinație, legătură coordinativă, reactiv Schweizer, reactiv Tollens, hexacianoferat, hemoglobină, albastru de Prusia
+## Pe scurt
+Un complex are un ion metalic central, legat de molecule sau ioni numiți liganzi. Liganzii dau perechi de electroni, prin legături coordinative. Numărul legăturilor este numărul de coordinație. Hemoglobina, cu fier, și clorofila, cu magneziu, sunt complecși naturali.
+## Definiții
+Ligandul este o moleculă sau un ion care donează o pereche de electroni: NH₃, H₂O, CN⁻, Cl⁻, OH⁻.
+Numărul de coordinație arată câte legături face ionul central, de obicei 2, 4 sau 6.
+Reactivul Tollens este [Ag(NH₃)₂]OH; reactivul Schweizer este [Cu(NH₃)₄](OH)₂ și dizolvă celuloza.
+## Exemplu rezolvat
+Aflăm N.O. al fierului în K₄[Fe(CN)₆].
+4·(+1) + x + 6·(−1) = 0, deci x = +2. Se numește hexacianoferat(II) de potasiu.
+## Greșeli frecvente
+Ionii din paranteza pătrată nu se separă ușor în soluție.
+Amoniacul se numește „amino” ca ligand în denumirile românești, nu „amoniu”.
+## Întrebări
+? Ce este NH₃ într-un complex?
++ ligand
+- ion central
+- contraion
+= Donează perechea de electroni a azotului.
+? Ce număr de coordinație are Fe în [Fe(CN)₆]⁴⁻?
++ 6
+- 4
+- 2
+= Sunt șase grupe CN⁻.
+? Ce metal are hemoglobina?
++ fier
+- magneziu
+- cupru
+= Fierul leagă oxigenul.
+? Cu ce reactiv se face „oglinda de argint”?
++ Tollens
+- Schweizer
+- Fehling
+= Aldehidele reduc argintul.
+? Ce fel de legătură fac liganzii?
++ coordinativă
+- metalică
+- de hidrogen
+= Ambii electroni vin de la ligand.

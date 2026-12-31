@@ -59,7 +59,6 @@ struct Acasa: View {
 /// Prima pornire: profilul, clasa și ce mai e de descărcat. Lecțiile vin cu aplicația, deci se poate începe imediat.
 struct BunVenit: View {
     @Environment(Model.self) private var model
-    @Environment(\.dismiss) private var inchide
     var body: some View {
         @Bindable var m = model
         NavigationStack {
@@ -79,7 +78,8 @@ struct BunVenit: View {
         .presentationBackground(.black)   // altfel ecranul de sub el se vede prin text
         .onDisappear { UserDefaults.standard.set(true, forKey: "intampinat") }
     }
-    private func gata() { UserDefaults.standard.set(true, forKey: "intampinat"); inchide() }
+    /// Închide prin starea aplicației: „dismiss” nu mai avea efect după ce se alegea profilul din listă.
+    private func gata() { UserDefaults.standard.set(true, forKey: "intampinat"); model.intampina = false }
 }
 
 /// Câmpul de întrebare: deschide tastatura ceasului.

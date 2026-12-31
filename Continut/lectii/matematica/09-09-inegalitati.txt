@@ -1,0 +1,45 @@
+@materie Matematică
+@clasa IX
+@capitol Inegalități
+# Inegalitatea mediilor și inegalitatea Cauchy-Buniakovski-Schwarz
+@cuvinte inegalitatea mediilor, medie aritmetică, geometrică, armonică, pătratică, Cauchy, Buniakovski, Schwarz, minim, maxim, x + 1/x, demonstrație
+## Pe scurt
+Pentru numere pozitive: media armonică ≤ media geometrică ≤ media aritmetică ≤ media pătratică. Egalitatea apare numai când numerele sunt egale. De aici rezultă x + 1/x ≥ 2 pentru x > 0.
+## Definiții
+Media geometrică a două numere pozitive este √(ab); cea armonică este 2ab/(a+b).
+Inegalitatea CBS: pătratul sumei produselor este cel mult produsul sumelor pătratelor.
+## Formule
+Mediile: 2ab/(a+b) ≤ √(ab) ≤ (a+b)/2 ≤ √((a²+b²)/2)
+CBS: (ax + by)² ≤ (a² + b²)(x² + y²)
+## Exemplu rezolvat
+Ce arie maximă are un dreptunghi cu perimetrul 20?
+a + b = 10, deci √(ab) ≤ 5 și ab ≤ 25. Maximul, 25, se atinge la pătratul cu latura 5.
+## Greșeli frecvente
+Inegalitatea mediilor cere numere pozitive.
+Dacă egalitatea nu se poate atinge, valoarea găsită nu este minimul.
+## Întrebări
+? Cât este cel puțin x + 1/x, pentru x > 0?
++ 2
+- 1
+- 0
+= Media aritmetică este cel puțin cea geometrică.
+? Când sunt egale mediile?
++ când numerele sunt egale
+- când suma e 1
+- niciodată
+= Toate mediile coincid.
+? Care medie este mai mare?
++ aritmetică decât geometrică
+- armonică decât aritmetică
+- geometrică decât pătratică
+= Ordinea este mh ≤ mg ≤ ma ≤ mp.
+? Produsul maxim a două numere cu suma 12 este
++ 36
+- 144
+- 24
+= 6 · 6.
+? Pentru ce numere se aplică inegalitatea mediilor?
++ pozitive
+- negative
+- oricare
+= Radicalul cere produs pozitiv.

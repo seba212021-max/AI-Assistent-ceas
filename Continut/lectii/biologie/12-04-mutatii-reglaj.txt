@@ -1,0 +1,85 @@
+@materie Biologie
+@clasa XII
+@capitol Genetică moleculară
+# Mutațiile: tipuri, cauze, efecte
+@cuvinte mutație, mutație genică, cromozomială, genomică, deleție, duplicație, inversie, translocație, poliploidie, trisomie, sindrom Down, agent mutagen, raze X, anemie falciformă, albinism
+## Pe scurt
+Mutația este o schimbare a materialului genetic. Poate atinge o genă, structura unui cromozom sau numărul cromozomilor. Unele sunt dăunătoare, multe sunt neutre, câteva sunt folositoare. Radiațiile, unele substanțe și unele virusuri le cresc frecvența.
+## Definiții
+Mutația genică schimbă nucleotide într-o genă; exemplu: anemia falciformă.
+Mutația cromozomială schimbă structura: deleție (pierdere), duplicație, inversie, translocație.
+Mutația genomică schimbă numărul de cromozomi; exemplu: trisomia 21, sindromul Down.
+Mutația somatică nu se moștenește; cea din gameți se poate transmite.
+## Exemplu rezolvat
+Un copil are 47 de cromozomi, cu trei cromozomi 21. Ce fel de mutație este?
+Genomică: s-a schimbat numărul. Cauza obișnuită este nesepararea cromozomilor la meioză.
+## Greșeli frecvente
+Nu orice mutație este o boală; ele sunt sursa diversității pe care lucrează selecția naturală.
+Arsura solară nu se moștenește, chiar dacă provoacă mutații în piele.
+## Întrebări
+? Ce este deleția?
++ pierderea unui fragment de cromozom
+- dublarea lui
+- mutarea lui pe alt cromozom
+= Mutarea se numește translocație.
+? Câți cromozomi are o persoană cu sindrom Down?
++ 47
+- 45
+- 46
+= Are un cromozom 21 în plus.
+? Care este un agent mutagen?
++ radiațiile X
+- apa
+- oxigenul din aer
+= Pot rupe ADN-ul.
+? Care mutații se pot moșteni?
++ cele din gameți
+- cele din piele
+- cele din mușchi
+= Doar gameții dau urmașul.
+? Ce fel de mutație dă anemia falciformă?
++ genică
+- genomică
+- poliploidie
+= Se schimbă un singur aminoacid în hemoglobină.
+# Reglajul genetic: operonul lactozei
+@cuvinte operon, operonul lac, lactoză, represor, genă reglatoare, operator, promotor, gene structurale, Jacob, Monod, reglaj genetic, procariote, enzime
+## Pe scurt
+Bacteria produce enzimele pentru lactoză doar când are lactoză. Fără lactoză, represorul stă pe operator și oprește transcripția. Lactoza leagă represorul, îl desprinde, iar genele sunt citite. Modelul a fost descris de Jacob și Monod în 1961.
+## Definiții
+Operonul este un grup de gene reglate împreună, la procariote.
+Gena reglatoare produce represorul; operatorul este locul unde se leagă represorul.
+Promotorul este locul unde se leagă ARN-polimeraza.
+Inductorul este substanța care pornește operonul, aici lactoza.
+## Exemplu rezolvat
+Ce se întâmplă când lactoza se termină?
+Represorul devine liber, se leagă din nou de operator și sinteza enzimelor se oprește. Bacteria nu mai risipește energie.
+## Greșeli frecvente
+Represorul nu distruge genele, doar blochează citirea lor.
+La eucariote reglajul este mai complicat și nu se face, de regulă, prin operoni.
+## Întrebări
+? Unde se leagă represorul?
++ pe operator
+- pe ribozom
+- pe lactoză, mereu
+= Așa blochează ARN-polimeraza.
+? Cine a descris operonul lac?
++ Jacob și Monod
+- Watson și Crick
+- Mendel
+= Au primit Premiul Nobel în 1965.
+? Ce rol are lactoza?
++ inductor
+- represor
+- promotor
+= Desprinde represorul.
+? La ce organisme se găsesc operoni?
++ la procariote
+- la mamifere
+- la ciuperci mari
+= Bacteriile sunt exemplul clasic.
+? Unde se leagă ARN-polimeraza?
++ pe promotor
+- pe operator
+- pe represor
+= De acolo începe transcripția.

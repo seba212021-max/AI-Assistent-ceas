@@ -1,0 +1,85 @@
+@materie Matematică
+@clasa XII
+@capitol Algebră și analiză
+# Clase de resturi: calcule în Zₙ
+@cuvinte clase de resturi, Zn, Z6, Z5, modulo n, elemente inversabile, divizori ai lui zero, tabla operației, inel, corp, congruență
+## Pe scurt
+Zₙ conține clasele de resturi 0, 1, …, n−1. Adunarea și înmulțirea se fac obișnuit, apoi se ia restul la împărțirea cu n. Un element este inversabil exact când este prim cu n. Zₙ este corp doar când n este prim.
+## Definiții
+Clasa de resturi a lui a conține toate numerele care dau același rest cu a la împărțirea prin n.
+Divizorul lui zero este un element nenul al cărui produs cu alt element nenul este 0; în Z₆, 2 · 3 = 0.
+## Formule
+Inversabil în Zₙ: cmmdc(a, n) = 1
+## Exemplu rezolvat
+Rezolvăm 3x + 2 = 0 în Z₇.
+3x = −2 = 5. Inversul lui 3 este 5, fiindcă 3 · 5 = 15 = 1. x = 5 · 5 = 25 = 4.
+## Greșeli frecvente
+În Z₆ nu poți împărți la 2 sau la 3: nu sunt inversabile.
+O ecuație de gradul întâi în Zₙ poate avea mai multe soluții când n nu este prim.
+## Întrebări
+? Câte elemente inversabile are Z₈?
++ 4
+- 8
+- 3
+= Sunt 1, 3, 5, 7.
+? Când este Zₙ corp?
++ când n este prim
+- când n este par
+- mereu
+= Atunci orice element nenul are invers.
+? Cât este 4 · 5 în Z₆?
++ 2
+- 20
+- 0
+= 20 = 3 · 6 + 2.
+? Care este inversul lui 2 în Z₅?
++ 3
+- 2
+- 4
+= 2 · 3 = 6 = 1.
+? Ce este 2 în Z₆?
++ divizor al lui zero
+- inversabil
+- element neutru la înmulțire
+= 2 · 3 = 0.
+# Integrarea prin părți
+@cuvinte integrare prin părți, primitivă, ln x, x e^x, x sin x, formula de integrare prin părți, alegerea funcțiilor f și g, integrală definită
+## Pe scurt
+Integrarea prin părți transformă integrala unui produs: ∫f·g′ = f·g − ∫f′·g. Se folosește la polinom înmulțit cu exponențială, sinus sau cosinus și la funcții cu logaritm. Se alege f funcția care se simplifică prin derivare.
+## Definiții
+Formula vine din derivata produsului: (f·g)′ = f′·g + f·g′.
+## Formule
+Nedefinită: ∫f(x)g′(x)dx = f(x)g(x) − ∫f′(x)g(x)dx
+Definită: ∫ de la a la b din f·g′ = f·g luat între a și b − ∫ de la a la b din f′·g
+## Exemplu rezolvat
+∫x·cos x dx: f = x, g′ = cos x, deci f′ = 1, g = sin x.
+Rezultă x·sin x − ∫sin x dx = x·sin x + cos x + C.
+## Greșeli frecvente
+Pentru x·ln x se alege f = ln x, nu f = x, fiindcă ln x se simplifică prin derivare.
+Nu uita limitele și la termenul f·g.
+## Întrebări
+? La ∫x·eˣ dx, ce alegi ca f?
++ x
+- eˣ
+- 1
+= Derivata lui este 1.
+? Cât este ∫ln x dx?
++ x·ln x − x + C
+- 1/x + C
+- ln x + C
+= Se ia f = ln x și g′ = 1.
+? De unde vine formula?
++ din derivata produsului
+- din derivata sumei
+- din teorema lui Pitagora
+= Se integrează ambele părți.
+? De câte ori aplici metoda la ∫x²·eˣ dx?
++ de două ori
+- o dată
+- niciodată
+= Gradul scade cu 1 la fiecare pas.
+? Cât este ∫ de la 0 la 1 din x·eˣ dx?
++ 1
+- e
+- 0
+= (x − 1)eˣ între 0 și 1 dă 0 + 1.
