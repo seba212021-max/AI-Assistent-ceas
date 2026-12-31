@@ -1,0 +1,82 @@
+@materie Limba engleză
+@clasa X
+@capitol Grammar and writing
+# Modals of deduction: must be, might have, can't have
+@cuvinte modal verbs, deduction, must be, might, may, could, can't be, must have, can't have, should have, probabilitate, deducție
+## Pe scurt
+„Must be” arată că ești aproape sigur că da, „can't be” că nu, iar „may/might/could be” că este posibil. Pentru trecut: must have, can't have, might have + participiul trecut.
+## Definiții
+He must be at home: lumina este aprinsă, deci sunt sigur.
+She can't have left: mașina ei este aici.
+You should have called: trebuia să suni, dar nu ai făcut-o.
+## Exemplu rezolvat
+The ground is wet. It ___ (rain) last night.
+It must have rained last night.
+## Greșeli frecvente
+Opusul lui „must be” la deducție este „can't be”, nu „mustn't be”.
+După „must have” urmează forma a treia: must have gone, nu must have went.
+## Întrebări
+? The lights are off. They ___ be at home.
++ can't
+- must
+- should
+= Dovada arată că nu.
+? He ___ forgotten; he never forgets!
++ can't have
+- must have
+- should
+= Sunt sigur că nu.
+? You ___ told me earlier!
++ should have
+- must
+- can't
+= Este un reproș.
+? She may be ill înseamnă
++ poate e bolnavă
+- sigur e bolnavă
+- nu e bolnavă
+= Arată posibilitate.
+? must have + ?
++ forma a treia a verbului
+- infinitivul lung
+- forma în -ing, mereu
+= must have seen.
+# For and against essay: structură și conectori
+@cuvinte for and against essay, eseu pro și contra, structure, linking words, on the one hand, however, in conclusion, paragraph, topic sentence, bac engleză
+## Pe scurt
+Eseul „for and against” prezintă ambele părți în mod echilibrat. Are patru paragrafe: introducere, argumente pro, argumente contra, concluzie. Părerea ta apare doar la sfârșit.
+## Definiții
+Topic sentence este prima propoziție a paragrafului și spune ideea lui.
+Conectori: firstly, moreover, on the other hand, however, for example, in conclusion.
+## Exemplu rezolvat
+Tema: school uniforms. Pro: One advantage of uniforms is that students feel equal. Contra: On the other hand, they limit self-expression.
+Concluzie: All things considered, I believe uniforms are useful if they are comfortable.
+## Greșeli frecvente
+Nu folosi forme scurte (don't, it's) într-un eseu formal.
+Nu începe fiecare propoziție cu „I think”.
+## Întrebări
+? Unde îți spui părerea?
++ în concluzie
+- în primul rând al fiecărui paragraf
+- nicăieri
+= Restul este echilibrat.
+? Ce conector arată contrast?
++ however
+- moreover
+- firstly
+= „Moreover” adaugă.
+? Câte paragrafe are, de obicei?
++ patru
+- unul
+- zece
+= Introducere, pro, contra, concluzie.
+? Ce este topic sentence?
++ ideea principală a paragrafului
+- titlul
+- semnătura
+= Stă la început.
+? Care este potrivit într-un eseu formal?
++ do not
+- don't
+- gonna
+= Fără forme scurte.

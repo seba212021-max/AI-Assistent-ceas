@@ -1,0 +1,46 @@
+@materie Chimie
+@clasa VIII
+@capitol Substanțe cu importanță practică
+# Acidul sulfuric, acidul clorhidric, soda caustică și varul
+@cuvinte acid sulfuric, acid clorhidric, hidroxid de sodiu, sodă caustică, var nestins, var stins, oxid de calciu, hidroxid de calciu, neutralizare, sare de bucătărie, bicarbonat, clorură de sodiu
+## Pe scurt
+Acidul sulfuric, H₂SO₄, este în bateriile auto; acidul clorhidric, HCl, este în stomac. Soda caustică, NaOH, desfundă țevi. Varul nestins, CaO, reacționează cu apa și dă var stins, Ca(OH)₂, cu multă căldură. Toate pot arde pielea.
+## Definiții
+Neutralizarea este reacția dintre un acid și o bază, cu formare de sare și apă.
+Substanța corozivă distruge pielea și materialele.
+## Formule
+HCl + NaOH → NaCl + H₂O
+CaO + H₂O → Ca(OH)₂
+Ca(OH)₂ + CO₂ → CaCO₃ + H₂O
+## Exemplu rezolvat
+De ce se întărește tencuiala cu var?
+Varul stins absoarbe CO₂ din aer și devine piatră de var, CaCO₃.
+## Greșeli frecvente
+La diluare se toarnă acidul în apă, încet, niciodată apa în acid.
+Nu amesteca înălbitor cu acid: iese clor, un gaz toxic.
+## Întrebări
+? Ce acid este în stomac?
++ clorhidric
+- sulfuric
+- azotic
+= Ajută digestia.
+? Ce rezultă din acid și bază?
++ sare și apă
+- oxigen
+- metal
+= Este neutralizarea.
+? Ce se toarnă în ce, la diluarea acidului?
++ acidul în apă
+- apa în acid
+- nu contează
+= Altfel stropește.
+? Ce este varul stins?
++ Ca(OH)₂
+- CaO
+- CaCO₃
+= CaO este varul nestins.
+? Ce formează apa de var cu CO₂?
++ carbonat de calciu
+- oxigen
+- sodă
+= Se tulbură.

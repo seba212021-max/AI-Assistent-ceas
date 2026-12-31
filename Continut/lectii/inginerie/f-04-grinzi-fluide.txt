@@ -1,0 +1,86 @@
+@materie Inginerie
+@clasa Facultate
+@capitol Mecanică și fluide
+# Diagrame de forțe: reacțiuni și moment încovoietor
+@cuvinte grindă, reacțiuni, moment încovoietor, forță tăietoare, echilibru, reazem, static determinat, diagramă, rezistența materialelor
+## Pe scurt
+Pentru o grindă rezemată la capete, reacțiunile se află din echilibru: suma forțelor este zero și suma momentelor este zero. Momentul încovoietor arată unde grinda este cel mai mult îndoită. Cu o forță la mijloc, maximul este la mijloc.
+## Definiții
+Reazemul simplu împiedică deplasarea pe verticală; încastrarea oprește și rotirea.
+Momentul încovoietor este suma momentelor forțelor aflate de o parte a secțiunii.
+## Formule
+Forță P la mijloc, deschidere L: reacțiuni P/2; M maxim = P·L/4
+Încărcare uniformă q: reacțiuni qL/2; M maxim = q·L²/8
+## Exemplu rezolvat
+O grindă de 4 m are la mijloc 10 kN.
+Reacțiuni: 5 kN fiecare. M maxim = 10 · 4 / 4 = 10 kN·m.
+## Greșeli frecvente
+Unitatea momentului este N·m, dar nu este energie.
+Un calcul de clasă nu înlocuiește proiectul unui inginer: contează și greutatea proprie, săgeata și coeficienții de siguranță.
+## Întrebări
+? Ce condiții dau reacțiunile?
++ echilibrul forțelor și al momentelor
+- culoarea
+- temperatura
+= Grinda stă pe loc.
+? Unde este maxim momentul, la forță în mijloc?
++ la mijloc
+- la capete
+- nicăieri
+= În reazemele simple este zero.
+? Reacțiunile pentru 12 kN la mijloc sunt
++ 6 kN
+- 12 kN
+- 3 kN
+= Se împart egal.
+? Ce oprește încastrarea?
++ deplasarea și rotirea
+- numai rotirea
+- nimic
+= De aceea are și moment.
+? M maxim pentru q = 2 kN/m și L = 4 m este
++ 4 kN·m
+- 8 kN·m
+- 2 kN·m
+= 2 · 16 / 8.
+# Numărul lui Reynolds: curgere laminară și turbulentă
+@cuvinte Reynolds, curgere laminară, curgere turbulentă, vâscozitate, conductă, viteză, debit, pierderi de sarcină, mecanica fluidelor
+## Pe scurt
+Numărul lui Reynolds compară inerția fluidului cu vâscozitatea lui: Re = ρ·v·D/μ. În conducte, sub circa 2.300 curgerea este laminară, în straturi; peste circa 4.000 este turbulentă, cu vârtejuri.
+## Definiții
+Vâscozitatea este rezistența fluidului la curgere: mierea este mai vâscoasă decât apa.
+Curgerea laminară are straturi care nu se amestecă; cea turbulentă are vârtejuri.
+## Formule
+Re = ρ·v·D/μ
+## Exemplu rezolvat
+Apă (ρ = 1000 kg/m³, μ = 0,001 Pa·s) la 0,5 m/s într-o țeavă de 0,02 m.
+Re = 1000 · 0,5 · 0,02 / 0,001 = 10.000: curgere turbulentă.
+## Greșeli frecvente
+Re nu are unitate de măsură.
+Între 2.300 și 4.000 este o zonă de trecere, nu o limită exactă.
+## Întrebări
+? Ce este Re = 1000 într-o conductă?
++ laminară
+- turbulentă
+- supersonică
+= Sub 2.300.
+? Ce se întâmplă cu Re dacă viteza se dublează?
++ se dublează
+- se înjumătățește
+- rămâne la fel
+= Este direct proporțional.
+? Ce unitate are Re?
++ niciuna
+- pascal
+- metru
+= Unitățile se simplifică.
+? Care fluid este mai vâscos?
++ mierea
+- apa
+- aerul
+= Curge greu.
+? Ce apare la curgerea turbulentă?
++ vârtejuri
+- straturi ordonate
+- gheață
+= Fluidul se amestecă.

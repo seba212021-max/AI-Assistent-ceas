@@ -1,0 +1,46 @@
+@materie Matematică
+@clasa XII
+@capitol Polinoame
+# Polinoame: împărțire, schema lui Horner, rădăcini multiple
+@cuvinte polinom, Horner, împărțirea polinoamelor, rest, teorema restului, Bézout, rădăcină multiplă, ireductibil, descompunere, Viète gradul 3
+## Pe scurt
+La împărțirea prin X − a restul este f(a). Dacă f(a) = 0, X − a divide polinomul. Schema lui Horner dă repede câtul și restul. O rădăcină este multiplă dacă anulează și derivata.
+## Definiții
+Teorema împărțirii cu rest: f = g·q + r, cu gradul lui r mai mic decât al lui g.
+Teorema lui Bézout: X − a divide f exact când f(a) = 0.
+Polinom ireductibil: nu se poate scrie ca produs de polinoame de grad mai mic. Peste C sunt doar cele de gradul 1.
+## Formule
+Viète, gradul 3: x₁+x₂+x₃ = −b/a; x₁x₂+x₁x₃+x₂x₃ = c/a; x₁x₂x₃ = −d/a
+## Exemplu rezolvat
+Împărțim X³ − 4X² + X + 6 la X − 2, cu Horner: 1, −4, 1, 6.
+1; −4 + 2·1 = −2; 1 + 2·(−2) = −3; 6 + 2·(−3) = 0. Câtul X² − 2X − 3, restul 0.
+Rădăcinile: 2, 3 și −1.
+## Greșeli frecvente
+La Horner pui 0 pentru coeficienții lipsă.
+La împărțirea prin X + 3, a = −3.
+## Întrebări
+? Restul împărțirii lui X² + 1 la X − 2 este
++ 5
+- 3
+- 0
+= f(2) = 5.
+? Când divide X − a pe f?
++ când f(a) = 0
+- când f(0) = a
+- mereu
+= Este teorema lui Bézout.
+? Suma rădăcinilor lui X³ − 6X² + 11X − 6 este
++ 6
+- −6
+- 11
+= −b/a = 6.
+? Ce arată f(a) = 0 și f′(a) = 0?
++ a este rădăcină multiplă
+- a nu este rădăcină
+- f este constant
+= Are ordin cel puțin 2.
+? Ce grad au polinoamele ireductibile peste C?
++ 1
+- 2
+- orice
+= Orice polinom complex are rădăcini.

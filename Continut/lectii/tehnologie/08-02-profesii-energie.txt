@@ -1,0 +1,43 @@
+@materie Educație tehnologică
+@clasa VIII
+@capitol Tehnologie și cariere
+# Cum alegi o meserie: interese, calități, drumul prin școală
+@cuvinte orientare profesională, meserie, carieră, liceu, școală profesională, facultate, CV, interviu, competențe, interese, piața muncii, scrisoare de intenție
+## Pe scurt
+Alegerea unei meserii pornește de la trei întrebări: ce îmi place, ce fac bine și ce se caută. După clasa a VIII-a poți merge la liceu teoretic, vocațional sau tehnologic, ori la învățământ profesional. Alegerea se poate schimba mai târziu.
+## Definiții
+Competența este ceea ce știi să faci practic.
+CV-ul este o prezentare scurtă: date de contact, studii, experiență, competențe.
+Interviul este discuția dintre candidat și angajator.
+## Exemplu rezolvat
+Un elev căruia îi place să repare lucruri și este bun la fizică poate privi spre mecatronică, electronică sau inginerie.
+Pasul următor: vorbește cu cineva care are meseria și vede un loc de muncă adevărat.
+## Greșeli frecvente
+Nu alege doar după ce aleg prietenii sau după salariu.
+În CV nu scrii lucruri neadevărate și nici CNP-ul.
+## Întrebări
+? Ce conține un CV?
++ studii, experiență, competențe
+- secrete de familie
+- note la purtare din grădiniță
+= Este scurt, de 1-2 pagini.
+? Care sunt întrebările utile?
++ ce îmi place, ce fac bine, ce se caută
+- ce face vecinul
+- ce culoare are uniforma
+= Toate trei contează.
+? Ce date nu pui în CV?
++ CNP-ul
+- numele
+- studiile
+= Îți protejezi identitatea.
+? Ce este o competență?
++ ceva ce știi să faci
+- o diplomă fără conținut
+- un salariu
+= Se dovedește în practică.
+? Alegerea de la 14 ani este definitivă?
++ nu
+- da
+- numai la liceu
+= Există treceri și cursuri mai târziu.

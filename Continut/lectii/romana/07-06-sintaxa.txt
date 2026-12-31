@@ -1,0 +1,43 @@
+@materie Limba și literatura română
+@clasa VII
+@capitol Limba română
+# Predicatul verbal și nominal; acordul cu subiectul
+@cuvinte predicat verbal, predicat nominal, verb copulativ, nume predicativ, acord, subiect multiplu, a fi, a deveni, sintaxă
+## Pe scurt
+Predicatul verbal arată ce face subiectul: „Copilul citește”. Predicatul nominal arată ce sau cum este: „Copilul este harnic”, din verb copulativ și nume predicativ. Predicatul se acordă cu subiectul în număr și persoană.
+## Definiții
+Verbe copulative: a fi, a deveni, a ajunge, a ieși, a părea, a însemna, a rămâne, a se face.
+Numele predicativ spune ce, cum sau al cui este subiectul.
+Subiectul multiplu cere, de obicei, predicat la plural: „Ana și Ion vin”.
+## Exemplu rezolvat
+„A fi” este copulativ în „Maria este elevă”, dar nu în „Maria este la școală”.
+În a doua înseamnă „se află”, deci este predicat verbal.
+## Greșeli frecvente
+„Majoritatea elevilor a venit” și „au venit” sunt acceptate amândouă.
+Greșit: „Se vinde mere”. Corect: „Se vând mere”.
+## Întrebări
+? Ce predicat are „Cerul este senin”?
++ nominal
+- verbal
+- niciunul
+= „este” leagă însușirea de subiect.
+? Ce este „senin” în propoziția de mai sus?
++ nume predicativ
+- atribut
+- complement
+= Spune cum este cerul.
+? Alege forma corectă:
++ Se vând pere.
+- Se vinde pere.
+- Se vinzi pere.
+= Predicatul se acordă cu „pere”.
+? În „Cartea este pe masă”, predicatul este
++ verbal
+- nominal
+- lipsește
+= „este” înseamnă „se află”.
+? Care verb poate fi copulativ?
++ a deveni
+- a alerga
+- a citi
+= A deveni medic.

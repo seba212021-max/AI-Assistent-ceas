@@ -1,0 +1,43 @@
+@materie Medicină
+@clasa Facultate
+@capitol Fiziologie și anatomie
+# Ciclul cardiac și electrocardiograma
+@cuvinte ciclu cardiac, sistolă, diastolă, electrocardiogramă, EKG, ECG, nodul sinoatrial, unda P, complexul QRS, unda T, debit cardiac, frecvență cardiacă
+## Pe scurt
+Inima se contractă (sistolă) și se relaxează (diastolă). Impulsul pornește din nodul sinoatrial, trece prin nodul atrioventricular și ajunge la ventricule. Electrocardiograma înregistrează această activitate electrică.
+## Definiții
+Unda P arată depolarizarea atriilor; complexul QRS, a ventriculelor; unda T, repolarizarea ventriculelor.
+Debitul cardiac este volumul de sânge pompat într-un minut.
+## Formule
+Debit cardiac = frecvență · volum-bătaie
+## Exemplu rezolvat
+La 70 de bătăi pe minut și 70 ml pe bătaie: 70 · 70 = 4.900 ml, adică aproape 5 litri pe minut.
+## Greșeli frecvente
+O electrocardiogramă normală nu exclude orice boală de inimă.
+Durerea în piept apărută brusc este urgență: suni la 112, nu aștepți o interpretare.
+## Întrebări
+? De unde pornește impulsul inimii?
++ din nodul sinoatrial
+- din creier
+- din aortă
+= Este „stimulatorul” natural.
+? Ce arată unda P?
++ depolarizarea atriilor
+- relaxarea ventriculelor
+- tensiunea
+= Este prima undă.
+? Cum se numește contracția?
++ sistolă
+- diastolă
+- apnee
+= Relaxarea este diastola.
+? Debitul la 60 bătăi și 80 ml este
++ 4,8 l/min
+- 140 ml/min
+- 48 l/min
+= 60 · 80 = 4.800 ml.
+? Ce înregistrează EKG?
++ activitatea electrică a inimii
+- zgomotele inimii
+- grăsimea din sânge
+= Se pun electrozi pe piele.

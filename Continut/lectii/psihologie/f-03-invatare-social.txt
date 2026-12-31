@@ -1,0 +1,83 @@
+@materie Psihologie
+@clasa Facultate
+@capitol Învățare și comportament social
+# Condiționarea clasică și operantă
+@cuvinte condiționare, Pavlov, Skinner, câinele lui Pavlov, reflex condiționat, întărire, recompensă, pedeapsă, stimul, behaviorism, stingere, Bandura, învățare prin imitație
+## Pe scurt
+Condiționarea clasică (Pavlov) leagă un semnal neutru de un stimul: câinele salivează la clopoțel. Condiționarea operantă (Skinner) leagă comportamentul de urmări: ce este răsplătit se repetă. Bandura a arătat că învățăm și privindu-i pe alții.
+## Definiții
+Întărirea pozitivă adaugă ceva plăcut; întărirea negativă scoate ceva neplăcut. Amândouă cresc comportamentul.
+Pedeapsa scade comportamentul.
+Stingerea este slăbirea răspunsului când semnalul nu mai este urmat de stimul sau de recompensă.
+## Exemplu rezolvat
+Pui centura ca să se oprească semnalul sonor al mașinii. Ce este?
+Întărire negativă: sunetul neplăcut dispare, deci vei pune centura și data viitoare.
+## Greșeli frecvente
+Întărirea negativă nu este pedeapsă.
+Pedeapsa nu arată ce trebuie făcut în loc.
+## Întrebări
+? Cine a lucrat cu câini și clopoțel?
++ Pavlov
+- Freud
+- Piaget
+= A studiat digestia.
+? Ce face întărirea pozitivă?
++ crește comportamentul
+- îl oprește
+- nu are efect
+= Adaugă o recompensă.
+? Cine a studiat condiționarea operantă?
++ Skinner
+- Jung
+- Maslow
+= Cu șobolani și porumbei.
+? Ce este stingerea?
++ slăbirea unui răspuns învățat
+- uitarea limbii
+- o emoție
+= Apare când lipsește întărirea.
+? Ce a arătat Bandura?
++ învățăm prin observare
+- visele se interpretează
+- temperamentul e fix
+= Experimentul cu păpușa Bobo.
+# Conformismul și obediența: Asch și Milgram
+@cuvinte conformism, obediență, Asch, Milgram, Zimbardo, psihologie socială, presiunea grupului, autoritate, efectul martorului, experiment, etică
+## Pe scurt
+Asch a arătat că oamenii pot da un răspuns vădit greșit ca să fie ca grupul. Milgram a arătat că mulți se supun unei autorități, chiar când cred că fac rău cuiva. Efectul martorului: cu cât sunt mai mulți martori, cu atât fiecare ajută mai greu.
+## Definiții
+Conformismul este schimbarea comportamentului sub presiunea grupului.
+Obediența este supunerea la ordinul unei autorități.
+Efectul martorului se explică prin împărțirea răspunderii.
+## Exemplu rezolvat
+La Milgram, 65% dintre participanții din varianta de bază au mers până la tensiunea maximă. Șocurile erau false, dar ei nu știau.
+Azi experimentul nu ar mai fi aprobat în aceeași formă, din motive etice.
+## Greșeli frecvente
+Rezultatele nu arată că oamenii sunt răi, ci că situația contează mult.
+Dacă ești în pericol, cere ajutor unui om anume: „Tu, cu geaca roșie, sună la 112!”.
+## Întrebări
+? Ce a studiat Asch?
++ conformismul
+- memoria
+- visele
+= Cu linii de lungimi diferite.
+? Ce a studiat Milgram?
++ obediența față de autoritate
+- inteligența
+- somnul
+= În anii 1960.
+? Ce este efectul martorului?
++ mai mulți martori, mai puțin ajutor
+- mai mulți martori, mai mult ajutor
+- o iluzie optică
+= Răspunderea se împarte.
+? Cum ceri eficient ajutor în mulțime?
++ te adresezi unei persoane anume
+- strigi în general
+- aștepți
+= Răspunderea nu mai este împărțită.
+? Șocurile din experiment erau
++ false
+- adevărate
+- mortale
+= Victima era actor.

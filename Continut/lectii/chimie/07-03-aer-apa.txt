@@ -1,0 +1,43 @@
+@materie Chimie
+@clasa VII
+@capitol Substanțe din jurul nostru
+# Aerul și apa: compoziție, proprietăți, puritate
+@cuvinte aer, apă, compoziția aerului, oxigen, azot, argon, dioxid de carbon, apă distilată, apă potabilă, apă dură, circuitul apei, filtrare, clor
+## Pe scurt
+Aerul uscat are circa 78% azot, 21% oxigen, 0,9% argon și 0,04% dioxid de carbon. Apa pură, H₂O, fierbe la 100 °C și îngheață la 0 °C, la presiune normală. Apa potabilă conține și săruri dizolvate, în cantități mici.
+## Definiții
+Aerul este un amestec omogen; apa este o substanță compusă.
+Apa distilată nu are săruri; se folosește la laborator și la baterii.
+Apa dură conține săruri de calciu și magneziu; lasă depuneri în ceainic.
+## Exemplu rezolvat
+De ce plutește gheața?
+Apa se dilată când îngheață, deci gheața are densitatea mai mică (0,917 g/cm³) decât apa lichidă.
+## Greșeli frecvente
+Oxigenul nu arde; el întreține arderea.
+Apa limpede nu este neapărat potabilă: microbii nu se văd.
+## Întrebări
+? Ce gaz este cel mai mult în aer?
++ azotul
+- oxigenul
+- dioxidul de carbon
+= Circa 78%.
+? Cât oxigen are aerul?
++ circa 21%
+- circa 50%
+- circa 1%
+= Restul este mai ales azot.
+? Ce produce depunerile din ceainic?
++ apa dură
+- apa distilată
+- oxigenul
+= Săruri de calciu și magneziu.
+? Aerul este
++ un amestec
+- un element
+- o substanță compusă
+= Gazele nu sunt combinate.
+? De ce plutește gheața?
++ are densitate mai mică
+- e mai caldă
+- conține aer, mereu
+= Apa se dilată la îngheț.

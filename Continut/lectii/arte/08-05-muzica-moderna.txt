@@ -1,0 +1,43 @@
+@materie Muzică
+@clasa VIII
+@capitol Muzica secolului XX
+# George Enescu, jazzul și muzica electronică
+@cuvinte George Enescu, Rapsodia română, Œdipe, jazz, blues, Louis Armstrong, rock, muzică electronică, sintetizator, secolul XX, festivalul Enescu, improvizație
+## Pe scurt
+George Enescu (1881-1955) este cel mai cunoscut compozitor român: a scris cele două Rapsodii române și opera „Œdipe”. Jazzul s-a născut la New Orleans, din muzica afro-americanilor, și are improvizație. Muzica electronică folosește sunete produse de aparate.
+## Definiții
+Improvizația este muzica inventată pe loc.
+Rapsodia este o piesă liberă, inspirată din melodii populare.
+Sintetizatorul este un instrument care produce sunete electronic.
+## Exemplu rezolvat
+Cum recunoști jazzul?
+Prin ritm sincopat, dialog între instrumente și solo-uri improvizate.
+## Greșeli frecvente
+Enescu a fost și violonist, pianist, dirijor și profesor; l-a avut elev pe Yehudi Menuhin.
+„Balada” pentru vioară, foarte cunoscută, este de Ciprian Porumbescu, nu de Enescu.
+## Întrebări
+? Cine a compus Rapsodiile române?
++ George Enescu
+- Ciprian Porumbescu
+- Mozart
+= În 1901-1902.
+? Unde s-a născut jazzul?
++ la New Orleans
+- la Viena
+- la București
+= La începutul secolului XX.
+? Ce este improvizația?
++ muzică inventată pe loc
+- o notă lungă
+- un instrument
+= Este esențială în jazz.
+? Cine a compus „Balada” pentru vioară și orchestră?
++ Ciprian Porumbescu
+- George Enescu
+- Bach
+= În 1880.
+? Ce operă a scris Enescu?
++ „Œdipe”
+- „Aida”
+- „Carmen”
+= Premiera a fost la Paris, în 1936.

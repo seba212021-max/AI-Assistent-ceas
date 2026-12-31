@@ -1,0 +1,86 @@
+@materie Matematică
+@clasa Facultate
+@capitol Matematică pentru anul I
+# Transformări liniare: nucleu, imagine, rang
+@cuvinte transformare liniară, aplicație liniară, nucleu, imagine, rang, defect, teorema rangului, matrice asociată, izomorfism, spațiu vectorial
+## Pe scurt
+O transformare liniară păstrează suma și înmulțirea cu scalari: T(au + bv) = aT(u) + bT(v). Nucleul conține vectorii trimiși în 0, imaginea conține rezultatele. Dimensiunile lor adunate dau dimensiunea spațiului de plecare.
+## Definiții
+Nucleul: Ker T = vectorii v cu T(v) = 0.
+Rangul este dimensiunea imaginii.
+T este injectivă exact când nucleul conține doar vectorul 0.
+## Formule
+Teorema rangului: dim Ker T + dim Im T = dim V
+## Exemplu rezolvat
+T(x, y, z) = (x + y, y + z), din R³ în R².
+Nucleul: y = −x, z = x, adică multiplii lui (1, −1, 1), dimensiune 1. Rangul: 3 − 1 = 2, deci T este surjectivă.
+## Greșeli frecvente
+f(x) = 2x + 1 nu este liniară în sensul algebrei: f(0) nu este 0.
+Matricea depinde de bazele alese; rangul nu.
+## Întrebări
+? Ce este nucleul?
++ vectorii trimiși în 0
+- toate rezultatele
+- baza spațiului
+= Este un subspațiu.
+? dim V = 5, rangul 3. Cât este dim Ker T?
++ 2
+- 3
+- 8
+= 5 − 3.
+? Care este liniară?
++ T(x) = 3x
+- T(x) = x + 1
+- T(x) = x²
+= Păstrează suma.
+? Când este T injectivă?
++ când nucleul este {0}
+- când rangul e 0
+- mereu
+= Atunci vectori diferiți au imagini diferite.
+? De ce depinde matricea lui T?
++ de baze
+- de culoare
+- de rang
+= Altă bază, altă matrice.
+# Integrale duble și schimbarea în coordonate polare
+@cuvinte integrală dublă, integrale multiple, Fubini, coordonate polare, jacobian, arie, volum, domeniu de integrare
+## Pe scurt
+Integrala dublă adună valorile unei funcții pe o suprafață; pentru f ≥ 0 este volumul de sub grafic. Se calculează prin două integrale simple, una după alta. Pe discuri se folosesc coordonatele polare, cu factorul r.
+## Definiții
+Teorema lui Fubini permite calculul ca integrale succesive, în orice ordine, pentru funcții continue pe dreptunghi.
+Jacobianul arată cum se schimbă aria la schimbarea variabilelor; la polare este r.
+## Formule
+x = r·cos θ, y = r·sin θ, dx dy = r dr dθ
+## Exemplu rezolvat
+Aria discului de rază R: ∫ de la 0 la 2π, ∫ de la 0 la R din r dr dθ.
+= 2π · R²/2 = πR².
+## Greșeli frecvente
+Factorul r se uită des.
+Pe domenii care nu sunt dreptunghiuri, limitele din interior depind de cealaltă variabilă.
+## Întrebări
+? Ce reprezintă integrala dublă din 1 pe un domeniu?
++ aria domeniului
+- volumul unei sfere
+- perimetrul
+= Se adună bucățele de arie.
+? Cât este jacobianul în polare?
++ r
+- 1/r
+- θ
+= dx dy = r dr dθ.
+? Ce permite teorema lui Fubini?
++ integrarea pe rând
+- derivarea produsului
+- ridicarea la putere
+= Transformă dubla în două simple.
+? Când sunt utile coordonatele polare?
++ la domenii circulare
+- la triunghiuri
+- niciodată
+= Limitele devin constante.
+? Cât este ∫∫ xy pe [0,1]×[0,2]?
++ 1
+- 2
+- 0,5
+= (1/2)·(4/2) = 1.

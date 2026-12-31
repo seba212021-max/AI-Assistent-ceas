@@ -1,0 +1,43 @@
+@materie Geografie
+@clasa VI
+@capitol Europa
+# Relieful Europei: munți, câmpii, vulcani
+@cuvinte relieful Europei, Alpi, Carpați, Pirinei, Munții Scandinaviei, Ural, Câmpia Europei de Est, Câmpia Germano-Polonă, Mont Blanc, Elbrus, Etna, Vezuviu, fiorduri
+## Pe scurt
+Europa are munți tineri în sud (Alpi, Carpați, Pirinei, Apenini, Balcani), munți vechi în nord (Scandinaviei) și câmpii întinse în est și centru. Vulcani activi sunt Etna, Vezuviu, Stromboli și cei din Islanda.
+## Definiții
+Munții tineri sunt înalți și ascuțiți; cei vechi sunt tociți de eroziune.
+Fiordul este o vale săpată de ghețar și acoperită de mare, ca în Norvegia.
+Limita dintre Europa și Asia trece prin Munții Ural și Caucaz.
+## Exemplu rezolvat
+Care este cel mai înalt vârf al Europei?
+Depinde de limită: Elbrus (5.642 m), dacă Caucazul se socotește în Europa; altfel Mont Blanc (circa 4.806 m).
+## Greșeli frecvente
+Vezuviul este lângă Napoli, Etna este în Sicilia.
+Câmpia Europei de Est este cea mai mare din Europa.
+## Întrebări
+? Unde se găsesc fiorduri?
++ în Norvegia
+- în Ungaria
+- în Spania
+= Sunt făcute de ghețari.
+? Ce munți despart Franța de Spania?
++ Pirineii
+- Alpii
+- Carpații
+= Între cele două țări este și Andorra.
+? Unde este vulcanul Etna?
++ în Sicilia
+- în Grecia
+- în Islanda
+= Este cel mai înalt vulcan activ din Europa.
+? Care munți sunt vechi?
++ Munții Scandinaviei
+- Alpii
+- Carpații
+= Sunt tociți.
+? Ce munți sunt la limita cu Asia?
++ Ural
+- Pirinei
+- Apenini
+= Împreună cu Caucazul.

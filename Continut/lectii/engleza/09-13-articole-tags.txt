@@ -1,0 +1,83 @@
+@materie Limba engleză
+@clasa IX
+@capitol Grammar
+# Articles: a, an, the și zero article
+@cuvinte a, an, the, articol nehotărât, articol hotărât, zero article, countable, uncountable, geographical names, articole în engleză
+## Pe scurt
+Folosești „a/an” la prima menționare și la meserii: She is a doctor. „The” arată un lucru cunoscut sau unic: the Sun. Fără articol: plural și nenumărabile în general (Dogs are friendly), majoritatea țărilor, mese, sporturi.
+## Definiții
+„An” se pune înaintea unui sunet de vocală: an apple, an hour; dar a university.
+Cu „the”: râuri, mări, munți ca lanț, țări la plural: the Danube, the Black Sea, the Alps, the USA.
+Fără „the”: Romania, Lake Como, Mount Everest, have breakfast, play tennis.
+## Exemplu rezolvat
+I saw a cat in the garden. The cat was black.
+Prima oară „a cat”, apoi „the cat”, fiindcă știm despre care este vorba.
+## Greșeli frecvente
+Greșit: „The life is beautiful”. Corect: „Life is beautiful”.
+Greșit: „I am student”. Corect: „I am a student”.
+## Întrebări
+? Alege: ___ hour ago
++ an
+- a
+- the
+= „h” nu se aude.
+? Alege: She is ___ engineer.
++ an
+- a
+- –
+= Meserie și sunet de vocală.
+? Care este corect?
++ the Danube
+- Danube the
+- a Danube
+= Râurile au „the”.
+? Alege: I play ___ football.
++ fără articol
+- the
+- a
+= La sporturi nu se pune.
+? Alege: He goes to ___ university in Cluj.
++ a
+- an
+- fără articol
+= Se pronunță „iu”, nu vocală.
+# Question tags și wish
+@cuvinte question tags, isn't it, don't you, wish, if only, dorințe, regrete, past perfect, intrebări disjunctive, engleză
+## Pe scurt
+Question tag este întrebarea scurtă de la sfârșit: propoziție afirmativă, tag negativ și invers. „Wish” cu past simple arată o dorință despre prezent; cu past perfect, un regret despre trecut.
+## Definiții
+Tag-ul folosește auxiliarul propoziției: You like tea, don't you? She can't swim, can she?
+I wish I had more time = mi-aș dori să am mai mult timp.
+I wish I had studied = îmi pare rău că nu am învățat.
+## Exemplu rezolvat
+„I'm late, ___?”
+Forma folosită este „aren't I?”: I'm late, aren't I?
+## Greșeli frecvente
+După „Let's” tag-ul este „shall we?”.
+„I wish I would” nu se folosește despre propria acțiune; spui „I wish I could”.
+## Întrebări
+? You are tired, ___?
++ aren't you
+- are you
+- don't you
+= Afirmativ, deci tag negativ.
+? She doesn't smoke, ___?
++ does she
+- doesn't she
+- is she
+= Negativ, deci tag afirmativ.
+? I wish I ___ taller.
++ were
+- am
+- will be
+= Past simple pentru prezent.
+? I wish I ___ that yesterday.
++ hadn't said
+- don't say
+- won't say
+= Regret despre trecut.
+? Let's go, ___?
++ shall we
+- don't we
+- will I
+= Este forma fixă.

@@ -1,0 +1,83 @@
+@materie Drept
+@clasa Facultate
+@capitol Noțiuni de bază
+# Constituția și controlul constituționalității
+@cuvinte drept constituțional, Constituție, Curtea Constituțională, CCR, excepție de neconstituționalitate, separația puterilor, drepturi fundamentale, revizuire, referendum, supremația Constituției
+## Pe scurt
+Constituția este legea supremă: orice lege trebuie să o respecte. Curtea Constituțională verifică legile înainte de promulgare, dacă este sesizată, sau după, prin excepția de neconstituționalitate ridicată într-un proces. Are 9 judecători, cu mandat de 9 ani.
+## Definiții
+Excepția de neconstituționalitate este cererea făcută într-un proces ca o lege aplicabilă cauzei să fie verificată de CCR.
+Revizuirea Constituției se face cu majoritate de două treimi în fiecare Cameră și referendum.
+Drepturile fundamentale pot fi restrânse doar prin lege, proporțional și pentru motive precise.
+## Exemplu rezolvat
+Cine numește judecătorii CCR?
+Trei Camera Deputaților, trei Senatul, trei Președintele României.
+## Greșeli frecvente
+CCR nu judecă vinovăția unei persoane.
+Un om obișnuit nu merge direct la CCR; ridică excepția în fața instanței.
+## Întrebări
+? Câți judecători are CCR?
++ 9
+- 5
+- 15
+= Câte trei de fiecare autoritate.
+? Cât durează mandatul?
++ 9 ani
+- 5 ani
+- pe viață
+= Nu poate fi prelungit.
+? Cine poate ridica excepția într-un proces?
++ părțile sau instanța
+- doar presa
+- doar primarul
+= Și procurorul, unde participă.
+? Ce este necesar la final pentru revizuire?
++ un referendum
+- o lege simplă
+- o hotărâre de guvern
+= Poporul aprobă.
+? Ce este Constituția?
++ legea supremă
+- un regulament
+- un contract
+= Celelalte legi i se supun.
+# Proprietatea, posesia și răspunderea civilă
+@cuvinte proprietate, posesie, uzucapiune, răspundere civilă delictuală, prejudiciu, faptă ilicită, vinovăție, legătură de cauzalitate, despăgubiri, drepturi reale, uzufruct
+## Pe scurt
+Proprietatea dă dreptul de a folosi, de a lua foloasele și de a dispune de un bun. Posesia este stăpânirea de fapt. Cine provoacă altuia o pagubă, prin faptă ilicită și cu vinovăție, trebuie să o repare.
+## Definiții
+Atributele proprietății: posesia, folosința și dispoziția.
+Uzufructul este dreptul de a folosi bunul altuia și de a-i lua fructele.
+Condițiile răspunderii delictuale: faptă ilicită, prejudiciu, legătură de cauzalitate, vinovăție.
+## Exemplu rezolvat
+Un copil sparge geamul vecinului cu mingea. Cine plătește?
+De regulă părinții, fiindcă răspund pentru paguba făcută de copilul minor.
+## Greșeli frecvente
+Cine locuiește cu chirie are folosința, nu proprietatea.
+Răspunderea civilă înseamnă repararea pagubei; cea penală înseamnă pedeapsă. Pot exista amândouă.
+## Întrebări
+? Câte atribute principale are proprietatea?
++ trei
+- unul
+- zece
+= Posesia, folosința și dispoziția.
+? Ce este prejudiciul?
++ paguba suferită
+- pedeapsa
+- contractul
+= Fără el nu există despăgubire.
+? Ce drept are uzufructuarul?
++ să folosească bunul altuia
+- să îl vândă
+- să îl distrugă
+= Dispoziția rămâne la proprietar.
+? Ce urmărește răspunderea civilă?
++ repararea pagubei
+- închisoarea
+- amenda penală
+= Victima este despăgubită.
+? Cine răspunde pentru minor?
++ de regulă, părinții
+- școala, mereu
+- nimeni
+= Au datoria de supraveghere.

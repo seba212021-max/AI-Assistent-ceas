@@ -1,0 +1,45 @@
+@materie Biologie
+@clasa Facultate
+@capitol Biologie celulară
+# Potențialul de acțiune și comunicarea între celule
+@cuvinte potențial de acțiune, potențial de repaus, pompa sodiu-potasiu, canale ionice, depolarizare, repolarizare, receptor, hormon, semnalizare celulară, AMP ciclic, neuron
+## Pe scurt
+În repaus, interiorul neuronului este negativ, cam −70 mV. La un stimul destul de puternic intră sodiu și celula se depolarizează; apoi iese potasiu și revine. Pompa sodiu-potasiu reface diferența, cu consum de ATP.
+## Definiții
+Legea „tot sau nimic”: sub prag nu apare nimic; peste prag, impulsul are mereu aceeași mărime.
+Receptorul este o proteină care recunoaște un semnal și pornește un răspuns în celulă.
+Mesagerul secund, ca AMP ciclic, duce semnalul în interior.
+## Formule
+Pompa: scoate 3 Na⁺ și aduce 2 K⁺ la fiecare ATP
+## Exemplu rezolvat
+Cum știe creierul că un stimul este mai puternic, dacă impulsurile sunt egale?
+După frecvența lor: stimulul puternic produce mai multe impulsuri pe secundă.
+## Greșeli frecvente
+Pompa nu produce direct impulsul; îl produc canalele ionice.
+Impulsul nu este un curent ca prin fir, ci o undă de schimburi de ioni.
+## Întrebări
+? Cât este potențialul de repaus obișnuit?
++ circa −70 mV
+- 0 mV
+- +200 mV
+= Interiorul este negativ.
+? Ce ion intră la depolarizare?
++ sodiul
+- potasiul
+- clorul
+= Se deschid canalele de Na⁺.
+? Câți ioni de Na⁺ scoate pompa la un ATP?
++ 3
+- 2
+- 10
+= Și aduce 2 K⁺.
+? Ce spune legea „tot sau nimic”?
++ impulsul apare complet sau deloc
+- impulsul crește treptat
+- nu există prag
+= Contează pragul.
+? Cum se transmite intensitatea?
++ prin frecvența impulsurilor
+- prin mărimea lor
+- prin culoare
+= Mărimea este constantă.

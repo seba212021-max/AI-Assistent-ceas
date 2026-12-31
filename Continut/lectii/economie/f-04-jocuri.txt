@@ -1,0 +1,43 @@
+@materie Economie
+@clasa Facultate
+@capitol Microeconomie
+# Teoria jocurilor: dilema prizonierului și echilibrul Nash
+@cuvinte teoria jocurilor, dilema prizonierului, echilibru Nash, John Nash, strategie dominantă, oligopol, cartel, cooperare, matrice de câștiguri
+## Pe scurt
+Teoria jocurilor studiază deciziile când rezultatul tău depinde și de ce fac ceilalți. În echilibrul Nash nimeni nu câștigă dacă își schimbă singur alegerea. Dilema prizonierului arată că alegeri bune pentru fiecare pot da un rezultat prost pentru toți.
+## Definiții
+Strategia dominantă este cea mai bună indiferent ce face celălalt.
+Oligopolul este piața cu puține firme mari, care se urmăresc una pe alta.
+Cartelul este o înțelegere ilegală între firme pentru prețuri.
+## Exemplu rezolvat
+Două firme pot ține prețul mare (câștig 10 fiecare) sau îl pot scădea. Dacă scade doar una, ia 15, iar cealaltă 2; dacă scad amândouă, câte 5.
+Orice ar face cealaltă, e mai bine să scazi (15 > 10, 5 > 2). Echilibrul este 5 și 5, deși 10 și 10 era mai bun.
+## Greșeli frecvente
+Echilibrul Nash nu este mereu cel mai bun rezultat pentru grup.
+Un joc poate avea mai multe echilibre sau niciunul în strategii pure.
+## Întrebări
+? Ce este echilibrul Nash?
++ nimeni nu câștigă schimbându-se singur
+- toți câștigă maximum
+- un joc fără jucători
+= Numit după John Nash.
+? Ce aleg, rațional, prizonierii?
++ să trădeze
+- să coopereze
+- să tacă mereu
+= Trădarea este strategie dominantă.
+? Ce este oligopolul?
++ puține firme mari
+- o singură firmă
+- mii de firme
+= Deciziile se influențează.
+? Cartelurile sunt
++ interzise
+- obligatorii
+- sfaturi
+= Încalcă legea concurenței.
+? Ce este strategia dominantă?
++ cea mai bună orice ar face celălalt
+- cea mai agresivă
+- cea aleasă la întâmplare
+= Nu depinde de adversar.

@@ -1,0 +1,44 @@
+@materie Limba și literatura română
+@clasa VIII
+@capitol Redactare și interpretare
+# Vocabularul: câmp lexical, sensuri, arhaisme, neologisme, regionalisme
+@cuvinte câmp lexical, câmp semantic, sens propriu, sens figurat, polisemie, arhaism, neologism, regionalism, familie lexicală, derivare, compunere, conversiune, pleonasm
+## Pe scurt
+Câmpul lexical adună cuvinte legate de aceeași temă. Un cuvânt poate avea sens propriu și sens figurat. Arhaismele sunt cuvinte vechi, regionalismele se folosesc într-o zonă, neologismele sunt împrumuturi noi. Cuvinte noi se formează prin derivare, compunere și conversiune.
+## Definiții
+Familia lexicală: cuvinte formate de la aceeași rădăcină: pădure, pădurar, împădurit.
+Polisemia este însușirea unui cuvânt de a avea mai multe sensuri înrudite.
+Conversiunea este trecerea la altă parte de vorbire: „frumos” (adjectiv) – „frumosul” (substantiv).
+Pleonasmul este repetarea inutilă a aceleiași idei: „a coborî jos”.
+## Exemplu rezolvat
+Ce sens are „inimă” în „inima pădurii”?
+Figurat: mijlocul pădurii. Sensul propriu este organul care pompează sângele.
+## Greșeli frecvente
+Omonimele au aceeași formă și sensuri fără legătură; la polisemie sensurile sunt înrudite.
+„Oră” nu este din câmpul lexical al anotimpurilor doar pentru că ține de timp; contează tema cerută.
+## Întrebări
+? „Barabulă” este
++ regionalism
+- neologism
+- arhaism
+= Înseamnă cartof, în nord.
+? „Împădurit” s-a format prin
++ derivare
+- compunere
+- conversiune
+= Prefix și sufix.
+? Care este pleonasm?
++ a urca sus
+- a urca pe munte
+- a merge repede
+= Urcarea este mereu în sus.
+? „Paloș” și „logofăt” sunt
++ arhaisme
+- neologisme
+- regionalisme
+= Numesc lucruri din trecut.
+? „Blocnotes” și „computer” sunt
++ neologisme
+- arhaisme
+- pleonasme
+= Sunt împrumuturi noi.

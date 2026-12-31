@@ -1,0 +1,43 @@
+@materie Biologie
+@clasa VIII
+@capitol Sănătatea omului
+# Microbii, vaccinurile și antibioticele
+@cuvinte microbi, virus, bacterie, vaccin, antibiotic, imunitate, anticorpi, infecție, igienă, rezistența la antibiotice, gripă, spălat pe mâini
+## Pe scurt
+Bacteriile sunt celule; virusurile nu sunt celule și se înmulțesc doar în alte celule. Antibioticele omoară bacterii, nu virusuri. Vaccinul învață corpul să recunoască microbul înainte de a-l întâlni. Spălatul pe mâini oprește multe boli.
+## Definiții
+Anticorpii sunt proteine care se leagă de microbi și ajută la distrugerea lor.
+Imunitatea activă apare după boală sau vaccin; cea pasivă vine de la mamă sau din ser.
+Rezistența la antibiotice apare când bacteriile supraviețuiesc tratamentului și se înmulțesc.
+## Exemplu rezolvat
+De ce nu iei antibiotic la gripă?
+Gripa este dată de un virus. Antibioticul nu ajută, poate avea efecte nedorite și crește rezistența bacteriilor.
+## Greșeli frecvente
+Nu toate bacteriile sunt dăunătoare: cele din intestin ajută digestia.
+Antibioticul se ia doar cu rețetă și până la capăt.
+## Întrebări
+? Pe cine omoară antibioticele?
++ bacteriile
+- virusurile
+- ambele
+= La viruși nu au efect.
+? Ce face vaccinul?
++ pregătește apărarea corpului
+- vindecă imediat
+- omoară toți microbii
+= Se formează memorie imună.
+? Virusul este
++ fără celulă
+- o bacterie mică
+- o ciupercă
+= Are nevoie de o celulă gazdă.
+? Ce sunt anticorpii?
++ proteine de apărare
+- microbi
+- vitamine
+= Îi produc globulele albe.
+? De ce apare rezistența?
++ bacteriile rezistente supraviețuiesc
+- corpul se obișnuiește cu medicamentul
+- virusul moare
+= Folosirea greșită o grăbește.

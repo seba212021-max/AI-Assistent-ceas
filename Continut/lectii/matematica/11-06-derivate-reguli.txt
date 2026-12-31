@@ -1,0 +1,170 @@
+@materie Matematică
+@clasa XI
+@capitol Derivate și aplicații
+# Tabelul derivatelor și regulile de derivare
+@cuvinte derivata, tabel de derivate, regula produsului, regula câtului, derivata funcției compuse, regula lanțului, derivata lui sin x, ln x, e^x, x^n, radical, tangentă la grafic
+## Pe scurt
+Derivata sumei este suma derivatelor. Pentru produs: (fg)′ = f′g + fg′. Pentru cât: (f/g)′ = (f′g − fg′)/g². Pentru o funcție compusă derivezi exteriorul, apoi înmulțești cu derivata interiorului.
+## Definiții
+Derivata într-un punct este panta tangentei la grafic în acel punct.
+Regula funcției compuse: (f(u))′ = f′(u) · u′.
+## Formule
+(xⁿ)′ = n·xⁿ⁻¹; (√x)′ = 1/(2√x); (1/x)′ = −1/x²
+(eˣ)′ = eˣ; (aˣ)′ = aˣ·ln a; (ln x)′ = 1/x
+(sin x)′ = cos x; (cos x)′ = −sin x; (tg x)′ = 1/cos² x
+(arcsin x)′ = 1/√(1 − x²); (arctg x)′ = 1/(1 + x²)
+Tangenta în x₀: y − f(x₀) = f′(x₀)(x − x₀)
+## Exemplu rezolvat
+Derivăm f(x) = x²·e^(3x).
+f′(x) = 2x·e^(3x) + x²·3e^(3x) = x·e^(3x)·(2 + 3x).
+## Greșeli frecvente
+Derivata produsului nu este produsul derivatelor.
+La e^(3x) nu uita factorul 3, derivata exponentului.
+## Întrebări
+? Care este derivata lui x³?
++ 3x²
+- x²
+- 3x
+= Se coboară exponentul.
+? Care este derivata lui cos x?
++ −sin x
+- sin x
+- −cos x
+= Minusul apare la cosinus.
+? Care este derivata lui ln(2x)?
++ 1/x
+- 1/(2x)
+- 2/x
+= (1/(2x))·2 = 1/x.
+? Ce arată f′(x₀)?
++ panta tangentei
+- valoarea funcției
+- aria
+= Este interpretarea geometrică.
+? Care este derivata lui x·eˣ?
++ (x + 1)eˣ
+- eˣ
+- x·eˣ
+= eˣ + x·eˣ.
+# Regula lui l'Hospital
+@cuvinte l'Hospital, L'Hôpital, limită, nedeterminare, 0/0, infinit pe infinit, derivate, limite cu derivate
+## Pe scurt
+Când limita unui cât este de forma 0/0 sau ∞/∞, poți înlocui câtul funcțiilor cu câtul derivatelor, dacă limita acestuia există. Se derivează separat numărătorul și numitorul. Se poate repeta cât timp rămâne nedeterminare.
+## Definiții
+Condițiile: funcțiile sunt derivabile în jurul punctului, derivata numitorului nu se anulează acolo, iar limita câtului derivatelor există.
+## Formule
+lim f/g = lim f′/g′, la 0/0 sau ∞/∞
+## Exemplu rezolvat
+lim (x→0) din (eˣ − 1)/x: este 0/0.
+Derivăm: eˣ/1, iar limita este e⁰ = 1.
+lim (x→∞) din ln x / x = lim (1/x)/1 = 0.
+## Greșeli frecvente
+Nu derivezi câtul cu regula câtului; derivezi separat sus și jos.
+Fără 0/0 sau ∞/∞ regula dă rezultate greșite.
+## Întrebări
+? Când se poate folosi regula?
++ la 0/0 sau ∞/∞
+- la orice limită
+- doar la polinoame
+= Altfel nu se aplică.
+? Cât este lim (x→0) sin x / x?
++ 1
+- 0
+- ∞
+= cos 0 / 1 = 1.
+? Ce se derivează?
++ numărătorul și numitorul, separat
+- câtul întreg
+- doar numitorul
+= Nu se aplică regula câtului.
+? Cât este lim (x→∞) x/eˣ?
++ 0
+- 1
+- ∞
+= 1/eˣ tinde la 0.
+? Cum tratezi 0 · ∞?
++ o scrii ca un cât
+- este mereu 0
+- este mereu 1
+= De exemplu x·ln x = ln x / (1/x).
+# Probleme de maxim și minim cu derivate
+@cuvinte optimizare, maxim, minim, extrem, arie maximă, volum maxim, cost minim, punct critic, derivată nulă, tabel de variație
+## Pe scurt
+Scrii mărimea căutată ca funcție de o singură variabilă, afli domeniul, derivezi și rezolvi f′(x) = 0. Semnul derivatei arată dacă punctul este maxim sau minim. Verifici și capetele intervalului.
+## Definiții
+Punctul critic este punctul în care derivata se anulează.
+Punct de maxim: derivata trece de la plus la minus; de minim: de la minus la plus.
+## Exemplu rezolvat
+Dintr-o foaie pătrată cu latura 12 cm tăiem colțuri de latură x și facem o cutie. Când este volumul maxim?
+V = x(12 − 2x)², cu x între 0 și 6. V′ = (12 − 2x)(12 − 6x), deci x = 2 cm.
+V = 2 · 8² = 128 cm³.
+## Greșeli frecvente
+f′(x₀) = 0 nu înseamnă mereu extrem: la x³, în 0, nu este.
+Soluțiile din afara domeniului se elimină.
+## Întrebări
+? Primul pas este
++ scrierea funcției de o variabilă
+- derivarea fără funcție
+- desenul tangentei
+= Fără funcție nu ai ce deriva.
+? Derivata trece de la + la −. Punctul este
++ de maxim
+- de minim
+- de inflexiune
+= Funcția crește, apoi scade.
+? Ce mai verifici pe un interval închis?
++ capetele
+- numai mijlocul
+- nimic
+= Extremul poate fi la capăt.
+? Minimul lui x² − 4x + 5 este
++ 1
+- 5
+- 2
+= În x = 2: 4 − 8 + 5.
+? Are x³ extrem în 0?
++ nu
+- da, maxim
+- da, minim
+= Derivata este 3x², pozitivă de ambele părți.
+# Ecuații matriceale și puterile unei matrice
+@cuvinte ecuație matriceală, A X = B, putere de matrice, Cayley-Hamilton, inducție, matrice inversabilă, urmă, A la n
+## Pe scurt
+În AX = B, dacă A este inversabilă, X = A⁻¹B; în XA = B, X = BA⁻¹. Pentru puterea n calculezi A², A³, ghicești regula și o demonstrezi prin inducție. La matrice 2×2 ajută relația Hamilton-Cayley.
+## Definiții
+Urma unei matrice este suma elementelor de pe diagonala principală.
+Hamilton-Cayley, 2×2: A² − (urma lui A)·A + (det A)·I₂ = O₂.
+## Formule
+AX = B ⇒ X = A⁻¹B; XA = B ⇒ X = BA⁻¹
+## Exemplu rezolvat
+A = [1 1; 0 1]. A² = [1 2; 0 1], A³ = [1 3; 0 1].
+Prin inducție, Aⁿ = [1 n; 0 1].
+## Greșeli frecvente
+Înmulțirea matricelor nu este comutativă: contează de ce parte înmulțești cu A⁻¹.
+(A + B)² = A² + 2AB + B² este adevărat doar dacă AB = BA.
+## Întrebări
+? Ce soluție are AX = B, cu A inversabilă?
++ A⁻¹B
+- BA⁻¹
+- B/A
+= Se înmulțește la stânga.
+? Când este A inversabilă?
++ când det A ≠ 0
+- când det A = 0
+- mereu
+= Condiția este pentru matrice pătratice.
+? Urma lui [2 5; 1 3] este
++ 5
+- 1
+- 11
+= 2 + 3.
+? Pentru A = [2 0; 0 3], A² este
++ [4 0; 0 9]
+- [4 0; 0 6]
+- [2 0; 0 3]
+= Se ridică elementele de pe diagonală.
+? Cum demonstrezi formula lui Aⁿ?
++ prin inducție
+- cu un desen
+- nu se poate
+= Verifici n = 1 și pasul de la n la n + 1.

@@ -1,0 +1,44 @@
+@materie Fizică
+@clasa VII
+@capitol Mecanică
+# Presiunea atmosferică și barometrul
+@cuvinte presiune atmosferică, Torricelli, barometru, mercur, altitudine, hectopascal, ventuză, emisferele din Magdeburg, 760 mmHg
+## Pe scurt
+Aerul are greutate și apasă pe toate corpurile. La nivelul mării presiunea normală este 101.325 Pa, adică 760 mm coloană de mercur. Scade cu altitudinea, fiindcă deasupra rămâne mai puțin aer. Se măsoară cu barometrul.
+## Definiții
+Barometrul măsoară presiunea atmosferică; manometrul, presiunea dintr-un recipient.
+Experimentul lui Torricelli, din 1643, a arătat că aerul ține o coloană de mercur de 76 cm.
+## Formule
+1 atm = 101.325 Pa = 760 mmHg = 1.013 hPa
+## Exemplu rezolvat
+Ce forță apasă aerul pe o masă de 1 m²?
+F = p·S ≈ 101.325 N, cât greutatea a circa 10 tone. Masa nu se rupe, pentru că aerul apasă și de jos.
+## Greșeli frecvente
+Nu simțim presiunea fiindcă și din corp se apasă la fel în afară.
+Când urci pe munte presiunea scade, iar urechile se pot înfunda.
+## Întrebări
+? Ce măsoară barometrul?
++ presiunea atmosferică
+- temperatura
+- umiditatea
+= Umiditatea o măsoară higrometrul.
+? Cum variază presiunea cu altitudinea?
++ scade
+- crește
+- rămâne la fel
+= Rămâne mai puțin aer deasupra.
+? Cine a făcut experimentul cu mercur?
++ Torricelli
+- Newton
+- Ohm
+= În 1643.
+? Cât este presiunea normală?
++ 760 mmHg
+- 100 mmHg
+- 1.000 mmHg
+= La nivelul mării.
+? De ce stă ventuza pe geam?
++ o apasă aerul din afară
+- are lipici
+- atrage geamul
+= Sub ea este mai puțin aer.

@@ -1,0 +1,45 @@
+@materie Chimie
+@clasa Facultate
+@capitol Chimie organică
+# Substituția nucleofilă: SN1 și SN2
+@cuvinte SN1, SN2, substituție nucleofilă, nucleofil, grupă fugace, carbocation, inversia configurației, stereochimie, halogenură, mecanism de reacție, solvent
+## Pe scurt
+Un nucleofil înlocuiește o grupă care pleacă. SN2 are un singur pas: nucleofilul atacă din spate și configurația se inversează. SN1 are doi pași: întâi pleacă grupa și apare un carbocation, apoi atacă nucleofilul.
+## Definiții
+Nucleofilul donează o pereche de electroni: OH⁻, CN⁻, NH₃.
+Carbocationul este un ion cu sarcină pozitivă la carbon; cel terțiar este cel mai stabil.
+## Formule
+SN2: v = k·[RX]·[Nu]
+SN1: v = k·[RX]
+## Exemplu rezolvat
+CH₃Br cu NaOH: carbon primar, neaglomerat, deci SN2, cu formare de CH₃OH.
+(CH₃)₃CBr în apă: carbon terțiar, deci SN1.
+## Greșeli frecvente
+La SN1 viteza nu depinde de concentrația nucleofilului.
+Solvenții polari protici ajută SN1; cei polari aprotici, ca acetona, ajută SN2.
+## Întrebări
+? Câți pași are SN2?
++ unul
+- doi
+- patru
+= Atacul și plecarea sunt simultane.
+? Ce intermediar are SN1?
++ carbocation
+- radical
+- niciunul
+= De aceea contează stabilitatea lui.
+? Ce se întâmplă cu configurația la SN2?
++ se inversează
+- se păstrează
+- dispare
+= Atac din spate.
+? Ce substrat preferă SN1?
++ terțiar
+- metil
+- primar
+= Carbocationul terțiar e stabil.
+? De ce depinde viteza la SN1?
++ numai de substrat
+- de nucleofil
+- de culoare
+= Primul pas este lent.

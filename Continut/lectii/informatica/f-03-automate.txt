@@ -1,0 +1,85 @@
+@materie Informatică
+@clasa Facultate
+@capitol Teoria calculului și sisteme
+# Automate finite, expresii regulate și gramatici
+@cuvinte automat finit, AFD, AFN, expresie regulată, regex, limbaj regulat, gramatică independentă de context, automat push-down, Chomsky, lema de pompare, compilator, analizor lexical
+## Pe scurt
+Un automat finit citește un cuvânt literă cu literă, schimbă starea și acceptă dacă se oprește într-o stare finală. Recunoaște exact limbajele descrise de expresii regulate. Pentru paranteze echilibrate este nevoie de o gramatică independentă de context și de un automat cu stivă.
+## Definiții
+AFD: din fiecare stare, pentru fiecare simbol, există o singură trecere. AFN poate avea mai multe.
+Ierarhia lui Chomsky: regulate, independente de context, dependente de context, recursiv enumerabile.
+Analizorul lexical al unui compilator folosește automate; analizorul sintactic folosește gramatici.
+## Exemplu rezolvat
+Un automat pentru cuvinte binare cu număr par de 1: stările P (finală) și I.
+La 1 se trece din P în I și înapoi; la 0 se rămâne pe loc. „1010” ajunge în P, deci este acceptat.
+## Greșeli frecvente
+AFN nu recunoaște mai multe limbaje decât AFD; doar se scrie mai scurt.
+Expresiile regulate nu pot verifica oricâte paranteze imbricate.
+## Întrebări
+? Ce limbaje recunoaște un automat finit?
++ regulate
+- toate
+- doar cele finite
+= Sunt cele descrise de expresii regulate.
+? Ce îi trebuie pentru paranteze echilibrate?
++ o stivă
+- mai multă viteză
+- un ecran
+= Trebuie să numere oricât.
+? Orice AFN se poate transforma în AFD?
++ da
+- nu
+- doar cu două stări
+= Prin construcția submulțimilor.
+? Ce parte a compilatorului folosește automate?
++ analiza lexicală
+- legarea
+- execuția
+= Împarte textul în simboluri.
+? Cuvântul „111” are număr par de 1?
++ nu
+- da
+- depinde
+= Are trei.
+# Arhitectura procesorului: registre, pipeline, instrucțiuni
+@cuvinte procesor, CPU, registre, unitate aritmetică logică, UAL, ALU, pipeline, set de instrucțiuni, ARM, x86, RISC, CISC, von Neumann, ciclu de instrucțiune, frecvență, nuclee
+## Pe scurt
+Procesorul repetă: citește instrucțiunea, o decodifică, o execută și scrie rezultatul. Datele la îndemână stau în registre. Pipeline-ul suprapune etapele mai multor instrucțiuni, ca o bandă de montaj. Modelul von Neumann ține programul și datele în aceeași memorie.
+## Definiții
+Registrul este o celulă foarte rapidă din procesor.
+UAL execută operațiile aritmetice și logice.
+RISC are instrucțiuni simple și uniforme (ARM); CISC are instrucțiuni variate și complexe (x86).
+## Formule
+Timp = instrucțiuni · CPI / frecvență
+## Exemplu rezolvat
+Un program are 2 miliarde de instrucțiuni, CPI 1,5 și procesorul 3 GHz.
+t = 2·10⁹ · 1,5 / (3·10⁹) = 1 secundă.
+## Greșeli frecvente
+O frecvență mai mare nu înseamnă mereu un procesor mai rapid; contează și CPI.
+Pipeline-ul nu scurtează o instrucțiune, ci crește numărul lor pe secundă.
+## Întrebări
+? Unde ține procesorul datele cele mai apropiate?
++ în registre
+- pe disc
+- în cloud
+= Sunt mai rapide decât memoria cache.
+? Ce face UAL?
++ calcule și operații logice
+- stochează fișiere
+- afișează imagini
+= Este partea care calculează.
+? Ce tip de procesor este ARM?
++ RISC
+- CISC
+- niciunul
+= Apare în telefoane și ceasuri.
+? Ce face pipeline-ul?
++ suprapune etapele instrucțiunilor
+- răcește procesorul
+- mărește memoria
+= Ca la o bandă de montaj.
+? CPI înseamnă
++ cicluri pe instrucțiune
+- calculatoare pe internet
+- cod pe imagine
+= Mai mic este mai bine.
