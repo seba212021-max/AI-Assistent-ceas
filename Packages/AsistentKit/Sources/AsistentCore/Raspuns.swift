@@ -61,6 +61,9 @@ public enum Asamblare {
         return alese.sorted().map { prop[$0] }.joined(separator: " ")
     }
 
+    /// Răspunsul e deja o valoare scoasă din „Date principale”: modelul nu are ce să adauge.
+    public static func eValoare(_ g: Gasit) -> Bool { g.pasaj.titlu == Atribut.sectiune }
+
     // MARK: Modelul
 
     public static let sistem = "Răspunzi în limba română, scurt și corect, doar din textul dat."

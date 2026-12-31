@@ -25,6 +25,12 @@ La setul 6, greșelile au fost: curcubeul, frigiderul, „ce a zis Socrate”, r
 
 **Întrebările fără răspuns: 44 din 50 (88%) refuzate cu lecțiile, 39 din 50 (78%) cu Wikipedia. Cerința „întrebările fără răspuns refuzate” nu este îndeplinită complet.** Unele „greșeli” cu Wikipedia sunt de fapt răspunsuri bune, pentru că enciclopedia chiar conține informația (cine a scris Harry Potter, cât cântărește un elefant african). Altele sunt greșeli adevărate, ca „ce rochie să port la nuntă”.
 
+### Întrebări despre o valoare anume
+
+„Ce populație are Clujul”, „cine a regizat Titanic”: aici nu ajunge articolul corect, trebuie să apară chiar valoarea. Pe cele 25 de întrebări din `enciclopedie/infocasete.txt`, valoarea corectă apărea în răspuns la **10 din 25** înainte de schimbări. Acum apare la **22 din 25**, dar cifra este de set de lucru, pentru că regulile au fost corectate după el.
+
+Ce s-a schimbat: șabloanele Wikipedia cu numere și date nu se mai pierd la extragere, infocasetele a circa 212.000 de articole devin secțiunea „Date principale”, iar o întrebare despre o însușire ia valoarea direct de acolo. Rămân fără răspuns bun altitudinea Brașovului, data morții lui Nicolae Iorga și populația Japoniei: articolele românești iau aceste valori din Wikidata, care nu este inclusă.
+
 ### Seturi de lucru (căutarea a fost reglată pe ele, deci arată prea bine)
 
 | Seturi | Întrebări | Doar lecțiile | Cu Wikipedia |

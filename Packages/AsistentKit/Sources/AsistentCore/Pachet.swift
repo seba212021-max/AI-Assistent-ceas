@@ -299,13 +299,14 @@ public final class Constructor {
     /// Tabelul titlu → articol. Titlurile exacte au întâietate, apoi redirecționările, apoi titlurile cu paranteză.
     public static func nume(_ sql: BazaSQL) throws {
         try sql.executa("CREATE TABLE nume(cheie TEXT PRIMARY KEY, doc INTEGER) WITHOUT ROWID")
-        var alese: [String: Int] = [:]
+        var alese: [String: Int] = [:], forma: [String: String] = [:]
         func cheie(_ s: String) -> String { let c = Text.cuvinte(s).filter { !Text.goale.contains($0) }.map(Text.radacina); return c.count > 6 ? "" : c.joined(separator: " ") }
         func pune(_ s: String, _ doc: Int) {
             let c = cheie(s)
-            guard let alt = alese[c] else { if c.utf8.count > 1 { alese[c] = doc }; return }
+            let f = Text.cuvinte(s).joined(separator: " ")
+            guard let alt = alese[c] else { if c.utf8.count > 1 { alese[c] = doc; forma[c] = f }; return }
             // „Luna” și „Luni” au aceeași rădăcină: al doilea rămâne găsibil după forma întocmai
-            if alt != doc { let e = "=" + Text.cuvinte(s).joined(separator: " "); if e.utf8.count > 3, e.utf8.count < 60, alese[e] == nil { alese[e] = doc } }
+            if alt != doc, forma[c] != f { let e = "=" + f; if e.utf8.count > 3, e.utf8.count < 60, alese[e] == nil { alese[e] = doc } }
         }
         for trecere in 0..<3 {
             try sql.ruleaza(trecere == 1 ? "SELECT id, titlu, cuvinte FROM document WHERE tip='articol' AND cuvinte<>''" : "SELECT id, titlu FROM document WHERE tip='articol'") {

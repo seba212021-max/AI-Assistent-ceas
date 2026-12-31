@@ -265,7 +265,7 @@ if __name__ == "__main__":
     # a doua trecere: redirecționările se știu abia la sfârșit
     with open(ies + ".tmp", encoding="utf8") as i, open(ies, "w", encoding="utf8") as o:
         for l in i:
-            idp, titlu, s, dez = json.loads(l); alt = [x for x in red.get(titlu, []) if x.lower() != titlu.lower()][:12]
+            idp, titlu, s, dez = json.loads(l); alt = [x for x in red.get(titlu, []) if x.lower() != titlu.lower() and "," not in x][:12]
             o.write(json.dumps({"cheie": f"wiki-{limba}/{idp}", "titlu": titlu, "tip": "articol", "materie": "Cultură generală" if limba == "ro" else "Cultură generală (engleză)", "clasa": "", "capitol": titlu[:1].upper(), "ordine": 1 if dez else 0,
                                 "url": f"https://{RADAC[limba]}/wiki/" + urllib.parse.quote(titlu.replace(" ", "_"), safe="/():,'"), "data": data, "cuvinte": ", ".join(alt), "sectiuni": s, "intrebari": [], "sursa": sursa}, ensure_ascii=False) + "\n")
     import os; os.remove(ies + ".tmp")

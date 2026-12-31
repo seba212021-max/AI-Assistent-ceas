@@ -140,7 +140,7 @@ final class Model {
     /// Modelul reformulează pasajul găsit. Legile și modul fără AI arată textul exact.
     private func formuleaza(_ id: UUID, _ q: String, _ g: [Gasit], _ stil: Stil) async {
         func direct(_ nota: String = "") { schimba(id) { $0.fel = .sursa; $0.gata = true; $0.nota = nota }; incheie(id, .raspunde) }
-        guard let prim = g.first, prim.pasaj.fisa.tip != .lege, foloseste, let u = caleModel, motivFaraAI == nil else { return direct() }
+        guard let prim = g.first, prim.pasaj.fisa.tip != .lege, !(stil == .scurt && Asamblare.eValoare(prim)), foloseste, let u = caleModel, motivFaraAI == nil else { return direct() }
         let original = schimburi.first { $0.id == id }?.text ?? ""
         do {
             pune(.gandeste); genereaza = true
