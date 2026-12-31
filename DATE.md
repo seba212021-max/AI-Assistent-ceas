@@ -1,0 +1,11 @@
+# Datele descărcate de aplicație: surse și licențe
+
+> Stare: la 31.12.2026 niciun fișier nu este publicat încă. Publicarea se pornește din Actions, workflow-ul „Date”.
+
+După publicare, fișierele stau în [Releases, eticheta „date”](https://github.com/seba212021-max/AI-Assistent-ceas/releases/tag/date), în bucăți de cel mult 32 MB. Aplicația le descarcă, le verifică cu SHA-256 și le lipește.
+
+| Pachet | Sursă | Licență | Modificări |
+| --- | --- | --- | --- |
+| Model LFM2.5-350M (Q4_K_M) | [LiquidAI/LFM2.5-350M-GGUF](https://huggingface.co/LiquidAI/LFM2.5-350M-GGUF) | [LFM Open License 1.0](licente/LFM-Open-License-1.0.txt); folosirea comercială este permisă doar sub 10 milioane USD venit anual | niciuna, fișierul este doar tăiat în bucăți |
+| Lecții originale | acest proiect, `Continut/lectii` | CC BY-SA 4.0 | |
+| Wikipedia în română | [dumps.wikimedia.org/rowiki](https://dumps.wikimedia.org/rowiki/), articolele au adresa lor în aplicație | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/deed.ro) | scoase tabelele, infocasetele, notele, galeriile și bibliografiile; formulele trecute în text simplu |

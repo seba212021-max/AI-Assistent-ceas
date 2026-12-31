@@ -1,0 +1,57 @@
+# Publică modelul și pachetele de date în Releases, eticheta „date”.
+# Nu pornește la push: îl pornește proprietarul din Actions > Date > Run workflow (după ce fișierul ajunge în main).
+name: Date
+on:
+  workflow_dispatch:
+    inputs:
+      ce:
+        description: Ce se publică
+        type: choice
+        options: [model, wikipedia, tot]
+        default: model
+concurrency: { group: date, cancel-in-progress: false }
+permissions:
+  contents: write
+env:
+  GH_TOKEN: ${{ github.token }}
+jobs:
+  model:
+    if: inputs.ce != 'wikipedia'
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    env:
+      SURSA: https://huggingface.co/LiquidAI/LFM2.5-350M-GGUF/resolve/657e078c94084481950a2d555a941481f715536b/LFM2.5-350M-Q4_K_M.gguf
+      SUMA: 7e6f72643caafc9a68256686638c4d7916f2cec76d1df478d4c3ddcd95a6aed4
+    steps:
+      - uses: actions/checkout@v4
+      - name: Descarcă și verifică
+        run: |
+          curl -sSfL --retry 4 -o model.gguf "$SURSA"
+          echo "$SUMA  model.gguf" | sha256sum -c
+      - name: Publică
+        run: |
+          echo '{"pachete":[{"id":"model-lfm350","nume":"Model AI: LFM2.5 350M","fel":"model","versiune":"2026.12.31","descriere":"Licență: LFM Open License 1.0","recomandat":true,"fisier":"model.gguf"}]}' > p.json
+          python3 scripts/date/publica.py p.json
+  wikipedia:
+    if: always() && inputs.ce != 'model'
+    needs: model   # manifestul e unul singur, deci publicările merg pe rând
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v4
+      - name: Descarcă și verifică dumpul
+        run: |
+          B=https://dumps.wikimedia.org/rowiki
+          D=$(curl -sSfL $B/ | grep -oE 'href="[0-9]{8}/' | grep -oE '[0-9]{8}' | sort -r | while read d; do curl -sSfL $B/$d/dumpstatus.json 2>/dev/null | python3 -c "import json,sys;sys.exit(json.load(sys.stdin)['jobs']['articlesdump']['status']!='done')" 2>/dev/null && echo $d && break; done)
+          test -n "$D"; echo "DUMP=$D" >> "$GITHUB_ENV"
+          curl -sSfL --retry 4 -o ro.xml.bz2 "$B/$D/rowiki-$D-pages-articles.xml.bz2"
+          curl -sSfL "$B/$D/rowiki-$D-sha1sums.txt" | grep ' rowiki-.*-pages-articles.xml.bz2$' | awk '{print $1"  ro.xml.bz2"}' | sha1sum -c
+      - name: Extrage textul
+        run: python3 -I scripts/date/wiki.py ro.xml.bz2 ro.jsonl ro "${DUMP:0:4}-${DUMP:4:2}-${DUMP:6:2}" --procese 4 && rm ro.xml.bz2
+      - name: Construiește baza
+        run: docker run --rm -v "$PWD":/r -w /r swift:6.2-noble sh -c 'apt-get update -qq && apt-get install -y -qq zlib1g-dev >/dev/null && swift run --package-path Packages/AsistentKit -c release asistent-tool pachet ro.jsonl wiki-ro.db wiki-ro "Wikipedia în română" "$0" 0' "$DUMP"
+      - name: Publică
+        run: |
+          ls -la wiki-ro.db
+          printf '{"pachete":[{"id":"wiki-ro","nume":"Wikipedia în română","fel":"date","versiune":"%s","descriere":"Textul articolelor. CC BY-SA 4.0","recomandat":true,"fisier":"wiki-ro.db"}]}' "$DUMP" > p.json
+          python3 scripts/date/publica.py p.json

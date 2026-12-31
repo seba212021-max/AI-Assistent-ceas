@@ -58,7 +58,7 @@ public enum Asamblare {
 
     // MARK: Modelul
 
-    public static let sistem = "Ești un asistent care răspunde în limba română. Răspunzi doar cu informații din textul primit, pe scurt, în 1-3 propoziții. Nu adaugi nimic din afara textului."
+    public static let sistem = "Răspunzi în limba română, scurt și corect, doar din textul dat."
 
     /// Mesajul pentru model: pasajele cele mai bune, tăiate ca să încapă în contextul scurt.
     public static func mesaj(_ q: String, _ g: [Gasit], stil: Stil = .scurt, litere: Int = 1100) -> String {
@@ -67,14 +67,14 @@ public enum Asamblare {
             let loc = litere - text.count
             guard loc > 200 else { break }
             let p = x.pasaj.text.count <= loc ? x.pasaj.text : extras(q, x.pasaj, maxim: loc)
-            text += (text.isEmpty ? "" : "\n\n") + "\(x.pasaj.fisa.titlu): \(p.prefix(loc))"
+            text += (text.isEmpty ? "" : "\n\n") + String(p.prefix(loc))
         }
         let cerere = switch stil {
-        case .scurt: "Răspunde pe scurt la întrebare, folosind doar textul."
+        case .scurt: ""   // cele mai mici modele recopiază orice cerere în plus (Evaluare/model)
         case .simplu: "Explică foarte simplu, ca pentru un copil de 10 ani, folosind doar textul."
         case .detalii: "Răspunde pe larg, în 4-5 propoziții, folosind doar textul."
         }
-        return "Text:\n\(text)\n\nÎntrebare: \(q)\n\(cerere)"
+        return "\(text)\n\n\(q)" + (cerere.isEmpty ? "" : "\n\(cerere)")
     }
 
     /// Verifică răspunsul modelului: orice număr și orice nume propriu trebuie să existe în pasaje sau în întrebare.

@@ -47,4 +47,4 @@ with open("Evaluare/model/set.jsonl", "w", encoding="utf8") as f:
     for x in o + gol: f.write(json.dumps(x, ensure_ascii=False) + "\n")
 esc = lambda s: s.replace("\\", "\\\\").replace("\n", "\\n").replace("\t", " ")
 for x in o + gol:
-    print(x["id"], esc(SISTEM), esc(f"Text:\n{x['titlu']}: {x['text']}\n\nÎntrebare: {x['intrebare']}\nRăspunde pe scurt la întrebare, folosind doar textul."), sep="\t")
+    print(x["id"], esc(SISTEM), esc(f"{x['text']}\n\n{x['intrebare']}"), sep="\t")
