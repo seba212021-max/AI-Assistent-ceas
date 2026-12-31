@@ -114,6 +114,8 @@ public final class Cautare {
         let n = Double(max(1, pachete.reduce(0) { $0 + $1.pasaje }))
         // „pentru luni”, „de marți”: o zi anume, nu lunile anului
         let norm = Text.cuvinte(q), zile = Set(zip(norm, norm.dropFirst()).filter { ["pentru", "pe", "de"].contains($0.0) && Text.zile.contains($0.1) }.map(\.1))
+        // „oprește la 90 km pe oră”: cifra e un caz anume, lecția explică regula
+        let masurate = Set(zip(norm, norm.dropFirst()).filter { $0.0.allSatisfy(\.isNumber) && Text.unitati.contains($0.1) }.map(\.0))
         let fundal = pachete.first { !$0.fundal.isEmpty }?.fundal ?? [:]
         var r: [Termen] = [], corecturi: [String: String] = [:], vazute = Set<String>()
         for w in cuv.prefix(16) {
@@ -128,7 +130,7 @@ public final class Cautare {
             var idf = log(1 + (n - min(Double(tot), n) + 0.5) / (Double(tot) + 0.5))
             // un cuvânt obișnuit în limbă („se întâmplă”) nu e un termen rar doar pentru că lecțiile nu îl folosesc
             if let f = forme.compactMap({ fundal[$0] }).min() { idf = min(idf, Double(pow(f, Cautare.putereFundal)) * log(1 + n)) }
-            if Text.usoare.contains(w) { idf *= 0.35 }
+            if Text.usoare.contains(w) || masurate.contains(w) { idf *= 0.35 }
             if nume.contains(w) { idf = max(idf, 0.6 * log(1 + n)) }
             let vec = nume.contains(w) || Text.usoare.contains(w) || w.contains(where: \.isNumber) ? [] : pachete.first { !$0.fundal.isEmpty }?.vecini(forme[0]) ?? []
             r.append(Termen(forme: cu.map(\.0), rude: ru.map(\.0), vecini: vec, idf: idf, df: tot, original: w, nume: nume.contains(w), corectat: corecturi[w] != nil))

@@ -1,0 +1,146 @@
+@materie Chimie
+@clasa IX
+@capitol Clasificarea reacțiilor
+# Numărul de oxidare și tipurile de reacții
+@cuvinte număr de oxidare, N.O., nr. de oxidare, oxidare, reducere, reacție exotermă, endotermă, reacție lentă, rapidă, catalizator, reversibilă, ireversibilă, reacții redox
+## Pe scurt
+Reacțiile se pot clasa după schimbarea numărului de oxidare, după căldură, după viteză și după sens. Aceeași reacție intră în mai multe grupe: arderea metanului este redox, exotermă și rapidă.
+## Definiții
+Numărul de oxidare (N.O.) este sarcina pe care ar avea-o atomul dacă toate legăturile ar fi ionice.
+Oxidarea este cedarea de electroni; N.O. crește. Reducerea este acceptarea de electroni; N.O. scade.
+Reacția exotermă dă căldură, cea endotermă primește căldură.
+Catalizatorul grăbește reacția și se regăsește la sfârșit.
+Reacția reversibilă are loc în ambele sensuri, în aceleași condiții.
+## Formule
+Element liber: N.O. = 0
+Oxigen: de obicei -2; în peroxizi -1
+Hidrogen: +1 lângă nemetale; -1 în hidruri metalice
+Suma N.O. într-o moleculă: 0; într-un ion: sarcina ionului
+## Exemplu rezolvat
+Cât este N.O. al sulfului în H₂SO₄?
+2 · (+1) + x + 4 · (-2) = 0, deci x = +6.
+## Greșeli frecvente
+N.O. nu este mereu egal cu valența și poate fi zero sau negativ.
+Descompunerea unor carbonați prin încălzire este endotermă, deși are loc „la foc”.
+## Întrebări
+? Cât este N.O. al azotului în HNO₃?
++ +5
+- +3
+- -3
+= 1 + x - 6 = 0.
+? Cât este N.O. al fierului metalic, Fe?
++ 0
+- +2
+- +3
+= Este element liber.
+? Ce se întâmplă la oxidare?
++ N.O. crește
+- N.O. scade
+- N.O. nu se schimbă
+= Atomul cedează electroni.
+? Ce fel de reacție este arderea metanului?
++ exotermă
+- endotermă
+- reversibilă
+= Degajă căldură.
+? Ce face un catalizator?
++ mărește viteza reacției
+- mărește masa produșilor
+- oprește reacția
+= Nu se consumă în bilanțul final.
+# Pila Daniell, acumulatorul cu plumb și bateria litiu-ion
+@cuvinte pilă electrică, baterie, Daniell, anod, catod, electrolit, acumulator cu plumb, litiu-ion, zinc, cupru, punte de sare, electrod, tensiune electromotoare, reîncărcare
+## Pe scurt
+O pilă transformă energia unei reacții redox în energie electrică. Un metal cedează electroni, care trec prin circuit la celălalt electrod. Bateriile reîncărcabile pot face reacția și invers, când primesc curent.
+## Definiții
+Anodul este electrodul la care are loc oxidarea; în pilă este polul negativ.
+Catodul este electrodul la care are loc reducerea; în pilă este polul pozitiv.
+Electrolitul conduce curentul prin ioni.
+Puntea de sare închide circuitul și păstrează soluțiile neutre.
+## Formule
+Anod: Zn → Zn²⁺ + 2e⁻
+Catod: Cu²⁺ + 2e⁻ → Cu
+Reacția globală: Zn + Cu²⁺ → Zn²⁺ + Cu
+Reprezentarea: (-) Zn | Zn²⁺ || Cu²⁺ | Cu (+)
+Tensiunea standard: circa 1,1 V
+Acumulatorul cu plumb: Pb + PbO₂ + 2H₂SO₄ → 2PbSO₄ + 2H₂O, la descărcare
+## Exemplu rezolvat
+Ce masă are zincul consumat când trec 0,2 moli de electroni? Fiecare atom de zinc dă 2 electroni, deci se consumă 0,1 moli: 0,1 · 65 = 6,5 g.
+## Greșeli frecvente
+În pilă anodul este negativ; la electroliză este pozitiv. În ambele cazuri, la anod are loc oxidarea.
+Electronii merg prin fir, ionii prin soluție.
+## Întrebări
+? Ce metal se oxidează în pila Daniell?
++ zincul
+- cuprul
+- plumbul
+= Zincul este mai activ decât cuprul.
+? Unde are loc reducerea?
++ la catod
+- la anod
+- în fir
+= Ionii de cupru primesc electroni.
+? Ce tensiune are pila Daniell standard?
++ circa 1,1 V
+- 12 V
+- 220 V
+= Este diferența dintre cele două potențiale.
+? Ce acid conține acumulatorul auto clasic?
++ acid sulfuric
+- acid clorhidric
+- acid acetic
+= Participă la reacție și conduce curentul.
+? Ce se deplasează între electrozii bateriei litiu-ion?
++ ioni de litiu
+- atomi de plumb
+- molecule de apă
+= La încărcare merg în sens invers.
+# Calcule chimice: moli, puritate, randament
+@cuvinte calcul stoechiometric, mol, masă molară, puritate, impurități, randament, concentrație molară, exces, volum molar, numărul lui Avogadro, câte grame
+## Pe scurt
+Ecuația reacției arată în ce raport de moli reacționează substanțele. Transformi masa în moli, aplici raportul, apoi treci înapoi la masă. Puritatea și randamentul corectează rezultatul.
+## Definiții
+Molul conține 6,022 · 10²³ particule.
+Masa molară este masa unui mol, în g/mol.
+Puritatea este partea de substanță utilă din probă.
+Randamentul compară ce s-a obținut cu ce s-ar fi obținut teoretic.
+## Formule
+n = m / M
+Volum la gaze, în condiții normale (0 °C, 1 atm): V = n · 22,4 L
+Concentrația molară: c = n / V, cu V în litri
+Puritatea: p = m pură / m impură · 100
+Randamentul: η = practic / teoretic · 100
+## Exemplu rezolvat
+Ce masă de CaO se obține din 125 g de calcar cu puritate 80%? CaCO₃ → CaO + CO₂
+Masa pură: 125 · 0,8 = 100 g, adică 1 mol (M = 100 g/mol).
+Se obține 1 mol de CaO: 56 g.
+La randament de 90%: 56 · 0,9 = 50,4 g.
+## Greșeli frecvente
+Raportul din ecuație este în moli, nu în grame.
+La concentrația molară volumul este al soluției, în litri, nu în mililitri.
+## Întrebări
+? Câți moli sunt în 36 g de apă (M = 18 g/mol)?
++ 2
+- 0,5
+- 18
+= 36 / 18.
+? Ce volum ocupă 3 moli de gaz în condiții normale?
++ 67,2 L
+- 22,4 L
+- 7,5 L
+= 3 · 22,4.
+? Câtă substanță pură este în 200 g cu puritate 75%?
++ 150 g
+- 75 g
+- 125 g
+= 200 · 0,75.
+? Cât este concentrația molară la 2 moli în 4 L de soluție?
++ 0,5 mol/L
+- 2 mol/L
+- 8 mol/L
+= 2 / 4.
+? Teoretic ies 50 g, practic 40 g. Cât este randamentul?
++ 80%
+- 125%
+- 90%
+= 40 / 50.

@@ -1,0 +1,95 @@
+@materie Matematică
+@clasa IX
+@capitol Elemente de logică matematică
+# Propoziții, predicate și cuantificatori în matematică
+@cuvinte logică matematică, propoziție, predicat, negație, conjuncție, disjuncție, implicație, echivalență, cuantificator universal, existențial, oricare, există, reguli de negare, De Morgan, contraexemplu, condiție necesară, suficientă, tabel de adevăr
+## Pe scurt
+O propoziție este un enunț care este ori adevărat, ori fals. Cu „și”, „sau”, „non”, „dacă... atunci” facem propoziții noi. În matematică, un singur contraexemplu ajunge ca să arate că o afirmație generală este falsă.
+## Definiții
+Predicatul este un enunț cu o variabilă, care devine adevărat sau fals când îi dai o valoare: „x > 3”.
+Cuantificatorul universal ∀ înseamnă „oricare ar fi”; cel existențial ∃ înseamnă „există cel puțin un”.
+În „p implică q”, p este condiție suficientă pentru q, iar q este condiție necesară pentru p.
+## Formule
+non(p și q) = non p sau non q
+non(p sau q) = non p și non q
+non(p → q) = p și non q
+p → q este echivalent cu non q → non p
+non(∀x P(x)) = ∃x non P(x)
+non(∃x P(x)) = ∀x non P(x)
+## Exemplu rezolvat
+Neagă: „Orice număr prim este impar.” Negația: „Există un număr prim care nu este impar.” Negația este adevărată: 2 este prim și par. Deci afirmația inițială este falsă.
+## Greșeli frecvente
+Negația lui „toți” nu este „niciunul”, ci „cel puțin unul nu”.
+Din „dacă plouă, strada este udă” nu rezultă „dacă strada este udă, a plouat”.
+## Întrebări
+? Care este negația lui „x > 5”?
++ x ≤ 5
+- x < 5
+- x = 5
+= Intră și egalitatea.
+? Când este falsă implicația p → q?
++ p adevărată și q falsă
+- p falsă și q adevărată
+- ambele false
+= Este singurul caz.
+? Ce înseamnă simbolul ∃?
++ există cel puțin un
+- oricare ar fi
+- nu există
+= Este cuantificatorul existențial.
+? Ce este echivalent cu p → q?
++ non q → non p
+- q → p
+- non p → non q
+= Este contrapusa.
+? Cum arătăm că „orice număr divizibil cu 3 este impar” este fals?
++ cu un contraexemplu: 6
+- cu exemplul 9
+- nu se poate
+= 6 se divide cu 3 și este par.
+@capitol Progresii
+# Dobânda simplă și dobânda compusă
+@cuvinte dobândă simplă, dobândă compusă, depozit bancar, rată anuală, capital inițial, câți bani am peste, procente repetate, progresie geometrică aplicată, creștere procentuală, populație, inflație
+## Pe scurt
+La dobânda simplă primești în fiecare an aceeași sumă, deci banii cresc în progresie aritmetică. La dobânda compusă dobânda se adaugă la capital și aduce și ea dobândă, deci banii cresc în progresie geometrică.
+## Definiții
+Capitalul inițial C este suma depusă.
+Rata dobânzii r este procentul pe perioadă, scris ca fracție: 5% = 0,05.
+Numărul de perioade n arată de câte ori se calculează dobânda.
+## Formule
+Dobânda simplă: S = C · (1 + n · r)
+Dobânda compusă: S = C · (1 + r)ⁿ
+Scădere cu procentul r, repetată: S = C · (1 - r)ⁿ
+## Exemplu rezolvat
+Depui 2000 lei cu 5% pe an, timp de 3 ani.
+Simplă: 2000 · (1 + 0,15) = 2300 lei.
+Compusă: 2000 · 1,05³ = 2000 · 1,157625 = 2315,25 lei.
+## Greșeli frecvente
+O creștere cu 10% urmată de o scădere cu 10% nu duce la suma inițială: 100 · 1,1 · 0,9 = 99.
+Dacă dobânda se calculează lunar, împarte rata anuală la 12 și folosește numărul de luni.
+## Întrebări
+? 1000 lei cu dobândă simplă de 4% pe an, 5 ani, devin:
++ 1200 lei
+- 1216,65 lei
+- 1020 lei
+= 1000 · (1 + 0,2).
+? 1000 lei cu dobândă compusă de 10%, 2 ani, devin:
++ 1210 lei
+- 1200 lei
+- 1100 lei
+= 1000 · 1,1².
+? Ce fel de progresie apare la dobânda compusă?
++ geometrică
+- aritmetică
+- niciuna
+= Fiecare termen se înmulțește cu 1 + r.
+? Un preț de 200 lei crește cu 50%, apoi scade cu 50%. Cât este?
++ 150 lei
+- 200 lei
+- 100 lei
+= 200 · 1,5 · 0,5.
+? Cum scrii 7% ca fracție zecimală?
++ 0,07
+- 0,7
+- 7,0
+= 7 / 100.

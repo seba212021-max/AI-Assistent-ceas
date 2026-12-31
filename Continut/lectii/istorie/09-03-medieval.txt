@@ -1,0 +1,276 @@
+@materie Istorie
+@clasa IX
+@capitol Geneza lumii medievale
+# Marile migrații și Carol cel Mare
+@cuvinte migrații, popoare migratoare, huni, vizigoți, ostrogoți, franci, Clovis, Carol cel Mare, căderea Imperiului Roman de Apus, Attila, Odoacru, regate germanice, renașterea carolingiană, Verdun
+## Pe scurt
+În secolele IV-VI, triburi germanice, împinse și de huni, au intrat în Imperiul Roman. Imperiul de Apus a căzut în 476, iar pe teritoriul lui au apărut regate germanice. Cel mai puternic a fost cel franc, care a atins apogeul cu Carol cel Mare.
+## Definiții
+Popoarele migratoare și-au schimbat teritoriul în grupuri mari, în căutare de pământ și siguranță.
+Regatele germanice au amestecat tradiții romane și germanice.
+Renașterea carolingiană este înflorirea școlilor și a cărții în timpul lui Carol cel Mare.
+## Cronologie
+378: vizigoții înving armata romană la Adrianopol
+410: vizigoții jefuiesc Roma
+476: Odoacru îl înlătură pe ultimul împărat din Apus
+800: Carol cel Mare este încoronat împărat la Roma
+843: Tratatul de la Verdun împarte imperiul în trei
+## Exemplu rezolvat
+De ce este anul 800 important? Papa îl încoronează pe Carol. În Apus reapare titlul de împărat, iar puterea politică se leagă de Biserica romană.
+## Greșeli frecvente
+În 476 a căzut doar Imperiul Roman de Apus; cel de Răsărit a durat până în 1453.
+Hunii nu erau germanici, ci nomazi veniți din Asia.
+## Întrebări
+? Când a căzut Imperiul Roman de Apus?
++ 476
+- 1453
+- 800
+= Ultimul împărat a fost înlăturat de Odoacru.
+? Cine a fost încoronat împărat în 800?
++ Carol cel Mare
+- Attila
+- Clovis
+= La Roma, de papa Leon al III-lea.
+? Ce s-a hotărât la Verdun?
++ împărțirea imperiului în trei
+- cruciada
+- unirea cu Bizanțul
+= În 843, între nepoții lui Carol.
+? Care popor nu era germanic?
++ hunii
+- francii
+- vizigoții
+= Veneau din stepele Asiei.
+? Pe ce regat s-a sprijinit Carol cel Mare?
++ regatul franc
+- regatul persan
+- regatul Dacia
+= Francii stăpâneau Galia și alte teritorii.
+# Imperiul Bizantin
+@cuvinte Bizanț, Constantinopol, Iustinian, Sfânta Sofia, basileu, ortodoxie, Marea Schismă, 1054, icoane, iconoclasm, Codul lui Iustinian, căderea Constantinopolului, 1453, Teodora, Chiril și Metodie
+## Pe scurt
+Imperiul Bizantin a fost continuarea Imperiului Roman de Răsărit, cu capitala la Constantinopol. A păstrat dreptul roman și cultura greacă și a răspândit creștinismul ortodox la slavi. A căzut în 1453, cucerit de otomani.
+## Definiții
+Basileul era împăratul bizantin, cu putere în stat și influență mare în Biserică.
+Codul lui Iustinian a adunat și ordonat dreptul roman.
+Marea Schismă din 1054 este despărțirea Bisericii în ortodoxă și catolică.
+Iconoclasmul a fost mișcarea împotriva cinstirii icoanelor.
+## Cronologie
+330: Constantin inaugurează noua capitală
+527-565: domnia lui Iustinian
+537: Sfânta Sofia
+1054: Marea Schismă
+1204: cruciații ocupă Constantinopolul
+1453: Mahomed al II-lea cucerește orașul
+## Exemplu rezolvat
+Ce a transmis Bizanțul românilor? Credința ortodoxă, stilul bisericilor și al icoanelor, modele de ceremonie domnească și de legi. Istoricul Nicolae Iorga a numit această moștenire „Bizanț după Bizanț”.
+## Greșeli frecvente
+Locuitorii se numeau pe ei înșiși romani; numele „bizantin” s-a impus mai târziu, la istorici.
+În 1204 Constantinopolul a fost cucerit de cruciați creștini, nu de turci.
+## Întrebări
+? Care a fost capitala Imperiului Bizantin?
++ Constantinopol
+- Roma
+- Atena
+= Astăzi orașul este Istanbul.
+? Ce s-a întâmplat în 1054?
++ despărțirea Bisericii
+- căderea Constantinopolului
+- prima cruciadă
+= Este numită Marea Schismă.
+? Ce împărat a adunat dreptul roman într-un cod?
++ Iustinian
+- Nero
+- Carol cel Mare
+= În secolul al VI-lea.
+? Cine a cucerit Constantinopolul în 1453?
++ otomanii
+- vizigoții
+- vikingii
+= Conduși de Mahomed al II-lea.
+? Cum se numea împăratul bizantin?
++ basileu
+- calif
+- senior
+= Este un titlu grecesc.
+# Islamul și expansiunea arabă
+@cuvinte islam, Mahomed, Coran, Mecca, Medina, hegira, 622, calif, califat, sunniți, șiiți, cei cinci stâlpi, moschee, Poitiers, arabi, cifre arabe, algebră, Bagdad, Avicenna
+## Pe scurt
+Islamul a apărut în secolul al VII-lea, în Arabia, prin predicile lui Mahomed. În circa o sută de ani, arabii au stăpânit de la Spania până în Asia Centrală. Învățații lor au păstrat și au dezvoltat știința antică.
+## Definiții
+Islam înseamnă supunere față de Dumnezeu (Allah). Cartea sfântă este Coranul.
+Hegira este plecarea lui Mahomed de la Mecca la Medina, începutul calendarului musulman.
+Califul era urmașul lui Mahomed la conducerea comunității.
+Cei cinci stâlpi: mărturisirea credinței, rugăciunea, milostenia, postul de Ramadan, pelerinajul la Mecca.
+## Cronologie
+622: Hegira
+632: moare Mahomed
+711: arabii trec în Peninsula Iberică
+732: francii îi opresc la Poitiers
+762: este întemeiat Bagdadul
+## Exemplu rezolvat
+Ce a preluat Europa prin arabi? Cifrele de origine indiană, algebra, lucrări de medicină precum ale lui Avicenna și texte ale lui Aristotel traduse și comentate.
+## Greșeli frecvente
+Arab și musulman nu înseamnă același lucru: arabii sunt un popor, musulmanii sunt credincioșii islamului.
+Cifrele numite arabe au fost inventate în India.
+## Întrebări
+? Când a avut loc Hegira?
++ 622
+- 732
+- 1054
+= De aici se numără anii musulmani.
+? Cum se numește cartea sfântă a islamului?
++ Coranul
+- Tora
+- Iliada
+= Cuprinde revelațiile primite de Mahomed, după credința musulmană.
+? Unde au fost opriți arabii în 732?
++ la Poitiers
+- la Roma
+- la Maraton
+= De francii conduși de Carol Martel.
+? De unde vin cifrele „arabe”?
++ din India
+- din Egipt
+- din Franța
+= Arabii le-au transmis în Europa.
+? Ce era califul?
++ conducătorul comunității musulmane
+- un negustor
+- un templu
+= Era urmașul lui Mahomed la conducere.
+@capitol Credință, putere și cunoaștere în lumea medievală
+# Viața în Evul Mediu: orașe, bresle și lupta pentru învestitură
+@cuvinte oraș medieval, bresle, viață cotidiană, burghezi, târg, Canossa, lupta pentru învestitură, Grigore al VII-lea, Henric al IV-lea, papa, împărat, excomunicare, concordatul de la Worms, trei stări
+## Pe scurt
+Societatea medievală era gândită în trei grupuri: cei care se roagă, cei care luptă și cei care muncesc. După anul 1000 orașele au crescut, iar meșterii s-au organizat în bresle. Papa și împăratul s-au certat pentru dreptul de a numi episcopi.
+## Definiții
+Breasla era asociația meșterilor de aceeași meserie; stabilea calitatea, prețul și ucenicia.
+Învestitura este ceremonia prin care un episcop își primea funcția și pământurile.
+Excomunicarea este excluderea din Biserică.
+## Cronologie
+1077: împăratul Henric al IV-lea îi cere iertare papei, la Canossa
+1122: Concordatul de la Worms încheie lupta pentru învestitură
+1215: Magna Carta limitează puterea regelui Angliei
+## Exemplu rezolvat
+De ce conta cine numește episcopii? Ei conduceau și teritorii, strângeau venituri și îl sfătuiau pe împărat. La Worms s-a ajuns la un compromis: Biserica dă puterea spirituală, împăratul drepturile asupra pământurilor.
+## Greșeli frecvente
+„Drumul la Canossa” înseamnă astăzi o cerere umilitoare de iertare, dar Henric a continuat apoi conflictul.
+Orășenii nu erau șerbi: se spunea că „aerul orașului te face liber”.
+## Întrebări
+? Ce era o breaslă?
++ o asociație de meșteri
+- o armată
+- o mănăstire
+= Regla munca și calitatea.
+? Pentru ce s-au luptat papa și împăratul?
++ dreptul de a-i numi pe episcopi
+- stăpânirea Americii
+- prețul grâului
+= Este lupta pentru învestitură.
+? Unde a cerut iertare Henric al IV-lea?
++ la Canossa
+- la Verdun
+- la Constantinopol
+= În 1077.
+? Ce act a limitat puterea regelui Angliei în 1215?
++ Magna Carta
+- Edictul din Nantes
+- Codul lui Hammurabi
+= Regele era Ioan fără Țară.
+? Ce a încheiat Concordatul de la Worms?
++ lupta pentru învestitură
+- cruciadele
+- Războiul de O Sută de Ani
+= În 1122.
+# Cruciadele și timpul marilor catedrale
+@cuvinte cruciade, Ierusalim, Clermont, Urban al II-lea, Saladin, Richard Inimă de Leu, templieri, romanic, gotic, catedrală, Notre-Dame, universități medievale, Bologna, arc frânt, vitralii, scolastică
+## Pe scurt
+Cruciadele au fost expediții militare ale creștinilor din Apus, pornite mai ales pentru Ierusalim. Au durat din 1096 până la sfârșitul secolului al XIII-lea și nu au păstrat cuceririle. În aceeași epocă s-au ridicat catedralele gotice și au apărut universitățile.
+## Definiții
+Cruciat: luptător care purta semnul crucii.
+Stilul romanic: ziduri groase, arce rotunde, ferestre mici.
+Stilul gotic: arce frânte, înălțime mare, vitralii, contraforturi.
+Scolastica: metodă de învățare care unea credința cu logica lui Aristotel.
+## Cronologie
+1095: papa Urban al II-lea cheamă la cruciadă, la Clermont
+1099: cruciații cuceresc Ierusalimul
+1187: Saladin recucerește Ierusalimul
+1204: a patra cruciadă jefuiește Constantinopolul
+1291: cade Acra, ultima mare fortăreață a cruciaților
+## Exemplu rezolvat
+Urmările cruciadelor: comerț mai mare pentru Veneția și Genova, contacte cu lumea islamică și bizantină, dar și violențe împotriva evreilor și musulmanilor și o ruptură mai adâncă între catolici și ortodocși.
+## Greșeli frecvente
+Motivele nu au fost doar religioase: contau pământul, câștigul și faima.
+Goticul nu a fost făcut de goți; numele a fost dat mai târziu, în batjocură.
+## Întrebări
+? Cine a chemat la prima cruciadă?
++ papa Urban al II-lea
+- Saladin
+- Carol cel Mare
+= La Clermont, în 1095.
+? Când au cucerit cruciații Ierusalimul?
++ 1099
+- 1187
+- 1453
+= În prima cruciadă.
+? Ce este specific stilului gotic?
++ arcul frânt și vitraliile
+- zidurile groase și ferestrele mici
+- acoperișul plat
+= Clădirile sunt înalte și luminoase.
+? Ce oraș au jefuit cruciații în 1204?
++ Constantinopol
+- Ierusalim
+- Roma
+= A slăbit mult Imperiul Bizantin.
+? Cine a recucerit Ierusalimul în 1187?
++ Saladin
+- Attila
+- Iustinian
+= Sultanul Egiptului și al Siriei.
+# Centralizarea statelor și criza de la sfârșitul Evului Mediu
+@cuvinte centralizare statală, Războiul de O Sută de Ani, Ioana d'Arc, Ioana Darc, ciuma neagră, moartea neagră, foamete, Reconquista, 1492, Statele Generale, Parlament, monarhia stărilor, Crécy, Azincourt, Ludovic al XI-lea
+## Pe scurt
+Între secolele XIII și XV regii și-au întărit puterea: au strâns taxe, au format armate și au chemat adunări ale stărilor. Secolul al XIV-lea a adus foamete, ciumă și războaie. Marea ciumă a ucis cam o treime dintre locuitorii Europei.
+## Definiții
+Centralizarea este adunarea puterii în mâna regelui, în locul nobililor.
+Monarhia stărilor: regele se sfătuiește cu reprezentanții clerului, nobililor și orașelor.
+Reconquista este recucerirea Peninsulei Iberice de către creștini.
+## Cronologie
+1302: primele Stări Generale în Franța
+1337-1453: Războiul de O Sută de Ani, între Franța și Anglia
+1347-1351: ciuma neagră
+1431: Ioana d'Arc este arsă pe rug
+1492: cade Granada, sfârșitul Reconquistei
+## Exemplu rezolvat
+Cum a schimbat ciuma societatea? Au rămas puțini muncitori, deci au cerut plăți mai bune. Nobilii au încercat să îi oprească, au izbucnit răscoale, iar în Apus șerbia a slăbit.
+## Greșeli frecvente
+Războiul de O Sută de Ani a durat 116 ani, cu pauze.
+Ciuma este produsă de o bacterie, transmisă mai ales prin purici; oamenii de atunci nu știau.
+## Întrebări
+? Între ce țări a fost Războiul de O Sută de Ani?
++ Franța și Anglia
+- Spania și Portugalia
+- Roma și Cartagina
+= Între 1337 și 1453.
+? Cam câți europeni a ucis ciuma neagră?
++ circa o treime
+- circa 1%
+- aproape toți
+= Estimările diferă, multe între 30% și 50%.
+? Ce s-a încheiat în 1492 la Granada?
++ Reconquista
+- prima cruciadă
+- lupta pentru învestitură
+= A căzut ultimul regat musulman din Iberia.
+? Ce înseamnă centralizare?
++ creșterea puterii regelui
+- împărțirea țării între nobili
+- mutarea orașelor
+= Regele controlează taxele și armata.
+? Cine a fost Ioana d'Arc?
++ o eroină franceză
+- o regină engleză
+- o împărăteasă bizantină
+= A ridicat asediul orașului Orléans în 1429.

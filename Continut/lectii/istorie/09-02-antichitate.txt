@@ -1,0 +1,316 @@
+@materie Istorie
+@clasa IX
+@capitol Zorii civilizației
+# Laboratorul istoriei: surse, timp, spațiu
+@cuvinte surse istorice, izvoare, cronologie, secol, mileniu, înainte de Hristos, era noastră, arheologie, sursă primară, sursă secundară, cum calculez secolul, periodizare, epocile istoriei
+## Pe scurt
+Istoricul reconstituie trecutul din surse: obiecte, texte, imagini, mărturii. Le compară, le datează și le așază în timp și spațiu. O singură sursă nu ajunge, pentru că fiecare arată doar un punct de vedere.
+## Definiții
+Sursa primară provine din epoca studiată; sursa secundară este scrisă mai târziu, pe baza altora.
+Cronologia așază faptele în ordinea lor.
+Anii dinaintea erei noastre se numără descrescător: 500 î.Hr. este înainte de 400 î.Hr.
+Epocile: preistorie, antichitate, Ev Mediu, epoca modernă, epoca contemporană.
+## Formule
+Secolul: numărul de sute plus 1; 1475 → secolul al XV-lea; 1500 → tot secolul al XV-lea
+Între un an î.Hr. și unul d.Hr.: se adună anii și se scade 1, pentru că nu există anul 0
+## Exemplu rezolvat
+Câți ani au trecut de la 44 î.Hr. la 14 d.Hr.? 44 + 14 - 1 = 57 de ani.
+## Greșeli frecvente
+Anul 1800 este ultimul din secolul al XVIII-lea, nu primul din al XIX-lea.
+O sursă primară nu este automat adevărată: și un martor poate greși sau minți.
+## Întrebări
+? În ce secol este anul 1601?
++ al XVII-lea
+- al XVI-lea
+- al XVIII-lea
+= 16 sute plus 1.
+? Ce este o sursă primară?
++ un document din epoca studiată
+- un manual
+- un film istoric
+= Este creată în acea vreme.
+? Care an este mai vechi?
++ 700 î.Hr.
+- 300 î.Hr.
+- 100 d.Hr.
+= Înainte de Hristos numărăm descrescător.
+? Câți ani sunt între 10 î.Hr. și 10 d.Hr.?
++ 19
+- 20
+- 21
+= Nu există anul 0.
+? De ce comparăm mai multe surse?
++ fiecare are un punct de vedere
+- ca să fie textul mai lung
+- pentru că toate mint
+= Comparația arată ce se confirmă.
+# Preistoria: de la unelte de piatră la primele sate
+@cuvinte paleolitic, neolitic, mezolitic, epoca bronzului, epoca fierului, Homo sapiens, revoluția neolitică, Cucuteni, Gânditorul de la Hamangia, agricultură, domesticire, vânători culegători
+## Pe scurt
+Preistoria este perioada dinaintea scrisului, cea mai lungă din istoria omului. Vânătorii-culegători au folosit unelte de piatră. În neolitic oamenii au început să cultive plante, să crească animale și să trăiască în sate.
+## Definiții
+Paleoliticul este vârsta pietrei cioplite, neoliticul este vârsta pietrei șlefuite.
+Revoluția neolitică este trecerea de la vânătoare și cules la agricultură și creșterea animalelor.
+Epoca metalelor cuprinde folosirea aramei, a bronzului și a fierului.
+## Cronologie
+Circa 300.000 de ani în urmă: apare Homo sapiens
+Circa 10.000 î.Hr.: încep agricultura și satele, în Orientul Apropiat
+Mileniile V-IV î.Hr.: cultura Cucuteni, cu ceramică pictată
+Sfârșitul mileniului al IV-lea î.Hr.: apare scrisul; începe istoria
+## Exemplu rezolvat
+De ce a schimbat agricultura societatea? Hrana putea fi păstrată, oamenii s-au așezat într-un loc, populația a crescut, iar unii au putut face alte munci: olari, țesători, războinici, preoți.
+## Greșeli frecvente
+Oamenii nu au trăit în același timp cu dinozaurii; aceștia dispăruseră de circa 66 de milioane de ani.
+Epocile nu încep peste tot în același moment.
+## Întrebări
+? Ce desparte preistoria de istorie?
++ apariția scrisului
+- descoperirea focului
+- roata
+= Textele sunt surse noi.
+? Ce este revoluția neolitică?
++ începutul agriculturii
+- un război
+- inventarea hârtiei
+= Oamenii au început să producă hrana.
+? Prin ce este cunoscută cultura Cucuteni?
++ ceramica pictată
+- piramide
+- monede de aur
+= Are spirale și culori pe bază de alb, roșu și negru.
+? Care epocă vine prima?
++ paleoliticul
+- neoliticul
+- epoca fierului
+= Este vârsta pietrei cioplite.
+? Ce au făcut posibil surplusurile de hrană?
++ apariția meseriilor
+- dispariția satelor
+- sfârșitul comerțului
+= Nu toți mai trebuiau să caute mâncare.
+# Mesopotamia și Egiptul antic
+@cuvinte Mesopotamia, Egipt, sumerieni, Babilon, Hammurabi, faraon, piramide, Keops, hieroglife, cuneiform, Nil, Tigru, Eufrat, ziggurat, mumie, Ramses, Tutankhamon, scrib
+## Pe scurt
+Primele state au apărut pe văile marilor fluvii, unde irigațiile cereau organizare. În Mesopotamia, între Tigru și Eufrat, au existat orașe-state, apoi imperii. Egiptul, pe Nil, a fost condus de faraoni socotiți zei.
+## Definiții
+Orașul-stat este un oraș cu teritoriul din jur și cu conducere proprie.
+Scrierea cuneiformă avea semne în formă de cui, apăsate în lut. Hieroglifele erau semne-imagini egiptene.
+Faraonul era conducător politic și religios.
+Zigguratul era un templu în trepte din Mesopotamia.
+## Cronologie
+Sfârșitul mileniului al IV-lea î.Hr.: scrierea, la sumerieni
+Circa 3100 î.Hr.: unirea Egiptului de Sus cu Egiptul de Jos
+Secolul al XXVI-lea î.Hr.: marea piramidă a lui Keops
+Secolul al XVIII-lea î.Hr.: Codul lui Hammurabi, la Babilon
+30 î.Hr.: Egiptul devine provincie romană
+## Exemplu rezolvat
+Asemănări: agricultură cu irigații, religie cu mai mulți zei, societate împărțită în grupuri. Deosebiri: Mesopotamia a fost adesea fărâmițată și cucerită, Egiptul, apărat de deșert, a rămas mai mult timp unit.
+## Greșeli frecvente
+Piramidele erau morminte, nu temple.
+Cleopatra a trăit mai aproape în timp de noi decât de construirea marii piramide.
+## Întrebări
+? Între ce fluvii se află Mesopotamia?
++ Tigru și Eufrat
+- Nil și Congo
+- Ind și Gange
+= Numele înseamnă „între râuri”.
+? Cine a dat un cod de legi celebru la Babilon?
++ Hammurabi
+- Keops
+- Ramses al II-lea
+= În secolul al XVIII-lea î.Hr.
+? Ce erau piramidele?
++ morminte regale
+- palate
+- piețe
+= Erau construite pentru faraoni.
+? Cum se numește scrierea pe tăblițe de lut?
++ cuneiformă
+- chirilică
+- latină
+= Semnele au formă de cui.
+? De ce au apărut primele state pe văile fluviilor?
++ irigațiile cereau organizare
+- era frig în rest
+- nu existau alte râuri
+= Munca în comun a cerut conducere.
+# Cultura Orientului antic: scris, religie, știință
+@cuvinte Epopeea lui Ghilgameș, alfabet fenician, fenicieni, evrei, monoteism, politeism, Vechiul Testament, calendar egiptean, sistem sexagesimal, Osiris, mumificare, Cartea Morților, ierusalim
+## Pe scurt
+Orientul antic a dat scrisul, primele legi scrise, calendarul și primele opere literare. Majoritatea popoarelor credeau în mai mulți zei; evreii au dezvoltat credința într-un singur Dumnezeu. Fenicienii au răspândit alfabetul.
+## Definiții
+Politeismul este credința în mai mulți zei, monoteismul în unul singur.
+Alfabetul fenician avea 22 de semne pentru consoane; din el s-a dezvoltat alfabetul grecesc.
+Epopeea lui Ghilgameș este una dintre cele mai vechi opere literare păstrate.
+Mumificarea păstra trupul pentru viața de după moarte, după credința egiptenilor.
+## Formule
+De la mesopotamieni: împărțirea orei în 60 de minute și a cercului în 360 de grade
+De la egipteni: calendar solar de 365 de zile
+Drumul alfabetului: fenician → grecesc → latin
+## Exemplu rezolvat
+De ce a fost alfabetul un progres? Cuneiformele și hieroglifele cereau sute de semne, știute de puțini scribi. Alfabetul are puține semne, deci scrisul s-a putut învăța mai ușor.
+## Greșeli frecvente
+Hieroglifele nu sunt un alfabet simplu: unele semne arată sunete, altele cuvinte.
+Alfabetul fenician nu nota vocalele; grecii le-au adăugat.
+## Întrebări
+? Cine a răspândit alfabetul în Mediterana?
++ fenicienii
+- romanii
+- hitiții
+= Erau negustori și navigatori.
+? Ce popor antic este legat de monoteism?
++ evreii
+- sumerienii
+- egiptenii, în toată istoria lor
+= Credința într-un singur Dumnezeu este în Vechiul Testament.
+? De unde vine împărțirea orei în 60 de minute?
++ din Mesopotamia
+- din Roma
+- din Grecia modernă
+= Mesopotamienii numărau în baza 60.
+? Ce au adăugat grecii alfabetului?
++ vocalele
+- cifrele arabe
+- hieroglifele
+= Fenicienii notau doar consoane.
+? Ce este Epopeea lui Ghilgameș?
++ o operă literară mesopotamiană
+- o piramidă
+- un cod de legi roman
+= Vorbește despre prietenie și căutarea nemuririi.
+@capitol Originile civilizației europene
+# Colonizarea greacă: Atena și Sparta
+@cuvinte polis, Atena, Sparta, colonizarea greacă, Histria, Tomis, Callatis, oligarhie, democrație, Solon, Clistene, Pericle, hiloți, metropolă, colonie, ostracism
+## Pe scurt
+Între secolele VIII și VI î.Hr., grecii au întemeiat colonii pe țărmurile Mediteranei și ale Mării Negre. Orașul-stat se numea polis. Atena a ajuns la democrație, Sparta era condusă de câțiva și organizată ca o tabără militară.
+## Definiții
+Polisul este orașul-stat grecesc: orașul, satele din jur și comunitatea cetățenilor.
+Colonia este o așezare nouă, legată de orașul-mamă, numit metropolă.
+Oligarhia este conducerea de către puțini, democrația este conducerea de către cetățeni.
+Hiloții erau oamenii fără libertate care lucrau pământul spartanilor.
+## Cronologie
+Secolul al VII-lea î.Hr.: Histria, pe țărmul Mării Negre
+594 î.Hr.: reformele lui Solon la Atena
+508 î.Hr.: reformele lui Clistene, baza democrației
+Secolul al V-lea î.Hr.: epoca lui Pericle
+## Exemplu rezolvat
+Atena și Sparta: la Atena, Adunarea cetățenilor vota legile; la Sparta decideau doi regi, bătrânii din Gerusia și eforii. La Atena băieții învățau citit, muzică și sport; la Sparta educația era mai ales militară.
+## Greșeli frecvente
+Democrația ateniană nu era pentru toți: femeile, sclavii și străinii nu votau.
+Histria, Callatis și Tomis au fost colonii grecești, nu romane, la început.
+## Întrebări
+? Ce este un polis?
++ un oraș-stat grecesc
+- un templu
+- o monedă
+= Avea conducere și legi proprii.
+? Ce colonie greacă a fost pe teritoriul României?
++ Histria
+- Sarmizegetusa
+- Napoca
+= Se află în Dobrogea.
+? Cine conducea la Sparta?
++ doi regi, Gerusia și eforii
+- Adunarea tuturor locuitorilor
+- un faraon
+= Era o oligarhie.
+? Cine nu avea drept de vot la Atena?
++ femeile și sclavii
+- cetățenii săraci
+- soldații
+= Doar bărbații cetățeni votau.
+? Ce reforme au pus baza democrației ateniene?
++ ale lui Clistene
+- ale lui Alexandru
+- ale lui Licurg
+= În 508 î.Hr.
+# Războaiele grecilor și Alexandru Macedon
+@cuvinte războaiele medice, Maraton, Termopile, Salamina, Leonida, războiul peloponesiac, Alexandru cel Mare, Filip al II-lea, Darius, Xerxes, Gaugamela, elenism, Alexandria, perși
+## Pe scurt
+Grecii s-au aliat și au respins de două ori invazia perșilor. Apoi Atena și Sparta s-au luptat între ele și au slăbit. Macedonia a profitat, iar Alexandru cel Mare a cucerit Imperiul Persan și a răspândit cultura greacă în Orient.
+## Definiții
+Războaiele medice sunt luptele dintre greci și perși.
+Războiul peloponesiac a fost lupta dintre alianțele conduse de Atena și Sparta.
+Elenismul este amestecul culturii grecești cu cele orientale, după Alexandru.
+## Cronologie
+490 î.Hr.: Maraton, victorie ateniană
+480 î.Hr.: Termopile și Salamina
+431-404 î.Hr.: războiul peloponesiac, câștigat de Sparta
+336-323 î.Hr.: domnia lui Alexandru cel Mare
+331 î.Hr.: Gaugamela, înfrângerea decisivă a perșilor
+## Exemplu rezolvat
+De ce s-a destrămat imperiul lui Alexandru? A murit la 32 de ani, fără un urmaș capabil să conducă. Generalii lui au împărțit teritoriile în regate, printre care Egiptul Ptolemeilor.
+## Greșeli frecvente
+La Termopile grecii au pierdut; victoria a venit pe mare, la Salamina.
+Alexandru era macedonean și fusese elevul lui Aristotel, nu al lui Socrate.
+## Întrebări
+? Unde au învins atenienii în 490 î.Hr.?
++ la Maraton
+- la Termopile
+- la Gaugamela
+= Împotriva perșilor.
+? Cine a câștigat războiul peloponesiac?
++ Sparta
+- Atena
+- Persia
+= În 404 î.Hr.
+? Cine a fost profesorul lui Alexandru?
++ Aristotel
+- Platon
+- Socrate
+= L-a chemat Filip al II-lea.
+? Ce este elenismul?
++ amestecul culturii grecești cu cea orientală
+- o religie persană
+- un tip de corabie
+= S-a răspândit după cuceririle lui Alexandru.
+? Ce bătălie navală au câștigat grecii în 480 î.Hr.?
++ Salamina
+- Maraton
+- Actium
+= Flota persană a fost înfrântă.
+# Modele culturale în lumea greco-romană
+@cuvinte cultură greacă, cultură romană, teatru antic, filosofie greacă, Socrate, Platon, Aristotel, Homer, Iliada, Partenon, drept roman, apeducte, Colosseum, limba latină, arte liberale, Jocurile Olimpice, olimpiade
+## Pe scurt
+Grecii au dat filosofia, teatrul, istoria scrisă și ordinele arhitecturale. Romanii au preluat multe de la ei și au adăugat dreptul, drumurile și ingineria. Moștenirea lor se vede în limbi, legi, clădiri și școli.
+## Definiții
+Ordinele arhitecturale grecești: doric, ionic și corintic, recunoscute după coloane.
+Tragedia și comedia sunt genuri de teatru născute la Atena.
+Dreptul roman este sistemul de legi care stă la baza multor coduri europene.
+Apeductul aducea apa în orașe pe canale și arcade.
+## Cronologie
+776 î.Hr.: prima ediție atestată a Jocurilor Olimpice
+Secolul al V-lea î.Hr.: Partenonul de la Atena
+451-450 î.Hr.: Legea celor XII Table, la Roma
+80 d.Hr.: inaugurarea Colosseumului
+## Exemplu rezolvat
+Ce avem astăzi de la romani? Limba română vine din latină. Cuvinte juridice precum „contract” și „testament” sunt latinești. Arcul și betonul lor se mai văd în poduri și clădiri.
+## Greșeli frecvente
+Socrate nu a scris nimic; îl cunoaștem mai ales din dialogurile lui Platon.
+Colosseumul este la Roma, Partenonul la Atena, Panteonul roman este altă clădire.
+## Întrebări
+? Care este un ordin arhitectural grecesc?
++ doric
+- gotic
+- baroc
+= Celelalte sunt ionic și corintic.
+? Ce au dezvoltat mai ales romanii?
++ dreptul și ingineria
+- hieroglifele
+- alfabetul fenician
+= Au construit drumuri și apeducte.
+? Cum îl cunoaștem pe Socrate?
++ din scrierile lui Platon
+- din cărțile lui
+- din hieroglife
+= Socrate nu a scris.
+? Când sunt atestate primele Jocuri Olimpice?
++ 776 î.Hr.
+- 80 d.Hr.
+- 1896 î.Hr.
+= La Olympia, în Grecia.
+? Unde este Partenonul?
++ la Atena
+- la Roma
+- la Sparta
+= Este templul Atenei de pe Acropole.

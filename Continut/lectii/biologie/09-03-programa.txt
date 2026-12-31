@@ -1,0 +1,520 @@
+@materie Biologie
+@clasa IX
+@capitol Știința ca proces
+# Metoda științifică: ipoteză, experiment, concluzie
+@cuvinte metodă științifică, ipoteză, experiment, variabilă, variabilă independentă, dependentă, grup de control, lot martor, observație, etica cercetării, placebo, concluzie, corelație, cauzalitate
+## Pe scurt
+Știința pornește de la o observație și o întrebare. Formulăm o ipoteză care poate fi verificată, facem un experiment în care schimbăm un singur lucru, măsurăm și tragem o concluzie. Alții trebuie să poată repeta experimentul.
+## Definiții
+Ipoteza este un răspuns provizoriu, care poate fi confirmat sau infirmat.
+Variabila independentă este ceea ce schimbăm; variabila dependentă este ceea ce măsurăm.
+Grupul de control nu primește schimbarea și servește la comparație.
+Etica cercetării cere acord, siguranță, date adevărate și grijă față de oameni și animale.
+## Exemplu rezolvat
+Întrebare: lumina ajută creșterea fasolei? Punem 10 plante la lumină și 10 la întuneric, cu același sol, aceeași apă și temperatură.
+Variabila independentă: lumina. Variabila dependentă: înălțimea. Grupul de control: plantele ținute în condiții obișnuite de lumină.
+## Greșeli frecvente
+Dacă schimbi două lucruri odată, nu știi care a avut efect.
+Două lucruri care apar împreună nu sunt neapărat cauză și efect.
+## Întrebări
+? Ce este o ipoteză?
++ un răspuns provizoriu care se poate verifica
+- o concluzie sigură
+- un instrument
+= Experimentul o poate confirma sau infirma.
+? Ce este variabila independentă?
++ ceea ce schimbă cercetătorul
+- ceea ce măsoară
+- ceea ce rămâne la fel
+= Efectul se vede în variabila dependentă.
+? La ce folosește grupul de control?
++ la comparație
+- la decor
+- la scurtarea timpului
+= Arată ce se întâmplă fără schimbare.
+? Câte variabile schimbăm odată într-un experiment simplu?
++ una
+- două
+- toate
+= Astfel știm ce a produs efectul.
+? De ce trebuie să fie repetabil un experiment?
++ ca alții să verifice rezultatul
+- ca să coste mai mult
+- nu trebuie
+= Un rezultat izolat poate fi întâmplător.
+@capitol Celula
+# Moleculele vieții: apă, glucide, lipide, proteine, acizi nucleici
+@cuvinte molecule, apă, săruri minerale, proteine, glucide, lipide, vitamine, acizi nucleici, ATP, aminoacizi, amidon, celuloză, glicogen, enzime, hormoni, anticorpi, hemoglobină, colesterol, dietă echilibrată, calorii
+## Pe scurt
+Celulele sunt făcute din apă, săruri și molecule organice. Glucidele dau energie rapidă, lipidele păstrează energie și formează membrane, proteinele construiesc și fac să meargă reacțiile, acizii nucleici păstrează informația.
+## Definiții
+Proteinele sunt lanțuri de aminoacizi; enzimele, anticorpii și hemoglobina sunt proteine.
+Glucidele simple sunt glucoza și fructoza; cele complexe sunt amidonul, glicogenul și celuloza.
+Lipidele cuprind grăsimile, fosfolipidele din membrane și colesterolul.
+ATP este molecula care transportă energia în celulă.
+Vitaminele sunt necesare în cantități mici și ajută mai ales enzimele.
+## Formule
+Energie la 1 g: glucide 4 kcal; proteine 4 kcal; lipide 9 kcal
+Cum recunoști amidonul: cu iod se colorează în albastru închis
+## Exemplu rezolvat
+Câtă energie are un aliment cu 30 g glucide, 5 g proteine și 10 g lipide?
+30 · 4 + 5 · 4 + 10 · 9 = 120 + 20 + 90 = 230 kcal.
+## Greșeli frecvente
+Grăsimile nu sunt inutile: fără ele nu există membrane celulare.
+Celuloza este glucid, dar omul nu o poate digera; este fibră.
+## Întrebări
+? Din ce sunt formate proteinele?
++ aminoacizi
+- glucoză
+- acizi grași
+= Aminoacizii se leagă în lanțuri.
+? Care moleculă transportă energia în celulă?
++ ATP
+- celuloza
+- colesterolul
+= Se formează mai ales în mitocondrii.
+? Câte kcal dă 1 g de lipide?
++ 9
+- 4
+- 1
+= Mai mult decât dublul glucidelor.
+? Unde găsim amidon?
++ în cartofi și cereale
+- în carne
+- în ulei
+= Este rezerva de glucide a plantelor.
+? Ce rol au enzimele?
++ grăbesc reacțiile
+- păstrează informația ereditară
+- transportă oxigenul
+= Sunt catalizatori biologici.
+# Difuzia, osmoza și transportul prin membrană
+@cuvinte difuzie, osmoză, transport activ, transport pasiv, membrană celulară, semipermeabilă, soluție hipertonică, hipotonică, izotonică, plasmoliză, turgescență, difuzie facilitată, endocitoză, exocitoză, permeabilitate selectivă
+## Pe scurt
+Membrana lasă să treacă unele substanțe și le oprește pe altele. Unele trec singure, de la concentrație mare la mică, fără consum de energie; altele sunt împinse în sens invers, cu consum de ATP.
+## Definiții
+Difuzia este mișcarea particulelor de la concentrație mare la concentrație mică.
+Osmoza este trecerea apei printr-o membrană, spre soluția mai concentrată.
+Transportul activ duce substanțe împotriva diferenței de concentrație, cu energie.
+Plasmoliza este desprinderea citoplasmei de perete când celula vegetală pierde apă.
+Turgescența este starea celulei vegetale pline cu apă.
+## Formule
+Mediu hipotonic (mai diluat): apa intră în celulă
+Mediu izotonic: apa intră și iese în mod egal
+Mediu hipertonic (mai concentrat): apa iese din celulă
+## Exemplu rezolvat
+De ce lasă salata apă când pui sare? În afara celulelor soluția devine mai concentrată, iar apa iese prin osmoză. Frunzele se înmoaie.
+## Greșeli frecvente
+La osmoză trece apa, nu sarea.
+Globulele roșii puse în apă curată se umflă și se sparg; celula vegetală nu se sparge, fiindcă are perete.
+## Întrebări
+? Ce trece prin membrană la osmoză?
++ apa
+- sarea
+- proteinele
+= Merge spre soluția mai concentrată.
+? Ce consumă energie?
++ transportul activ
+- difuzia
+- osmoza
+= Se face împotriva concentrației.
+? Ce pățește o celulă animală în mediu hipertonic?
++ pierde apă și se micșorează
+- se umflă
+- rămâne la fel
+= Apa iese spre soluția concentrată.
+? Cum pătrunde oxigenul în celulă?
++ prin difuzie
+- prin transport activ
+- prin endocitoză
+= Este mai mult afară decât în celulă.
+? De ce stau drepte plantele udate?
++ celulele lor sunt turgescente
+- au oase
+- îngheață
+= Apa apasă pe peretele celular.
+@capitol Niveluri de organizare
+# De la celulă la biosferă
+@cuvinte niveluri de organizare, individ, specie, populație, biocenoză, biotop, ecosistem, biosferă, țesut, organ, sistem de organe, organism, unicelular, pluricelular, factori limitativi, densitate
+## Pe scurt
+Lumea vie este organizată pe trepte: celulă, țesut, organ, sistem de organe, organism, apoi populație, biocenoză, ecosistem și biosferă. La fiecare treaptă apar însușiri noi.
+## Definiții
+Specia cuprinde indivizi asemănători, care se pot înmulți între ei și au urmași fertili.
+Populația este formată din indivizii aceleiași specii dintr-un loc.
+Biocenoza este totalitatea viețuitoarelor dintr-un loc; biotopul este locul, cu factorii lui fără viață.
+Ecosistemul înseamnă biotop și biocenoză, împreună.
+Biosfera cuprinde toate ecosistemele Pământului.
+## Formule
+Densitatea populației: indivizi / suprafață
+Schimbarea populației: nașteri + sosiri - decese - plecări
+## Exemplu rezolvat
+Într-un lac: un crap este individ; toți crapii sunt o populație; peștii, plantele, bacteriile și insectele sunt biocenoza; apa, lumina și mâlul sunt biotopul; toate împreună sunt ecosistemul.
+## Greșeli frecvente
+O populație are o singură specie; o biocenoză are mai multe.
+Catârul nu este o specie: de obicei este steril.
+## Întrebări
+? Ce cuprinde un ecosistem?
++ biotopul și biocenoza
+- doar animalele
+- doar apa și solul
+= Sunt locul și viețuitoarele lui.
+? Toți urșii bruni dintr-o pădure formează:
++ o populație
+- o biocenoză
+- un ecosistem
+= Sunt din aceeași specie.
+? Ce vine imediat după țesut?
++ organul
+- celula
+- populația
+= Mai multe țesuturi formează un organ.
+? 200 de iepuri pe 4 km² înseamnă ce densitate?
++ 50 pe km²
+- 800 pe km²
+- 4 pe km²
+= 200 / 4.
+? Ce este biotopul?
++ locul de viață, cu factorii lui fără viață
+- totalitatea animalelor
+- o specie rară
+= Cuprinde lumina, apa, solul, temperatura.
+@capitol Diversitatea lumii vii
+# Bacterii, arhee și virusuri
+@cuvinte bacterii, arhee, procariote, virusuri, nucleoid, flagel, coci, bacili, spirili, spori, antibiotice, Lactobacillus, fixarea azotului, bacterii patogene, tuberculoză, microbiom, de ce virusurile nu sunt vii
+## Pe scurt
+Bacteriile și arheele sunt procariote: celule mici, fără nucleu. Multe sunt folositoare: descompun resturi, fac iaurt, fixează azotul. Unele produc boli. Virusurile nu sunt celule și se înmulțesc doar în celule vii.
+## Definiții
+Nucleoidul este zona din celula procariotă în care se află ADN-ul.
+După formă: cocii sunt sferici, bacilii sunt alungiți, spirilii sunt spiralați.
+Arheele trăiesc adesea în medii extreme: izvoare fierbinți, ape foarte sărate; au membrane și gene diferite de ale bacteriilor.
+Virusul este format din material genetic și un înveliș de proteine.
+## Exemplu rezolvat
+De ce nu iei antibiotic la gripă? Gripa este produsă de un virus. Antibioticele acționează asupra bacteriilor, de exemplu asupra peretelui lor celular, pe care virusul nu îl are. Folosite fără rost, favorizează bacteriile rezistente.
+## Greșeli frecvente
+Nu toate bacteriile sunt dăunătoare; în intestin trăiesc multe care ne ajută.
+Bacteriile nu au nucleu, dar au ADN și ribozomi.
+## Întrebări
+? Ce nu are o bacterie?
++ nucleu
+- ADN
+- ribozomi
+= ADN-ul stă liber, în nucleoid.
+? De ce nu sunt socotite virusurile vii, de obicei?
++ nu au celule și nu se înmulțesc singure
+- sunt prea mari
+- nu au material genetic
+= Au nevoie de o celulă-gazdă.
+? Ce formă au bacilii?
++ alungită
+- sferică
+- spiralată
+= Cei sferici sunt cocii.
+? Unde trăiesc multe arhee?
++ în medii extreme
+- doar în om
+- doar în pește
+= De exemplu în ape fierbinți sau foarte sărate.
+? Asupra cui acționează antibioticele?
++ bacteriilor
+- virusurilor
+- tuturor celulelor
+= De aceea nu tratează gripa.
+# Protozoare și alge: eucariote simple
+@cuvinte protozoare, protiste, amibă, parameci, Plasmodium, malarie, euglenă, flagelate, ciliate, sporozoare, alge, diatomee, alge brune, chromista, plancton, înflorirea apelor, pseudopode
+## Pe scurt
+Protozoarele sunt eucariote cu o singură celulă, care se hrănesc de obicei cu alte viețuitoare. Algele fac fotosinteză și dau o mare parte din oxigenul planetei. Unele protozoare produc boli.
+## Definiții
+Amiba se mișcă și se hrănește prin pseudopode, prelungiri ale celulei.
+Ciliatele, ca parameciul, se mișcă prin cili; flagelatele, prin flageli.
+Sporozoarele sunt parazite; Plasmodium produce malaria și este transmis de țânțarul anofel.
+Diatomeele sunt alge microscopice cu înveliș de siliciu.
+Algele brune, precum laminaria, pot ajunge la zeci de metri.
+## Exemplu rezolvat
+Ce este înflorirea apelor? Îngrășămintele ajung în lac, algele se înmulțesc foarte mult, apoi mor. Bacteriile care le descompun consumă oxigenul, iar peștii se sufocă.
+## Greșeli frecvente
+Malaria nu este dată de țânțar, ci de protozoarul pe care îl transmite.
+Algele brune arată ca niște plante, dar sunt clasificate în alt grup.
+## Întrebări
+? Cum se mișcă amiba?
++ prin pseudopode
+- prin cili
+- prin aripioare
+= Sunt prelungiri ale citoplasmei.
+? Ce organism produce malaria?
++ Plasmodium
+- parameciul
+- o bacterie
+= Este un protozoar parazit.
+? Ce au diatomeele?
++ înveliș de siliciu
+- frunze
+- schelet de os
+= Învelișurile lor formează roci numite diatomite.
+? Ce grup are cili?
++ ciliatele
+- sporozoarele
+- amibele
+= Parameciul este un exemplu.
+? Ce consumă oxigenul după înflorirea apelor?
++ bacteriile care descompun algele
+- peștii
+- lumina
+= De aceea mor peștii.
+# Ciupercile: drojdii, mucegaiuri, ciuperci cu pălărie
+@cuvinte fungi, ciuperci, drojdie, mucegai, Penicillium, penicilină, hife, miceliu, spori, chitină, licheni, micorize, ciuperci otrăvitoare, buretele viperei, candida, saprofite, parazite
+## Pe scurt
+Ciupercile nu sunt plante: nu fac fotosinteză și au perete celular din chitină. Se hrănesc absorbind substanțe organice. Descompun resturile, ne dau pâine, brânzeturi și antibiotice, dar unele produc boli sau otrăviri.
+## Definiții
+Hifele sunt filamentele din care este formată ciuperca; împreună formează miceliul.
+Ciupercile saprofite trăiesc pe resturi, cele parazite pe viețuitoare.
+Lichenul este asocierea dintre o ciupercă și o algă sau o cianobacterie.
+Micoriza este asocierea dintre o ciupercă și rădăcina unei plante.
+## Exemplu rezolvat
+De ce crește aluatul? Drojdia transformă zaharurile în dioxid de carbon și alcool. Gazul umflă aluatul, iar alcoolul se evaporă la copt.
+## Greșeli frecvente
+Ce culegem este doar partea care face sporii; miceliul rămâne în sol.
+Nu există o regulă sigură de acasă pentru ciuperci otrăvitoare: fierberea sau lingurița de argint nu dovedesc nimic.
+## Întrebări
+? Din ce este peretele celular al ciupercilor?
++ chitină
+- celuloză
+- siliciu
+= Celuloza este la plante.
+? Ce este un lichen?
++ o ciupercă și o algă care trăiesc împreună
+- un mușchi
+- un animal
+= Alga face fotosinteză, ciuperca ține apa.
+? Ce gaz face aluatul să crească?
++ dioxidul de carbon
+- oxigenul
+- azotul
+= Rezultă din fermentație.
+? Din ce mucegai s-a obținut primul antibiotic folosit pe scară largă?
++ Penicillium
+- Candida
+- drojdia de bere
+= A dus la penicilină, descoperită de Fleming în 1928.
+? Cum se hrănesc ciupercile?
++ absorb substanțe organice
+- fac fotosinteză
+- vânează
+= Digeră în afara corpului și absorb.
+# Plantele: mușchi, ferigi, conifere, plante cu flori
+@cuvinte regnul plante, mușchi, briofite, ferigi, pteridofite, gimnosperme, conifere, brad, molid, angiosperme, monocotiledonate, dicotiledonate, vase conducătoare, spori, sămânță, floare, fruct, polenizare, fecundație
+## Pe scurt
+Plantele au cucerit treptat uscatul. Mușchii nu au vase conducătoare, ferigile au vase, dar se înmulțesc prin spori, gimnospermele au semințe neînchise în fruct, iar angiospermele au flori și fructe.
+## Definiții
+Vasele conducătoare: cele lemnoase duc apa și sărurile în sus; cele liberiene duc hrana făcută în frunze.
+Gimnospermele au semințele pe solzii conurilor: brad, molid, pin.
+Angiospermele au semințele închise în fruct.
+Monocotiledonatele au un cotiledon și frunze cu nervuri paralele: grâu, porumb, lalea. Dicotiledonatele au două: fasole, măr, trandafir.
+## Exemplu rezolvat
+Cum deosebești bradul de molid? La brad acele sunt turtite și conurile stau în sus; la molid acele au patru muchii și conurile atârnă.
+## Greșeli frecvente
+Mușchii și ferigile nu au flori și nici semințe.
+Nu toate coniferele sunt veșnic verzi: laricea (zada) își pierde acele toamna.
+## Întrebări
+? Ce plante au vase, dar nu au semințe?
++ ferigile
+- mușchii
+- coniferele
+= Se înmulțesc prin spori.
+? Unde stau semințele angiospermelor?
++ în fruct
+- pe solzii conului
+- pe frunze
+= Fructul provine din ovar.
+? Ce este grâul?
++ monocotiledonată
+- dicotiledonată
+- gimnospermă
+= Are frunze cu nervuri paralele.
+? Ce transportă vasele lemnoase?
++ apă și săruri
+- hrana din frunze
+- oxigen gazos
+= Hrana merge prin vasele liberiene.
+? Ce copac are conurile care atârnă?
++ molidul
+- bradul
+- stejarul
+= La brad conurile stau drept în sus.
+# Nevertebratele: de la bureți la insecte
+@cuvinte nevertebrate, spongieri, bureți, celenterate, meduză, hidră, corali, viermi lați, tenie, viermi cilindrici, limbric, viermi inelați, râmă, lipitoare, moluște, melc, scoică, caracatiță, artropode, arahnide, crustacei, insecte, metamorfoză
+## Pe scurt
+Nevertebratele nu au coloană vertebrală și sunt marea majoritate a speciilor de animale. De la bureți la insecte, corpul devine mai complex: apar țesuturi, organe, segmente, picioare articulate.
+## Definiții
+Spongierii (bureții) filtrează apa și nu au organe.
+Celenteratele au celule urzicătoare: meduza, hidra, coralii.
+Viermii sunt lați (tenia), cilindrici (limbricul) și inelați (râma, lipitoarea).
+Moluștele au corp moale: melci, scoici și cefalopode, precum caracatița.
+Artropodele au schelet extern din chitină și picioare articulate.
+## Formule
+Insecte: 3 perechi de picioare, corp din cap, torace și abdomen, antene
+Arahnide: 4 perechi de picioare, fără antene
+Crustacei decapozi (rac, crab): 5 perechi de picioare
+## Exemplu rezolvat
+Păianjenul este insectă? Are 8 picioare, nu are antene și are corpul din două părți. Deci este arahnidă, nu insectă.
+Fluturele are metamorfoză completă: ou, larvă (omidă), pupă, adult.
+## Greșeli frecvente
+Coralii sunt animale, nu plante.
+Râma este folositoare: aerisește solul; nu este dăunător.
+## Întrebări
+? Câte picioare are o insectă?
++ 6
+- 8
+- 10
+= Trei perechi, pe torace.
+? Din ce grup face parte râma?
++ viermi inelați
+- moluște
+- artropode
+= Corpul ei este format din inele.
+? Ce au celenteratele?
++ celule urzicătoare
+- schelet din os
+- aripi
+= Le folosesc la apărare și hrănire.
+? Din ce grup face parte caracatița?
++ moluște
+- crustacei
+- pești
+= Este cefalopod.
+? Care este ordinea la fluture?
++ ou, larvă, pupă, adult
+- ou, pupă, larvă, adult
+- larvă, ou, adult, pupă
+= Este metamorfoză completă.
+# Vertebratele: pești, amfibieni, reptile, păsări, mamifere
+@cuvinte vertebrate, pești, amfibieni, reptile, păsări, mamifere, branhii, plămâni, sânge rece, sânge cald, homeoterme, poikiloterme, inimă, solzi, pene, păr, ovipare, vivipare, metamorfoza broaștei, ornitorinc, coloană vertebrală
+## Pe scurt
+Vertebratele au coloană vertebrală și craniu. Cele cinci grupe obișnuite se deosebesc prin înveliș, respirație, inimă, temperatură și înmulțire. Trecerea de la apă la uscat a schimbat aproape tot corpul.
+## Definiții
+Homeotermele își păstrează temperatura corpului constantă: păsările și mamiferele.
+Poikilotermele au temperatura apropiată de a mediului: peștii, amfibienii, reptilele.
+Oviparele depun ouă; viviparele nasc pui.
+## Formule
+Pești: solzi, branhii, inimă cu 2 camere
+Amfibieni: piele umedă, plămâni și respirație prin piele, inimă cu 3 camere
+Reptile: piele uscată cu solzi, plămâni, de obicei 3 camere; la crocodil 4
+Păsări: pene, plămâni cu saci aerieni, 4 camere, ouă cu coajă tare
+Mamifere: păr, plămâni, 4 camere, puii sunt hrăniți cu lapte
+## Exemplu rezolvat
+Delfinul este pește? Respiră prin plămâni, are temperatură constantă, naște pui și îi hrănește cu lapte. Deci este mamifer.
+## Greșeli frecvente
+Liliacul este mamifer, nu pasăre.
+Nu toate mamiferele nasc pui: ornitorincul și echidna depun ouă.
+## Întrebări
+? Câte camere are inima păsărilor?
++ 4
+- 3
+- 2
+= La fel ca la mamifere.
+? Ce animal este amfibian?
++ salamandra
+- șopârla
+- țestoasa
+= Are piele umedă și larve de apă.
+? Prin ce respiră peștii?
++ branhii
+- piele
+- saci aerieni
+= Iau oxigenul dizolvat în apă.
+? Ce vertebrate au temperatura corpului constantă?
++ păsările și mamiferele
+- peștii și reptilele
+- amfibienii
+= Se numesc homeoterme.
+? Ce mamifer depune ouă?
++ ornitorincul
+- delfinul
+- liliacul
+= Este un mamifer primitiv din Australia.
+@capitol Conservarea lumii vii
+# Biodiversitatea: amenințări și ocrotire
+@cuvinte biodiversitate, specii pe cale de dispariție, specii invazive, arii protejate, parc național, rezervație, Delta Dunării, Natura 2000, defrișare, supraexploatare, poluare, capra neagră, zimbru, floare de colț, endemică, Lista Roșie
+## Pe scurt
+Biodiversitatea înseamnă varietatea genelor, a speciilor și a ecosistemelor. Omul o reduce prin distrugerea habitatelor, poluare, vânătoare și pescuit excesiv, specii aduse din alte părți și schimbarea climei. Ariile protejate o apără.
+## Definiții
+Specia endemică trăiește natural doar într-o anumită zonă.
+Specia invazivă este adusă din altă parte și le dă la o parte pe cele locale.
+Parcul național este o arie protejată mare; cel mai vechi din România este Retezat, din 1935.
+Natura 2000 este rețeaua europeană de arii protejate.
+Lista Roșie arată cât de amenințate sunt speciile.
+## Exemplu rezolvat
+Ce se întâmplă dacă dispar lupii dintr-o pădure? Cerbii se înmulțesc, mănâncă puieții, pădurea nu se mai reface, iar păsările își pierd cuiburile. O singură specie schimbă tot lanțul.
+## Greșeli frecvente
+O specie dispărută nu mai poate fi adusă înapoi prin protecție; trebuie apărată înainte.
+Ambrozia și alte plante invazive nu îmbogățesc natura locală, ci o sărăcesc.
+## Întrebări
+? Ce este o specie endemică?
++ una care trăiește natural doar într-o zonă
+- una care produce boli
+- una dispărută
+= De exemplu garofița Pietrei Craiului.
+? Care este cel mai vechi parc național din România?
++ Retezat
+- Delta Dunării
+- Cozia
+= Înființat în 1935.
+? Ce este Natura 2000?
++ o rețea europeană de arii protejate
+- un parc din București
+- o lege din anul 2000
+= Cuprinde situri din toate statele Uniunii.
+? Care este cauza principală a pierderii speciilor?
++ distrugerea habitatelor
+- eclipsele
+- mareele
+= Fără loc de viață, specia dispare.
+? Ce animal a fost readus în libertate în Carpați?
++ zimbrul
+- leul
+- ornitorincul
+= A dispărut din sălbăticie și a fost reintrodus.
+# Viețuitoare care transmit boli și cum ne ferim
+@cuvinte vectori, căpușă, cum scot o căpușă, mușcătură de câine, m-a mușcat un câine, animal mușcă, boala Lyme, borelioză, țânțar, malarie, virusul West Nile, rabie, turbare, purici, zoonoză, trichineloză, salmonela, toxoplasmoză, igienă, prevenire, vaccin
+## Pe scurt
+Unele animale transmit microbi sau paraziți la om. Le numim vectori sau rezervoare. Riscul scade mult prin igienă, îmbrăcăminte potrivită, vaccinarea animalelor și gătirea bună a cărnii.
+## Definiții
+Vectorul este viețuitoarea care duce un microb de la un organism la altul, de exemplu țânțarul.
+Zoonoza este o boală care trece de la animale la om.
+Prevenirea înseamnă măsurile luate înainte de îmbolnăvire.
+## Formule
+Căpușă: boala Lyme
+Țânțar: malarie, febra West Nile
+Câine, vulpe, liliac (mușcătură): rabie
+Carne de porc sau de mistreț negătită bine: trichineloză
+Ouă și carne crudă: salmoneloză
+## Exemplu rezolvat
+Ai găsit o căpușă pe piele. O prinzi cu o pensetă cât mai aproape de piele și o tragi drept, fără răsucire bruscă, ulei sau foc. Speli locul. Dacă apare o pată roșie care se întinde sau febră, mergi la medic.
+## Greșeli frecvente
+După mușcătura unui animal necunoscut nu aștepta simptomele de rabie: spală rana mult timp cu apă și săpun și mergi imediat la medic.
+Nu orice căpușă este infectată, dar orice înțepătură merită urmărită.
+## Întrebări
+? Ce boală transmite adesea căpușa?
++ boala Lyme
+- gripa
+- diabetul
+= Este produsă de o bacterie.
+? Ce faci întâi după o mușcătură de câine necunoscut?
++ speli rana și mergi la medic
+- aștepți o lună
+- pui ulei
+= Rabia se previne prin vaccin dat la timp.
+? Cum prevenim trichineloza?
++ gătim bine carnea și o controlăm la veterinar
+- bem ceai
+- luăm antibiotic mereu
+= Larvele mor la gătire bună.
+? Ce este o zoonoză?
++ o boală care trece de la animale la om
+- o plantă
+- un parc
+= Rabia este un exemplu.
+? Ce insectă transmite malaria?
++ țânțarul
+- albina
+- fluturele
+= Doar femela țânțarului anofel.

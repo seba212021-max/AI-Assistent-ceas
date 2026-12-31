@@ -2,9 +2,23 @@
 
 Fișier generat cu `scripts/coverage.py` din lecțiile care există cu adevărat.
 
-**Total: 350 de lecții** la clasele V-XII și facultate (introductiv). O lecție are explicație, definiții, un exemplu rezolvat, greșeli frecvente și 5 întrebări.
+**Total: 403 de lecții** la clasele V-XII și facultate (introductiv). O lecție are explicație, definiții, un exemplu rezolvat, greșeli frecvente și 5 întrebări.
 
-**Singura materie comparată punct cu punct cu programa este Logica, clasa a IX-a.** Lecțiile acoperă toate conținuturile, trunchi comun și specialitate, din [proiectul de programă din 2025](https://www.edu.ro/sites/default/files/_fi%C8%99iere/Minister/2025/programe_scolare_cons_pub/Logica_TC_CS_IX.pdf). Varianta aprobată prin Ordinul 6930/2025 nu a putut fi descărcată, deci nu a fost comparată.
+**Logica, clasa a IX-a, este singura materie acoperită complet după programă.** Lecțiile acoperă toate conținuturile, trunchi comun și specialitate, din [proiectul de programă din 2025](https://www.edu.ro/sites/default/files/_fi%C8%99iere/Minister/2025/programe_scolare_cons_pub/Logica_TC_CS_IX.pdf). Varianta aprobată prin Ordinul 6930/2025 nu a putut fi descărcată, deci nu a fost comparată.
+
+
+La celelalte materii de clasa a IX-a, lecțiile au fost comparate cu [proiectele de programă din 2025](https://www.edu.ro/cons_pub_programe_scolare_liceu), doar pentru trunchiul comun:
+
+| Materie, clasa a IX-a | Ce lipsește din trunchiul comun |
+| --- | --- |
+| Istorie | fiecare temă are o lecție; Renașterea și Reforma sunt la clasele a X-a și a VI-a |
+| Geografie | fiecare domeniu are o lecție; lipsesc aplicațiile practice și hazardele biologice |
+| Biologie | fiecare domeniu are o lecție; partea de specialitate este acoperită parțial |
+| Fizică | fiecare domeniu are o lecție; lipsesc lucrările de laborator |
+| Chimie | variația caracterului metalic este tratată doar pe scurt; gazul ideal este la fizică, clasa a X-a |
+| Matematică | geometria analitică este la clasa a X-a; specialitatea nu a fost comparată |
+| Limba și literatura română | memorialul de călătorie, poezia de dragoste din secolul al XVIII-lea, poezia istorică, schița |
+| Informatică | nu a fost comparată complet |
 
 Restul materiilor nu sunt complete. Clasa a IX-a are programe noi din anul școlar 2026-2027, iar lecțiile celorlalte materii urmează structura dinainte. Nicio lecție nu a fost verificată de un profesor.
 
@@ -12,14 +26,14 @@ Restul materiilor nu sunt complete. Clasa a IX-a are programe noi din anul școl
 
 | Materie | V | VI | VII | VIII | IX | X | XI | XII | Facultate |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Limba și literatura română | 3 | 3 | 2 | 3 | 4 | 4 | 11 | 3 | lipsă |
-| Matematică | 5 | 4 | 5 | 4 | 18 | 11 | 8 | 6 | 3 |
+| Limba și literatura română | 3 | 3 | 2 | 3 | 11 | 4 | 11 | 3 | lipsă |
+| Matematică | 5 | 4 | 5 | 4 | 20 | 11 | 8 | 6 | 3 |
 | Informatică | 2 | 2 | 2 | 2 | 4 | 4 | 3 | 2 | 3 |
-| Istorie | 2 | 2 | 2 | 3 | 3 | 3 | 4 | 14 | 3 |
-| Geografie | 2 | 2 | 3 | 2 | 4 | 2 | 3 | 5 | lipsă |
-| Fizică | lipsă | 3 | 2 | 2 | 5 | 4 | 4 | 2 | 3 |
-| Chimie | lipsă | lipsă | 2 | 2 | 5 | 3 | 2 | 2 | 3 |
-| Biologie | 2 | 2 | 2 | 2 | 5 | 3 | 11 | 3 | 3 |
+| Istorie | 2 | 2 | 2 | 3 | 17 | 3 | 4 | 14 | 3 |
+| Geografie | 2 | 2 | 3 | 2 | 12 | 2 | 3 | 5 | lipsă |
+| Fizică | lipsă | 3 | 2 | 2 | 12 | 4 | 4 | 2 | 3 |
+| Chimie | lipsă | lipsă | 2 | 2 | 8 | 3 | 2 | 2 | 3 |
+| Biologie | 2 | 2 | 2 | 2 | 17 | 3 | 11 | 3 | 3 |
 | Limba engleză | 1 | 1 | 1 | 1 | 4 | 2 | 1 | 1 | lipsă |
 | Limba franceză | 1 | 1 | 1 | 1 | 3 | 1 | 1 | 1 | lipsă |
 | Logică | lipsă | lipsă | lipsă | lipsă | 34 | lipsă | lipsă | lipsă | lipsă |
@@ -64,6 +78,11 @@ Unele materii nu se predau în toate clasele (de exemplu Logica, doar în a IX-a
 | VIII | Evaluarea Națională | Cum arată Evaluarea Națională la română |
 | VIII | Redactarea textelor | Textul argumentativ: opinie, argumente, concluzie |
 | IX | Noțiuni de teorie literară | Genurile literare: epic, liric, dramatic; Figurile de stil; Prozodie: rimă, ritm, măsură; Moduri de expunere și perspectiva narativă |
+| IX | Evoluția limbii române | De unde vine limba română; Limba standard, dialecte și graiuri |
+| IX | Forme literare incipiente | Mitul, legenda și basmul popular |
+| IX | Cultură și societate în prima parte a secolului al XIX-lea | Pașoptismul și „Dacia literară”; Costache Negruzzi: „Alexandru Lăpușneanul” |
+| IX | Construcția textului | Coeziunea și coerența unui text |
+| IX | Comunicare | Dialogul formal, discursul și conspectul |
 | X | Limbă și comunicare corectă | Greșeli frecvente de exprimare; Scrierea corectă cu cratimă și „i” |
 | X | Marii clasici și Junimea | Junimea, Titu Maiorescu și marii clasici |
 | X | Începuturile literaturii române | Cronicarii și Școala Ardeleană |
@@ -90,6 +109,8 @@ Unele materii nu se predau în toate clasele (de exemplu Logica, doar în a IX-a
 | IX | Funcția de gradul I | Funcția de gradul I |
 | IX | Funcția de gradul al II-lea | Ecuația de gradul al II-lea; Relațiile lui Viète; Funcția de gradul al II-lea și parabola; Semnul funcției de gradul al II-lea și inecuații |
 | IX | Vectori și trigonometrie | Vectori în plan; Funcții trigonometrice și cercul trigonometric; Formule trigonometrice; Teorema sinusurilor și teorema cosinusului |
+| IX | Elemente de logică matematică | Propoziții, predicate și cuantificatori în matematică |
+| IX | Progresii | Dobânda simplă și dobânda compusă |
 | X | Numere reale și complexe | Puteri și radicali; Logaritmi; Numere complexe |
 | X | Funcții și ecuații | Funcții injective, surjective și bijective; Funcția exponențială și funcția logaritmică; Ecuații exponențiale, logaritmice și iraționale |
 | X | Combinatorică și probabilități | Permutări, aranjamente, combinări; Binomul lui Newton; Probabilități și statistică; Procente, dobânzi și TVA |
@@ -130,6 +151,11 @@ Unele materii nu se predau în toate clasele (de exemplu Logica, doar în a IX-a
 | VIII | Țările Române între Europa și Imperiul Otoman | Brâncoveanu, Cantemir și Tudor Vladimirescu |
 | VIII | România în secolul XX | Viața în România comunistă și minoritățile din România |
 | IX | Antichitatea și Evul Mediu | Civilizația greacă și democrația ateniană; Roma antică: republică și imperiu; Feudalismul și Evul Mediu |
+| IX | Zorii civilizației | Laboratorul istoriei: surse, timp, spațiu; Preistoria: de la unelte de piatră la primele sate; Mesopotamia și Egiptul antic; Cultura Orientului antic: scris, religie, știință |
+| IX | Originile civilizației europene | Colonizarea greacă: Atena și Sparta; Războaiele grecilor și Alexandru Macedon; Modele culturale în lumea greco-romană |
+| IX | Geneza lumii medievale | Marile migrații și Carol cel Mare; Imperiul Bizantin; Islamul și expansiunea arabă |
+| IX | Credință, putere și cunoaștere în lumea medievală | Viața în Evul Mediu: orașe, bresle și lupta pentru învestitură; Cruciadele și timpul marilor catedrale; Centralizarea statelor și criza de la sfârșitul Evului Mediu |
+| IX | Tranziția spre modernitate | Absolutismul monarhic: „Statul sunt eu” |
 | X | Epoca modernă | Renașterea, umanismul și marile descoperiri geografice; Revoluția Franceză și Napoleon; Revoluția industrială |
 | XI | Lumea în secolul XX | Primul Război Mondial; Totalitarismul: fascism, nazism, comunism; Al Doilea Război Mondial; Războiul Rece |
 | XII | Popoare și spații istorice | Romanitatea românilor |
@@ -153,6 +179,13 @@ Unele materii nu se predau în toate clasele (de exemplu Logica, doar în a IX-a
 | VIII | România | Carpații, dealurile și câmpiile României |
 | VIII | Regiunile României | Dunărea, Delta, Marea Neagră și regiunile istorice |
 | IX | Terra, planeta oamenilor | Pământul în Univers și mișcările lui; Structura Pământului și plăcile tectonice; Atmosfera și clima; Relief, ape și harta |
+| IX | Geografia, știința spațiului | Hărți digitale, GPS și imagini din satelit |
+| IX | Pământul, corp cosmic | Eclipse, faze ale Lunii și explorarea spațiului |
+| IX | Elemente de geologie | Minerale, roci și timpul geologic |
+| IX | Relieful | Relieful făcut de râuri, mare, calcar, gheață și vânt |
+| IX | Atmosfera | Vremea: fronturi, presiune și harta sinoptică |
+| IX | Hidrosfera | Oceanul Planetar: salinitate, curenți, valuri și maree; Apele continentale: râuri, lacuri, ghețari, ape subterane |
+| IX | Biosfera și mediile naturale | Solurile și zonele naturale ale Pământului |
 | X | Geografie umană | Populația lumii: natalitate, migrații, orașe |
 | X | Geografie economică | Resurse, agricultură, industrie și servicii |
 | XI | Mediul și problemele lumii | Schimbările climatice și efectul de seră; Hazarde naturale: cutremure, inundații, uragane |
@@ -169,6 +202,8 @@ Unele materii nu se predau în toate clasele (de exemplu Logica, doar în a IX-a
 | VIII | Electricitate și căldură | Circuite electrice simple, serie și paralel |
 | VIII | Energia și viața | Curentul electric acasă: rezistență, putere, consum și siguranță |
 | IX | Mecanică și optică | Mișcarea rectilinie uniformă și uniform variată; Principiile mecanicii: legile lui Newton; Lucrul mecanic, puterea și energia; Impulsul și ciocnirile; Reflexia și refracția luminii |
+| IX | Noțiuni introductive | Măsurarea în fizică: erori și cifre semnificative |
+| IX | Mecanică | Mișcarea circulară uniformă; Frecarea și forța elastică; Atracția gravitațională, legile lui Kepler și sateliții; Echilibrul corpurilor și centrul de greutate; Curgerea fluidelor: continuitate și legea lui Bernoulli; Fizica siguranței rutiere: reacție, frânare, viraj |
 | X | Termodinamică și electricitate | Gazul ideal și transformările lui; Principiile termodinamicii și motoarele termice; Curentul electric și legea lui Ohm; Electromagnetism și inducție |
 | XI | Oscilații, unde și fizică modernă | Oscilații și pendul; Unde mecanice și sunetul; Efectul fotoelectric și fizica cuantică; Nucleul atomic și radioactivitatea |
 | XII | Fizică modernă | Atomul lui Bohr și spectrele; Semiconductori: dioda, tranzistorul și LED-ul |
@@ -182,6 +217,7 @@ Unele materii nu se predau în toate clasele (de exemplu Logica, doar în a IX-a
 | VII | Substanțe | Substanțe pure, amestecuri și separarea lor; Atom, simbol chimic, valență și formule |
 | VIII | Reacții chimice | Reacții chimice și egalarea ecuațiilor; Oxizi, acizi, baze și săruri |
 | IX | Chimie generală | Structura atomului și tabelul periodic; Legături chimice; Soluții și concentrații; Acizi, baze și pH; Reacții redox și electroliză |
+| IX | Clasificarea reacțiilor | Numărul de oxidare și tipurile de reacții; Pila Daniell, acumulatorul cu plumb și bateria litiu-ion; Calcule chimice: moli, puritate, randament |
 | X | Chimie organică | Alcani, alchene, alchine; Alcooli, acizi carboxilici și grăsimi; Zaharide și proteine |
 | XI | Reacții în chimia organică | Izomeria și tipurile de reacții organice |
 | XI | Compuși organici în viața de zi cu zi | Polimeri, săpunuri și medicamente |
@@ -202,8 +238,12 @@ Unele materii nu se predau în toate clasele (de exemplu Logica, doar în a IX-a
 | VII | Sănătatea corpului | Pubertatea și schimbările corpului |
 | VIII | Evoluție și mediu | Evoluția viețuitoarelor și selecția naturală |
 | VIII | Ereditate și mediu | De ce semănăm cu părinții: gene, cromozomi și variabilitate |
-| IX | Celula | Structura celulei; Diviziunea celulară: mitoza și meioza |
+| IX | Celula | Structura celulei; Diviziunea celulară: mitoza și meioza; Moleculele vieții: apă, glucide, lipide, proteine, acizi nucleici; Difuzia, osmoza și transportul prin membrană |
 | IX | Diversitatea lumii vii și ereditatea | Clasificarea viețuitoarelor; Legile lui Mendel; Ereditatea la om și bolile genetice |
+| IX | Știința ca proces | Metoda științifică: ipoteză, experiment, concluzie |
+| IX | Niveluri de organizare | De la celulă la biosferă |
+| IX | Diversitatea lumii vii | Bacterii, arhee și virusuri; Protozoare și alge: eucariote simple; Ciupercile: drojdii, mucegaiuri, ciuperci cu pălărie; Plantele: mușchi, ferigi, conifere, plante cu flori; Nevertebratele: de la bureți la insecte; Vertebratele: pești, amfibieni, reptile, păsări, mamifere |
+| IX | Conservarea lumii vii | Biodiversitatea: amenințări și ocrotire; Viețuitoare care transmit boli și cum ne ferim |
 | X | Țesuturi și funcții de nutriție | Țesuturi vegetale și animale; Fotosinteza; Respirația și fermentația |
 | XI | Funcțiile de relație la om | Neuronul și sinapsa; Sistemul nervos; Organele de simț: ochiul și urechea; Glandele endocrine; Sistemul osos și sistemul muscular |
 | XI | Funcțiile de nutriție și reproducere la om | Digestia și absorbția; Inima și circulația sângelui; Sângele, grupele sanguine și imunitatea; Respirația la om; Excreția și rinichii; Reproducerea la om |

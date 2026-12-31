@@ -10,6 +10,7 @@ Viteza este distanța parcursă în unitatea de timp; unitatea în SI este m/s.
 Accelerația este variația vitezei în unitatea de timp; unitatea este m/s².
 Punctul material este un model de corp căruia îi neglijăm dimensiunile.
 ## Formule
+Formula vitezei: v = d / t
 Mișcare uniformă: x = x0 + v·t
 Accelerația: a = Δv/Δt
 Legea vitezei: v = v0 + a·t

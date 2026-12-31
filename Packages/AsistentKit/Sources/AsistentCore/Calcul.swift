@@ -271,7 +271,7 @@ public enum Calcul {
         t = t.trimmingCharacters(in: .whitespaces)
         t = t.replacingOccurrences(of: #"\b(are|au|intr-) ?(?:o|un) (?=[a-z]+$)"#, with: "$1 1 ", options: .regularExpression)
         do {
-            if let r = baze(t) ?? unitati(t) ?? intregi(t) { return r }
+            if let r = secol(t) ?? baze(t) ?? unitati(t) ?? intregi(t) { return r }
             if let r = try procente(t) { return r }
             let e = expresie(t)
             if e.contains("=") { return try ecuatie(e) }
@@ -401,6 +401,19 @@ public enum Calcul {
             pasi.append("Resturile împărțirii la 2, citite invers: \(l.reversed().joined())")
         }
         return RezultatCalcul(rezultat: r, pasi: pasi)
+    }
+
+    /// „în ce secol e anul 1702” → secolul al XVIII-lea; „în ce secol e 44 î.Hr.” → secolul I î.Hr.
+    static func secol(_ t: String) -> RezultatCalcul? {
+        guard let g = gaseste(#"^(?:in |din )?(?:ce|care|al catelea) secol (?:e |este |era |a fost |cade |vine )?(?:anul )?(\d{1,4})( (?:i\.? ?hr\.?|i\.?e\.?n\.?|inainte de hristos))?(?: d\.? ?hr\.?)?$|^(?:anul )?(\d{1,4}) (?:e |este )?(?:in |din )?ce secol(?: e| este)?$"#, t), let an = Int(g[1] + g[3]), an > 0 else { return nil }
+        let s = (an - 1) / 100 + 1, r = roman(s), i = g[2].isEmpty ? "" : " î.Hr."
+        let nume = s == 1 ? "secolul I" : "secolul al \(r)-lea"
+        return RezultatCalcul(rezultat: nume + i, pasi: ["Secolul \(r)\(i): anii \(i.isEmpty ? "\((s - 1) * 100 + 1)-\(s * 100)" : "\(s * 100)-\((s - 1) * 100 + 1)")\(i)"])
+    }
+    static func roman(_ n: Int) -> String {
+        var n = n, r = ""
+        for (v, s) in [(1000, "M"), (900, "CM"), (500, "D"), (400, "CD"), (100, "C"), (90, "XC"), (50, "L"), (40, "XL"), (10, "X"), (9, "IX"), (5, "V"), (4, "IV"), (1, "I")] { while n >= v { r += s; n -= v } }
+        return r
     }
 
     static func intregi(_ t: String) -> RezultatCalcul? {

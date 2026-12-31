@@ -27,6 +27,10 @@ final class CalculTests: XCTestCase {
     func testIntregi() {
         for (q, a) in [("e 97 prim?", "Da, 97 e prim"), ("este 91 număr prim", "Nu, 91 nu e prim"), ("descompune 360 în factori primi", "2³ · 3² · 5")] { XCTAssertEqual(r(q), a, q) }
     }
+    func testSecol() {
+        for (q, a) in [("În ce secol e anul 1702?", "secolul al XVIII-lea"), ("in ce secol este 1500", "secolul al XV-lea"), ("ce secol e anul 2001", "secolul al XXI-lea"), ("în ce secol e anul 44 î.Hr.", "secolul I î.Hr."), ("anul 1900 e in ce secol", "secolul al XIX-lea")] { XCTAssertEqual(r(q), a, q) }
+        XCTAssertNil(r("în ce secol a trăit Eminescu")); XCTAssertNil(r("ce s-a întâmplat în secolul 19"))
+    }
     /// Întrebările obișnuite cu cifre nu sunt calcule.
     func testNuECalcul() {
         for q in ["Ce s-a întâmplat în 1918?", "articolul 15 din Constituție", "Când a fost Unirea din 1859?", "Ce este H2O?", "Revoluția din 1989", "Al Doilea Război Mondial 1939-1945 cauze", "24 ianuarie 1859", "ce e o ecuație de gradul 2", "cât trăiește un elefant", "câți ani are o broască", "e adevărat că în 1877 România și-a câștigat independența"] {

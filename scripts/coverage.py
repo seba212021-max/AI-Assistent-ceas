@@ -13,7 +13,18 @@ for f in sorted(glob.glob("Continut/lectii/*/*.txt")):
 n = sum(len(x) for a in d.values() for b in a.values() for x in b.values())
 o = ["# Acoperirea conținutului", "", "Fișier generat cu `scripts/coverage.py` din lecțiile care există cu adevărat.", "",
      f"**Total: {n} de lecții** la clasele V-XII și facultate (introductiv). O lecție are explicație, definiții, un exemplu rezolvat, greșeli frecvente și 5 întrebări.", "",
-     "**Singura materie comparată punct cu punct cu programa este Logica, clasa a IX-a.** Lecțiile acoperă toate conținuturile, trunchi comun și specialitate, din [proiectul de programă din 2025](https://www.edu.ro/sites/default/files/_fi%C8%99iere/Minister/2025/programe_scolare_cons_pub/Logica_TC_CS_IX.pdf). Varianta aprobată prin Ordinul 6930/2025 nu a putut fi descărcată, deci nu a fost comparată.", "",
+     "**Logica, clasa a IX-a, este singura materie acoperită complet după programă.** Lecțiile acoperă toate conținuturile, trunchi comun și specialitate, din [proiectul de programă din 2025](https://www.edu.ro/sites/default/files/_fi%C8%99iere/Minister/2025/programe_scolare_cons_pub/Logica_TC_CS_IX.pdf). Varianta aprobată prin Ordinul 6930/2025 nu a putut fi descărcată, deci nu a fost comparată.", "",
+     "",
+     "La celelalte materii de clasa a IX-a, lecțiile au fost comparate cu [proiectele de programă din 2025](https://www.edu.ro/cons_pub_programe_scolare_liceu), doar pentru trunchiul comun:", "",
+     "| Materie, clasa a IX-a | Ce lipsește din trunchiul comun |", "| --- | --- |",
+     "| Istorie | fiecare temă are o lecție; Renașterea și Reforma sunt la clasele a X-a și a VI-a |",
+     "| Geografie | fiecare domeniu are o lecție; lipsesc aplicațiile practice și hazardele biologice |",
+     "| Biologie | fiecare domeniu are o lecție; partea de specialitate este acoperită parțial |",
+     "| Fizică | fiecare domeniu are o lecție; lipsesc lucrările de laborator |",
+     "| Chimie | variația caracterului metalic este tratată doar pe scurt; gazul ideal este la fizică, clasa a X-a |",
+     "| Matematică | geometria analitică este la clasa a X-a; specialitatea nu a fost comparată |",
+     "| Limba și literatura română | memorialul de călătorie, poezia de dragoste din secolul al XVIII-lea, poezia istorică, schița |",
+     "| Informatică | nu a fost comparată complet |", "",
      "Restul materiilor nu sunt complete. Clasa a IX-a are programe noi din anul școlar 2026-2027, iar lecțiile celorlalte materii urmează structura dinainte. Nicio lecție nu a fost verificată de un profesor.", "",
      "## Lecții pe materii și clase", "", "| Materie | " + " | ".join(ROM) + " |", "| --- |" + " ---: |" * len(ROM)]
 extra = [m for m in d if m not in MATERII]

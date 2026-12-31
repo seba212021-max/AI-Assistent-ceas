@@ -1,0 +1,311 @@
+@materie Limba și literatura română
+@clasa IX
+@capitol Evoluția limbii române
+# De unde vine limba română
+@cuvinte originea limbii române, limbă romanică, latină, latina populară, substrat dacic, slavă, împrumuturi, scrisoarea lui Neacșu, 1521, alfabet chirilic, alfabet de tranziție, alfabet latin, arhaism, neologism, etimologie, straturi lexicale
+## Pe scurt
+Româna este o limbă romanică: vine din latina vorbită la nordul și la sudul Dunării. A păstrat câteva cuvinte din limba dacilor și a primit multe din slavă, turcă, greacă și maghiară, apoi din franceză și engleză.
+## Definiții
+Limbile romanice vin din latină: română, italiană, franceză, spaniolă, portugheză și altele.
+Substratul cuprinde cuvintele moștenite din limba băștinașilor; probabil brad, barză, mânz, copac.
+Arhaismul este un cuvânt ieșit din folosirea obișnuită: „opaiț”, „ispravnic”.
+Neologismul este un cuvânt intrat recent în limbă: „computer”, „manager”.
+Etimologia arată originea unui cuvânt.
+## Cronologie
+Secolele II-III: romanii stăpânesc Dacia; se răspândește latina
+1521: Scrisoarea lui Neacșu din Câmpulung, cel mai vechi text românesc păstrat și datat sigur
+Până în secolul al XIX-lea: se scrie cu alfabet chirilic
+1830-1860: alfabet de tranziție, cu litere amestecate
+1860-1862: se trece oficial la alfabetul latin
+## Exemplu rezolvat
+Cuvântul „apă” vine din latinescul „aqua”, iar „noapte” din „noctem”. „Iubi” și „prieten” vin din slavă, „ciorap” din turcă, „birou” din franceză.
+## Greșeli frecvente
+Româna nu este limbă slavă, deși are cuvinte slave: gramatica și cuvintele de bază sunt latinești.
+Scrisoarea lui Neacșu nu este primul text scris vreodată în română, ci cel mai vechi păstrat și datat.
+## Întrebări
+? Din ce limbă provine româna?
++ din latină
+- din slavă
+- din greacă
+= Este limbă romanică.
+? Ce text românesc datează din 1521?
++ Scrisoarea lui Neacșu
+- „Luceafărul”
+- „Dacia literară”
+= A fost trimisă din Câmpulung la Brașov.
+? Ce alfabet s-a folosit la noi înainte de cel latin?
++ chirilic
+- arab
+- cuneiform
+= Trecerea oficială s-a făcut în 1860-1862.
+? Ce este un neologism?
++ un cuvânt intrat recent în limbă
+- un cuvânt ieșit din uz
+- o greșeală
+= De exemplu „computer”.
+? Care limbă este romanică?
++ portugheza
+- germana
+- maghiara
+= Provine din latină.
+# Limba standard, dialecte și graiuri
+@cuvinte limbă standard, limbă literară, normă, abatere, DOOM, DEX, dialect, grai, subdialect, dacoromână, aromână, meglenoromână, istroromână, regionalism, moldovenesc, ardelenesc, bănățean, oltenesc, variație regională
+## Pe scurt
+Limba standard este forma îngrijită, cu reguli comune, folosită la școală și în acte. În regiuni se vorbește cu diferențe de sunete și cuvinte, numite graiuri. Româna are și dialecte vorbite la sud de Dunăre.
+## Definiții
+Norma este regula acceptată; pentru scriere și pronunție, regulile sunt în DOOM.
+DEX explică sensul cuvintelor; DOOM arată cum se scriu, se rostesc și se flexionează.
+Dialectele istorice: dacoromân, aromân, meglenoromân, istroromân.
+Regionalismul este un cuvânt folosit doar într-o zonă: „cucuruz” și „păpușoi” pentru porumb, „curechi” pentru varză.
+## Exemplu rezolvat
+„Oleacă” în Moldova, „un pic” în standard, „o țâră” în Transilvania și Banat. Într-un mesaj către un prieten sunt firești; într-o cerere scrii „puțin”.
+## Greșeli frecvente
+Un regionalism nu este greșeală în sine; este nepotrivit doar într-un text oficial.
+DOOM și DEX nu sunt același lucru.
+## Întrebări
+? Ce dicționar arată scrierea corectă?
++ DOOM
+- un atlas
+- un tratat de istorie
+= DEX explică mai ales sensul.
+? Care este dialect al limbii române?
++ aromân
+- catalan
+- ucrainean
+= Se vorbește în sudul Dunării.
+? Ce este „păpușoi”?
++ un regionalism pentru porumb
+- un neologism
+- un nume propriu
+= Este folosit mai ales în Moldova.
+? Unde este obligatorie limba standard?
++ într-un act oficial
+- într-o glumă între prieteni
+- într-un cântec popular
+= Textele oficiale folosesc norma.
+? Câte dialecte istorice are româna?
++ patru
+- două
+- zece
+= Dacoromân, aromân, meglenoromân, istroromân.
+@capitol Forme literare incipiente
+# Mitul, legenda și basmul popular
+@cuvinte mit, legendă, basm popular, folclor, literatură populară, oral, anonim, colectiv, Miorița, Meșterul Manole, Zburătorul, Traian și Dochia, formule de basm, a fost odată, Făt-Frumos, zmeu, numere magice, Petre Ispirescu, balada
+## Pe scurt
+Primele povești au circulat pe cale orală, fără autor cunoscut. Mitul explică lumea prin zei și eroi, legenda explică originea unui lucru sau un fapt istoric, basmul pune binele și răul față în față, cu întâmplări fantastice.
+## Definiții
+Folclorul este creația populară: anonimă, orală, colectivă și transmisă prin tradiție.
+Mitul este o povestire sacră despre începuturile lumii sau ale omului.
+Legenda explică de unde vine o ființă, un loc, un nume, amestecând realul cu fantasticul.
+Basmul popular are formule la început și la sfârșit, numere magice (3, 7, 12), ajutoare și încercări.
+Miturile fundamentale ale românilor, după George Călinescu: Traian și Dochia, Miorița, Meșterul Manole, Zburătorul.
+## Exemplu rezolvat
+Structura basmului: situația de început liniștită, lipsa sau răul, plecarea eroului, încercările, lupta cu răul, victoria și nunta. „A fost odată ca niciodată” ne scoate din timpul real.
+## Greșeli frecvente
+Basmul cult are autor cunoscut („Harap-Alb”, de Ion Creangă); basmul popular a fost doar cules, de exemplu de Petre Ispirescu.
+„Miorița” este baladă, nu basm.
+## Întrebări
+? Cum este literatura populară?
++ orală și anonimă
+- scrisă de un singur autor
+- publicată prima dată în ziare
+= Se transmite din om în om.
+? Ce explică o legendă?
++ originea unui lucru sau un fapt din trecut
+- o regulă de gramatică
+- o formulă de fizică
+= De exemplu un nume de loc.
+? Cine a cules basme populare?
++ Petre Ispirescu
+- Camil Petrescu
+- Tudor Arghezi
+= „Legendele sau basmele românilor”.
+? Care este un mit fundamental după Călinescu?
++ Meșterul Manole
+- Ion
+- O scrisoare pierdută
+= Este mitul jertfei pentru creație.
+? Ce rol are „A fost odată ca niciodată”?
++ ne duce în lumea fantastică
+- arată data exactă
+- încheie povestea
+= Este formula inițială.
+@capitol Cultură și societate în prima parte a secolului al XIX-lea
+# Pașoptismul și „Dacia literară”
+@cuvinte pașoptism, Dacia literară, Mihail Kogălniceanu, 1840, Introducție, romantism, Vasile Alecsandri, Costache Negruzzi, Grigore Alexandrescu, Ion Heliade Rădulescu, Alecu Russo, specific național, curierul românesc, albina românească
+## Pe scurt
+Scriitorii din jurul Revoluției de la 1848 au vrut o literatură originală, cu subiecte românești. Programul lor a fost scris de Mihail Kogălniceanu în „Introducție”, în primul număr al revistei „Dacia literară”, în 1840.
+## Definiții
+Pașoptismul este perioada literară dintre 1830 și 1860, legată de idealurile de la 1848.
+Romantismul pune în prim-plan sentimentul, trecutul istoric, natura, folclorul și eroii ieșiți din comun.
+Specificul național înseamnă teme luate din istoria, natura și obiceiurile țării.
+## Cronologie
+1829: „Curierul românesc” și „Albina românească”, primele ziare durabile în limba română din Muntenia și Moldova
+1840: „Dacia literară” și nuvela „Alexandru Lăpușneanul”
+1848: revoluția în Țările Române
+## Exemplu rezolvat
+Ideile din „Introducție”: să nu mai traducem fără măsură, ci să scriem opere originale; subiectele să vină din istoria, natura și obiceiurile noastre; critica să judece cartea, nu autorul; să se ajungă la o limbă și o literatură comune.
+## Greșeli frecvente
+Kogălniceanu nu era împotriva oricărei traduceri, ci a imitației care ucide originalitatea.
+Pașoptismul nu este un curent literar, ci o perioadă; curentul dominant era romantismul.
+## Întrebări
+? Cine a scris „Introducția” la „Dacia literară”?
++ Mihail Kogălniceanu
+- Titu Maiorescu
+- Mihai Eminescu
+= În 1840.
+? Ce cere programul revistei?
++ opere originale, cu specific național
+- doar traduceri
+- renunțarea la critică
+= Subiectele: istoria, natura, obiceiurile.
+? Ce nuvelă a apărut în primul număr?
++ „Alexandru Lăpușneanul”
+- „Moara cu noroc”
+- „Enigma Otiliei”
+= De Costache Negruzzi.
+? Ce curent domină epoca pașoptistă?
++ romantismul
+- simbolismul
+- modernismul
+= Apar însă și elemente clasice și realiste.
+? În ce an a apărut „Dacia literară”?
++ 1840
+- 1821
+- 1867
+= La Iași.
+# Costache Negruzzi: „Alexandru Lăpușneanul”
+@cuvinte Lăpușneanul, Negruzzi, nuvelă istorică, nuvelă romantică, doamna Ruxanda, Moțoc, Spancioc, Stroici, leac de frică, capul lui Moțoc vrem, Grigore Ureche, capitole, moto, boieri, dacă voi nu mă vreți eu vă vreau
+## Pe scurt
+Prima nuvelă istorică din literatura română, apărută în 1840, în „Dacia literară”. Prezintă a doua domnie a lui Alexandru Lăpușneanul în Moldova: revenirea la tron, răzbunarea pe boieri și moartea prin otrăvire.
+## Definiții
+Nuvela istorică este o proză de întindere medie, cu subiect din trecut, un conflict puternic și un personaj principal bine conturat.
+Antiteza romantică pune față în față caractere opuse: domnitorul crud și doamna Ruxanda, blândă.
+Culoarea locală este redarea epocii prin haine, obiceiuri și cuvinte vechi.
+## Formule
+Capitolul 1: „Dacă voi nu mă vreți, eu vă vreu...” - întoarcerea domnitorului
+Capitolul 2: „Ai să dai samă, doamnă!” - doamna îi cere să înceteze omorurile
+Capitolul 3: „Capul lui Moțoc vrem...” - uciderea celor 47 de boieri
+Capitolul 4: „De mă voi scula, pre mulți am să popesc și eu...” - boala și otrăvirea
+## Exemplu rezolvat
+Caracterizarea domnitorului: crud („leacul de frică” este o piramidă din capetele boierilor), viclean (se preface că se pocăiește la biserică), inteligent politic (îl dă pe Moțoc mulțimii și scapă de un trădător).
+## Greșeli frecvente
+Negruzzi s-a inspirat din cronici, dar a schimbat faptele: în realitate Moțoc murise deja, la Liov.
+Mulțimea nu îl omoară pe domnitor; el este otrăvit de Ruxanda, la îndemnul boierilor Spancioc și Stroici.
+## Întrebări
+? Ce specie literară este „Alexandru Lăpușneanul”?
++ nuvelă istorică
+- roman
+- baladă
+= Are subiect din istoria Moldovei.
+? Câte capitole are nuvela?
++ patru
+- două
+- șapte
+= Fiecare are un moto.
+? Pe cine cere mulțimea?
++ pe vornicul Moțoc
+- pe doamna Ruxanda
+- pe Stroici
+= Domnitorul îl dă ca să liniștească oamenii.
+? Cum moare Lăpușneanul?
++ otrăvit
+- în luptă
+- de bătrânețe
+= Otrava este dată de doamna Ruxanda.
+? Ce rol are doamna Ruxanda față de domnitor?
++ de contrast, prin blândețe
+- de complice
+- de narator
+= Este o antiteză romantică.
+@capitol Construcția textului
+# Coeziunea și coerența unui text
+@cuvinte coeziune, coerență, conectori, cuvinte de legătură, deictice, anaforă, anaforice, topică, enunț, paragraf, idee principală, locuțiuni, expresii, unități frazeologice, colocație, cum leg frazele
+## Pe scurt
+Un text bun se ține la un loc în două feluri. Coeziunea înseamnă legături vizibile între cuvinte și fraze. Coerența înseamnă că ideile se potrivesc și urmează o ordine logică.
+## Definiții
+Conectorii leagă ideile: „deoarece”, „însă”, „în primul rând”, „prin urmare”.
+Anaforicele trimit la ceva spus deja: „Ana a plecat. Ea va reveni.”
+Deicticele se înțeleg doar din situație: „aici”, „acum”, „tu”, „mâine”.
+Locuțiunea este un grup de cuvinte cu sens unitar: „a băga de seamă” înseamnă „a observa”.
+Topica este ordinea cuvintelor.
+## Formule
+Cauză: deoarece, pentru că, fiindcă
+Contrast: însă, totuși, în schimb
+Urmare: așadar, prin urmare, de aceea
+Ordine: mai întâi, apoi, în sfârșit
+## Exemplu rezolvat
+Text slab: „Ploua. Am luat umbrela. Autobuzul era plin.”
+Text legat: „Pentru că ploua, am luat umbrela. Totuși m-am udat, fiindcă autobuzul era plin și am mers pe jos.”
+## Greșeli frecvente
+Un pronume cu două posibile înțelesuri încurcă: „Ion i-a spus lui Dan că a greșit.” Cine a greșit?
+Prea mulți conectori nu fac textul mai logic.
+## Întrebări
+? Ce este coerența?
++ legătura logică dintre idei
+- scrierea fără greșeli
+- lungimea textului
+= Coeziunea este legătura vizibilă dintre cuvinte.
+? Ce fel de cuvânt este „însă”?
++ conector de contrast
+- conector de cauză
+- deictic de loc
+= Arată o opoziție.
+? În „Ana a plecat. Ea va reveni”, ce este „ea”?
++ anaforic
+- deictic de timp
+- conector
+= Trimite la „Ana”.
+? Ce înseamnă „a băga de seamă”?
++ a observa
+- a pune la loc
+- a pleca
+= Este o locuțiune verbală.
+? Care cuvânt depinde de momentul vorbirii?
++ „mâine”
+- „masă”
+- „frumos”
+= Este deictic de timp.
+@capitol Comunicare
+# Dialogul formal, discursul și conspectul
+@cuvinte dialog formal, informal, discurs, prezentare orală, monolog, dicție, intonație, negociere, conspect, notițe, jurnal, răspuns critic, cum vorbesc în public, cum fac un conspect, ascultare activă
+## Pe scurt
+Felul în care vorbim depinde de persoană și de situație. Un discurs bun are un început care atrage, două-trei idei clare și o încheiere. Conspectul păstrează ideile principale ale unui text, scurt și ordonat.
+## Definiții
+Dialogul formal are formule de politețe și limbă îngrijită; cel informal este liber, între apropiați.
+Negocierea este căutarea unei soluții acceptate de ambele părți.
+Conspectul este un rezumat pe puncte, cu citate scurte și trimiteri la pagină.
+Răspunsul critic este părerea ta despre un text, susținută cu argumente din el.
+Jurnalul cuprinde însemnări datate, la persoana I.
+## Exemplu rezolvat
+Prezentare de 3 minute: 20 de secunde, o întrebare sau o întâmplare; 2 minute, trei idei, fiecare cu un exemplu; 30 de secunde, concluzia. Exersează cu voce tare și cu ceasul în față.
+Negociere: spui ce ai nevoie, întrebi ce vrea celălalt, propui două variante, confirmați înțelegerea.
+## Greșeli frecvente
+Nu citi cuvânt cu cuvânt de pe foaie; notează doar ideile.
+Un conspect care copiază tot textul nu mai ajută la învățat.
+## Întrebări
+? Ce este un conspect?
++ ideile principale, pe scurt și ordonat
+- copia textului
+- o poezie
+= Ajută la recapitulare.
+? Ce folosești într-un dialog formal?
++ formule de politețe
+- argou
+- porecle
+= De exemplu „Bună ziua, doamnă director”.
+? Ce persoană apare în jurnal?
++ persoana I
+- persoana a II-a
+- nu are verbe
+= Autorul scrie despre el.
+? Cum începe bine o prezentare?
++ cu o întrebare sau o întâmplare scurtă
+- cu scuze
+- cu citirea bibliografiei
+= Atrage atenția.
+? Ce urmărește negocierea?
++ o soluție acceptată de ambele părți
+- umilirea celuilalt
+- să vorbești cel mai mult
+= Fiecare parte câștigă ceva.

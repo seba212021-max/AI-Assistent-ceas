@@ -1,0 +1,333 @@
+@materie Fizică
+@clasa IX
+@capitol Noțiuni introductive
+# Măsurarea în fizică: erori și cifre semnificative
+@cuvinte eroare de măsurare, eroare absolută, eroare relativă, incertitudine, cifre semnificative, notație științifică, precizie, acuratețe, sistemul internațional, eroare sistematică, eroare aleatoare, valoare medie
+## Pe scurt
+Nicio măsurare nu este perfectă. Repetăm măsurarea, luăm media și arătăm cât de mult ne putem înșela. Un rezultat corect are valoare, unitate și incertitudine, de exemplu (9,8 ± 0,1) m/s².
+## Definiții
+Eroarea sistematică deplasează toate rezultatele în același sens, de exemplu o balanță nereglată.
+Eroarea aleatoare variază de la o măsurare la alta și scade când facem media.
+Precizia arată cât de apropiate sunt măsurările între ele; acuratețea, cât de aproape sunt de valoarea adevărată.
+Cifrele semnificative sunt cifrele sigure plus prima nesigură.
+## Formule
+Media: x̄ = (x₁ + x₂ + ... + xₙ) / n
+Eroarea absolută: Δx = |x - x̄|
+Eroarea relativă: ε = Δx / x̄ · 100%
+Notația științifică: a · 10ⁿ, cu 1 ≤ a < 10
+## Exemplu rezolvat
+Măsurăm o lungime: 20,1 cm; 20,3 cm; 20,2 cm.
+Media: 60,6 / 3 = 20,2 cm.
+Erorile absolute: 0,1; 0,1; 0. Media lor este aproximativ 0,07 cm.
+Rezultatul: (20,2 ± 0,1) cm, cu eroare relativă de circa 0,5%.
+## Greșeli frecvente
+Nu scrie mai multe zecimale decât permite instrumentul.
+Zerourile din față nu sunt cifre semnificative: 0,0045 are două.
+## Întrebări
+? Câte cifre semnificative are 0,0320?
++ trei
+- cinci
+- două
+= Contează 3, 2 și zeroul final.
+? Cum se scrie 45000 în notație științifică?
++ 4,5 · 10⁴
+- 45 · 10³
+- 0,45 · 10⁵
+= Factorul trebuie să fie între 1 și 10.
+? Ce eroare scade când repetăm măsurarea?
++ cea aleatoare
+- cea sistematică
+- niciuna
+= Media compensează variațiile întâmplătoare.
+? O balanță arată mereu cu 5 g mai mult. Ce eroare este?
++ sistematică
+- aleatoare
+- relativă
+= Este mereu în același sens.
+? Eroarea este 2 cm la 100 cm. Cât este eroarea relativă?
++ 2%
+- 0,2%
+- 20%
+= 2 / 100 = 0,02.
+@capitol Mecanică
+# Mișcarea circulară uniformă
+@cuvinte mișcare circulară, perioadă, frecvență, turație, viteză unghiulară, omega, radian, accelerație centripetă, forță centripetă, forță centrifugă, rotații pe minut, raza cercului
+## Pe scurt
+În mișcarea circulară uniformă corpul parcurge arce egale în timpi egali. Viteza are mărime constantă, dar își schimbă direcția, deci există accelerație, îndreptată spre centru.
+## Definiții
+Perioada T este timpul unei rotații complete. Frecvența ν este numărul de rotații pe secundă.
+Viteza unghiulară ω este unghiul parcurs într-o secundă, în radiani.
+Forța centripetă este forța rezultantă spre centru; poate fi tensiune, frecare sau greutate.
+Forța centrifugă apare doar pentru un observator care se rotește odată cu corpul.
+## Formule
+ν = 1 / T
+ω = 2π / T = 2πν
+v = ω · r
+a = v² / r = ω² · r
+F = m · v² / r
+## Exemplu rezolvat
+Un corp face 2 rotații pe secundă pe un cerc cu raza de 0,5 m.
+ω = 2π · 2 ≈ 12,57 rad/s.
+v = 12,57 · 0,5 ≈ 6,28 m/s.
+a = 12,57² · 0,5 ≈ 79 m/s².
+## Greșeli frecvente
+Uniformă nu înseamnă fără accelerație: direcția vitezei se schimbă.
+Transformă rotațiile pe minut în rotații pe secundă, împărțind la 60.
+## Întrebări
+? Încotro este îndreptată accelerația centripetă?
++ spre centru
+- în afară
+- pe direcția vitezei
+= Ea curbează traiectoria.
+? Un corp face 5 rotații în 10 s. Cât este perioada?
++ 2 s
+- 0,5 s
+- 50 s
+= T = 10 / 5.
+? Ce se întâmplă cu forța centripetă dacă viteza se dublează?
++ crește de 4 ori
+- se dublează
+- rămâne la fel
+= Depinde de pătratul vitezei.
+? 120 de rotații pe minut înseamnă ce frecvență?
++ 2 Hz
+- 120 Hz
+- 0,5 Hz
+= 120 / 60.
+? Ce forță ține o mașină în curbă pe drum orizontal?
++ frecarea cu drumul
+- greutatea
+- forța motorului
+= Frecarea statică este îndreptată spre centru.
+# Frecarea și forța elastică
+@cuvinte forță de frecare, coeficient de frecare, mu, frecare statică, alunecare, unghi de frecare, legea lui Hooke, constantă elastică, resort, arc, alungire, tensiune în fir, modul de elasticitate, Young, efort unitar, plan înclinat
+## Pe scurt
+Frecarea se opune alunecării dintre două suprafețe și depinde de apăsare și de natura lor. Forța elastică apare când un corp este deformat și este proporțională cu deformarea, cât timp aceasta nu e prea mare.
+## Definiții
+Frecarea statică ține corpul pe loc și crește odată cu forța care trage, până la o valoare maximă.
+Frecarea la alunecare apare când corpul se mișcă pe suprafață.
+Constanta elastică k arată cât de tare este resortul; se măsoară în N/m.
+Tensiunea este forța transmisă printr-un fir întins.
+## Formule
+Frecarea la alunecare: Ff = μ · N
+Pe drum orizontal: N = m · g
+Unghiul de frecare: tg φ = μ
+Legea lui Hooke: F = k · Δl
+Pentru o bară: F / S = E · Δl / l₀
+## Exemplu rezolvat
+O ladă de 2 kg alunecă pe orizontală, cu μ = 0,3 și g = 10 m/s².
+N = 2 · 10 = 20 N; Ff = 0,3 · 20 = 6 N.
+Un resort cu k = 200 N/m, tras cu 10 N, se alungește cu 10 / 200 = 0,05 m = 5 cm.
+## Greșeli frecvente
+Frecarea la alunecare nu depinde de aria de contact, la corpuri obișnuite.
+Pe plan înclinat, apăsarea nu este m·g, ci m·g·cos α.
+## Întrebări
+? De ce depinde frecarea la alunecare?
++ de apăsare și de natura suprafețelor
+- de aria de contact
+- de culoarea corpului
+= Ff = μ · N.
+? Un resort cu k = 100 N/m se alungește cu 0,2 m. Ce forță îl trage?
++ 20 N
+- 500 N
+- 2 N
+= F = 100 · 0,2.
+? Tragi un dulap, dar nu se mișcă. Ce frecare acționează?
++ statică
+- la alunecare
+- niciuna
+= Ea echilibrează forța ta.
+? Ce unitate are coeficientul de frecare?
++ nu are unitate
+- N
+- N/m
+= Este raportul a două forțe.
+? Ce spune legea lui Hooke?
++ forța elastică este proporțională cu deformarea
+- forța este mereu constantă
+- resortul nu se deformează
+= Este valabilă până la limita de elasticitate.
+# Atracția gravitațională, legile lui Kepler și sateliții
+@cuvinte gravitație, atracție universală, Newton, constanta gravitațională, câmp gravitațional, greutate, altitudine, Kepler, orbită eliptică, satelit, viteză cosmică, geostaționar, Cavendish
+## Pe scurt
+Orice două corpuri se atrag. Forța crește cu masele și scade cu pătratul distanței. Ea dă greutatea, ține planetele pe orbite și sateliții în jurul Pământului.
+## Definiții
+Câmpul gravitațional este zona din jurul unui corp în care alte corpuri sunt atrase.
+Prima viteză cosmică este viteza unui satelit pe o orbită circulară foarte joasă, circa 7,9 km/s la Pământ.
+A doua viteză cosmică este viteza de scăpare, circa 11,2 km/s.
+Legile lui Kepler: orbita este o elipsă cu Soarele într-un focar; raza planetei mătură arii egale în timpi egali; pătratul perioadei este proporțional cu cubul semiaxei mari.
+## Formule
+F = K · m₁ · m₂ / r²
+K ≈ 6,67 · 10⁻¹¹ N·m²/kg²
+Accelerația gravitațională: g = K · M / r², cu r măsurat din centrul Pământului
+Viteza pe orbită circulară: v = √(K · M / r)
+Legea a treia a lui Kepler: T² / a³ = constant
+## Exemplu rezolvat
+Cât este g la o altitudine egală cu raza Pământului? Distanța față de centru se dublează, deci g scade de 4 ori: 9,8 / 4 = 2,45 m/s².
+## Greșeli frecvente
+Masa unui corp este aceeași pe Lună și pe Pământ; greutatea se schimbă.
+Distanța se măsoară din centrul planetei, nu de la suprafață.
+## Întrebări
+? Distanța dintre două corpuri se triplează. Ce se întâmplă cu atracția?
++ scade de 9 ori
+- scade de 3 ori
+- crește de 9 ori
+= Este invers proporțională cu pătratul distanței.
+? Ce formă au orbitele planetelor?
++ eliptică
+- pătrată
+- spirală
+= Este prima lege a lui Kepler.
+? Unde se mișcă o planetă mai repede?
++ când este mai aproape de Soare
+- când este mai departe
+- la fel peste tot
+= Rezultă din legea ariilor.
+? Cât este viteza de scăpare de pe Pământ?
++ circa 11,2 km/s
+- circa 1 km/s
+- 300.000 km/s
+= Este a doua viteză cosmică.
+? La ce altitudine este g de 4 ori mai mic decât la sol?
++ la o rază terestră deasupra solului
+- la 100 km
+- la jumătate de rază
+= Distanța față de centru se dublează.
+# Echilibrul corpurilor și centrul de greutate
+@cuvinte echilibru, moment, brațul forței, solid rigid, echilibru de translație, echilibru de rotație, centru de greutate, echilibru stabil, instabil, indiferent, răsturnare, balansoar
+## Pe scurt
+Un corp este în echilibru dacă nici nu se deplasează, nici nu începe să se rotească. Pentru asta, suma forțelor și suma momentelor trebuie să fie zero. Un corp sprijinit este stabil când verticala centrului de greutate cade în baza de sprijin.
+## Definiții
+Solidul rigid este un corp care nu se deformează, în model.
+Brațul forței este distanța de la axă la dreapta pe care acționează forța.
+Momentul forței arată cât de tare rotește forța corpul; se măsoară în N·m.
+Centrul de greutate este punctul în care putem considera aplicată greutatea.
+## Formule
+Momentul: M = F · b
+Echilibru de translație: suma forțelor = 0
+Echilibru de rotație: suma momentelor = 0
+## Exemplu rezolvat
+Pe un balansoar, un copil de 30 kg stă la 2 m de axă. Unde trebuie să stea unul de 40 kg?
+30 · g · 2 = 40 · g · x, deci x = 60 / 40 = 1,5 m.
+## Greșeli frecvente
+Brațul nu este mereu distanța până la punctul unde apeși, ci distanța până la direcția forței.
+Două forțe egale și opuse pot roti un corp, dacă nu sunt pe aceeași dreaptă.
+## Întrebări
+? Ce condiții cere echilibrul unui solid rigid?
++ suma forțelor zero și suma momentelor zero
+- doar suma forțelor zero
+- viteză mare
+= Altfel s-ar deplasa sau s-ar roti.
+? Cât este momentul unei forțe de 10 N cu brațul de 0,5 m?
++ 5 N·m
+- 20 N·m
+- 10,5 N·m
+= M = 10 · 0,5.
+? Când este un corp mai stabil?
++ cu bază mare și centru de greutate jos
+- cu bază mică
+- cu centru de greutate sus
+= Se răstoarnă mai greu.
+? Ce fel de echilibru are o bilă în vârful unui deal?
++ instabil
+- stabil
+- indiferent
+= La o mică atingere pleacă și nu se întoarce.
+? De ce este mânerul ușii departe de balamale?
++ brațul mai mare cere o forță mai mică
+- arată mai bine
+- ușa devine mai ușoară
+= Momentul crește cu brațul.
+# Curgerea fluidelor: continuitate și legea lui Bernoulli
+@cuvinte fluid ideal, debit, ecuația de continuitate, Bernoulli, curgere laminară, turbulentă, presiune dinamică, presiune statică, presiune hidrostatică, portanță, tub Venturi, Pascal, furtun
+## Pe scurt
+Când un fluid trece printr-o porțiune îngustă, curge mai repede. Unde viteza crește, presiunea scade: este legea lui Bernoulli. Ea ajută la explicarea pulverizatorului și a tubului Venturi.
+## Definiții
+Fluidul ideal este un model: nu se comprimă și nu are frecare internă.
+Curgerea laminară este liniștită, în straturi; cea turbulentă are vârtejuri.
+Debitul este volumul de fluid care trece într-o secundă.
+## Formule
+Presiunea hidrostatică: p = ρ · g · h
+Debitul: Q = S · v
+Continuitatea: S₁ · v₁ = S₂ · v₂
+Bernoulli: p + ρ · v² / 2 + ρ · g · h = constant
+## Exemplu rezolvat
+Apa curge cu 1 m/s printr-o țeavă de 4 cm², care se îngustează la 1 cm².
+v₂ = 4 · 1 / 1 = 4 m/s.
+Scăderea de presiune pe orizontală: 1000 · (4² - 1²) / 2 = 7500 Pa.
+## Greșeli frecvente
+În porțiunea îngustă presiunea nu crește, ci scade.
+Legea lui Bernoulli este exactă doar pentru fluidul ideal; în realitate există frecări.
+## Întrebări
+? Ce se întâmplă cu viteza apei când țeava se îngustează?
++ crește
+- scade
+- rămâne la fel
+= Debitul rămâne același.
+? Ce exprimă ecuația de continuitate?
++ debitul este același în orice secțiune
+- presiunea este constantă
+- apa se comprimă
+= S₁v₁ = S₂v₂.
+? Printr-o secțiune de 0,01 m² curge apă cu 2 m/s. Cât este debitul?
++ 0,02 m³/s
+- 200 m³/s
+- 0,005 m³/s
+= Q = 0,01 · 2.
+? Unde este presiunea mai mică, la aceeași înălțime?
++ unde fluidul curge mai repede
+- unde stă pe loc
+- la fel peste tot
+= Rezultă din legea lui Bernoulli.
+? Cum este curgerea cu vârtejuri?
++ turbulentă
+- laminară
+- ideală
+= Straturile se amestecă.
+# Fizica siguranței rutiere: reacție, frânare, viraj
+@cuvinte distanță de frânare, distanță de oprire, timp de reacție, siguranță rutieră, aderență, centură, airbag, viraj, derapaj, acvaplanare, drum ud, viteză în oraș
+## Pe scurt
+Distanța de oprire are două părți: drumul parcurs până reacționezi și drumul de frânare. Drumul de frânare crește cu pătratul vitezei: la viteză dublă este de patru ori mai lung.
+## Definiții
+Timpul de reacție este intervalul dintre apariția pericolului și apăsarea frânei; în calcule se ia adesea 1 secundă.
+Aderența este frecarea dintre roată și drum; scade pe ud, zăpadă și gheață.
+Centura și airbagul măresc timpul de oprire a corpului, deci micșorează forța.
+## Formule
+Drumul de reacție: d₁ = v · t
+Drumul de frânare: d₂ = v² / (2 · μ · g)
+Distanța de oprire: d = d₁ + d₂
+Viteza maximă în viraj, pe drum orizontal: v = √(μ · g · r)
+km/h în m/s: împarte la 3,6
+## Exemplu rezolvat
+Pe drum cu μ = 0,8 și g = 10 m/s², la 72 km/h = 20 m/s, cu timp de reacție de 1 s:
+d₁ = 20 m; d₂ = 400 / 16 = 25 m; în total 45 m.
+La 144 km/h = 40 m/s: d₁ = 40 m; d₂ = 1600 / 16 = 100 m; în total 140 m.
+## Greșeli frecvente
+La viteză dublă, distanța de frânare nu se dublează, ci crește de patru ori.
+Masa mașinii nu apare în formula simplă a frânării.
+## Întrebări
+? De câte ori crește drumul de frânare la viteză triplă?
++ de 9 ori
+- de 3 ori
+- de 6 ori
+= Depinde de pătratul vitezei.
+? Ce drum parcurge mașina în 1 s la 36 km/h?
++ 10 m
+- 36 m
+- 3,6 m
+= 36 / 3,6 = 10 m/s.
+? De ce protejează centura?
++ mărește timpul de oprire și micșorează forța
+- mărește viteza
+- micșorează masa
+= Aceeași schimbare de impuls se face mai lent.
+? Ce se întâmplă cu frânarea pe gheață?
++ se lungește mult
+- se scurtează
+- rămâne la fel
+= Coeficientul de frecare este mic.
+? Ce compune distanța de oprire?
++ drumul de reacție și cel de frânare
+- doar drumul de frânare
+- lungimea mașinii
+= Mașina merge și în timp ce reacționezi.

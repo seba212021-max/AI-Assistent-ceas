@@ -50,3 +50,7 @@ teorema lui bezout = Polinoame
 integrarea prin parti = Primitive | Integrala definită
 formula leibniz newton = Integrala definită
 volumul corpului de rotatie = Aplicații ale integralei: arii și volume
+cum neg o propozitie cu oricare = Propoziții, predicate și cuantificatori în matematică | Predicatele și cuantificatorii
+ce inseamna conditie necesara si suficienta = Propoziții, predicate și cuantificatori în matematică
+formula dobanda compusa = Dobânda simplă și dobânda compusă
+diferenta dintre dobanda simpla si compusa = Dobânda simplă și dobânda compusă

@@ -1,0 +1,360 @@
+@materie Geografie
+@clasa IX
+@capitol Geografia, știința spațiului
+# Hărți digitale, GPS și imagini din satelit
+@cuvinte GIS, SIG, sisteme informaționale geografice, GPS, Galileo, poziționare globală, coordonate geografice, latitudine, longitudine, imagini satelitare, teledetecție, strat de date, hartă digitală
+## Pe scurt
+Geografii folosesc azi hărți digitale, poziționare prin satelit și imagini din spațiu. Un sistem informațional geografic pune mai multe straturi de date pe aceeași hartă, ca să se vadă legăturile dintre ele.
+## Definiții
+Latitudinea este distanța în grade față de Ecuator, între 0° și 90°, nord sau sud.
+Longitudinea este distanța în grade față de meridianul Greenwich, între 0° și 180°, est sau vest.
+GIS (SIG în română) este un sistem care păstrează, suprapune și analizează date legate de un loc.
+Teledetecția înseamnă obținerea de informații de la distanță, din avion sau satelit.
+GPS este sistemul american de poziționare; Galileo este cel european.
+## Formule
+Fus orar: 360° / 24 = 15° de longitudine pentru o oră
+Un grad de latitudine: circa 111 km
+## Exemplu rezolvat
+Unde ar trebui construit un spital? Suprapui straturile: populația, drumurile, zonele inundabile. Alegi un loc cu mulți oameni, drum bun și fără risc de inundație.
+Ce distanță este între 44° N și 47° N, pe același meridian? 3 · 111 = 333 km.
+## Greșeli frecvente
+Receptorul GPS nu trimite semnal la sateliți, doar primește și calculează poziția.
+La coordonate se scrie întâi latitudinea, apoi longitudinea.
+## Întrebări
+? Ce este latitudinea?
++ distanța în grade față de Ecuator
+- distanța față de Greenwich
+- înălțimea față de mare
+= Merge de la 0° la 90°.
+? Ce face un GIS?
++ suprapune și analizează straturi de date
+- prezice viitorul
+- măsoară doar temperatura
+= Leagă datele de locuri.
+? Câte grade de longitudine înseamnă o oră?
++ 15
+- 24
+- 60
+= 360 / 24.
+? Cum se numește sistemul european de poziționare?
++ Galileo
+- GPS
+- Landsat
+= Este al Uniunii Europene.
+? Câți km are aproximativ un grad de latitudine?
++ 111
+- 15
+- 1000
+= 40.000 km / 360.
+@capitol Pământul, corp cosmic
+# Eclipse, faze ale Lunii și explorarea spațiului
+@cuvinte eclipsă de Soare, eclipsă de Lună, fazele Lunii, lună nouă, lună plină, misiuni spațiale, Apollo 11, Sputnik, Gagarin, Voyager, Dumitru Prunariu, telescop, aurora boreală, meteori
+## Pe scurt
+Soarele, Pământul și Luna produc prin mișcările lor zilele, fazele Lunii, mareele și eclipsele. Din 1957, omul trimite aparate în spațiu ca să studieze Pământul și alte corpuri cerești.
+## Definiții
+Eclipsa de Soare apare când Luna trece între Pământ și Soare, la lună nouă.
+Eclipsa de Lună apare când Pământul este între Soare și Lună, la lună plină.
+Fazele Lunii arată cât din partea luminată se vede de pe Pământ.
+Meteorul este dâra luminoasă a unui corp mic care arde în atmosferă; meteoritul este bucata ajunsă pe sol.
+## Cronologie
+1957: Sputnik 1, primul satelit artificial
+1961: Iuri Gagarin, primul om în spațiu
+1969: Apollo 11, primii oameni pe Lună
+1981: Dumitru Prunariu, primul român în spațiu
+1998: începe asamblarea Stației Spațiale Internaționale
+## Exemplu rezolvat
+De ce nu este eclipsă în fiecare lună? Orbita Lunii este înclinată cu circa 5° față de cea a Pământului. De cele mai multe ori Luna trece puțin pe deasupra sau pe dedesubtul liniei Soare-Pământ.
+## Greșeli frecvente
+Fazele Lunii nu sunt făcute de umbra Pământului; umbra lui apare doar la eclipsa de Lună.
+Nu privi Soarele la eclipsă fără filtru special: poate răni ochii pentru totdeauna.
+## Întrebări
+? Când are loc o eclipsă de Soare?
++ la lună nouă
+- la lună plină
+- la primul pătrar
+= Luna este între Soare și Pământ.
+? Cine a fost primul român în spațiu?
++ Dumitru Prunariu
+- Iuri Gagarin
+- Henri Coandă
+= A zburat în 1981.
+? Care a fost primul satelit artificial?
++ Sputnik 1
+- Apollo 11
+- Voyager 1
+= Lansat în 1957.
+? De ce nu este eclipsă la fiecare lună plină?
++ orbita Lunii este înclinată
+- Luna se oprește
+- Soarele se stinge
+= Diferența este de circa 5°.
+? Cum se numește bucata din spațiu ajunsă pe sol?
++ meteorit
+- meteor
+- cometă
+= Meteorul este doar dâra luminoasă.
+@capitol Elemente de geologie
+# Minerale, roci și timpul geologic
+@cuvinte minerale, roci magmatice, sedimentare, metamorfice, granit, bazalt, calcar, marmură, fosile, era paleozoică, mezozoică, cenozoică, precambrian, Pangeea, dinozauri, vârsta Pământului, ciclul rocilor, cuarț
+## Pe scurt
+Rocile sunt formate din minerale și se împart, după origine, în magmatice, sedimentare și metamorfice. Straturile și fosilele lor povestesc istoria Pământului, vechi de circa 4,5 miliarde de ani.
+## Definiții
+Mineralul este o substanță naturală solidă, cu compoziție și structură proprii, de exemplu cuarțul.
+Rocile magmatice se formează din magmă răcită: granitul în adânc, bazaltul la suprafață.
+Rocile sedimentare se formează din depuneri: calcar, gresie, cărbune, sare.
+Rocile metamorfice se formează prin transformare la presiune și temperatură mari: marmura din calcar.
+Fosila este urma sau rămășița păstrată a unei viețuitoare.
+## Cronologie
+Acum circa 4,5 miliarde de ani: se formează Pământul
+Precambrian: până acum circa 540 de milioane de ani; primele forme de viață
+Paleozoic: 540-252 de milioane de ani; pești, plante de uscat, amfibieni
+Mezozoic: 252-66 de milioane de ani; dinozaurii; se destramă Pangeea
+Cenozoic: de acum 66 de milioane de ani până azi; mamiferele, apoi omul
+## Exemplu rezolvat
+Într-un perete de stâncă, stratul de jos are fosile marine, cel de sus are urme de plante. Dacă straturile nu au fost răsturnate, cel de jos este mai vechi: locul a fost mare, apoi uscat.
+## Greșeli frecvente
+Marmura nu este rocă magmatică, ci metamorfică.
+Cărbunele este rocă, nu mineral pur.
+## Întrebări
+? Din ce se formează rocile magmatice?
++ din magmă răcită
+- din depuneri de nisip
+- din calcar presat
+= De exemplu granitul și bazaltul.
+? Ce rocă rezultă din transformarea calcarului?
++ marmura
+- bazaltul
+- granitul
+= Prin metamorfism.
+? În ce eră au trăit dinozaurii?
++ mezozoic
+- cenozoic
+- precambrian
+= Au dispărut acum 66 de milioane de ani, cu excepția păsărilor.
+? Ce vârstă are Pământul?
++ circa 4,5 miliarde de ani
+- 66 de milioane de ani
+- 10.000 de ani
+= Se află din datarea radioactivă.
+? Ce este o fosilă?
++ rămășița păstrată a unei viețuitoare
+- un mineral de fier
+- un vulcan stins
+= Ajută la datarea straturilor.
+@capitol Relieful
+# Relieful făcut de râuri, mare, calcar, gheață și vânt
+@cuvinte relief fluvial, litoral, carstic, glaciar, eolian, deșertic, vale, meandru, terasă, luncă, deltă, estuar, faleză, plajă, peșteră, stalactite, stalagmite, dolină, circ glaciar, morenă, dune, barcane, eroziune, alunecări de teren
+## Pe scurt
+Agenții externi rod, transportă și depun materiale. Fiecare lasă forme proprii: râul face văi și delte, marea face faleze și plaje, apa care dizolvă calcarul face peșteri, gheața face circuri, vântul face dune.
+## Definiții
+Relieful fluvial: vale, luncă, terase, meandre, deltă.
+Relieful litoral: faleză, plajă, golf, lagună.
+Relieful carstic: doline, chei, peșteri, stalactite și stalagmite, pe roci care se dizolvă, ca sarea și calcarul.
+Relieful glaciar: circuri, văi în formă de U, morene, lacuri glaciare.
+Relieful deșertic: dune de nisip, câmpii de pietriș, văi seci numite ueduri.
+## Exemplu rezolvat
+Cum recunoști cine a făcut o vale? Valea în formă de V este săpată de râu. Valea largă, în formă de U, a fost modelată de un ghețar, ca în Munții Făgăraș și Retezat.
+## Greșeli frecvente
+Stalactitele atârnă de tavan, stalagmitele cresc de jos.
+Cele mai multe deșerturi nu sunt acoperite de nisip, ci de piatră și pietriș.
+## Întrebări
+? Ce formă are o vale glaciară?
++ U
+- V
+- S
+= Ghețarul lărgește fundul văii.
+? Unde se formează peșterile cu stalactite?
++ în calcar
+- în granit
+- în nisip
+= Apa dizolvă calcarul.
+? Ce este o deltă?
++ o câmpie de aluviuni la vărsarea unui râu
+- un vârf de munte
+- un ghețar
+= De exemplu Delta Dunării.
+? Ce agent face dunele?
++ vântul
+- gheața
+- râul
+= Depune nisipul transportat.
+? Ce este faleza?
++ un mal abrupt lovit de valuri
+- o plajă joasă
+- un lac glaciar
+= Este formă de relief litoral.
+@capitol Atmosfera
+# Vremea: fronturi, presiune și harta sinoptică
+@cuvinte vreme, climă, front cald, front rece, ciclon, anticiclon, izobare, hartă sinoptică, prognoză meteo, presiune atmosferică, crivăț, vânt, alizee, muson, umiditate, precipitații, cod galben
+## Pe scurt
+Vremea este starea aerului într-un loc, la un moment dat; clima este media pe mulți ani. Vântul bate de la presiune mare la presiune mică. Harta sinoptică arată presiunea și fronturile și ajută la prognoză.
+## Definiții
+Anticiclonul este o zonă cu presiune mare, de obicei cu vreme stabilă.
+Ciclonul este o zonă cu presiune mică, de obicei cu nori și precipitații.
+Frontul rece apare când aerul rece îl împinge pe cel cald; aduce ploi scurte și puternice.
+Frontul cald apare când aerul cald urcă peste cel rece; aduce ploi lungi și liniștite.
+Izobarele sunt linii care unesc punctele cu aceeași presiune.
+## Formule
+Presiunea normală la nivelul mării: 1013 hPa = 760 mmHg
+Temperatura scade cu circa 6,5 °C la fiecare 1000 m
+## Exemplu rezolvat
+La poalele muntelui, la 500 m, sunt 20 °C. Câte grade sunt la 2500 m? Diferența este de 2000 m: 2 · 6,5 = 13 °C, deci circa 7 °C.
+## Greșeli frecvente
+O iarnă geroasă nu arată că încălzirea climei nu există: vremea nu este climă.
+Izobare dese înseamnă vânt puternic, nu ploaie.
+## Întrebări
+? De unde bate vântul?
++ de la presiune mare la presiune mică
+- de la presiune mică la mare
+- mereu dinspre mare
+= Aerul se mișcă spre zona cu presiune mai mică.
+? Ce arată izobarele?
++ locuri cu aceeași presiune
+- locuri cu aceeași temperatură
+- adâncimea mării
+= Liniile de aceeași temperatură sunt izoterme.
+? Ce vreme aduce de obicei un anticiclon?
++ stabilă
+- furtuni
+- ninsori mereu
+= Aerul coboară și norii se destramă.
+? Cum scade temperatura cu înălțimea, în medie?
++ circa 6,5 °C la 1000 m
+- 1 °C la 1000 m
+- 20 °C la 100 m
+= Este valoarea medie în troposferă.
+? Ce este clima?
++ media vremii pe mulți ani
+- vremea de azi
+- prognoza pe o săptămână
+= Se calculează de obicei pe 30 de ani.
+@capitol Hidrosfera
+# Oceanul Planetar: salinitate, curenți, valuri și maree
+@cuvinte Ocean Planetar, Pacific, Atlantic, Indian, Arctic, salinitate, curenți oceanici, Curentul Golfului, Gulf Stream, maree, flux, reflux, valuri, tsunami, El Niño, Groapa Marianelor
+## Pe scurt
+Oceanul acoperă circa 71% din suprafața Pământului și conține circa 97% din apă. Apa lui se mișcă prin valuri, curenți și maree și influențează clima continentelor.
+## Definiții
+Salinitatea este cantitatea de săruri; media oceanului este de 35 g la litru (35‰).
+Curenții oceanici sunt „râuri” de apă caldă sau rece din ocean.
+Mareea este ridicarea (flux) și coborârea (reflux) apei, produse de atracția Lunii și a Soarelui.
+Tsunami este un val uriaș pornit de obicei de un cutremur submarin.
+## Exemplu rezolvat
+De ce are Europa de vest ierni blânde? Curentul Golfului aduce apă caldă, iar vânturile de vest duc aerul încălzit spre continent. La aceeași latitudine, coasta Canadei este mult mai rece.
+## Greșeli frecvente
+Valurile obișnuite sunt făcute de vânt, nu de Lună.
+Marea Neagră este mai puțin sărată decât oceanul: circa 17-18‰ la suprafață.
+## Întrebări
+? Cât din suprafața Pământului acoperă oceanul?
++ circa 71%
+- circa 50%
+- circa 97%
+= 97% este partea lui din toată apa.
+? Ce produce mareele?
++ atracția Lunii și a Soarelui
+- vântul
+- cutremurele
+= Luna are efectul mai mare.
+? Care este cel mai mare ocean?
++ Pacific
+- Atlantic
+- Indian
+= Are și cea mai mare adâncime, în Groapa Marianelor.
+? Ce este Curentul Golfului?
++ un curent cald din Atlantic
+- un râu din America
+- un vânt rece
+= Încălzește vestul Europei.
+? Ce produce de obicei un tsunami?
++ un cutremur submarin
+- mareea
+- vântul puternic
+= Fundul mării se deplasează și împinge apa.
+# Apele continentale: râuri, lacuri, ghețari, ape subterane
+@cuvinte râu, debit, bazin hidrografic, afluent, lac, ghețar, pânză freatică, ape subterane, circuitul apei, apă dulce, inundații, viitură, baraj, izvor, irigații, managementul apei
+## Pe scurt
+Doar circa 3% din apa planetei este dulce, iar cea mai mare parte este gheață. Râurile, lacurile și apele subterane sunt o resursă vitală, care se reface prin circuitul apei, dar poate fi epuizată sau poluată.
+## Definiții
+Bazinul hidrografic este suprafața de pe care un râu își adună apele.
+Debitul este volumul de apă care trece printr-o secțiune într-o secundă, în m³/s.
+Pânza freatică este stratul de apă subterană cel mai apropiat de suprafață.
+Viitura este creșterea rapidă a nivelului unui râu.
+## Formule
+Debitul: Q = S · v
+Circuitul apei: evaporare → condensare → precipitații → scurgere și infiltrare
+## Exemplu rezolvat
+Un râu are secțiunea de 20 m² și viteza de 1,5 m/s. Q = 20 · 1,5 = 30 m³/s.
+De ce cresc inundațiile după defrișări? Fără pădure, apa nu mai este reținută și ajunge repede în râu.
+## Greșeli frecvente
+Afluentul se varsă în alt râu; efluentul pleacă dintr-un lac sau dintr-un fluviu.
+Apa subterană nu este un lac sub pământ: umple porii și crăpăturile rocilor.
+## Întrebări
+? Unde este cea mai multă apă dulce?
++ în ghețari
+- în râuri
+- în lacuri
+= Circa două treimi din apa dulce este gheață.
+? Ce este bazinul hidrografic?
++ suprafața de pe care un râu își adună apa
+- fundul unui lac
+- un baraj
+= Este mărginit de cumpăna apelor.
+? În ce se măsoară debitul?
++ m³/s
+- km²
+- °C
+= Volum împărțit la timp.
+? Ce efect au defrișările?
++ cresc riscul de inundații
+- opresc ploile imediat
+- curăță râurile
+= Apa se scurge mai repede.
+? Ce pornește circuitul apei?
++ evaporarea, datorită Soarelui
+- cutremurele
+- mareele
+= Soarele dă energia necesară.
+@capitol Biosfera și mediile naturale
+# Solurile și zonele naturale ale Pământului
+@cuvinte sol, humus, cernoziom, tundră, taiga, stepă, savană, pădure tropicală, pădure ecuatorială, deșert, mediteranean, zone naturale, vegetație, biodiversitate, permafrost, etajare altitudinală, pădure de foioase
+## Pe scurt
+De la Ecuator la poli, clima se schimbă, iar odată cu ea se schimbă plantele, animalele și solurile. La munte, aceeași schimbare apare pe înălțime, pe etaje.
+## Definiții
+Solul este stratul subțire în care cresc plantele; conține minerale, humus, apă, aer și viețuitoare.
+Humusul este materia organică descompusă, care face solul fertil.
+Cernoziomul este un sol negru, foarte fertil, specific stepei.
+Permafrostul este solul înghețat permanent din zonele reci.
+## Formule
+Zona caldă: pădure ecuatorială, savană, deșert tropical
+Zona temperată: vegetație mediteraneană, păduri de foioase, stepă, taiga (pădure de conifere)
+Zona rece: tundră, deșert de gheață
+## Exemplu rezolvat
+De ce este Câmpia Română bună pentru grâu? Are climă de stepă și silvostepă, cu veri calde, și soluri de tip cernoziom, bogate în humus.
+## Greșeli frecvente
+Solul pădurii ecuatoriale nu este foarte fertil: ploile îi spală substanțele hrănitoare, care stau mai ales în plante.
+Taiga este pădure de conifere, tundra nu are copaci înalți.
+## Întrebări
+? Ce sol este specific stepei?
++ cernoziomul
+- solul înghețat
+- nisipul
+= Este bogat în humus.
+? Ce plante are taigaua?
++ conifere
+- palmieri
+- cactuși
+= Este pădurea rece din nord.
+? Ce este permafrostul?
++ sol înghețat permanent
+- un curent oceanic
+- o rocă vulcanică
+= Apare în tundră și în nordul taigalei.
+? Unde trăiesc girafele și leii?
++ în savană
+- în tundră
+- în taiga
+= Savana are ierburi înalte și copaci rari.
+? Ce face solul fertil?
++ humusul
+- pietrișul
+- sarea
+= Provine din resturi de plante și animale.
