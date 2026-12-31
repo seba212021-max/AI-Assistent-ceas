@@ -67,9 +67,17 @@ jobs:
           xcodebuild -project App/Asistent.xcodeproj -scheme AsistentWatch -configuration Release -destination 'generic/platform=watchOS Simulator' -derivedDataPath build/sim ARCHS=arm64 CODE_SIGNING_ALLOWED=NO build 2>&1 | tee build-sim.log | grep -E 'error:|BUILD|\*\*' || { tail -60 build-sim.log; exit 1; }
       - uses: actions/download-artifact@v4
         with: { name: proba, path: build/proba }
+      - uses: actions/cache@v4
+        id: model
+        with: { path: build/model, key: bonsai-3d7c6c90 }
+      - name: Modelul adevărat, pentru proba din simulator
+        if: steps.model.outputs.cache-hit != 'true'
+        run: |
+          mkdir -p build/model && curl -sSfL --retry 4 -o build/model/bonsai.gguf https://huggingface.co/prism-ml/Bonsai-1.7B-gguf/resolve/210a9e99f79cb184909d49595906526eb2b3dd9a/Bonsai-1.7B-Q1_0.gguf
+          echo '3d7c6c90dd98717a203adb22d5eacd2581850e40aa5327e144b97766cae5f7e3  build/model/bonsai.gguf' | shasum -a 256 -c
       - name: Capturi la 46 mm și descărcarea adevărată în simulator
         timeout-minutes: 30
-        env: { DATE_PROBA: build/proba }
+        env: { DATE_PROBA: build/proba, MODEL_PROBA: '${{ github.workspace }}/build/model/bonsai.gguf' }
         run: |
           # numai în varianta de simulator: adresa locală, fără HTTPS, a serverului de probă
           plutil -insert NSAppTransportSecurity -json '{"NSAllowsLocalNetworking":true}' build/sim/Build/Products/Release-watchsimulator/AsistentWatch.app/Info.plist
@@ -85,6 +93,30 @@ jobs:
           (cd capturi && zip -q -r ../capturi.zip .)
           gh release view capturi >/dev/null 2>&1 || gh release create capturi --prerelease --target "$GITHUB_SHA" --title "Capturi din simulator, 46 mm" --notes "Ultimele capturi din simulator. Nu este o versiune de instalat."
           gh release upload capturi capturi.zip --clobber
+  butoane:   # apasă butoanele adevărate în simulator, cu XCUITest
+    needs: logica
+    runs-on: macos-26
+    timeout-minutes: 60
+    env: { DEVELOPER_DIR: /Applications/Xcode_26.6.app/Contents/Developer }
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: { name: start, path: App/Watch/Resurse }
+      - uses: actions/download-artifact@v4
+        with: { name: proba, path: build/proba }
+      - uses: actions/cache@v4
+        id: motor
+        with: { path: Vendor/MotorLLM.xcframework, key: "motor-${{ hashFiles('Native/**', 'scripts/llama.sh') }}" }
+      - if: steps.motor.outputs.cache-hit != 'true'
+        run: scripts/llama.sh
+      - run: scripts/butoane.sh build/teste butoane
+      - name: Pozele și rezultatul, într-un prerelease
+        if: always()
+        env: { GH_TOKEN: '${{ github.token }}', GH_REPO: '${{ github.repository }}' }
+        run: |
+          [ -d butoane ] || exit 0
+          (cd butoane && zip -q -r ../butoane.zip .)
+          gh release view capturi >/dev/null 2>&1 && gh release upload capturi butoane.zip --clobber
   publicare:
     needs: [logica, aplicatie]
     runs-on: ubuntu-latest

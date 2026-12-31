@@ -23,6 +23,23 @@ if [ -z "${SCENE:-}" ]; then
     sleep 5; sim io "$W" screenshot "$OUT/mare-$s.png" >/dev/null 2>&1 && say "mare-$s" || say "mare-$s: captură eșuată"
   done
 fi
+# 50 de întrebări la rând, cu memoria și timpii; apoi modelul adevărat, dacă e dat în MODEL_PROBA
+proba() {   # proba <nume> [cale model]
+  local F; F="$(sim get_app_container "$W" $ID data)/Library/Application Support/proba.json"; [ -f "$F" ] && mv "$F" "$F.vechi"
+  LIM=90 sim launch --terminate-running-process "$W" $ID -ecran proba ${2:+-model "$2"} >/dev/null
+  for _ in $(seq 160); do grep -q '"gata"' "$F" 2>/dev/null && break; sleep 3; done
+  sim io "$W" screenshot "$OUT/proba-$1.png" >/dev/null 2>&1 || true
+  python3 - "$F" "$1" "$OUT/proba-$1.txt" <<'PY'
+import json, sys
+r = json.load(open(sys.argv[1])); t = [f"{x['pas']}: {x['milisecunde']:.0f} ms, memorie {x['amprentaMB']:.1f} MB (cu fișierele mapate {x['rezidentaMB']:.1f} MB) {x['detaliu']}" for x in r]
+open(sys.argv[3], "w").write("\n".join(t) + "\n"); print("\n".join(t)); p = {x["pas"]: x for x in r}
+rau = [x["pas"] for x in r if "NU" in x["detaliu"]] + ([] if "gata" in p else ["nu s-a terminat"])
+if "întrebarea 10" in p and "întrebarea 50" in p and p["întrebarea 50"]["amprentaMB"] > p["întrebarea 10"]["amprentaMB"] + 12: rau.append("memoria crește de la o întrebare la alta")
+if sys.argv[2] == "model" and "model: răspuns" not in p: rau.append("modelul nu a răspuns")
+sys.exit("PROBLEME: " + "; ".join(rau) if rau else 0)
+PY
+}
+if [ -z "${SCENE:-}" ]; then proba fara; [ -z "${MODEL_PROBA:-}" ] || proba model "$MODEL_PROBA"; fi
 # descărcare adevărată în simulator: server local, fișiere adevărate, internet încet, aplicația închisă la jumătate
 if [ -n "${DATE_PROBA:-}" ]; then
   A="http://127.0.0.1:8790/manifest.json"; M=$(python3 -c "import json,sys;print(sum(p['octeti'] for p in json.load(open(sys.argv[1]))['pachete']))" "$DATE_PROBA/manifest.json")

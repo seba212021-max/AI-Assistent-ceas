@@ -30,7 +30,7 @@ function Install-Asistent {
         Write-Host '  3/3 Copiez in folderul Asistent...'
         New-Item -ItemType Directory -Force -Path $folder | Out-Null
         Copy-Item -Force $ipa (Join-Path $folder 'Asistent.ipa')
-        Set-Content -Encoding ASCII -Path (Join-Path $folder 'Pasii urmatori.url') -Value "[InternetShortcut]`r`nURL=https://github.com/$repo#instalare"
+        Set-Content -Encoding ASCII -Path (Join-Path $folder 'Pasii urmatori.url') -Value "[InternetShortcut]`r`nURL=https://github.com/$repo/blob/main/INSTALARE.md"
         Write-Host "`n  Gata. Aplicatia este in: $folder" -ForegroundColor Green
         Write-Host "  Mai departe: deschide ""Pasii urmatori"" din acel folder.`n"
         if (-not $env:ASISTENT_FARA_DESCHIDERE) { Invoke-Item $folder }

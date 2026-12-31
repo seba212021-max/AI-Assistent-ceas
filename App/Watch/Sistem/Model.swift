@@ -72,7 +72,12 @@ final class Model {
     }
 
     /// Cu două modele instalate se alege mereu același, primul în ordine alfabetică.
-    var caleModel: URL? { depozit.active.filter { $0.value.fel == .model }.keys.sorted().first.flatMap { depozit.cale($0) } }
+    var caleModel: URL? {
+        #if targetEnvironment(simulator)
+        if let u = Proba.model { return u }
+        #endif
+        return depozit.active.filter { $0.value.fel == .model }.keys.sorted().first.flatMap { depozit.cale($0) }
+    }
 
     func deschideDatele() async {
         let cai = depozit.active.filter { $0.value.fel != .model }.keys.sorted().compactMap { depozit.cale($0) }

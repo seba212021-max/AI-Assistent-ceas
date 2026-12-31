@@ -1,72 +1,35 @@
 # Teste pe ceas
 
-Aceste lucruri nu pot fi verificate în simulator. **Niciunul nu a fost făcut încă.** Notează rezultatul în dreapta.
+15 teste care nu se pot face în simulator. **Niciunul nu a fost făcut încă.** Fă-le în ordine; primele 8 nu au nevoie de pachetele mari.
 
-## Acum, cu IPA-ul de probă
+Dacă unul nu iese, trimite ce scrie în ultima coloană. Poza o faci apăsând deodată coroana și butonul lateral.
 
-| Nr. | Ce faci | Ce trebuie să vezi | Rezultat |
+## Cu aplicația, așa cum se instalează
+
+| Nr. | Ce faci | Ce trebuie să vezi | Dacă nu iese, trimite |
 | --- | --- | --- | --- |
-| 1 | Instalezi cu WatchBridge și un Apple ID gratuit | Asistent apare pe ceas și pornește | |
-| 2 | Deschizi **Settings > Diagnostic** și citești „System limit” | O valoare în MB. Trimite-o: de ea depinde alegerea modelului | |
-| 3 | În Diagnostic, la Model, cauți mesajul „The processor lacks the instructions” | Mesajul nu apare | |
-| 4 | Pornești modul avion și întrebi „ce este mitoza” | Răspuns și sursă, fără internet | |
-| 5 | Întrebi „cine a câștigat meciul de aseară” | „Nu am informația asta” | |
-| 6 | Scrii cu tastatura, fără diacritice | Merge și offline | |
-| 7 | Pui o lecție la favorite, apoi instalezi același IPA peste | Lecția este încă la favorite | |
-| 8 | Aștepți 7 zile și reînnoiești | Favoritele și istoricul sunt încă acolo | |
-| 9 | Derulezi listele cu Digital Crown și privești orbul un minut | Mișcare fluidă, ceasul nu se încălzește | |
-| 10 | Cobori mâna, apoi o ridici | Animația s-a oprit și repornește | |
-| 11 | Cu o voce română instalată pe ceas, apeși **Listen** sub un răspuns | Răspunsul este citit în română. Fără voce română, butonul nu apare | |
+| 1 | Instalezi după [INSTALARE.md](INSTALARE.md) și deschizi aplicația | Pornește și arată ecranul de întrebări | Poza cu eroarea din program și pasul la care s-a oprit |
+| 2 | Deschizi **Settings > Diagnostic** | „System limit” are o valoare în MB și nu apare „The processor lacks the instructions”. **Trimite valoarea oricum**, de ea depinde modelul AI | Poza ecranului |
+| 3 | Pornești modul avion, închizi aplicația de tot, o redeschizi și scrii fără diacritice „ce este mitoza”, apoi „cine a castigat meciul de aseara” | La prima, răspuns cu sursă. La a doua, „Nu am informația asta” | Întrebarea și poza răspunsului |
+| 4 | Pui o lecție la favorite. Instalezi același IPA peste. Repeți după 7 zile, la reînnoire | Favoritele și istoricul sunt tot acolo, fără descărcare nouă | Ziua, mesajul din program și poza ecranului de favorite |
+| 5 | Pui 20 de întrebări la rând, de pe ecranul de sugestii sau scrise. Notezi memoria „Used” din Diagnostic înainte și după, bateria și cât aștepți la prima și la ultima | Aplicația nu se închide, ceasul nu se încinge, memoria nu crește de la un răspuns la altul | Cele patru cifre și a câta întrebare a oprit-o |
+| 6 | Derulezi o listă lungă cu Digital Crown și privești orbul un minut. Cobori mâna și o ridici | Mișcare fluidă. Animația se oprește și repornește | O filmare scurtă cu telefonul |
+| 7 | Pui o întrebare și cobori mâna imediat. O ridici după 2 minute | Răspunsul și conversația sunt acolo | Poza ecranului |
+| 8 | Cu o voce română instalată pe ceas, apeși **Listen** sub un răspuns | Se aude în română. Fără voce română, butonul nu apare | Numele vocii și ce s-a auzit |
 
-## După publicarea modelelor
+## După ce pachetele mari sunt publicate
 
-Sunt două, amândouă experimentale. Instalează întâi LFM2.5 350M (pentru el există o cifră de comparat: 267 MB pe Series 11), fă testul, șterge-l din **Data**, apoi repetă cu Bonsai 1.7B, care răspunde mai bine.
-
-| Nr. | Ce faci | Ce trebuie să vezi | LFM2.5 350M | Bonsai 1.7B |
-| --- | --- | --- | --- | --- |
-| 12 | **Diagnostic > Memory test** | Testul se termină. Vârful este sub 260 MB | | |
-| 13 | Dacă aplicația se închide la test, o deschizi și revii în Diagnostic | Scrie la ce pas s-a oprit | | |
-| 14 | Pornești „AI wording” și pui 10 întrebări la rând | Notezi viteza (tokens/s) și starea termică | | |
-| 15 | Apeși **Stop** în timpul răspunsului | Textul se oprește imediat | | |
-| 16 | Dacă aplicația se închide în timpul unui răspuns, o deschizi din nou | „AI wording” s-a oprit singură, iar Diagnostic spune de ce | | |
-
-## După publicarea pachetelor mari
-
-| Nr. | Ce faci | Ce trebuie să vezi | Rezultat |
+| Nr. | Ce faci | Ce trebuie să vezi | Dacă nu iese, trimite |
 | --- | --- | --- | --- |
-| 17 | Pornești descărcarea pe încărcător și lași ecranul stins | Continuă în fundal | |
-| 18 | Oprești Wi-Fi la jumătate, apoi îl pornești | Reia de unde a rămas | |
-| 19 | Instalezi din nou aplicația peste, după descărcare | Datele au rămas | |
-| 20 | Cu Wikipedia instalată, întrebi „cine a compus rapsodia română” | Notezi cât durează până apare răspunsul | |
-| 21 | Lași ceasul peste noapte după 5 zile de la ultima verificare | Data ultimei verificări s-a schimbat | |
+| 9 | Din **Data** pornești descărcarea Wikipediei, pe încărcător, și lași ecranul stins 10 minute | A înaintat cu ecranul stins | Procentul înainte și după |
+| 10 | Oprești Wi-Fi la jumătate, închizi aplicația, pornești Wi-Fi și o redeschizi | Reia de unde a rămas; la final scrie că pachetul e instalat | Poza ecranului **Data** |
+| 11 | În mod avion întrebi „cine a compus rapsodia română” | Răspuns din Wikipedia în cel mult câteva secunde | Câte secunde a durat |
+| 12 | În mod avion apeși **Update information** | Un mesaj clar că nu e internet; întrebările merg în continuare | Poza mesajului |
 
-## Testul de rezistență
+## Cu modelul AI (experimental)
 
-Fă-l întâi fără AI, apoi, după publicarea modelelor, cu „AI wording” pornit. Înainte: ceasul descărcat de pe încărcător și ținut la mână, nivelul bateriei între 60% și 90%, nicio altă aplicație pornită.
-
-### 20 de întrebări la rând
-
-Pune-le una după alta, fără pauză: ce este mitoza, ce este fotosinteza, ce este un silogism, legea lui Ohm, teorema lui Pitagora, ce este un atom, cine a fost Mihai Viteazul, ce este inflația, ce este o metaforă, ce este ADN-ul, 15% din 240, x²-9=0, 5 km în m, ce este un algoritm, Marea Unire, ce este democrația, clima României, ce este un acid, ce este memoria, ce este un vector.
-
-Bateria o citești din Centrul de control, restul din **Settings > Diagnostic**.
-
-| Nr. | Ce notezi | Fără AI | Cu AI |
+| Nr. | Ce faci | Ce trebuie să vezi | Dacă nu iese, trimite |
 | --- | --- | --- | --- |
-| 22 | Memoria „Used” înainte și după cele 20 de întrebări | | |
-| 23 | Memoria „Peak” la final. Cu AI, ținta este sub 260 MB | | |
-| 24 | Temperatura din Diagnostic la întrebările 1, 10 și 20 și dacă ceasul s-a încălzit la mână | | |
-| 25 | Cât durează răspunsul la întrebările 1 și 20 (și tokens/s, cu AI) | | |
-| 26 | Bateria înainte și după, plus câte minute a durat | | |
-| 27 | Dacă aplicația s-a închis singură și la a câta întrebare | | |
-
-### Situații dificile
-
-| Nr. | Ce faci | Ce trebuie să vezi | Rezultat |
-| --- | --- | --- | --- |
-| 28 | Pornești modul avion, închizi aplicația de tot, o redeschizi și pui 5 dintre întrebările de mai sus | Răspunsuri cu sursă, fără mesaj de eroare despre internet | |
-| 29 | În mod avion, apeși **Update information** | Un mesaj clar că nu e internet. Datele vechi merg în continuare | |
-| 30 | Sub 20% baterie, pui 5 întrebări, apoi repeți cu modul consum redus pornit | Răspunde la toate. Notezi dacă e mai lent | |
-| 31 | Pui o întrebare și cobori imediat mâna. O ridici după 10 secunde | Răspunsul e întreg sau continuă; aplicația nu s-a închis | |
-| 32 | La fel, dar o ridici după 2 minute | Conversația e tot acolo | |
-| 33 | După publicarea datelor: pornești o actualizare și oprești Wi-Fi la jumătate. Închizi aplicația, pornești Wi-Fi și o redeschizi | Datele vechi au mers tot timpul. Actualizarea se reia și se termină | |
-| 34 | La fel, dar repornești ceasul în timpul actualizării | Aplicația pornește cu datele vechi sau cu cele noi, niciodată fără date | |
+| 13 | Descarci Bonsai 1.7B și pornești **Diagnostic > Memory test** | Testul se termină, cu vârful sub 260 MB | Dacă aplicația se închide, o redeschizi: Diagnostic scrie la ce pas s-a oprit. Trimite poza |
+| 14 | Pornești **AI wording**, pui 10 întrebări și la una apeși **Stop** | Textul curge și se oprește imediat la Stop | Viteza (tokens/s) și starea termică din Diagnostic |
+| 15 | Continui cu AI până la 20 de întrebări la rând | Dacă memoria sau temperatura cresc prea mult, AI-ul se oprește singur, iar aplicația răspunde mai departe din text | A câta întrebare și poza din Diagnostic |

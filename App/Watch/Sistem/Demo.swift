@@ -35,6 +35,9 @@ import SwiftUI
             do { _ = try await m.descarcari.verifica(); m.descarcari.alese = Set(m.descarcari.manifest?.pachete.map(\.id) ?? []); if let l = m.descarcari.manifest { m.descarcari.porneste(m.depozit.deAdus(l, alese: m.descarcari.alese)) } }
             catch { m.avertisment = error.localizedDescription }
         }
+        #if targetEnvironment(simulator)
+        case "proba": du(.conversatie); Task { await Proba.ruleaza(m) }
+        #endif
         case "setari": du(.setari)
         case "diagnostic": du(.diagnostic)
         case let s where s.hasPrefix("orb-"): m.pune(StareOrb(rawValue: String(s.dropFirst(4))) ?? .asteapta)
