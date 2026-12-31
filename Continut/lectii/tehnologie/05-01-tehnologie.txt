@@ -1,0 +1,185 @@
+@materie Educație tehnologică
+@clasa V
+@capitol Alimentație și mediu
+# Eticheta alimentelor și păstrarea hranei
+@cuvinte etichetă, termen de valabilitate, a se consuma de preferință, ingrediente, valoare energetică, conservare, frigider, pasteurizare
+## Pe scurt
+Eticheta spune ce conține un aliment, cât este valabil și cum se păstrează. Metodele de conservare opresc sau încetinesc microorganismele.
+## Definiții
+Data-limită de consum („expiră la”) este ziua după care alimentul nu mai este sigur.
+Data durabilității minimale („a se consuma de preferință înainte de”) arată până când își păstrează calitatea.
+Conservarea este tratarea alimentului ca să reziste mai mult.
+Pasteurizarea este încălzirea scurtă, sub 100 °C, care distruge majoritatea microbilor.
+## Exemplu rezolvat
+Citim eticheta unui iaurt de 150 g: 60 kcal la 100 g, a se păstra la 2-6 °C.
+Energia din tot iaurtul: 60 · 150 / 100 = 90 kcal.
+Îl ținem în frigider, nu pe masă.
+## Greșeli frecvente
+Ingredientele sunt scrise în ordinea cantității, de la cel mai mult la cel mai puțin.
+Congelarea oprește microbii, dar nu îi omoară pe toți.
+Un aliment dezghețat nu se recongelează crud.
+## Întrebări
+? Ce ingredient se află în cantitatea cea mai mare?
++ primul de pe listă
+- ultimul de pe listă
+- cel scris cu bold
+= Lista este descrescătoare; cu bold apar alergenii.
+? 80 kcal la 100 g. Câte kcal au 250 g?
++ 200
+- 80
+- 320
+= 80 · 2,5 = 200.
+? Ce face frigul din frigider?
++ încetinește înmulțirea microbilor
+- îi omoară pe toți
+- adaugă vitamine
+= De aceea alimentele tot se strică după un timp.
+? Ce înseamnă „expiră la”?
++ după acea zi nu se mai consumă
+- după acea zi are gust mai slab
+- data fabricației
+= Apare la alimentele care se strică repede.
+? Care este o metodă de conservare?
++ sărarea
+- colorarea
+- tăierea
+= Sarea scoate apa de care au nevoie microbii.
+@clasa VI
+@capitol Materiale și produse
+# Lemnul, metalul, plasticul și hârtia
+@cuvinte materiale, lemn, metal, plastic, hârtie, proprietăți ale materialelor, reciclare, prelucrare, unelte, cherestea, colectare selectivă
+## Pe scurt
+Alegem materialul după proprietăți: rezistență, greutate, preț, cum se prelucrează și ce impact are asupra mediului. Hârtia, metalul, sticla și multe tipuri de plastic se reciclează.
+## Definiții
+Materia primă este substanța din natură din care se face un material.
+Semifabricatul este produsul prelucrat parțial, ca scândura sau tabla.
+Reciclarea este transformarea deșeurilor în materiale noi.
+Colectarea separată este strângerea deșeurilor pe categorii.
+## Exemplu rezolvat
+Alegem materialul pentru o căsuță de păsări.
+Metalul se încinge la soare, hârtia se udă, plasticul nu lasă aerul să treacă.
+Lemnul ține de cald, se taie ușor și rezistă dacă este lăcuit la exterior.
+Alegem lemnul.
+## Greșeli frecvente
+Hârtia murdară de grăsime nu se pune la reciclare.
+Nu toate metalele ruginesc; rugina apare la fier și la oțelul obișnuit.
+Aluminiul reciclat cere mult mai puțină energie decât cel obținut din minereu.
+## Întrebări
+? Din ce se face hârtia?
++ din celuloza lemnului
+- din petrol
+- din nisip
+= Se poate face și din hârtie veche.
+? În ce container pun sticlele de plastic?
++ galben
+- albastru
+- verde
+= În România galben este pentru plastic și metal, albastru pentru hârtie, verde pentru sticlă.
+? Ce este tabla de oțel?
++ un semifabricat
+- o materie primă
+- un deșeu
+= Din ea se fac alte produse.
+? Ce proprietate are cuprul, utilă la cabluri?
++ conduce bine curentul
+- plutește
+- este transparent
+= De aceea firele au miez de cupru.
+? Din ce provin cele mai multe materiale plastice?
++ din petrol
+- din lemn
+- din calcar
+= Există și bioplastice din plante.
+@clasa VII
+@capitol Desen tehnic și energie
+# Schița, cotele și scara unui desen tehnic
+@cuvinte desen tehnic, schiță, cotă, scară, vedere, proiecție, linie continuă, linie întreruptă, plan de casă
+## Pe scurt
+Desenul tehnic arată exact forma și mărimile unui obiect. Vederile îl arată din față, de sus și din lateral. Cotele dau dimensiunile reale, oricare ar fi scara.
+## Definiții
+Schița este desenul făcut cu mâna liberă, cu respectarea proporțiilor.
+Cota este numărul care arată dimensiunea reală a obiectului.
+Scara este raportul dintre mărimea din desen și cea reală.
+Vederea este imaginea obiectului privit dintr-o singură direcție.
+## Formule
+scara = mărimea din desen / mărimea reală
+1:10 micșorează de 10 ori; 2:1 mărește de 2 ori
+## Exemplu rezolvat
+O masă lungă de 120 cm se desenează la scara 1:20.
+120 / 20 = 6 cm în desen.
+Pe cotă scriem tot 120 cm, adică 1200 mm, fiindcă în desenul tehnic cotele se dau în milimetri.
+## Greșeli frecvente
+Cota nu se schimbă odată cu scara.
+Muchiile ascunse se desenează cu linie întreruptă.
+Scara 2:1 mărește obiectul, nu îl micșorează.
+## Întrebări
+? Ce unitate au cotele în desenul tehnic?
++ milimetrul
+- centimetrul
+- metrul
+= Nu se mai scrie unitatea.
+? La scara 1:50, cât are în desen un perete de 4 m?
++ 8 cm
+- 4 cm
+- 50 cm
+= 400 cm / 50 = 8 cm.
+? Cum se desenează o muchie ascunsă?
++ cu linie întreruptă
+- cu linie groasă
+- nu se desenează
+= Linia continuă groasă este pentru muchiile vizibile.
+? Ce arată scara 5:1?
++ desenul este de 5 ori mai mare
+- desenul este de 5 ori mai mic
+- obiectul are 5 cm
+= Se folosește la piese mici.
+? Ce este o schiță?
++ desen cu mâna liberă
+- desen făcut doar la calculator
+- lista pieselor
+= Se face înaintea desenului la scară.
+@clasa VIII
+@capitol Energie și cariere
+# Producerea energiei electrice: de la centrală la priză
+@cuvinte centrală electrică, hidrocentrală, termocentrală, eoliană, panou solar, centrală nucleară, Cernavodă, Porțile de Fier, energie regenerabilă, transport energie, transformator
+## Pe scurt
+În cele mai multe centrale o turbină învârte un generator. Diferă ce mișcă turbina: apa, vântul sau aburul. Panourile solare produc curent direct din lumină.
+## Definiții
+Turbina este roata cu palete pusă în mișcare de apă, abur, gaz sau vânt.
+Generatorul transformă mișcarea în energie electrică.
+Energia regenerabilă vine din surse care se refac: apă, vânt, soare.
+Rețeaua electrică duce energia la tensiune înaltă, ca pierderile să fie mici.
+## Exemplu rezolvat
+O casă consumă 200 kWh pe lună. Un panou de 400 W produce, în medie, energie cât pentru 4 ore pe zi la putere maximă.
+Un panou: 0,4 kW · 4 h · 30 zile = 48 kWh pe lună.
+200 / 48 ≈ 4,2, deci ar fi nevoie de aproximativ 5 panouri.
+## Greșeli frecvente
+kW măsoară puterea, kWh măsoară energia.
+Energia nucleară nu este regenerabilă, dar la funcționare emite foarte puțin CO2.
+Transformatorul schimbă tensiunea, nu produce energie.
+## Întrebări
+? Ce învârte turbina într-o termocentrală?
++ aburul
+- vântul
+- lumina
+= Apa este încălzită cu combustibil.
+? Unde se află centrala nucleară a României?
++ la Cernavodă
+- la Porțile de Fier
+- la Turceni
+= Folosește apa Dunării pentru răcire.
+? De ce se transportă curentul la tensiune înaltă?
++ ca să fie pierderi mai mici
+- ca să fie mai rapid
+- ca să fie mai ieftine firele de acasă
+= La aceeași putere, curentul este mai mic.
+? Care sursă este regenerabilă?
++ vântul
+- cărbunele
+- gazul metan
+= Nu se termină prin folosire.
+? Ce măsoară un kWh?
++ energia
+- puterea
+- tensiunea
+= Un kilowatt folosit o oră.

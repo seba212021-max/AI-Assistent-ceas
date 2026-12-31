@@ -1,0 +1,100 @@
+@materie Chimie
+@clasa XI
+@capitol Compuși organici cu funcțiuni
+# Aldehide și cetone
+@cuvinte aldehidă, cetonă, grupă carbonil, metanal, etanal, propanonă, acetonă, formaldehidă, reactiv Tollens, reactiv Fehling, oglinda de argint
+## Pe scurt
+Aldehidele și cetonele au grupa carbonil, C=O. La aldehide grupa este la capătul catenei, la cetone este în interior. Aldehidele se oxidează ușor, cetonele nu.
+## Definiții
+Grupa carbonil este un atom de carbon legat dublu de un atom de oxigen.
+Aldehida este compusul în care carbonilul este legat de cel puțin un atom de hidrogen: R-CHO.
+Cetona este compusul în care carbonilul este legat de doi radicali: R-CO-R'.
+Reactivul Tollens este o soluție cu ioni de argint și amoniac, care recunoaște aldehidele prin oglinda de argint.
+## Formule
+aldehidă: R-CHO, nume cu sufixul -al (etanal)
+cetonă: R-CO-R', nume cu sufixul -onă (propanonă)
+R-CH2-OH oxidat → R-CHO oxidat → R-COOH
+R-CO-R' + H2 → R-CH(OH)-R'
+## Exemplu rezolvat
+Avem două eprubete: una cu propanal, alta cu propanonă. Cum le deosebim?
+Punem reactiv Tollens și încălzim ușor.
+Propanalul se oxidează la acid propanoic, iar pe sticlă apare un strat de argint.
+Propanona nu reacționează, deci eprubeta rămâne limpede.
+## Greșeli frecvente
+Aldehida și cetona cu același număr de atomi de carbon au aceeași formulă moleculară, dar structuri diferite; sunt izomeri de funcțiune.
+Cea mai mică cetonă are trei atomi de carbon.
+Prin reducere, aldehida dă alcool primar, iar cetona dă alcool secundar.
+## Întrebări
+? Ce grupă au în comun aldehidele și cetonele?
++ carbonil
+- carboxil
+- hidroxil
+= Grupa C=O.
+? Câți atomi de carbon are cea mai mică cetonă?
++ trei
+- unu
+- doi
+= Propanona: carbonilul are nevoie de doi radicali.
+? Ce se obține prin oxidarea etanalului?
++ acid etanoic
+- etanol
+- propanonă
+= R-CHO trece în R-COOH.
+? Ce reactiv dă oglinda de argint cu aldehidele?
++ Tollens
+- turnesol
+- apa de brom
+= Conține ioni de argint, care se reduc la metal.
+? Ce alcool rezultă la reducerea unei cetone?
++ secundar
+- primar
+- terțiar
+= Grupa OH rămâne pe un carbon legat de alți doi.
+# Amine și acizi derivați: esteri și amide
+@cuvinte amină, anilină, amidă, ester, esterificare, hidroliză, caracter bazic, grupă amino, acetat de etil
+## Pe scurt
+Aminele provin din amoniac prin înlocuirea hidrogenului cu radicali și sunt baze slabe. Esterii se formează din acizi și alcooli, iar amidele din acizi și amine.
+## Definiții
+Amina este un compus cu grupa -NH2, -NH- sau azot legat de trei radicali.
+Esterul este compusul R-COO-R' format dintr-un acid carboxilic și un alcool, cu eliminare de apă.
+Amida este compusul cu grupa -CO-NH-; legătura din proteine este o legătură amidică.
+Hidroliza este ruperea unei molecule cu ajutorul apei.
+## Formule
+R-COOH + R'-OH ⇌ R-COO-R' + H2O
+R-NH2 + HCl → R-NH3Cl
+R-COO-R' + NaOH → R-COONa + R'-OH
+## Exemplu rezolvat
+Ce rezultă din acid etanoic și etanol, în prezența acidului sulfuric?
+CH3-COOH + HO-CH2-CH3 ⇌ CH3-COO-CH2-CH3 + H2O
+Produsul este etanoatul de etil (acetatul de etil), un solvent cu miros de fructe.
+Reacția este de echilibru; se obține mai mult ester dacă scoatem apa.
+## Greșeli frecvente
+Esterificarea este reversibilă, dar hidroliza bazică este totală.
+Aminele sunt bazice datorită perechii de electroni de la azot, nu datorită hidrogenului.
+Anilina este o bază mai slabă decât amoniacul.
+## Întrebări
+? Din ce se formează un ester?
++ acid și alcool
+- acid și metal
+- două alcani
+= Se elimină o moleculă de apă.
+? Ce caracter au aminele?
++ bazic
+- acid
+- neutru
+= Azotul are o pereche de electroni cu care leagă un proton.
+? Ce legătură unește aminoacizii în proteine?
++ amidică
+- esterică
+- ionică
+= Se mai numește legătură peptidică.
+? Cum este reacția de esterificare?
++ reversibilă
+- totală
+- imposibilă fără lumină
+= Se ajunge la un echilibru.
+? Ce rezultă la hidroliza bazică a unui ester?
++ sare și alcool
+- acid și apă
+- doi alcooli
+= Reacția stă la baza obținerii săpunului.

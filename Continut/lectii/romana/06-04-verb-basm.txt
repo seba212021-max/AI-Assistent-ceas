@@ -1,0 +1,47 @@
+@materie Limba și literatura română
+@clasa VI
+@capitol Textul literar
+# Descrierea și dialogul în textul literar
+@cuvinte descriere literară, tablou, portret, dialog, linie de dialog, replică, indicații, verbe de declarație, epitet
+## Pe scurt
+Descrierea oprește povestirea și arată cum este un loc sau un personaj. Dialogul redă replicile personajelor și le arată felul de a fi. Un text narativ le îmbină de obicei pe toate trei.
+## Definiții
+Descrierea de tip tablou înfățișează un peisaj sau un loc.
+Portretul este descrierea unui personaj; poate fi fizic, moral sau mixt.
+Dialogul este schimbul de replici dintre personaje.
+Verbele de declarație anunță sau însoțesc replica: spuse, întrebă, răspunse.
+## Exemplu rezolvat
+Fragment inventat: Bătrânul, slab și uscat, mă privi blând. — Intră, băiete, spuse el.
+Descriere: „slab și uscat” este portret fizic.
+„Blând” spune ceva despre caracter, deci portret moral.
+Replica începe cu linie de dialog; „spuse el” este vorbirea naratorului.
+## Greșeli frecvente
+Fiecare replică începe pe rând nou, cu linie de dialog.
+În descriere domină adjectivele și verbele la imperfect; în narațiune, verbele de acțiune.
+Descrierea nu are nevoie de personaje.
+## Întrebări
+? Ce este portretul?
++ descrierea unui personaj
+- descrierea unui peisaj
+- o discuție
+= Poate fi fizic și moral.
+? Ce semn stă la începutul unei replici?
++ linia de dialog
+- două puncte
+- ghilimelele de sfârșit
+= Replica se scrie pe rând nou.
+? Ce părți de vorbire domină în descriere?
++ substantivele și adjectivele
+- interjecțiile
+- numeralele
+= Ele arată însușirile.
+? „Întrebă” din „— Unde mergi? întrebă mama” este...
++ verb de declarație
+- replică
+- epitet
+= Arată cine și cum vorbește.
+? Ce arată portretul moral?
++ trăsăturile de caracter
+- hainele
+- culoarea ochilor
+= Fizicul ține de înfățișare.

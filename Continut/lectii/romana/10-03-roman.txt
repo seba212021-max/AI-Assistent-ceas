@@ -1,0 +1,50 @@
+@materie Limba și literatura română
+@clasa X
+@capitol Textul narativ și textul dramatic
+# Nuvela și romanul: construcția textului narativ
+@cuvinte nuvelă, roman, conflict, acțiune, momentele subiectului, incipit, final, personaj principal, tipuri de roman, realism
+## Pe scurt
+Nuvela are un singur fir narativ puternic și puține personaje. Romanul are mai multe planuri, multe personaje și o acțiune amplă. Amândouă se analizează prin temă, conflict, personaje, narator și construcție.
+## Definiții
+Conflictul este opoziția dintre personaje, idei sau sentimente; poate fi exterior sau interior.
+Incipitul este începutul operei, care fixează locul, timpul sau atmosfera.
+Planul narativ este un fir de întâmplări legate între ele.
+Intriga este evenimentul care declanșează acțiunea.
+Narațiunea obiectivă este la persoana a III-a, cu narator omniscient.
+## Exemplu rezolvat
+Construim planul unei analize de personaj pentru un eseu.
+1. Statutul social și moral la început.
+2. Trăsătura principală, cu două scene care o dovedesc.
+3. Relația cu un alt personaj.
+4. Cum se schimbă până la final.
+Fiecare idee are nevoie de o trimitere la text, nu de rezumat.
+## Greșeli frecvente
+Lungimea nu este singura deosebire; contează numărul de planuri și de conflicte.
+Tema nu este același lucru cu subiectul: tema este ideea generală, subiectul este ce se întâmplă.
+Rezumatul nu ține loc de analiză.
+## Întrebări
+? Ce declanșează acțiunea?
++ intriga
+- deznodământul
+- expozițiunea
+= Vine după expozițiune.
+? Câte planuri narative are de obicei un roman?
++ mai multe
+- niciunul
+- întotdeauna unul
+= Nuvela are de regulă unul singur.
+? Ce este conflictul interior?
++ lupta din sufletul personajului
+- o ceartă între vecini
+- un război
+= Personajul oscilează între două dorințe sau valori.
+? Ce narator știe totul despre personaje?
++ omniscient
+- martor
+- personaj
+= Apare în narațiunea obiectivă.
+? Ce este incipitul?
++ începutul operei
+- finalul
+- punctul culminant
+= Oferă primele repere cititorului.

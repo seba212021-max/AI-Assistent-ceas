@@ -1,0 +1,97 @@
+@materie Limba engleză
+@clasa VIII
+@capitol Grammar
+# Past continuous și past simple în aceeași poveste
+@cuvinte was doing, were doing, while, when, past continuous, acțiune întreruptă, trecut continuu
+## Pe scurt
+Past continuous arată o acțiune în desfășurare la un moment din trecut. Past simple arată acțiunea scurtă care o întrerupe. Le legăm cu when și while.
+## Definiții
+Past continuous este timpul format din was sau were și verbul cu -ing.
+While introduce de obicei acțiunea lungă.
+When introduce de obicei acțiunea scurtă.
+## Formule
+I/he/she/it was + verb-ing
+you/we/they were + verb-ing
+I was reading when the phone rang.
+## Exemplu rezolvat
+Completăm: While we (walk) home, it (start) to rain.
+Mersul este acțiunea lungă: were walking.
+Ploaia începe la un moment dat: started.
+While we were walking home, it started to rain.
+## Greșeli frecvente
+Verbe ca know, like, want nu se pun de obicei la continuous.
+Două acțiuni scurte, una după alta, stau amândouă la past simple.
+La întrebare auxiliarul trece în față: What were you doing?
+## Întrebări
+? She ___ when I called.
++ was sleeping
+- slept yet
+- is sleeping
+= Somnul era în desfășurare.
+? While they were playing, the lights ___ out.
++ went
+- were going
+- go
+= Acțiunea scurtă stă la past simple.
+? They ___ TV at eight o'clock last night.
++ were watching
+- was watching
+- watches
+= Cu they folosim were.
+? Which word usually introduces the long action?
++ while
+- when
+- yet
+= While înseamnă „în timp ce”.
+? I ___ the answer yesterday.
++ knew
+- was knowing
+- know
+= Know nu se folosește la continuous.
+# Passive voice: present și past
+@cuvinte passive voice, diateza pasivă în engleză, is made, was built, by, past participle, participiu
+## Pe scurt
+Folosim diateza pasivă când contează acțiunea sau lucrul, nu cine o face. Se formează cu to be și participiul trecut al verbului.
+## Definiții
+Passive voice este forma în care subiectul suferă acțiunea.
+Agentul este cel care face acțiunea; se introduce cu by, doar dacă este important.
+Past participle este forma a treia a verbului: made, built, written.
+## Formule
+present: am/is/are + past participle
+past: was/were + past participle
+activ: They built the bridge in 1890. pasiv: The bridge was built in 1890.
+## Exemplu rezolvat
+Trecem la pasiv: Shakespeare wrote Hamlet.
+Complementul Hamlet devine subiect.
+Wrote este la trecut, deci was + written.
+Hamlet was written by Shakespeare.
+## Greșeli frecvente
+Timpul stă în verbul to be, nu în participiu.
+Verbele fără complement direct, ca arrive sau sleep, nu au pasiv.
+Agentul se omite când este necunoscut sau evident: My bike was stolen.
+## Întrebări
+? Cheese ___ from milk.
++ is made
+- makes
+- is making
+= Este un fapt general, la prezent.
+? The house ___ in 1950.
++ was built
+- is built
+- built
+= 1950 cere trecutul.
+? The letters ___ yesterday.
++ were sent
+- was sent
+- sent
+= Subiectul este la plural.
+? What introduces the agent?
++ by
+- with
+- from
+= The song was sung by Ana.
+? Which verb has no passive?
++ sleep
+- write
+- clean
+= Nu are complement direct.

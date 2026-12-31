@@ -1,0 +1,100 @@
+@materie Limba latină
+@clasa VIII
+@capitol Limba latină și romanitatea
+# Alfabetul latin, pronunția și cazurile
+@cuvinte latină, declinare, caz, nominativ, genitiv, acuzativ, ablativ, vocativ, rosa rosae, dativ, terminații
+## Pe scurt
+În latină rolul cuvântului în propoziție se vede din terminație, nu din ordinea cuvintelor. Substantivul are șase cazuri și se încadrează în una dintre cele cinci declinări.
+## Definiții
+Cazul este forma substantivului care arată funcția lui: nominativ, genitiv, dativ, acuzativ, ablativ, vocativ.
+Declinarea este grupa de substantive cu aceleași terminații; se recunoaște după genitivul singular.
+Acuzativul este cazul complementului direct.
+Ablativul arată de obicei locul, mijlocul sau punctul de plecare.
+## Formule
+declinarea I: rosa, rosae, rosae, rosam, rosa (ablativ), rosa (vocativ)
+declinarea a II-a: lupus, lupi, lupo, lupum, lupo, lupe
+genitiv singular: I -ae, II -i, III -is, IV -us, V -ei
+## Exemplu rezolvat
+Traducem: Puella rosam amat.
+Puella are terminația -a: nominativ, deci subiect.
+Rosam are terminația -am: acuzativ, deci complement direct.
+Amat este persoana a III-a singular a verbului amare.
+Fata iubește trandafirul.
+## Greșeli frecvente
+Rosam puella amat înseamnă același lucru; ordinea nu schimbă sensul.
+Latina nu are articol: puella poate fi „fată” sau „fata”.
+Substantivele se învață cu genitivul: rex, regis.
+## Întrebări
+? Câte cazuri are substantivul latin?
++ șase
+- cinci
+- patru
+= Față de română apare ablativul.
+? Ce caz are complementul direct?
++ acuzativ
+- dativ
+- genitiv
+= La declinarea I singular se termină în -am.
+? După ce formă recunoaștem declinarea?
++ genitivul singular
+- nominativul plural
+- vocativul
+= De aceea apare în dicționar.
+? Ce înseamnă „Puella rosam amat”?
++ Fata iubește trandafirul
+- Trandafirul iubește fata
+- Fata este un trandafir
+= Subiectul este puella.
+? Ce lipsește în latină față de română?
++ articolul
+- verbul
+- adjectivul
+= Articolul s-a format mai târziu, în limbile romanice.
+# Verbul latin și moștenirea lui în română
+@cuvinte conjugare latină, amo amas amat, esse, sum es est, cuvinte moștenite, etimologie, limbi romanice, proverbe latinești
+## Pe scurt
+Verbul latin are patru conjugări și arată persoana prin terminație, deci pronumele se poate omite. Multe cuvinte de bază din română vin direct din latina vorbită.
+## Definiții
+Conjugarea este grupa de verbe cu aceeași vocală tematică: amare, videre, legere, audire.
+Cuvântul moștenit a trecut din latina populară în română fără întrerupere: aqua a dat apă.
+Neologismul latin a fost împrumutat mai târziu, pe cale cultă: acvatic.
+Limbile romanice sunt limbile născute din latină: româna, italiana, franceza, spaniola, portugheza și altele.
+## Formule
+amo, amas, amat, amamus, amatis, amant
+sum, es, est, sumus, estis, sunt
+-ct- latin → -pt- român: noctem → noapte, lactem → lapte
+## Exemplu rezolvat
+Explicăm drumul de la octo la opt.
+Grupul ct devine pt în română.
+Vocala finală cade.
+Același lucru se vede la pectus, care a dat piept, și la factum, care a dat fapt.
+## Greșeli frecvente
+Nu orice cuvânt asemănător cu latina este moștenit; multe sunt neologisme.
+Sum înseamnă „sunt”, persoana I singular.
+Tempora este pluralul lui tempus, nu un singular.
+## Întrebări
+? Ce persoană este „amamus”?
++ I plural
+- a II-a singular
+- a III-a plural
+= Terminația -mus înseamnă „noi”.
+? Din ce cuvânt latin vine „noapte”?
++ noctem
+- novem
+- nomen
+= Grupul ct a devenit pt.
+? Ce limbă este romanică?
++ portugheza
+- maghiara
+- germana
+= Provine din latină.
+? Ce înseamnă „est”?
++ este
+- sunt ei
+- ești
+= Persoana a III-a singular a verbului esse.
+? Care cuvânt este neologism?
++ acvatic
+- apă
+- piept
+= A intrat în limbă târziu, pe cale cultă.

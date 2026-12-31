@@ -1,0 +1,48 @@
+@materie Limba și literatura română
+@clasa VIII
+@capitol Textul literar
+# Cum se interpretează o poezie: eu liric, imagini, versificație
+@cuvinte text liric, eu liric, imagini artistice, imagine vizuală, imagine auditivă, tema poeziei, interpretare, mărcile eului liric, vers, strofă
+## Pe scurt
+În poezie vocea care vorbește se numește eu liric și își exprimă direct sentimentele. Interpretarea leagă tema, imaginile artistice, figurile de stil și versificația de sentimentul transmis.
+## Definiții
+Eul liric este vocea din poezie; nu se confundă cu autorul.
+Mărcile eului liric sunt verbele și pronumele la persoana I sau a II-a: „mi-e dor”, „îmi pare”.
+Imaginea artistică este o reprezentare care se adresează simțurilor: vizuală, auditivă, olfactivă, motorie.
+Tema este ideea generală despre care vorbește poezia: natura, iubirea, timpul.
+## Exemplu rezolvat
+Vers inventat: „Aud cum plânge vântul prin ramurile goale.”
+Marca eului liric: verbul „aud”, persoana I.
+Figură de stil: personificare, „plânge vântul”.
+Imagine auditivă: sunetul vântului.
+Sentiment: tristețe, potrivită unei teme de toamnă.
+## Greșeli frecvente
+Nu spunem „poetul este trist”, ci „eul liric exprimă tristețe”.
+Nu e de ajuns să numim figura de stil; trebuie spus ce efect are.
+Rima se notează cu litere: abab, aabb, abba.
+## Întrebări
+? Cum se numește vocea dintr-o poezie?
++ eu liric
+- narator
+- personaj
+= Naratorul apare în textele narative.
+? Ce fel de imagine este „miros de fân cosit”?
++ olfactivă
+- vizuală
+- auditivă
+= Se adresează mirosului.
+? Ce figură de stil este „plânge vântul”?
++ personificare
+- comparație
+- repetiție
+= Vântul primește o însușire omenească.
+? Cum se notează rima încrucișată?
++ abab
+- aabb
+- abba
+= aabb este împerecheată, abba îmbrățișată.
+? Care este o marcă a eului liric?
++ pronumele „mie”
+- substantivul „pom”
+- adjectivul „verde”
+= Este la persoana I.

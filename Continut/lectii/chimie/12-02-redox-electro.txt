@@ -1,0 +1,149 @@
+@materie Chimie
+@clasa XII
+@capitol Electrochimie
+# Reacții redox: numere de oxidare și bilanț electronic
+@cuvinte oxidare, reducere, oxidant, reducător, număr de oxidare, bilanț electronic, redox, transfer de electroni
+## Pe scurt
+Într-o reacție redox se transferă electroni. Specia care cedează electroni se oxidează și este reducător; specia care îi primește se reduce și este oxidant. Numărul electronilor cedați este egal cu al celor primiți.
+## Definiții
+Oxidarea este cedarea de electroni; numărul de oxidare crește.
+Reducerea este acceptarea de electroni; numărul de oxidare scade.
+Oxidantul este specia care primește electroni.
+Reducătorul este specia care cedează electroni.
+Numărul de oxidare este sarcina pe care ar avea-o atomul dacă toate legăturile ar fi ionice.
+## Formule
+suma numerelor de oxidare într-o moleculă = 0
+suma numerelor de oxidare într-un ion = sarcina ionului
+oxigenul: de obicei -2 (în peroxizi -1); hidrogenul: de obicei +1
+## Exemplu rezolvat
+Egalăm Cu + HNO3 → Cu(NO3)2 + NO + H2O.
+Cu: 0 → +2, cedează 2 electroni, deci înmulțim cu 3.
+N: +5 → +2, primește 3 electroni, deci înmulțim cu 2.
+3 Cu + 8 HNO3 → 3 Cu(NO3)2 + 2 NO + 4 H2O. Șase molecule de acid rămân ca ioni nitrat.
+## Greșeli frecvente
+Oxidantul nu se oxidează: el se reduce.
+Nu tot azotul din acid își schimbă numărul de oxidare; o parte rămâne în sare.
+Numărul de oxidare se calculează pe atom, apoi se înmulțește cu numărul de atomi.
+## Întrebări
+? Ce face un reducător?
++ cedează electroni
+- primește electroni
+- primește protoni
+= De aceea se oxidează.
+? Ce număr de oxidare are sulful în H2SO4?
++ +6
+- +4
+- -2
+= 2·(+1) + x + 4·(-2) = 0, deci x = 6.
+? Ce număr de oxidare are oxigenul în H2O2?
++ -1
+- -2
+- 0
+= Este un peroxid.
+? În Zn + CuSO4 → ZnSO4 + Cu, cine se reduce?
++ cuprul
+- zincul
+- sulful
+= Trece de la +2 la 0.
+? Ce trebuie să fie egal într-un bilanț electronic?
++ electronii cedați și cei primiți
+- numărul de molecule
+- masele oxidantului și reducătorului
+= Electronii nu se pierd.
+# Pila electrică, acumulatorul și electroliza
+@cuvinte pila Daniell, anod, catod, tensiune electromotoare, electroliză, acumulator cu plumb, potențial standard, coroziune, punte de sare, legea lui Faraday
+## Pe scurt
+O pilă transformă energia unei reacții redox în curent electric. Electroliza face invers: folosește curentul ca să producă o reacție. În ambele, la anod are loc oxidarea, iar la catod reducerea.
+## Definiții
+Pila electrică este un dispozitiv în care oxidarea și reducerea au loc separat, iar electronii trec prin circuitul exterior.
+Anodul este electrodul la care are loc oxidarea.
+Catodul este electrodul la care are loc reducerea.
+Electroliza este descompunerea unei substanțe, topite sau dizolvate, cu ajutorul curentului electric.
+Acumulatorul este o pilă care se poate reîncărca.
+## Formule
+E = E°(catod) - E°(anod)
+m = (A · I · t) / (n · F), cu F ≈ 96.500 C/mol
+pila Daniell: Zn + Cu²⁺ → Zn²⁺ + Cu, E ≈ 1,10 V
+## Exemplu rezolvat
+Ce masă de cupru se depune dacă trece un curent de 2 A timp de 9650 s prin soluție de CuSO4?
+Sarcina: Q = 2 · 9650 = 19.300 C.
+Moli de electroni: 19.300 / 96.500 = 0,2.
+Pentru un atom de Cu sunt necesari 2 electroni: 0,1 moli, adică 6,4 g.
+## Greșeli frecvente
+La pilă anodul este polul negativ, la electroliză este polul pozitiv; în ambele are loc oxidarea.
+Timpul se pune în secunde în legea lui Faraday.
+Puntea de sare închide circuitul prin ioni, nu prin electroni.
+## Întrebări
+? Ce are loc la anod?
++ oxidarea
+- reducerea
+- neutralizarea
+= Regula este aceeași la pilă și la electroliză.
+? Ce metal se consumă în pila Daniell?
++ zincul
+- cuprul
+- platina
+= Zincul cedează electroni și trece în soluție.
+? Ce transformă electroliza?
++ energie electrică în energie chimică
+- energie chimică în energie electrică
+- căldură în lumină
+= Este inversul pilei.
+? Câte minute înseamnă 9650 s, aproximativ?
++ 161
+- 96
+- 965
+= 9650 / 60 ≈ 160,8.
+? Ce deosebește un acumulator de o pilă obișnuită?
++ se poate reîncărca
+- nu are electrozi
+- merge fără reacție chimică
+= Reacția lui poate fi inversată cu ajutorul curentului.
+@capitol Echilibre în soluții
+# Titrarea acido-bazică și soluțiile-tampon
+@cuvinte titrare, indicator, fenolftaleină, punct de echivalență, tampon, constantă de aciditate, Ka, pKa, neutralizare, biuretă
+## Pe scurt
+Prin titrare aflăm concentrația unei soluții cu ajutorul alteia cunoscute. La punctul de echivalență acidul și baza au reacționat complet. O soluție-tampon își schimbă foarte puțin pH-ul când adăugăm puțin acid sau puțină bază.
+## Definiții
+Titrarea este adăugarea treptată a unei soluții de concentrație cunoscută până la reacția completă.
+Punctul de echivalență este momentul în care acidul și baza sunt în raportul din ecuație.
+Indicatorul este o substanță care își schimbă culoarea într-un interval de pH.
+Soluția-tampon este un amestec de acid slab cu sarea lui sau de bază slabă cu sarea ei.
+## Formule
+ca · Va = cb · Vb (pentru acid și bază monovalente)
+Ka = [H3O⁺][A⁻] / [HA]
+pH = pKa + lg([A⁻]/[HA])
+## Exemplu rezolvat
+Titrăm 20 ml de HCl cu NaOH 0,1 M și consumăm 15 ml.
+ca · 20 = 0,1 · 15
+ca = 0,075 M.
+## Greșeli frecvente
+La titrarea unui acid slab cu o bază tare, pH-ul la echivalență nu este 7, ci mai mare.
+Pentru H2SO4 trebuie ținut cont că un mol de acid cere doi moli de NaOH.
+Un tampon nu ține pH-ul constant la orice cantitate de acid adăugat.
+## Întrebări
+? Ce aflăm printr-o titrare?
++ concentrația unei soluții
+- culoarea unui indicator
+- temperatura de fierbere
+= Se măsoară volumul de reactiv consumat.
+? Ce culoare are fenolftaleina în mediu bazic?
++ roșu-carmin
+- incoloră
+- albastră
+= În mediu acid și neutru este incoloră.
+? 10 ml HCl 0,2 M se neutralizează cu ce volum de NaOH 0,1 M?
++ 20 ml
+- 5 ml
+- 10 ml
+= 0,2 · 10 / 0,1 = 20.
+? Din ce este alcătuit un tampon?
++ un acid slab și sarea lui
+- doi acizi tari
+- apă și zahăr
+= Cele două componente consumă baza și acidul adăugate.
+? Câți moli de NaOH neutralizează un mol de H2SO4?
++ doi
+- unu
+- trei
+= Acidul sulfuric cedează doi protoni.

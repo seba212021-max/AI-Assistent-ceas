@@ -1,0 +1,50 @@
+@materie Limba franceză
+@clasa X
+@capitol Grammaire
+# Imparfait ou passé composé
+@cuvinte imparfait, passé composé, trecut în franceză, descriere, obicei, acțiune terminată, pendant que
+## Pe scurt
+Passé composé arată o acțiune terminată, întâmplată o dată. Imparfait descrie cadrul, un obicei sau o acțiune în desfășurare.
+## Definiții
+L'imparfait este timpul descrierii și al obiceiului din trecut.
+Le passé composé este timpul evenimentului încheiat.
+Radicalul la imparfait se ia de la persoana nous a prezentului: nous finissons → je finissais.
+## Formule
+imparfait: radical + -ais, -ais, -ait, -ions, -iez, -aient
+passé composé: avoir sau être la prezent + participiu
+Quand j'étais petit, je jouais au foot. Un jour, j'ai marqué trois buts.
+## Exemplu rezolvat
+Completăm: Il (pleuvoir) quand nous (sortir).
+Ploaia este cadrul: pleuvait.
+Ieșirea este evenimentul: sommes sortis, cu être și acord.
+Il pleuvait quand nous sommes sortis.
+## Greșeli frecvente
+Verbul être are radicalul ét-: j'étais.
+La verbele cu être participiul se acordă cu subiectul.
+Expresii ca tous les jours cer imparfait, iar hier, soudain, un jour cer de obicei passé composé.
+## Întrebări
+? Quand j'étais petit, je ___ au parc tous les jours.
++ allais
+- suis allé une fois
+- vais
+= Este un obicei.
+? Hier, elle ___ une lettre.
++ a écrit
+- écrivait toujours
+- écrit
+= Este o acțiune terminată.
+? Care este imparfait de la nous finissons, la je?
++ je finissais
+- je finis
+- je finirais
+= Radicalul este finiss-.
+? Il faisait froid et soudain la porte ___.
++ s'est ouverte
+- s'ouvrait souvent
+- s'ouvre
+= Soudain introduce evenimentul.
+? Ce radical are être la imparfait?
++ ét-
+- ser-
+- som-
+= Este singurul verb neregulat la acest timp.

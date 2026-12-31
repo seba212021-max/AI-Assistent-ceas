@@ -2,7 +2,7 @@
 
 Fișier generat cu `scripts/coverage.py` din lecțiile care există cu adevărat.
 
-**Total: 467 de lecții** la clasele V-XII și facultate (introductiv). O lecție are explicație, definiții, un exemplu rezolvat, greșeli frecvente și 5 întrebări.
+**Total: 594 de lecții** la clasele V-XII și facultate (introductiv). O lecție are explicație, definiții, un exemplu rezolvat, greșeli frecvente și 5 întrebări.
 
 **Logica, clasa a IX-a, este singura materie acoperită complet după programă.** Lecțiile acoperă toate conținuturile, trunchi comun și specialitate, din [proiectul de programă din 2025](https://www.edu.ro/sites/default/files/_fi%C8%99iere/Minister/2025/programe_scolare_cons_pub/Logica_TC_CS_IX.pdf). Varianta aprobată prin Ordinul 6930/2025 nu a putut fi descărcată, deci nu a fost comparată.
 
@@ -35,24 +35,29 @@ Restul materiilor nu sunt complete. Clasa a IX-a are programe noi din anul școl
 
 | Materie | V | VI | VII | VIII | IX | X | XI | XII | Facultate |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Limba și literatura română | 3 | 3 | 2 | 3 | 15 | 4 | 11 | 7 | lipsă |
-| Matematică | 5 | 4 | 5 | 4 | 24 | 16 | 12 | 10 | 3 |
-| Informatică | 2 | 2 | 2 | 2 | 12 | 8 | 7 | 4 | 3 |
-| Istorie | 2 | 2 | 2 | 3 | 17 | 5 | 4 | 14 | 3 |
-| Geografie | 2 | 2 | 3 | 2 | 12 | 2 | 3 | 5 | lipsă |
-| Fizică | lipsă | 3 | 2 | 2 | 12 | 13 | 7 | 4 | 3 |
-| Chimie | lipsă | lipsă | 2 | 2 | 8 | 5 | 2 | 2 | 3 |
-| Biologie | 2 | 2 | 2 | 2 | 17 | 3 | 11 | 3 | 3 |
-| Limba engleză | 1 | 1 | 1 | 1 | 4 | 2 | 1 | 1 | lipsă |
-| Limba franceză | 1 | 1 | 1 | 1 | 3 | 1 | 1 | 1 | lipsă |
+| Limba și literatura română | 5 | 4 | 4 | 4 | 15 | 5 | 11 | 7 | lipsă |
+| Matematică | 8 | 8 | 8 | 7 | 24 | 16 | 12 | 10 | 6 |
+| Informatică | 3 | 2 | 3 | 2 | 12 | 8 | 7 | 4 | 6 |
+| Istorie | 5 | 4 | 4 | 5 | 17 | 5 | 4 | 14 | 3 |
+| Geografie | 4 | 3 | 3 | 4 | 12 | 4 | 3 | 5 | lipsă |
+| Fizică | lipsă | 6 | 5 | 5 | 12 | 13 | 7 | 4 | 4 |
+| Chimie | lipsă | lipsă | 4 | 5 | 8 | 5 | 4 | 5 | 3 |
+| Biologie | 3 | 4 | 5 | 3 | 17 | 5 | 11 | 4 | 3 |
+| Limba engleză | 3 | 2 | 3 | 3 | 4 | 2 | 3 | 2 | lipsă |
+| Limba franceză | 1 | 2 | 1 | 2 | 3 | 2 | 2 | 1 | lipsă |
 | Logică | lipsă | lipsă | lipsă | lipsă | 34 | lipsă | lipsă | lipsă | lipsă |
-| Psihologie | lipsă | lipsă | lipsă | lipsă | lipsă | 5 | lipsă | lipsă | 3 |
-| Economie | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă | 8 | lipsă | 3 |
-| Filosofie | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă | 4 | lipsă |
-| Educație civică | lipsă | lipsă | 2 | 3 | lipsă | lipsă | lipsă | lipsă | lipsă |
+| Psihologie | lipsă | lipsă | lipsă | lipsă | lipsă | 5 | lipsă | lipsă | 4 |
+| Economie | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă | 8 | lipsă | 4 |
+| Filosofie | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă | 5 | lipsă |
+| Educație civică | 2 | 1 | 2 | 3 | lipsă | lipsă | lipsă | lipsă | lipsă |
+| Arte vizuale | 1 | 1 | 1 | 1 | lipsă | lipsă | lipsă | lipsă | lipsă |
+| Muzică | 1 | 1 | 1 | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă |
+| Educație tehnologică | 1 | 1 | 1 | 1 | lipsă | lipsă | lipsă | lipsă | lipsă |
+| Limba latină | lipsă | lipsă | lipsă | 2 | lipsă | lipsă | lipsă | lipsă | lipsă |
 | Drept | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă | 3 |
-| Inginerie | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă | 4 |
-| Medicină | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă | 5 |
+| Inginerie | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă | 6 |
+| Medicină | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă | 7 |
+| Viața de zi cu zi | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă |
 
 Unele materii nu se predau în toate clasele (de exemplu Logica, doar în a IX-a), deci „lipsă” nu înseamnă mereu o restanță.
 
@@ -78,14 +83,18 @@ Unele materii nu se predau în toate clasele (de exemplu Logica, doar în a IX-a
 | --- | --- | --- |
 | V | Gramatică | Substantivul: gen, număr, caz, articol; Verbul: moduri, timpuri, conjugări |
 | V | Textul literar | Textul narativ: autor, narator, personaje, acțiune |
+| V | Text și comunicare | Text liric și text dramatic: primele noțiuni; Punctuația și ortografia de bază |
 | VI | Gramatică | Adjectivul, pronumele și numeralul |
 | VI | Vocabularul | Sinonime, antonime, omonime și formarea cuvintelor |
 | VI | Părțile de vorbire | Adverbul, prepoziția, conjuncția și interjecția |
+| VI | Textul literar | Descrierea și dialogul în textul literar |
 | VII | Gramatică | Părți de propoziție: subiect, predicat, atribut, complement |
 | VII | Comunicare și redactare | Cum scriu un rezumat, o scrisoare și o descriere |
+| VII | Limbă și literatură | Moduri nepersonale și diateze ale verbului; Schița, momentele subiectului și narațiunea fantastică |
 | VIII | Gramatică | Fraza: propoziții principale și subordonate |
 | VIII | Evaluarea Națională | Cum arată Evaluarea Națională la română |
 | VIII | Redactarea textelor | Textul argumentativ: opinie, argumente, concluzie |
+| VIII | Textul literar | Cum se interpretează o poezie: eu liric, imagini, versificație |
 | IX | Noțiuni de teorie literară | Genurile literare: epic, liric, dramatic; Figurile de stil; Prozodie: rimă, ritm, măsură; Moduri de expunere și perspectiva narativă |
 | IX | Evoluția limbii române | De unde vine limba română; Limba standard, dialecte și graiuri |
 | IX | Forme literare incipiente | Mitul, legenda și basmul popular |
@@ -97,6 +106,7 @@ Unele materii nu se predau în toate clasele (de exemplu Logica, doar în a IX-a
 | X | Limbă și comunicare corectă | Greșeli frecvente de exprimare; Scrierea corectă cu cratimă și „i” |
 | X | Marii clasici și Junimea | Junimea, Titu Maiorescu și marii clasici |
 | X | Începuturile literaturii române | Cronicarii și Școala Ardeleană |
+| X | Textul narativ și textul dramatic | Nuvela și romanul: construcția textului narativ |
 | XI | Poezia | Mihai Eminescu: „Luceafărul”; Curentele literare: de la romantism la postmodernism; George Bacovia: „Plumb”; Lucian Blaga: „Eu nu strivesc corola de minuni a lumii”; Tudor Arghezi: „Testament” |
 | XI | Proza | Liviu Rebreanu: „Ion”; Camil Petrescu: „Ultima noapte de dragoste, întâia noapte de război”; George Călinescu: „Enigma Otiliei”; Marin Preda: „Moromeții”; Ioan Slavici: „Moara cu noroc”; Ion Creangă: „Povestea lui Harap-Alb” |
 | XII | Dramaturgie și pregătirea examenului | I.L. Caragiale: „O scrisoare pierdută”; Cum se scrie eseul de la Bacalaureat; Texte nonliterare și stilurile limbii |
@@ -108,13 +118,24 @@ Unele materii nu se predau în toate clasele (de exemplu Logica, doar în a IX-a
 | --- | --- | --- |
 | V | Numere naturale și fracții | Ordinea efectuării operațiilor; Criterii de divizibilitate; Fracții ordinare; Fracții zecimale și rotunjire |
 | V | Unități de măsură | Unități de măsură: lungime, arie, volum, masă, timp |
+| V | Operații cu numere naturale | Puteri cu exponent natural; Metode aritmetice de rezolvare a problemelor |
+| V | Elemente de geometrie | Punct, dreaptă, segment și unghi |
 | VI | Rapoarte și numere întregi | Rapoarte, proporții și regula de trei simplă; Numere întregi și regula semnelor |
 | VI | Geometrie | Unghiuri și drepte paralele; Triunghiul: tipuri, suma unghiurilor, linii importante |
+| VI | Mulțimi și divizibilitate | Cel mai mare divizor comun și cel mai mic multiplu comun |
+| VI | Numere raționale | Numere raționale: operații și ecuații |
+| VI | Organizarea datelor | Grafice, medie și probabilitate |
+| VI | Triunghiul | Cazurile de congruență ale triunghiurilor |
 | VII | Algebră | Radicali și medii; Ecuația de gradul I și sisteme de două ecuații |
 | VII | Geometrie | Patrulatere și arii; Teorema lui Pitagora și teorema lui Thales; Cercul: lungime, arie, unghiuri |
+| VII | Mulțimea numerelor reale | Numere reale: iraționale, modul, operații cu radicali |
+| VII | Asemănarea triunghiurilor | Triunghiuri asemenea și teorema fundamentală |
+| VII | Relații metrice | Sinus, cosinus și tangentă în triunghiul dreptunghic |
 | VIII | Algebră | Formule de calcul prescurtat și descompunere în factori |
-| VIII | Geometrie în spațiu | Prisma, cubul și paralelipipedul; Piramida, cilindrul, conul și sfera |
+| VIII | Geometrie în spațiu | Prisma, cubul și paralelipipedul; Piramida, cilindrul, conul și sfera; Drepte și plane: paralelism, perpendicularitate, distanțe |
 | VIII | Evaluarea Națională | Cum arată Evaluarea Națională la matematică |
+| VIII | Intervale și inecuații | Intervale de numere reale și inecuații de gradul I |
+| VIII | Funcții | Funcția f(x) = ax + b: grafic și probleme |
 | IX | Mulțimi și numere reale | Mulțimea numerelor reale; Modulul unui număr real; Partea întreagă și partea fracționară; Inducția matematică |
 | IX | Șiruri | Progresia aritmetică; Progresia geometrică; Șiruri: monotonie și mărginire |
 | IX | Funcții | Noțiunea de funcție; Proprietăți ale funcțiilor: paritate, monotonie, periodicitate |
@@ -136,14 +157,18 @@ Unele materii nu se predau în toate clasele (de exemplu Logica, doar în a IX-a
 | XII | Integrale | Primitive; Integrala definită; Aplicații ale integralei: arii și volume |
 | XII | Mate-info: grupuri, conice, integrale | Ordinul unui element, teorema lui Lagrange și morfisme; Conicele: cerc, elipsă, hiperbolă, parabolă; Integrarea funcțiilor raționale și schimbarea de variabilă; Sume Riemann și teorema de medie |
 | Facultate | Algebră liniară și analiză | Spații vectoriale, bază și dimensiune; Valori proprii și vectori proprii; Serii numerice și dezvoltarea Taylor |
+| Facultate | Probabilități și statistică | Variabile aleatoare: medie, dispersie, legea normală |
+| Facultate | Analiză avansată | Ecuații diferențiale de ordinul întâi; Funcții de mai multe variabile: derivate parțiale și gradient |
 
 ### Informatică
 
 | Clasa | Capitol | Lecții |
 | --- | --- | --- |
 | V | Calculatorul | Componentele calculatorului: hardware și software; Internet și siguranța online |
+| V | Primii pași | Fișiere, foldere și sistemul de operare |
 | VI | Algoritmi și programare vizuală | Scratch: blocuri, repetiții și decizii |
 | VI | Prezentări și comunicare online | Prezentări bune, e-mail și căutare pe internet |
+| VII | Primii pași | Algoritmi cu cifrele unui număr și divizibilitate |
 | VII | Prelucrarea informației | Calcul tabelar: celule, formule, grafice |
 | VII | Algoritmi și programare | Primii pași în programare: variabile, decizii și repetări |
 | VIII | Pagini web și programare | Pagini web: HTML și CSS |
@@ -158,6 +183,8 @@ Unele materii nu se predau în toate clasele (de exemplu Logica, doar în a IX-a
 | XII | Baze de date și sisteme | Baze de date și SQL; Sisteme de numerație și reprezentarea datelor |
 | XII | Mate-info: obiecte și învățare automată | Programarea orientată pe obiecte: clase, moștenire; Învățarea automată: date, model, antrenare |
 | Facultate | Algoritmi și sisteme | Complexitatea algoritmilor: notația O; Tabele de dispersie și arbori de căutare; Rețele: cum ajunge o pagină web la tine |
+| Facultate | Sisteme de calcul | Procese, fire de execuție și blocaje; Memoria: ierarhie, cache și memorie virtuală |
+| Facultate | Baze de date | Tranzacții, normalizare și indecși |
 
 ### Istorie
 
@@ -165,12 +192,16 @@ Unele materii nu se predau în toate clasele (de exemplu Logica, doar în a IX-a
 | --- | --- | --- |
 | V | Începuturile | Preistoria și Orientul antic |
 | V | Geto-dacii și romanii | Dacia: Burebista, Decebal și cucerirea romană |
+| V | Antichitatea | Egiptul antic și scrierea; Zeii, orașele și jocurile Greciei antice; Roma: de la legendă la imperiu |
 | VI | Lumea modernă timpurie | Marile imperii și monarhia absolută |
 | VI | Europa modernă timpurie | Reforma: Luther, Calvin și Contrareforma |
+| VI | Evul Mediu și începutul epocii moderne | Feudalism, cruciade și catedrale; Renașterea, tiparul și drumul spre America |
 | VII | Lumea și românii în secolele XX și XXI | Lumea între războaie și Holocaustul; De la căderea comunismului la Uniunea Europeană |
+| VII | Epoca modernă și contemporană | Revoluția Americană, Bastilia și Napoleon; Primul Război Mondial, al Doilea și Războiul Rece pe scurt |
 | VIII | Istoria românilor, recapitulare | Linia timpului: istoria românilor pe scurt |
 | VIII | Țările Române între Europa și Imperiul Otoman | Brâncoveanu, Cantemir și Tudor Vladimirescu |
 | VIII | România în secolul XX | Viața în România comunistă și minoritățile din România |
+| VIII | Istoria românilor | Întemeierea Țărilor Române și marii voievozi; România între 1877 și 1918: independență și unire |
 | IX | Antichitatea și Evul Mediu | Civilizația greacă și democrația ateniană; Roma antică: republică și imperiu; Feudalismul și Evul Mediu |
 | IX | Zorii civilizației | Laboratorul istoriei: surse, timp, spațiu; Preistoria: de la unelte de piatră la primele sate; Mesopotamia și Egiptul antic; Cultura Orientului antic: scris, religie, știință |
 | IX | Originile civilizației europene | Colonizarea greacă: Atena și Sparta; Războaiele grecilor și Alexandru Macedon; Modele culturale în lumea greco-romană |
@@ -194,11 +225,12 @@ Unele materii nu se predau în toate clasele (de exemplu Logica, doar în a IX-a
 | --- | --- | --- |
 | V | Terra | Continentele și oceanele |
 | V | Orizontul local și harta | Orientarea, harta și scara |
-| VI | Europa | Europa: țări, capitale, relief; Clima, apele și popoarele Europei |
+| V | Pământul, o planetă a vieții | Sistemul solar și mișcările Pământului; Vulcani, munți și învelișurile Pământului |
+| VI | Europa | Europa: țări, capitale, relief; Clima, apele și popoarele Europei; Europa: orașe, economie, state membre |
 | VII | Continente | Africa, Asia și America: repere |
 | VII | Țările lumii | China, India, Japonia, SUA și Brazilia: repere |
 | VII | Continentele extraeuropene | Africa, Australia și Antarctica: natură și oameni |
-| VIII | România | Carpații, dealurile și câmpiile României |
+| VIII | România | Carpații, dealurile și câmpiile României; Clima, râurile și vegetația României; Populația, orașele și economia României |
 | VIII | Regiunile României | Dunărea, Delta, Marea Neagră și regiunile istorice |
 | IX | Terra, planeta oamenilor | Pământul în Univers și mișcările lui; Structura Pământului și plăcile tectonice; Atmosfera și clima; Relief, ape și harta |
 | IX | Geografia, știința spațiului | Hărți digitale, GPS și imagini din satelit |
@@ -210,6 +242,7 @@ Unele materii nu se predau în toate clasele (de exemplu Logica, doar în a IX-a
 | IX | Biosfera și mediile naturale | Solurile și zonele naturale ale Pământului |
 | X | Geografie umană | Populația lumii: natalitate, migrații, orașe |
 | X | Geografie economică | Resurse, agricultură, industrie și servicii |
+| X | Geografie politică | Statul, granițele și harta politică a lumii; Așezările omenești: sat, oraș, metropolă |
 | XI | Mediul și problemele lumii | Schimbările climatice și efectul de seră; Hazarde naturale: cutremure, inundații, uragane |
 | XI | Geografia economică | Transporturi, comerț și globalizare |
 | XII | România și Uniunea Europeană | România: așezare și relief; Clima României; Apele României; Populația și orașele României; Uniunea Europeană: state și instituții |
@@ -220,9 +253,16 @@ Unele materii nu se predau în toate clasele (de exemplu Logica, doar în a IX-a
 | --- | --- | --- |
 | VI | Mărimi și fenomene | Mărimi fizice, măsurare, densitate; Căldura și temperatura; schimbarea stării |
 | VI | Fenomene electrice și magnetice | Magneți, electrizare și fulger |
+| VI | Fenomene mecanice | Mișcarea și viteza: traiectorie, distanță, durată; Inerția, masa și interacțiunea corpurilor |
+| VI | Fenomene optice | Lumina: propagare, umbră, eclipsă |
 | VII | Mecanică și fluide | Pârghii, scripeți și momentul forței; Presiunea și legea lui Arhimede |
+| VII | Forțe și energie | Forțe: compunere, forța elastică, forța de frecare; Lucrul mecanic, puterea și energia mecanică |
+| VII | Unde | Sunetul: cum se produce, viteză, ecou |
 | VIII | Electricitate și căldură | Circuite electrice simple, serie și paralel |
 | VIII | Energia și viața | Curentul electric acasă: rezistență, putere, consum și siguranță |
+| VIII | Fenomene termice | Calorimetrie: căldura specifică și căldura latentă |
+| VIII | Fenomene magnetice | Electromagnetul și efectele curentului electric |
+| VIII | Fenomene optice | Lentile, ochiul și instrumentele optice |
 | IX | Mecanică și optică | Mișcarea rectilinie uniformă și uniform variată; Principiile mecanicii: legile lui Newton; Lucrul mecanic, puterea și energia; Impulsul și ciocnirile; Reflexia și refracția luminii |
 | IX | Noțiuni introductive | Măsurarea în fizică: erori și cifre semnificative |
 | IX | Mecanică | Mișcarea circulară uniformă; Frecarea și forța elastică; Atracția gravitațională, legile lui Kepler și sateliții; Echilibrul corpurilor și centrul de greutate; Curgerea fluidelor: continuitate și legea lui Bernoulli; Fizica siguranței rutiere: reacție, frânare, viraj |
@@ -236,20 +276,28 @@ Unele materii nu se predau în toate clasele (de exemplu Logica, doar în a IX-a
 | XII | Mate-info: relativitate și radiații | Teoria relativității restrânse; Efectele biologice ale radiațiilor și protecția |
 | Facultate | Fizică modernă, introducere | Relativitatea restrânsă |
 | Facultate | Electromagnetism și oscilații | Ecuațiile lui Maxwell; Oscilații amortizate, forțate și rezonanță |
+| Facultate | Fizică cuantică | Funcția de undă, ecuația lui Schrödinger și groapa de potențial |
 
 ### Chimie
 
 | Clasa | Capitol | Lecții |
 | --- | --- | --- |
 | VII | Substanțe | Substanțe pure, amestecuri și separarea lor; Atom, simbol chimic, valență și formule |
+| VII | Soluții | Soluții și concentrația procentuală |
+| VII | Structura substanțelor | Tabelul periodic, ioni și tipuri de legături |
 | VIII | Reacții chimice | Reacții chimice și egalarea ecuațiilor; Oxizi, acizi, baze și săruri |
+| VIII | Calcule chimice | Molul, masa molară și calcule pe ecuație |
+| VIII | Metale și nemetale | Metale: seria activității și ruginirea; Nemetale și carbonul: de la gaze la combustibili |
 | IX | Chimie generală | Structura atomului și tabelul periodic; Legături chimice; Soluții și concentrații; Acizi, baze și pH; Reacții redox și electroliză |
 | IX | Clasificarea reacțiilor | Numărul de oxidare și tipurile de reacții; Pila Daniell, acumulatorul cu plumb și bateria litiu-ion; Calcule chimice: moli, puritate, randament |
 | X | Chimie organică | Alcani, alchene, alchine; Alcooli, acizi carboxilici și grăsimi; Zaharide și proteine |
 | X | Hidrocarburi și combustibili | Arene: benzenul, toluenul, naftalina; Petrolul, gazul metan și combustibilii |
 | XI | Reacții în chimia organică | Izomeria și tipurile de reacții organice |
 | XI | Compuși organici în viața de zi cu zi | Polimeri, săpunuri și medicamente |
+| XI | Compuși organici cu funcțiuni | Aldehide și cetone; Amine și acizi derivați: esteri și amide |
 | XII | Termochimie și cinetică | Termochimie: reacții exoterme și endoterme; Viteza de reacție și echilibrul chimic |
+| XII | Electrochimie | Reacții redox: numere de oxidare și bilanț electronic; Pila electrică, acumulatorul și electroliza |
+| XII | Echilibre în soluții | Titrarea acido-bazică și soluțiile-tampon |
 | Facultate | Chimie generală | Orbitali, hibridizare și forma moleculelor |
 | Facultate | Chimie analitică | Titrarea, soluțiile tampon și spectroscopia |
 | Facultate | Chimie fizică | Energia liberă: când are loc o reacție de la sine |
@@ -260,12 +308,17 @@ Unele materii nu se predau în toate clasele (de exemplu Logica, doar în a IX-a
 | --- | --- | --- |
 | V | Mediul de viață | Mediul de viață și adaptările viețuitoarelor |
 | V | Grupuri de viețuitoare și mediul lor | Pădurea, balta și pajiștea: cine trăiește unde |
+| V | Lumea vie | Regnurile lumii vii și cum lucrează un biolog |
 | VI | Plante și animale | Organele plantei: rădăcină, tulpină, frunză, floare |
 | VI | Lumea vie | Nevertebrate și vertebrate |
+| VI | Funcțiile fundamentale | Hrănirea și respirația la plante și animale; Circulația, excreția și mișcarea la viețuitoare |
 | VII | Sănătatea omului | Alimentație sănătoasă și igienă |
 | VII | Sănătatea corpului | Pubertatea și schimbările corpului |
+| VII | Corpul uman: relația cu mediul | Creierul, nervii și simțurile; Oasele și mușchii: mișcare, postură, accidente |
+| VII | Corpul uman: nutriția | Drumul hranei, sângele și plămânii |
 | VIII | Evoluție și mediu | Evoluția viețuitoarelor și selecția naturală |
 | VIII | Ereditate și mediu | De ce semănăm cu părinții: gene, cromozomi și variabilitate |
+| VIII | Ecosisteme | Lanțuri trofice, biodiversitate și protejarea naturii |
 | IX | Celula | Structura celulei; Diviziunea celulară: mitoza și meioza; Moleculele vieții: apă, glucide, lipide, proteine, acizi nucleici; Difuzia, osmoza și transportul prin membrană |
 | IX | Diversitatea lumii vii și ereditatea | Clasificarea viețuitoarelor; Legile lui Mendel; Ereditatea la om și bolile genetice |
 | IX | Știința ca proces | Metoda științifică: ipoteză, experiment, concluzie |
@@ -273,9 +326,11 @@ Unele materii nu se predau în toate clasele (de exemplu Logica, doar în a IX-a
 | IX | Diversitatea lumii vii | Bacterii, arhee și virusuri; Protozoare și alge: eucariote simple; Ciupercile: drojdii, mucegaiuri, ciuperci cu pălărie; Plantele: mușchi, ferigi, conifere, plante cu flori; Nevertebratele: de la bureți la insecte; Vertebratele: pești, amfibieni, reptile, păsări, mamifere |
 | IX | Conservarea lumii vii | Biodiversitatea: amenințări și ocrotire; Viețuitoare care transmit boli și cum ne ferim |
 | X | Țesuturi și funcții de nutriție | Țesuturi vegetale și animale; Fotosinteza; Respirația și fermentația |
+| X | Funcții de nutriție și de relație | Circulația sevei și transpirația la plante; Excreția și reproducerea la animale |
 | XI | Funcțiile de relație la om | Neuronul și sinapsa; Sistemul nervos; Organele de simț: ochiul și urechea; Glandele endocrine; Sistemul osos și sistemul muscular |
 | XI | Funcțiile de nutriție și reproducere la om | Digestia și absorbția; Inima și circulația sângelui; Sângele, grupele sanguine și imunitatea; Respirația la om; Excreția și rinichii; Reproducerea la om |
 | XII | Genetică moleculară și ecologie umană | ADN și ARN; Sinteza proteinelor și codul genetic; Ecosistemul și relațiile trofice |
+| XII | Genetică umană și ecologie | Ingineria genetică și biotehnologiile |
 | Facultate | Biochimie și biologie moleculară | Enzimele și viteza reacțiilor din celulă; Tehnici de biologie moleculară: PCR și editarea genelor |
 | Facultate | Genetica populațiilor | Legea Hardy-Weinberg și mecanismele evoluției |
 
@@ -284,26 +339,29 @@ Unele materii nu se predau în toate clasele (de exemplu Logica, doar în a IX-a
 | Clasa | Capitol | Lecții |
 | --- | --- | --- |
 | V | Basics | To be, to have și pronumele |
-| VI | Grammar | Past simple: verbe regulate și neregulate |
-| VII | Grammar | Comparația adjectivelor și verbele modale |
-| VIII | Grammar | Viitorul: will, going to, present continuous |
+| V | Grammar | Present simple și present continuous; Pluralul, there is/there are și prepozițiile de loc |
+| VI | Grammar | Past simple: verbe regulate și neregulate; Question words și ordinea cuvintelor în întrebări |
+| VII | Grammar | Comparația adjectivelor și verbele modale; Present perfect: have done, for, since; Much, many, a few, a little și timpurile condiționale 0 și 1 |
+| VIII | Grammar | Viitorul: will, going to, present continuous; Past continuous și past simple în aceeași poveste; Passive voice: present și past |
 | IX | Timpuri și structuri | Present simple și present continuous; Past simple și present perfect; If clauses: propozițiile condiționale; Passive voice și reported speech |
 | X | Vocabulary | Phrasal verbs și cuvinte înșelătoare |
 | X | Grammar and writing | Relative clauses, gerund și infinitive |
-| XI | Advanced grammar and writing | Opinion essay și conectori |
-| XII | Exam skills | Word formation și competențele lingvistice la Bac |
+| XI | Advanced grammar and writing | Opinion essay și conectori; Reported speech: afirmații, întrebări, ordine; Conditionals: tipurile 2, 3 și mixte |
+| XII | Exam skills | Word formation și competențele lingvistice la Bac; Formal letter și e-mail: structură și formule |
 
 ### Limba franceză
 
 | Clasa | Capitol | Lecții |
 | --- | --- | --- |
 | V | Vocabulaire | Les nombres, les couleurs, la famille |
+| VI | Grammaire | Les articles, le pluriel et l'adjectif |
 | VI | Les bases | Être, avoir și prezentarea |
 | VII | La vie quotidienne | Verbes pronominaux, l'heure et la négation |
-| VIII | Grammaire | Les verbes en -er, -ir, -re et l'impératif |
+| VIII | Grammaire | Le passé composé: avoir ou être; Les verbes en -er, -ir, -re et l'impératif |
 | IX | Timpuri și structuri | Le présent de l'indicatif; Le passé composé et l'imparfait; L'article, le futur et les pronoms |
-| X | Grammaire | Les pronoms relatifs et la comparaison |
+| X | Grammaire | Les pronoms relatifs et la comparaison; Imparfait ou passé composé |
 | XI | Grammaire | Le subjonctif et le conditionnel |
+| XI | Expression écrite | La lettre formelle et l'essai argumentatif |
 | XII | Grammaire et expression | Le subjonctif, l'hypothèse et le discours indirect |
 
 ### Logică
@@ -327,6 +385,7 @@ Unele materii nu se predau în toate clasele (de exemplu Logica, doar în a IX-a
 | --- | --- | --- |
 | X | Procese și însușiri psihice | Senzațiile, percepțiile și reprezentările; Gândirea și inteligența; Memoria, uitarea și învățarea eficientă; Motivația și afectivitatea; Personalitatea: temperament, aptitudini, caracter |
 | Facultate | Introducere în psihologie | Marile școli ale psihologiei; Stresul și somnul; Experimentul psihologic și efectul placebo |
+| Facultate | Psihologia dezvoltării | Stadiile lui Piaget și Erikson |
 
 ### Economie
 
@@ -336,20 +395,56 @@ Unele materii nu se predau în toate clasele (de exemplu Logica, doar în a IX-a
 | XI | Piața muncii, capitalul și statul | Salariul și piața muncii; PIB, buget, taxe și rolul statului; Firma, profitul și bursa |
 | Facultate | Macroeconomie, introducere | PIB, creștere economică și ciclul economic; Politica monetară și politica fiscală |
 | Facultate | Microeconomie, introducere | Elasticitatea cererii și costul marginal |
+| Facultate | Finanțe | Contabilitate de bază: activ, pasiv, profit |
 
 ### Filosofie
 
 | Clasa | Capitol | Lecții |
 | --- | --- | --- |
 | XII | Omul, morala, politica, cunoașterea | Natura umană și sensul vieții; Morala: datorie, fericire și virtute; Libertate, dreptate și stat; Cunoaștere și adevăr |
+| XII | Cunoașterea și adevărul | Teorii ale adevărului și izvoarele cunoașterii |
 
 ### Educație civică
 
 | Clasa | Capitol | Lecții |
 | --- | --- | --- |
+| V | Gândire critică și drepturile copilului | Drepturile copilului și cine le apără; Gândire critică: întrebări bune, dovezi, știri false |
+| VI | Educație interculturală | Identitate, diversitate și conviețuire |
 | VII | Drepturi și autorități | Drepturile și îndatoririle cetățeanului; Puterile statului și separarea lor |
 | VIII | Democrație și participare | Democrația și participarea cetățenilor; Educație financiară: bani, buget, economii |
 | VIII | Cetățenie activă | Mass-media, opinia publică și participarea la viața comunității |
+
+### Arte vizuale
+
+| Clasa | Capitol | Lecții |
+| --- | --- | --- |
+| V | Limbajul plastic | Culorile: primare, secundare, calde și reci |
+| VI | Compoziția | Punctul, linia, forma și compoziția |
+| VII | Artă și istorie | De la Renaștere la impresionism |
+| VIII | Artă și istorie | Arta modernă și arta românească |
+
+### Muzică
+
+| Clasa | Capitol | Lecții |
+| --- | --- | --- |
+| V | Elemente de limbaj muzical | Notele, portativul și duratele |
+| VI | Interpretare | Instrumentele muzicale și orchestra |
+| VII | Muzica de-a lungul timpului | Baroc, clasicism și romantism în muzică |
+
+### Educație tehnologică
+
+| Clasa | Capitol | Lecții |
+| --- | --- | --- |
+| V | Alimentație și mediu | Eticheta alimentelor și păstrarea hranei |
+| VI | Materiale și produse | Lemnul, metalul, plasticul și hârtia |
+| VII | Desen tehnic și energie | Schița, cotele și scara unui desen tehnic |
+| VIII | Energie și cariere | Producerea energiei electrice: de la centrală la priză |
+
+### Limba latină
+
+| Clasa | Capitol | Lecții |
+| --- | --- | --- |
+| VIII | Limba latină și romanitatea | Alfabetul latin, pronunția și cazurile; Verbul latin și moștenirea lui în română |
 
 ### Drept
 
@@ -363,6 +458,7 @@ Unele materii nu se predau în toate clasele (de exemplu Logica, doar în a IX-a
 | --- | --- | --- |
 | Facultate | Noțiuni introductive | Efort, deformație și legea lui Hooke; Circuite: divizorul de tensiune și circuitul RC; Sisteme de reglare automată |
 | Facultate | Materiale și energie | Metale, oțel, beton și motoare electrice |
+| Facultate | Electronică și energie | Circuite logice: porți, sumatoare, bistabile; Schimbul de căldură: izolația casei și pompa de căldură |
 
 ### Medicină
 
@@ -371,3 +467,16 @@ Unele materii nu se predau în toate clasele (de exemplu Logica, doar în a IX-a
 | Facultate | Noțiuni introductive | Homeostazia și semnele vitale; Bacterii, virusuri și antibiotice; Primul ajutor: resuscitare și hemoragii |
 | Facultate | Noțiuni de patologie | Diabetul, hipertensiunea și infarctul |
 | Facultate | Noțiuni de prim ajutor | Înecul cu mâncare, arsurile și leșinul |
+| Facultate | Imunologie și farmacologie | Sistemul imunitar și vaccinurile; Cum acționează medicamentele: doză, efect, risc |
+
+### Viața de zi cu zi
+
+| Clasa | Capitol | Lecții |
+| --- | --- | --- |
+|  | Prim ajutor | Când suni la 112 și ce spui; Arsuri: apă fierbinte, flacără, soare; Sângerări, tăieturi și fracturi; Leșin, înec cu mâncare, lovitură la cap, otrăvire |
+|  | Pericole în casă | Miros de gaz și monoxid de carbon; Foc în casă: incendiu, fum, ulei aprins; Curentul electric în casă; Substanțe de curățenie care nu se amestecă; Cutremur, furtună și inundație |
+|  | Drepturile tale la cumpărături | Cumpărături online: retur, garanție, reclamație |
+|  | Siguranță online | Fraude: mesaje false, colete, conturi furate; Parole și date personale |
+|  | Tehnologie acasă | Nu merge internetul: ce verifici, pe rând; Telefon și calculator: probleme obișnuite |
+|  | Bani | Buget, economii, rate și credite |
+|  | Învățat | Cum înveți ca să ții minte |

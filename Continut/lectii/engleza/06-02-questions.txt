@@ -1,0 +1,50 @@
+@materie Limba engleză
+@clasa VI
+@capitol Grammar
+# Question words și ordinea cuvintelor în întrebări
+@cuvinte what, where, when, why, who, how, how many, how much, whose, which, întrebări în engleză, inversiune, do does did
+## Pe scurt
+În engleză întrebarea se face cu un auxiliar pus înaintea subiectului: do, does, did, is, are, can. Cuvântul de întrebare stă primul. Dacă who sau what este chiar subiectul, nu mai punem auxiliar.
+## Definiții
+Question word este un cuvânt ca what, where, when, why, who, how, cu care începe întrebarea.
+Auxiliarul este verbul ajutător fără sens propriu: do, does, did.
+Întrebarea despre subiect este întrebarea la care răspunsul face acțiunea: Who broke the window?
+## Formule
+question word + auxiliary + subject + verb: Where do you live?
+to be: question word + am/is/are + subject: Where is she?
+subject question: Who + verb: Who lives here?
+## Exemplu rezolvat
+Punem o întrebare despre cuvântul subliniat: She went to school BY BUS.
+By bus arată modul, deci folosim how.
+Verbul went este la trecut, deci auxiliarul este did, iar verbul revine la forma de bază.
+How did she go to school?
+## Greșeli frecvente
+După did, verbul este la forma I: Did you go?, nu Did you went?
+How many se folosește la lucruri care se numără, how much la cele care nu se numără.
+Whose înseamnă „al cui”, iar who's este prescurtarea de la who is.
+## Întrebări
+? ___ do you live?
++ Where
+- Who
+- Whose
+= Răspunsul este un loc.
+? Which question is correct?
++ When did he arrive?
+- When did he arrived?
+- When he arrived?
+= După did vine forma de bază.
+? ___ apples do you want?
++ How many
+- How much
+- How long
+= Merele se numără.
+? Who ___ the window?
++ broke
+- did break
+- did broke
+= Who este subiectul, deci nu cere auxiliar.
+? ___ bag is this?
++ Whose
+- Who's
+- Who
+= Întrebăm al cui este ghiozdanul.

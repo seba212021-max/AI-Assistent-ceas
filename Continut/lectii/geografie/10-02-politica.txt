@@ -1,0 +1,93 @@
+@materie Geografie
+@clasa X
+@capitol Geografie politică
+# Statul, granițele și harta politică a lumii
+@cuvinte stat, frontieră, granița, teritoriu, suveranitate, ape teritoriale, enclavă, republică, monarhie, stat federal, stat unitar, ONU, harta politică
+## Pe scurt
+Statul are teritoriu, populație și o autoritate suverană. Harta politică arată statele și granițele lor și se schimbă în timp. Organizația Națiunilor Unite are 193 de state membre.
+## Definiții
+Statul este o comunitate organizată politic, cu teritoriu, populație și guvernare proprie.
+Frontiera este linia care desparte teritoriile a două state.
+Statul unitar are un singur guvern central; statul federal este format din unități cu guverne proprii.
+Enclava este un teritoriu înconjurat complet de teritoriul altui stat.
+Apele teritoriale sunt fâșia de mare de lângă coastă, de cel mult 12 mile marine, aflată sub autoritatea statului.
+## Exemplu rezolvat
+Cum descriem un stat pe harta politică? Luăm Elveția.
+Așezare: Europa Centrală, fără ieșire la mare.
+Organizare: stat federal, format din 26 de cantoane.
+Vecini: Franța, Germania, Austria, Liechtenstein și Italia.
+Granițe: mai ales munți și lacuri, deci în mare parte naturale.
+## Greșeli frecvente
+O țară fără ieșire la mare nu este o enclavă decât dacă are un singur vecin.
+Federal nu înseamnă republică: Belgia este stat federal și monarhie.
+Capitala nu este mereu cel mai mare oraș; Ankara și Berna sunt exemple.
+## Întrebări
+? Câte state membre are ONU?
++ 193
+- 27
+- 250
+= Ultimul intrat este Sudanul de Sud, în 2011.
+? Care stat este federal?
++ Germania
+- Franța
+- România
+= Este formată din 16 landuri.
+? Până la câte mile marine se întind apele teritoriale?
++ 12
+- 200
+- 50
+= Zona economică exclusivă merge până la 200 de mile.
+? Ce stat este complet înconjurat de Italia?
++ San Marino
+- Monaco
+- Andorra
+= La fel este și Vaticanul.
+? Ce fel de stat este România?
++ unitar
+- federal
+- confederal
+= Așa spune primul articol din Constituție.
+# Așezările omenești: sat, oraș, metropolă
+@cuvinte așezări umane, oraș, sat, urbanizare, metropolă, conurbație, megalopolis, zonă metropolitană, funcții urbane, sat risipit, sat adunat
+## Pe scurt
+Așezările sunt rurale sau urbane, după mărime, ocupații și clădiri. Peste jumătate din populația lumii trăiește la oraș. Orașele mari se unesc uneori în aglomerări uriașe.
+## Definiții
+Urbanizarea este creșterea ponderii populației care trăiește în orașe.
+Metropola este un oraș foarte mare, care influențează o regiune sau o țară.
+Conurbația este un grup de orașe apropiate care au crescut până s-au atins.
+Megalopolisul este un șir de metropole legate între ele pe sute de kilometri.
+Satul adunat are casele una lângă alta; satul risipit le are la distanță, ca în zona de munte.
+## Exemplu rezolvat
+Un oraș are 200.000 de locuitori, dintr-un județ cu 500.000. Alte orașe din județ mai au 100.000.
+Gradul de urbanizare = populația urbană / populația totală · 100.
+(200.000 + 100.000) / 500.000 · 100 = 60%.
+## Greșeli frecvente
+Un oraș nu se definește doar prin mărime, ci și prin funcții: administrativă, industrială, comercială, culturală.
+Conurbația are mai multe centre, zona metropolitană are de obicei unul.
+Urbanizarea crește și fără ca populația totală să crească, prin migrație.
+## Întrebări
+? Ce arată gradul de urbanizare?
++ ce parte din populație trăiește la oraș
+- câte orașe are o țară
+- cât de înalte sunt clădirile
+= Se exprimă în procente.
+? Unde întâlnim des sate risipite?
++ la munte
+- la câmpie
+- în delta unui fluviu
+= Relieful îi desparte pe gospodari.
+? Ce este Ruhr, în Germania?
++ o conurbație
+- un sat adunat
+- un lanț muntos
+= Orașe ca Essen și Dortmund s-au unit.
+? Unde se află megalopolisul Boston - Washington?
++ în Statele Unite
+- în Canada
+- în Marea Britanie
+= Este pe coasta de est.
+? Ce fel de funcție dă unui oraș o universitate mare?
++ culturală
+- portuară
+- agricolă
+= Orașele au de obicei mai multe funcții.

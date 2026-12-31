@@ -1,0 +1,50 @@
+@materie Limba engleză
+@clasa XII
+@capitol Exam skills
+# Formal letter și e-mail: structură și formule
+@cuvinte formal letter, letter of application, complaint, email formal, Dear Sir or Madam, Yours faithfully, Yours sincerely, scrisoare formală în engleză
+## Pe scurt
+O scrisoare formală are salut, motivul scrierii, detalii pe paragrafe și încheiere politicoasă. Nu folosim prescurtări și nici expresii colocviale.
+## Definiții
+Register este gradul de formalitate al limbii.
+Letter of application este scrisoarea prin care ceri un post.
+Letter of complaint este scrisoarea prin care reclami un produs sau un serviciu.
+## Formule
+Dear Sir or Madam → Yours faithfully
+Dear Ms Brown → Yours sincerely
+I am writing to apply for / to complain about / to enquire about
+I look forward to hearing from you.
+## Exemplu rezolvat
+Transformăm fraza: I want to know how much the course costs.
+Forma formală: I would be grateful if you could tell me the price of the course.
+Am înlocuit want cu o cerere politicoasă și am scos tonul direct.
+## Greșeli frecvente
+I look forward to hearing, nu to hear: aici to este prepoziție.
+Yours faithfully se folosește când nu știi numele persoanei.
+Fără don't, can't, I'm într-un text formal.
+## Întrebări
+? You don't know the reader's name. How do you end?
++ Yours faithfully
+- Love
+- See you
+= Merge împreună cu Dear Sir or Madam.
+? I look forward to ___ from you.
++ hearing
+- hear
+- heard
+= După prepoziția to vine -ing.
+? Which opening is formal?
++ I am writing to enquire about
+- Hi there, just wondering
+- Guess what
+= Spune clar motivul.
+? What goes in the first paragraph?
++ the reason for writing
+- your signature
+- the full details
+= Detaliile vin în paragrafele următoare.
+? Which form fits a formal text?
++ I cannot attend
+- I can't make it
+- No way I'm coming
+= Formele scurte se evită.

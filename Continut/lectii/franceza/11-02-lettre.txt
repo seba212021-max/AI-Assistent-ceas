@@ -1,0 +1,50 @@
+@materie Limba franceză
+@clasa XI
+@capitol Expression écrite
+# La lettre formelle et l'essai argumentatif
+@cuvinte lettre formelle, lettre de motivation, essai argumentatif, connecteurs logiques, d'abord, ensuite, cependant, en conclusion, salutations distinguées
+## Pe scurt
+Scrisoarea formală are formulă de adresare, motiv, detalii și încheiere politicoasă. Eseul argumentativ are introducere, argumente legate prin conectori și concluzie.
+## Definiții
+Les connecteurs logiques sunt cuvintele care leagă ideile: d'abord, ensuite, cependant, donc.
+La thèse este opinia pe care o susții.
+La formule de politesse este fraza de încheiere a scrisorii.
+## Formule
+Madame, Monsieur, ... Je vous prie d'agréer, Madame, Monsieur, mes salutations distinguées.
+adăugare: de plus, en outre; opoziție: cependant, pourtant; cauză: car, parce que; consecință: donc, c'est pourquoi
+## Exemplu rezolvat
+Plan pentru: Faut-il interdire le téléphone à l'école?
+Introduction: prezint subiectul și teza mea.
+Argument 1: d'abord, le téléphone distrait les élèves.
+Argument 2: de plus, il peut servir à tricher.
+Conclusion: en conclusion, son usage doit être limité.
+## Greșeli frecvente
+În scrisoarea formală se folosește vous, nu tu.
+Cependant arată opoziția, nu cauza.
+Fiecare argument are nevoie de un exemplu.
+## Întrebări
+? Quel mot exprime l'opposition?
++ cependant
+- donc
+- car
+= Înseamnă „totuși”.
+? Comment commence une lettre formelle à un inconnu?
++ Madame, Monsieur,
+- Salut,
+- Cher ami,
+= Nu cunoaștem persoana.
+? Quel connecteur introduit la conclusion?
++ en conclusion
+- d'abord
+- par exemple
+= Stă la începutul ultimului paragraf.
+? Que contient l'introduction d'un essai?
++ le sujet et la thèse
+- la signature
+- tous les exemples
+= Cititorul află despre ce este vorba.
+? Quel pronom utilise-t-on?
++ vous
+- tu
+- toi
+= Este registrul formal.

@@ -1,0 +1,90 @@
+@materie Biologie
+@clasa X
+@capitol Funcții de nutriție și de relație
+# Circulația sevei și transpirația la plante
+@cuvinte sevă brută, sevă elaborată, xilem, floem, transpirație, stomate, presiune radiculară, gutație, vase conducătoare, absorbția apei
+## Pe scurt
+Apa cu săruri minerale urcă de la rădăcină la frunze prin vasele lemnoase. Substanțele organice făcute în frunze ajung în toată planta prin vasele liberiene. Transpirația trage apa în sus.
+## Definiții
+Seva brută este apa cu săruri minerale absorbită de rădăcină.
+Seva elaborată este soluția cu substanțe organice, mai ales zaharoză, făcută în frunze.
+Vasele lemnoase (xilemul) conduc seva brută; vasele liberiene (floemul) conduc seva elaborată.
+Transpirația este eliminarea apei sub formă de vapori, mai ales prin stomate.
+Gutația este eliminarea apei sub formă de picături.
+## Exemplu rezolvat
+Punem o garoafă albă în apă colorată cu cerneală albastră. După câteva ore petalele se colorează.
+Cerneala a urcat odată cu apa prin vasele lemnoase.
+Dacă tăiem frunzele, colorarea este mai lentă, fiindcă scade transpirația.
+## Greșeli frecvente
+Seva elaborată circulă spre toate organele, nu doar în jos.
+Stomatele nu elimină doar apă; prin ele intră dioxidul de carbon și iese oxigenul.
+Transpirația și gutația sunt fenomene diferite.
+## Întrebări
+? Prin ce vase urcă seva brută?
++ lemnoase
+- liberiene
+- capilare
+= Ele formează xilemul.
+? Unde se formează seva elaborată?
++ în frunze
+- în rădăcină
+- în flori
+= Acolo are loc fotosinteza.
+? Ce se întâmplă cu transpirația când bate vântul?
++ crește
+- scade
+- se oprește mereu
+= Vântul îndepărtează vaporii din jurul frunzei.
+? Ce structuri reglează transpirația?
++ stomatele
+- perii absorbanți
+- anterele
+= Se deschid și se închid.
+? Ce forță trage apa în sus într-un copac înalt?
++ aspirația frunzelor
+- greutatea apei
+- lumina
+= Transpirația creează un deficit de apă în frunze.
+# Excreția și reproducerea la animale
+@cuvinte excreție la animale, rinichi, nefridii, tuburi Malpighi, uree, acid uric, reproducere asexuată, reproducere sexuată, ovipare, vivipare
+## Pe scurt
+Excreția scoate din corp substanțele toxice rezultate din metabolism. Reproducerea asexuată dă urmași identici cu părintele; cea sexuată combină gene de la doi părinți.
+## Definiții
+Excreția este eliminarea produșilor de metabolism, mai ales a celor cu azot.
+Reproducerea asexuată se face fără gameți: prin diviziune, înmugurire sau regenerare.
+Reproducerea sexuată se face prin unirea gameților.
+Animalele ovipare depun ouă; cele vivipare nasc pui vii.
+## Exemplu rezolvat
+De ce elimină păsările acid uric, iar peștii amoniac?
+Amoniacul este foarte toxic și cere multă apă ca să fie diluat; peștii au apă din belșug.
+Acidul uric se elimină aproape uscat, deci pasărea economisește apă și greutate.
+## Greșeli frecvente
+Defecația nu este excreție: resturile nedigerate nu au trecut prin metabolism.
+Ornitorincul depune ouă, dar este mamifer.
+Hidra se poate înmulți și asexuat, și sexuat.
+## Întrebări
+? Ce organ de excreție au vertebratele?
++ rinichii
+- tuburile Malpighi
+- branhiile
+= Tuburile Malpighi sunt la insecte.
+? Cum se înmulțește asexuat hidra?
++ prin înmugurire
+- prin ouă
+- prin spori
+= Mugurele crește și se desprinde.
+? Ce elimină mamiferele, mai ales?
++ uree
+- acid uric
+- amoniac pur
+= Ureea este mai puțin toxică decât amoniacul.
+? Ce avantaj are reproducerea sexuată?
++ urmașii sunt diferiți între ei
+- este mai rapidă
+- nu cere gameți
+= Varietatea ajută la adaptare.
+? Cum se numesc animalele care depun ouă?
++ ovipare
+- vivipare
+- carnivore
+= Păsările sunt un exemplu.

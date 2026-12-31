@@ -1,0 +1,98 @@
+@materie Limba engleză
+@clasa XI
+@capitol Advanced grammar and writing
+# Reported speech: afirmații, întrebări, ordine
+@cuvinte reported speech, vorbire indirectă în engleză, said, told, asked, backshift, if, whether
+## Pe scurt
+Când redăm ce a spus cineva și verbul introductiv este la trecut, timpurile fac un pas înapoi. Pronumele și cuvintele de timp și loc se schimbă și ele.
+## Definiții
+Backshift este trecerea verbului la un timp mai vechi: present simple devine past simple.
+Say nu cere persoana; tell cere persoana căreia i se spune: She told me.
+Reported question este întrebarea redată indirect, cu ordinea cuvintelor din afirmație.
+## Formule
+present simple → past simple; present continuous → past continuous
+past simple și present perfect → past perfect
+will → would; can → could; must → had to
+tomorrow → the next day; here → there; this → that
+## Exemplu rezolvat
+Redăm: „Where do you live?” he asked me.
+Dispare auxiliarul do, iar ordinea devine subiect, apoi verb.
+Live trece la lived, you devine I.
+He asked me where I lived.
+## Greșeli frecvente
+Nu se spune She said me, ci She told me sau She said to me.
+În întrebarea indirectă nu mai punem semnul întrebării.
+Adevărurile generale pot rămâne la prezent: He said that water boils at 100 °C.
+## Întrebări
+? „I am tired,” she said. She said that she ___ tired.
++ was
+- is being
+- has been
+= Present simple devine past simple.
+? He asked me where I ___.
++ lived
+- do live
+- did I live
+= Ordinea este cea din afirmație.
+? She ___ me the truth.
++ told
+- said
+- spoke
+= Tell cere persoana.
+? „I will call you.” He said he ___ me.
++ would call
+- will calls
+- called
+= Will devine would.
+? „Sit down!” The teacher told us ___.
++ to sit down
+- sit down
+- that sit down
+= Ordinele se redau cu to și verbul.
+# Conditionals: tipurile 2, 3 și mixte
+@cuvinte if clauses, second conditional, third conditional, mixed conditionals, would have, ipoteze în engleză, unreal past
+## Pe scurt
+Tipul 2 vorbește despre ceva imaginar acum. Tipul 3 vorbește despre ceva care nu s-a mai întâmplat. Tipul mixt leagă o cauză din trecut de un rezultat din prezent.
+## Definiții
+If clause este propoziția cu condiția.
+Main clause este propoziția cu rezultatul.
+Unreal past este forma de trecut folosită pentru ceva ireal: If I were you.
+## Formule
+type 2: If + past simple, would + verb
+type 3: If + past perfect, would have + past participle
+mixed: If + past perfect, would + verb
+## Exemplu rezolvat
+Nu am învățat ieri, iar astăzi nu știu răspunsul. Construim fraza ireală.
+Cauza este în trecut: If I had studied yesterday.
+Rezultatul este acum: I would know the answer.
+If I had studied yesterday, I would know the answer now.
+## Greșeli frecvente
+Nu punem would după if: If I had money, nu If I would have money.
+La toate persoanele se poate folosi were: If I were, if she were.
+Would have se urmează de participiu: would have gone, nu would have went.
+## Întrebări
+? If I ___ you, I would apologise.
++ were
+- am
+- would be
+= Tipul 2, sfat.
+? If she had left earlier, she ___ the train.
++ would have caught
+- would catch now
+- will catch
+= Tipul 3, rezultat în trecut.
+? Which sentence is about the past?
++ If he had called, I would have answered.
+- If he calls, I will answer.
+- If he called, I would answer.
+= Past perfect arată trecutul ireal.
+? If we ___ a car, we would travel more.
++ had
+- would have
+- have had
+= După if vine past simple.
+? If I had slept well, I ___ tired now.
++ would not be
+- would not have been yesterday
+- am not
+= Tip mixt: cauză trecută, efect prezent.

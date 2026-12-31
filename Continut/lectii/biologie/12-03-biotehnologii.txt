@@ -1,0 +1,50 @@
+@materie Biologie
+@clasa XII
+@capitol Genetică umană și ecologie
+# Ingineria genetică și biotehnologiile
+@cuvinte inginerie genetică, organisme modificate genetic, OMG, plasmidă, enzimă de restricție, clonare, terapie genică, CRISPR, ADN recombinat, insulină umană
+## Pe scurt
+Ingineria genetică mută sau modifică gene. Bacterii cu o genă umană pot produce insulină. Tehnicile sunt utile în medicină și agricultură, dar ridică întrebări despre siguranță și etică.
+## Definiții
+Enzima de restricție taie ADN-ul în locuri precise.
+Plasmida este o moleculă mică de ADN circular din bacterii, folosită ca să transporte gene.
+ADN-ul recombinat conține fragmente din organisme diferite.
+Clonarea este obținerea unor copii identice genetic.
+Terapia genică este tratarea unei boli prin introducerea sau corectarea unei gene.
+## Exemplu rezolvat
+Cum obținem insulină umană cu ajutorul bacteriilor?
+1. Se ia gena pentru insulină.
+2. Se taie o plasmidă cu aceeași enzimă de restricție.
+3. Gena se leagă în plasmidă cu ajutorul ligazei.
+4. Plasmida intră în bacterie, iar bacteria se înmulțește și produce insulină.
+5. Insulina se separă și se purifică.
+## Greșeli frecvente
+Un organism modificat genetic nu este același lucru cu o clonă.
+Selecția făcută de fermieri schimbă și ea genele, dar fără să le mute direct dintr-o specie în alta.
+O clonă are aceleași gene, dar poate arăta diferit din cauza mediului.
+## Întrebări
+? Ce taie ADN-ul în locuri precise?
++ enzimele de restricție
+- anticorpii
+- ribozomii
+= Sunt numite și „foarfece moleculare”.
+? Ce este o plasmidă?
++ ADN circular mic, din bacterii
+- o proteină
+- un virus
+= Poate purta o genă străină.
+? Ce enzimă lipește fragmentele de ADN?
++ ligaza
+- lipaza
+- amilaza
+= Lipaza digeră grăsimile.
+? Ce mamifer a fost primul clonat dintr-o celulă adultă?
++ oaia Dolly
+- un șoarece
+- o pisică
+= S-a născut în 1996.
+? Ce este terapia genică?
++ corectarea unei gene ca să tratezi o boală
+- un regim alimentar
+- o vaccinare obișnuită
+= Se află încă în dezvoltare pentru multe boli.

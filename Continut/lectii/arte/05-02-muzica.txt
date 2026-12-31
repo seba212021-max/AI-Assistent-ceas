@@ -1,0 +1,142 @@
+@materie Muzică
+@clasa V
+@capitol Elemente de limbaj muzical
+# Notele, portativul și duratele
+@cuvinte note muzicale, portativ, cheia sol, notă întreagă, doime, pătrime, optime, pauză, măsură, gamă, do re mi
+## Pe scurt
+Sunetele muzicale se scriu cu note pe portativ, care are cinci linii și patru spații. Locul notei arată înălțimea, iar forma ei arată durata.
+## Definiții
+Portativul este grupul de cinci linii pe care scriem notele.
+Cheia sol arată că pe linia a doua se află nota sol.
+Măsura este împărțirea muzicii în grupe egale de timpi, despărțite prin bare.
+Gama este șirul celor opt trepte de la o notă până la repetarea ei mai sus.
+## Formule
+nota întreagă = 4 timpi; doimea = 2; pătrimea = 1; optimea = 1/2
+punctul de lângă notă îi adaugă jumătate din durată
+## Exemplu rezolvat
+Verificăm dacă o măsură de 4/4 este plină: doime, pătrime, două optimi.
+2 + 1 + 1/2 + 1/2 = 4 timpi.
+Măsura este completă.
+## Greșeli frecvente
+Pauzele se numără și ele la timpii măsurii.
+Numărul de sus din 3/4 arată câți timpi are măsura, cel de jos arată ce notă ține un timp.
+Doime cu punct are 3 timpi, nu 2 și jumătate.
+## Întrebări
+? Câte linii are portativul?
++ cinci
+- patru
+- șapte
+= Între ele sunt patru spații.
+? Câți timpi are o doime?
++ 2
+- 1
+- 4
+= Este jumătate din nota întreagă.
+? Câți timpi are o măsură de 3/4?
++ trei
+- patru
+- șapte
+= Este măsura valsului.
+? Cât durează o doime cu punct?
++ 3 timpi
+- 2 timpi
+- 4 timpi
+= Punctul adaugă jumătate din durată.
+? Ce notă arată cheia sol pe linia a doua?
++ sol
+- do
+- la
+= De aici îi vine numele.
+@clasa VI
+@capitol Interpretare
+# Instrumentele muzicale și orchestra
+@cuvinte orchestră, vioară, violoncel, flaut, trompetă, percuție, instrumente de suflat, instrumente cu coarde, dirijor, pian, nai, cobză
+## Pe scurt
+Instrumentele se împart după felul în care produc sunetul: cu coarde, de suflat și de percuție. Orchestra simfonică le adună pe toate, condusă de dirijor.
+## Definiții
+Instrumentele cu coarde sună prin vibrația corzilor; pot fi cu arcuș, ciupite sau lovite.
+Instrumentele de suflat sună prin vibrația coloanei de aer; sunt de lemn sau de alamă.
+Instrumentele de percuție sună prin lovire sau scuturare.
+Dirijorul conduce orchestra și păstrează ritmul comun.
+## Exemplu rezolvat
+Așezăm în familii: violoncel, clarinet, timpan, harpă, trombon.
+Coarde: violoncel (cu arcuș), harpă (ciupită).
+Suflat: clarinet (lemn), trombon (alamă).
+Percuție: timpan.
+## Greșeli frecvente
+Flautul modern este din metal, dar face parte dintre suflătorii de lemn.
+Pianul are corzi lovite de ciocănele.
+Naiul este instrument popular de suflat, nu de percuție.
+## Întrebări
+? Din ce familie face parte vioara?
++ coarde cu arcuș
+- suflători de lemn
+- percuție
+= Este cel mai mic instrument din familia ei.
+? Ce instrument este de alamă?
++ trompeta
+- clarinetul
+- harpa
+= Sunetul pornește din vibrația buzelor.
+? Ce face dirijorul?
++ conduce orchestra
+- acordează pianul
+- scrie versurile
+= Arată tempoul și intrările.
+? Cum produce sunetul pianul?
++ prin corzi lovite
+- prin suflare
+- prin corzi trase cu arcușul
+= Tastele acționează ciocănele.
+? Ce instrument popular este format din tuburi de lungimi diferite?
++ naiul
+- cobza
+- țambalul
+= Tuburile mai lungi dau sunete mai joase.
+@clasa VII
+@capitol Muzica de-a lungul timpului
+# Baroc, clasicism și romantism în muzică
+@cuvinte Bach, Mozart, Beethoven, Chopin, Vivaldi, Haydn, sonată, simfonie, concert, operă, George Enescu, Ciprian Porumbescu, compozitori
+## Pe scurt
+Barocul iubește ornamentele și mai multe melodii suprapuse. Clasicismul caută echilibrul și forma clară. Romantismul pune pe primul loc sentimentul și culoarea populară.
+## Definiții
+Simfonia este o lucrare amplă pentru orchestră, de obicei în patru părți.
+Concertul este o lucrare în care un instrument solist dialoghează cu orchestra.
+Opera este un spectacol de teatru în care textul se cântă.
+Polifonia este suprapunerea mai multor melodii.
+## Exemplu rezolvat
+Punem în ordine: Beethoven, Bach, Chopin.
+Bach (1685-1750) este din baroc.
+Beethoven (1770-1827) face trecerea de la clasicism la romantism.
+Chopin (1810-1849) este romantic.
+Ordinea este Bach, Beethoven, Chopin.
+## Greșeli frecvente
+„Clasic” în vorbirea obișnuită înseamnă orice muzică de concert, dar clasicismul este doar o perioadă.
+Beethoven a compus Simfonia a IX-a când era aproape complet surd.
+Opera nu este același lucru cu opereta, care are și dialoguri vorbite.
+## Întrebări
+? Cine a compus „Anotimpurile”, concerte pentru vioară?
++ Vivaldi
+- Chopin
+- Enescu
+= Este un compozitor italian din baroc.
+? Câte părți are de obicei o simfonie clasică?
++ patru
+- două
+- zece
+= Au tempouri diferite.
+? În ce oraș au lucrat Haydn, Mozart și Beethoven?
++ Viena
+- Roma
+- Londra
+= De aceea se vorbește de clasicismul vienez.
+? Pentru ce instrument a compus mai ales Chopin?
++ pian
+- orgă
+- flaut
+= Mazurcile și nocturnele lui sunt pentru pian.
+? Cine a compus „Rapsodia română nr. 1”?
++ George Enescu
+- Ciprian Porumbescu
+- Johann Sebastian Bach
+= Folosește melodii populare românești.

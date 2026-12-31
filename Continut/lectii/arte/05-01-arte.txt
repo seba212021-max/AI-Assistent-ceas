@@ -1,0 +1,186 @@
+@materie Arte vizuale
+@clasa V
+@capitol Limbajul plastic
+# Culorile: primare, secundare, calde și reci
+@cuvinte culoare, culori primare, culori binare, culori complementare, contrast, nuanță, ton, cercul cromatic, acuarelă
+## Pe scurt
+În pictură, culorile primare sunt roșu, galben și albastru. Din amestecul a două primare rezultă o culoare secundară. Culorile calde par apropiate, cele reci par depărtate.
+## Definiții
+Culoarea primară este culoarea care nu se obține prin amestec: roșu, galben, albastru.
+Culoarea secundară rezultă din două primare: portocaliu, verde, violet.
+Culorile complementare sunt culori așezate față în față pe cercul cromatic, ca roșu și verde.
+Nuanța este varianta unei culori care conține puțin din altă culoare.
+Tonul este culoarea amestecată cu alb sau cu negru.
+## Exemplu rezolvat
+Vrem să pictăm un apus deasupra mării, cu un soare care iese în evidență.
+Cerul și soarele primesc culori calde: galben, portocaliu, roșu.
+Marea primește culori reci: albastru și violet.
+Portocaliul soarelui este complementar cu albastrul mării, deci contrastul este puternic.
+## Greșeli frecvente
+Pe ecran culorile de bază sunt altele: roșu, verde și albastru, fiindcă acolo se amestecă lumină.
+Prea multe culori amestecate dau un brun murdar.
+Albul și negrul sunt nonculori în limbajul plastic.
+## Întrebări
+? Ce rezultă din galben și albastru?
++ verde
+- violet
+- portocaliu
+= Este o culoare secundară.
+? Care culoare este caldă?
++ portocaliu
+- albastru
+- turcoaz
+= Culorile calde amintesc de foc și soare.
+? Care este complementara culorii roșu?
++ verde
+- galben
+- roz
+= Verdele conține celelalte două primare.
+? Cum obținem un ton mai deschis?
++ adăugăm alb
+- adăugăm negru
+- adăugăm roșu
+= Albul deschide culoarea.
+? Ce culori sunt primare în pictură?
++ roșu, galben, albastru
+- verde, violet, portocaliu
+- alb, negru, gri
+= Nu se obțin din alte culori.
+@clasa VI
+@capitol Compoziția
+# Punctul, linia, forma și compoziția
+@cuvinte linie, punct, formă plană, formă spațială, compoziție, centru de interes, ritm, simetrie, desen, valorație, hașură
+## Pe scurt
+Punctul, linia, forma și culoarea sunt elementele limbajului plastic. Compoziția este felul în care sunt așezate ca privitorul să vadă întâi ce este important.
+## Definiții
+Compoziția este organizarea elementelor într-o lucrare.
+Centrul de interes este zona care atrage prima privirea.
+Compoziția închisă are elementele grupate în cadru; cea deschisă pare că se continuă în afara lui.
+Valorația este trecerea treptată de la lumină la umbră.
+Hașura este umbrirea cu linii apropiate.
+## Exemplu rezolvat
+Desenăm o natură statică cu un ulcior și trei mere.
+Așezăm ulciorul puțin în lateral, nu exact în mijloc.
+Merele formează cu el un triunghi, o compoziție stabilă.
+Umbrele cad toate în aceeași parte, opusă luminii.
+## Greșeli frecvente
+Un desen cu toate obiectele egale nu are centru de interes.
+Umbra trebuie să țină cont de o singură sursă de lumină.
+Simetria perfectă dă liniște, dar poate părea nemișcată.
+## Întrebări
+? Ce este centrul de interes?
++ zona care atrage prima privirea
+- mijlocul foii
+- semnătura
+= Poate fi oriunde în cadru.
+? Ce efect dau liniile oblice?
++ mișcare
+- liniște
+- greutate
+= Orizontalele sugerează calmul.
+? Ce este hașura?
++ umbrire cu linii
+- o culoare
+- un tip de hârtie
+= Liniile mai dese dau umbre mai închise.
+? Ce formă de compoziție este foarte stabilă?
++ triunghiul
+- spirala
+- diagonala
+= Are baza lată.
+? Ce este valorația?
++ trecerea de la lumină la umbră
+- prețul unui tablou
+- ordinea culorilor
+= Dă volum desenului.
+@clasa VII
+@capitol Artă și istorie
+# De la Renaștere la impresionism
+@cuvinte Renaștere în artă, perspectivă, baroc, clar-obscur, impresionism, Leonardo da Vinci, Michelangelo, Rembrandt, Claude Monet, Nicolae Grigorescu, stiluri artistice
+## Pe scurt
+Artiștii Renașterii au folosit perspectiva și au studiat corpul uman. Barocul a căutat mișcarea și contrastul. Impresioniștii au pictat lumina și clipa, adesea în aer liber.
+## Definiții
+Perspectiva este metoda prin care redăm adâncimea pe o suprafață plană.
+Clar-obscurul este contrastul puternic dintre lumină și umbră.
+Impresionismul este curentul din a doua jumătate a secolului al XIX-lea care redă impresia de moment, cu tușe vizibile.
+## Exemplu rezolvat
+Cum recunoaștem un tablou impresionist?
+Tușele de culoare sunt scurte și se văd.
+Umbrele sunt colorate, nu negre.
+Subiectul este obișnuit: o stradă, o grădină, o gară.
+Lumina contează mai mult decât conturul.
+## Greșeli frecvente
+Impresionism și expresionism sunt curente diferite; al doilea exprimă trăiri puternice, cu forme deformate.
+Renașterea a început în Italia, nu în Franța.
+Nicolae Grigorescu a fost influențat de pictura în aer liber de la Barbizon.
+## Întrebări
+? Ce redă perspectiva?
++ adâncimea
+- culoarea
+- sunetul
+= Liniile paralele par că se întâlnesc în depărtare.
+? Ce artist a pictat tavanul Capelei Sixtine?
++ Michelangelo
+- Monet
+- Rembrandt
+= A lucrat între 1508 și 1512.
+? De la titlul cărui tablou vine numele impresionismului?
++ „Impresie, răsărit de soare”
+- „Rondul de noapte”
+- „Car cu boi”
+= A fost pictat de Claude Monet.
+? Ce este clar-obscurul?
++ contrast între lumină și umbră
+- un tip de pensulă
+- o culoare deschisă
+= Este des întâlnit la Rembrandt.
+? Ce pictor român a pictat „Car cu boi”?
++ Nicolae Grigorescu
+- Constantin Brâncuși
+- Theodor Pallady
+= Este unul dintre întemeietorii picturii românești moderne.
+@clasa VIII
+@capitol Artă și istorie
+# Arta modernă și arta românească
+@cuvinte cubism, Pablo Picasso, Constantin Brâncuși, sculptură, Coloana fără sfârșit, arhitectură, brâncovenesc, Voroneț, artă abstractă, design
+## Pe scurt
+Arta secolului al XX-lea a renunțat să copieze natura. Cubismul arată obiectul din mai multe părți deodată, iar arta abstractă folosește doar forme și culori. Brâncuși a adus în sculptură forme simple, esențiale.
+## Definiții
+Cubismul este curentul care descompune obiectele în forme geometrice.
+Arta abstractă nu reprezintă obiecte recognoscibile.
+Stilul brâncovenesc este stilul de arhitectură și decor din Țara Românească, de la sfârșitul secolului al XVII-lea și începutul celui de-al XVIII-lea.
+## Exemplu rezolvat
+Comparăm o biserică din nordul Moldovei cu un palat brâncovenesc.
+Biserica Voroneț are pereții pictați în exterior, iar scena Judecății de Apoi este pe fațada de vest.
+Palatul Mogoșoaia are coloane sculptate, arcade și loggie spre lac.
+Prima vorbește prin pictură, al doilea prin sculptură în piatră.
+## Greșeli frecvente
+Abstract nu înseamnă făcut la întâmplare; compoziția este gândită.
+Albastrul de Voroneț este numele unei culori, nu al unui pictor.
+Ansamblul de la Târgu Jiu al lui Brâncuși este format din mai multe lucrări, nu doar din coloană.
+## Întrebări
+? Ce curent a creat Picasso împreună cu Georges Braque?
++ cubismul
+- impresionismul
+- barocul
+= A apărut în jurul anului 1907.
+? Cu ce culoare este asociată mănăstirea Voroneț?
++ albastru
+- roșu
+- verde
+= Nuanța îi poartă numele.
+? Unde se află Coloana fără sfârșit?
++ la Târgu Jiu
+- la Paris
+- la Iași
+= Ansamblul a fost inaugurat în 1938.
+? Ce definește arta abstractă?
++ nu redă obiecte recognoscibile
+- folosește doar negru
+- este doar sculptură
+= Contează formele și culorile.
+? În ce regiune a apărut stilul brâncovenesc?
++ Țara Românească
+- Moldova
+- Transilvania
+= Numele vine de la Constantin Brâncoveanu.

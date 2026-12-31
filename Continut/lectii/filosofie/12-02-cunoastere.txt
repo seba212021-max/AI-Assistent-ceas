@@ -1,0 +1,49 @@
+@materie Filosofie
+@clasa XII
+@capitol Cunoașterea și adevărul
+# Teorii ale adevărului și izvoarele cunoașterii
+@cuvinte adevăr corespondență, coerență, pragmatism, raționalism, empirism, Descartes, Locke, Hume, Kant, cunoaștere, scepticism, a priori, a posteriori
+## Pe scurt
+Raționaliștii spun că baza cunoașterii este rațiunea, empiriștii că este experiența. Kant le leagă pe amândouă. Adevărul a fost înțeles ca acord cu faptele, ca acord între idei sau ca utilitate.
+## Definiții
+Raționalismul susține că rațiunea este izvorul principal al cunoașterii.
+Empirismul susține că toate ideile provin din experiență.
+Teoria corespondenței: o propoziție este adevărată dacă se potrivește cu faptele.
+Teoria coerenței: o propoziție este adevărată dacă se potrivește cu celelalte propoziții acceptate.
+Teoria pragmatistă: adevărat este ceea ce se verifică prin rezultate.
+A priori înseamnă independent de experiență; a posteriori înseamnă bazat pe experiență.
+## Exemplu rezolvat
+Analizăm propoziția „Afară plouă” prin cele trei teorii.
+Corespondență: mă uit pe geam și văd dacă plouă.
+Coerență: se potrivește cu faptul că aud picături și că străzile sunt ude.
+Pragmatism: dacă iau umbrela, îmi este de folos.
+## Greșeli frecvente
+Scepticul nu spune că nimic nu există, ci că nu putem fi siguri că știm.
+Coerența singură nu ajunge: o poveste inventată poate fi perfect coerentă.
+Descartes se îndoiește ca metodă, nu ca scop.
+## Întrebări
+? Cine este considerat empirist?
++ John Locke
+- René Descartes
+- Platon
+= Pentru el mintea este la început ca o foaie nescrisă.
+? Ce înseamnă a priori?
++ independent de experiență
+- după experiență
+- fără sens
+= Un exemplu este 7 + 5 = 12.
+? Ce teorie cere acordul cu faptele?
++ corespondenței
+- coerenței
+- pragmatistă
+= A fost formulată încă de Aristotel.
+? Ce a încercat Kant?
++ să lege raționalismul de empirism
+- să elimine rațiunea
+- să dovedească doar pragmatismul
+= Experiența dă conținutul, iar mintea îi dă forma.
+? Care este un punct slab al teoriei coerenței?
++ o ficțiune poate fi coerentă
+- nu se aplică la fraze
+- cere aparate de măsură
+= Trebuie și o legătură cu realitatea.
