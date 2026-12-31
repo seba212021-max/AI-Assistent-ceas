@@ -8,7 +8,7 @@ struct AsistentApp: App {
     @Environment(\.scenePhase) private var faza
     var body: some Scene {
         WindowGroup {
-            Radacina().environment(model).preferredColorScheme(.dark).tint(.accent)
+            Radacina().environment(model).preferredColorScheme(.dark).tint(.accent).dynamicTypeSize(Demo.text)
                 .task { await model.deschideDatele(); Demo.porneste(model) }
         }
         .onChange(of: faza) { _, f in

@@ -3,6 +3,9 @@ import SwiftUI
 
 /// Scene pentru capturile din simulator: `-ecran <nume>`. În folosirea normală nu face nimic.
 @MainActor enum Demo {
+    /// `-text mare`: simulatorul de watchOS nu poate schimba mărimea textului din afara aplicației.
+    static let text: PartialRangeFrom<DynamicTypeSize> = UserDefaults.standard.string(forKey: "text") == "mare" ? DynamicTypeSize.xxxLarge... : DynamicTypeSize.xSmall...
+
     static func porneste(_ m: Model) {
         guard let e = UserDefaults.standard.string(forKey: "ecran") else { return }
         func du(_ d: Destinatie) { m.drum.append(d) }

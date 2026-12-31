@@ -17,12 +17,11 @@ for s in ${SCENE:-acasa raspuns calcul nustiu lectie sursa materii clase quiz ba
   sleep 5; sim io "$W" screenshot "$OUT/$(printf %02d $k)-$s.png" >/dev/null 2>&1 && say "$s" || say "$s: captură eșuată"
 done
 # aceleași ecrane cu textul cel mai mare din setările obișnuite
-if [ -z "${SCENE:-}" ] && LIM=60 sim ui "$W" content_size extra-extra-extra-large; then
+if [ -z "${SCENE:-}" ]; then
   for s in acasa raspuns lectie quiz date-pachete setari; do
-    LIM=90 sim launch --terminate-running-process "$W" $ID -ecran "$s" >/dev/null || { say "mare-$s: lansare eșuată"; continue; }
+    LIM=90 sim launch --terminate-running-process "$W" $ID -ecran "$s" -text mare >/dev/null || { say "mare-$s: lansare eșuată"; continue; }
     sleep 5; sim io "$W" screenshot "$OUT/mare-$s.png" >/dev/null 2>&1 && say "mare-$s" || say "mare-$s: captură eșuată"
   done
-  LIM=60 sim ui "$W" content_size large || true
 fi
 find ~/Library/Logs/DiagnosticReports -name 'AsistentWatch*' 2>/dev/null | head -3 | while read -r f; do cp "$f" "$OUT/"; done
 if ls "$OUT"/*.ips >/dev/null 2>&1; then echo "Aplicația s-a închis singură"; python3 - "$OUT"/*.ips <<'PY'
