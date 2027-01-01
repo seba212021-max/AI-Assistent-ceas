@@ -58,6 +58,18 @@ La întrebările fără răspuns nu a inventat fapte. La trei dintre ele a arăt
 
 Progresul față de primul set secret este mic: de la 50% la 55%. Reparațiile au rezolvat formulările văzute și pe cele apropiate, nu înțelegerea întrebărilor în general.
 
+## Întrebări scrise greșit
+
+Am luat 500 de întrebări publice la care aplicația răspundea corect și le-am stricat automat (`tests/strica.py`): o literă lipsă, în plus, inversată sau de pe tasta vecină, în unul sau două cuvinte, fără diacritice.
+
+| Set | Înainte | După |
+|---|---:|---:|
+| 1 (250, folosit la reglaj) | 144 (57,6%) | 222 (88,8%) |
+| 2 (250, doar pentru verificare) | nemăsurat | 220 (88,0%) |
+
+Pe întrebările scrise corect nu s-a pierdut nimic: L 187/200, P 354/379, G 276/319, R 95/101. Cum merge: `Tastare.swift`.
+Ce rămâne: când greșeala dă alt cuvânt adevărat („cine” în loc de „câine”), aplicația nu are de unde să știe.
+
 ## Seturile 1 și 2, notate de om
 
 „Corect” înseamnă corectitudine 2 din 2. Coloanele arată media, de la 0 la 2. Notele au fost puse de autorul programului (Claude), citind fiecare răspuns, nu de un profesor.

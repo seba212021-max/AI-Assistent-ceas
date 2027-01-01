@@ -30,6 +30,7 @@ do {
         for d in l { try k.adauga(d) }
         if let t = try? String(contentsOfFile: a[1] + "/../frecvente.txt", encoding: .utf8) { try k.fundal(t) }
         if let t = try? String(contentsOfFile: a[1] + "/../vecini.txt", encoding: .utf8) { try k.vecini(t) }
+        if let t = try? String(contentsOfFile: a[1] + "/../forme.txt", encoding: .utf8), let u = try? String(contentsOfFile: a[1] + "/../uzuale.txt", encoding: .utf8) { try k.forme(t, uzuale: u, lectii: l) }
         let f = a[1] + "/../fapte.jsonl", cons = a[1] + "/../constitutie.jsonl"
         var fapte = 0
         if FileManager.default.fileExists(atPath: cons) { try pentruFiecare(cons) { try k.adauga($0) } }
@@ -72,6 +73,9 @@ do {
 
     case "calcul":   // întrebări pe intrare, câte una pe linie → ce spune motorul de calcul
         while let l = readLine() { let r = Calcul.rezolva(l) ?? Probleme.rezolva(l) ?? Silogism.verifica(l); print(l + "\t" + (r.map { $0.rezultat + "\t" + $0.pasi.joined(separator: " | ") } ?? "-")) }
+    case "indreapta" where a.count == 2:   // indreapta <db,db> : întrebări pe intrare → cum le citește aplicația după ce îndreaptă greșelile de tastare
+        let c = Cautare(try a[1].split(separator: ",").map { try Pachet(cale: String($0)) })
+        while let l = readLine() { let x = Text.indreapta(l); print(x + "\t" + c.indreptat(x)) }
     case "radacini":   // text pe intrare, câte o propoziție pe linie → rădăcinile, fără cuvinte de legătură
         while let l = readLine() { let r = Text.cuvinte(l).filter { !Text.goale.contains($0) }.map(Text.radacina); if r.count > 3 { print(r.joined(separator: " ")) } }
     case "fidelitate" where a.count == 3:   // fidelitate <set.jsonl> <raspunsuri.jsonl|-> : filtrul din aplicație; „-” = răspunsul fără model

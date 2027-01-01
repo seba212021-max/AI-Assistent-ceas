@@ -25,6 +25,7 @@ public final class Cautare {
     public private(set) var pachete: [Pachet] = []
     /// Dicționarul nu intră în căutarea generală: 98.000 de cuvinte s-ar potrivi din întâmplare cu orice.
     public private(set) var dictionar: Pachet?
+    var memoForme: [String: Forma?] = [:], memoPerechi: [String: Double] = [:], memoCandidati: [String: [(String, Double, Double)]] = [:]   // Tastare.swift
     public var toate: [Pachet] { pachete + (dictionar.map { [$0] } ?? []) }
     /// Sub acest scor aplicația spune „Nu am informația asta”. Ales pe setul de test (vezi Evaluare/).
     public var prag = 0.62
@@ -46,7 +47,7 @@ public final class Cautare {
     /// Pachetele de noutăți ascund în celelalte documentele pe care le înlocuiesc.
     public func pune(_ toate: [Pachet]) {
         let p = toate.filter { $0.id != "dictionar" }; dictionar = toate.first { $0.id == "dictionar" }
-        pachete = p
+        pachete = p; memoForme = [:]; memoPerechi = [:]; memoCandidati = [:]
         for x in p { x.ascunse = [] }
         for nou in p where nou.id.hasPrefix("noutati") {
             guard let a = try? nou.chei(retrase: false), let b = try? nou.chei(retrase: true) else { continue }

@@ -79,6 +79,8 @@ public final class Pachet {
         try? sql.ruleaza("SELECT termen, raritate FROM fundal") { r[$0.text(0)] = Float($0.int(1)) / 1000; return true }
         return r
     }()
+    /// Suma frecvențelor din tabelul `forme`; 0 dacă pachetul nu îl are.
+    private(set) lazy var totalForme: Int = ((try? sql.unul("SELECT val FROM meta WHERE cheie='forme'") { $0.text(0) }) ?? nil).flatMap { Int($0) } ?? 0
     var enciclopedie: Bool { id.hasPrefix("wiki") || id.hasPrefix("noutati") }
     /// Cuvinte apropiate ca sens care apar în lecții, cu asemănarea lor (0...1).
     func vecini(_ rad: String) -> [(String, Double)] {
@@ -289,6 +291,22 @@ public final class Constructor {
             let p = x.split(separator: " "); guard p.count == 2, let k = Double(p[1]) else { continue }
             try sql.ruleaza("INSERT OR IGNORE INTO fundal VALUES(?,?)", [.text(String(p[0])), .numar(Int(1000 * log((n + 1) / (k + 0.5)) / log(n + 1)))])
         }
+    }
+    /// Formele întregi ale cuvintelor și perechile de cuvinte alăturate, pentru greșelile de tastare. `text`: scripts/date/forme.py; `uzuale`: cuvintele de zi cu zi.
+    public func forme(_ text: String, uzuale: String, lectii: [Document]) throws {
+        try sql.executa("CREATE TABLE forme(cuvant TEXT PRIMARY KEY, nr INTEGER, bun INTEGER) WITHOUT ROWID; CREATE TABLE pereche(cuvinte TEXT PRIMARY KEY, nr INTEGER) WITHOUT ROWID")
+        var f: [String: Int] = [:], g: [String: Int] = [:], lf: [String: Int] = [:], lg: [String: Int] = [:]
+        for x in text.split(separator: "\n").dropFirst() { let p = x.split(separator: " "); if p.count == 2 { f[String(p[0])] = Int(p[1]) } else if p.count == 3 { g[p[0] + " " + p[1]] = Int(p[2]) } }
+        // în lecții un cuvânt contează de 40 de ori mai mult decât în enciclopedie; lecțiile de limbi străine nu intră
+        for d in lectii where !["Limba engleză", "Limba franceză", "Limba latină"].contains(d.materie) {
+            let t = [d.titlu, d.cuvinte] + d.sectiuni.map(\.text) + d.intrebari.flatMap { [$0.text] + $0.variante + [$0.explicatie] }
+            for s in t.flatMap({ $0.split(whereSeparator: { ".,;:!?()„”\"=+\n".contains($0) }) }) { let w = Text.cuvinte(String(s)).compactMap { w -> String? in w.allSatisfy { $0 >= "a" && $0 <= "z" } ? w : w.allSatisfy(\.isNumber) ? "#" : nil }; for x in w { lf[x, default: 0] += 1 }; for (a, b) in zip(w, w.dropFirst()) { lg[a + " " + b, default: 0] += 1 } }
+        }
+        for (w, n) in lf { f[w, default: 0] += 40 * n }; for (w, n) in lg where n > 1 || g[w] != nil { g[w, default: 0] += 40 * n }
+        let uz = Set(uzuale.split(separator: "\n").filter { !$0.hasPrefix("#") }.flatMap { Text.cuvinte(String($0)) }); for w in uz { f[w] = max(f[w] ?? 0, 1000) }
+        for (w, n) in f.sorted(by: { $0.key < $1.key }) { try sql.ruleaza("INSERT INTO forme VALUES(?,?,?)", [.text(w), .numar(n), .numar(uz.contains(w) ? 2 : lf[w] ?? 0 > 2 ? 1 : 0)]) }
+        for (w, n) in g.sorted(by: { $0.key < $1.key }) { try sql.ruleaza("INSERT INTO pereche VALUES(?,?)", [.text(w), .numar(n)]) }
+        try sql.ruleaza("INSERT OR REPLACE INTO meta VALUES('forme',?)", [.text(String(f.values.reduce(0, +)))])
     }
     /// Liste „rădăcină vecin:asemănare ...” (scripts/date/vecini.py).
     public func vecini(_ text: String) throws {
