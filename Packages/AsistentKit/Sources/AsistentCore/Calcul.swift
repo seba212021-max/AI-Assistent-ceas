@@ -323,6 +323,8 @@ public enum Calcul {
                        (#"\brestul impartirii (?:lui )?(\d+) la (\d+)"#, "mod($1;$2)"), (#"(\d+) mod (\d+)"#, "mod($1;$2)")] {
             t = t.replacingOccurrences(of: a, with: b, options: .regularExpression)
         }
+        // „sinus de 30”: la școală sunt grade; semnul ° se vede în răspuns
+        if t.range(of: #"\brad|\bpi\b|π|°|x"#, options: .regularExpression) == nil { t = t.replacingOccurrences(of: #"\b(sin|cos|tg|ctg|tan)(\s*\(?\s*)(\d?\d[05])(?![\d.,])"#, with: "$1$2$3°", options: .regularExpression) }
         return t.trimmingCharacters(in: .whitespaces)
     }
     static func frumos(_ s: String) -> String {

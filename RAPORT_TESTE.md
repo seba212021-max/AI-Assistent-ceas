@@ -64,23 +64,27 @@ Am luat 500 de întrebări publice la care aplicația răspundea corect și le-a
 
 | Set | Înainte | După |
 |---|---:|---:|
-| 1 (250, folosit la reglaj) | 144 (57,6%) | 222 (88,8%) |
-| 2 (250, doar pentru verificare) | nemăsurat | 220 (88,0%) |
+| 1 (250, folosit la reglaj) | 144 (57,6%) | 227 (90,8%) |
+| 2 (250, doar pentru verificare) | nemăsurat | 223 (89,2%) |
 
-Pe întrebările scrise corect nu s-a pierdut nimic: L 187/200, P 354/379, G 276/319, R 95/101. Cum merge: `Tastare.swift`.
+Pe întrebările scrise corect, după toate reparațiile: L 187/200, P 357/379, G 275/319 (cu una mai puțin decât înainte), R 95/101. Cum merge: `Tastare.swift`.
 Ce rămâne: când greșeala dă alt cuvânt adevărat („cine” în loc de „câine”), aplicația nu are de unde să știe.
 
 ## Întrebări spuse cu vorbe de zi cu zi
 
-Trei seturi noi, scrise pentru această rundă și rulate prima dată fără niciun reglaj pe ele; apoi am reparat cauza generală a greșelilor (`Viata.swift`, `Relatii.swift`, `Text.vorbire`).
+Șapte seturi noi, scrise de autorul programului și rulate prima dată fără niciun reglaj pe ele; după fiecare am reparat cauza generală a greșelilor (`Viata.swift`, `Relatii.swift`, `Text.vorbire`).
 
 | Set | Prima rulare | După reparații |
 |---|---:|---:|
 | a (78 de întrebări) | cam 42 | 64 |
 | b (67) | cam 43 | 59 |
-| c (64) | cam 36 | 52 |
+| c (64) | cam 36 | 54 |
+| d (80) | 63 | 71 |
+| e (80, mai greu) | 54 | 66 |
+| f (80) | 60 | 65 |
+| g (80, ultimul) | 61 | 69 |
 
-Cifra de încredere pentru întrebări noi e cea din prima rulare: **56-64%**. La prima rulare au existat și calcule greșite date sigur (4-5 pe set); acum un număr din enunț care nu apare în rezolvare oprește răspunsul.
+Seturile d-g sunt notate automat, după cuvinte așteptate în răspuns. Cifra de încredere pentru întrebări noi e cea din prima rulare: **56-64%** la primele trei seturi, **67-79%** la ultimele patru. Seturile nu sunt la fel de grele, deci nu toată diferența este progres. La prima rulare a primelor trei au existat și calcule greșite date sigur (4-5 pe set); acum un număr din enunț care nu apare în rezolvare oprește răspunsul.
 
 ## Seturile 1 și 2, notate de om
 

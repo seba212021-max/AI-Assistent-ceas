@@ -2,7 +2,7 @@
 
 Fișier generat cu `scripts/coverage.py` din lecțiile care există cu adevărat.
 
-**Total: 1020 de lecții** la clasele V-XII și facultate (introductiv). O lecție are explicație, definiții, un exemplu rezolvat, greșeli frecvente și 5 întrebări.
+**Total: 1026 de lecții** la clasele V-XII și facultate (introductiv). O lecție are explicație, definiții, un exemplu rezolvat, greșeli frecvente și 5 întrebări.
 
 **Logica, clasa a IX-a, este singura materie acoperită complet după programă.** Lecțiile acoperă toate conținuturile, trunchi comun și specialitate, din [proiectul de programă din 2025](https://www.edu.ro/sites/default/files/_fi%C8%99iere/Minister/2025/programe_scolare_cons_pub/Logica_TC_CS_IX.pdf). Varianta aprobată prin Ordinul 6930/2025 nu a putut fi descărcată, deci nu a fost comparată.
 
@@ -35,15 +35,15 @@ Restul materiilor nu sunt complete. Clasa a IX-a are programe noi din anul școl
 
 | Materie | V | VI | VII | VIII | IX | X | XI | XII | Facultate |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Limba și literatura română | 8 | 10 | 6 | 11 | 17 | 12 | 20 | 19 | lipsă |
+| Limba și literatura română | 8 | 10 | 6 | 11 | 17 | 13 | 20 | 19 | lipsă |
 | Matematică | 17 | 13 | 12 | 12 | 33 | 24 | 30 | 27 | 11 |
-| Informatică | 3 | 3 | 7 | 2 | 18 | 18 | 25 | 21 | 11 |
+| Informatică | 4 | 3 | 7 | 2 | 18 | 18 | 25 | 21 | 11 |
 | Istorie | 5 | 5 | 5 | 9 | 19 | 9 | 10 | 25 | 4 |
 | Geografie | 8 | 4 | 6 | 5 | 12 | 8 | 4 | 10 | lipsă |
 | Fizică | lipsă | 8 | 9 | 7 | 18 | 18 | 18 | 18 | 4 |
 | Chimie | lipsă | lipsă | 7 | 8 | 9 | 11 | 9 | 14 | 4 |
-| Biologie | 3 | 7 | 9 | 5 | 17 | 12 | 17 | 10 | 4 |
-| Limba engleză | 5 | 5 | 8 | 4 | 6 | 8 | 3 | 7 | lipsă |
+| Biologie | 3 | 7 | 10 | 5 | 17 | 12 | 17 | 10 | 4 |
+| Limba engleză | 5 | 5 | 8 | 5 | 6 | 8 | 3 | 7 | lipsă |
 | Limba franceză | 3 | 4 | 6 | 3 | 3 | 2 | 5 | 2 | lipsă |
 | Logică | lipsă | lipsă | lipsă | lipsă | 34 | lipsă | lipsă | lipsă | lipsă |
 | Psihologie | lipsă | lipsă | lipsă | lipsă | lipsă | 10 | lipsă | lipsă | 6 |
@@ -65,19 +65,19 @@ Restul materiilor nu sunt complete. Clasa a IX-a are programe noi din anul școl
 
 | Materie | V | VI | VII | VIII | IX | X | XI | XII | Facultate |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Limba și literatura română | 1.794 / 40 | 2.128 / 50 | 1.293 / 30 | 2.572 / 55 | 3.974 / 85 | 2.830 / 60 | 4.653 / 100 | 4.673 / 95 | lipsă |
+| Limba și literatura română | 1.794 / 40 | 2.128 / 50 | 1.293 / 30 | 2.572 / 55 | 3.974 / 85 | 3.065 / 65 | 4.653 / 100 | 4.673 / 95 | lipsă |
 | Matematică | 3.939 / 85 | 3.035 / 65 | 2.630 / 60 | 2.828 / 60 | 8.238 / 165 | 5.843 / 120 | 8.338 / 150 | 7.414 / 135 | 2.768 / 55 |
-| Informatică | 621 / 15 | 684 / 15 | 1.655 / 35 | 485 / 10 | 4.540 / 90 | 4.658 / 90 | 7.122 / 125 | 5.596 / 105 | 2.863 / 55 |
+| Informatică | 881 / 20 | 684 / 15 | 1.655 / 35 | 485 / 10 | 4.540 / 90 | 4.658 / 90 | 7.122 / 125 | 5.596 / 105 | 2.863 / 55 |
 | Istorie | 1.239 / 25 | 1.233 / 25 | 1.226 / 25 | 2.348 / 45 | 4.908 / 95 | 2.245 / 45 | 2.514 / 50 | 7.313 / 125 | 1.145 / 20 |
-| Geografie | 2.222 / 40 | 866 / 20 | 1.532 / 30 | 1.134 / 25 | 3.004 / 60 | 1.990 / 40 | 1.024 / 20 | 2.346 / 50 | lipsă |
-| Fizică | lipsă | 1.957 / 40 | 2.231 / 45 | 1.821 / 35 | 5.296 / 90 | 4.880 / 90 | 4.913 / 90 | 4.838 / 90 | 1.103 / 20 |
+| Geografie | 2.222 / 40 | 866 / 20 | 1.548 / 30 | 1.134 / 25 | 3.004 / 60 | 1.990 / 40 | 1.024 / 20 | 2.345 / 50 | lipsă |
+| Fizică | lipsă | 1.957 / 40 | 2.231 / 45 | 1.821 / 35 | 5.296 / 90 | 4.880 / 90 | 4.937 / 90 | 4.838 / 90 | 1.103 / 20 |
 | Chimie | lipsă | lipsă | 1.554 / 35 | 1.786 / 40 | 2.303 / 45 | 2.630 / 55 | 2.216 / 45 | 3.561 / 70 | 1.016 / 20 |
-| Biologie | 623 / 15 | 1.497 / 35 | 2.262 / 45 | 1.069 / 25 | 3.949 / 85 | 2.767 / 60 | 3.814 / 85 | 2.451 / 50 | 950 / 20 |
-| Limba engleză | 1.155 / 25 | 1.223 / 25 | 2.127 / 40 | 874 / 20 | 1.291 / 30 | 1.749 / 40 | 802 / 15 | 1.624 / 35 | lipsă |
+| Biologie | 623 / 15 | 1.497 / 35 | 2.530 / 50 | 1.069 / 25 | 3.949 / 85 | 2.767 / 60 | 3.814 / 85 | 2.451 / 50 | 950 / 20 |
+| Limba engleză | 1.155 / 25 | 1.223 / 25 | 2.127 / 40 | 1.099 / 25 | 1.291 / 30 | 1.749 / 40 | 802 / 15 | 1.624 / 35 | lipsă |
 | Limba franceză | 753 / 15 | 994 / 20 | 1.537 / 30 | 610 / 15 | 666 / 15 | 455 / 10 | 1.096 / 25 | 412 / 10 | lipsă |
 | Logică | lipsă | lipsă | lipsă | lipsă | 8.907 / 170 | lipsă | lipsă | lipsă | lipsă |
 | Psihologie | lipsă | lipsă | lipsă | lipsă | lipsă | 2.314 / 50 | lipsă | lipsă | 1.410 / 30 |
-| Economie | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă | 2.920 / 60 | lipsă | 1.250 / 25 |
+| Economie | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă | 2.952 / 60 | lipsă | 1.250 / 25 |
 | Filosofie | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă | 2.445 / 50 | 253 / 5 |
 | Educație civică | 493 / 10 | 428 / 10 | 448 / 10 | 899 / 20 | lipsă | lipsă | lipsă | lipsă | lipsă |
 | Arte vizuale | 232 / 5 | 396 / 10 | 230 / 5 | 511 / 10 | lipsă | lipsă | lipsă | lipsă | lipsă |
@@ -95,15 +95,15 @@ Metoda: pentru o oră pe săptămână din planul-cadru obișnuit (profil real) 
 
 | Materie | V | VI | VII | VIII | IX | X | XI | XII |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Limba și literatura română | 20% | 25% | 15% | 27% | 42% | 40% | 66% | 63% |
+| Limba și literatura română | 20% | 25% | 15% | 27% | 42% | 43% | 66% | 63% |
 | Matematică | 42% | 32% | 30% | 30% | 82% | 60% | 75% | 67% |
-| Informatică | 30% | 30% | 70% | 20% | 45% | 45% | 62% | 52% |
+| Informatică | 40% | 30% | 70% | 20% | 45% | 45% | 62% | 52% |
 | Istorie | 25% | 50% | 50% | 45% | 95% | 90% | 100% | 100% |
 | Geografie | 80% | 40% | 60% | 25% | 100% | 80% | 40% | 100% |
 | Fizică | nu se predă | 40% | 45% | 35% | 60% | 60% | 60% | 60% |
 | Chimie | nu se predă | nu se predă | 35% | 40% | 45% | 55% | 45% | 100% |
-| Biologie | 30% | 35% | 45% | 50% | 85% | 60% | 100% | 100% |
-| Limba engleză | 25% | 25% | 40% | 20% | 30% | 40% | 15% | 35% |
+| Biologie | 30% | 35% | 50% | 50% | 85% | 60% | 100% | 100% |
+| Limba engleză | 25% | 25% | 40% | 25% | 30% | 40% | 15% | 35% |
 | Limba franceză | 15% | 20% | 30% | 15% | 15% | 20% | 50% | 20% |
 | Logică | nu se predă | nu se predă | nu se predă | nu se predă | 100% | nu se predă | nu se predă | nu se predă |
 | Psihologie | nu se predă | nu se predă | nu se predă | nu se predă | nu se predă | 100% | nu se predă | nu se predă |
@@ -117,8 +117,8 @@ Metoda: pentru o oră pe săptămână din planul-cadru obișnuit (profil real) 
 
 | Nivel | Lecții socotite / necesare | Acoperit |
 | --- | --- | ---: |
-| V-VIII | 282 / 960 | 29% |
-| IX-XII | 580 / 960 | 60% |
+| V-VIII | 285 / 960 | 29% |
+| IX-XII | 581 / 960 | 60% |
 | Facultate, introductiv: 10 domenii, câte 30 de lecții | 73 / 300 | 24% |
 | Legislație: articole din Constituție față de cele circa 6.300 de articole din actele cerute | 156 / 6.300 | 2% |
 
@@ -180,6 +180,7 @@ Unele materii nu se predau în toate clasele (de exemplu Logica, doar în a IX-a
 | X | Textul narativ și textul dramatic | Nuvela și romanul: construcția textului narativ |
 | X | Proză scurtă | Mihail Sadoveanu: „Hanul Ancuței”; I.L. Caragiale: „În vreme de război” |
 | X | Genul epic, liric și dramatic: recunoaștere | Povestirea, nuvela și romanul: cum le deosebești; Realism, romantism, clasicism: trăsături pe înțeles; Comedia și tipurile de comic; Comunicarea: funcții, situație, stiluri; Norme ale limbii: acord, cacofonie, pleonasm, forme recomandate |
+| X | Poezia | Poezii cu formă fixă: sonet, rondel, glosă, gazel |
 | XI | Poezia | Mihai Eminescu: „Luceafărul”; Curentele literare: de la romantism la postmodernism; George Bacovia: „Plumb”; Lucian Blaga: „Eu nu strivesc corola de minuni a lumii”; Tudor Arghezi: „Testament” |
 | XI | Proza | Liviu Rebreanu: „Ion”; Camil Petrescu: „Ultima noapte de dragoste, întâia noapte de război”; George Călinescu: „Enigma Otiliei”; Marin Preda: „Moromeții”; Ioan Slavici: „Moara cu noroc”; Ion Creangă: „Povestea lui Harap-Alb” |
 | XI | Epoci și ideologii literare | Simbolismul, modernismul, tradiționalismul: cum le deosebești |
@@ -264,7 +265,7 @@ Unele materii nu se predau în toate clasele (de exemplu Logica, doar în a IX-a
 
 | Clasa | Capitol | Lecții |
 | --- | --- | --- |
-| V | Calculatorul | Componentele calculatorului: hardware și software; Internet și siguranța online |
+| V | Calculatorul | Componentele calculatorului: hardware și software; Internet și siguranța online; Memoria: RAM, ROM, SSD și hard disk |
 | V | Primii pași | Fișiere, foldere și sistemul de operare |
 | VI | Algoritmi și programare vizuală | Scratch: blocuri, repetiții și decizii |
 | VI | Prezentări și comunicare online | Prezentări bune, e-mail și căutare pe internet |
@@ -484,7 +485,7 @@ Unele materii nu se predau în toate clasele (de exemplu Logica, doar în a IX-a
 | VII | Corpul uman: relația cu mediul | Creierul, nervii și simțurile; Oasele și mușchii: mișcare, postură, accidente |
 | VII | Corpul uman: nutriția | Drumul hranei, sângele și plămânii |
 | VII | Sănătatea corpului, completări | Somnul, ecranele și obiceiurile sănătoase; Fumatul, vapatul, alcoolul și drogurile: ce fac corpului |
-| VII | Corpul omenesc | Corpul omenesc în cifre; Organele și rolul lor |
+| VII | Corpul omenesc | Corpul omenesc în cifre; Organele și rolul lor; Sângele: din ce este făcut și unde se formează |
 | VIII | Evoluție și mediu | Evoluția viețuitoarelor și selecția naturală |
 | VIII | Ereditate și mediu | De ce semănăm cu părinții: gene, cromozomi și variabilitate |
 | VIII | Ecosisteme | Lanțuri trofice, biodiversitate și protejarea naturii |
@@ -527,6 +528,7 @@ Unele materii nu se predau în toate clasele (de exemplu Logica, doar în a IX-a
 | VII | Gramatică și comunicare, completări | Must, have to, should, can: reguli, sfaturi, voie; Articolele a, an, the și substantivele care nu se numără; Cum povestești o carte sau un film în engleză |
 | VIII | Grammar | Viitorul: will, going to, present continuous; Past continuous și past simple în aceeași poveste; Passive voice: present și past |
 | VIII | Writing | Informal letter și povestire: cum scrii în engleză |
+| VIII | Vocabular | Cuvinte mici și conectori englezi: although, because, unless |
 | IX | Timpuri și structuri | Present simple și present continuous; Past simple și present perfect; If clauses: propozițiile condiționale; Passive voice și reported speech |
 | IX | Grammar | Articles: a, an, the și zero article; Question tags și wish |
 | X | Vocabulary | Phrasal verbs și cuvinte înșelătoare |
@@ -700,3 +702,4 @@ Unele materii nu se predau în toate clasele (de exemplu Logica, doar în a IX-a
 |  | Acte și cereri | Cum scrii o cerere: concediu, învoire, adeverință |
 |  | Acasă | În bucătărie: ouă, paste, orez și timpi de fierbere |
 |  | De ce se întâmplă | De ce plutesc unele lucruri și altele se scufundă; De ce zboară avioanele; Fulgerul și tunetul; De ce este cerul albastru și apusul roșu; Cât de mare este Soarele și cât de departe sunt planetele; De ce sunt anotimpuri, zi și noapte; Frigul, gheața și apa: întrebări din bucătărie; Corpul tău: sughiț, căscat, cârcei, palpitații; Sângerări, arsuri, lovituri: primii pași; La ce îți folosește matematica și școala |
+|  | Animale și natură | Câini și pisici: cât trăiesc și ce vor să spună; De ce cad lucrurile: gravitația, pe înțeles |

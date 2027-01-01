@@ -143,6 +143,7 @@ Costul fix total rămâne constant, dar costul fix pe bucată scade când produc
 ## Pe scurt
 Piețele se deosebesc după numărul și puterea vânzătorilor. În concurența perfectă nimeni nu influențează prețul. În monopol există un singur vânzător, iar în oligopol câțiva vânzători mari.
 ## Definiții
+Monopolul este piața cu un singur vânzător, care poate hotărî prețul; monopsonul are un singur cumpărător.
 Concurența monopolistică are mulți vânzători cu produse diferențiate, de exemplu restaurante.
 Cartelul este o înțelegere între firme pentru a controla prețul sau piața; este interzis de lege.
 Acțiunea reprezintă o parte din capitalul firmei și aduce dividend; obligațiunea este un împrumut și aduce dobândă.

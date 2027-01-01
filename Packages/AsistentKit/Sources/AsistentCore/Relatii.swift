@@ -2,13 +2,14 @@ import Foundation
 
 /// Relații între mărimi spuse în cuvinte („cu 4 mai mică”, „de 6 ori mai în vârstă”, „din 12 în 12 minute”) și operații scrise cu litere („5x minus 3 egal 2x plus 9”).
 extension Probleme {
-    static let relatii: [(Problema) -> R?] = [rateSimple, schimbareProcent, ajunsLa, catePeLoc, dinInterval, laOra, fiecareAre, deOriVarsta, sumaCuRaport, laturiLegate, carti, energiePotentiala, notaDinPuncte, progresieCuCapat, aveamSiApoi]
+    static let relatii: [(Problema) -> R?] = [rateSimple, schimbareProcent, ajunsLa, catePeLoc, dinInterval, laOra, fiecareAre, deOriVarsta, sumaCuRaport, laturiLegate, carti, energiePotentiala, notaDinPuncte, progresieCuCapat, aveamSiApoi, bucatiLaPret]
     private static func toateN(_ s: String) -> [Double] { toateGrupurile(#"(?<![\d.,])(\#(N))"#, s).map { nr($0[1]) } }
 
     /// „5x minus 3 egal 2x plus 9”, „x pătrat plus 3x”: semnele scrise cu litere, doar lângă cifre sau lângă x.
     static func semneInCuvinte(_ q: String) -> String {
         var t = q; let A = #"(?i)(?<=[\d)]|\b[xynabc]|\d[xynabc]|\^\d)"#, B = #"(?=-?(?:\d|[xynabc]\b|\(|radical|sin|cos|ln|log))"#
         // „sinus de x”, „cosinus 2x”
+        t = t.replacingOccurrences(of: #"(?i)\be la (?:puterea )?(-?\d*x)\b"#, with: "e^($1)", options: .regularExpression).replacingOccurrences(of: #"(?i)e\^\(x\)"#, with: "e^x", options: .regularExpression)
         for (a, b) in [("sinus", "sin"), ("cosinus", "cos"), ("tangent[ăa]", "tg")] { t = t.replacingOccurrences(of: #"(?i)\b"# + a + #"(?: de| din)? (?=\d*x\b|\()"#, with: b + " ", options: .regularExpression) }
         // „x la a treia”, „2 la puterea a zecea”
         for (i, n) in ["doua", "treia", "patra", "cincea", "[sș]asea", "[sș]aptea", "opta", "noua", "zecea"].enumerated() { t = t.replacingOccurrences(of: #"(?i)\b(\d+|\d*[xynabc]) la (?:puterea )?a "# + n + #"(?![\p{L}])"#, with: "$1^\(i + 2)", options: .regularExpression) }
@@ -44,6 +45,12 @@ extension Probleme {
         }
         guard let b = baza, !op.isEmpty else { return nil }; let r = op.reduce(b.0) { $0 + $1.0 * $1.1 }; guard r >= 0 else { return nil }
         return R(rezultat: banesc ? bani(r, moneda(p)) : "\(s(r)) \(b.1)".trimmingCharacters(in: .whitespaces), pasi: [s(b.0) + op.map { " \($0.0 < 0 ? "−" : "+") \(s($0.1))" }.joined() + " = \(s(r))"])
+    }
+    /// „4 prăjituri a câte 9 lei, cât fac?”
+    static func bucatiLaPret(_ p: Problema) -> R? {
+        guard toateN(p.t).count == 2, let g = p.g(#"^\W*(?:(?:am |vreau |iau |cumpar |platesc |au |am luat |am cumparat )+)?(\#(N)) (?:de )?([a-z]{3,}(?: [a-z]+)?) (?:a cate|a|la|de cate|cu) (\#(N)) ?(?:de )?(?:lei|ron|euro)(?: (?:bucata|fiecare|una|unul|biletul))?,?\W*(?:cat|cati bani) (?:fac|face|dau|platesc|costa|e|este|ma costa|am de (?:dat|platit)|vine|vin)(?: (?:in total|total|toate|tot|pe toate))*\W*$"#) else { return nil }
+        guard ["kg", "km", "ore", "zile", "ani", "luni", "grame", "litri", "rate"].allSatisfy({ !g[2].hasPrefix($0) }) else { return nil }
+        let n = nr(g[1]), c = nr(g[3]), u = moneda(p); return R(rezultat: bani(n * c, u), pasi: ["\(s(n)) · \(s(c)) = \(bani(n * c, u))"])
     }
     /// „1800 în 12 rate egale fără dobândă, cât vine pe lună”
     static func rateSimple(_ p: Problema) -> R? {

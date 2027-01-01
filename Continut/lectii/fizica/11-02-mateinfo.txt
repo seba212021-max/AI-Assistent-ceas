@@ -7,6 +7,7 @@
 Într-un circuit cu bobină și condensator, energia trece înainte și înapoi între câmpul electric și cel magnetic. O antenă poate trimite aceste oscilații în spațiu, ca unde electromagnetice. Lumina este și ea o undă electromagnetică.
 ## Definiții
 Unda electromagnetică este formată din câmpuri electric și magnetic variabile, perpendiculare între ele și pe direcția de propagare.
+Raze X: unde electromagnetice cu lungime de undă foarte mică; trec prin mușchi, dar sunt oprite de oase, de aceea se folosesc la radiografii.
 Rezonanța apare când frecvența sursei este egală cu frecvența proprie a circuitului.
 Spectrul, de la lungimi de undă mari la mici: unde radio, microunde, infraroșu, vizibil, ultraviolet, raze X, raze gamma.
 ## Formule

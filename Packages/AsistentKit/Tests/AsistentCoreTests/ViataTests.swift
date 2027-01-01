@@ -19,6 +19,10 @@ final class ViataTests: XCTestCase {
         // lucruri diferite sau prețuri: nu se adună
         for q in ["am 9 creioane si cumpar 4 pixuri cate am", "am 9 creioane a 4 lei cate am"] { XCTAssertFalse(r(q).contains("13"), "\(q) → \(r(q))") }
     }
+    /// La școală „sinus de 30” e în grade; „sin(2)” și „sin(pi/6)” rămân în radiani.
+    func testSinusInGradeSiBucati() {
+        for (q, a) in [("sinus de 30", "0,5"), ("tangenta de 45", "1"), ("cosinus de 90", "0"), ("sin(2)", "0,909"), ("6 covrigi a cate 3 lei cat fac", "18 lei"), ("integrala lui e la x", "e")] { XCTAssertTrue(r(q).contains(a), "\(q) → \(r(q))") }
+    }
     /// „cât costă acum” cere prețul nou; „cât era înainte”, pe cel vechi.
     func testPretulDeAcumSiCelDinainte() {
         for (q, a) in [("o bluză de 120 lei are reducere de 25% cat costa acum", "90 lei"), ("acum costa 90 lei, redus cu 25%. cat costa inainte?", "120 lei"), ("o masa de 400 s-a scumpit cu 5% cat e acum", "420"),

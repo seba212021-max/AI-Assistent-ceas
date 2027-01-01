@@ -8,7 +8,7 @@ Primele două subiecte pornesc de la o hartă: una a Europei și una a României
 ## Definiții
 Diagramă climatică: coloane pentru precipitații, linie pentru temperatură.
 Amplitudine termică: diferența dintre temperatura cea mai mare și cea mai mică.
-Comparație: o deosebire cere același criteriu la ambii termeni.
+Comparație geografică: o deosebire cere același criteriu la ambii termeni.
 ## Formule
 amplitudine = Tmax − Tmin
 densitate = populație/suprafață; spor natural = natalitate − mortalitate

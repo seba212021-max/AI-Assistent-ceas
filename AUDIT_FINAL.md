@@ -65,7 +65,7 @@ Stări: **FUNCȚIONEAZĂ** (are dovadă), **PARȚIAL**, **LIPSEȘTE**, **SIMULAT
 | Articole esențiale din Wikipedia în engleză | PARȚIAL | 999 de articole, construite, **nepublicate** |
 | Wikidata | PARȚIAL | date la 302.612 articole, în pachetul Wikipedia, **nepublicat** |
 | Minimum 5.000 de fapte cu sursă | FUNCȚIONEAZĂ | 5.724 în aplicație, fiecare cu linkul articolului |
-| Lecții originale cu toate părțile | FUNCȚIONEAZĂ | `asistent-tool verifica`: 765 de lecții, 0 incomplete. Niciuna nu a fost verificată de un profesor |
+| Lecții originale cu toate părțile | FUNCȚIONEAZĂ | `asistent-tool verifica`: 1.026 de lecții, 0 incomplete. Niciuna nu a fost verificată de un profesor |
 | COVERAGE.md onest | FUNCȚIONEAZĂ | generat din lecții cu `scripts/coverage.py` |
 | Calitatea textului din Wikipedia | PARȚIAL | sondaj de 100 de pasaje alese la întâmplare: 82 identice cu sursa, 18 citite de om, o greșeală clară, reparată; rata de eroare circa 1-2% |
 
