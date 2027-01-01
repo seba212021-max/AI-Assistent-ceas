@@ -1,0 +1,188 @@
+@materie Chimie
+@clasa X
+@capitol Chimie organică, completări
+# Denumirea hidrocarburilor: reguli IUPAC
+@cuvinte nomenclatură, IUPAC, catenă principală, radical, metil, etil, denumirea alcanilor, prefixe, met et prop but, izomeri, numerotare, cum denumesc un alcan
+## Pe scurt
+Numele unui compus organic spune câți atomi de carbon are, ce legături și ce ramificații. Alegi cea mai lungă catenă, o numerotezi de la capătul mai apropiat de ramificație și pui ramurile în ordine alfabetică.
+## Definiții
+Catenă principală: cel mai lung șir de atomi de carbon; la alchene și alchine trebuie să cuprindă legătura multiplă.
+Radical alchil: alcan fără un hidrogen: metil –CH₃, etil –C₂H₅.
+Prefixe de număr: di (2), tri (3), tetra (4).
+## Formule
+Rădăcini: met 1, et 2, prop 3, but 4, pent 5, hex 6, hept 7, oct 8, non 9, dec 10
+Terminații: -an (legături simple), -enă (dublă), -ină (triplă)
+## Exemplu rezolvat
+CH₃–CH(CH₃)–CH₂–CH₃
+Catena cea mai lungă: 4 atomi, deci butan. Ramura –CH₃ este la carbonul 2, numărând de la stânga (de la dreapta ar fi 3).
+Numele: 2-metilbutan. Este izomer cu pentanul, C₅H₁₂.
+CH₂=CH–CH₂–CH₃ este 1-butena.
+## Greșeli frecvente
+Crezi că lanțul principal este mereu cel desenat drept.
+Numerotezi de la capătul greșit și obții un indice mai mare.
+Uiți prefixul di- când ai două ramuri la fel: 2,2-dimetilpropan, nu 2-metilpropan.
+## Întrebări
+? Câți atomi de carbon are hexanul?
++ 6
+- 7
+- 5
+= Rădăcina „hex”.
+? Cum se numește CH₃–CH₂–CH₃?
++ propan
+- butan
+- etan
+= Trei atomi de carbon, legături simple.
+? Ce arată terminația -enă?
++ o legătură dublă
+- o legătură triplă
+- un ciclu
+= De exemplu etena.
+? De la ce capăt numerotezi un alcan ramificat?
++ de la cel mai apropiat de ramificație
+- mereu de la stânga
+- de la cel mai depărtat
+= Indicii trebuie să fie cât mai mici.
+? Câte ramuri are 2,2-dimetilbutanul?
++ două
+- una
+- patru
+= Ambele la carbonul 2.
+# Calcule la reacțiile de ardere
+@cuvinte ardere, combustie, CO2 și apă, volum de oxigen, volum de aer, putere calorică, ardere incompletă, monoxid de carbon, calcule chimice, metan
+## Pe scurt
+Hidrocarburile ard cu oxigen și dau dioxid de carbon și apă. Dacă aerul nu ajunge, apare monoxidul de carbon, un gaz otrăvitor fără miros. Din ecuație afli cât aer este necesar.
+## Definiții
+Ardere completă: produșii sunt CO₂ și H₂O.
+Ardere incompletă: apar CO sau funingine.
+Putere calorică: căldura dată de un kilogram sau de un metru cub de combustibil.
+## Formule
+CₙH₂ₙ₊₂ + (3n + 1)/2 O₂ → n CO₂ + (n + 1) H₂O
+Aerul are circa 20% oxigen: V_aer = 5 · V_oxigen
+La gaze, în aceleași condiții, volumele sunt în raportul coeficienților
+## Exemplu rezolvat
+Ce volum de aer cere arderea a 10 L de propan, C₃H₈?
+C₃H₈ + 5 O₂ → 3 CO₂ + 4 H₂O.
+Oxigen: 5 · 10 = 50 L. Aer: 5 · 50 = 250 L. Dioxid de carbon: 30 L.
+## Greșeli frecvente
+Nu egalezi ecuația înainte de calcul.
+Uiți să treci de la oxigen la aer.
+Folosești 22,4 L/mol când gazele nu sunt în condiții normale.
+Lași o centrală să funcționeze cu gurile de aer acoperite.
+## Întrebări
+? Câți moli de O₂ cere arderea unui mol de metan?
++ 2
+- 1
+- 4
+= CH₄ + 2 O₂ → CO₂ + 2 H₂O.
+? Ce gaz otrăvitor apare când nu este destul aer?
++ CO
+- CO₂
+- O₂
+= Nu are miros, deci ai nevoie de detector.
+? 20 L de oxigen înseamnă câți litri de aer, aproximativ?
++ 100
+- 20
+- 4
+= Oxigenul este o cincime din aer.
+? Ce produși dă arderea completă a unei hidrocarburi?
++ CO₂ și H₂O
+- CO și H₂
+- doar C
+= Carbonul și hidrogenul se leagă de oxigen.
+? n = 2 în formula alcanilor. Câți moli de O₂?
++ 3,5
+- 7
+- 2
+= (3·2 + 1)/2.
+# Acizii grași, săpunul și detergenții
+@cuvinte săpun, detergent, acid gras, saponificare, parte hidrofilă, parte hidrofobă, micelă, apă dură, grăsimi saturate, grăsimi nesaturate, margarină, cum spală săpunul
+## Pe scurt
+Molecula de săpun are un cap care iubește apa și o coadă care iubește grăsimea. Cozile se prind de murdărie, capetele rămân în apă, iar murdăria este luată cu totul.
+## Definiții
+Hidrofil: atras de apă. Hidrofob: respins de apă.
+Micelă: picătură de grăsime înconjurată de molecule de săpun.
+Saponificare: grăsime + hidroxid → săpun + glicerină.
+Apă dură: apă cu mulți ioni de calciu și magneziu.
+Gras nesaturat: are legături duble; de obicei este lichid, ca uleiul.
+## Formule
+grăsime + 3 NaOH → 3 săpun + glicerină
+ulei + H₂ → grăsime solidă (hidrogenare)
+## Exemplu rezolvat
+De ce nu face spumă săpunul în apă dură? Ionii de calciu se leagă de săpun și formează un precipitat alb, care se depune. Detergenții au alt cap, care nu precipită cu calciul, deci spală și în apă dură.
+Câtă sodă cere saponificarea a 1 mol de grăsime? 3 mol NaOH = 3 · 40 = 120 g.
+## Greșeli frecvente
+Crezi că apa singură poate lua grăsimea.
+Crezi că mai multă spumă înseamnă spălare mai bună.
+Lucrezi acasă cu sodă caustică fără protecție; arde pielea și ochii.
+## Întrebări
+? Ce parte a săpunului se prinde de grăsime?
++ coada hidrofobă
+- capul hidrofil
+- niciuna
+= Grăsimea și coada se aseamănă.
+? Ce se obține pe lângă săpun la saponificare?
++ glicerină
+- metan
+- alcool etilic
+= Se folosește în creme.
+? De ce spală detergentul și în apă dură?
++ nu precipită cu ionii de calciu
+- are mai mult parfum
+- este lichid
+= Sărurile lui de calciu sunt solubile.
+? Uleiul de măsline este lichid pentru că are:
++ acizi grași nesaturați
+- apă
+- zahăr
+= Legăturile duble împiedică moleculele să se așeze strâns.
+? Ce este o micelă?
++ grăsime înconjurată de săpun
+- un cristal de sare
+- o bulă de aer
+= Așa pleacă murdăria cu apa.
+# Alcoolul etilic: proprietăți, fermentație, efecte
+@cuvinte etanol, alcool etilic, fermentație alcoolică, grade alcoolice, concentrație, metanol, alcoolemie, dezinfectant, spirt, drojdie, oțet
+## Pe scurt
+Etanolul se obține din zahăr cu ajutorul drojdiei. Dizolvă multe substanțe, arde cu flacără albastră și dezinfectează. În corp încetinește creierul. Metanolul seamănă cu el, dar orbește sau ucide.
+## Definiții
+Fermentație alcoolică: drojdia transformă glucoza în etanol și CO₂, fără oxigen.
+Grad alcoolic: mililitri de etanol în 100 mL de băutură.
+Fermentație acetică: etanolul se oxidează la acid acetic, adică oțet.
+## Formule
+C₆H₁₂O₆ → 2 C₂H₅OH + 2 CO₂
+C₂H₅OH + O₂ → CH₃COOH + H₂O
+masa de etanol = volum · grad/100 · 0,8 g/mL
+## Exemplu rezolvat
+Cât etanol are o bere de 500 mL cu 5%? 500 · 0,05 = 25 mL, adică 25 · 0,8 = 20 g.
+Cât etanol dau 180 g de glucoză (1 mol)? 2 mol · 46 g/mol = 92 g.
+În România, limita la volan este zero: orice alcoolemie este sancționată, iar peste 0,8 g/L în sânge este infracțiune.
+## Greșeli frecvente
+Crezi că alcoolul încălzește; corpul pierde de fapt căldură.
+Crezi că o cafea te face apt să conduci; doar timpul scade alcoolul.
+Crezi că alcoolul de 96% dezinfectează mai bine decât cel de 70%; cel de 70% pătrunde mai bine.
+## Întrebări
+? Ce gaz iese la fermentația alcoolică?
++ CO₂
+- O₂
+- CH₄
+= De aceea crește aluatul.
+? De ce este periculos metanolul?
++ în corp se transformă în substanțe foarte toxice
+- este prea dulce
+- nu se dizolvă
+= Poate provoca orbire și moarte.
+? Un vin de 12% are în 100 mL:
++ 12 mL etanol
+- 12 g zahăr
+- 1,2 mL etanol
+= Gradul este procent de volum.
+? Ce concentrație de etanol dezinfectează cel mai bine pielea?
++ circa 70%
+- circa 10%
+- 100%
+= Apa ajută alcoolul să intre în microbi.
+? Ce se formează când vinul se acrește?
++ acid acetic
+- metan
+- glucoză
+= Este oțetul.

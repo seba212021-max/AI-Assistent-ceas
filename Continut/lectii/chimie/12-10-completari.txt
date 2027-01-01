@@ -1,0 +1,232 @@
+@materie Chimie
+@clasa XII
+@capitol Chimie generală, completări
+# Legea lui Hess și entalpia de reacție
+@cuvinte legea lui Hess, entalpie, delta H, entalpie de formare, entalpie de combustie, calcul căldură de reacție, exoterm, endoterm, ecuație termochimică
+## Pe scurt
+Căldura unei reacții depinde doar de start și de final, nu de drum. De aceea poți aduna ecuații ca pe niște ecuații matematice și afli călduri greu de măsurat direct.
+## Definiții
+Entalpia de reacție ΔH: căldura schimbată la presiune constantă; negativă dacă reacția dă căldură.
+Entalpia de formare: ΔH la formarea unui mol de compus din elemente; pentru elemente în starea obișnuită este 0.
+## Formule
+ΔH = Σ ΔH_f(produși) − Σ ΔH_f(reactanți), cu coeficienți
+Q = m·c·Δt
+## Exemplu rezolvat
+Arderea metanului: CH₄ + 2 O₂ → CO₂ + 2 H₂O(l).
+ΔH_f: CH₄ −74,8; CO₂ −393,5; H₂O(l) −285,8 kJ/mol.
+ΔH = (−393,5 + 2·(−285,8)) − (−74,8) = −965,1 + 74,8 = −890,3 kJ/mol.
+Câtă apă se încălzește de la 20 °C la 100 °C cu 890,3 kJ? m = 890 300/(4180·80) ≈ 2,66 kg, fără pierderi.
+## Greșeli frecvente
+Inversezi: reactanți minus produși.
+Uiți coeficienții.
+Nu schimbi semnul lui ΔH când întorci ecuația.
+Folosești valoarea pentru apă gazoasă în loc de lichidă.
+## Întrebări
+? ΔH negativ înseamnă că reacția:
++ dă căldură
+- ia căldură
+- nu are loc
+= Este exotermă.
+? Entalpia de formare a O₂ gaz este:
++ 0
+- −393,5 kJ/mol
+- pozitivă
+= Este un element în starea lui obișnuită.
+? Dacă inversezi ecuația, ΔH:
++ își schimbă semnul
+- rămâne la fel
+- se dublează
+= Drumul invers cere căldura dată.
+? Înmulțești ecuația cu 2. ΔH:
++ se dublează
+- rămâne
+- se înjumătățește
+= Sunt de două ori mai mulți moli.
+? Ce spune legea lui Hess?
++ căldura nu depinde de etapele intermediare
+- căldura depinde de viteză
+- masa se schimbă
+= Contează doar stările inițială și finală.
+# Calcule de pH pas cu pas
+@cuvinte pH, pOH, concentrație, acid tare, acid slab, constanta de aciditate, Ka, logaritm, diluare, produsul ionic al apei, calcul pH
+## Pe scurt
+pH-ul arată câți ioni H₃O⁺ sunt în soluție, pe o scară cu logaritmi. O unitate în minus înseamnă de 10 ori mai acid.
+## Definiții
+Acid tare: ionizat complet în apă, de exemplu HCl, HNO₃.
+Acid slab: ionizat puțin, de exemplu acidul acetic; are constanta Ka.
+Produsul ionic al apei: [H₃O⁺]·[HO⁻] = 10⁻¹⁴ la 25 °C.
+## Formule
+pH = −lg[H₃O⁺]; pH + pOH = 14
+Acid tare monoprotic: [H₃O⁺] = c
+Acid slab: [H₃O⁺] ≈ √(Ka·c)
+## Exemplu rezolvat
+HCl 0,01 M: pH = −lg 10⁻² = 2.
+NaOH 0,001 M: pOH = 3, pH = 11.
+Acid acetic 0,1 M, Ka = 1,8·10⁻⁵: [H₃O⁺] = √(1,8·10⁻⁶) = 1,34·10⁻³; pH ≈ 2,87.
+Diluezi de 100 de ori HCl 0,01 M: c = 10⁻⁴, pH = 4.
+## Greșeli frecvente
+Calculezi pH-ul bazei direct din concentrație, fără 14 − pOH.
+Tratezi acidul acetic ca pe un acid tare.
+Crezi că, diluând mult un acid, ajungi la pH peste 7; te apropii de 7, dar nu treci.
+## Întrebări
+? pH-ul unei soluții HNO₃ 0,1 M este:
++ 1
+- 0,1
+- 13
+= −lg 10⁻¹.
+? pOH = 4. pH-ul este:
++ 10
+- 4
+- −4
+= 14 − 4.
+? O soluție cu pH 3 față de una cu pH 5 este:
++ de 100 de ori mai acidă
+- de 2 ori mai acidă
+- mai puțin acidă
+= Două unități, 10².
+? La 25 °C, apa pură are pH:
++ 7
+- 0
+- 14
+= [H₃O⁺] = 10⁻⁷.
+? Ka mai mare înseamnă:
++ acid mai tare
+- acid mai slab
+- bază
+= Ionizează mai mult.
+# Hibridizarea și forma moleculelor
+@cuvinte hibridizare, sp3, sp2, sp, geometrie moleculară, VSEPR, tetraedru, unghi de legătură, legătură sigma, legătură pi, formă de V, apa
+## Pe scurt
+Perechile de electroni se resping și se așază cât mai departe una de alta. Așa apar formele moleculelor: liniară, triunghi, tetraedru. Hibridizarea descrie orbitalii carbonului în aceste forme.
+## Definiții
+sp³: patru direcții, unghi de circa 109,5°; carbon cu legături simple.
+sp²: trei direcții, 120°; carbon cu o legătură dublă.
+sp: două direcții, 180°; carbon cu o legătură triplă sau două duble.
+Legătură σ: suprapunere pe axă. Legătură π: suprapunere laterală, deasupra și dedesubt.
+## Formule
+simplă = 1 σ; dublă = 1 σ + 1 π; tripla = 1 σ + 2 π
+## Exemplu rezolvat
+Etena, CH₂=CH₂: 4 legături C–H și o dublă C=C. σ: 4 + 1 = 5; π: 1. Carbon sp², moleculă plană.
+Apa: oxigenul are 2 legături și 2 perechi libere, deci 4 direcții, dar forma văzută este de V, cu unghi de circa 104,5°.
+CO₂ este liniar, de aceea este nepolar, deși legăturile sunt polare.
+## Greșeli frecvente
+Uiți perechile libere când decizi forma.
+Spui că apa este liniară.
+Numeri legătura dublă ca două legături σ.
+## Întrebări
+? Ce hibridizare are carbonul din metan?
++ sp³
+- sp²
+- sp
+= Patru legături simple.
+? Ce unghi are molecula de etină, H–C≡C–H?
++ 180°
+- 120°
+- 109,5°
+= Carbon sp.
+? Câte legături π are o legătură triplă?
++ 2
+- 3
+- 1
+= Una σ și două π.
+? De ce este apa în formă de V?
++ perechile libere împing legăturile
+- hidrogenul este mic
+- este lichidă
+= Ocupă și ele loc.
+? CO₂ este nepolar pentru că:
++ este liniar și polaritățile se anulează
+- are legături nepolare
+- este gaz
+= Cele două dipoluri sunt opuse.
+# Radioactivitatea și izotopii în chimie
+@cuvinte izotopi, izotopi radioactivi, masă atomică medie, carbon-14, deuteriu, apă grea, trasori, reacții nucleare, alfa, beta, gama
+## Pe scurt
+Izotopii sunt atomi ai aceluiași element cu număr diferit de neutroni. Au aceeași chimie, dar mase diferite, iar unii sunt radioactivi. Masa atomică din tabel este media lor.
+## Definiții
+Izotopi: același Z, A diferit.
+Radiația α: nucleu de heliu. Radiația β⁻: electron. Radiația γ: unde electromagnetice.
+Trasor: izotop radioactiv folosit ca să urmărești drumul unei substanțe.
+## Formule
+masa medie = Σ (fracția izotopului · masa lui)
+α: A scade cu 4, Z scade cu 2; β⁻: A rămâne, Z crește cu 1
+## Exemplu rezolvat
+Clorul: 75% ³⁵Cl și 25% ³⁷Cl. Masa medie: 0,75·35 + 0,25·37 = 35,5.
+²³⁸U emite α: A = 234, Z = 92 − 2 = 90, adică ²³⁴Th.
+¹⁴C emite β⁻: A = 14, Z = 7, adică ¹⁴N.
+## Greșeli frecvente
+Confunzi izotopii cu izobarii (același A, Z diferit).
+Crezi că toți izotopii sunt radioactivi.
+Faci media simplă, fără procente.
+## Întrebări
+? Ce au în comun izotopii unui element?
++ numărul de protoni
+- numărul de neutroni
+- masa
+= Z este același.
+? ²²⁶Ra (Z = 88) emite α. Rezultă:
++ A = 222, Z = 86
+- A = 226, Z = 89
+- A = 222, Z = 88
+= Radonul.
+? La β⁻, numărul atomic:
++ crește cu 1
+- scade cu 2
+- rămâne
+= Un neutron devine proton.
+? 50% din atomi au masa 79 și 50% masa 81. Masa medie:
++ 80
+- 79
+- 160
+= Este aproape cazul bromului.
+? La ce folosește un trasor?
++ la urmărirea unei substanțe în corp
+- la colorarea hainelor
+- la înghețare
+= De exemplu iodul pentru tiroidă.
+# Coroziunea și protecția metalelor
+@cuvinte rugină, coroziune, galvanizare, zincare, protecție catodică, anod de sacrificiu, oxidarea fierului, inox, vopsire, de ce ruginește fierul
+## Pe scurt
+Fierul ruginește când are și apă, și oxigen. Sarea grăbește procesul. Îl protejezi acoperindu-l sau legându-l de un metal mai activ, care se consumă în locul lui.
+## Definiții
+Coroziune: distrugerea metalului prin reacție cu mediul.
+Zincare: acoperirea fierului cu zinc.
+Anod de sacrificiu: bucată de metal mai activ care se corodează în locul fierului.
+Oțel inoxidabil: aliaj cu cel puțin 10,5% crom, care face un strat protector.
+## Formule
+Fe → Fe²⁺ + 2e⁻; O₂ + 2 H₂O + 4e⁻ → 4 HO⁻
+Activitate: Mg > Al > Zn > Fe > Sn > Cu
+## Exemplu rezolvat
+Un vas are corpul de oțel. Se prind de el blocuri de zinc. Zincul este mai activ decât fierul, deci el pierde electroni. Blocurile se schimbă când s-au consumat.
+Ce se întâmplă dacă zgârii o tablă zincată? Zincul protejează în continuare. La o tablă cositorită (cu staniu), fierul este mai activ și ruginește repede la zgârietură.
+Anodul de magneziu din boilerul de acasă face același lucru.
+## Greșeli frecvente
+Crezi că ajunge umezeala; trebuie și oxigen.
+Crezi că aluminiul nu se oxidează; are imediat un strat subțire de oxid care îl apără.
+Vopsești peste rugină fără să o cureți.
+## Întrebări
+? Ce trebuie ca fierul să ruginească?
++ apă și oxigen
+- doar apă
+- doar căldură
+= Lipsa oricăruia oprește rugina.
+? Ce metal protejează fierul ca anod de sacrificiu?
++ zincul
+- cuprul
+- aurul
+= Este mai activ decât fierul.
+? De ce nu ruginește inoxul?
++ cromul face un strat protector
+- nu conține fier
+- este vopsit
+= Stratul se reface singur.
+? Ce se consumă la un boiler cu anod de magneziu?
++ magneziul
+- rezervorul
+- apa
+= De aceea se verifică periodic.
+? De ce ruginesc mai repede mașinile iarna?
++ sarea de pe drum ajută coroziunea
+- frigul topește vopseaua
+- motorul este rece
+= Apa sărată conduce mai bine curentul.

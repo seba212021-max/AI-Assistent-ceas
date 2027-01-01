@@ -282,7 +282,7 @@ Romanul, apărut în 1927, arată lumea bună a Bucureștiului dintre războaie:
 ## Definiții
 Roman de analiză: interesul cade pe gânduri și stări, nu pe acțiune.
 Snobism: dorința de a părea din lumea bună.
-Personaj-reflector: personaj prin ochii căruia vedem întâmplările; aici, Mini.
+Personaj-reflector: personaj prin ochii căruia vedem întâmplările; în „Fecioarele despletite” este Mini.
 Ciclul Hallipilor: „Fecioarele despletite”, „Concert din muzică de Bach”, „Drumul ascuns”, „Rădăcini”.
 ## Formule
 Opoziție: aparență (concertul) - esență (boala, minciuna)
@@ -314,7 +314,7 @@ Spui că tema este muzica.
 + cel prin ochii căruia vedem lumea
 - cel mai bogat
 - cel care moare
-= Aici este Mini.
+= În „Fecioarele despletite” este Mini.
 ? Din ce ciclu face parte romanul?
 + ciclul Hallipilor
 - „Cronică de familie”

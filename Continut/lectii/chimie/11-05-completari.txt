@@ -1,0 +1,138 @@
+@materie Chimie
+@clasa XI
+@capitol Chimie organică aplicată
+# Determinarea formulei unui compus din analiza elementală
+@cuvinte formulă brută, formulă moleculară, analiză elementală, procente de carbon, procente de masă, masă molară, nesaturare echivalentă, NE, calcul formulă
+## Pe scurt
+Din procentele de masă afli raportul dintre atomi, adică formula brută. Cu masa molară afli formula moleculară. Nesaturarea echivalentă spune câte cicluri sau legături multiple există.
+## Definiții
+Formulă brută: cel mai simplu raport al atomilor.
+Formulă moleculară: numărul real de atomi; este un multiplu al celei brute.
+Nesaturare echivalentă (NE): numărul de cicluri plus numărul de legături π.
+## Formule
+număr de moli = procent / masa atomică; apoi împarți la cel mai mic
+NE = (2·C + 2 + N − H − halogeni)/2
+## Exemplu rezolvat
+Compus cu 40% C, 6,67% H, 53,33% O, masa molară 180 g/mol.
+C: 40/12 = 3,33; H: 6,67/1 = 6,67; O: 53,33/16 = 3,33. Raport 1 : 2 : 1, deci CH₂O, masa 30.
+180/30 = 6, deci C₆H₁₂O₆. NE = (12 + 2 − 12)/2 = 1.
+## Greșeli frecvente
+Împarți la numărul atomic în loc de masa atomică.
+Rotunjești 1,5 la 2; înmulțești totul cu 2.
+Uiți oxigenul când procentele nu dau 100.
+## Întrebări
+? Formula brută CH₂ și masa 56. Formula moleculară este:
++ C₄H₈
+- C₂H₄
+- C₃H₆
+= 56/14 = 4.
+? NE pentru C₆H₆ este:
++ 4
+- 3
+- 6
+= (12 + 2 − 6)/2.
+? NE = 0 înseamnă:
++ lanț deschis, doar legături simple
+- un ciclu
+- o legătură dublă
+= Compusul este saturat.
+? Raportul C : H este 1 : 1,5. Formula brută are:
++ C₂H₃
+- CH
+- CH₂
+= Înmulțim cu 2.
+? Procentele de C și H dau împreună 60%. Restul poate fi:
++ oxigen
+- nimic
+- o greșeală, mereu
+= Oxigenul se află prin diferență.
+# Izomeria optică: molecule ca mâna stângă și mâna dreaptă
+@cuvinte carbon asimetric, chiral, enantiomeri, izomeri optici, lumină polarizată, amestec racemic, medicamente chirale, izomerie cis trans, izomerie geometrică
+## Pe scurt
+Unele molecule există în două variante, una imaginea în oglindă a celeilalte, ca mâinile. Au aceleași proprietăți obișnuite, dar corpul le poate simți diferit.
+## Definiții
+Carbon asimetric: carbon legat de patru grupe diferite.
+Enantiomeri: perechea de izomeri în oglindă.
+Amestec racemic: părți egale din cei doi enantiomeri; nu rotește lumina polarizată.
+Izomeri cis-trans: grupele sunt de aceeași parte sau de părți opuse ale legăturii duble.
+## Formule
+n atomi de carbon asimetrici → cel mult 2ⁿ izomeri optici
+## Exemplu rezolvat
+Acidul lactic: CH₃–CH(OH)–COOH. Carbonul din mijloc are patru grupe diferite: CH₃, H, OH, COOH. Este asimetric, deci există 2 izomeri optici.
+Glucoza cu lanț deschis are 4 atomi de carbon asimetrici: 2⁴ = 16 izomeri optici.
+Talidomida, folosită în anii '50-'60, a provocat malformații grave la copii; cazul a dus la reguli stricte pentru testarea medicamentelor.
+## Greșeli frecvente
+Cauți carbon asimetric la un atom cu două grupe la fel, de exemplu CH₂.
+Confunzi izomerii optici cu cei geometrici.
+Crezi că 2ⁿ este mereu numărul exact; formele mezo îl micșorează.
+## Întrebări
+? Câte grupe diferite are un carbon asimetric?
++ 4
+- 3
+- 2
+= Toate patru diferă.
+? Un compus are 3 atomi de carbon asimetrici. Maximum de izomeri optici:
++ 8
+- 6
+- 3
+= 2³.
+? Ce face un amestec racemic cu lumina polarizată?
++ nu o rotește
+- o rotește la dreapta
+- o absoarbe
+= Efectele se anulează.
+? Are 2-propanolul carbon asimetric?
++ nu
+- da
+- are doi
+= Are două grupe CH₃ la fel.
+? Ce cere izomeria cis-trans?
++ o legătură dublă și grupe diferite pe fiecare carbon
+- un carbon asimetric
+- o legătură triplă
+= Legătura dublă nu se rotește.
+# Medicamente, vitamine și coloranți: chimia de zi cu zi
+@cuvinte aspirină, paracetamol, acid acetilsalicilic, vitamina C, coloranți, indicatori, grupe cromofore, aditivi alimentari, E-uri, conservanți
+## Pe scurt
+Multe substanțe din casă sunt compuși organici cu grupe funcționale pe care le cunoști. Aspirina este un ester, vitamina C este ușor oxidată, iar coloranții au șiruri de legături duble.
+## Definiții
+Esterificare cu acid acetic (acetilare): reacția prin care din acid salicilic se obține aspirină.
+Grupă cromoforă: parte a moleculei care absoarbe lumina vizibilă și dă culoarea.
+Aditiv alimentar: substanță adăugată în aliment; numărul E arată că este evaluată și permisă în Uniunea Europeană.
+## Formule
+acid salicilic + anhidridă acetică → acid acetilsalicilic + acid acetic
+Aspirină: C₉H₈O₄, 180 g/mol
+## Exemplu rezolvat
+Câți moli de aspirină are un comprimat de 500 mg? 0,5/180 = 0,0028 mol.
+De ce miroase a oțet aspirina veche? Esterul se descompune cu apa din aer și apare acid acetic. Nu se mai folosește.
+E300 este vitamina C, E330 este acidul citric: un număr E nu înseamnă automat ceva rău.
+## Greșeli frecvente
+Dai aspirină copiilor cu febră fără medic; poate provoca sindromul Reye.
+Crezi că „natural” înseamnă „fără risc”.
+Crezi că toate E-urile sunt periculoase.
+## Întrebări
+? Ce grupă funcțională nouă apare la aspirină?
++ ester
+- amină
+- aldehidă
+= Din –OH-ul acidului salicilic.
+? Ce este E300?
++ vitamina C
+- sare
+- un pesticid
+= Se folosește ca antioxidant.
+? De ce sunt colorate unele substanțe organice?
++ au multe legături duble alternate
+- au mult hidrogen
+- sunt lichide
+= Absorb lumina vizibilă.
+? La ce se folosește un conservant?
++ încetinește stricarea alimentului
+- îl face mai dulce
+- îl colorează
+= Oprește microbii sau oxidarea.
+? O aspirină cu miros de oțet:
++ s-a descompus
+- este mai puternică
+- este normală
+= Apare acid acetic.
