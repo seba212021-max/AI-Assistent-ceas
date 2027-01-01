@@ -4,7 +4,7 @@
 
 Stări: **FUNCȚIONEAZĂ** (are dovadă), **PARȚIAL**, **LIPSEȘTE**, **SIMULAT**, **NETESTAT PE CEAS**. „CI” înseamnă [rularea @CI@](https://github.com/seba212021-max/AI-Assistent-ceas/actions/runs/@CI@), pe codul `@SHA@`. „Simulator” înseamnă Apple Watch Series 10 (46 mm), pe un Mac, deci vitezele nu sunt cele de pe ceas.
 
-> **Verdict: @VERDICT@** @MOTIV@
+> **Verdict: NU E GATA.** Datele mari nu sunt publicate, deci descărcarea reală nu merge; pe întrebări nevăzute sunt corecte 55%, nu 85%; lipsesc codurile și peste jumătate din lecții; încă dă calcule greșite ca sigure; nimic nu a fost încercat pe ceas.
 
 ## Cerințele, una câte una
 
@@ -31,14 +31,14 @@ Stări: **FUNCȚIONEAZĂ** (are dovadă), **PARȚIAL**, **LIPSEȘTE**, **SIMULAT
 | Întrebare → normalizare → căutare → pasaj → răspuns și sursă | FUNCȚIONEAZĂ | `Raspuns.swift`, `Cautare.swift`; toate seturile din [RAPORT_TESTE.md](RAPORT_TESTE.md) |
 | „Nu am informația asta” și subiecte apropiate | PARȚIAL | zero invenții la 94-97; pe seturile de lucru refuză corect 46 din 61, iar la alte 12 spune „Nu am un răspuns sigur”. La 3 arată un text care nu răspunde (de exemplu câte luni are Mercur), nu un fapt inventat |
 | Merge fără model | FUNCȚIONEAZĂ | așa pornește; toate testele de răspuns sunt făcute fără model |
-| Motor determinist de calcul | PARȚIAL | `Calcul.swift`, `Analiza.swift`, `Probleme.swift`, `Liceu.swift`, `Exercitii.swift`, `Capcane.swift`; 544 de exerciții verificate în `testLoturile`; 191 din 192 la problemele din viața reală, pe seturi de lucru. Pe probleme nevăzute, la prima rulare: între 45% și 85% corecte. Calcule greșite date ca sigure: circa 20% la cele două treceri ale auditului separat, 3-5% la loturile autorului |
+| Motor determinist de calcul | PARȚIAL | `Calcul.swift`, `Analiza.swift`, `Probleme.swift`, `Liceu.swift`, `Exercitii.swift`, `Capcane.swift`, `Conditii.swift`; 544 de exerciții verificate în `testLoturile`; 191 din 192 la problemele din viața reală, pe seturi de lucru. Pe probleme nevăzute, la prima rulare: între 50% și 82% corecte la toate seturile; cele mai slabe sunt problemele din viața reală din setul secret, 7 din 20. Calcule greșite date ca sigure: 10-20% la cele trei treceri ale auditului separat, 15% la al doilea set secret, 3-5% la loturile autorului |
 | Legi: text exact, sursă, data versiunii | PARȚIAL | Constituția: 156 de articole, republicarea din 2003, copie de pe Wikisource, necomparată cu Monitorul Oficial |
 | Fără diacritice, greșeli de scriere, forme flexionate | PARȚIAL | 95 din 108 la formulările dificile (seturi de lucru) |
 | Întrebări de continuare | PARȚIAL | 222 din 249 de replici (seturi de lucru) |
 | „Explică mai simplu”, „Detalii”, „Vezi sursa” | FUNCȚIONEAZĂ | butoanele „Simpler”, „Details”, „View source”; `testRaspunsulSiButoaneleLui`, trecut în CI |
 | Minimum 500 de întrebări de test | FUNCȚIONEAZĂ | 125 + 375 cerute, 568 scrise pentru reparații și 1.359 de căutare |
 | Pasajul corect în primele 5, minimum 90% | FUNCȚIONEAZĂ | 1.125 din 1.187 (95%) cu Wikipedia, pe seturi de lucru; pe 120 de întrebări nevăzute 93% cu lecțiile și 91% cu Wikipedia, măsurate când existau 282, respectiv 304 lecții („găsit” include și „Nu am un răspuns sigur”) ([Evaluare/RAPORT.md](Evaluare/RAPORT.md)) |
-| Minimum 85% corecte | PARȚIAL | @PRAG@ |
+| Minimum 85% corecte | PARȚIAL | seturile 1 și 2: 112 din 125 (90%), dar au fost folosite la reparații. Pe întrebări nevăzute **pragul nu e atins**: 50% la primul set secret, **55% la al doilea** |
 
 ### Modelul AI
 
@@ -139,7 +139,8 @@ Aceste măsurători sunt fără pachetul Wikipedia, care nu este publicat. Pe Li
 | Statisticile nu aveau ecran propriu | adăugat, `Personal.swift` |
 | „Try again” după lipsă de spațiu nu făcea nimic, erorile de descărcare dispăreau, pauza se pierdea la repornire | agentul separat; `testDescarcareDinButoane` |
 | După **Stop**, textul AI neverificat rămânea pe ecran | agentul separat |
-| Calcule greșite date ca sigure (alt fel de mărime, condiții ignorate: „golește”, „gratis”, „sau”, „nu”) | agentul separat, două treceri, și 8 loturi noi; `testPoarta`, `testLoturile`, `CapcaneTests` |
+| Calcule greșite date ca sigure (alt fel de mărime, condiții ignorate: „golește”, „gratis”, „sau”, „nu”) | agentul separat, trei treceri, și 8 loturi noi; `testPoarta`, `testLoturile`, `CapcaneTests`, `ConditiiTests` |
+| Ecuații x⁴ rezolvate ca x², gaze calculate în °C, bani primiți scăzuți, vârste tratate ca „muncă împreună” | agentul separat, a treia trecere; `ConditiiTests` |
 | Răspunsuri despre altcineva: legea lui Kepler la întrebarea despre Newton, populația Portugaliei din 1498, pârâul „Dunărea” de 23 km în locul fluviului | agentul separat; rulate din nou după reparație |
 | Textul scris de AI se vedea ca verificat înainte să fie | agentul separat; acum scrie „AI is writing, not checked yet” |
 
@@ -147,7 +148,17 @@ Aceste măsurători sunt fără pachetul Wikipedia, care nu este publicat. Pe Li
 
 ## Auditul agentului separat
 
-@AGENT@
+Un agent separat, care nu a lucrat la reparații, a căutat afirmații false și funcții stricate, în trei treceri. După fiecare am reparat ce era grav.
+
+| Trecerea | Corecte la prima rulare | Calcule greșite date ca sigure |
+| --- | ---: | ---: |
+| 1 | circa 113 din 221 (51%) | circa 20% |
+| 2 | circa 62 din 89 (70%) | circa 20% |
+| 3 | circa 60 din 82 (73%) | 3 din 30 (10%) |
+
+La a treia trecere nu a găsit regresii, dar a găsit 10 tipare de calcule greșite; toate au fost reparate și au test. **Nu a mai existat o a patra trecere**, deci nu pot spune că nu mai sunt probleme grave. Setul secret, rulat după reparații, arată că mai sunt: 6 calcule greșite din 40.
+
+Rămase cunoscute și nereparate: personajul principal din „Ultima noapte de dragoste…”, „cum adaug un element?” după o întrebare despre liste în Python, „Ce sunt factorii primi?” (răspunde despre genetică), „Ce este un algoritm greedy?” (fără definiție), „Cât măsoară un unghi drept?” (fără 90°), procesul prin care vântul modelează relieful, și toate greșelile din al doilea set secret.
 
 ## De unde se continuă
 

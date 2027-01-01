@@ -27,13 +27,36 @@ Aproape toate seturile au fost folosite la reparații: întâi am văzut unde gr
 | 385 de exerciții și continuări, în 5 loturi (E) | autorul programului | circa 247 din 385 (64%) |
 | Auditul din Faza 10, a doua trecere | agentul separat | circa 62 din 89 (70%) |
 | 180 de probleme, în 3 loturi | autorul programului | 140 din 180 (78%) |
-| **Al doilea set secret (Y), pe codul final** | agentul separat | **@SECRET@** |
+| Auditul din Faza 10, a treia trecere | agentul separat | circa 60 din 82 (73%) |
+| **Al doilea set secret (Y), pe codul final, o singură rulare** | agentul separat | **69 din 126 (55%)** |
 
 Întrebările agentului separat sunt mai grele: mai lungi, cu mai multe condiții și cu mai multe greșeli de scriere. După primul set secret i-am văzut greșelile, deci nu mai e secret; de aceea a fost scris al doilea.
 
-**Calcule greșite date ca sigure**, cea mai periculoasă greșeală: circa 20% din calcule la fiecare dintre cele două treceri ale auditului din Faza 10, circa 5% (21 din 385) la loturile E și 3% (6 din 180) la ultimele 3 loturi, tot la prima rulare. O parte dintre greșelile de la a doua trecere veneau chiar din regulile adăugate după prima. O poartă oprește acum multe rezultate cu altă unitate decât cea cerută, care nu folosesc toate numerele sau care sar peste un cuvânt ca „golește”, „gratis”, „nu” ori „sau”, dar nu le prinde pe toate. Greșeli de acest fel vor mai exista: verifică orice rezultat important.
+**Calcule greșite date ca sigure**, cea mai periculoasă greșeală: circa 20% din calcule la primele două treceri ale auditului din Faza 10, 10% (3 din 30) la a treia, **15% (6 din 40) la al doilea set secret**, circa 5% (21 din 385) la loturile E și 3% (6 din 180) la ultimele 3 loturi, tot la prima rulare. O parte dintre greșelile de la a doua trecere veneau chiar din regulile adăugate după prima. O poartă oprește acum multe rezultate cu altă unitate decât cea cerută, care nu folosesc toate numerele sau care sar peste un cuvânt ca „golește”, „gratis”, „nu” ori „sau”, dar nu le prinde pe toate. Greșeli de acest fel vor mai exista: verifică orice rezultat important.
 
-Răspunsurile de la prima rulare sunt în `Evaluare/teste`: `noi-prima-rulare`, `secret`, `agent-prima-rulare`, `exercitii-prima-rulare`, `agent2-prima-rulare` și `probleme-prima-rulare`. Pentru loturile L și P s-a păstrat doar cifra, nu și textele.
+Răspunsurile de la prima rulare sunt în `Evaluare/teste`: `noi-prima-rulare`, `secret`, `agent-prima-rulare`, `exercitii-prima-rulare`, `agent2-prima-rulare`, `agent3-prima-rulare`, `probleme-prima-rulare` și `secret2`. Pentru loturile L și P s-a păstrat doar cifra, nu și textele.
+
+## Al doilea set secret
+
+L-a scris agentul separat, înainte de ultimele reparații, iar autorul programului nu l-a deschis. A fost rulat o singură dată, pe codul `daebd80`. **După el nu s-a mai schimbat nimic în cod sau în bază.** Notatorul automat a dat 68 din 126. La citire, două răspunsuri notate greșit sunt bune (Y-65, prima replică, și Y-77), iar unul notat bine este greșit (Y-72, a treia replică): **69 din 126, adică 55%. Pragul de 85% nu este atins.**
+
+| Felul | Corecte |
+| --- | ---: |
+| Școală și facultate | 27 din 40 (68%) |
+| Conversații, fiecare replică | 23 din 39 (59%) |
+| Fără răspuns sau premise false | 7 din 14 (50%) |
+| Formulări dificile | 5 din 13 (38%) |
+| Probleme din viața reală | 7 din 20 (35%) |
+
+Ce s-a întâmplat la cele 57 care nu au fost corecte:
+
+- 33 de răspunsuri au fost refuzuri sau „Nu am un răspuns sigur”. Aplicația nu a înțeles formularea, deși unele întrebări sunt simple: 2 la puterea a 10-a cerut în cuvinte, 24 de felii la 8 persoane, câte minute au 3 ore și jumătate.
+- 18 au arătat un text real din bază, dar care nu răspunde la întrebare.
+- 6 au fost **calcule greșite date ca sigure**: reducere doar la a treia bucată, comision plus transport, antrenamente pe săptămână, fus orar, consum pe an cerut pe lună, volumul unui cub după aria lui.
+
+La întrebările fără răspuns nu a inventat fapte. La trei dintre ele a arătat însă un text fără să spună că premisa e falsă, de exemplu „În ce an a devenit Nicolae Iorga rege?”.
+
+Progresul față de primul set secret este mic: de la 50% la 55%. Reparațiile au rezolvat formulările văzute și pe cele apropiate, nu înțelegerea întrebărilor în general.
 
 ## Seturile 1 și 2, notate de om
 
@@ -124,102 +147,109 @@ Notate automat, după cuvintele care trebuie să apară în răspuns, apoi citit
 | Primul set secret (X), o singură rulare | Formulări dificile | 2 din 13 (15,4%) | 1 | 10 |
 | Primul set secret (X), o singură rulare | Fără răspuns sau premise false | 10 din 14 (71,4%) | 1 | 3 |
 | Primul set secret (X), o singură rulare | **total** | **63 din 127 (49,6%)** | 5 | 59 |
+| **Al doilea set secret (Y), o singură rulare** | Școală și facultate | 27 din 40 (67,5%) | 2 | 11 |
+| **Al doilea set secret (Y), o singură rulare** | Probleme din viața reală | 7 din 20 (35,0%) | 0 | 13 |
+| **Al doilea set secret (Y), o singură rulare** | Conversații (fiecare replică) | 23 din 39 (59,0%) | 0 | 16 |
+| **Al doilea set secret (Y), o singură rulare** | Formulări dificile | 4 din 13 (30,8%) | 0 | 9 |
+| **Al doilea set secret (Y), o singură rulare** | Fără răspuns sau premise false | 7 din 14 (50,0%) | 4 | 3 |
+| **Al doilea set secret (Y), o singură rulare** | **total** | **68 din 126 (54,0%)** | 6 | 52 |
 <!-- /chei -->
 
 ### Pe materii
 
 <!-- materii2 -->
-| Materia | 275 scrise pentru audit | 100 noi, după reparații | 160 de lucru (L) | 308 variante (P) | Primul set secret (X), o singură rulare |
-| --- | ---: | ---: | ---: | ---: | ---: |
-| Arte | 1/1 |  |  |  |  |
-| Biologie | 10/10 | 7/9 |  |  |  |
-| Calcule din viața reală | 55/55 |  |  |  |  |
-| Capcane și robustețe |  | 8/8 |  |  |  |
-| Chimie | 9/9 | 9/9 |  |  |  |
-| Conversații | 68/81 |  |  |  |  |
-| Cultură generală |  | 4/4 |  |  |  |
-| Drept |  | 6/6 |  |  |  |
-| Economie | 2/3 |  |  |  |  |
-| Economie, logică, filosofie, psihologie |  | 6/7 |  |  |  |
-| Educație civică | 1/1 |  |  |  |  |
-| Engleză | 2/2 |  |  |  |  |
-| Facultate: drept | 1/1 |  |  |  |  |
-| Facultate: fizică | 1/1 |  |  |  |  |
-| Facultate: informatică | 1/1 |  |  |  |  |
-| Facultate: matematică | 2/3 |  |  |  |  |
-| Facultate: medicină | 1/1 |  |  |  |  |
-| Filosofie | 0/2 |  |  |  |  |
-| Fizică | 10/10 | 9/9 |  |  |  |
-| Formulări dificile | 29/37 |  |  |  |  |
-| Franceză | 1/1 |  |  |  |  |
-| Fără răspuns | 24/36 |  |  |  |  |
-| Geografie | 9/10 | 6/7 |  |  |  |
-| Informatică | 8/8 | 9/10 |  |  |  |
-| Istorie | 11/12 | 10/10 |  |  |  |
-| Latină | 1/1 |  |  |  |  |
-| Limba și literatura română |  | 9/10 |  |  |  |
-| Logică | 1/2 |  |  |  |  |
-| Matematică | 18/18 | 12/12 |  |  |  |
-| Muzică | 0/1 |  |  |  |  |
-| Psihologie | 0/2 |  |  |  |  |
-| Română | 10/10 |  |  |  |  |
-| actual |  |  |  | 1/1 |  |
-| anatomie (facultate) |  |  |  |  | 1/1 |
-| arte |  |  | 0/3 |  |  |
-| artă |  |  |  | 1/1 |  |
-| astronomie |  |  | 2/3 | 2/2 | 0/3 |
-| bani |  |  | 20/20 | 46/46 | 5/11 |
-| biologie |  |  | 6/8 | 18/22 | 4/6 |
-| casă |  |  | 5/5 | 10/11 | 1/3 |
-| chimie |  |  | 13/14 | 25/25 | 3/4 |
-| chimie (facultate) |  |  |  |  | 0/1 |
-| civică |  |  |  | 3/3 |  |
-| consum |  |  | 5/5 | 2/2 |  |
-| conversii |  |  |  | 3/3 |  |
-| distanțe |  |  |  |  | 1/2 |
-| drept |  |  |  | 0/1 |  |
-| drum |  |  | 7/7 | 21/21 |  |
-| economie |  |  |  | 4/4 |  |
-| economie (facultate) |  |  | 1/1 |  | 0/1 |
-| educație civică |  |  |  |  | 1/1 |
-| engleză |  |  | 1/1 | 3/3 | 0/1 |
-| eveniment inventat |  |  |  |  | 1/1 |
-| fals |  |  |  | 1/2 |  |
-| filosofie |  |  |  | 1/2 | 1/1 |
-| fizică |  |  | 16/17 | 26/26 | 4/8 |
-| fizică (facultate) |  |  |  |  | 1/1 |
-| general |  |  |  | 2/3 |  |
-| geografie |  |  | 11/12 | 26/30 | 4/8 |
-| informatică |  |  | 1/1 | 12/13 | 1/1 |
-| informatică (facultate) |  |  |  |  | 1/1 |
-| informație de azi |  |  | 3/3 |  | 3/3 |
-| informație din viitor |  |  | 1/1 |  | 0/1 |
-| informație personală |  |  | 2/2 |  | 1/1 |
-| inventat |  |  |  | 3/4 |  |
-| istorie |  |  | 6/7 | 24/27 | 7/14 |
-| lege inventată |  |  |  |  | 1/1 |
-| logică |  |  |  | 1/1 |  |
-| matematică |  |  | 35/36 | 50/51 | 8/17 |
-| matematică (facultate) |  |  | 1/1 |  | 1/1 |
-| medii |  |  | 4/4 | 4/4 |  |
-| muzică |  |  |  | 0/1 |  |
-| operă inventată |  |  | 1/1 |  |  |
-| persoană inventată |  |  | 2/2 |  | 1/1 |
-| personal |  |  |  | 2/2 |  |
-| personalități |  |  | 3/3 | 3/3 | 2/3 |
-| premisă falsă |  |  | 5/6 |  | 3/6 |
-| psihologie |  |  |  | 0/1 |  |
-| recent |  |  |  | 1/1 |  |
-| regional |  |  | 2/2 |  |  |
-| rețete |  |  | 4/4 | 7/7 | 0/1 |
-| română |  |  | 13/16 | 21/24 | 5/15 |
-| sport |  |  | 1/1 | 1/1 |  |
-| statistică (facultate) |  |  |  |  | 0/1 |
-| sănătate |  |  | 6/6 | 5/5 | 0/2 |
-| tehnologie |  |  |  | 1/1 |  |
-| timp |  |  | 8/8 | 23/23 | 2/3 |
-| viața de zi cu zi |  |  |  |  | 0/1 |
-| școală |  |  |  | 2/2 | 0/1 |
+| Materia | 275 scrise pentru audit | 100 noi, după reparații | 160 de lucru (L) | 308 variante (P) | Primul set secret (X), o singură rulare | Al doilea set secret (Y), o singură rulare |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Arte | 1/1 |  |  |  |  |  |
+| Biologie | 10/10 | 7/9 |  |  |  |  |
+| Calcule din viața reală | 55/55 |  |  |  |  |  |
+| Capcane și robustețe |  | 8/8 |  |  |  |  |
+| Chimie | 9/9 | 9/9 |  |  |  |  |
+| Conversații | 68/81 |  |  |  |  |  |
+| Cultură generală |  | 4/4 |  |  |  |  |
+| Drept |  | 6/6 |  |  |  |  |
+| Economie | 2/3 |  |  |  |  |  |
+| Economie, logică, filosofie, psihologie |  | 6/7 |  |  |  |  |
+| Educație civică | 1/1 |  |  |  |  |  |
+| Engleză | 2/2 |  |  |  |  |  |
+| Facultate: drept | 1/1 |  |  |  |  |  |
+| Facultate: fizică | 1/1 |  |  |  |  |  |
+| Facultate: informatică | 1/1 |  |  |  |  |  |
+| Facultate: matematică | 2/3 |  |  |  |  |  |
+| Facultate: medicină | 1/1 |  |  |  |  |  |
+| Filosofie | 0/2 |  |  |  |  |  |
+| Fizică | 10/10 | 9/9 |  |  |  |  |
+| Formulări dificile | 29/37 |  |  |  |  |  |
+| Franceză | 1/1 |  |  |  |  |  |
+| Fără răspuns | 24/36 |  |  |  |  |  |
+| Geografie | 9/10 | 6/7 |  |  |  |  |
+| Informatică | 8/8 | 9/10 |  |  |  |  |
+| Istorie | 11/12 | 10/10 |  |  |  |  |
+| Latină | 1/1 |  |  |  |  |  |
+| Limba și literatura română |  | 9/10 |  |  |  |  |
+| Logică | 1/2 |  |  |  |  |  |
+| Matematică | 18/18 | 12/12 |  |  |  |  |
+| Muzică | 0/1 |  |  |  |  |  |
+| Psihologie | 0/2 |  |  |  |  |  |
+| Română | 10/10 |  |  |  |  |  |
+| actual |  |  |  | 1/1 |  |  |
+| anatomie (facultate) |  |  |  |  | 1/1 |  |
+| arte |  |  | 0/3 |  |  |  |
+| artă |  |  |  | 1/1 |  |  |
+| astronomie |  |  | 2/3 | 2/2 | 0/3 |  |
+| bani |  |  | 20/20 | 46/46 | 5/11 | 3/9 |
+| biologie |  |  | 6/8 | 18/22 | 4/6 | 6/7 |
+| casă |  |  | 5/5 | 10/11 | 1/3 | 1/3 |
+| chimie |  |  | 13/14 | 25/25 | 3/4 | 7/9 |
+| chimie (facultate) |  |  |  |  | 0/1 |  |
+| civică |  |  |  | 3/3 |  |  |
+| consum |  |  | 5/5 | 2/2 |  | 0/1 |
+| conversii |  |  |  | 3/3 |  |  |
+| distanțe |  |  |  |  | 1/2 |  |
+| drept |  |  |  | 0/1 |  |  |
+| drum |  |  | 7/7 | 21/21 |  | 1/1 |
+| economie |  |  |  | 4/4 |  |  |
+| economie (facultate) |  |  | 1/1 |  | 0/1 | 0/1 |
+| educație civică |  |  |  |  | 1/1 |  |
+| engleză |  |  | 1/1 | 3/3 | 0/1 |  |
+| eveniment inventat |  |  |  |  | 1/1 | 1/1 |
+| fals |  |  |  | 1/2 |  |  |
+| filosofie |  |  |  | 1/2 | 1/1 |  |
+| fizică |  |  | 16/17 | 26/26 | 4/8 | 8/12 |
+| fizică (facultate) |  |  |  |  | 1/1 |  |
+| general |  |  |  | 2/3 |  |  |
+| geografie |  |  | 11/12 | 26/30 | 4/8 | 4/6 |
+| informatică |  |  | 1/1 | 12/13 | 1/1 | 1/1 |
+| informatică (facultate) |  |  |  |  | 1/1 |  |
+| informație de azi |  |  | 3/3 |  | 3/3 | 2/3 |
+| informație din viitor |  |  | 1/1 |  | 0/1 | 0/1 |
+| informație personală |  |  | 2/2 |  | 1/1 | 1/1 |
+| inventat |  |  |  | 3/4 |  |  |
+| istorie |  |  | 6/7 | 24/27 | 7/14 | 4/8 |
+| lege inventată |  |  |  |  | 1/1 |  |
+| logică |  |  |  | 1/1 |  |  |
+| matematică |  |  | 35/36 | 50/51 | 8/17 | 12/23 |
+| matematică (facultate) |  |  | 1/1 |  | 1/1 | 1/1 |
+| medii |  |  | 4/4 | 4/4 |  | 0/1 |
+| muzică |  |  |  | 0/1 |  |  |
+| operă inventată |  |  | 1/1 |  |  |  |
+| persoană inventată |  |  | 2/2 |  | 1/1 | 1/1 |
+| personal |  |  |  | 2/2 |  |  |
+| personalități |  |  | 3/3 | 3/3 | 2/3 | 2/3 |
+| premisă falsă |  |  | 5/6 |  | 3/6 | 2/6 |
+| psihologie |  |  |  | 0/1 |  |  |
+| recent |  |  |  | 1/1 |  |  |
+| regional |  |  | 2/2 |  |  | 1/1 |
+| rețete |  |  | 4/4 | 7/7 | 0/1 | 1/2 |
+| română |  |  | 13/16 | 21/24 | 5/15 | 7/12 |
+| sport |  |  | 1/1 | 1/1 |  | 1/1 |
+| statistică (facultate) |  |  |  |  | 0/1 | 0/1 |
+| sănătate |  |  | 6/6 | 5/5 | 0/2 | 0/3 |
+| tehnologie |  |  |  | 1/1 |  |  |
+| teoremă inventată |  |  |  |  |  | 0/1 |
+| timp |  |  | 8/8 | 23/23 | 2/3 | 1/6 |
+| viața de zi cu zi |  |  |  |  | 0/1 |  |
+| școală |  |  |  | 2/2 | 0/1 |  |
 <!-- /materii2 -->
 
 ## Pe feluri de întrebări
