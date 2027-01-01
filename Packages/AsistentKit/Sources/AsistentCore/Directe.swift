@@ -350,7 +350,9 @@ extension Cautare {
             try? p.sql.ruleaza("SELECT rowid FROM cauta WHERE cauta MATCH ? LIMIT 80", [.text((a + b).map { "\"\($0)\"" }.joined(separator: " AND "))]) { r in
                 guard let y = try? p.pasaj(r.int(0)), y.nr < Pachet.nrIntrebari, y.titlu != "Exemplu rezolvat" else { return true }
                 for l in y.text.split(separator: "\n") { for s in Text.propozitii(String(l)) {
-                    let w = Set(Text.cuvinte(s).map(Text.radacina)); guard (a + b).allSatisfy(w.contains), s.range(of: #"(?i)diferen|deoseb|, iar |, dar |; | nu "#, options: .regularExpression) != nil else { continue }
+                    let w = Set(Text.cuvinte(s).map(Text.radacina)); guard (a + b).allSatisfy(w.contains), s.range(of: #"(?i)diferen|deoseb|, iar |, dar |; | nu "#, options: .regularExpression) != nil,
+                          // „Folosești o stivă în loc de coadă” este un sfat, nu o comparație
+                          s.range(of: #"(?i)\bîn loc (?:de|să|pe)\b"#, options: .regularExpression) == nil else { continue }
                     let n = min(Double(s.count), 160) / 160 + (y.titlu == "Greșeli frecvente" ? 0 : 0.4); if n > (bun?.0 ?? 0) { bun = (n, y, s) }
                 } }
                 return true
