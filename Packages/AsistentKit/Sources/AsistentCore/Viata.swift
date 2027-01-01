@@ -5,7 +5,7 @@ import Foundation
 extension Probleme {
     static func viata(_ p: Problema) -> R? {
         let reguli: [(Problema) -> R?] = [restul, avansul, ramasDin, lungimeDrum, culcare, portie, pusculita, laKilogram, nastere, scazut, inainteDeReducere, suprafataInPlus, picioare, ritmPeDistanta, combinatii, monede, numarulGandit, patratul, umbra, peAltaPlaneta, dozaLaLitru, dublulVarstei, impartireCuRest, deCateOri, libere, cercul, dreptunghic, inUnitatea]
-        for f in reguli { if let r = f(p) { return r } }; return nil
+        for f in reguli + relatii { if let r = f(p) { return r } }; return nil
     }
     private static let CAT = #"\b(?:cat|cati|cate|cata|ce|care)\b"#
     private static func toateN(_ s: String) -> [Double] { toateGrupurile(#"(?<![\d.,])(\#(N))"#, s).map { nr($0[1]) } }
@@ -230,7 +230,7 @@ extension Probleme {
     static func numarulGandit(_ p: Problema) -> R? {
         guard p.are(#"\b(?:un|ma gandesc la un|unui) numar|\bnumarul\b|\bce numar|\bla ce numar"#), let f = p.g(#"\b(?:da|obtin|rezulta|iese|e|este|face|ajung la|se obtine|obtinem|egal cu|am|primesc) (-?\#(N))(?! ?(?:%|[a-z]*ori))[^\d]*$"#) else { return nil }
         let pasi = toateGrupurile(#"\b(inmultit|il inmultesc|inmultesc|inmultim|ori|impartit|il impart|impart|impartim|adunat|adun|ii adun|adunam|adaug|ii adaug|plus|marit|scazut|scad|ii scad|scadem|minus|micsorat|dublul|dublat|(?:il )?dublez|triplul|triplat|(?:il )?triplez)\b(?: (?:la|cu|prin|din el|rezultatul|apoi))* ?(-?\#(N))?"#, p.t.components(separatedBy: f[0]).first ?? "")
-        guard !pasi.isEmpty, !p.are(#"consecutiv|doua numere|cifre"#) else { return nil }
+        guard !pasi.isEmpty, !p.are(#"consecutiv|doua numere|cifre|%|la suta"#) else { return nil }
         var v = nr(f[1]), ec = "x", inv: [String] = [], folosite = 1
         var op: [(String, Double)] = []
         for a in pasi {
@@ -245,7 +245,7 @@ extension Probleme {
     }
     static func patratul(_ p: Problema) -> R? {
         guard p.are(#"\bpatrat(?:ul|ului)?\b"#), !p.are(#"la patrat|metri patrati|numar"#), let g = p.g(#"\b(perimetr\w*|ari[ae]\w*|diagonal\w*|latur\w*)\b[^\d?]*(\#(N)) ?(cm|m|mm|dm|km)?(?:\^2)?\b(.*)$"#), toateN(p.t.replacingOccurrences(of: "^2", with: "")).count == 1, let c = Calcul.gaseste(#"\b(perimetr|ari[ae]|diagonal|latur)"#, g[4]) else { return nil }
-        let v = nr(g[2]), din = String(g[1].prefix(3)), l = din == "per" ? v / 4 : din == "ari" ? v.squareRoot() : din == "dia" ? v / 2.0.squareRoot() : v, u = g[3], la = String(c[1].prefix(3)); guard la != din else { return nil }
+        let v = nr(g[2]), din = String(g[1].prefix(3)), l = din == "per" ? v / 4 : din == "ari" ? v.squareRoot() : din == "dia" ? v / 2.0.squareRoot() : v, u = g[3], la = String(c[1].prefix(3)); guard la != din, !(din == "dia" && la == "ari") else { return nil }
         let r = la == "per" ? 4 * l : la == "ari" ? l * l : la == "dia" ? l * 2.0.squareRoot() : l, num = ["per": "P = 4l", "ari": "A = l²", "dia": "d = l√2", "lat": "l"]
         return R(rezultat: "\(s(r)) \(la == "ari" ? (u.isEmpty ? "" : u + "²") : u)".trimmingCharacters(in: .whitespaces), pasi: (din == "lat" ? [] : ["\(num[din]!) = \(s(v)), deci l = \(s(l))"]) + (la == "lat" ? [] : ["\(num[la]!) = \(s(r))"]))
     }

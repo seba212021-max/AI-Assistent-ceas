@@ -238,6 +238,7 @@ public enum Text {
         (#"(?i)^\W*cu ce se m[ăa]n[âa]nc[ăa] (?!(?:sarmal|mamalig|mămălig|paste|pastel|peste|pește|supa|ciorb|micii|fript|branz|brânz)\w*)"#, "ce este "),
         (#"(?i)^\W*ce(?:-i|i| e| este| sunt|-s) cu (?=\p{L}{3,}(?: \p{L}+){0,3}\W*$)"#, "ce este "),
         (#"(?i)^\W*(?:explic[ăa]-mi|zi-mi|spune-mi|l[ăa]mure[șs]te-m[ăa]) (?:și mie |si mie |te rog |și mie te rog )?ce(?:-i|i| e| este|-s| sunt) (?:aia|ăla|ala|alea|ăia|asta|cu) "#, "ce este "),
+        (#"(?i)^\W*((?:rezolv|calculeaz|simplific|demonstreaz|transform|deriveaz|arat|afl|g[ăa]se[șs]t)[ăae])-?(?:mi|ne)?(?: (?:și mie|si mie|te rog|repede|acum))+ "#, "$1 "),
         (#"(?i)\bnu (?:prea )?(?:pricep|m[ăa] prind la|le am cu|o am cu|m[ăa] descurc (?:cu|la)|dau de cap[ăa]t la) "#, "nu înțeleg "),
         (#"(?i)^\W*cine(?:-i|i| e| este| a fost| era) (?:tipul|ăla|ala|omul|cel|cea|tipa|persoana|nenea|savantul|inventatorul|scriitorul|autorul) (?:ăla |ala )?(?:care|ce) (?=a\b|au\b)"#, "cine "),
         (#"(?i)^\W*(cum (?:se |as |aș |să |sa )?(?:spune|zice|zici|spui|spun|zic)|cum(?:-i|i| e| este)) ((?:în|in|pe) (?:limba )?(?:englez[ăa]|francez[ăa]|german[ăa]|spaniol[ăa]|italian[ăa]|latin[ăa])) (?:la |pentru )?[„"]?([^?„”"]+?)[”"]?\W*$"#, "$1 $3 $2"),

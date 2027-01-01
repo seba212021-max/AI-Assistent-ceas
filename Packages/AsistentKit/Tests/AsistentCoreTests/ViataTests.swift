@@ -13,6 +13,11 @@ final class ViataTests: XCTestCase {
     func testNumarNefolosit() {
         let x = RezultatCalcul(rezultat: "24 lei", pasi: ["3 · 8 = 24"]); XCTAssertFalse(Probleme.nefolosite("Cumpăr 3 caiete la 8 lei și le împart la 5 prieteni. Cât dă fiecare dintre ei?", x).isEmpty)
     }
+    func testRelatii() {
+        for (q, a) in [("Tramvaiul vine din 15 în 15 minute. Câte vin într-o oră?", "4"), ("La o petrecere sunt 50 de invitați și mesele au 6 locuri. Câte mese trebuie?", "9"), ("Un dreptunghi are lungimea 10 și lățimea cu 3 mai mică. Cât e aria?", "70"), ("7x minus 5 egal 3x plus 11", "x = 4"),
+                       ("O geacă de 200 a ajuns la 150. Cât la sută e reducerea?", "25% scădere"), ("Cu 60 la oră, în cât timp fac 150 km?", "2 h 30 min"), ("Suma a două numere e 40 și unul e triplul celuilalt. Care sunt?", "10 și 30"), ("Bunicul are 70 de ani și e de 5 ori mai în vârstă ca mine. Câți ani am?", "14 ani"),
+                       ("Câți termeni are progresia 2, 5, 8, ..., 50?", "17"), ("Aveam 60 kg și am pierdut 10%. Cât am acum?", "54 kg")] { XCTAssertEqual(r(q), a, q) }
+    }
     func testVorbire() {
         for (a, b) in [("care-i treaba cu logaritmii", "ce este logaritmii"), ("ce-i cu gaurile negre", "ce este gaurile negre"), ("explica-mi si mie ce-i aia matrice", "ce este matrice"), ("cine e omul care a inventat radioul", "cine a inventat radioul"), ("cum se spune in engleza la scaun", "cum se spune scaun in engleza")] { XCTAssertEqual(Text.indreapta(a), b) }
         XCTAssertEqual(Cautare.despreCuvant("alt cuvânt pentru vesel")?.cuvant, "vesel"); XCTAssertEqual(Cautare.opuse["generos"], "zgârcit")

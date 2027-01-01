@@ -70,6 +70,18 @@ Am luat 500 de întrebări publice la care aplicația răspundea corect și le-a
 Pe întrebările scrise corect nu s-a pierdut nimic: L 187/200, P 354/379, G 276/319, R 95/101. Cum merge: `Tastare.swift`.
 Ce rămâne: când greșeala dă alt cuvânt adevărat („cine” în loc de „câine”), aplicația nu are de unde să știe.
 
+## Întrebări spuse cu vorbe de zi cu zi
+
+Trei seturi noi, scrise pentru această rundă și rulate prima dată fără niciun reglaj pe ele; apoi am reparat cauza generală a greșelilor (`Viata.swift`, `Relatii.swift`, `Text.vorbire`).
+
+| Set | Prima rulare | După reparații |
+|---|---:|---:|
+| a (78 de întrebări) | cam 42 | 64 |
+| b (67) | cam 43 | 59 |
+| c (64) | cam 36 | 52 |
+
+Cifra de încredere pentru întrebări noi e cea din prima rulare: **56-64%**. La prima rulare au existat și calcule greșite date sigur (4-5 pe set); acum un număr din enunț care nu apare în rezolvare oprește răspunsul.
+
 ## Seturile 1 și 2, notate de om
 
 „Corect” înseamnă corectitudine 2 din 2. Coloanele arată media, de la 0 la 2. Notele au fost puse de autorul programului (Claude), citind fiecare răspuns, nu de un profesor.

@@ -259,7 +259,8 @@ public enum Calcul {
     // MARK: Întrebarea în cuvinte
 
     /// Rezolvă întrebarea dacă e un calcul; altfel întoarce nil și urmează căutarea.
-    public static func rezolva(_ intrebare: String) -> RezultatCalcul? {
+    public static func rezolva(_ q: String) -> RezultatCalcul? {
+        let intrebare = Probleme.semneInCuvinte(q); if let r = Probleme.viataIntai(intrebare) { return r }
         if let r = Liceu.rezolva(intrebare) { return r }
         // „x⁴”, „10⁻³”: exponenții scriși sus
         if intrebare.range(of: "[⁰¹⁴-⁹⁻]", options: .regularExpression) != nil { var t = intrebare; for (i, c) in "⁰¹²³⁴⁵⁶⁷⁸⁹".enumerated() { t = t.replacingOccurrences(of: String(c), with: "^\(i)") }; t = t.replacingOccurrences(of: "⁻^", with: "^-").replacingOccurrences(of: #"(\^-?\d+)\^(\d)"#, with: "$1$2", options: .regularExpression); if !t.contains("⁻") { return rezolva(t) } }
