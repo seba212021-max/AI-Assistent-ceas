@@ -1,0 +1,184 @@
+@materie Biologie
+@clasa XII
+@capitol Genetică și ecologie, completări
+# Replicarea ADN-ului
+@cuvinte replicare, replicația ADN, ADN polimeraza, helicază, semiconservativă, fragmente Okazaki, catene, dublare, faza S, cum se copiază ADN
+## Pe scurt
+Înainte de diviziune, celula își copiază tot ADN-ul. Cele două catene se despart și fiecare servește drept model pentru una nouă. La final sunt două molecule, fiecare cu o catenă veche și una nouă.
+## Definiții
+Replicare semiconservativă: fiecare moleculă nouă păstrează o catenă veche.
+Helicaza: enzima care desface cele două catene.
+ADN-polimeraza: enzima care adaugă nucleotidele potrivite.
+Fragmente Okazaki: bucăți scurte din catena copiată cu întreruperi, unite apoi de ligază.
+## Formule
+A se leagă de T (2 legături de hidrogen), G de C (3 legături)
+După n replicări: 2ⁿ molecule
+## Exemplu rezolvat
+Catena veche: ATG CCA. Catena nouă: TAC GGT.
+O moleculă de ADN se replică de 3 ori. Rezultă 2³ = 8 molecule, adică 16 catene. Dintre ele, 2 sunt cele de la început.
+Dacă o moleculă are 30% adenină: timină 30%, guanină și citozină câte 20%.
+## Greșeli frecvente
+Confunzi replicarea (ADN → ADN) cu transcripția (ADN → ARN).
+Crezi că o moleculă fiică este complet nouă.
+Pui uracil în ADN.
+## Întrebări
+? Ce înseamnă semiconservativă?
++ fiecare moleculă nouă are o catenă veche și una nouă
+- doar jumătate din ADN se copiază
+- se copiază de două ori
+= „Semi” înseamnă jumătate.
+? Ce enzimă desface catenele?
++ helicaza
+- ligaza
+- amilaza
+= Ligaza unește fragmentele.
+? Secvența complementară pentru GAT este:
++ CTA
+- GAT
+- CUA
+= În ADN, A cu T și G cu C.
+? Un ADN are 20% citozină. Câtă adenină are?
++ 30%
+- 20%
+- 40%
+= C + G = 40%, rămân 60% pentru A și T.
+? Când are loc replicarea?
++ în faza S a interfazei
+- în anafază
+- în citoplasmă, la mitoză
+= Înainte de diviziune.
+# Genetica umană: grupe de sânge, Rh și probleme
+@cuvinte probleme grupe de sânge, moștenirea grupei de sânge, AB0, Rh, alele multiple, codominanță, ce grupă are copilul, tată, mamă, hemofilie, daltonism
+## Pe scurt
+Grupa de sânge este dată de trei variante ale unei gene. A și B sunt dominante față de 0 și egale între ele. Din grupele părinților afli ce grupe poate avea copilul.
+## Definiții
+Alele multiple: o genă cu mai mult de două variante: Lᴬ, Lᴮ, l.
+Codominanță: ambele alele se exprimă, ca la grupa AB.
+Genă legată de sex: aflată pe cromozomul X, de exemplu la hemofilie și daltonism.
+## Formule
+Grupa 0: ll; A: LᴬLᴬ sau Lᴬl; B: LᴮLᴮ sau Lᴮl; AB: LᴬLᴮ
+Rh pozitiv: DD sau Dd; Rh negativ: dd
+## Exemplu rezolvat
+Mama Lᴬl (grupa A), tata Lᴮl (grupa B).
+Copii: LᴬLᴮ (AB), Lᴬl (A), Lᴮl (B), ll (0), câte 25% fiecare.
+Mama AB și tata 0: copiii pot avea doar A sau B, niciodată AB sau 0.
+Daltonism: mamă purtătoare XXᵈ, tată sănătos XY. Jumătate dintre băieți sunt daltoniști, nicio fată nu este, dar jumătate dintre fete sunt purtătoare.
+## Greșeli frecvente
+Crezi că un copil are neapărat grupa unuia dintre părinți.
+Uiți că grupa A poate ascunde un 0.
+Spui că 25% înseamnă „al patrulea copil”; fiecare copil are aceeași șansă.
+## Întrebări
+? Părinți 0 și 0. Copilul are grupa:
++ 0
+- A
+- orice grupă
+= Ambii dau doar l.
+? Mama AB, tata 0. Poate copilul să aibă grupa 0?
++ nu, în mod obișnuit
+- da, 25%
+- da, 50%
+= Mama dă A sau B.
+? Ambii părinți sunt Rh negativ. Copilul este:
++ Rh negativ
+- Rh pozitiv
+- oricare
+= dd × dd dă dd.
+? De ce sunt mai mulți bărbați daltoniști?
++ au un singur cromozom X
+- au două gene sănătoase
+- din cauza hormonilor
+= O singură genă modificată ajunge.
+? Grupa AB arată:
++ codominanță
+- dominanță completă
+- mutație
+= Ambele alele se exprimă.
+# Dinamica ecosistemelor: piramide, succesiune, echilibru
+@cuvinte piramida trofică, flux de energie, succesiune ecologică, biomasă, echilibru ecologic, producători, consumatori, 10 la sută energie, specii invazive
+## Pe scurt
+Energia intră în ecosistem prin plante și se pierde treptat ca și căldură. La fiecare treaptă ajunge doar cam o zecime. De aceea sunt puțini prădători mari. Ecosistemele se schimbă și în timp, prin succesiune.
+## Definiții
+Nivel trofic: treapta din lanțul hranei.
+Biomasă: masa totală a viețuitoarelor.
+Succesiune: înlocuirea treptată a unei comunități cu alta, de exemplu iarbă → tufișuri → pădure.
+Specie invazivă: specie adusă din altă parte, care se înmulțește și le înlătură pe cele locale.
+## Formule
+Energia la nivelul următor ≈ 10% din cea a nivelului de dinainte
+## Exemplu rezolvat
+Plantele fixează 100 000 kJ. Iepurii primesc circa 10 000, vulpile 1 000, vulturii 100.
+Dacă dispar vulpile: iepurii se înmulțesc, mănâncă prea multă iarbă, apoi mor de foame. Echilibrul se reface greu.
+Ambrozia, adusă din America de Nord, este un exemplu de plantă invazivă care dă și alergii.
+## Greșeli frecvente
+Crezi că energia circulă în cerc. Materia se reciclează, energia nu.
+Uiți descompunătorii.
+Crezi că o pădure arsă nu se mai reface niciodată.
+## Întrebări
+? Cât din energie trece la nivelul următor, aproximativ?
++ 10%
+- 50%
+- 90%
+= Restul se pierde mai ales ca și căldură.
+? Ce se reciclează în ecosistem?
++ materia
+- energia
+- lumina
+= Prin descompunători.
+? Ce urmează de obicei după o pajiște părăsită?
++ tufișuri, apoi pădure
+- deșert
+- lac
+= Este o succesiune.
+? De ce sunt puțini vulturi față de iepuri?
++ ajunge puțină energie la vârful piramidei
+- sunt mai mici
+- zboară
+= Au nevoie de un teritoriu mare.
+? Ce este o specie invazivă?
++ una adusă, care le înlătură pe cele locale
+- una pe cale de dispariție
+- una domestică
+= Îi lipsesc dușmanii naturali.
+# Selecția naturală și evoluția
+@cuvinte evoluție, Darwin, selecție naturală, adaptare, fosile, strămoș comun, speciație, mutații, omul și maimuța, rezistența la antibiotice, Lamarck
+## Pe scurt
+Indivizii unei specii nu sunt identici. Cei mai potriviți cu mediul trăiesc mai mult și lasă mai mulți urmași. După multe generații, specia se schimbă. Aceasta este selecția naturală, descrisă de Darwin în 1859.
+## Definiții
+Variabilitate: diferențele dintre indivizi, venite din mutații și recombinare.
+Adaptare: însușire care ajută la supraviețuire în mediul dat.
+Speciație: apariția unei specii noi, de obicei prin izolarea unei populații.
+Fosilă: urmă sau rest de viețuitoare din trecut.
+## Formule
+variabilitate + moștenire + supraviețuire diferită → evoluție
+## Exemplu rezolvat
+Rezistența la antibiotice: într-o infecție, câteva bacterii au din întâmplare o mutație care le apără. Antibioticul le omoară pe celelalte. Cele rămase se înmulțesc și următoarea infecție nu mai răspunde la medicament.
+Antibioticul nu a creat mutația, ci a ales-o. De aceea tratamentul se ia exact cum spune medicul.
+## Greșeli frecvente
+Spui că omul se trage din maimuțele de azi. Omul și cimpanzeul au un strămoș comun, de acum circa 6-7 milioane de ani.
+Crezi că girafa și-a lungit gâtul străduindu-se; aceasta este ideea lui Lamarck.
+Crezi că evoluția are un scop.
+## Întrebări
+? Ce face selecția naturală?
++ favorizează indivizii mai potriviți cu mediul
+- creează mutații la cerere
+- alege cei mai puternici, mereu
+= Potrivit nu înseamnă neapărat puternic.
+? Omul și cimpanzeul:
++ au un strămoș comun
+- sunt aceeași specie
+- nu au nicio legătură
+= S-au despărțit acum milioane de ani.
+? De unde vin însușirile noi?
++ din mutații și recombinare
+- din dorința animalului
+- din hrană
+= Ele apar din întâmplare.
+? De ce apare rezistența la antibiotice?
++ supraviețuiesc bacteriile rezistente
+- oamenii devin rezistenți
+- antibioticul expiră
+= Este selecție în acțiune.
+? Când a apărut „Originea speciilor”?
++ 1859
+- 1492
+- 1953
+= În 1953 s-a descris structura ADN-ului.

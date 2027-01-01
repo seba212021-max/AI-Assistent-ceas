@@ -1,0 +1,181 @@
+@materie Biologie
+@clasa XI
+@capitol Anatomia omului, completări
+# Reflexele și arcul reflex
+@cuvinte reflex, arc reflex, reflex rotulian, măduva spinării, reflex condiționat, Pavlov, receptor, efector, retragerea mâinii, timp de reacție
+## Pe scurt
+Reflexul este un răspuns rapid, fără să te gândești. Când atingi ceva fierbinte, mâna se retrage înainte să simți durerea, pentru că hotărârea se ia în măduva spinării.
+## Definiții
+Arc reflex: drumul nervos al unui reflex.
+Receptor: simte stimulul. Efector: mușchiul sau glanda care răspunde.
+Reflex necondiționat: înnăscut, ca salivația la mâncare.
+Reflex condiționat: învățat, ca salivația la sunetul clopoțelului, descris de Pavlov.
+## Formule
+receptor → cale aferentă (senzitivă) → centru nervos → cale eferentă (motorie) → efector
+## Exemplu rezolvat
+Reflexul rotulian: ciocănelul lovește tendonul de sub genunchi; mușchiul coapsei se întinde; semnalul merge la măduvă și se întoarce direct; gamba se ridică. Este un reflex cu o singură sinapsă, deci foarte rapid.
+Un câine care aude clopoțelul înainte de fiecare masă începe, după un timp, să saliveze doar la clopoțel.
+## Greșeli frecvente
+Spui că creierul comandă retragerea mâinii; el află puțin după.
+Inversezi calea aferentă cu cea eferentă.
+Crezi că reflexele condiționate nu se pierd; dispar dacă nu sunt întărite.
+## Întrebări
+? Unde se ia decizia la retragerea mâinii de pe o plită?
++ în măduva spinării
+- în scoarța cerebrală
+- în inimă
+= De aceea este așa rapidă.
+? Ce este efectorul?
++ mușchiul sau glanda care răspunde
+- organul de simț
+- nervul senzitiv
+= Execută răspunsul.
+? Salivația la clopoțel este un reflex:
++ condiționat
+- înnăscut
+- rotulian
+= A fost învățat.
+? Calea aferentă duce semnalul:
++ spre centrul nervos
+- spre mușchi
+- în ambele sensuri
+= „Aferent” înseamnă care aduce.
+? Câte sinapse are reflexul rotulian?
++ una
+- zeci
+- niciuna
+= Este monosinaptic.
+# Mușchiul: cum se contractă și de ce obosește
+@cuvinte contracție musculară, actină, miozină, sarcomer, oboseală musculară, febră musculară, acid lactic, calciu, ATP, tetanos muscular, fibre musculare
+## Pe scurt
+Într-un mușchi sunt fire foarte subțiri care alunecă unele printre altele. Așa se scurtează mușchiul. Alunecarea cere energie (ATP) și calciu.
+## Definiții
+Actină și miozină: proteinele care alunecă.
+Sarcomer: unitatea care se scurtează.
+Secusă: o contracție scurtă, la un singur stimul.
+Tetanos (fiziologic): contracție susținută, la stimuli repetați.
+Febră musculară: durere la 1-2 zile după efort neobișnuit, din rupturi foarte mici.
+## Formule
+impuls nervos → eliberare de Ca²⁺ → miozina trage de actină → scurtare; ATP → relaxare și reluare
+## Exemplu rezolvat
+Alergi 100 m: mușchiul cere energie mai repede decât vine oxigenul, deci folosește glucoza fără oxigen și apare acid lactic. După efort respiri repede ca să îl îndepărtezi.
+Febra musculară de a doua zi nu vine din acidul lactic, care dispare în circa o oră, ci din leziuni mici care se repară.
+## Greșeli frecvente
+Crezi că firele se scurtează; ele alunecă.
+Dai vina pe acidul lactic pentru durerea de a doua zi.
+Crezi că mușchiul doar împinge; el doar trage, de aceea mușchii lucrează în perechi.
+## Întrebări
+? Ce proteine alunecă la contracție?
++ actina și miozina
+- hemoglobina și insulina
+- keratina și colagenul
+= Formează sarcomerul.
+? Ce ion pornește contracția?
++ calciul
+- fierul
+- iodul
+= Este eliberat în celula musculară.
+? De ce lucrează mușchii în perechi?
++ un mușchi doar trage
+- ca să fie simetrici
+- din cauza pielii
+= Bicepsul îndoaie, tricepsul întinde.
+? Febra musculară apare din:
++ leziuni foarte mici
+- acid lactic rămas
+- răceală
+= De aceea trece în câteva zile.
+? Ce oferă energie direct contracției?
++ ATP
+- apa
+- vitamina C
+= Glucoza reface ATP-ul.
+# Analizatorul olfactiv, gustativ și echilibrul
+@cuvinte miros, gust, papile gustative, echilibru, ureche internă, canale semicirculare, rău de mișcare, amețeală, umami, nas înfundat
+## Pe scurt
+Gustul vine de la papilele de pe limbă, dar cea mai mare parte din aromă vine de la miros. De aceea mâncarea pare fără gust când ești răcit. Echilibrul este simțit în urechea internă.
+## Definiții
+Papile gustative: ridicături cu muguri gustativi.
+Cinci gusturi: dulce, sărat, acru, amar, umami (gustul de carne sau brânză veche).
+Canale semicirculare: trei tuburi cu lichid, care simt rotirea capului.
+Utricula și sacula: simt poziția capului și accelerația.
+## Formule
+aromă = gust + miros + temperatură + textură
+## Exemplu rezolvat
+De ce amețești după ce te învârți? Lichidul din canale continuă să se miște după ce te-ai oprit. Creierul primește un semnal de rotire, iar ochii spun că stai. Conflictul dă amețeală.
+Răul de mașină este același conflict: citești, ochii văd ceva nemișcat, urechea simte mișcarea. Te ajută să privești înainte, spre drum.
+## Greșeli frecvente
+Crezi că limba are zone separate pentru fiecare gust; toate zonele simt toate gusturile.
+Crezi că iute este un gust; este durere și căldură.
+Crezi că echilibrul este doar în creier.
+## Întrebări
+? De ce nu simți gustul când ești răcit?
++ mirosul nu ajunge la receptori
+- limba este bolnavă
+- mâncarea este rece
+= Aroma vine mai ales din miros.
+? Ce simt canalele semicirculare?
++ rotirea capului
+- sunetul
+- temperatura
+= Sunt trei, în direcții diferite.
+? Care nu este un gust de bază?
++ iute
+- amar
+- umami
+= Ardeiul activează receptori de căldură.
+? Cum reduci răul de mașină?
++ privești departe, pe drum
+- citești
+- stai cu spatele
+= Ochii și urechea spun același lucru.
+? Ce este umami?
++ gustul de carne, brânză, ciuperci
+- un gust acru
+- o boală
+= Este dat de glutamat.
+# Alimentația echilibrată și calculul caloriilor
+@cuvinte calorii, kilocalorii, metabolism bazal, IMC, indice de masă corporală, proteine, glucide, lipide, alimentație sănătoasă, slăbire, piramida alimentelor, fibre
+## Pe scurt
+Mâncarea dă energie și materiale de construcție. Un adult are nevoie, în funcție de vârstă, mărime și mișcare, de circa 2000-2500 kcal pe zi. Contează și de unde vin, nu doar câte sunt.
+## Definiții
+Metabolism bazal: energia folosită în repaus, doar ca să trăiești.
+Kilocalorie (kcal): energia care încălzește 1 kg de apă cu 1 °C.
+IMC: masa împărțită la pătratul înălțimii; este un indicator aproximativ.
+## Formule
+1 g glucide = 4 kcal; 1 g proteine = 4 kcal; 1 g lipide = 9 kcal; 1 g alcool = 7 kcal
+IMC = masa (kg) / înălțimea² (m²); adult: 18,5-24,9 este zona obișnuită
+## Exemplu rezolvat
+Un baton cu 30 g glucide, 5 g proteine, 10 g grăsimi: 120 + 20 + 90 = 230 kcal.
+IMC pentru 70 kg și 1,75 m: 70/3,0625 ≈ 22,9.
+La copii și adolescenți IMC-ul se citește pe grafice după vârstă, nu cu limitele adulților.
+## Greșeli frecvente
+Ții diete foarte severe fără medic, mai ales în adolescență.
+Crezi că grăsimile sunt toate rele; nucile, peștele și uleiul de măsline au grăsimi bune.
+Crezi că IMC-ul arată grăsimea; un sportiv poate avea IMC mare.
+## Întrebări
+? Câte kcal dau 10 g de grăsime?
++ 90
+- 40
+- 70
+= 10 · 9.
+? IMC pentru 80 kg și 2 m este:
++ 20
+- 40
+- 25
+= 80/4.
+? Ce este metabolismul bazal?
++ energia consumată în repaus
+- energia unei alergări
+- mâncarea de dimineață
+= Inima și creierul lucrează mereu.
+? De ce nu se folosesc limitele adulților la un copil?
++ corpul se schimbă cu vârsta
+- copiii nu au greutate
+- nu există motiv
+= Se folosesc grafice pe vârste.
+? Ce dau fibrele?
++ ajută digestia și satură
+- multă energie
+- vitamina D
+= Se găsesc în legume și cereale integrale.

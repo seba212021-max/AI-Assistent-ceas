@@ -1,0 +1,183 @@
+@materie Geografie
+@clasa X
+@capitol Geografie umană și economică, completări
+# Piramida vârstelor și tranziția demografică
+@cuvinte piramida vârstelor, tranziție demografică, spor natural, îmbătrânirea populației, natalitate, mortalitate, rata de dependență, speranța de viață, calcule demografice
+## Pe scurt
+Forma piramidei vârstelor arată trecutul și viitorul unei țări. O bază lată înseamnă mulți copii, o bază îngustă înseamnă îmbătrânire. Toate țările trec, în timp, de la multe nașteri și multe decese la puține din ambele.
+## Definiții
+Natalitate: nașteri la 1000 de locuitori pe an. Mortalitate: decese la 1000 de locuitori pe an.
+Spor natural: natalitate minus mortalitate.
+Bilanț total: sporul natural plus diferența dintre cei veniți și cei plecați.
+Tranziție demografică: trecerea de la valori mari la valori mici ale natalității și mortalității.
+## Formule
+spor natural (‰) = natalitate − mortalitate
+timp de dublare (ani) ≈ 70 / creșterea anuală în %
+## Exemplu rezolvat
+O țară are 5 milioane de locuitori, 60 000 de nașteri și 45 000 de decese pe an.
+Natalitate: 60 000/5 000 = 12‰. Mortalitate: 9‰. Spor natural: 3‰, adică 15 000 de oameni pe an.
+O țară care crește cu 2% pe an se dublează în circa 35 de ani.
+## Greșeli frecvente
+Folosești % în loc de ‰.
+Uiți migrația când vorbești despre scăderea populației.
+Crezi că o mortalitate mai mare înseamnă mereu viață mai proastă; o populație în vârstă are și ea mortalitate mare.
+## Întrebări
+? Natalitate 8‰, mortalitate 13‰. Sporul natural este:
++ −5‰
+- 21‰
+- 5‰
+= Populația scade fără migrație.
+? O piramidă cu baza lată arată:
++ multe nașteri
+- multe persoane în vârstă
+- emigrare
+= Este tipică țărilor tinere.
+? O populație crește cu 1% pe an. Se dublează în circa:
++ 70 de ani
+- 10 ani
+- 100 de ani
+= 70/1.
+? Ce arată îngustarea bazei piramidei?
++ se nasc mai puțini copii
+- se nasc mai mulți copii
+- crește speranța de viață
+= Populația îmbătrânește.
+? 20 000 de nașteri la 2 milioane de locuitori înseamnă:
++ 10‰
+- 1‰
+- 100‰
+= 20 000/2 000.
+# Cele mai populate țări și orașe ale lumii
+@cuvinte cea mai populată țară, India, China, cel mai mare oraș din lume, câți oameni sunt pe Pământ, populația lumii, densitatea populației, cele mai mari țări, Rusia, suprafață
+## Pe scurt
+Pe Pământ trăiesc peste 8 miliarde de oameni. Din 2023, cea mai populată țară este India, care a depășit China. Cea mai întinsă țară este Rusia.
+## Definiții
+Densitatea populației: locuitori pe kilometru pătrat.
+Megaoraș: aglomerare urbană cu peste 10 milioane de locuitori.
+Conurbație: orașe care s-au lipit între ele.
+## Formule
+densitate = populație / suprafață
+## Exemplu rezolvat
+Ordinea după populație, cifre rotunjite: India și China, câte circa 1,4 miliarde; SUA, circa 340 de milioane; Indonezia, circa 280; Pakistan, circa 240.
+Ordinea după suprafață: Rusia 17,1 milioane km²; Canada circa 10; China și SUA circa 9,5; Brazilia 8,5.
+Densitatea României: 19 milioane / 238 400 km² ≈ 80 de locuitori pe km². A Olandei este peste 500.
+## Greșeli frecvente
+Confunzi cea mai mare țară ca suprafață cu cea mai populată.
+Compari populația unui oraș cu a zonei lui metropolitane.
+Folosești cifre vechi; populația se schimbă.
+## Întrebări
+? Care este cea mai populată țară, din 2023?
++ India
+- China
+- SUA
+= India a depășit China.
+? Care este cea mai întinsă țară?
++ Rusia
+- Canada
+- China
+= Are peste 17 milioane km².
+? O țară are 10 milioane de oameni și 100 000 km². Densitatea este:
++ 100 loc./km²
+- 10 loc./km²
+- 1000 loc./km²
+= 10 000 000/100 000.
+? Câți oameni trăiesc pe Pământ?
++ peste 8 miliarde
+- circa 1 miliard
+- circa 20 de miliarde
+= Pragul de 8 miliarde a fost trecut în 2022.
+? Ce este un megaoraș?
++ un oraș cu peste 10 milioane de oameni
+- o capitală
+- un oraș foarte vechi
+= De exemplu Tokyo sau Delhi.
+# Tipuri de agricultură și revoluția verde
+@cuvinte agricultură intensivă, extensivă, subzistență, plantație, irigații, revoluția verde, agricultură ecologică, securitate alimentară, soluri, cereale
+## Pe scurt
+Felul în care se cultivă pământul depinde de climă, sol, bani și tehnologie. În unele locuri o familie produce doar pentru ea, în altele câțiva oameni hrănesc un oraș.
+## Definiții
+Agricultură de subzistență: produce pentru familie.
+Intensivă: producție mare pe suprafață mică, cu îngrășăminte și irigații.
+Extensivă: suprafețe mari, puțină muncă pe hectar.
+Plantație: cultură mare cu un singur produs, pentru export, de exemplu cafea.
+Revoluția verde: creșterea producției din anii '60, prin soiuri noi, irigații și îngrășăminte.
+## Formule
+randament = producție / suprafață (tone pe hectar)
+## Exemplu rezolvat
+Ferma A: 500 de hectare, 2 000 de tone de grâu: 4 t/ha. Ferma B: 20 de hectare, 160 de tone: 8 t/ha.
+B este mai intensivă, deși A produce mai mult în total.
+Prețul revoluției verzi: soluri obosite, consum mare de apă, apă poluată cu îngrășăminte.
+## Greșeli frecvente
+Confunzi producția totală cu randamentul.
+Crezi că agricultura ecologică nu folosește nicio substanță; folosește unele, după reguli stricte.
+Uiți că foametea vine des din sărăcie și război, nu doar din lipsa recoltei.
+## Întrebări
+? 30 de tone de pe 5 hectare înseamnă:
++ 6 t/ha
+- 150 t/ha
+- 25 t/ha
+= 30/5.
+? O plantație de cafea este:
++ o cultură mare pentru export
+- o grădină de familie
+- o pădure naturală
+= Un singur produs pe suprafață mare.
+? Ce a adus revoluția verde?
++ recolte mai mari
+- mai puține irigații
+- întoarcerea la uneltele de lemn
+= Prin soiuri noi și îngrășăminte.
+? Agricultura de subzistență produce:
++ pentru familie
+- pentru export
+- pentru industrie
+= Rămâne puțin de vândut.
+? Ce risc are irigarea excesivă?
++ sărăturarea solului
+- înghețul
+- cutremurul
+= Apa se evaporă și lasă sărurile.
+# Energia lumii: petrol, gaze, nuclear, regenerabile
+@cuvinte surse de energie, petrol, gaze naturale, cărbune, energie nucleară, solară, eoliană, hidrocentrală, geotermală, OPEC, mix energetic, energie regenerabilă
+## Pe scurt
+Cea mai mare parte a energiei lumii vine încă din petrol, cărbune și gaze. Ele se termină și încălzesc clima. Vântul, soarele și apa cresc repede, dar depind de vreme.
+## Definiții
+Combustibili fosili: petrol, cărbune, gaze, formate în milioane de ani.
+Energie regenerabilă: se reface natural: soare, vânt, apă, căldura Pământului.
+Mix energetic: din ce surse își face o țară energia.
+OPEC: organizația țărilor exportatoare de petrol, fondată în 1960.
+## Formule
+energie (kWh) = putere (kW) · timp (h)
+## Exemplu rezolvat
+Un panou solar de 400 W, cu 4 ore de soare bun pe zi: 0,4 · 4 = 1,6 kWh pe zi, circa 48 kWh pe lună. Un frigider nou consumă cam 15-25 kWh pe lună.
+Cernavodă are două reactoare de circa 700 MW fiecare și dă aproape o cincime din electricitatea României.
+## Greșeli frecvente
+Confunzi kW (putere) cu kWh (energie).
+Crezi că energia nucleară emite mult CO₂; aproape deloc la funcționare, dar lasă deșeuri radioactive.
+Crezi că regenerabil înseamnă fără niciun efect; și barajele schimbă natura.
+## Întrebări
+? Care este sursă regenerabilă?
++ vântul
+- cărbunele
+- gazul natural
+= Se reface singur.
+? Un radiator de 2 kW merge 3 ore. Consumă:
++ 6 kWh
+- 5 kWh
+- 1,5 kWh
+= 2 · 3.
+? Unde este centrala nucleară din România?
++ Cernavodă
+- Porțile de Fier
+- Turceni
+= Porțile de Fier este hidrocentrală.
+? Ce problemă au panourile solare?
++ nu produc noaptea
+- consumă petrol
+- fac zgomot
+= De aceea este nevoie de stocare.
+? Ce este OPEC?
++ o organizație a exportatorilor de petrol
+- o centrală
+- un munte
+= Influențează prețul petrolului.

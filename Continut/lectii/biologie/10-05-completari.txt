@@ -1,0 +1,180 @@
+@materie Biologie
+@clasa X
+@capitol Funcțiile viețuitoarelor, completări
+# Digestia la animale: de la hidră la rumegătoare
+@cuvinte digestie animale, intracelulară, extracelulară, rumegătoare, stomac cu patru camere, ierbivore, carnivore, păsări, pipotă, intestin lung, dentiție
+## Pe scurt
+Animalele simple digeră hrana în celule, cele complexe într-un tub digestiv. Forma dinților și lungimea intestinului arată ce mănâncă animalul.
+## Definiții
+Digestie intracelulară: în interiorul celulei, ca la bureți.
+Digestie extracelulară: într-o cavitate sau într-un tub.
+Rumegătoare: animale care aduc hrana înapoi în gură și o mestecă din nou, de exemplu vaca și oaia.
+Pipotă: stomacul musculos al păsărilor, care macină semințele.
+## Formule
+Stomacul rumegătoarelor: ierbar → ciur → foios → cheag
+Ierbivor: intestin lung, măsele late. Carnivor: intestin scurt, canini puternici
+## Exemplu rezolvat
+De ce poate vaca să mănânce iarbă și omul nu? Celuloza se desface doar cu enzime făcute de microbi. În ierbarul vacii trăiesc miliarde de microbi care o digeră. Cheagul este stomacul adevărat, cu acid.
+Omul nu are acești microbi în stomac; celuloza trece mai departe ca fibră și ajută tranzitul.
+## Greșeli frecvente
+Spui că vaca are patru stomacuri; are unul cu patru camere.
+Crezi că păsările mestecă; nu au dinți.
+Spui că fibrele sunt inutile omului.
+## Întrebări
+? Care cameră a stomacului vacii are acid?
++ cheagul
+- ierbarul
+- foiosul
+= Este stomacul glandular.
+? Cine digeră celuloza la rumegătoare?
++ microbii din stomac
+- saliva
+- dinții
+= Este o relație de ajutor reciproc.
+? Un intestin foarte lung arată un animal:
++ ierbivor
+- carnivor
+- parazit
+= Plantele se digeră mai greu.
+? Ce rol are pipota?
++ macină hrana
+- produce ouă
+- depozitează aer
+= Păsările înghit și pietricele.
+? Ce fel de digestie au bureții?
++ intracelulară
+- extracelulară
+- nu se hrănesc
+= Nu au tub digestiv.
+# Respirația la animale: branhii, trahei, plămâni
+@cuvinte respirație, branhii, trahei, respirație prin piele, plămâni, saci aerieni, pești, insecte, păsări, schimb de gaze
+## Pe scurt
+Toate animalele au nevoie de oxigen, dar îl iau în feluri diferite. Râma prin piele, peștele prin branhii, insecta prin tuburi subțiri, omul prin plămâni. Suprafața de schimb este mereu umedă, subțire și mare.
+## Definiții
+Branhii: lame subțiri cu sânge, care iau oxigenul din apă.
+Trahei: tuburi care duc aerul direct la celulele insectelor.
+Saci aerieni: la păsări, rezerve prin care aerul trece de două ori prin plămâni.
+Alveole: săculeți din plămânii mamiferelor.
+## Formule
+Gazele trec de unde sunt mai multe spre unde sunt mai puține (difuzie)
+## Exemplu rezolvat
+De ce moare peștele pe uscat, deși aerul are mai mult oxigen decât apa? Lamele branhiilor se lipesc între ele și se usucă. Suprafața de schimb scade mult și oxigenul nu mai intră.
+De ce nu există insecte uriașe? Oxigenul ajunge prin trahei doar la distanțe mici.
+## Greșeli frecvente
+Confunzi respirația (celulară) cu ventilația (mișcarea aerului).
+Crezi că balena respiră prin branhii; are plămâni și iese la suprafață.
+Crezi că insectele au plămâni.
+## Întrebări
+? Prin ce respiră peștii?
++ branhii
+- trahei
+- piele, mereu
+= Apa trece peste ele.
+? Prin ce respiră delfinul?
++ plămâni
+- branhii
+- piele
+= Este mamifer.
+? Ce respiră prin trahei?
++ lăcusta
+- broasca
+- rechinul
+= Insectele au trahei.
+? De ce trebuie să fie umedă pielea râmei?
++ gazele trec dizolvate în apă
+- ca să alunece
+- ca să nu îi fie cald
+= Uscată, râma se sufocă.
+? Ce avantaj dau sacii aerieni?
++ păsările primesc oxigen și la inspir, și la expir
+- le fac mai grele
+- produc sunet doar
+= Zborul cere multă energie.
+# Circulația la animale: inimi cu două, trei, patru camere
+@cuvinte circulație animale, inimă, două camere, trei camere, patru camere, circulație simplă, circulație dublă, pești, amfibieni, reptile, temperatură constantă
+## Pe scurt
+Inima peștilor are două camere, a broaștelor trei, iar a păsărilor și mamiferelor patru. Cu cât sângele cu oxigen se amestecă mai puțin cu cel fără, cu atât animalul are mai multă energie.
+## Definiții
+Circulație simplă: sângele trece o dată prin inimă la un ciclu (pești).
+Circulație dublă: trece de două ori, o dată spre plămâni și o dată spre corp.
+Circulație deschisă: sângele iese din vase și scaldă organele, ca la insecte.
+Homeoterm: cu temperatura corpului constantă.
+## Formule
+Pești: 1 atriu + 1 ventricul. Amfibieni: 2 atrii + 1 ventricul. Păsări, mamifere: 2 atrii + 2 ventricule
+Reptile: 2 atrii + 1 ventricul împărțit incomplet; crocodilul are 4 camere
+## Exemplu rezolvat
+De ce poate alerga un câine mult timp, iar o șopârlă nu? Câinele are patru camere, deci mușchii primesc sânge doar cu oxigen mult. La șopârlă o parte se amestecă. În plus, câinele își ține singur temperatura, iar șopârla depinde de soare.
+## Greșeli frecvente
+Crezi că toate reptilele au inima cu patru camere.
+Confunzi atriul (primește sânge) cu ventriculul (împinge sânge).
+Spui „cu sânge rece”; temperatura lor variază odată cu mediul.
+## Întrebări
+? Câte camere are inima unui pește?
++ 2
+- 3
+- 4
+= Un atriu și un ventricul.
+? Ce animale au circulație dublă și completă?
++ păsările și mamiferele
+- peștii
+- insectele
+= Patru camere, sânge neamestecat.
+? Câte camere are inima broaștei?
++ 3
+- 2
+- 4
+= Două atrii și un ventricul.
+? Ce este circulația deschisă?
++ sângele iese din vase
+- inima este deschisă
+- sângele iese prin piele
+= Apare la insecte.
+? Ce avantaj au homeotermele?
++ sunt active și la frig
+- mănâncă mai puțin
+- nu au nevoie de oxigen
+= Dar consumă mai multă energie.
+# Sensibilitatea la animale: ochi, urechi, antene
+@cuvinte simțuri la animale, ochi compus, linie laterală, ecolocație, lilieci, miros, antene, vedere de noapte, infraroșu, șarpe
+## Pe scurt
+Fiecare animal simte lumea altfel. Liliacul se orientează cu sunete, peștele simte mișcarea apei, albina vede ultraviolete. Simțurile sunt potrivite cu viața fiecăruia.
+## Definiții
+Ochi compus: format din mii de ochișori, la insecte; bun la mișcare.
+Linie laterală: organ al peștilor care simte vibrațiile apei.
+Ecolocație: trimiți un sunet și asculți ecoul.
+Ultrasunet: sunet peste 20 000 Hz, pe care omul nu îl aude.
+## Formule
+distanța = viteza sunetului · timpul ecoului / 2
+## Exemplu rezolvat
+Un liliac trimite un sunet și aude ecoul după 0,02 s. Distanța: 340 · 0,02/2 = 3,4 m.
+De ce vede pisica mai bine noaptea? Pupila se deschide mult, retina are multe celule pentru lumină slabă, iar un strat din spatele retinei reflectă lumina. De aceea îi strălucesc ochii.
+## Greșeli frecvente
+Crezi că liliecii sunt orbi; văd, dar se bazează pe ecou.
+Crezi că taurul se înfurie de roșu; îl stârnește mișcarea.
+Uiți să împarți la 2 drumul dus-întors.
+## Întrebări
+? Ce simte linia laterală a peștilor?
++ mișcarea apei
+- culorile
+- mirosul
+= Îi ajută să înoate în grup.
+? Cum găsește liliacul prada pe întuneric?
++ prin ecolocație
+- prin lumină
+- prin gust
+= Ascultă ecoul.
+? Ecoul vine după 0,1 s în aer. Distanța este:
++ 17 m
+- 34 m
+- 340 m
+= 340 · 0,1/2.
+? La ce este bun ochiul compus?
++ la observarea mișcării
+- la citit
+- la vederea departe
+= De aceea prinzi greu o muscă.
+? De ce reacționează taurul la pânză?
++ se mișcă
+- este roșie
+- miroase
+= Taurul nu deosebește bine roșul.
