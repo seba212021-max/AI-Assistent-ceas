@@ -1,0 +1,236 @@
+@materie Limba și literatura română
+@clasa X
+@capitol Genul epic, liric și dramatic: recunoaștere
+# Povestirea, nuvela și romanul: cum le deosebești
+@cuvinte povestire, nuvelă, roman, schiță, specii epice, diferențe, număr de personaje, întindere, conflict, povestire în ramă
+## Pe scurt
+Toate sunt texte epice: cineva povestește ceva. Diferă prin întindere, numărul de personaje și de planuri și prin ce contează mai mult: întâmplarea, personajul sau o lume întreagă.
+## Definiții
+Schiță: un singur episod, puține personaje, text scurt.
+Povestire: contează întâmplarea și cel care o spune; un singur fir narativ.
+Nuvelă: personaj puternic, conflict concentrat, întindere medie.
+Roman: multe personaje, mai multe planuri, întindere mare.
+Povestire în ramă: o povestire cuprinde alte povestiri, ca în „Hanu Ancuței”.
+## Formule
+Întindere: schiță < povestire ≈ nuvelă < roman
+Accent: povestire → întâmplare; nuvelă → personaj; roman → lumea
+## Exemplu rezolvat
+Ce specie este un text de 60 de pagini, cu un singur conflict, în care un cârciumar se îmbogățește și își distruge familia? Conflict concentrat, personaj urmărit în schimbare, întindere medie: nuvelă. Așa este „Moara cu noroc” de Slavici.
+## Greșeli frecvente
+Hotărăști doar după numărul de pagini.
+Spui „roman” la orice carte.
+Confunzi subiectul (ce se întâmplă) cu tema (despre ce este).
+## Întrebări
+? Ce contează cel mai mult în povestire?
++ întâmplarea și felul în care este spusă
+- descrierea naturii
+- numărul de personaje
+= Povestitorul este foarte prezent.
+? Ce specie are mai multe planuri narative?
++ romanul
+- schița
+- fabula
+= Are loc pentru mai multe povești.
+? „Hanu Ancuței” este:
++ o povestire în ramă
+- o nuvelă istorică
+- o comedie
+= Drumeții spun pe rând povești la han.
+? Câte episoade are de obicei o schiță?
++ unul
+- zece
+- trei, mereu
+= Prinde un singur moment.
+? În nuvelă, accentul cade pe:
++ personaj și conflict
+- descriere
+- versificație
+= De aceea personajul este bine conturat.
+# Realism, romantism, clasicism: trăsături pe înțeles
+@cuvinte realism, romantism, clasicism, trăsături, curente literare, personaje tipice, personaje excepționale, echilibru, antiteză, verosimil, clasa 10
+## Pe scurt
+Clasicismul caută ordine și măsură. Romantismul caută emoție, eroi neobișnuiți și contraste. Realismul arată viața așa cum este, cu oameni obișnuiți și cauze sociale.
+## Definiții
+Verosimil: care pare adevărat, chiar dacă este inventat.
+Personaj tipic: reprezintă o categorie, de exemplu avarul sau parvenitul.
+Antiteză: opoziție puternică, de exemplu înger și demon.
+## Formule
+Clasicism: secolele XVII-XVIII; rațiune, reguli, caractere
+Romantism: sfârșitul secolului XVIII și secolul XIX; sentiment, natură, istorie, vis
+Realism: secolul XIX; observație, bani, societate, narator obiectiv
+## Exemplu rezolvat
+Aceeași situație, trei feluri. Un om sărac vrea bani.
+Clasic: este „avarul”, un caracter fix, de care râdem.
+Romantic: este un haiduc nobil, într-o noapte cu furtună.
+Realist: este un cârciumar cu datorii, iar autorul arată pas cu pas cum îl schimbă banii.
+## Greșeli frecvente
+Crezi că „realist” înseamnă „întâmplat cu adevărat”.
+Crezi că „romantic” înseamnă doar poveste de dragoste.
+Uiți că un text poate amesteca trăsături; „Alexandru Lăpușneanul” are și romantism, și clasicism.
+## Întrebări
+? Ce curent folosește naratorul obiectiv și detaliul social?
++ realismul
+- romantismul
+- clasicismul
+= Arată viața obișnuită.
+? Eroi excepționali în situații excepționale apar în:
++ romantism
+- clasicism
+- realism
+= De exemplu geniul sau haiducul.
+? Ce înseamnă verosimil?
++ care pare adevărat
+- care este adevărat
+- care este fantastic
+= Este o regulă a realismului.
+? Regula, măsura și echilibrul aparțin:
++ clasicismului
+- romantismului
+- simbolismului
+= Modelul este Antichitatea.
+? „Înger și demon” este o:
++ antiteză
+- comparație
+- repetiție
+= Este figura preferată a romanticilor.
+# Comedia și tipurile de comic
+@cuvinte comedie, comic de situație, comic de limbaj, comic de nume, comic de caracter, comic de moravuri, Caragiale, satiră, ironie, O noapte furtunoasă
+## Pe scurt
+Comedia ne face să râdem de defecte omenești și se termină de obicei bine. Comicul poate veni din situație, din felul de a vorbi, din nume, din caracter sau din obiceiurile unei societăți.
+## Definiții
+Comic de situație: încurcături, coincidențe, confuzii.
+Comic de limbaj: greșeli de vorbire, ticuri, cuvinte stâlcite.
+Comic de nume: numele sugerează defectul.
+Comic de caracter: o trăsătură exagerată, de exemplu lăudăroșenia.
+Comic de moravuri: obiceiuri rele ale societății, de exemplu corupția.
+## Formule
+Comedia = conflict ușor + contrast între ce este și ce pare + final împăcat
+## Exemplu rezolvat
+În „O scrisoare pierdută”:
+Situație: scrisoarea trece din mână în mână. Limbaj: cuvinte stâlcite de Pristanda și nonsensuri în discursuri. Nume: Cațavencu trimite la „cață”, adică om gălăgios. Caracter: Dandanache, uituc și totuși șantajist mai priceput decât toți. Moravuri: alegeri aranjate.
+## Greșeli frecvente
+Confunzi ironia autorului cu veselia personajelor; ele nu știu că sunt ridicole.
+Numești tipul de comic fără exemplu.
+Crezi că o comedie nu are idei serioase.
+## Întrebări
+? Cuvintele pronunțate greșit produc:
++ comic de limbaj
+- comic de nume
+- comic de situație
+= Arată lipsa de cultură a personajului.
+? Ce este comicul de moravuri?
++ râsul de obiceiurile rele ale societății
+- râsul de haine
+- râsul de întâmplări
+= De exemplu mita.
+? O scrisoare care ajunge mereu la altcineva produce:
++ comic de situație
+- comic de nume
+- comic de caracter
+= Încurcătura face acțiunea.
+? Cum se termină de obicei o comedie?
++ cu împăcare
+- cu moartea eroului
+- fără final
+= Finalul tragic ține de tragedie sau dramă.
+? Ce urmărește satira?
++ să critice prin râs
+- să descrie natura
+- să povestească istoria
+= Râsul corectează.
+# Comunicarea: funcții, situație, stiluri
+@cuvinte comunicare, emițător, receptor, mesaj, cod, canal, context, funcțiile comunicării, registre stilistice, stil colocvial, stil științific, stil administrativ
+## Pe scurt
+Orice comunicare are cineva care transmite, cineva care primește, un mesaj, un cod și un canal. După scop, mesajul poate informa, convinge, exprima o emoție sau păstra legătura. Stilul se alege după situație.
+## Definiții
+Emițător: cel care transmite. Receptor: cel care primește.
+Cod: limba sau semnele folosite. Canal: aerul, telefonul, hârtia.
+Context: situația în care are loc comunicarea.
+Registru colocvial: vorbirea de zi cu zi.
+## Formule
+Funcții: emotivă (emițător), conativă (receptor), referențială (context), poetică (mesaj), fatică (canal), metalingvistică (cod)
+## Exemplu rezolvat
+„Alo, mă auzi?” verifică legătura: funcția fatică.
+„Închide ușa!” cere ceva receptorului: funcția conativă.
+„Ce frumos e!” arată emoția: funcția emotivă.
+„Apa fierbe la 100 °C.” dă o informație: funcția referențială.
+„Ce înseamnă «elocvent»?” vorbește despre limbă: funcția metalingvistică.
+## Greșeli frecvente
+Folosești stilul de mesaj pe telefon într-o cerere.
+Confunzi codul cu canalul.
+Crezi că un mesaj are o singură funcție; de obicei una domină.
+## Întrebări
+? „Alo, mai ești acolo?” are funcția:
++ fatică
+- poetică
+- referențială
+= Verifică dacă legătura merge.
+? Limba română într-o conversație este:
++ codul
+- canalul
+- receptorul
+= Ambii trebuie să o știe.
+? Ce stil folosești într-o cerere?
++ administrativ
+- colocvial
+- beletristic
+= Are formule fixe.
+? „Taci!” pune accentul pe:
++ receptor
+- emițător
+- canal
+= Funcția conativă.
+? Ce funcție domină într-o poezie?
++ poetică
+- fatică
+- metalingvistică
+= Contează felul în care este spus mesajul.
+# Norme ale limbii: acord, cacofonie, pleonasm, forme recomandate
+@cuvinte acordul cu subiectul, cacofonie, pleonasm, tautologie, dezacord, hipercorectitudine, DOOM, forme corecte, conjuncția decât și doar, fi sau fii, exprimare corectă
+## Pe scurt
+Cele mai multe greșeli de exprimare se grupează în câteva familii: dezacord, repetarea aceleiași idei, cuvinte folosite cu sens greșit. Dacă înveți familia, recunoști greșeala oriunde.
+## Definiții
+Dezacord: verbul nu se potrivește cu subiectul la număr sau persoană.
+Pleonasm: spui de două ori aceeași idee: „coborâți jos”.
+Cacofonie: alăturare neplăcută de sunete: „ca ca…”. Nu se repară cu „și” sau „virgulă”, ci prin reformulare.
+DOOM: dicționarul ortografic, ortoepic și morfologic, norma oficială; ediția a treia este din 2021.
+## Formule
+„decât” după negație: „nu am decât 5 lei”; „doar” fără negație: „am doar 5 lei”
+„fii” la imperativ afirmativ: „fii atent!”; „fi” după infinitiv, viitor și imperativ negativ: „a fi”, „va fi”, „nu fi trist!”
+„ar fi fost”, „să fii tu”, „să fie el”
+## Exemplu rezolvat
+Repară: „Majoritatea elevilor a venit decât la primele ore.”
+„Decât” fără negație este greșit: „doar la primele ore”.
+„Majoritatea elevilor au venit” este acordul după înțeles, acceptat; „a venit” este acordul gramatical, tot corect. Alege unul și păstrează-l.
+Rezultat: „Majoritatea elevilor au venit doar la primele ore.”
+## Greșeli frecvente
+„Vroiam”: corect „voiam” sau „vream”.
+„Trebuiesc făcute”: corect „trebuie făcute”.
+„Cel mai optim”: corect „optim”, care înseamnă deja cel mai bun.
+„Mi-ar place”: corect „mi-ar plăcea”.
+## Întrebări
+? Care formă este corectă?
++ nu fi supărat
+- nu fii supărat
+- nu fiii supărat
+= Imperativul negativ folosește infinitivul.
+? „A urcat sus” este:
++ pleonasm
+- cacofonie
+- dezacord
+= „A urca” înseamnă deja în sus.
+? Alege varianta corectă:
++ am doar o soră
+- am decât o soră
+- nu am doar decât o soră
+= „Decât” cere verb negativ.
+? „Trebuiesc rezolvate” se corectează:
++ trebuie rezolvate
+- trebuiește rezolvate
+- trebuiau rezolvat
+= Verbul rămâne la persoana a III-a singular.
+? Cum repari o cacofonie?
++ reformulezi
+- adaugi cuvântul „virgulă”
+- ridici tonul
+= Schimbi ordinea sau un cuvânt.

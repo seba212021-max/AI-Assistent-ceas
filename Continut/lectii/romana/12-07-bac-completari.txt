@@ -1,0 +1,421 @@
+@materie Limba și literatura română
+@clasa XII
+@capitol Bacalaureat: subiecte și metode
+# Subiectul I la Bac: înțelegerea textului și textul argumentativ
+@cuvinte subiectul I bac română, text la prima vedere, cerințe, text argumentativ de 150 de cuvinte, opinie, argumente, conectori, cum scriu argumentarea, punctaj
+## Pe scurt
+Subiectul I are două părți. Partea A cere răspunsuri scurte despre un text nonliterar. Partea B cere un text argumentativ de minimum 150 de cuvinte despre o temă din viața obișnuită, legată de textul dat.
+## Definiții
+Opinie: ce crezi tu, spus clar în prima frază.
+Argument: motivul pentru care crezi asta.
+Exemplu: o situație din text sau din experiența ta care susține argumentul.
+Conectori: cuvinte care leagă ideile: în primul rând, de exemplu, prin urmare.
+## Formule
+Structura: opinie → argument 1 + exemplu din text → argument 2 + exemplu din experiență → concluzie
+Punctaj: partea A, 30 de puncte; partea B, 20 de puncte
+## Exemplu rezolvat
+Tema: „Este util să înveți din greșeli?”
+Consider că greșelile sunt utile atunci când le analizăm. În primul rând, ele arată exact ce nu știm. În textul dat, autorul povestește cum un eșec l-a făcut să își schimbe metoda. În al doilea rând, greșelile ne învață răbdarea: eu am înțeles fracțiile abia după un test ratat, când am refăcut fiecare pas. Prin urmare, greșeala devine câștig dacă o privim atent.
+Restul până la 150 de cuvinte vine din dezvoltarea exemplelor.
+## Greșeli frecvente
+Scrii sub 150 de cuvinte și pierzi puncte.
+Copiezi fraze întregi din text la partea A în loc să răspunzi.
+Scrii „părerea mea personală”; „părerea mea” ajunge.
+Uiți exemplul din text, deși cerința îl cere.
+## Întrebări
+? Câte cuvinte trebuie să aibă cel puțin textul argumentativ?
++ 150
+- 50
+- 400
+= 400 este minimul la eseul de la subiectul al III-lea.
+? Cu ce începe un text argumentativ?
++ cu opinia ta
+- cu concluzia
+- cu un citat lung
+= Cititorul trebuie să știe de la început poziția ta.
+? Ce rol are „prin urmare”?
++ introduce concluzia
+- introduce un exemplu
+- arată opoziția
+= Este un conector de consecință.
+? Cum răspunzi la partea A?
++ scurt, în enunțuri complete
+- cu un singur cuvânt, mereu
+- copiind textul
+= Se cere formularea în enunț.
+? Ce formulare este greșită?
++ părerea mea personală
+- consider că
+- în opinia mea
+= „Personală” repetă ideea din „mea”.
+# Subiectul al II-lea la Bac: comentarea unui text literar
+@cuvinte subiectul II bac română, comentariu, perspectiva narativă, 50 de cuvinte, semnificația, notațiile autorului, idee poetică, mijloace artistice, text dramatic, bac
+## Pe scurt
+Primești un fragment și o singură cerință: un text de minimum 50 de cuvinte. Poate fi despre perspectiva narativă, despre o idee poetică sau despre rolul notațiilor autorului. Răspunzi la obiect, cu exemple din fragment.
+## Definiții
+Perspectivă narativă: din ce unghi se povestește: la persoana a III-a, obiectiv, sau la persoana I, subiectiv.
+Notațiile autorului (didascalii): indicațiile din paranteze dintr-un text dramatic.
+Idee poetică: gândul central al unei poezii, legat de mijloacele artistice.
+## Formule
+Proză: tipul naratorului + persoana + 2 dovezi din text + efectul
+Dramă: 2 notații citate + ce arată despre personaj, ton sau decor
+Poezie: ideea + 2 figuri de stil citate și explicate
+## Exemplu rezolvat
+Fragment inventat: „Ion se uită pe geam. Nu știa că tatăl lui venea deja pe drum.”
+Răspuns: Perspectiva este obiectivă. Naratorul povestește la persoana a III-a („se uită”, „nu știa”) și este omniscient, pentru că știe mai mult decât personajul: cititorul află că tatăl vine, dar Ion nu. Astfel se creează tensiune, iar naratorul rămâne detașat, fără să își spună părerea.
+## Greșeli frecvente
+Povestești fragmentul în loc să îl comentezi.
+Numești figura de stil, dar nu explici ce efect are.
+Confunzi autorul cu naratorul.
+Scrii despre toată opera; se cere doar fragmentul.
+## Întrebări
+? Câte cuvinte se cer cel puțin?
++ 50
+- 150
+- 400
+= Este un comentariu scurt.
+? Verbele la persoana I arată, de obicei, o perspectivă:
++ subiectivă
+- obiectivă
+- omniscientă
+= Naratorul participă la întâmplări.
+? Ce sunt notațiile autorului?
++ indicațiile din paranteze într-o piesă
+- notele de subsol
+- titlurile capitolelor
+= Spun cum se joacă scena.
+? Ce adaugi după ce numești o metaforă?
++ efectul ei în text
+- biografia autorului
+- o altă metaforă din altă operă
+= Comentariul explică.
+? Naratorul știe ce gândesc toate personajele. El este:
++ omniscient
+- martor
+- personaj
+= „Omni” înseamnă tot.
+# Eseul despre tema și viziunea despre lume într-o poezie
+@cuvinte eseu poezie bac, tema și viziunea despre lume, text poetic, curent literar, secvențe, imagini artistice, cum scriu eseul la poezie, 400 de cuvinte
+## Pe scurt
+Eseul despre o poezie urmează trei repere: încadrarea într-un curent sau o perioadă, tema cu două imagini ori idei poetice și două elemente de compoziție și limbaj. Viziunea despre lume înseamnă felul în care poetul înțelege viața, iubirea, timpul sau creația.
+## Definiții
+Tema: despre ce este poezia, în câteva cuvinte.
+Viziune despre lume: atitudinea poetului față de temă.
+Element de compoziție: titlu, incipit, final, secvențe, relații de opoziție.
+Element de limbaj: figuri de stil, câmpuri semantice, versificație.
+## Formule
+Introducere: autor, volum, curent (4-5 rânduri)
+Cuprins: 2 trăsături ale curentului → temă + 2 imagini → 2 elemente de compoziție
+Încheiere: viziunea, în 2-3 rânduri
+## Exemplu rezolvat
+Plan pentru „Plumb” de George Bacovia:
+Încadrare: simbolism, volumul „Plumb”, 1916. Trăsături: simbolul (plumbul) și muzicalitatea prin repetiție.
+Tema: singurătatea și moartea. Imagini: cavoul din prima strofă, care arată lumea închisă; iubirea întoarsă din a doua strofă, care arată sentimentul pierdut.
+Compoziție: titlul, repetat de șase ori; simetria celor două strofe.
+Viziunea: lumea este un spațiu închis, apăsător, fără scăpare.
+## Greșeli frecvente
+Spui „tema este tristețea” și te oprești; explică de unde se vede.
+Înșiri figuri de stil fără legătură cu tema.
+Amesteci viziunea poetului cu biografia lui.
+Scrii sub 400 de cuvinte.
+## Întrebări
+? Ce înseamnă viziunea despre lume?
++ felul în care poetul înțelege tema
+- locul unde a călătorit poetul
+- numărul de strofe
+= Este atitudinea care reiese din text.
+? Câte trăsături ale curentului se cer de obicei?
++ două
+- una
+- cinci
+= Fiecare cu exemplu din text.
+? Ce este incipitul?
++ începutul textului
+- finalul
+- titlul volumului
+= El deschide tema.
+? Care este un element de compoziție?
++ simetria strofelor
+- epitetul
+- anul apariției
+= Epitetul ține de limbaj.
+? Cum legi o figură de stil de eseu?
++ arăți ce spune despre temă
+- o numești doar
+- o lași pentru final
+= Exemplul fără explicație aduce puține puncte.
+# Eseul despre un text narativ: temă, personaj, relația dintre două personaje
+@cuvinte eseu roman bac, particularități de construcție a personajului, relația dintre două personaje, eseu nuvelă, scene semnificative, conflict, 400 de cuvinte, statut social psihologic moral
+## Pe scurt
+La proză poți primi trei feluri de cerințe: tema și viziunea, construcția unui personaj sau relația dintre două personaje. Toate cer două scene semnificative și elemente precum conflictul, naratorul și modul de caracterizare.
+## Definiții
+Statut: poziția socială, felul psihologic și calitățile morale ale personajului.
+Caracterizare directă: făcută prin cuvintele naratorului, ale altora sau ale personajului însuși.
+Caracterizare indirectă: din fapte, limbaj, gesturi, relații.
+Scenă semnificativă: un episod care arată trăsătura, nu orice întâmplare.
+## Formule
+Personaj: statut → trăsătură principală + 2 scene → 2 elemente (conflict, modalități, limbaj) → concluzie
+Relație: statutul fiecăruia → ce îi leagă și ce îi desparte + 2 scene → cum se schimbă relația
+## Exemplu rezolvat
+Plan: relația Ion - Ana, din romanul „Ion” de Liviu Rebreanu.
+Statut: el, țăran sărac și mândru; ea, fata unui om bogat.
+Ce îi leagă: pământul, nu iubirea. Scena 1: hora de duminică, unde Ion o alege pe Ana deși o place pe Florica. Scena 2: după nuntă, Ion o respinge, iar Ana ajunge să se sinucidă.
+Conflict: între glasul pământului și glasul iubirii.
+Concluzie: relația arată o lume în care averea hotărăște vieți.
+## Greșeli frecvente
+Povestești romanul în loc să analizezi.
+Spui trăsătura fără scena care o dovedește.
+Vorbești despre un singur personaj când se cere relația.
+Confunzi numele naratorului cu al autorului.
+## Întrebări
+? Ce este caracterizarea indirectă?
++ trăsăturile reies din fapte și vorbe
+- naratorul spune trăsătura
+- personajul se descrie singur
+= Cititorul trage concluzia.
+? Câte scene semnificative se cer de obicei?
++ două
+- una
+- toate
+= Alege scene care dovedesc ideea.
+? Ce cuprinde statutul unui personaj?
++ latura socială, psihologică și morală
+- vârsta și înălțimea
+- doar meseria
+= Se dă la începutul analizei.
+? Cerința este relația dintre două personaje. Ce urmărești?
++ cum se schimbă legătura dintre ele
+- doar viața unuia
+- descrierea naturii
+= Relația are evoluție.
+? Care este diferența dintre a povesti și a analiza?
++ analiza explică ce arată întâmplarea
+- nu este nicio diferență
+- povestirea este mai scurtă
+= După fiecare scenă spui ce dovedește.
+@capitol Poezia interbelică și postbelică, completări
+# Vasile Voiculescu și poezia religioasă: „În grădina Ghetsemani”
+@cuvinte Voiculescu, În grădina Ghetsemani, tradiționalism, poezie religioasă, Isus, paharul, dublă natură, om și Dumnezeu, Pârgă
+## Pe scurt
+Poezia, din volumul „Pârgă” (1921), pornește de la noaptea dinaintea răstignirii. Isus se roagă în grădină și respinge paharul suferinței. Voiculescu arată lupta dintre partea omenească, speriată de durere, și cea divină, care acceptă sacrificiul.
+## Definiții
+Tradiționalism: curent interbelic care pune accent pe sat, religie și trecut.
+Motivul paharului: suferința care trebuie acceptată.
+Dublă natură: Isus este și om, și Dumnezeu.
+## Formule
+Elemente de analiză: titlul (locul biblic), cele patru strofe, opoziția om - divinitate, verbele de luptă și respingere, natura care participă la suferință
+## Exemplu rezolvat
+Cum legi textul de curent: tema este luată din Evanghelii, deci din tradiția religioasă. Poetul nu repetă povestea, ci insistă pe zbaterea omului: sudoarea, refuzul, setea.
+Tema: suferința și acceptarea ei. Imagine 1: mâna care respinge cupa arată frica omenească. Imagine 2: măslinii frământați de vânt arată că natura simte drama.
+Viziunea: sacrificiul are valoare tocmai pentru că este greu.
+## Greșeli frecvente
+Spui că poezia este doar o rugăciune; este un poem dramatic.
+Uiți să explici simbolul paharului.
+Îl pui pe Voiculescu la simbolism.
+## Întrebări
+? Ce simbolizează paharul?
++ suferința
+- sărbătoarea
+- setea de apă
+= Expresia vine din Evanghelii.
+? Din ce curent face parte poezia?
++ tradiționalism
+- simbolism
+- postmodernism
+= Tema este religioasă.
+? În ce volum a apărut?
++ „Pârgă”
+- „Plumb”
+- „Poemele luminii”
+= „Plumb” este de Bacovia, „Poemele luminii” de Blaga.
+? Care este conflictul interior?
++ între frica omului și voința divină
+- între doi prieteni
+- între sat și oraș
+= De aici tensiunea poeziei.
+? Ce meserie a avut și Vasile Voiculescu?
++ medic
+- avocat
+- arhitect
+= A fost medic și scriitor.
+# Ion Pillat: „Aci sosi pe vremuri”
+@cuvinte Ion Pillat, Aci sosi pe vremuri, Florica, tradiționalism, casa amintirii, bunici, berlina, timp, Pe Argeș în sus, iubire peste generații
+## Pe scurt
+Poetul revine la casa bunicilor și vede cum povestea lor de iubire se repetă cu a lui. Cu ani în urmă, bunica sosea cu berlina; acum sosește iubita lui. Oamenii trec, casa și sentimentul rămân.
+## Definiții
+Casa amintirii: loc care păstrează trecutul familiei.
+Berlină: trăsură mare, închisă, trasă de cai.
+Timp ciclic: timp în care aceleași întâmplări se repetă la generații diferite.
+## Formule
+Compoziție: trecut (bunicii) → meditație → prezent (poetul și iubita), în paralel
+Volum: „Pe Argeș în sus”, 1923; distihuri, adică strofe de două versuri
+## Exemplu rezolvat
+Paralela care susține ideea: bunicul îi citea bunicii poeți romantici, precum Lamartine; nepotul îi spune iubitei poezie simbolistă, de Francis Jammes. Gesturile sunt aceleași, doar lecturile se schimbă odată cu vremea.
+Tema: trecerea timpului și iubirea. Viziunea: individul trece, dar continuă o poveste mai veche decât el.
+## Greșeli frecvente
+Crezi că este doar o poezie de dragoste; tema timpului este la fel de importantă.
+Confunzi bunica cu iubita, pentru că scenele sunt construite la fel.
+Uiți elementul tradiționalist: casa de la țară și strămoșii.
+## Întrebări
+? Ce leagă cele două povești de iubire?
++ se petrec în același loc, la fel, în alt timp
+- au aceiași oameni
+- se petrec la oraș
+= Este un timp ciclic.
+? Ce este un distih?
++ o strofă de două versuri
+- o strofă de patru versuri
+- un vers singur
+= Poezia este scrisă mai ales în distihuri.
+? Cu ce sosea bunica?
++ cu berlina
+- cu trenul
+- călare
+= Detaliul fixează epoca.
+? Curentul literar este:
++ tradiționalismul
+- futurismul
+- simbolismul
+= Se vede din temă și din spațiul rural.
+? Care este ideea principală?
++ oamenii trec, iubirea și locul rămân
+- trecutul trebuie uitat
+- orașul este mai bun
+= Nepotul repetă gesturile bunicului.
+# Ana Blandiana, Mircea Cărtărescu și poezia după 1960
+@cuvinte neomodernism, postmodernism, Ana Blandiana, Mircea Cărtărescu, generația 60, optzecism, Levantul, Adrian Păunescu, Marin Sorescu, poezie contemporană
+## Pe scurt
+În anii '60, după o perioadă de literatură controlată politic, poezia redevine personală și profundă: este neomodernismul. În anii '80 apare postmodernismul, care aduce în poezie strada, blocul, ironia și jocul cu textele vechi.
+## Definiții
+Neomodernism: întoarcere la poezia interbelică, cu metafore abstracte; poeți: Nichita Stănescu, Marin Sorescu, Ana Blandiana.
+Optzecism: generația din anii '80; poeți: Mircea Cărtărescu, Florin Iaru, Traian T. Coșovei.
+Postmodernism: curent care amestecă stiluri, folosește ironia și citatul.
+Intertextualitate: un text trimite la alte texte.
+## Formule
+Neomodernism: metaforă, întrebări despre existență, joc al ideilor
+Postmodernism: limbaj de zi cu zi, umor, parodie, obiecte banale
+## Exemplu rezolvat
+Cum deosebești cele două curente, pe un subiect comun, iubirea:
+Neomodernist: iubirea este o forță care schimbă ființa, spusă prin metafore neașteptate, ca în „Leoaică tânără, iubirea”.
+Postmodernist: iubirea apare lângă tramvai, chiuvetă sau televizor, pe un ton glumeț, care ascunde emoție.
+„Levantul” de Cărtărescu (1990) este o epopee care reia, în glumă și cu admirație, toată istoria poeziei românești.
+## Greșeli frecvente
+Pui orice poet de după război la postmodernism.
+Crezi că ironia înseamnă lipsă de emoție.
+Confunzi neomodernismul cu modernismul interbelic.
+## Întrebări
+? Nichita Stănescu aparține:
++ neomodernismului
+- simbolismului
+- romantismului
+= Debutează în 1960.
+? Ce este tipic postmodernismului?
++ ironia și trimiterile la alte texte
+- tema satului
+- versul popular
+= Se joacă cu tradiția.
+? Cine a scris „Levantul”?
++ Mircea Cărtărescu
+- Ana Blandiana
+- Ion Barbu
+= Este o epopee eroi-comică.
+? Ce înseamnă intertextualitate?
++ un text trimite la alte texte
+- un text fără punctuație
+- un text tradus
+= Cititorul recunoaște aluzia.
+? Ce aduce poezia optzecistă?
++ viața de zi cu zi din oraș
+- doar teme religioase
+- doar istorie
+= Blocul, strada, obiectele obișnuite.
+# Camil Petrescu: teatrul de idei, „Jocul ielelor” și „Act venețian”
+@cuvinte Jocul ielelor, Gelu Ruscanu, Act venețian, Suflete tari, teatru de idei, dramă, dreptate absolută, Camil Petrescu, conflict interior
+## Pe scurt
+În piesele lui Camil Petrescu, eroii caută un ideal pur și se lovesc de realitate. Gelu Ruscanu, din „Jocul ielelor”, vrea dreptate absolută, fără excepții. Descoperă că nici el, nici cei dragi nu rezistă la această măsură și se sinucide.
+## Definiții
+Dramă: piesă cu conflict grav și personaje puternice, fără regulile stricte ale tragediei.
+Teatru de idei: conflictul este între concepții despre viață, nu doar între oameni.
+Ielele: ființe din folclor; cine le vede dansând își pierde mintea. Aici sunt ideile absolute.
+## Formule
+Conflict exterior: Ruscanu, director de ziar, împotriva ministrului justiției, Șerban Saru-Sinești
+Conflict interior: idealul de dreptate împotriva milei și a iubirii
+## Exemplu rezolvat
+Situația: Ruscanu are o scrisoare care îl poate distruge pe ministru. Mătușa și apropiații îi cer să nu o publice: ministrul a salvat cândva reputația tatălui său. Tovarășii de partid îi cer să o folosească pentru eliberarea unui om închis.
+Ruscanu înțelege că dreptatea lui pură face rău unor oameni vii. Cine a privit idealul nu se mai poate întoarce la compromis.
+## Greșeli frecvente
+Crezi că ielele apar pe scenă; titlul este o metaforă.
+Reduci piesa la politică.
+Confunzi drama cu comedia lui Caragiale, care râde de lipsa de ideal.
+## Întrebări
+? Ce caută Gelu Ruscanu?
++ dreptatea absolută
+- averea
+- puterea politică
+= Pentru el, dreptatea nu are excepții.
+? Ce simbolizează ielele?
++ ideile pure care te orbesc
+- primăvara
+- dușmanii
+= Cine le vede nu mai poate trăi obișnuit.
+? Ce specie este „Jocul ielelor”?
++ dramă
+- comedie
+- roman
+= Conflictul este grav.
+? Ce este teatrul de idei?
++ teatru în care se ciocnesc concepții despre viață
+- teatru fără personaje
+- teatru pentru copii
+= Acțiunea exterioară este mai puțin importantă.
+? Cine este adversarul lui Ruscanu?
++ ministrul Saru-Sinești
+- Ștefan Gheorghidiu
+- Cațavencu
+= Gheorghidiu este din „Ultima noapte…”.
+# Lucian Blaga: „Meșterul Manole” și mitul creației
+@cuvinte Meșterul Manole, Blaga, teatru, mitul jertfei, mănăstire, Mira, creație și sacrificiu, Curtea de Argeș, dramă expresionistă, baladă
+## Pe scurt
+Blaga reia balada populară a zidirii mănăstirii și o transformă în dramă. Zidurile se prăbușesc noapte de noapte, iar meșterul trebuie să zidească un om viu: pe Mira, soția lui. Piesa întreabă cât poate cere creația de la creator.
+## Definiții
+Mitul jertfei zidirii: nicio construcție mare nu durează fără sacrificiu.
+Expresionism: curent care exprimă trăiri intense, cu personaje-simbol și tensiune puternică.
+Mit estetic: povestea care explică drumul creatorului; termen folosit de George Călinescu.
+## Formule
+Piesa: 1927, cinci acte
+Conflict interior: iubirea pentru Mira împotriva chemării de a construi
+## Exemplu rezolvat
+Comparație cu balada „Monastirea Argeșului”:
+În baladă, Manole află soluția în vis și soția vine singură, în ciuda ploii și vântului. La final, domnul îl lasă pe acoperiș, el își face aripi de șindrilă și cade; unde cade apare o fântână.
+La Blaga, zbaterea este în sufletul lui Manole. El se aruncă din turn după ce a terminat lucrarea, pentru că fără Mira viața nu mai are rost.
+Ideea comună: opera rămâne, creatorul se pierde.
+## Greșeli frecvente
+Amesteci finalul baladei cu finalul piesei.
+Spui că Manole este crud; el este sfâșiat între două chemări.
+Uiți să spui că Mira este soția lui.
+## Întrebări
+? Cine este zidită în mănăstire la Blaga?
++ Mira
+- Ana lui Ion
+- Vitoria
+= În balada populară soția se numește Ana.
+? Ce temă au în comun balada și piesa?
++ creația cere sacrificiu
+- lupta pentru pământ
+- călătoria
+= Este mitul jertfei zidirii.
+? Ce se întâmplă noaptea cu zidurile?
++ se prăbușesc
+- cresc singure
+- sunt furate
+= De aici nevoia jertfei.
+? Ce curent influențează piesa?
++ expresionismul
+- clasicismul
+- realismul
+= Trăirile sunt duse la extrem.
+? Ce rămâne la final?
++ opera
+- Manole
+- averea
+= Creatorul se pierde, creația durează.

@@ -1,0 +1,444 @@
+@materie Viața de zi cu zi
+@clasa 
+@capitol De ce se întâmplă
+# De ce plutesc unele lucruri și altele se scufundă
+@cuvinte de ce plutesc corăbiile, de ce nu se scufundă vapoarele, plutire, Arhimede, densitate, gheața plutește, fier pe apă, de ce se scufundă o piatră, submarin
+## Pe scurt
+Un corp plutește dacă apa pe care o împinge la o parte cântărește cel puțin cât el. Un vapor de oțel plutește pentru că este gol pe dinăuntru: împinge foarte multă apă pentru greutatea lui. O bucată plină de oțel împinge puțină apă și se scufundă.
+## Definiții
+Forța lui Arhimede: împingerea în sus făcută de apă, egală cu greutatea apei dislocuite.
+Densitate medie: masa împărțită la tot volumul, inclusiv golurile.
+## Formule
+Plutește dacă densitatea medie < densitatea apei (1000 kg/m³)
+Gheața: 917 kg/m³, deci circa 92% din aisberg stă sub apă
+## Exemplu rezolvat
+O barcă de 300 kg are 2 m³ sub nivelul marginii. Cât poate încărca în apă dulce?
+Poate disloca cel mult 2 m³ de apă, adică 2000 kg. Rămân 2000 − 300 = 1700 kg, ca limită teoretică. În practică se pune mult mai puțin, ca să nu intre valurile.
+Submarinul: ia apă în rezervoare ca să coboare și o scoate cu aer comprimat ca să urce.
+## Greșeli frecvente
+Crezi că lucrurile grele se scufundă și cele ușoare plutesc. Contează densitatea, nu greutatea.
+Crezi că vaporul plutește pentru că are motor.
+## Întrebări
+? De ce plutește un vapor de oțel?
++ este gol în interior și are densitatea medie mică
+- oțelul este mai ușor decât apa
+- motorul îl ține la suprafață
+= Împinge la o parte o cantitate mare de apă.
+? De ce plutește gheața?
++ este mai puțin densă decât apa
+- este mai rece
+- este mai tare
+= Apa se dilată când îngheață.
+? Cum coboară un submarin?
++ lasă apă în rezervoare
+- își oprește motorul
+- își strânge pereții
+= Devine mai greu decât apa dislocuită.
+? Unde plutești mai ușor?
++ în apă sărată
+- în apă dulce
+- la fel
+= Apa sărată este mai densă.
+? Ce se întâmplă dacă intră apă într-o barcă?
++ densitatea medie crește și se poate scufunda
+- devine mai stabilă
+- nimic
+= Golul se umple cu apă.
+# De ce zboară avioanele
+@cuvinte de ce nu cad avioanele, cum zboară avionul, portanță, aripă, motor, elicopter, turbulențe, aterizare, decolare, rezistența aerului
+## Pe scurt
+Aripa împinge aerul în jos, iar aerul împinge aripa în sus. Această forță se numește portanță. Motoarele nu țin avionul în sus, ci îi dau viteza de care are nevoie aripa.
+## Definiții
+Portanță: forța în sus produsă de aerul care trece pe lângă aripă.
+Tracțiune: forța motoarelor, spre înainte.
+Rezistență: frânarea aerului.
+Unghi de atac: înclinarea aripii față de aer.
+## Formule
+La zbor orizontal constant: portanța = greutatea; tracțiunea = rezistența
+Portanța crește cu pătratul vitezei
+## Exemplu rezolvat
+Ce se întâmplă dacă se opresc toate motoarele? Avionul nu cade ca o piatră, ci planează. Un avion de linie parcurge cam 15 km pentru fiecare kilometru de înălțime pierdut.
+De la 10 km înălțime: 15 · 10 = 150 km, destul ca să caute un loc de aterizare.
+Turbulențele sunt ca gropile de pe drum: neplăcute, dar avionul este construit să reziste. De aceea porți centura.
+## Greșeli frecvente
+Crezi că aerul de deasupra aripii trebuie să ajungă odată cu cel de dedesubt. Nu trebuie; este o explicație greșită răspândită.
+Crezi că avionul cade dacă se oprește un motor; poate zbura și cu unul singur.
+## Întrebări
+? Ce ține avionul în aer?
++ portanța aripilor
+- motoarele, direct
+- aerul cald
+= Motoarele dau viteza.
+? Viteza se dublează. Portanța, la aceeași înclinare:
++ crește de 4 ori
+- se dublează
+- rămâne la fel
+= Crește cu pătratul vitezei.
+? Ce face avionul fără motoare?
++ planează
+- cade drept în jos
+- se oprește în aer
+= Aripile lucrează cât timp există viteză.
+? De ce are nevoie de pistă lungă?
++ trebuie să prindă viteză pentru portanță
+- ca să se încălzească
+- pentru că este lat
+= La viteză mică portanța nu ajunge.
+? Cum se ține în aer un elicopter?
++ paletele sunt aripi care se rotesc
+- cu aer cald
+- este mai ușor decât aerul
+= Aerul trece pe lângă palete chiar dacă elicopterul stă pe loc.
+# Fulgerul și tunetul
+@cuvinte de ce tunetul vine după fulger, furtună, trăsnet, cât de departe este furtuna, ce fac pe furtună, paratrăsnet, electricitate statică, secunde între fulger și tunet
+## Pe scurt
+Fulgerul este o scânteie uriașă între nori sau între nor și pământ. Aerul se încălzește brusc și explodează: acesta este tunetul. Vedem întâi fulgerul pentru că lumina este mult mai rapidă decât sunetul.
+## Definiții
+Fulger: descărcarea electrică. Trăsnet: descărcarea care lovește pământul.
+Tunet: sunetul produs de aerul încălzit brusc, până la circa 30 000 °C.
+## Formule
+distanța în km ≈ secundele dintre fulger și tunet / 3
+viteza sunetului în aer ≈ 340 m/s
+## Exemplu rezolvat
+Numeri 9 secunde între fulger și tunet. 9/3 = 3, deci furtuna este la circa 3 km.
+Dacă numeri sub 30 de secunde, intră în casă și așteaptă 30 de minute după ultimul tunet.
+Afară: nu sta sub un copac singur, nu te întinde pe jos, depărtează-te de apă și de obiecte înalte. Mașina cu acoperiș de metal te protejează.
+## Greșeli frecvente
+Crezi că trăsnetul nu lovește de două ori în același loc. Clădirile înalte sunt lovite de multe ori pe an.
+Te adăpostești sub un copac.
+Crezi că roțile de cauciuc protejează mașina; te protejează caroseria de metal.
+## Întrebări
+? De ce auzim tunetul după fulger?
++ sunetul este mult mai lent decât lumina
+- tunetul se produce mai târziu
+- urechea este mai lentă
+= Ambele apar în același moment.
+? Numeri 6 secunde. La ce distanță este fulgerul?
++ 2 km
+- 6 km
+- 600 m
+= 6/3.
+? Unde te adăpostești pe furtună?
++ într-o clădire sau într-o mașină închisă
+- sub un copac înalt
+- în apă
+= Copacul singur atrage trăsnetul.
+? De ce apare tunetul?
++ aerul încălzit se dilată brusc
+- norii se ciocnesc
+- ploaia lovește pământul
+= Este o undă de șoc.
+? Când poți ieși din nou?
++ la 30 de minute după ultimul tunet
+- imediat ce se oprește ploaia
+- după un fulger
+= Trăsnetul poate lovi și la margine de furtună.
+# De ce este cerul albastru și apusul roșu
+@cuvinte de ce e cerul albastru, apus roșu, împrăștierea luminii, Rayleigh, atmosferă, de ce e noaptea întuneric, curcubeu, culoarea mării
+## Pe scurt
+Lumina Soarelui are toate culorile. Aerul împrăștie mai mult albastrul decât roșul, așa că albastrul vine din toate părțile cerului. La apus, lumina trece prin mult aer, albastrul se pierde pe drum și rămâne roșul.
+## Definiții
+Împrăștiere Rayleigh: împrăștierea luminii de moleculele aerului, mai puternică la lungimi de undă mici.
+Curcubeu: lumina refractată și reflectată în picături de apă.
+## Formule
+Împrăștierea este proporțională cu 1/λ⁴
+## Exemplu rezolvat
+Albastru: λ = 450 nm. Roșu: λ = 650 nm.
+Raportul: (650/450)⁴ ≈ 4,4. Albastrul este împrăștiat de peste 4 ori mai mult.
+De ce nu este cerul violet? Soarele trimite mai puțin violet, iar ochiul îl vede slab.
+Pe Lună nu există aer, deci cerul este negru și ziua.
+## Greșeli frecvente
+Crezi că cerul este albastru pentru că reflectă marea. Este mai degrabă invers.
+Crezi că apusul este roșu pentru că Soarele se răcește.
+## Întrebări
+? Ce culoare împrăștie aerul mai mult?
++ albastru
+- roșu
+- verde
+= Are lungimea de undă mai mică.
+? De ce este roșu Soarele la apus?
++ lumina trece prin mai mult aer
+- Soarele este mai rece
+- este mai aproape
+= Albastrul se pierde pe drum.
+? Cum este cerul pe Lună ziua?
++ negru
+- albastru
+- roșu
+= Nu are atmosferă.
+? Ce produce curcubeul?
++ picăturile de apă care despart culorile
+- praful din aer
+- norii de gheață, mereu
+= Ai Soarele în spate și ploaia în față.
+? Raportul împrăștierii depinde de:
++ lungimea de undă la puterea a patra
+- temperatura Soarelui
+- ora din zi
+= De aceea diferența dintre culori este mare.
+# Cât de mare este Soarele și cât de departe sunt planetele
+@cuvinte câte Pământuri încap în Soare, mărimea Soarelui, diametrul Pământului, distanța până la Lună, distanța până la Soare, comparație planete, cât de mare este universul, Calea Lactee
+## Pe scurt
+Soarele este de circa 109 ori mai lat decât Pământul. În volumul lui ar încăpea aproximativ 1,3 milioane de Pământuri. Dacă Soarele ar fi cât o ușă, Pământul ar fi cât o monedă mică.
+## Definiții
+Unitate astronomică: distanța medie Pământ-Soare, circa 150 de milioane de km.
+An-lumină: drumul luminii într-un an, circa 9,5 mii de miliarde de km.
+## Formule
+Diametre: Soare 1 392 700 km; Pământ 12 742 km; Lună 3 474 km; Jupiter circa 140 000 km
+Distanțe: Lună 384 400 km; Soare 150 000 000 km
+## Exemplu rezolvat
+Câte Pământuri unul lângă altul încap pe diametrul Soarelui? 1 392 700/12 742 ≈ 109.
+Câte încap în volum? 109³ ≈ 1 300 000.
+Cu o mașină la 100 km/h, până la Lună: 384 400/100 = 3 844 de ore ≈ 160 de zile.
+## Greșeli frecvente
+Confunzi „de 109 ori mai lat” cu „de 109 ori mai mare”. Volumul crește cu cubul.
+Crezi că desenele din cărți respectă distanțele; nu au cum.
+## Întrebări
+? De câte ori este Soarele mai lat decât Pământul?
++ circa 109
+- circa 10
+- circa 1 000 000
+= Milionul este pentru volum.
+? Cât este distanța Pământ-Lună?
++ circa 384 000 km
+- circa 40 000 km
+- 150 de milioane km
+= Încap cam 30 de Pământuri între ele.
+? Care este cea mai mare planetă din Sistemul Solar?
++ Jupiter
+- Saturn
+- Pământul
+= Are diametrul de circa 11 ori cât al Pământului.
+? Ce este Soarele?
++ o stea
+- o planetă
+- un satelit
+= Este steaua cea mai apropiată de noi.
+? Dacă diametrul crește de 10 ori, volumul crește de:
++ 1000 de ori
+- 10 ori
+- 100 de ori
+= 10³.
+# De ce sunt anotimpuri, zi și noapte
+@cuvinte de ce avem anotimpuri, de ce e iarnă, de ce sunt zilele mai scurte iarna, axa Pământului, solstițiu, echinocțiu, an bisect, de ce 29 februarie, fus orar
+## Pe scurt
+Ziua și noaptea vin din rotirea Pământului în jurul lui însuși. Anotimpurile vin din înclinarea axei lui. Vara, partea noastră este înclinată spre Soare și primește lumină mai dreaptă, mai mult timp.
+## Definiții
+Axa Pământului: linia în jurul căreia se rotește, înclinată cu circa 23,5°.
+Solstițiu: ziua cea mai lungă (în jur de 21 iunie) sau cea mai scurtă (în jur de 21 decembrie).
+Echinocțiu: ziua egală cu noaptea, în jur de 20 martie și 22 septembrie.
+An bisect: an cu 366 de zile.
+## Formule
+Un an ≈ 365,2422 zile; de aceea adăugăm 29 februarie la 4 ani
+Bisect: se divide cu 4, dar nu cu 100, în afară de cei care se divid cu 400
+## Exemplu rezolvat
+Este 2028 bisect? 2028/4 = 507, deci da. Este 2100? Se divide cu 100, dar nu cu 400, deci nu. 2000 a fost bisect.
+Când este vară în România, în Australia este iarnă: cealaltă jumătate a Pământului este înclinată în sens opus.
+## Greșeli frecvente
+Crezi că iarna suntem mai departe de Soare. Pământul este cel mai aproape de Soare la începutul lui ianuarie.
+Crezi că toți anii care se divid cu 4 sunt bisecți.
+## Întrebări
+? De ce avem anotimpuri?
++ axa Pământului este înclinată
+- distanța până la Soare se schimbă
+- Soarele se răcește iarna
+= Distanța se schimbă puțin și invers decât am crede.
+? Ce anotimp este în Australia când la noi este vară?
++ iarnă
+- vară
+- primăvară
+= Este în emisfera sudică.
+? Când este cea mai lungă zi la noi?
++ în jur de 21 iunie
+- 1 august
+- 21 martie
+= Este solstițiul de vară.
+? Este 1900 an bisect?
++ nu
+- da
+- depinde de țară
+= Se divide cu 100, dar nu cu 400.
+? În cât timp se rotește Pământul în jurul axei?
++ aproximativ 24 de ore
+- 365 de zile
+- o lună
+= De aici ziua și noaptea.
+# Frigul, gheața și apa: întrebări din bucătărie
+@cuvinte de ce crapă sticla la congelator, de ce se pune sare pe gheață, de ce se aburesc geamurile, de ce fierbe apa mai repede la munte, oala sub presiune, de ce plânge omul la ceapă, rouă, condens
+## Pe scurt
+Multe lucruri din bucătărie se explică prin felul în care se poartă apa. Se dilată când îngheață, fierbe la temperatură mai mică la munte și se adună din aer pe lucrurile reci.
+## Definiții
+Condens: vapori din aer care devin picături pe o suprafață rece.
+Punct de îngheț: temperatura la care lichidul devine solid; sarea îl coboară.
+Punct de fierbere: depinde de presiune.
+## Formule
+Apa crește în volum cu circa 9% când îngheață
+Fierberea scade cu circa 1 °C la fiecare 300 m înălțime
+## Exemplu rezolvat
+Pui la congelator o sticlă plină de 1 litru. Gheața are nevoie de circa 1,09 litri, deci sticla crapă. Lasă loc liber.
+La 2100 m, apa fierbe la circa 100 − 7 = 93 °C. Ouăle se fac mai greu, deși apa clocotește mai devreme.
+Oala sub presiune face invers: apa fierbe la circa 120 °C și mâncarea se gătește repede.
+Ceapa: când o tai, scoate un gaz care face cu lacrima o substanță iritantă. O răcești înainte sau folosești un cuțit ascuțit.
+## Greșeli frecvente
+Crezi că apa clocotită mai tare este mai fierbinte. Rămâne la aceeași temperatură.
+Pui sare pe gheață la −25 °C; la temperaturi așa mici nu mai ajută.
+Crezi că picăturile de pe paharul rece vin din pahar; vin din aer.
+## Întrebări
+? De ce crapă o sticlă plină în congelator?
++ apa se dilată când îngheață
+- sticla se subțiază
+- aerul iese
+= Gheața ocupă mai mult loc.
+? De ce se pune sare pe drum iarna?
++ coboară punctul de îngheț al apei
+- încălzește drumul
+- absoarbe zăpada
+= Gheața se topește și sub 0 °C.
+? Unde fierbe apa la temperatură mai mică?
++ la munte
+- la mare
+- în oala sub presiune
+= Presiunea aerului este mai mică.
+? De unde vin picăturile de pe un pahar rece?
++ din vaporii din aer
+- din apa din pahar
+- din sticlă
+= Vaporii se răcesc și devin apă.
+? De ce gătește mai repede oala sub presiune?
++ apa ajunge la temperatură mai mare
+- are pereți groși
+- mâncarea este mai puțină
+= Presiunea mare ridică punctul de fierbere.
+# Corpul tău: sughiț, căscat, cârcei, palpitații
+@cuvinte de ce sughit, de ce cască omul, cârcei, crampă, palpitații, inima bate tare, furnicături, piele de găină, de ce strănut, de ce ne e somn, guma înghițită, ce fac dacă am înghițit gumă
+## Pe scurt
+Multe lucruri ciudate pe care le face corpul sunt obișnuite și trec singure. Câteva semne cer însă medic. Dacă durerea de piept, leșinul sau respirația grea însoțesc palpitațiile, suni la 112.
+## Definiții
+Sughiț: contracție bruscă a diafragmei.
+Cârcel: contracție dureroasă a unui mușchi, care nu se relaxează.
+Palpitații: simți că inima bate tare, repede sau neregulat.
+Piele de găină: mușchi mici ridică firele de păr, la frig sau la emoție.
+## Formule
+Puls de repaus obișnuit la adult: 60-100 de bătăi pe minut
+## Exemplu rezolvat
+Cârcel la gambă: întinde piciorul, trage vârful labei spre tine, masează, apoi mergi puțin. Bea apă. Dacă apar des, vorbește cu medicul.
+Gumă înghițită: nu se lipește de stomac și nu stă ani întregi. Trece prin intestin și iese în câteva zile. O cantitate mare, la un copil mic, poate da probleme.
+Palpitații după cafea sau emoții: stai jos, respiră lent, renunță la cafea. Dacă revin des, mergi la medic pentru o electrocardiogramă.
+## Greșeli frecvente
+Ignori palpitațiile însoțite de durere în piept, amețeală sau leșin.
+Dai apă cuiva care este inconștient.
+Crezi că sughițul care ține peste două zile este normal; atunci mergi la medic.
+## Întrebări
+? Ce faci la un cârcel la gambă?
++ întinzi mușchiul trăgând vârful labei spre tine
+- stai nemișcat
+- pui gheață pe frunte
+= Întinderea oprește contracția.
+? Ce se întâmplă cu guma înghițită?
++ iese în câteva zile
+- rămâne 7 ani în stomac
+- se lipește de intestin
+= Nu se digeră, dar înaintează.
+? Când suni la 112 pentru palpitații?
++ când ai și durere în piept, leșin sau respiri greu
+- după orice cafea
+- niciodată
+= Pot fi semne de urgență.
+? Care este un puls de repaus obișnuit la adult?
++ 72
+- 30
+- 160
+= Intervalul obișnuit este 60-100.
+? Ce mușchi produce sughițul?
++ diafragma
+- bicepsul
+- inima
+= Se contractă brusc.
+# Sângerări, arsuri, lovituri: primii pași
+@cuvinte cum opresc o sângerare, sânge din nas, tăietură, arsură, vânătaie, entorsă, înțepătură de albină, ce pun pe arsură, prim ajutor acasă, am căzut, m-am tăiat
+## Pe scurt
+La sângerare apeși. La arsură răcești cu apă. La entorsă pui gheață și ridici piciorul. La sânge din nas stai aplecat în față. Dacă nu se oprește sau este grav, suni la 112.
+## Definiții
+Compresie: apăsare fermă pe rană cu o pânză curată.
+Entorsă: întinderea sau ruperea ligamentelor unei articulații.
+Reacție alergică gravă: umflarea feței sau a gâtului, respirație grea.
+## Formule
+Arsură: 20 de minute sub apă rece de la robinet
+Sânge din nas: strângi nara 10-15 minute, cu capul în față
+Gheață: 15-20 de minute, învelită într-o pânză
+## Exemplu rezolvat
+Te-ai tăiat la deget: speli cu apă, apeși cu o pânză curată 10 minute fără să te uiți, ridici mâna, pui plasture. Dacă sângele țâșnește, nu se oprește sau rana este adâncă, mergi la urgențe.
+Te-ai ars cu apă fierbinte: 20 de minute sub apă rece, scoți inelele, acoperi cu folie alimentară curată. Medic dacă arsura este mai mare decât palma, este pe față sau are bășici mari.
+## Greșeli frecvente
+Pui pastă de dinți, ulei sau ou pe arsură.
+Dai capul pe spate la sânge din nas; sângele curge în gât.
+Scoți un obiect înfipt adânc; îl lași pe loc și apeși în jur.
+Pui gheața direct pe piele.
+## Întrebări
+? Ce faci prima dată la o sângerare?
++ apeși ferm pe rană
+- speli cu alcool în rană
+- aștepți
+= Presiunea ajută la oprirea sângelui.
+? Cum stai la sânge din nas?
++ aplecat puțin în față
+- cu capul pe spate
+- întins
+= Așa sângele nu ajunge în gât.
+? Ce pui imediat pe o arsură?
++ apă rece de la robinet
+- pastă de dinți
+- ulei
+= Răcirea oprește arderea pielii.
+? Ce faci cu un ciob înfipt adânc?
++ îl lași și apeși în jur
+- îl scoți repede
+- îl împingi
+= Scoaterea poate mări sângerarea.
+? După o înțepătură, cineva respiră greu și i se umflă fața. Ce faci?
++ suni la 112
+- aștepți o oră
+- îi dai cafea
+= Este o reacție alergică gravă.
+# La ce îți folosește matematica și școala
+@cuvinte la ce folosește matematica, de ce învățăm matematică, la ce îmi trebuie fizica, de ce merg la școală, utilitate, meserii cu matematică, motivație
+## Pe scurt
+Matematica te ajută să compari oferte, să înțelegi un credit și să nu fii păcălit de procente. Te obișnuiește și să gândești pas cu pas. Multe meserii bine plătite, de la programare la medicină, se bazează pe ea.
+## Definiții
+Gândire logică: tragi concluzii doar din ce știi sigur.
+Estimare: un calcul aproximativ făcut repede.
+## Formule
+Unde apar: procente la reduceri; funcții la abonamente; probabilități la jocuri; geometrie la zugrăvit; statistică la sondaje
+## Exemplu rezolvat
+Abonament A: 30 lei pe lună plus 0,20 lei pe minut. Abonament B: 50 lei, fără cost pe minut.
+30 + 0,20·x = 50, deci x = 100 de minute. Sub 100 de minute câștigă A, peste câștigă B. Este o ecuație de gradul întâi.
+La loto 6 din 49 sunt 13 983 816 variante. Cu un bilet pe săptămână, ai câștiga în medie o dată la circa 269 000 de ani.
+## Greșeli frecvente
+Crezi că trebuie să ții minte toate formulele; mai important este să știi când le folosești.
+Crezi că „nu ai cap de matematică”. De obicei lipsesc câteva noțiuni mai vechi, care se pot recupera.
+## Întrebări
+? Când este mai bun abonamentul A din exemplu?
++ sub 100 de minute
+- peste 100 de minute
+- mereu
+= La 100 de minute costă la fel.
+? Reducere „-30% și încă -20%”. Cât reduce în total?
++ 44%
+- 50%
+- 60%
+= 0,7 · 0,8 = 0,56.
+? De ce ajută estimarea?
++ observi repede un rezultat imposibil
+- înlocuiește orice calcul
+- nu ajută
+= De exemplu un preț de 10 ori prea mare.
+? Ce ramură folosește un sondaj?
++ statistica
+- geometria
+- trigonometria
+= Din puțini oameni se estimează pentru toți.
+? Ce faci când nu înțelegi o lecție nouă?
++ cauți noțiunea veche care lipsește
+- renunți
+- înveți pe de rost
+= Golurile mai vechi sunt cauza obișnuită.

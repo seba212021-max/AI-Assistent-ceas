@@ -321,15 +321,15 @@ Concatenezi și sortezi: merge, dar la Bac pierzi punctele de eficiență.
 # Rezolvarea subiectului de informatică la Bac
 @cuvinte bacalaureat informatică, subiecte bac informatică, pseudocod, subiectul I, subiectul II, subiectul III, program eficient, punctaj, cum învăț la info, mate-info
 ## Pe scurt
-Subiectul are trei părți a câte 30 de puncte, plus 10 din oficiu. Contează să citești atent cerința și să scrii ceva la fiecare punct, pentru că baremul dă puncte pe pași.
+Subiectul are trei părți, de 20, 40 și 30 de puncte, plus 10 din oficiu. Contează să citești atent cerința și să scrii ceva la fiecare punct, pentru că baremul dă puncte pe pași.
 ## Definiții
-Subiectul I: 5 întrebări cu răspuns scurt sau grilă.
-Subiectul al II-lea: pseudocod (ce afișează, pentru ce date, programul, structură echivalentă) și întrebări despre structuri de date.
-Subiectul al III-lea: un subprogram, o problemă cu matrice sau șiruri, un program eficient cu fișier.
+Subiectul I, 20 de puncte: 5 întrebări cu alegere, a câte 4 puncte.
+Subiectul al II-lea, 40 de puncte: pseudocod (ce afișează, pentru ce date, programul, structură echivalentă) și întrebări despre structuri de date.
+Subiectul al III-lea, 30 de puncte: un subprogram, o problemă cu matrice sau șiruri, un program eficient cu fișier.
 Eficient ca timp: fiecare element se citește o singură dată sau cu puține treceri.
 Eficient ca memorie: nu păstrezi în vector ce nu îți trebuie.
 ## Formule
-Timp: 3 ore; 30 min la I, 60 la II, 75 la III, 15 verificare
+Timp: 3 ore; 20 min la I, 60 la II, 80 la III, 20 pentru verificare
 ## Exemplu rezolvat
 Cerință: un fișier are cel mult 1 000 000 de numere cu cel mult 2 cifre. Afișează-le crescător.
 Idee slabă: citești în vector și sortezi. Merge, dar folosește multă memorie.
