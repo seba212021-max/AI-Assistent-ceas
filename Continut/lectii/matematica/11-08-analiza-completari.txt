@@ -1,0 +1,418 @@
+@materie Matematică
+@clasa XI
+@capitol Mate-info: analiză, completări
+# Asimptote orizontale, oblice și verticale
+@cuvinte asimptotă orizontală, asimptotă oblică, asimptotă verticală, cum aflu asimptotele, y = mx + n, limita la infinit, grafic, mate-info
+## Pe scurt
+Asimptota este o dreaptă de care graficul se apropie oricât de mult. Cea orizontală și cea oblică descriu graficul la infinit, iar cea verticală arată un punct în care funcția crește nemărginit. La același capăt nu pot exista și orizontală, și oblică.
+## Definiții
+Asimptotă orizontală: y = L, dacă limita funcției la infinit este numărul L.
+Asimptotă oblică: y = mx + n, cu m ≠ 0 și diferența f(x) − (mx + n) tinde la 0.
+Asimptotă verticală: x = a, dacă o limită laterală în a este ±∞.
+## Formule
+m = lim f(x)/x, când x → ∞
+n = lim (f(x) − m·x), când x → ∞
+## Exemplu rezolvat
+f(x) = (x² + 1)/(x − 1), cu x ≠ 1.
+La infinit: limita este ∞, deci nu avem asimptotă orizontală.
+m = lim (x² + 1)/(x² − x) = 1. n = lim ((x² + 1)/(x − 1) − x) = lim (x + 1)/(x − 1) = 1.
+Asimptota oblică: y = x + 1.
+În 1: numărătorul tinde la 2, numitorul la 0, deci x = 1 este asimptotă verticală.
+## Greșeli frecvente
+Cauți oblica după ce ai găsit deja orizontala la același capăt.
+Verifici doar +∞ și uiți −∞.
+Spui că există asimptotă verticală oriunde numitorul este zero; dacă și numărătorul este zero, limita poate fi finită.
+## Întrebări
+? f(x) = (3x + 1)/(x + 2) are la +∞ asimptota:
++ y = 3
+- x = −2
+- y = 1/2
+= Raportul coeficienților dominanți.
+? Ce asimptotă verticală are f(x) = 1/(x − 4)?
++ x = 4
+- y = 4
+- x = 0
+= Acolo numitorul se anulează.
+? Cum se află panta asimptotei oblice?
++ limita lui f(x)/x
+- limita lui f(x)
+- derivata în 0
+= Dacă limita este un număr nenul, este m.
+? Poate graficul să taie o asimptotă orizontală?
++ da
+- niciodată
+- doar la funcțiile de gradul întâi
+= De exemplu sin(x)/x taie dreapta y = 0 de o infinitate de ori.
+? f(x) = (x² − 1)/(x − 1) are asimptotă verticală în 1?
++ nu
+- da
+- doar la stânga
+= Pentru x ≠ 1, f(x) = x + 1, cu limita 2.
+# Proprietatea lui Darboux și existența rădăcinilor
+@cuvinte Darboux, proprietatea valorii intermediare, rădăcină în interval, funcție continuă schimbă semnul, demonstrează că ecuația are soluție, metoda înjumătățirii, mate-info
+## Pe scurt
+O funcție continuă pe un interval nu sare peste valori. Dacă la un capăt este negativă și la celălalt pozitivă, se anulează undeva între ele. Așa se arată că o ecuație are soluție, chiar dacă nu o poți calcula exact.
+## Definiții
+Proprietatea lui Darboux: dacă funcția ia două valori, ia și toate valorile dintre ele.
+Metoda înjumătățirii: tai intervalul în două și păstrezi jumătatea în care semnul se schimbă.
+## Formule
+f continuă pe [a, b] și f(a)·f(b) < 0 ⇒ există c în (a, b) cu f(c) = 0
+f continuă și strict monotonă ⇒ rădăcina este unică
+## Exemplu rezolvat
+Arată că x³ + x − 1 = 0 are o singură soluție în (0, 1).
+f(x) = x³ + x − 1 este continuă. f(0) = −1 < 0, f(1) = 1 > 0. Deci există o soluție.
+f′(x) = 3x² + 1 > 0, deci f este strict crescătoare și soluția este unică.
+Înjumătățire: f(0,5) = −0,375, deci soluția este în (0,5; 1). f(0,75) ≈ 0,172, deci este în (0,5; 0,75).
+## Greșeli frecvente
+Uiți să spui că funcția este continuă. Fără asta concluzia nu este valabilă.
+Spui „o singură soluție” doar din schimbarea semnului; unicitatea cere monotonie.
+Aplici ideea pe un interval în care funcția nu este definită peste tot, de exemplu 1/x pe [−1, 1].
+## Întrebări
+? f este continuă, f(2) = −3, f(5) = 4. Ce urmează?
++ f are cel puțin o rădăcină în (2, 5)
+- f are exact o rădăcină
+- f este crescătoare
+= Semnul se schimbă, dar numărul de rădăcini nu se știe.
+? Ce mai trebuie ca rădăcina să fie unică?
++ f strict monotonă
+- f pozitivă
+- f pară
+= O funcție strict monotonă ia fiecare valoare cel mult o dată.
+? De ce nu merge pentru 1/x pe [−1, 1]?
++ funcția nu este definită în 0
+- funcția este negativă
+- intervalul este prea mic
+= Lipsește continuitatea pe tot intervalul.
+? f(0) = 2 și f(1) = 5, f continuă. Ia f valoarea 3?
++ da, cel puțin o dată
+- nu se poate ști
+- doar dacă f este derivabilă
+= 3 este între 2 și 5.
+? La înjumătățire, f(a) < 0, f(b) > 0 și f(mijloc) > 0. Unde cauți mai departe?
++ între a și mijloc
+- între mijloc și b
+- în afara intervalului
+= Acolo se schimbă semnul.
+# Tangenta la graficul unei funcții
+@cuvinte ecuația tangentei, panta tangentei, tangentă la grafic, punct de tangență, dreapta tangentă, derivata ca pantă, normala, mate-info
+## Pe scurt
+Derivata într-un punct este panta tangentei la grafic în acel punct. Știind panta și punctul, scrii imediat ecuația dreptei.
+## Definiții
+Punct de tangență: punctul în care dreapta atinge graficul, A(x₀, f(x₀)).
+Panta: cât urcă dreapta când x crește cu 1; este tangenta unghiului cu axa Ox.
+Normala: dreapta perpendiculară pe tangentă în punctul de tangență.
+## Formule
+y − f(x₀) = f′(x₀)·(x − x₀)
+Panta normalei: −1/f′(x₀), dacă f′(x₀) ≠ 0
+## Exemplu rezolvat
+f(x) = x² − 3x + 5, în punctul x₀ = 2.
+f(2) = 4 − 6 + 5 = 3. f′(x) = 2x − 3, deci f′(2) = 1.
+y − 3 = 1·(x − 2), adică y = x + 1.
+Unde este tangenta orizontală? f′(x) = 0, deci x = 1,5.
+## Greșeli frecvente
+Pui f(x₀) în locul lui f′(x₀) la pantă.
+Lași f′(x) cu x în el; panta este un număr.
+Crezi că tangenta nu mai poate atinge graficul în altă parte.
+## Întrebări
+? f(3) = 2 și f′(3) = 4. Tangenta în x = 3 este:
++ y = 4x − 10
+- y = 2x − 4
+- y = 4x + 2
+= y − 2 = 4(x − 3).
+? Tangenta este orizontală când:
++ derivata este 0
+- funcția este 0
+- x este 0
+= Panta zero înseamnă dreaptă paralelă cu Ox.
+? Ce pantă are tangenta la x³ în punctul x = 1?
++ 3
+- 1
+- 2
+= f′(x) = 3x².
+? Tangenta este paralelă cu y = 5x + 1. Ce ecuație rezolvi?
++ f′(x) = 5
+- f(x) = 5
+- f(x) = 5x + 1
+= Dreptele paralele au aceeași pantă.
+? Panta tangentei este 2. Ce pantă are normala?
++ −1/2
+- −2
+- 1/2
+= Produsul pantelor a două drepte perpendiculare este −1.
+# Convexitate, concavitate și puncte de inflexiune
+@cuvinte convexă, concavă, derivata a doua, punct de inflexiune, ține apa, grafic curbat, f secund, mate-info
+## Pe scurt
+Derivata a doua arată încotro se curbează graficul. Dacă este pozitivă, funcția este convexă, ca un vas care ține apa. Dacă este negativă, este concavă. Punctul în care se schimbă curbura se numește punct de inflexiune.
+## Definiții
+Funcție convexă: graficul stă deasupra tangentelor sale.
+Funcție concavă: graficul stă sub tangentele sale.
+Punct de inflexiune: punct în care funcția trece de la convexă la concavă sau invers.
+## Formule
+f″(x) ≥ 0 pe interval ⇒ f convexă
+f″(x) ≤ 0 pe interval ⇒ f concavă
+f′(a) = 0 și f″(a) > 0 ⇒ minim local; f″(a) < 0 ⇒ maxim local
+## Exemplu rezolvat
+f(x) = x³ − 6x² + 9x.
+f′(x) = 3x² − 12x + 9 = 3(x − 1)(x − 3). f″(x) = 6x − 12.
+f″ < 0 pentru x < 2: concavă. f″ > 0 pentru x > 2: convexă. În x = 2 este punct de inflexiune, f(2) = 2.
+f″(1) = −6, deci maxim local f(1) = 4. f″(3) = 6, deci minim local f(3) = 0.
+## Greșeli frecvente
+Spui că există inflexiune doar pentru că f″(a) = 0. La x⁴ derivata a doua este 0 în 0, dar semnul nu se schimbă.
+Inversezi convex și concav.
+Uiți că inflexiunea cere ca funcția să fie definită în acel punct.
+## Întrebări
+? f″(x) = 2 pentru orice x. Funcția este:
++ convexă
+- concavă
+- liniară
+= Derivata a doua este pozitivă.
+? Ce fel de funcție este ln x pe (0, ∞)?
++ concavă
+- convexă
+- nici una, nici alta
+= (ln x)″ = −1/x² < 0.
+? Unde are inflexiune f(x) = x³?
++ în x = 0
+- în x = 1
+- nicăieri
+= f″(x) = 6x își schimbă semnul în 0.
+? f′(a) = 0 și f″(a) < 0. Ce este a?
++ punct de maxim local
+- punct de minim local
+- punct de inflexiune
+= Graficul este curbat în jos.
+? De ce nu are x⁴ inflexiune în 0?
++ f″ nu își schimbă semnul
+- f nu este derivabilă
+- f″ nu se anulează
+= 12x² este pozitivă de ambele părți.
+# Derivate laterale, puncte unghiulare și de întoarcere
+@cuvinte derivabilitate, derivată la stânga, derivată la dreapta, punct unghiular, punct de întoarcere, modul, funcție nederivabilă, continuă dar nederivabilă, mate-info
+## Pe scurt
+O funcție este derivabilă într-un punct dacă derivatele laterale sunt egale și finite. Dacă sunt diferite, graficul are un colț. Orice funcție derivabilă este continuă, dar nu și invers.
+## Definiții
+Derivata la stânga: limita raportului de creștere când x se apropie de a din stânga.
+Punct unghiular: derivatele laterale sunt diferite și cel puțin una este finită.
+Punct de întoarcere: derivatele laterale sunt infinite, cu semne diferite.
+## Formule
+f′ₛ(a) = lim (f(x) − f(a))/(x − a), x → a, x < a
+f derivabilă în a ⇔ f′ₛ(a) = f′_d(a), finite
+## Exemplu rezolvat
+f(x) = |x − 2|.
+La stânga lui 2, f(x) = 2 − x, deci derivata la stânga este −1. La dreapta, f(x) = x − 2, deci este 1.
+Sunt diferite: 2 este punct unghiular. Funcția este continuă în 2, dar nederivabilă.
+Alt exemplu: g(x) = x² pentru x ≤ 1 și g(x) = 2x + b pentru x > 1. Continuitatea cere 1 = 2 + b, deci b = −1. Derivatele laterale sunt 2 și 2, deci g este derivabilă.
+## Greșeli frecvente
+Derivezi cele două ramuri și uiți să verifici continuitatea.
+Spui că o funcție continuă este neapărat derivabilă.
+Confunzi punctul unghiular (colț) cu punctul de întoarcere (vârf ascuțit vertical).
+## Întrebări
+? |x| este derivabilă în 0?
++ nu, derivatele laterale sunt −1 și 1
+- da, derivata este 0
+- nu, pentru că nu este continuă
+= Este continuă, dar are un colț.
+? O funcție derivabilă în a este în a:
++ continuă
+- crescătoare
+- zero
+= Derivabilitatea implică continuitatea.
+? Ce verifici întâi la o funcție cu două ramuri?
++ continuitatea în punctul de legătură
+- paritatea
+- asimptotele
+= Fără continuitate nu poate fi derivabilă.
+? Derivatele laterale sunt −∞ și +∞. Punctul este:
++ de întoarcere
+- unghiular
+- de inflexiune
+= Graficul are un vârf ascuțit.
+? f are derivata la stânga 3 și la dreapta 3 și este continuă. Atunci:
++ f este derivabilă, cu derivata 3
+- f are punct unghiular
+- f′ nu există
+= Derivatele laterale coincid.
+# Șirul lui Rolle: câte rădăcini reale are o ecuație
+@cuvinte șirul lui Rolle, număr de soluții reale, câte soluții are ecuația, discuție după m, parametru, semn, mate-info
+## Pe scurt
+Șirul lui Rolle numără soluțiile reale ale unei ecuații f(x) = 0. Calculezi valorile funcției în punctele în care derivata se anulează și la capete. Fiecare schimbare de semn între două valori vecine înseamnă o soluție.
+## Definiții
+Puncte critice: soluțiile ecuației f′(x) = 0.
+Șirul lui Rolle: valorile lui f la capetele domeniului și în punctele critice, în ordine.
+## Formule
+Între două puncte critice vecine există cel mult o rădăcină a lui f.
+Semne diferite la două valori vecine ⇒ exact o rădăcină între ele.
+## Exemplu rezolvat
+Câte soluții reale are x³ − 3x + m = 0, după m?
+f(x) = x³ − 3x + m, f′(x) = 3x² − 3 = 0, deci x = −1 și x = 1.
+Valorile: la −∞: −∞; f(−1) = m + 2; f(1) = m − 2; la +∞: +∞.
+Dacă −2 < m < 2: semnele sunt −, +, −, +, deci 3 soluții.
+Dacă m > 2 sau m < −2: o singură soluție.
+Dacă m = 2 sau m = −2: o soluție dublă și una simplă.
+## Greșeli frecvente
+Uiți valorile de la capete, adică limitele la −∞ și +∞.
+Numeri o soluție când valoarea într-un punct critic este chiar 0; acolo ai rădăcină dublă.
+Folosești șirul fără să verifici că funcția este derivabilă pe interval.
+## Întrebări
+? Semnele șirului lui Rolle sunt −, +, +. Câte rădăcini sunt?
++ una
+- două
+- niciuna
+= Este o singură schimbare de semn.
+? Ce puncte intră în șirul lui Rolle, în afară de capete?
++ rădăcinile derivatei
+- rădăcinile funcției
+- punctele de inflexiune
+= Acolo se schimbă monotonia.
+? f(a) = 0 și f′(a) = 0. Rădăcina a este:
++ cel puțin dublă
+- simplă
+- imposibilă
+= Graficul atinge axa fără să o taie ca la o rădăcină simplă.
+? Derivata are 2 rădăcini reale. Câte rădăcini poate avea funcția, cel mult?
++ 3
+- 2
+- 4
+= Sunt trei intervale, pe fiecare cel mult una.
+? Câte soluții reale are x³ + x = 5?
++ una
+- trei
+- niciuna
+= Derivata 3x² + 1 este pozitivă, deci funcția crește mereu.
+# Inegalități demonstrate cu ajutorul derivatei
+@cuvinte demonstrează inegalitatea, e la x mai mare ca x plus 1, ln x mai mic ca x minus 1, minim global, studiu de funcție, mate-info
+## Pe scurt
+Ca să arăți că A(x) ≥ B(x), studiezi funcția f(x) = A(x) − B(x). Îi cauți minimul cu derivata. Dacă minimul este cel puțin 0, inegalitatea este demonstrată.
+## Definiții
+Minim global: cea mai mică valoare a funcției pe tot domeniul.
+Tabel de variație: tabelul cu semnul derivatei și monotonia funcției.
+## Formule
+eˣ ≥ x + 1, pentru orice x real, cu egalitate în x = 0
+ln x ≤ x − 1, pentru orice x > 0, cu egalitate în x = 1
+sin x < x < tg x, pentru x în (0, π/2)
+## Exemplu rezolvat
+Arată că eˣ ≥ x + 1.
+f(x) = eˣ − x − 1, f′(x) = eˣ − 1. f′ < 0 pentru x < 0 și f′ > 0 pentru x > 0.
+f scade până în 0 și apoi crește, deci minimul este f(0) = 1 − 0 − 1 = 0.
+Așadar f(x) ≥ 0, adică eˣ ≥ x + 1.
+## Greșeli frecvente
+Derivezi ambii membri ai inegalității și compari derivatele. Nu este corect fără valoarea de pornire.
+Găsești punctul critic, dar nu arăți că este minim.
+Uiți domeniul: la ln x trebuie x > 0.
+## Întrebări
+? Ce funcție studiezi ca să arăți că ln x ≤ x − 1?
++ f(x) = x − 1 − ln x
+- f(x) = ln x
+- f(x) = (x − 1)·ln x
+= Diferența celor doi membri.
+? f are minimul 0. Ce urmează?
++ f(x) ≥ 0 pentru orice x din domeniu
+- f(x) = 0 mereu
+- f este crescătoare
+= Nicio valoare nu este sub minim.
+? În ce punct are f(x) = x − 1 − ln x minimul?
++ x = 1
+- x = 0
+- x = e
+= f′(x) = 1 − 1/x = 0.
+? Folosind eˣ ≥ x + 1 pentru x = 0,1, obținem:
++ e^0,1 ≥ 1,1
+- e^0,1 ≤ 1,1
+- e^0,1 = 1
+= Înlocuim direct.
+? Ce trebuie verificat pe lângă f′(a) = 0?
++ că f scade înainte de a și crește după a
+- că a este întreg
+- că f(a) este pozitiv
+= Altfel punctul ar putea fi maxim.
+# Șiruri definite prin recurență
+@cuvinte recurență, șir recurent, limita unui șir recurent, xn+1, monoton și mărginit, Weierstrass, punct fix, mate-info
+## Pe scurt
+Într-un șir recurent, fiecare termen se calculează din cel dinainte. Ca să îi afli limita, arăți că șirul este monoton și mărginit, apoi treci la limită în relația de recurență.
+## Definiții
+Recurență de ordinul întâi: xₙ₊₁ = f(xₙ).
+Teorema lui Weierstrass: orice șir monoton și mărginit este convergent.
+Punct fix: număr L cu f(L) = L.
+## Formule
+Dacă xₙ → L și f este continuă, atunci L = f(L)
+xₙ₊₁ = a·xₙ + b, a ≠ 1: xₙ = aⁿ·(x₀ − c) + c, unde c = b/(1 − a)
+## Exemplu rezolvat
+x₀ = 0, xₙ₊₁ = √(2 + xₙ).
+Mărginit: dacă xₙ < 2, atunci xₙ₊₁ < √4 = 2. Cum x₀ < 2, toți termenii sunt sub 2.
+Crescător: x² < 2 + x pentru 0 ≤ x < 2, deci xₙ < xₙ₊₁.
+Deci șirul are limită L. L = √(2 + L), L² − L − 2 = 0, L = 2 sau L = −1. Termenii sunt pozitivi, deci L = 2.
+## Greșeli frecvente
+Treci la limită fără să arăți că limita există.
+Păstrezi ambele soluții ale ecuației L = f(L).
+Confunzi mărginirea cu convergența: (−1)ⁿ este mărginit, dar nu are limită.
+## Întrebări
+? Ce teoremă garantează limita unui șir monoton și mărginit?
++ teorema lui Weierstrass
+- teorema lui Rolle
+- teorema lui Viète
+= Este folosită la aproape toate șirurile recurente.
+? xₙ₊₁ = xₙ/2 + 3 converge. Limita este:
++ 6
+- 3
+- 2
+= L = L/2 + 3.
+? De ce nu este convergent șirul (−1)ⁿ?
++ nu se apropie de un singur număr
+- nu este mărginit
+- are termeni negativi
+= Sare între −1 și 1.
+? xₙ₊₁ = 3xₙ, x₀ = 2. Cât este x₃?
++ 54
+- 18
+- 24
+= 2, 6, 18, 54.
+? Ce este un punct fix al lui f?
++ un număr L cu f(L) = L
+- un număr cu f(L) = 0
+- un maxim al lui f
+= Posibilele limite finite ale șirului sunt puncte fixe.
+# Criteriul cleștelui și criteriul raportului la șiruri
+@cuvinte criteriul cleștelui, criteriul raportului, limită de șir, sandwich, majorare, minorare, Cesaro-Stolz, mate-info
+## Pe scurt
+Când o limită nu se vede direct, prinzi șirul între două șiruri cu aceeași limită. La șirurile cu puteri și factoriale se folosește raportul dintre doi termeni vecini.
+## Definiții
+Criteriul cleștelui: dacă aₙ ≤ xₙ ≤ bₙ și aₙ, bₙ au aceeași limită L, atunci xₙ → L.
+Criteriul raportului: pentru xₙ > 0, dacă xₙ₊₁/xₙ → L și L < 1, atunci xₙ → 0; dacă L > 1, atunci xₙ → ∞.
+Cesàro-Stolz: limita lui aₙ/bₙ este limita lui (aₙ₊₁ − aₙ)/(bₙ₊₁ − bₙ), dacă bₙ crește la ∞ și a doua limită există.
+## Formule
+n! crește mai repede decât aⁿ, care crește mai repede decât nᵏ, care crește mai repede decât ln n (a > 1)
+## Exemplu rezolvat
+xₙ = 1/(n² + 1) + 1/(n² + 2) + … + 1/(n² + n).
+Sunt n termeni, fiecare între 1/(n² + n) și 1/(n² + 1).
+n/(n² + n) ≤ xₙ ≤ n/(n² + 1). Ambele margini tind la 0, deci xₙ → 0.
+Pentru yₙ = 2ⁿ/n!: yₙ₊₁/yₙ = 2/(n + 1) → 0 < 1, deci yₙ → 0.
+## Greșeli frecvente
+Majorezi și minorezi cu șiruri care au limite diferite; atunci nu afli nimic.
+Aplici criteriul raportului când limita este exact 1.
+Numeri greșit termenii sumei.
+## Întrebări
+? Cât este limita lui sin(n)/n?
++ 0
+- 1
+- nu există
+= −1/n ≤ sin(n)/n ≤ 1/n.
+? xₙ₊₁/xₙ → 1/3, xₙ > 0. Atunci xₙ tinde la:
++ 0
+- 1/3
+- ∞
+= Limita raportului este sub 1.
+? Ce spune criteriul raportului când limita este 1?
++ nimic
+- limita șirului este 1
+- limita șirului este 0
+= Trebuie altă metodă.
+? Care crește mai repede: 2ⁿ sau n¹⁰?
++ 2ⁿ
+- n¹⁰
+- la fel
+= Orice exponențială cu baza peste 1 întrece orice putere.
+? Limita lui 5ⁿ/n! este:
++ 0
+- 5
+- ∞
+= Raportul 5/(n + 1) tinde la 0.

@@ -1,0 +1,288 @@
+@materie Matematică
+@clasa XII
+@capitol Mate-info: algebră, completări
+# Polinoame ireductibile și descompunerea în factori
+@cuvinte polinom ireductibil, descompunere în factori, rădăcini complexe, rădăcini raționale, Eisenstein, peste R, peste Q, peste C, factori de gradul doi, mate-info
+## Pe scurt
+Un polinom ireductibil nu se mai poate scrie ca produs de polinoame de grad mai mic. Răspunsul depinde de mulțimea de numere: x² + 1 este ireductibil peste ℝ, dar nu și peste ℂ.
+## Definiții
+Ireductibil peste K: nu este produs de două polinoame neconstante cu coeficienți în K.
+Peste ℂ, ireductibile sunt doar polinoamele de gradul 1.
+Peste ℝ, ireductibile sunt cele de gradul 1 și cele de gradul 2 cu Δ < 0.
+## Formule
+Coeficienți reali: dacă a + bi este rădăcină, și a − bi este rădăcină
+Coeficienți raționali: dacă a + √b este rădăcină (√b irațional), și a − √b este rădăcină
+Rădăcinile raționale p/q: p divide termenul liber, q divide coeficientul dominant
+## Exemplu rezolvat
+Descompune f = X³ − 3X² + 4X − 2.
+Divizorii lui 2: ±1, ±2. f(1) = 1 − 3 + 4 − 2 = 0, deci X − 1 divide f.
+Împărțim: f = (X − 1)(X² − 2X + 2). La X² − 2X + 2, Δ = −4 < 0.
+Peste ℝ descompunerea se oprește. Peste ℂ: f = (X − 1)(X − 1 − i)(X − 1 + i).
+## Greșeli frecvente
+Spui „ireductibil” fără să spui peste ce mulțime.
+Crezi că un polinom fără rădăcini reale este ireductibil peste ℝ. X⁴ + 4 nu are rădăcini reale, dar este (X² + 2X + 2)(X² − 2X + 2).
+Uiți rădăcinile negative când încerci divizorii.
+## Întrebări
+? X² + 1 este ireductibil peste:
++ ℝ
+- ℂ
+- orice mulțime
+= Peste ℂ este (X − i)(X + i).
+? Un polinom cu coeficienți reali are rădăcina 2 + 3i. Ce altă rădăcină are?
++ 2 − 3i
+- −2 + 3i
+- 3 + 2i
+= Rădăcinile complexe apar în perechi conjugate.
+? Ce rădăcini raționale poate avea X³ − X + 6?
++ doar ±1, ±2, ±3, ±6
+- orice fracție
+- niciuna
+= Divizorii termenului liber.
+? Poate avea un polinom real de gradul 3 zero rădăcini reale?
++ nu, are cel puțin una
+- da
+- doar dacă este ireductibil
+= Cele complexe vin în perechi, deci rămâne una reală.
+? X² − 2 este ireductibil peste:
++ ℚ
+- ℝ
+- ℂ
+= √2 nu este rațional.
+# Relațiile lui Viète pentru gradul 3 și 4
+@cuvinte Viète gradul 3, suma rădăcinilor, produsul rădăcinilor, x1+x2+x3, suma pătratelor rădăcinilor, polinom gradul trei, polinom gradul patru, mate-info
+## Pe scurt
+Coeficienții unui polinom ascund suma și produsele rădăcinilor. Nu trebuie să rezolvi ecuația ca să afli suma, suma pătratelor sau produsul rădăcinilor.
+## Definiții
+S₁: suma rădăcinilor. S₂: suma produselor de câte două. S₃: suma produselor de câte trei.
+## Formule
+aX³ + bX² + cX + d: S₁ = −b/a, S₂ = c/a, S₃ = −d/a
+aX⁴ + bX³ + cX² + dX + e: S₁ = −b/a, S₂ = c/a, S₃ = −d/a, S₄ = e/a
+Suma pătratelor: S₁² − 2S₂
+Suma inverselor la gradul 3: S₂/S₃
+## Exemplu rezolvat
+X³ − 4X² + X + 6 = 0.
+S₁ = 4, S₂ = 1, S₃ = −6.
+Suma pătratelor: 16 − 2 = 14. Suma inverselor: 1/(−6) = −1/6.
+Verificare: rădăcinile sunt −1, 2, 3. Suma 4, pătratele 1 + 4 + 9 = 14.
+Suma cuburilor: din x³ = 4x² − x − 6 adunat pentru cele trei rădăcini: 4·14 − 4 − 18 = 34, adică −1 + 8 + 27.
+## Greșeli frecvente
+Semnele alternează: −, +, −, +. Nu pui minus peste tot.
+Uiți să împarți la coeficientul dominant.
+Uiți coeficientul zero: la X³ + 5X − 2, S₁ = 0.
+## Întrebări
+? Pentru X³ − 6X² + 11X − 6, suma rădăcinilor este:
++ 6
+- −6
+- 11
+= −b/a = 6.
+? Pentru 2X³ + 4X² − 3X + 10, produsul rădăcinilor este:
++ −5
+- 5
+- 10
+= −d/a = −10/2.
+? X³ + 5X − 2 are suma pătratelor rădăcinilor:
++ −10
+- 10
+- 25
+= 0² − 2·5; fiind negativă, nu toate rădăcinile sunt reale.
+? La gradul 4, produsul celor patru rădăcini este:
++ e/a
+- −e/a
+- −b/a
+= Semnul este plus la gradul par.
+? S₁ = 3 și S₂ = 2. Suma pătratelor este:
++ 5
+- 9
+- 7
+= 9 − 4.
+# Rădăcinile unității și grupul lor
+@cuvinte rădăcinile de ordin n ale unității, grupul Un, z la n egal 1, epsilon, rădăcini complexe, grup ciclic, poligon regulat, mate-info
+## Pe scurt
+Ecuația zⁿ = 1 are exact n soluții complexe. Ele stau pe cercul de rază 1, în vârfurile unui poligon regulat, și formează un grup față de înmulțire.
+## Definiții
+Rădăcină de ordin n a unității: număr complex z cu zⁿ = 1.
+Uₙ: mulțimea celor n rădăcini; (Uₙ, ·) este grup ciclic.
+Generator: o rădăcină ale cărei puteri le dau pe toate celelalte.
+## Formule
+zₖ = cos(2kπ/n) + i·sin(2kπ/n), k = 0, 1, …, n − 1
+Suma tuturor rădăcinilor: 0, pentru n ≥ 2
+Pentru n = 3: ε² + ε + 1 = 0, ε³ = 1
+## Exemplu rezolvat
+Calculează (1 + ε)⁶, unde ε este o rădăcină de ordin 3 a unității, ε ≠ 1.
+Din ε² + ε + 1 = 0, avem 1 + ε = −ε².
+(−ε²)⁶ = ε¹² = (ε³)⁴ = 1.
+U₄ = {1, i, −1, −i}; generatorii sunt i și −i.
+## Greșeli frecvente
+Crezi că z³ = 1 are doar soluția 1. Aceasta este doar soluția reală.
+Uiți că argumentul se împarte la n: 2kπ/n, nu 2kπ.
+Spui că orice element generează grupul. −1 nu generează U₄.
+## Întrebări
+? Câte soluții complexe are z⁵ = 1?
++ 5
+- 1
+- 2
+= Gradul ecuației dă numărul de soluții.
+? Suma rădăcinilor de ordin 6 ale unității este:
++ 0
+- 1
+- 6
+= Vectorii spre vârfurile unui hexagon regulat se anulează.
+? ε³ = 1, ε ≠ 1. Cât este ε¹⁰⁰?
++ ε
+- 1
+- ε²
+= 100 = 3·33 + 1.
+? Ce figură formează soluțiile lui z⁴ = 1?
++ un pătrat
+- un triunghi
+- o dreaptă
+= Patru puncte egal depărtate pe cerc.
+? Ce element este neutru în (Uₙ, ·)?
++ 1
+- 0
+- i
+= Înmulțirea cu 1 nu schimbă nimic.
+# Grupul permutărilor S₃ și grupuri necomutative
+@cuvinte grupul S3, permutări, grup necomutativ, tabla operației, compunerea permutărilor, subgrup, ordin, mate-info
+## Pe scurt
+Permutările mulțimii {1, 2, 3} formează cel mai mic grup în care ordinea operației contează. Are 6 elemente și se citește dintr-o tablă.
+## Definiții
+S₃: grupul celor 3! = 6 permutări de trei elemente, cu compunerea.
+Transpoziție: schimbă două elemente și îl lasă pe al treilea pe loc.
+Ciclu de lungime 3: mută circular toate cele trei elemente.
+Subgrup: parte a grupului care este ea însăși grup.
+## Formule
+Ordinul unei transpoziții: 2. Ordinul unui ciclu de lungime 3: 3
+Lagrange: ordinul unui subgrup divide ordinul grupului, deci în S₃ sunt posibile 1, 2, 3, 6
+## Exemplu rezolvat
+Fie a = (1 2), care schimbă 1 cu 2, și b = (2 3), care schimbă 2 cu 3. Compunem de la dreapta la stânga.
+a∘b: 1 → 1 → 2; 2 → 3 → 3; 3 → 2 → 1. Rezultat: 1→2, 2→3, 3→1.
+b∘a: 1 → 2 → 3; 2 → 1 → 1; 3 → 3 → 2. Rezultat: 1→3, 2→1, 3→2.
+Cele două sunt diferite, deci S₃ nu este comutativ.
+## Greșeli frecvente
+Compui de la stânga la dreapta când convenția este invers.
+Crezi că orice grup este comutativ.
+Crezi că S₃ are un element de ordin 6; ordinele sunt doar 1, 2 și 3.
+## Întrebări
+? Câte elemente are S₃?
++ 6
+- 3
+- 9
+= 3! = 6.
+? Câte elemente are S₄?
++ 24
+- 16
+- 12
+= 4! = 24.
+? Ce este inversa unei transpoziții?
++ ea însăși
+- un ciclu de lungime 3
+- nu există
+= Dacă schimbi de două ori, revii la început.
+? Poate avea S₃ un subgrup cu 4 elemente?
++ nu, 4 nu divide 6
+- da
+- doar dacă este comutativ
+= Este teorema lui Lagrange.
+? Grupul (ℤ₆, +) și S₃ au câte 6 elemente. Sunt izomorfe?
++ nu, unul este comutativ și celălalt nu
+- da, au același număr de elemente
+- nu se poate ști
+= Izomorfismul păstrează comutativitatea.
+# Inelul matricelor: elemente inversabile și divizori ai lui zero
+@cuvinte divizori ai lui zero, inelul M2, matrice inversabile, element inversabil, inel necomutativ, nilpotent, idempotent, mate-info
+## Pe scurt
+Matricele pătratice se pot aduna și înmulți, deci formează un inel. Spre deosebire de numere, produsul a două matrice nenule poate fi matricea nulă, iar ordinea înmulțirii contează.
+## Definiții
+Divizori ai lui zero: elemente nenule a, b cu a·b = 0.
+Element inversabil: are invers la înmulțire. Matricele inversabile sunt cele cu determinant nenul.
+Nilpotentă: Aᵏ = O pentru un k. Idempotentă: A² = A.
+## Formule
+M₂(ℝ): A inversabilă ⇔ det A ≠ 0
+M₂(ℤ): A inversabilă în inel ⇔ det A = 1 sau det A = −1
+În ℤₙ: â inversabil ⇔ cmmdc(a, n) = 1
+## Exemplu rezolvat
+A are liniile 1, 0 și 0, 0. B are liniile 0, 0 și 0, 1.
+A·B = O₂, deși A ≠ O₂ și B ≠ O₂: sunt divizori ai lui zero.
+A² = A, deci A este idempotentă.
+N cu liniile 0, 1 și 0, 0 are N² = O₂, deci este nilpotentă.
+În ℤ₆: 2̂·3̂ = 0̂, deci 2̂ și 3̂ sunt divizori ai lui zero. Inversabile sunt 1̂ și 5̂.
+## Greșeli frecvente
+Din A·B = O tragi concluzia că una dintre ele este nulă.
+Simplifici cu o matrice neinversabilă: din A·B = A·C nu rezultă mereu B = C.
+Spui că o matrice cu elemente întregi și det 2 este inversabilă în M₂(ℤ); inversa ei are fracții.
+## Întrebări
+? O matrice cu det A = 2 este inversabilă în M₂(ℤ)?
++ nu
+- da
+- doar dacă este simetrică
+= Inversa are determinantul 1/2, care nu este întreg.
+? Ce elemente inversabile are ℤ₈?
++ 1, 3, 5, 7
+- 2, 4, 6
+- toate în afară de 0
+= Cele prime cu 8.
+? A² = O₂ și A ≠ O₂. A este:
++ nilpotentă
+- inversabilă
+- idempotentă
+= O putere a ei este zero.
+? Poate fi o matrice inversabilă divizor al lui zero?
++ nu
+- da
+- doar în M₂(ℤ)
+= Înmulțind A·B = O cu A⁻¹ rezultă B = O.
+? ℤ₇ are divizori ai lui zero?
++ nu, este corp
+- da, 2 și 5
+- da, 7 singur
+= 7 este număr prim.
+# Recapitulare pentru Bac M1: cum abordezi subiectele
+@cuvinte bacalaureat mate-info, subiecte bac, M1, subiectul I, subiectul II, subiectul III, cum învăț pentru bac la mate, punctaj, recapitulare, mate-info
+## Pe scurt
+La Bac, subiectul are trei părți a câte 30 de puncte, plus 10 din oficiu. Prima parte cere noțiuni din clasele IX-X, a doua algebră din XI-XII, a treia analiză din XI-XII. Câștigi cel mai mult dacă rezolvi sigur subiectul I și punctele a).
+## Definiții
+Subiectul I: 6 exerciții scurte, a câte 5 puncte.
+Subiectul al II-lea: o problemă cu matrice sau sisteme și una cu legi de compoziție sau polinoame.
+Subiectul al III-lea: o problemă cu derivate și una cu integrale.
+Barem: lista pașilor pentru care se dau puncte.
+## Formule
+Timp: 3 ore. Un plan bun: 40 de minute la I, 55 la II, 55 la III, 30 pentru verificare.
+Nota = (puncte obținute + 10)/10
+## Exemplu rezolvat
+Cum împarți recapitularea în 8 săptămâni:
+Săptămânile 1-2: progresii, ecuații, logaritmi, combinări, vectori, trigonometrie.
+Săptămânile 3-4: matrice, determinanți, sisteme, legi de compoziție, polinoame.
+Săptămânile 5-6: limite, derivate, primitive, integrale.
+Săptămânile 7-8: câte o variantă completă la două zile, cronometrat, apoi refaci doar ce ai greșit.
+## Greșeli frecvente
+Sari pașii. Punctele se dau pe pași, nu doar pe rezultat.
+Uiți condițiile de existență la logaritmi și radicali.
+Te blochezi la un punct c) și nu mai ajungi la puncte a) ușoare.
+Nu citești „arătați că”: rezultatul este deja dat, deci îl poți folosi la punctul următor.
+## Întrebări
+? Câte puncte sunt din oficiu?
++ 10
+- 5
+- 20
+= Nota pornește de la 1.
+? La ce folosește rezultatul de la „arătați că” dacă nu l-ai demonstrat?
++ îl poți folosi la punctul următor
+- nu îl poți folosi
+- primești punctajul oricum
+= Enunțul îl garantează.
+? Ce verifici întâi la o ecuație cu logaritmi?
++ condițiile de existență
+- rezultatul final
+- graficul
+= Soluțiile din afara domeniului se elimină.
+? Ai 75 de puncte în afara oficiului. Ce notă ai?
++ 8,5
+- 7,5
+- 8
+= (75 + 10)/10.
+? Ce tip de punct aduce sigur, de obicei, cele mai rapide puncte?
++ punctele a) și subiectul I
+- punctele c)
+- ultimul exercițiu
+= Cer calcule directe.

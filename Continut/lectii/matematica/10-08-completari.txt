@@ -1,0 +1,276 @@
+@materie Matematică
+@clasa X
+@capitol Mate-info: completări
+# Triunghiul lui Pascal și sume de combinări
+@cuvinte triunghiul lui Pascal, suma combinărilor, 2 la n, combinări complementare, identități cu combinări, coeficienți binomiali, mate-info
+## Pe scurt
+Combinările se pot așeza într-un triunghi în care fiecare număr este suma celor două de deasupra. Din binomul lui Newton se obțin sume de combinări fără să le calculezi pe rând.
+## Definiții
+Triunghiul lui Pascal: pe linia n stau C(n, 0), C(n, 1), …, C(n, n).
+Combinări complementare: C(n, k) = C(n, n − k).
+## Formule
+C(n, k) = C(n − 1, k − 1) + C(n − 1, k)
+C(n, 0) + C(n, 1) + … + C(n, n) = 2ⁿ
+Suma cu indici pari = suma cu indici impari = 2ⁿ⁻¹, pentru n ≥ 1
+C(n, 1) + 2C(n, 2) + … + nC(n, n) = n·2ⁿ⁻¹
+## Exemplu rezolvat
+Câte submulțimi cu număr par de elemente are o mulțime cu 7 elemente?
+C(7, 0) + C(7, 2) + C(7, 4) + C(7, 6) = 1 + 21 + 35 + 7 = 64 = 2⁶.
+Linia 5 a triunghiului: 1, 5, 10, 10, 5, 1, cu suma 32 = 2⁵.
+## Greșeli frecvente
+Numeri liniile de la 1; vârful triunghiului este linia 0.
+Uiți C(n, 0) = 1 în sumă, adică submulțimea vidă.
+Confunzi 2ⁿ cu n².
+## Întrebări
+? Câte submulțimi are o mulțime cu 5 elemente?
++ 32
+- 25
+- 10
+= 2⁵.
+? C(10, 3) = 120. Cât este C(10, 7)?
++ 120
+- 30
+- 210
+= Combinări complementare.
+? Ce linie urmează după 1, 4, 6, 4, 1?
++ 1, 5, 10, 10, 5, 1
+- 1, 5, 9, 9, 5, 1
+- 1, 8, 12, 8, 1
+= Fiecare termen este suma vecinilor de deasupra.
+? C(6, 1) + C(6, 3) + C(6, 5) este:
++ 32
+- 64
+- 26
+= 6 + 20 + 6 = 2⁵.
+? C(8, 2) + C(8, 3) este egal cu:
++ C(9, 3)
+- C(16, 5)
+- C(8, 5)
+= 28 + 56 = 84.
+# Inecuații exponențiale și logaritmice
+@cuvinte inecuații logaritmice, inecuații exponențiale, baza subunitară, se schimbă semnul, condiții de existență, log mai mare, mate-info
+## Pe scurt
+La inecuațiile cu puteri și logaritmi contează baza. Dacă baza este peste 1, semnul se păstrează. Dacă baza este între 0 și 1, semnul se schimbă. La logaritmi, condițiile de existență se pun la început.
+## Definiții
+Bază supraunitară: a > 1; funcția este crescătoare.
+Bază subunitară: 0 < a < 1; funcția este descrescătoare.
+## Formule
+a > 1: aˣ > aʸ ⇔ x > y; logₐ x > logₐ y ⇔ x > y > 0
+0 < a < 1: aˣ > aʸ ⇔ x < y; logₐ x > logₐ y ⇔ 0 < x < y
+## Exemplu rezolvat
+log₂(x − 1) < 3.
+Condiție: x − 1 > 0, deci x > 1.
+Baza 2 > 1: x − 1 < 8, deci x < 9. Soluția: x în (1, 9).
+(1/3)ˣ ≥ 9: 9 = (1/3)⁻². Baza subunitară schimbă semnul: x ≤ −2.
+## Greșeli frecvente
+Uiți condițiile de existență și scrii x < 9 în loc de (1, 9).
+Nu schimbi semnul la baza subunitară.
+Împarți la ln a fără să te uiți la semnul lui; ln(1/3) este negativ.
+## Întrebări
+? 2ˣ > 16 are soluția:
++ x > 4
+- x < 4
+- x > 8
+= 16 = 2⁴ și baza este peste 1.
+? (1/2)ˣ > 8 are soluția:
++ x < −3
+- x > −3
+- x > 3
+= 8 = (1/2)⁻³ și semnul se schimbă.
+? log₃ x > 2 are soluția:
++ x > 9
+- x > 6
+- 0 < x < 9
+= 3² = 9.
+? Condiția de existență pentru lg(5 − x) este:
++ x < 5
+- x > 5
+- x ≠ 5
+= Ce este sub logaritm trebuie să fie pozitiv.
+? log₀,₅ x > 1 are soluția:
++ 0 < x < 0,5
+- x > 0,5
+- x < 0
+= Baza subunitară inversează; rămâne condiția x > 0.
+# Rădăcinile de ordin n ale unui număr complex
+@cuvinte rădăcini complexe de ordin n, radical complex, rădăcina pătrată a unui număr complex, z la n egal w, formula lui Moivre, modul și argument, mate-info
+## Pe scurt
+Orice număr complex nenul are exact n rădăcini de ordin n. Ele au același modul și sunt așezate la unghiuri egale pe un cerc.
+## Definiții
+Rădăcină de ordin n a lui w: număr z cu zⁿ = w.
+Modulul r și argumentul θ: w = r(cos θ + i·sin θ).
+## Formule
+zₖ = ⁿ√r · (cos((θ + 2kπ)/n) + i·sin((θ + 2kπ)/n)), k = 0, …, n − 1
+Rădăcina pătrată algebric: (x + yi)² = a + bi ⇔ x² − y² = a și 2xy = b
+## Exemplu rezolvat
+Rădăcinile pătrate ale lui 3 + 4i.
+x² − y² = 3, 2xy = 4. Modulul: x² + y² = √(9 + 16) = 5.
+Adunăm: 2x² = 8, x = ±2, apoi y = ±1. Rădăcinile: 2 + i și −2 − i.
+Verificare: (2 + i)² = 4 + 4i − 1 = 3 + 4i.
+Rădăcinile cubice ale lui 8: 2, −1 + i√3, −1 − i√3.
+## Greșeli frecvente
+Dai o singură rădăcină în loc de n.
+Împarți modulul la n în loc să extragi radicalul de ordin n.
+Uiți 2kπ și pierzi celelalte rădăcini.
+## Întrebări
+? Câte rădăcini cubice are un număr complex nenul?
++ 3
+- 1
+- 2
+= Gradul ecuației z³ = w este 3.
+? Rădăcinile pătrate ale lui −9 sunt:
++ 3i și −3i
+- 3 și −3
+- doar 3i
+= (3i)² = −9.
+? Modulul rădăcinilor de ordin 4 ale lui 16 este:
++ 2
+- 4
+- 8
+= ⁴√16 = 2.
+? Ce unghi este între două rădăcini cubice vecine?
++ 120°
+- 90°
+- 60°
+= 360°/3.
+? (1 + i)² este:
++ 2i
+- 2
+- 1 + 2i
+= 1 + 2i − 1.
+# Permutări, aranjamente și combinări cu repetiție
+@cuvinte permutări cu repetiție, anagrame cu litere care se repetă, aranjamente cu repetiție, combinări cu repetiție, câte coduri, câte parole, principiul produsului, mate-info
+## Pe scurt
+Când elementele se pot repeta, formulele obișnuite nu mai merg. Întrebarea cheie rămâne aceeași: contează ordinea? Se poate repeta un element?
+## Definiții
+Aranjamente cu repetiție: șiruri de k elemente din n, cu repetare.
+Permutări cu repetiție: așezări ale unor elemente dintre care unele sunt identice.
+Combinări cu repetiție: alegeri de k elemente din n feluri, fără ordine, cu repetare.
+## Formule
+Aranjamente cu repetiție: nᵏ
+Permutări cu repetiție: n!/(n₁!·n₂!·…)
+Combinări cu repetiție: C(n + k − 1, k)
+## Exemplu rezolvat
+Câte anagrame are cuvântul BANANA? 6 litere: A de 3 ori, N de 2 ori, B o dată.
+6!/(3!·2!·1!) = 720/12 = 60.
+Câte coduri PIN de 4 cifre există? 10⁴ = 10 000.
+În câte feluri alegi 3 cupe de înghețată din 5 arome, cu repetare? C(7, 3) = 35.
+## Greșeli frecvente
+Folosești n! când literele se repetă; numeri de mai multe ori aceeași anagramă.
+Inversezi nᵏ cu kⁿ. Gândește-te câte opțiuni ai la fiecare poziție.
+Folosești combinări simple când repetarea este permisă.
+## Întrebări
+? Câte anagrame are cuvântul MAMA?
++ 6
+- 24
+- 12
+= 4!/(2!·2!).
+? Câte numere de 3 cifre se pot forma doar cu cifrele 1 și 2?
++ 8
+- 6
+- 9
+= 2³.
+? Ce formulă folosești la coduri cu cifre care se pot repeta?
++ nᵏ
+- n!
+- C(n, k)
+= Fiecare poziție are n opțiuni.
+? Câte coduri de 2 litere diferite se fac din 5 litere?
++ 20
+- 25
+- 10
+= 5·4; fără repetare și cu ordine.
+? 4 bile identice se pun în 3 cutii. În câte feluri?
++ 15
+- 12
+- 81
+= C(4 + 3 − 1, 4) = C(6, 4).
+# Principiul cutiei (Dirichlet)
+@cuvinte principiul cutiei, Dirichlet, porumbei, cel puțin doi, existență, probleme de concurs, resturi, mate-info
+## Pe scurt
+Dacă ai mai multe obiecte decât cutii, cel puțin o cutie are două obiecte. Ideea pare evidentă, dar demonstrează multe afirmații de tip „există cel puțin doi”.
+## Definiții
+Principiul cutiei: n + 1 obiecte în n cutii ⇒ o cutie are cel puțin 2.
+Forma generală: N obiecte în n cutii ⇒ o cutie are cel puțin N/n, rotunjit în sus.
+## Formule
+minimul garantat = ⌈N/n⌉
+## Exemplu rezolvat
+Arată că între oricare 5 numere întregi există două cu diferența divizibilă cu 4.
+Cutiile: resturile la împărțirea cu 4, adică 0, 1, 2, 3. Sunt 4 cutii și 5 numere.
+Două numere au același rest, deci diferența lor se divide cu 4.
+Într-o clasă de 30 de elevi, cel puțin ⌈30/12⌉ = 3 sunt născuți în aceeași lună.
+## Greșeli frecvente
+Alegi cutiile greșit. De obicei cutiile sunt resturi, intervale sau culori.
+Spui care este cutia cu două obiecte; principiul arată doar că există.
+Crezi că arată „exact 2”; arată „cel puțin 2”.
+## Întrebări
+? Câte persoane trebuie ca să fie sigur două născute în aceeași zi a săptămânii?
++ 8
+- 7
+- 14
+= 7 zile, deci 7 + 1.
+? Într-un sertar sunt șosete albe și negre. Câte scoți pe întuneric ca să ai sigur o pereche?
++ 3
+- 2
+- 4
+= Două culori sunt două cutii.
+? 25 de bile în 6 cutii. O cutie are sigur cel puțin:
++ 5
+- 4
+- 6
+= ⌈25/6⌉ = 5.
+? Ce sunt cutiile la „diferența divizibilă cu 10”?
++ cele 10 resturi la împărțirea cu 10
+- cifrele de la 1 la 9
+- numerele pare
+= Același rest înseamnă diferență divizibilă.
+? Ce nu spune principiul cutiei?
++ care cutie are mai multe obiecte
+- că există o astfel de cutie
+- câte obiecte sunt garantate
+= Este o demonstrație de existență.
+# Medii, procente succesive și scumpiri
+@cuvinte procente succesive, scumpire urmată de ieftinire, creștere medie, factor de multiplicare, puncte procentuale, medie geometrică, mate-info
+## Pe scurt
+Procentele una după alta nu se adună, ci se înmulțesc factorii lor. O scumpire cu 20% urmată de o ieftinire cu 20% nu te aduce la prețul de la început.
+## Definiții
+Factor: 1 + p/100 la creștere, 1 − p/100 la scădere.
+Puncte procentuale: diferența dintre două procente; de la 10% la 12% sunt 2 puncte, dar o creștere relativă de 20%.
+Creșterea medie: același procent în fiecare an care dă același rezultat final.
+## Formule
+Valoarea finală = valoarea inițială × produsul factorilor
+Creșterea medie pe n ani: ⁿ√(final/inițial) − 1
+## Exemplu rezolvat
+Un preț de 500 lei crește cu 20%, apoi scade cu 20%.
+500 · 1,2 · 0,8 = 480 lei. În total a scăzut cu 4%.
+O populație crește de la 1 000 la 1 210 în doi ani: √1,21 − 1 = 0,1, deci 10% pe an.
+## Greșeli frecvente
+Aduni procentele: +20% și −20% nu dau 0.
+Calculezi al doilea procent din prețul inițial.
+Spui „a crescut cu 2%” când a crescut cu 2 puncte procentuale.
+## Întrebări
+? Un preț crește cu 10% de două ori. Creșterea totală este:
++ 21%
+- 20%
+- 100%
+= 1,1 · 1,1 = 1,21.
+? O valoare scade cu 50%, apoi crește cu 50%. Rezultatul este:
++ 75% din început
+- 100% din început
+- 50% din început
+= 0,5 · 1,5.
+? Cu cât trebuie să crească un preț scăzut cu 20% ca să revină?
++ 25%
+- 20%
+- 40%
+= 1/0,8 = 1,25.
+? Dobânda trece de la 5% la 7%. A crescut cu:
++ 2 puncte procentuale
+- 2%
+- 7%
+= Relativ, creșterea este de 40%.
+? Factorul pentru o reducere de 15% este:
++ 0,85
+- 1,15
+- 0,15
+= 1 − 0,15.

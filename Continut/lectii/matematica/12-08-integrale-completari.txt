@@ -1,0 +1,367 @@
+@materie Matematică
+@clasa XII
+@capitol Mate-info: integrale, completări
+# Integrala funcțiilor pare, impare și periodice
+@cuvinte integrală pe interval simetric, funcție pară, funcție impară, funcție periodică, integrală de la minus a la a, simetrie, mate-info
+## Pe scurt
+Simetria te scutește de calcule. Pe un interval simetric față de 0, integrala unei funcții impare este zero, iar a uneia pare este dublul integralei pe jumătatea dreaptă.
+## Definiții
+Funcție pară: f(−x) = f(x); graficul este simetric față de Oy.
+Funcție impară: f(−x) = −f(x); graficul este simetric față de origine.
+Funcție periodică de perioadă T: f(x + T) = f(x).
+## Formule
+f impară: ∫ de la −a la a din f = 0
+f pară: ∫ de la −a la a din f = 2 · ∫ de la 0 la a din f
+f periodică: ∫ de la a la a + T din f = ∫ de la 0 la T din f
+∫ de la a la b din f(x) = ∫ de la a la b din f(a + b − x)
+## Exemplu rezolvat
+∫ de la −2 la 2 din (x³ + 3x²) dx.
+x³ este impară: contribuie cu 0. 3x² este pară: 2 · ∫ de la 0 la 2 din 3x² = 2 · 8 = 16.
+Rezultat: 16.
+Cu regula a + b − x: I = ∫ de la 0 la π/2 din sin x/(sin x + cos x). Înlocuind x cu π/2 − x obții J cu cos x sus, J = I, iar I + J = π/2. Deci I = π/4.
+## Greșeli frecvente
+Aplici regula pe un interval care nu este simetric.
+Confunzi paritatea funcției cu faptul că exponentul este par; x² + x nu este nici pară, nici impară.
+Uiți factorul 2 la funcția pară.
+## Întrebări
+? ∫ de la −1 la 1 din x⁵ dx este:
++ 0
+- 1/6
+- 1/3
+= x⁵ este impară.
+? ∫ de la −3 la 3 din x² dx este:
++ 18
+- 9
+- 0
+= 2 · 27/3.
+? Funcția cos x este:
++ pară
+- impară
+- nici pară, nici impară
+= cos(−x) = cos x.
+? ∫ pe o perioadă completă din sin x este:
++ 0
+- 1
+- 2π
+= Ariile de deasupra și de sub axă se anulează.
+? Ce fel de funcție este x·sin x?
++ pară
+- impară
+- periodică
+= Produsul a două funcții impare este par.
+# Integrale recurente
+@cuvinte In, relație de recurență, integrală cu n, integrală din sin la n, reducere, integrare prin părți repetată, Wallis, șir de integrale, mate-info
+## Pe scurt
+Uneori integrala depinde de un număr natural n. Cu integrarea prin părți o scrii cu ajutorul celei dinainte și calculezi pas cu pas, de la cea mai simplă.
+## Definiții
+Integrală recurentă: șirul Iₙ în care fiecare termen se exprimă prin termeni cu indice mai mic.
+## Formule
+Iₙ = ∫ de la 0 la 1 din xⁿ·eˣ: Iₙ = e − n·Iₙ₋₁, I₀ = e − 1
+Iₙ = ∫ de la 0 la π/2 din sinⁿ x: Iₙ = ((n − 1)/n)·Iₙ₋₂, I₀ = π/2, I₁ = 1
+Iₙ = ∫ de la 0 la 1 din xⁿ/(x + 1): Iₙ + Iₙ₋₁ = 1/n, I₀ = ln 2
+## Exemplu rezolvat
+Calculează I₂ pentru Iₙ = ∫ de la 0 la 1 din xⁿ·eˣ dx.
+Prin părți: f = xⁿ, g′ = eˣ. Iₙ = [xⁿeˣ] de la 0 la 1 − n·∫ xⁿ⁻¹eˣ = e − n·Iₙ₋₁.
+I₀ = e − 1. I₁ = e − 1·(e − 1) = 1. I₂ = e − 2·1 = e − 2 ≈ 0,718.
+## Greșeli frecvente
+Uiți termenul [f·g] de la integrarea prin părți.
+Pornești de la un indice greșit, de exemplu I₀ în loc de I₁ la recurențele din doi în doi.
+Aplici relația pentru n = 0, unde nu este valabilă.
+## Întrebări
+? Iₙ = e − n·Iₙ₋₁ și I₁ = 1. Cât este I₂?
++ e − 2
+- e − 1
+- 2e
+= e − 2·1.
+? Cât este ∫ de la 0 la π/2 din sin² x?
++ π/4
+- π/2
+- 1
+= (1/2)·I₀ = (1/2)·(π/2).
+? Iₙ + Iₙ₋₁ = 1/n și I₀ = ln 2. Cât este I₁?
++ 1 − ln 2
+- ln 2
+- 1 + ln 2
+= I₁ = 1 − I₀.
+? Ce metodă dă, de obicei, relația de recurență?
++ integrarea prin părți
+- regula lui l'Hospital
+- teorema lui Fermat
+= Coboară puterea cu o unitate.
+? Cât este ∫ de la 0 la π/2 din sin³ x?
++ 2/3
+- 1/3
+- π/3
+= (2/3)·I₁ = 2/3.
+# Derivata unei integrale: teorema fundamentală a calculului
+@cuvinte derivata integralei, F(x) = integrală de la a la x, teorema fundamentală, primitivă, funcția arie, Leibniz-Newton, mate-info
+## Pe scurt
+Dacă aduni aria de sub grafic de la un punct fix până la x, obții o funcție a cărei derivată este chiar funcția de la început. Aceasta leagă derivata de integrală.
+## Definiții
+Funcția arie: F(x) = ∫ de la a la x din f(t) dt.
+t este variabila de integrare; x este capătul care se mișcă.
+## Formule
+f continuă ⇒ F este derivabilă și F′(x) = f(x)
+(∫ de la a la u(x) din f(t) dt)′ = f(u(x))·u′(x)
+∫ de la a la b din f = G(b) − G(a), pentru orice primitivă G (Leibniz-Newton)
+## Exemplu rezolvat
+F(x) = ∫ de la 1 la x² din ln t dt, pentru x > 0. Află F′(x).
+Capătul de sus este u(x) = x², cu u′(x) = 2x.
+F′(x) = ln(x²)·2x = 4x·ln x.
+Limită cu integrală: lim când x → 0 din (1/x)·∫ de la 0 la x din cos t dt = cos 0 = 1, cu l'Hospital.
+## Greșeli frecvente
+Uiți să înmulțești cu derivata capătului u(x).
+Scrii F′(x) = f(x) − f(a). Capătul fix dispare complet la derivare.
+Derivezi după t, deși variabila este x.
+## Întrebări
+? F(x) = ∫ de la 0 la x din e^(t²) dt. Cât este F′(x)?
++ e^(x²)
+- 2x·e^(x²)
+- e^(x²) − 1
+= Derivata funcției arie este funcția însăși.
+? F(x) = ∫ de la 0 la 3x din sin t dt. F′(x) este:
++ 3·sin(3x)
+- sin(3x)
+- cos(3x)
+= Se înmulțește cu derivata lui 3x.
+? Cât este F(a), dacă F(x) = ∫ de la a la x din f?
++ 0
+- f(a)
+- 1
+= Intervalul are lungimea zero.
+? f este pozitivă. Cum este F?
++ crescătoare
+- descrescătoare
+- constantă
+= F′ = f > 0.
+? Ce condiție cere teorema pentru f?
++ să fie continuă
+- să fie pară
+- să fie pozitivă
+= Altfel F poate să nu fie derivabilă peste tot.
+# Volumul corpurilor de rotație și lungimea graficului
+@cuvinte volum de rotație, corp de rotație, lungimea graficului, lungimea unei curbe, rotire în jurul axei Ox, volumul sferei cu integrală, volumul conului, mate-info
+## Pe scurt
+Dacă rotești graficul unei funcții în jurul axei Ox, obții un corp. Volumul lui este suma volumelor unor discuri foarte subțiri, adică o integrală cu π.
+## Definiții
+Corp de rotație: corpul descris de o regiune plană rotită complet în jurul unei axe.
+Lungimea graficului: lungimea curbei, măsurată de-a lungul ei.
+## Formule
+V = π · ∫ de la a la b din f²(x) dx
+L = ∫ de la a la b din √(1 + (f′(x))²) dx
+## Exemplu rezolvat
+Volumul sferei de rază R: f(x) = √(R² − x²), x de la −R la R.
+V = π·∫ (R² − x²) dx = π·[R²x − x³/3] de la −R la R = π·(2R³ − 2R³/3) = 4πR³/3.
+Lungimea lui f(x) = (2/3)·x·√x pe [0, 3]: f′(x) = √x, L = ∫ de la 0 la 3 din √(1 + x) dx = (2/3)·(8 − 1) = 14/3.
+## Greșeli frecvente
+Uiți pătratul: se integrează f², nu f.
+Uiți π.
+Ridici la pătrat integrala, nu funcția.
+## Întrebări
+? f(x) = x pe [0, 3]. Volumul corpului de rotație este:
++ 9π
+- 3π
+- 27π
+= π·27/3; este un con cu raza 3 și înălțimea 3.
+? Ce corp dă o funcție constantă f(x) = r?
++ un cilindru
+- o sferă
+- un con
+= Dreptunghiul rotit dă un cilindru.
+? f(x) = √x pe [0, 4]. V este:
++ 8π
+- 4π
+- 16π
+= π·∫ x dx = π·16/2.
+? Ce formulă dă lungimea graficului?
++ integrala din √(1 + f′²)
+- integrala din f²
+- integrala din |f|
+= Vine din teorema lui Pitagora pe bucăți mici.
+? Ce corp dă semicercul y = √(R² − x²)?
++ o sferă
+- un con
+- un cilindru
+= Diametrul stă pe axa Ox.
+# Centrul de greutate al unei plăci plane
+@cuvinte centrul de greutate al unei plăci, centroid, coordonatele centrului de greutate, placă omogenă, integrală aplicată, xG, yG, mate-info
+## Pe scurt
+Centrul de greutate este punctul în care o placă omogenă stă în echilibru. Coordonatele lui se află împărțind două integrale la aria plăcii.
+## Definiții
+Placă omogenă: placă subțire, cu aceeași densitate peste tot.
+Placa dintre axa Ox și graficul lui f ≥ 0, pentru x de la a la b, are aria A = ∫ f.
+## Formule
+xG = (1/A) · ∫ de la a la b din x·f(x) dx
+yG = (1/(2A)) · ∫ de la a la b din f²(x) dx
+Triunghi: G este la intersecția medianelor, la 2/3 de vârf și 1/3 de latură
+## Exemplu rezolvat
+Placa de sub f(x) = x², pentru x de la 0 la 1.
+A = 1/3. ∫ x·x² dx = 1/4, deci xG = (1/4)/(1/3) = 3/4.
+∫ x⁴ dx = 1/5, deci yG = (1/5)/(2/3) = 3/10.
+G(0,75; 0,3).
+## Greșeli frecvente
+Uiți factorul 1/2 la yG.
+Uiți să împarți la arie.
+Crezi că centrul este mereu la mijlocul intervalului; este tras spre partea mai lată.
+## Întrebări
+? Ce reprezintă A în formulele centrului de greutate?
++ aria plăcii
+- masa plăcii în kg
+- lungimea intervalului
+= La o placă omogenă densitatea se simplifică.
+? Placa de sub f(x) = 2, x de la 0 la 4, are centrul în:
++ (2, 1)
+- (4, 2)
+- (2, 2)
+= Este un dreptunghi; centrul este la intersecția diagonalelor.
+? Unde este centrul de greutate al unui triunghi omogen?
++ la intersecția medianelor
+- la intersecția înălțimilor
+- în centrul cercului înscris
+= Se află la o treime din fiecare mediană, de la latură.
+? Pentru f(x) = x pe [0, 3], xG este:
++ 2
+- 1,5
+- 1
+= (27/3)/(9/2) = 9/4,5.
+? O placă simetrică față de o dreaptă are centrul:
++ pe acea dreaptă
+- în afara plăcii
+- într-un colț
+= Cele două jumătăți se echilibrează.
+# Inegalități și limite cu integrale
+@cuvinte monotonia integralei, inegalități integrale, limita unui șir de integrale, xn de la 0 la 1, majorare, mate-info
+## Pe scurt
+Dacă o funcție este mai mică decât alta pe un interval, și integrala ei este mai mică. Așa se estimează integrale care nu se pot calcula și se află limite de șiruri de integrale.
+## Definiții
+Monotonia integralei: f ≤ g pe [a, b] implică ∫f ≤ ∫g.
+Margini: dacă m ≤ f ≤ M pe [a, b], atunci integrala este între m(b − a) și M(b − a).
+## Formule
+|∫ f| ≤ ∫ |f|
+∫ de la 0 la 1 din xⁿ dx = 1/(n + 1) → 0
+## Exemplu rezolvat
+Iₙ = ∫ de la 0 la 1 din xⁿ/(1 + x²) dx. Află limita.
+Pentru x în [0, 1], 1 + x² este între 1 și 2, deci 0 ≤ xⁿ/(1 + x²) ≤ xⁿ.
+Integrăm: 0 ≤ Iₙ ≤ 1/(n + 1). Cu criteriul cleștelui, Iₙ → 0.
+Monotonie: xⁿ⁺¹ ≤ xⁿ pe [0, 1], deci șirul Iₙ este descrescător.
+## Greșeli frecvente
+Folosești xⁿ⁺¹ ≤ xⁿ și pentru x > 1, unde inegalitatea se inversează.
+Majorezi cu o funcție a cărei integrală nu tinde la 0.
+Integrezi o inegalitate pe un interval scris invers, cu a > b.
+## Întrebări
+? f este între 2 și 5 pe [0, 3]. Integrala este între:
++ 6 și 15
+- 2 și 5
+- 0 și 3
+= Se înmulțește cu lungimea 3.
+? Limita lui ∫ de la 0 la 1 din xⁿ dx este:
++ 0
+- 1
+- ∞
+= 1/(n + 1) tinde la 0.
+? Pe [0, 1], care este mai mare: x² sau x³?
++ x²
+- x³
+- sunt egale
+= Puterile mai mari dau valori mai mici între 0 și 1.
+? Dacă f ≥ 0 pe [a, b], atunci integrala este:
++ cel puțin 0
+- exact 0
+- negativă
+= Este o arie.
+? Ce criteriu se folosește după majorare și minorare?
++ criteriul cleștelui
+- regula lui Cramer
+- schema lui Horner
+= Ambele margini trebuie să aibă aceeași limită.
+# Integrale trigonometrice
+@cuvinte integrala din sin pătrat, integrala din cos pătrat, integrala din tangentă, substituția tg x/2, formule trigonometrice la integrale, sin x cos x, mate-info
+## Pe scurt
+La puterile lui sin și cos contează dacă exponentul este par sau impar. La cel par se coboară gradul cu formula unghiului dublu, la cel impar se face o schimbare de variabilă.
+## Definiții
+Coborârea gradului: înlocuirea lui sin² x și cos² x cu expresii în cos 2x.
+Substituția universală: t = tg(x/2), care transformă orice fracție din sin și cos în fracție cu t.
+## Formule
+sin² x = (1 − cos 2x)/2, cos² x = (1 + cos 2x)/2
+∫ tg x dx = −ln|cos x| + C
+∫ 1/cos² x dx = tg x + C, ∫ 1/sin² x dx = −ctg x + C
+## Exemplu rezolvat
+∫ sin² x dx = ∫ (1 − cos 2x)/2 dx = x/2 − (sin 2x)/4 + C.
+∫ sin³ x dx = ∫ (1 − cos² x)·sin x dx. Cu t = cos x, dt = −sin x dx: −∫ (1 − t²) dt = −t + t³/3 + C = −cos x + (cos³ x)/3 + C.
+## Greșeli frecvente
+Scrii ∫ sin² x dx = sin³ x/3, ca la polinoame. Lipsește derivata lui sin x.
+Uiți să împarți la 2 când integrezi cos 2x.
+Uiți să schimbi capetele la integrala definită după substituție.
+## Întrebări
+? Ce formulă folosești la ∫ cos² x dx?
++ cos² x = (1 + cos 2x)/2
+- cos² x = 1 + sin² x
+- cos² x = 2cos x
+= Se coboară gradul.
+? ∫ sin² x·cos x dx este:
++ sin³ x/3 + C
+- cos³ x/3 + C
+- sin² x/2 + C
+= Cu t = sin x, dt = cos x dx.
+? ∫ cos 2x dx este:
++ (sin 2x)/2 + C
+- sin 2x + C
+- 2 sin 2x + C
+= Derivata lui sin 2x este 2cos 2x.
+? ∫ de la 0 la π din sin² x dx este:
++ π/2
+- π
+- 0
+= Media lui sin² pe [0, π] este 1/2.
+? O primitivă pentru 1/cos² x este:
++ tg x
+- ctg x
+- ln|cos x|
+= (tg x)′ = 1/cos² x.
+# Variabile aleatoare: medie, dispersie, repartiția binomială și Poisson
+@cuvinte variabilă aleatoare, speranța matematică, medie, dispersie, varianță, abatere, repartiția binomială, repartiția Poisson, lambda, evenimente rare, distribuție, mate-info
+## Pe scurt
+O variabilă aleatoare ia valori întâmplătoare, fiecare cu probabilitatea ei. Media spune cât iese, în medie, după multe încercări. Repartiția binomială numără reușitele din n încercări, iar Poisson numără evenimente rare într-un interval de timp.
+## Definiții
+Media (speranța): M(X) = suma produselor valoare × probabilitate.
+Dispersia: D²(X) = M(X²) − (M(X))²; arată cât de împrăștiate sunt valorile.
+Binomială: n încercări independente, fiecare cu probabilitatea de reușită p.
+Poisson: numărul de evenimente într-un interval, când apar independent, în medie λ.
+## Formule
+Binomială: P(X = k) = C(n, k)·pᵏ·(1 − p)ⁿ⁻ᵏ, M = np, D² = np(1 − p)
+Poisson: P(X = k) = λᵏ·e^(−λ)/k!, M = λ, D² = λ
+## Exemplu rezolvat
+La un birou sună în medie 2 telefoane pe oră. Care este probabilitatea să nu sune niciunul într-o oră?
+Poisson cu λ = 2: P(X = 0) = e⁻² ≈ 0,135, deci cam 13,5%.
+Exact 3 telefoane: P(X = 3) = 8·e⁻²/6 ≈ 0,180.
+Zar: M = (1 + 2 + 3 + 4 + 5 + 6)/6 = 3,5; M(X²) = 91/6, D² = 91/6 − 12,25 ≈ 2,92.
+## Greșeli frecvente
+Suma probabilităților nu este 1: ai uitat o valoare.
+Folosești λ pe oră când întrebarea este despre două ore. Atunci λ se dublează.
+Confunzi dispersia cu abaterea standard, care este radicalul ei.
+## Întrebări
+? Care este media numărului de steme din 10 aruncări cu banul?
++ 5
+- 10
+- 2,5
+= np = 10 · 0,5.
+? La Poisson cu λ = 3, media este:
++ 3
+- 9
+- e⁻³
+= Media și dispersia sunt ambele λ.
+? X ia valorile 0 și 10, fiecare cu probabilitatea 1/2. M(X) este:
++ 5
+- 10
+- 0
+= 0·1/2 + 10·1/2.
+? Ce repartiție descrie numărul de greșeli de tipar pe o pagină?
++ Poisson
+- uniformă
+- binomială cu n = 2
+= Sunt evenimente rare și independente.
+? Apeluri: în medie 4 pe oră. Cât este λ pentru 30 de minute?
++ 2
+- 4
+- 8
+= Jumătate de oră, jumătate din medie.
