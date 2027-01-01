@@ -1,0 +1,279 @@
+@materie Matematică
+@clasa IX
+@capitol Mate-info: completări
+# Ecuații și inecuații cu modul
+@cuvinte ecuație cu modul, inecuație cu modul, valoare absolută, |x|, explicitare modul, tabel de semn, distanță pe axă, mate-info
+## Pe scurt
+Modulul este distanța față de zero. Ecuația |x − a| = b cere punctele aflate la distanța b de a. Când sunt mai multe module, le explicitezi pe intervale.
+## Definiții
+|x| = x dacă x ≥ 0 și |x| = −x dacă x < 0.
+|a − b|: distanța dintre a și b pe axă.
+## Formule
+|E| = b, b ≥ 0 ⇔ E = b sau E = −b; dacă b < 0, nu are soluție
+|E| ≤ b ⇔ −b ≤ E ≤ b
+|E| ≥ b ⇔ E ≤ −b sau E ≥ b
+|a + b| ≤ |a| + |b|
+## Exemplu rezolvat
+|2x − 3| = 7: 2x − 3 = 7 dă x = 5; 2x − 3 = −7 dă x = −2.
+|x − 1| ≤ 4: −4 ≤ x − 1 ≤ 4, deci x în [−3, 5].
+|x − 1| + |x + 2| = 5. Pentru x < −2: 1 − x − x − 2 = 5, x = −3, bun. Pentru x între −2 și 1: 1 − x + x + 2 = 3 ≠ 5. Pentru x > 1: 2x + 1 = 5, x = 2, bun. Soluții: −3 și 2.
+## Greșeli frecvente
+Dai doar o soluție la |E| = b.
+Scrii |E| ≥ b ca interval dintr-o bucată.
+Nu verifici dacă soluția este în intervalul pe care lucrezi.
+## Întrebări
+? |x| = −3 are:
++ nicio soluție
+- x = 3
+- x = −3
+= O distanță nu este negativă.
+? |x − 2| < 3 are soluția:
++ (−1, 5)
+- (−5, 1)
+- (2, 3)
+= −3 < x − 2 < 3.
+? |−7| + |3| este:
++ 10
+- −4
+- 4
+= 7 + 3.
+? |x + 1| ≥ 2 are soluția:
++ x ≤ −3 sau x ≥ 1
+- −3 ≤ x ≤ 1
+- x ≥ 1
+= E ≤ −2 sau E ≥ 2.
+? Ce reprezintă |x − 5| pe axă?
++ distanța de la x la 5
+- suma lui x și 5
+- distanța de la x la 0
+= Este definiția geometrică.
+# Ecuații cu partea întreagă
+@cuvinte parte întreagă, ecuații cu parte întreagă, [x], floor, parte fracționară, {x}, identitatea lui Hermite, mate-info
+## Pe scurt
+Partea întreagă [x] este cel mai mare întreg care nu îl depășește pe x. Ca să rezolvi [E] = k, scrii k ≤ E < k + 1 și cauți k întreg.
+## Definiții
+[x]: partea întreagă; {x} = x − [x]: partea fracționară, mereu în [0, 1).
+## Formule
+[x] ≤ x < [x] + 1
+[x + n] = [x] + n, pentru n întreg
+Hermite: [x] + [x + 1/2] = [2x]
+## Exemplu rezolvat
+[(x + 1)/2] = (x − 1)/3. Fie k = (x − 1)/3, întreg, deci x = 3k + 1.
+k ≤ (3k + 2)/2 < k + 1 ⇒ 2k ≤ 3k + 2 < 2k + 2 ⇒ −2 ≤ k < 0, deci k = −2 sau k = −1.
+x = −5 sau x = −2.
+Verificare pentru x = −5: [−2] = −2 și (−6)/3 = −2. Corect.
+## Greșeli frecvente
+[−2,3] nu este −2, ci −3.
+Uiți că membrul drept trebuie să fie întreg.
+Scrii ≤ în loc de < la capătul din dreapta.
+## Întrebări
+? [−1,2] este:
++ −2
+- −1
+- 1
+= Cel mai mare întreg care nu îl depășește.
+? {−1,2} este:
++ 0,8
+- −0,2
+- 0,2
+= −1,2 − (−2).
+? [x] = 4 are soluția:
++ [4, 5)
+- (4, 5]
+- doar 4
+= 4 ≤ x < 5.
+? [3,7 + 5] este:
++ 8
+- 9
+- 8,7
+= [3,7] + 5.
+? În ce interval este {x}?
++ [0, 1)
+- (0, 1]
+- (−1, 1)
+= Poate fi 0, dar nu 1.
+# Sume telescopice și simbolul Σ
+@cuvinte sumă telescopică, sigma, simbolul sumă, suma primelor n numere, suma pătratelor, suma cuburilor, descompunere în fracții simple, 1/(k(k+1)), mate-info
+## Pe scurt
+Într-o sumă telescopică, termenii se reduc unul cu altul și rămân doar capetele. Trucul este să scrii fiecare termen ca o diferență.
+## Definiții
+Σ: simbolul pentru sumă; sub el stă începutul, deasupra capătul.
+Fracții simple: scrierea unei fracții ca diferență de fracții mai ușoare.
+## Formule
+1 + 2 + … + n = n(n + 1)/2
+1² + 2² + … + n² = n(n + 1)(2n + 1)/6
+1³ + 2³ + … + n³ = (n(n + 1)/2)²
+1/(k(k + 1)) = 1/k − 1/(k + 1)
+## Exemplu rezolvat
+S = 1/(1·2) + 1/(2·3) + … + 1/(99·100).
+Fiecare termen este 1/k − 1/(k + 1). Se reduc toți termenii din mijloc: S = 1 − 1/100 = 0,99.
+Cu radicali: 1/(√k + √(k + 1)) = √(k + 1) − √k. De la k = 1 la 99: √100 − 1 = 9.
+## Greșeli frecvente
+Reduci și capetele.
+La 1/(k(k + 2)) uiți factorul 1/2: este (1/2)(1/k − 1/(k + 2)).
+Confunzi suma pătratelor cu pătratul sumei.
+## Întrebări
+? 1 + 2 + … + 20 este:
++ 210
+- 200
+- 400
+= 20·21/2.
+? 1² + 2² + 3² + 4² este:
++ 30
+- 100
+- 24
+= 4·5·9/6.
+? Suma 1/(1·2) + … + 1/(9·10) este:
++ 9/10
+- 1/10
+- 1
+= 1 − 1/10.
+? 1³ + 2³ + 3³ este:
++ 36
+- 27
+- 14
+= (3·4/2)².
+? Ce rămâne într-o sumă telescopică?
++ primul și ultimul capăt
+- termenul din mijloc
+- nimic
+= Restul se anulează.
+# Produsul scalar a doi vectori
+@cuvinte produs scalar, vectori perpendiculari, unghiul dintre vectori, i și j, coordonate, modulul unui vector, cosinus, mate-info
+## Pe scurt
+Produsul scalar a doi vectori este un număr. El arată cât de mult merg vectorii în aceeași direcție. Dacă este zero, vectorii sunt perpendiculari.
+## Definiții
+Modulul unui vector: lungimea lui.
+Versorii i și j: vectori de lungime 1 pe axele Ox și Oy.
+## Formule
+u · v = |u|·|v|·cos α
+u(a, b), v(c, d): u · v = ac + bd
+|u| = √(a² + b²)
+u ⊥ v ⇔ ac + bd = 0; u ∥ v ⇔ ad = bc
+## Exemplu rezolvat
+u(3, 4), v(4, −3): u · v = 12 − 12 = 0, deci sunt perpendiculari.
+u(1, 2), v(3, 1): u · v = 5, |u| = √5, |v| = √10. cos α = 5/√50 = 1/√2, deci α = 45°.
+În triunghi: BC² = AB² + AC² − 2·AB·AC (produs scalar), adică teorema cosinusului.
+## Greșeli frecvente
+Crezi că rezultatul este un vector.
+Confunzi condiția de paralelism cu cea de perpendicularitate.
+Uiți radicalul la modul.
+## Întrebări
+? (2, 3) · (4, 1) este:
++ 11
+- 14
+- 24
+= 8 + 3.
+? Pentru ce m sunt perpendiculari (m, 2) și (3, −6)?
++ 4
+- −1
+- 1
+= 3m − 12 = 0.
+? |(6, 8)| este:
++ 10
+- 14
+- 48
+= √100.
+? u · v < 0 înseamnă că unghiul este:
++ obtuz
+- ascuțit
+- drept
+= Cosinusul este negativ.
+? (1, 2) și (3, 6) sunt:
++ paraleli
+- perpendiculari
+- egali
+= 1·6 = 2·3.
+# Vectori de poziție, relația lui Chasles, centrul de greutate
+@cuvinte Chasles, AB + BC = AC, vector de poziție, mijloc, centru de greutate vectorial, GA + GB + GC = 0, coliniaritate vectori, mate-info
+## Pe scurt
+Cu vectori, geometria devine calcul. Dacă mergi de la A la B și apoi la C, e ca și cum ai merge direct de la A la C. De aici ies mijlocul, centrul de greutate și coliniaritatea.
+## Definiții
+Vector de poziție al lui A: vectorul OA, de la o origine fixă O.
+Relația lui Chasles: AB + BC = AC, pentru orice puncte.
+## Formule
+AB = OB − OA
+M mijlocul lui AB: OM = (OA + OB)/2
+G centrul de greutate: OG = (OA + OB + OC)/3, GA + GB + GC = 0
+M pe BC cu BM/MC = k: AM = (AB + k·AC)/(1 + k)
+A, B, C coliniare ⇔ AB = t·AC
+## Exemplu rezolvat
+În triunghiul ABC, M este pe BC cu BM = 2·MC. Scrie AM cu AB și AC.
+k = 2: AM = (AB + 2·AC)/3.
+Verificare: dacă M ar fi în B, k = 0 și AM = AB. Corect.
+Arată că AB + CD = AD + CB: AB + CD = (AD + DB) + (CB + BD) = AD + CB.
+## Greșeli frecvente
+Scrii AB = OA − OB; ordinea este sfârșit minus început.
+Aplici lungimile ca la vectori: AB + BC = AC ca lungimi doar dacă punctele sunt coliniare, în ordine.
+La raport, pui k la vectorul greșit.
+## Întrebări
+? AB + BC + CA este:
++ vectorul nul
+- 3·AB
+- AC
+= Te întorci de unde ai plecat.
+? M este mijlocul lui BC. AM este:
++ (AB + AC)/2
+- AB + AC
+- (AB − AC)/2
+= k = 1.
+? AB, cu OA și OB cunoscuți, este:
++ OB − OA
+- OA − OB
+- OA + OB
+= Capăt minus început.
+? GA + GB + GC = 0 arată că G este:
++ centrul de greutate
+- ortocentrul
+- mijlocul lui BC
+= Proprietatea medianelor.
+? AB = 3·AC înseamnă că A, B, C sunt:
++ coliniare
+- vârfuri de triunghi echilateral
+- pe un cerc
+= Vectorii sunt pe aceeași dreaptă.
+# Dreapta și parabola: intersecții și poziții
+@cuvinte intersecția graficelor, parabolă și dreaptă, tangentă la parabolă, delta zero, poziția parabolei față de Ox, familie de funcții, parametru m, mate-info
+## Pe scurt
+Unde se taie două grafice, funcțiile au aceeași valoare. Deci egalezi expresiile și rezolvi. La o parabolă și o dreaptă, semnul lui Δ spune câte puncte comune sunt.
+## Definiții
+Puncte comune: soluțiile ecuației f(x) = g(x).
+Dreaptă tangentă la parabolă: are un singur punct comun, Δ = 0 (fără a fi verticală).
+## Formule
+Δ > 0: două puncte; Δ = 0: tangentă; Δ < 0: niciun punct
+Parabola deasupra axei Ox: a > 0 și Δ < 0
+Vârful: V(−b/2a, −Δ/4a)
+## Exemplu rezolvat
+Pentru ce m este y = 2x + m tangentă la y = x²?
+x² − 2x − m = 0, Δ = 4 + 4m = 0, deci m = −1. Punctul: x = 1, y = 1.
+Unde se taie y = x² − 2 și y = x? x² − x − 2 = 0, x = 2 sau x = −1. Puncte: (2, 2) și (−1, −1).
+## Greșeli frecvente
+Calculezi doar x și uiți y.
+Folosești Δ al parabolei, nu al ecuației obținute după egalare.
+La „pozitivă pentru orice x” uiți condiția a > 0.
+## Întrebări
+? y = x² și y = 4 au câte puncte comune?
++ 2
+- 1
+- 0
+= x = 2 și x = −2.
+? Pentru ce m are x² + 2x + m = 0 o singură soluție?
++ 1
+- 0
+- 4
+= Δ = 4 − 4m = 0.
+? a > 0 și Δ < 0. Parabola este:
++ deasupra axei Ox
+- sub axa Ox
+- tangentă la Ox
+= Nu taie axa și are vârful sus.
+? Δ = 0 pentru f(x) = g(x) înseamnă:
++ un singur punct comun
+- niciun punct
+- două puncte
+= Dreapta este tangentă.
+? Vârful parabolei x² − 4x + 1 are x:
++ 2
+- −2
+- 4
+= −b/2a = 4/2.

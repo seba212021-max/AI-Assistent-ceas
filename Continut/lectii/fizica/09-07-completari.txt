@@ -1,0 +1,187 @@
+@materie Fizică
+@clasa IX
+@capitol Mate-info: mecanică, completări
+# Planul înclinat
+@cuvinte plan înclinat, forța de frecare pe plan, accelerația pe plan înclinat, componenta greutății, mg sin alfa, unghi de alunecare, randament plan, mate-info
+## Pe scurt
+Pe un plan înclinat, greutatea se împarte în două: o parte trage corpul la vale, cealaltă îl apasă pe plan. Alegi axele de-a lungul planului și perpendicular pe el.
+## Definiții
+Componenta tangențială: Gₜ = mg·sin α, la vale.
+Componenta normală: Gₙ = mg·cos α, apasă pe plan.
+Unghi de frecare: unghiul la care corpul coboară cu viteză constantă; tg φ = μ.
+## Formule
+N = mg·cos α; F_f = μ·mg·cos α
+Coborâre: a = g·(sin α − μ·cos α)
+Urcare uniformă: F = mg·(sin α + μ·cos α)
+Randament: η = sin α/(sin α + μ·cos α)
+## Exemplu rezolvat
+m = 10 kg, α = 30°, μ = 0,2, g = 10 m/s².
+Gₜ = 100·0,5 = 50 N. N = 100·0,866 = 86,6 N. F_f = 17,3 N.
+Liber la vale: a = (50 − 17,3)/10 = 3,27 m/s².
+Ca să îl urci uniform: F = 50 + 17,3 = 67,3 N.
+## Greșeli frecvente
+Pui N = mg; pe plan înclinat este mg·cos α.
+Inversezi sin cu cos. Verificare: la α = 0 componenta la vale trebuie să fie 0.
+Pui frecarea în sensul mișcării.
+## Întrebări
+? Fără frecare, accelerația pe plan este:
++ g·sin α
+- g·cos α
+- g
+= Doar componenta la vale.
+? La α = 30°, fără frecare, g = 10 m/s², a este:
++ 5 m/s²
+- 8,7 m/s²
+- 10 m/s²
+= sin 30° = 0,5.
+? Corpul coboară uniform. μ este:
++ tg α
+- sin α
+- cos α
+= sin α = μ·cos α.
+? Depinde accelerația la vale de masă?
++ nu
+- da, crește
+- da, scade
+= Masa se simplifică.
+? Cu cât planul este mai abrupt, apăsarea normală:
++ scade
+- crește
+- rămâne
+= cos α scade.
+# Aruncarea pe verticală, pe orizontală și oblică
+@cuvinte aruncare, cădere liberă, aruncare oblică, bătaie, înălțime maximă, timp de urcare, parabolă, proiectil, minge, mate-info
+## Pe scurt
+Un corp aruncat are două mișcări independente: pe orizontală merge uniform, pe verticală este tras în jos de greutate. De aceea drumul lui este o parabolă.
+## Definiții
+Cădere liberă: mișcare doar sub acțiunea greutății.
+Bătaie: distanța pe orizontală până cade.
+## Formule
+Cădere: v = g·t, h = g·t²/2, v = √(2gh)
+În sus: h_max = v₀²/(2g), t_urcare = v₀/g
+Orizontal: d = v₀·√(2h/g)
+Oblic: h_max = v₀²·sin²α/(2g), d = v₀²·sin 2α/g; d este maximă la 45°
+## Exemplu rezolvat
+O minge este aruncată în sus cu 20 m/s (g = 10 m/s²): t = 2 s, h = 400/20 = 20 m. Revine după 4 s, tot cu 20 m/s.
+Orizontal de la 45 m cu 10 m/s: timpul de cădere √(90/10) = 3 s, d = 30 m.
+Oblic cu 20 m/s la 30°: h = 400·0,25/20 = 5 m; d = 400·0,866/10 ≈ 34,6 m.
+## Greșeli frecvente
+Crezi că în vârf accelerația este zero; viteza verticală este zero, accelerația este g.
+Crezi că un corp aruncat orizontal cade mai încet decât unul lăsat liber; cad în același timp.
+Folosești tot v₀ pe ambele axe.
+## Întrebări
+? În punctul cel mai înalt al aruncării verticale, accelerația este:
++ g
+- 0
+- −g, apoi 0
+= Greutatea acționează mereu.
+? Ce unghi dă bătaia maximă, fără aer?
++ 45°
+- 30°
+- 90°
+= sin 90° = 1.
+? Cât cade un corp în primele 2 s (g = 10)?
++ 20 m
+- 10 m
+- 40 m
+= 10·4/2.
+? Două bile, una lăsată și una aruncată orizontal, de la aceeași înălțime. Ajung jos:
++ în același timp
+- întâi cea lăsată
+- întâi cea aruncată
+= Mișcarea verticală este aceeași.
+? Arunci în sus cu 30 m/s. Urcă timp de:
++ 3 s
+- 6 s
+- 30 s
+= v₀/g.
+# Corpuri legate: scripete și fire
+@cuvinte tensiunea în fir, scripete, două corpuri legate, mașina lui Atwood, sistem de corpuri, accelerația sistemului, principiul fundamental, mate-info
+## Pe scurt
+Când corpurile sunt legate cu un fir, au aceeași accelerație. Scrii F = ma pentru fiecare și aduni ecuațiile; tensiunea din fir se reduce.
+## Definiții
+Tensiune: forța cu care trage firul.
+Fir ideal: fără masă și care nu se întinde.
+Scripete ideal: fără masă și fără frecare; schimbă doar direcția.
+## Formule
+a = (suma forțelor motoare − suma celor rezistente)/masa totală
+Două corpuri peste scripete: a = (m₂ − m₁)·g/(m₁ + m₂), T = 2·m₁·m₂·g/(m₁ + m₂)
+## Exemplu rezolvat
+m₁ = 2 kg, m₂ = 3 kg peste un scripete, g = 10 m/s².
+a = 1·10/5 = 2 m/s². T = m₁·(g + a) = 2·12 = 24 N. Verificare: m₂·(g − a) = 3·8 = 24 N.
+Corp de 4 kg pe masă, fără frecare, legat de unul de 1 kg care atârnă: a = 10/5 = 2 m/s², T = 4·2 = 8 N.
+## Greșeli frecvente
+Pui T = mg pentru corpul care atârnă; este adevărat doar în repaus.
+Împarți la masa unui singur corp.
+Iei tensiuni diferite de o parte și de alta a unui scripete ideal.
+## Întrebări
+? Două mase egale peste un scripete. Accelerația este:
++ 0
+- g
+- g/2
+= Forțele se echilibrează.
+? m₁ = 1 kg, m₂ = 4 kg, g = 10. a este:
++ 6 m/s²
+- 8 m/s²
+- 3 m/s²
+= 30/5.
+? Tensiunea la corpul care coboară accelerat este:
++ mai mică decât greutatea lui
+- egală cu greutatea
+- mai mare
+= Altfel nu ar coborî accelerat.
+? De ce au corpurile aceeași accelerație?
++ firul nu se întinde
+- au aceeași masă
+- din cauza frecării
+= Parcurg distanțe egale în timpi egali.
+? Tragi cu 12 N două lăzi de 2 kg și 4 kg, fără frecare. a este:
++ 2 m/s²
+- 6 m/s²
+- 3 m/s²
+= 12/6.
+# Conservarea energiei mecanice: probleme
+@cuvinte conservarea energiei, energie cinetică, energie potențială, viteza la baza planului, leagăn, montagne russe, lucrul frecării, buclă, mate-info
+## Pe scurt
+Fără frecare, energia se mută între înălțime și viteză, dar suma rămâne. Cu frecare, o parte devine căldură, iar diferența este lucrul frecării. Metoda evită multe calcule cu accelerații.
+## Definiții
+Energie mecanică: suma dintre cea cinetică și cea potențială.
+Forțe conservative: greutatea și forța elastică; lucrul lor nu depinde de drum.
+## Formule
+Fără frecare: m·g·h₁ + m·v₁²/2 = m·g·h₂ + m·v₂²/2
+Cu frecare: E_final − E_inițial = −F_f·d
+Viteza de la înălțimea h, din repaus: v = √(2gh)
+## Exemplu rezolvat
+Un vagon pleacă din repaus de la 20 m. Ce viteză are la 15 m și jos (g = 10)?
+La 15 m: v = √(2·10·5) = 10 m/s. Jos: v = √400 = 20 m/s. Masa nu contează.
+Cu frecare: o sanie de 30 kg coboară de la 10 m și ajunge jos cu 12 m/s. E pierdută: 3000 − 2160 = 840 J.
+## Greșeli frecvente
+Uiți că poți alege unde este h = 0, dar apoi păstrezi alegerea.
+Aplici conservarea când există frecare.
+Scrii v = 2gh, fără radical.
+## Întrebări
+? Un corp cade de la 5 m (g = 10). Viteza jos:
++ 10 m/s
+- 50 m/s
+- 5 m/s
+= √100.
+? Înălțimea crește de 4 ori. Viteza de jos:
++ se dublează
+- crește de 4 ori
+- rămâne
+= v = √(2gh).
+? Un leagăn urcă mai puțin după fiecare balans pentru că:
++ frecarea consumă energie
+- greutatea crește
+- energia dispare
+= Se transformă în căldură.
+? Depinde viteza la baza unui tobogan fără frecare de forma lui?
++ nu
+- da
+- doar dacă este curb
+= Contează doar înălțimea.
+? Ec = 200 J, Ep = 300 J, fără frecare. Când Ep devine 100 J, Ec este:
++ 400 J
+- 200 J
+- 100 J
+= Suma rămâne 500 J.

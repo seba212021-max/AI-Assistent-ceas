@@ -1,0 +1,189 @@
+@materie Fizică
+@clasa X
+@capitol Mate-info: termodinamică și electricitate, completări
+# Ciclul Carnot, motorul Otto și Diesel
+@cuvinte randament motor termic, ciclul Carnot, Otto, Diesel, motor cu benzină, patru timpi, sursă caldă, sursă rece, comprimare, mate-info
+## Pe scurt
+Un motor termic ia căldură de la ceva fierbinte, face lucru mecanic și dă restul la ceva rece. Nu poate transforma toată căldura în mișcare. Limita este randamentul Carnot.
+## Definiții
+Q₁: căldura primită de la sursa caldă. Q₂: căldura cedată sursei reci.
+Ciclul Carnot: două transformări izoterme și două adiabatice; cel mai bun randament posibil între două temperaturi.
+Raport de comprimare: volumul maxim împărțit la cel minim.
+## Formule
+η = L/Q₁ = 1 − |Q₂|/Q₁
+η_Carnot = 1 − T₂/T₁ (temperaturi în kelvini)
+Otto: η = 1 − 1/ε^(γ−1)
+## Exemplu rezolvat
+Sursa caldă 627 °C, sursa rece 27 °C. T₁ = 900 K, T₂ = 300 K.
+η_C = 1 − 300/900 ≈ 66,7%. Un motor real de mașină are 25-45%.
+Un motor primește 2000 J și cedează 1400 J: L = 600 J, η = 30%.
+Cei patru timpi: admisie, comprimare, ardere și destindere (singurul care produce lucru), evacuare.
+La Diesel nu este bujie: aerul comprimat puternic aprinde motorina.
+## Greșeli frecvente
+Folosești grade Celsius în formula lui Carnot.
+Crezi că un motor perfect lubrifiat poate avea 100%.
+Uiți că Q₂ este negativ și obții randament peste 1.
+## Întrebări
+? T₁ = 500 K, T₂ = 300 K. Randamentul Carnot este:
++ 40%
+- 60%
+- 20%
+= 1 − 0,6.
+? În care timp produce motorul lucru mecanic?
++ arderea și destinderea
+- admisia
+- evacuarea
+= Gazele împing pistonul.
+? Un motor primește 500 J și face 100 J. Randamentul:
++ 20%
+- 80%
+- 5%
+= 100/500.
+? Cum se aprinde motorina la Diesel?
++ din aerul încălzit prin comprimare
+- de la bujie
+- de la soare
+= Aerul ajunge la sute de grade.
+? Cum crești randamentul Carnot?
++ mărești T₁ sau scazi T₂
+- mărești T₂
+- mărești motorul
+= Contează raportul temperaturilor.
+# Transformarea adiabatică și căldurile molare
+@cuvinte adiabată, adiabatic, Cv, Cp, relația Robert Mayer, exponent adiabatic, gamma, energie internă, spray rece, pompă caldă, mate-info
+## Pe scurt
+O transformare adiabatică are loc fără schimb de căldură. Dacă gazul se destinde, se răcește; dacă este comprimat repede, se încălzește. De aceea pompa de bicicletă se încălzește.
+## Definiții
+Căldura molară Cv: căldura care încălzește un mol cu 1 K la volum constant. Cp: la presiune constantă.
+Exponent adiabatic: γ = Cp/Cv.
+## Formule
+Cp = Cv + R (relația lui Robert Mayer), R = 8,31 J/(mol·K)
+Monoatomic: Cv = 3R/2, γ = 5/3; biatomic: Cv = 5R/2, γ = 7/5
+ΔU = ν·Cv·ΔT, la orice transformare
+Adiabată: Q = 0, L = −ΔU, p·V^γ = constant, T·V^(γ−1) = constant
+## Exemplu rezolvat
+2 moli de gaz biatomic se răcesc adiabatic cu 50 K. Ce lucru mecanic fac?
+ΔU = 2·(5·8,31/2)·(−50) ≈ −2078 J. L = 2078 J: gazul a lucrat pe seama energiei lui.
+La încălzire izobară cu 50 K: Q = 2·(7·8,31/2)·50 ≈ 2909 J, din care L = νRΔT = 831 J.
+## Greșeli frecvente
+Crezi că adiabatic înseamnă temperatură constantă.
+Folosești ΔU = νCvΔT doar la volum constant; este valabilă mereu la gazul ideal.
+Inversezi Cp și Cv.
+## Întrebări
+? La transformarea adiabatică, Q este:
++ 0
+- maxim
+- egal cu L
+= Nu se schimbă căldură.
+? Un gaz se destinde adiabatic. Temperatura:
++ scade
+- crește
+- rămâne constantă
+= Face lucru din energia lui internă.
+? Cp − Cv este:
++ R
+- 0
+- γ
+= Relația lui Robert Mayer.
+? Pentru un gaz monoatomic, γ este:
++ 5/3
+- 7/5
+- 1
+= (5R/2)/(3R/2).
+? De ce se răcește un spray când îl folosești?
++ gazul se destinde repede
+- doza este din metal
+- conține gheață
+= Nu are timp să primească destulă căldură.
+# Inducția electromagnetică: legile lui Faraday și Lenz
+@cuvinte inducție electromagnetică, Faraday, Lenz, flux magnetic, tensiune electromotoare indusă, generator, dinam, autoinducție, bobină, mate-info
+## Pe scurt
+Când fluxul magnetic printr-o spiră se schimbă, apare o tensiune. Cu cât se schimbă mai repede, cu atât tensiunea este mai mare. Așa funcționează generatoarele din centrale.
+## Definiții
+Flux magnetic Φ: cât câmp magnetic trece printr-o suprafață, în weberi (Wb).
+Legea lui Lenz: curentul indus se opune schimbării care l-a produs.
+Autoinducție: bobina se opune schimbării propriului curent.
+## Formule
+Φ = B·S·cos α (α: unghiul dintre câmp și normala la suprafață)
+e = −N·ΔΦ/Δt
+Conductor în mișcare: e = B·l·v
+Autoinducție: e = −L·ΔI/Δt; energia bobinei W = L·I²/2
+## Exemplu rezolvat
+O bobină cu 200 de spire are aria de 10 cm². Câmpul scade de la 0,5 T la 0 în 0,1 s, perpendicular pe spire.
+ΔΦ = 0,5·10⁻³ = 5·10⁻⁴ Wb pentru o spiră. e = 200·5·10⁻⁴/0,1 = 1 V.
+O bară de 0,5 m care merge cu 4 m/s într-un câmp de 0,2 T: e = 0,4 V.
+## Greșeli frecvente
+Crezi că ajunge un câmp puternic; trebuie să se schimbe fluxul.
+Nu transformi cm² în m²: 1 cm² = 10⁻⁴ m².
+Măsori α față de planul spirei, nu față de normală.
+## Întrebări
+? Un magnet stă nemișcat într-o bobină. Tensiunea indusă este:
++ 0
+- maximă
+- constantă, nenulă
+= Fluxul nu se schimbă.
+? Fluxul scade cu 0,02 Wb în 0,1 s, la 50 de spire. e este:
++ 10 V
+- 1 V
+- 0,1 V
+= 50·0,2.
+? Ce spune legea lui Lenz?
++ curentul indus se opune cauzei lui
+- curentul indus ajută cauza
+- curentul este mereu pozitiv
+= Altfel s-ar crea energie din nimic.
+? Ce transformă un generator?
++ energie mecanică în energie electrică
+- energie electrică în lumină
+- căldură în masă
+= Invers față de motorul electric.
+? 20 cm² înseamnă:
++ 2·10⁻³ m²
+- 0,2 m²
+- 20·10⁻² m²
+= 20·10⁻⁴.
+# Mișcarea sarcinilor în câmp electric și magnetic
+@cuvinte particulă încărcată, câmp electric, câmp magnetic, raza traiectoriei, ciclotron, spectrograf de masă, electronvolt, accelerare, mate-info
+## Pe scurt
+Câmpul electric accelerează o sarcină, iar cel magnetic doar îi schimbă direcția. Într-un câmp magnetic perpendicular, particula merge în cerc.
+## Definiții
+Electronvolt (eV): energia câștigată de un electron accelerat de 1 V; 1,6·10⁻¹⁹ J.
+Ciclotron: accelerator în care particulele merg pe o spirală.
+## Formule
+F = q·E; q·U = m·v²/2
+F = q·v·B (v ⊥ B); r = m·v/(q·B); T = 2π·m/(q·B)
+## Exemplu rezolvat
+Un proton (m = 1,67·10⁻²⁷ kg, q = 1,6·10⁻¹⁹ C) este accelerat de 1000 V.
+v = √(2qU/m) = √(3,2·10⁻¹⁶/1,67·10⁻²⁷) ≈ 4,38·10⁵ m/s.
+În B = 0,1 T: r = 1,67·10⁻²⁷·4,38·10⁵/(1,6·10⁻²⁰) ≈ 0,0457 m, adică 4,6 cm.
+Perioada nu depinde de viteză; pe asta se bazează ciclotronul.
+## Greșeli frecvente
+Crezi că forța magnetică mărește viteza; ea este perpendiculară pe viteză, deci nu face lucru mecanic.
+Aplici F = qvB când v este paralel cu B; atunci forța este zero.
+Uiți că electronul se curbează invers față de proton.
+## Întrebări
+? Ce traiectorie are o sarcină cu v ⊥ B?
++ cerc
+- dreaptă
+- parabolă
+= Forța este mereu spre centru.
+? Viteza se dublează. Raza cercului:
++ se dublează
+- rămâne la fel
+- scade la jumătate
+= r = mv/(qB).
+? Ce face forța magnetică cu energia cinetică?
++ nu o schimbă
+- o crește
+- o scade
+= Nu face lucru mecanic.
+? Un electron accelerat de 200 V are energia:
++ 200 eV
+- 200 J
+- 1,6 eV
+= Direct din definiție.
+? v este paralel cu B. Forța este:
++ 0
+- qvB
+- infinită
+= Sarcina merge drept.
