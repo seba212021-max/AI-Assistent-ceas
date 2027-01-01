@@ -2,7 +2,7 @@
 
 Fișier generat cu `scripts/coverage.py` din lecțiile care există cu adevărat.
 
-**Total: 944 de lecții** la clasele V-XII și facultate (introductiv). O lecție are explicație, definiții, un exemplu rezolvat, greșeli frecvente și 5 întrebări.
+**Total: 987 de lecții** la clasele V-XII și facultate (introductiv). O lecție are explicație, definiții, un exemplu rezolvat, greșeli frecvente și 5 întrebări.
 
 **Logica, clasa a IX-a, este singura materie acoperită complet după programă.** Lecțiile acoperă toate conținuturile, trunchi comun și specialitate, din [proiectul de programă din 2025](https://www.edu.ro/sites/default/files/_fi%C8%99iere/Minister/2025/programe_scolare_cons_pub/Logica_TC_CS_IX.pdf). Varianta aprobată prin Ordinul 6930/2025 nu a putut fi descărcată, deci nu a fost comparată.
 
@@ -35,14 +35,14 @@ Restul materiilor nu sunt complete. Clasa a IX-a are programe noi din anul școl
 
 | Materie | V | VI | VII | VIII | IX | X | XI | XII | Facultate |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Limba și literatura română | 8 | 7 | 6 | 8 | 17 | 12 | 20 | 19 | lipsă |
-| Matematică | 13 | 10 | 9 | 8 | 33 | 24 | 30 | 27 | 8 |
+| Limba și literatura română | 8 | 10 | 6 | 11 | 17 | 12 | 20 | 19 | lipsă |
+| Matematică | 17 | 13 | 12 | 12 | 33 | 24 | 30 | 27 | 8 |
 | Informatică | 3 | 3 | 3 | 2 | 14 | 18 | 25 | 21 | 8 |
-| Istorie | 5 | 5 | 5 | 6 | 19 | 9 | 7 | 20 | 3 |
-| Geografie | 8 | 4 | 4 | 5 | 12 | 8 | 4 | 6 | lipsă |
-| Fizică | lipsă | 8 | 6 | 7 | 18 | 18 | 15 | 15 | 4 |
-| Chimie | lipsă | lipsă | 5 | 6 | 9 | 11 | 9 | 14 | 4 |
-| Biologie | 3 | 5 | 7 | 5 | 17 | 12 | 17 | 10 | 4 |
+| Istorie | 5 | 5 | 5 | 6 | 19 | 9 | 10 | 25 | 3 |
+| Geografie | 8 | 4 | 6 | 5 | 12 | 8 | 4 | 10 | lipsă |
+| Fizică | lipsă | 8 | 9 | 7 | 18 | 18 | 15 | 15 | 4 |
+| Chimie | lipsă | lipsă | 7 | 8 | 9 | 11 | 9 | 14 | 4 |
+| Biologie | 3 | 5 | 9 | 5 | 17 | 12 | 17 | 10 | 4 |
 | Limba engleză | 5 | 5 | 5 | 4 | 6 | 8 | 3 | 7 | lipsă |
 | Limba franceză | 3 | 4 | 3 | 3 | 3 | 2 | 5 | 2 | lipsă |
 | Logică | lipsă | lipsă | lipsă | lipsă | 34 | lipsă | lipsă | lipsă | lipsă |
@@ -65,14 +65,14 @@ Restul materiilor nu sunt complete. Clasa a IX-a are programe noi din anul școl
 
 | Materie | V | VI | VII | VIII | IX | X | XI | XII | Facultate |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Limba și literatura română | 1.794 / 40 | 1.409 / 35 | 1.293 / 30 | 1.885 / 40 | 3.974 / 85 | 2.830 / 60 | 4.653 / 100 | 4.673 / 95 | lipsă |
-| Matematică | 2.999 / 65 | 2.393 / 50 | 1.926 / 45 | 1.841 / 40 | 8.238 / 165 | 5.843 / 120 | 8.338 / 150 | 7.414 / 135 | 1.939 / 40 |
+| Limba și literatura română | 1.794 / 40 | 2.128 / 50 | 1.293 / 30 | 2.572 / 55 | 3.974 / 85 | 2.830 / 60 | 4.653 / 100 | 4.673 / 95 | lipsă |
+| Matematică | 3.939 / 85 | 3.035 / 65 | 2.630 / 60 | 2.828 / 60 | 8.238 / 165 | 5.843 / 120 | 8.338 / 150 | 7.414 / 135 | 1.939 / 40 |
 | Informatică | 621 / 15 | 684 / 15 | 715 / 15 | 485 / 10 | 3.571 / 70 | 4.658 / 90 | 7.122 / 125 | 5.596 / 105 | 1.977 / 40 |
-| Istorie | 1.239 / 25 | 1.233 / 25 | 1.226 / 25 | 1.629 / 30 | 4.908 / 95 | 2.245 / 45 | 1.784 / 35 | 5.989 / 100 | 875 / 15 |
-| Geografie | 2.222 / 40 | 866 / 20 | 1.037 / 20 | 1.134 / 25 | 3.004 / 60 | 1.990 / 40 | 1.024 / 20 | 1.392 / 30 | lipsă |
-| Fizică | lipsă | 1.957 / 40 | 1.436 / 30 | 1.821 / 35 | 5.296 / 90 | 4.880 / 90 | 4.016 / 75 | 4.014 / 75 | 1.103 / 20 |
-| Chimie | lipsă | lipsă | 1.098 / 25 | 1.330 / 30 | 2.303 / 45 | 2.630 / 55 | 2.216 / 45 | 3.561 / 70 | 1.016 / 20 |
-| Biologie | 623 / 15 | 1.058 / 25 | 1.724 / 35 | 1.069 / 25 | 3.949 / 85 | 2.767 / 60 | 3.814 / 85 | 2.451 / 50 | 950 / 20 |
+| Istorie | 1.239 / 25 | 1.233 / 25 | 1.226 / 25 | 1.629 / 30 | 4.908 / 95 | 2.245 / 45 | 2.514 / 50 | 7.313 / 125 | 875 / 15 |
+| Geografie | 2.222 / 40 | 866 / 20 | 1.532 / 30 | 1.134 / 25 | 3.004 / 60 | 1.990 / 40 | 1.024 / 20 | 2.346 / 50 | lipsă |
+| Fizică | lipsă | 1.957 / 40 | 2.231 / 45 | 1.821 / 35 | 5.296 / 90 | 4.880 / 90 | 4.016 / 75 | 4.014 / 75 | 1.103 / 20 |
+| Chimie | lipsă | lipsă | 1.554 / 35 | 1.786 / 40 | 2.303 / 45 | 2.630 / 55 | 2.216 / 45 | 3.561 / 70 | 1.016 / 20 |
+| Biologie | 623 / 15 | 1.058 / 25 | 2.262 / 45 | 1.069 / 25 | 3.949 / 85 | 2.767 / 60 | 3.814 / 85 | 2.451 / 50 | 950 / 20 |
 | Limba engleză | 1.155 / 25 | 1.223 / 25 | 1.420 / 25 | 874 / 20 | 1.291 / 30 | 1.749 / 40 | 802 / 15 | 1.624 / 35 | lipsă |
 | Limba franceză | 753 / 15 | 994 / 20 | 912 / 15 | 610 / 15 | 666 / 15 | 455 / 10 | 1.096 / 25 | 412 / 10 | lipsă |
 | Logică | lipsă | lipsă | lipsă | lipsă | 8.907 / 170 | lipsă | lipsă | lipsă | lipsă |
@@ -95,14 +95,14 @@ Metoda: pentru o oră pe săptămână din planul-cadru obișnuit (profil real) 
 
 | Materie | V | VI | VII | VIII | IX | X | XI | XII |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: | ---: | ---: |
-| Limba și literatura română | 20% | 17% | 15% | 20% | 42% | 40% | 66% | 63% |
-| Matematică | 32% | 25% | 22% | 20% | 82% | 60% | 75% | 67% |
+| Limba și literatura română | 20% | 25% | 15% | 27% | 42% | 40% | 66% | 63% |
+| Matematică | 42% | 32% | 30% | 30% | 82% | 60% | 75% | 67% |
 | Informatică | 30% | 30% | 30% | 20% | 35% | 45% | 62% | 52% |
-| Istorie | 25% | 50% | 50% | 30% | 95% | 90% | 70% | 100% |
-| Geografie | 80% | 40% | 40% | 25% | 100% | 80% | 40% | 60% |
-| Fizică | nu se predă | 40% | 30% | 35% | 60% | 60% | 50% | 50% |
-| Chimie | nu se predă | nu se predă | 25% | 30% | 45% | 55% | 45% | 100% |
-| Biologie | 30% | 25% | 35% | 50% | 85% | 60% | 100% | 100% |
+| Istorie | 25% | 50% | 50% | 30% | 95% | 90% | 100% | 100% |
+| Geografie | 80% | 40% | 60% | 25% | 100% | 80% | 40% | 100% |
+| Fizică | nu se predă | 40% | 45% | 35% | 60% | 60% | 50% | 50% |
+| Chimie | nu se predă | nu se predă | 35% | 40% | 45% | 55% | 45% | 100% |
+| Biologie | 30% | 25% | 45% | 50% | 85% | 60% | 100% | 100% |
 | Limba engleză | 25% | 25% | 25% | 20% | 30% | 40% | 15% | 35% |
 | Limba franceză | 15% | 20% | 15% | 15% | 15% | 20% | 50% | 20% |
 | Logică | nu se predă | nu se predă | nu se predă | nu se predă | 100% | nu se predă | nu se predă | nu se predă |
@@ -117,8 +117,8 @@ Metoda: pentru o oră pe săptămână din planul-cadru obișnuit (profil real) 
 
 | Nivel | Lecții socotite / necesare | Acoperit |
 | --- | --- | ---: |
-| V-VIII | 236 / 960 | 24% |
-| IX-XII | 563 / 960 | 58% |
+| V-VIII | 267 / 960 | 27% |
+| IX-XII | 570 / 960 | 59% |
 | Facultate, introductiv: 10 domenii, câte 30 de lecții | 65 / 300 | 21% |
 | Legislație: articole din Constituție față de cele circa 6.300 de articole din actele cerute | 156 / 6.300 | 2% |
 
@@ -151,6 +151,7 @@ Unele materii nu se predau în toate clasele (de exemplu Logica, doar în a IX-a
 | VI | Vocabularul | Sinonime, antonime, omonime și formarea cuvintelor |
 | VI | Părțile de vorbire | Adverbul, prepoziția, conjuncția și interjecția |
 | VI | Textul literar | Descrierea și dialogul în textul literar |
+| VI | Gramatică și scriere, completări | Verbul: timpurile trecutului și viitorului, pe exemple; Cratima și apostroful: s-a, l-a, ne-am, într-o; Virgula: unde se pune și unde nu |
 | VI | Partea de vorbire | Pronumele: personal, posesiv, demonstrativ, reflexiv; Numeralul și gradele de comparație ale adjectivului |
 | VI | Limba română | Complementul direct, indirect și circumstanțial |
 | VII | Gramatică | Părți de propoziție: subiect, predicat, atribut, complement |
@@ -164,6 +165,7 @@ Unele materii nu se predau în toate clasele (de exemplu Logica, doar în a IX-a
 | VIII | Textul literar | Cum se interpretează o poezie: eu liric, imagini, versificație |
 | VIII | Sintaxa frazei | Felurile subordonatelor: subiectivă, predicativă, completivă, atributivă, circumstanțiale; Pronumele relativ și „pe care”; alte greșeli de exprimare |
 | VIII | Redactare și interpretare | Caracterizarea unui personaj, pas cu pas; Vocabularul: câmp lexical, sensuri, arhaisme, neologisme, regionalisme |
+| VIII | Evaluarea Națională: completări | Recapitulare pentru Evaluarea Națională la română; Subordonatele circumstanțiale: loc, timp, mod, cauză, scop, condiție; Cum se formează cuvintele: derivare, compunere, conversiune |
 | IX | Noțiuni de teorie literară | Genurile literare: epic, liric, dramatic; Figurile de stil; Prozodie: rimă, ritm, măsură; Moduri de expunere și perspectiva narativă |
 | IX | Evoluția limbii române | De unde vine limba română; Limba standard, dialecte și graiuri |
 | IX | Forme literare incipiente | Mitul, legenda și basmul popular |
@@ -199,6 +201,7 @@ Unele materii nu se predau în toate clasele (de exemplu Logica, doar în a IX-a
 | V | Elemente de geometrie | Punct, dreaptă, segment și unghi |
 | V | Geometrie și numere | Perimetrul și aria: pătrat, dreptunghi, cub |
 | V | Numere naturale | Scrierea, compararea și rotunjirea numerelor naturale; Ecuații simple: cum afli un număr necunoscut |
+| V | Numere naturale și fracții, completări | Împărțirea cu rest; Operații cu fracții ordinare; Operații cu fracții zecimale; Probleme cu mișcare, muncă și vârste: metoda figurativă și falsei ipoteze |
 | VI | Rapoarte și numere întregi | Rapoarte, proporții și regula de trei simplă; Numere întregi și regula semnelor |
 | VI | Geometrie | Unghiuri și drepte paralele; Triunghiul: tipuri, suma unghiurilor, linii importante |
 | VI | Mulțimi și divizibilitate | Cel mai mare divizor comun și cel mai mic multiplu comun |
@@ -206,17 +209,20 @@ Unele materii nu se predau în toate clasele (de exemplu Logica, doar în a IX-a
 | VI | Organizarea datelor | Grafice, medie și probabilitate |
 | VI | Triunghiul | Cazurile de congruență ale triunghiurilor |
 | VI | Mulțimi și proporții | Mulțimi: apartenență, reuniune, intersecție, diferență; Mărimi direct și invers proporționale |
+| VI | Numere și geometrie, completări | Operații cu numere întregi: pas cu pas; Procente în viața de zi cu zi; Puncte și linii importante în triunghi |
 | VII | Algebră | Radicali și medii; Ecuația de gradul întâi și sisteme de două ecuații; Rădăcina pătrată și scoaterea factorilor de sub radical |
 | VII | Geometrie | Patrulatere și arii; Teorema lui Pitagora și teorema lui Thales; Cercul: lungime, arie, unghiuri |
 | VII | Mulțimea numerelor reale | Numere reale: iraționale, modul, operații cu radicali |
 | VII | Asemănarea triunghiurilor | Triunghiuri asemenea și teorema fundamentală |
 | VII | Relații metrice | Sinus, cosinus și tangentă în triunghiul dreptunghic |
+| VII | Algebră și geometrie, completări | Probleme rezolvate cu ecuații și sisteme; Arii: formule și descompunere; Patrulatere: cum le recunoști și demonstrezi |
 | VIII | Algebră | Formule de calcul prescurtat și descompunere în factori |
 | VIII | Geometrie în spațiu | Prisma, cubul și paralelipipedul; Piramida, cilindrul, conul și sfera; Drepte și plane: paralelism, perpendicularitate, distanțe |
 | VIII | Evaluarea Națională | Cum arată Evaluarea Națională la matematică |
 | VIII | Intervale și inecuații | Intervale de numere reale și inecuații de gradul întâi |
 | VIII | Funcții | Funcția f(x) = ax + b: grafic și probleme |
 | VIII | Calcul algebric | Fracții algebrice: simplificare și operații |
+| VIII | Evaluarea Națională: completări | Unghiuri și distanțe în spațiu; Trunchiul de piramidă și trunchiul de con; Minim, maxim și inegalități la gimnaziu; Recapitulare pentru Evaluarea Națională: plan și capcane |
 | IX | Mulțimi și numere reale | Mulțimea numerelor reale; Modulul unui număr real; Partea întreagă și partea fracționară; Inducția matematică |
 | IX | Șiruri | Progresia aritmetică; Progresia geometrică; Șiruri: monotonie și mărginire |
 | IX | Funcții | Noțiunea de funcție; Proprietăți ale funcțiilor: paritate, monotonie, periodicitate |
@@ -322,12 +328,14 @@ Unele materii nu se predau în toate clasele (de exemplu Logica, doar în a IX-a
 | X | Națiuni și imperii în secolul al XIX-lea | Unificarea Italiei și a Germaniei; Războiul Civil American și imperiile coloniale |
 | X | Lumea între 1789 și 1914 | Criza din iulie 1914: cum a devenit un atentat război general; Declarația drepturilor omului și ale cetățeanului |
 | XI | Lumea în secolul XX | Primul Război Mondial; Totalitarismul: fascism, nazism, comunism; Al Doilea Război Mondial; Războiul Rece; Revoluția rusă din 1917 și nașterea URSS; Marea criză economică din 1929-1933; Decolonizarea și lumea a treia |
+| XI | Secolul al XX-lea și lumea de azi | Organizația Națiunilor Unite și drepturile omului; Căderea comunismului în Europa: 1989-1991; Conflicte după 1945: Coreea, Vietnam, Orientul Apropiat, Iugoslavia |
 | XII | Popoare și spații istorice | Romanitatea românilor |
 | XII | Statul și politica | Autonomii locale și formarea statelor medievale; Mircea cel Bătrân, Vlad Țepeș și Iancu de Hunedoara; Ștefan cel Mare; Mihai Viteazul |
 | XII | Statul român modern | Regimul fanariot și reformele din secolul al XVIII-lea; Revoluția de la 1848; Unirea din 1859 și domnia lui Cuza; Carol I, Constituția din 1866 și Independența; Marea Unire din 1918 |
 | XII | România în secolul XX | România interbelică; România în al Doilea Război Mondial; Regimul comunist în România; Revoluția din 1989 și România democratică; Holocaustul în România și regimul Antonescu |
 | XII | Statul român modern și contemporan | Regii României și conducătorii statului, pe ani; Constituțiile României: 1866, 1923, 1938, comuniste, 1991; Pactul Ribbentrop-Molotov și pierderile României din 1940 |
 | XII | Secolul XX între democrație și totalitarism | Tratatele de pace din 1919-1920 și granițele României; Anul 1940: teritoriile pierdute de România |
+| XII | Bac: completări și metodă | Cum rezolvi subiectele la Bac la istorie; Autonomii și statul medieval: întemeierea Țării Românești și a Moldovei; Ștefan cel Mare și Mihai Viteazul: domnii, date, sfârșit; România și organizațiile internaționale: NATO, UE, Schengen; Economia și societatea interbelică: reforma agrară, industrie, viață |
 | Facultate | Metoda istoricului | Izvoarele istorice și critica lor |
 | Facultate | Metodă și interpretare | Istoriografia: cum se schimbă felul în care scriem istoria |
 | Facultate | Teme de istorie modernă | Naționalismul și formarea statelor naționale |
@@ -346,6 +354,7 @@ Unele materii nu se predau în toate clasele (de exemplu Logica, doar în a IX-a
 | VII | Țările lumii | China, India, Japonia, SUA și Brazilia: repere |
 | VII | Continentele extraeuropene | Africa, Australia și Antarctica: natură și oameni |
 | VII | Continentele | America de Nord și America de Sud: relief, climă, orașe |
+| VII | Asia și zonele naturale ale lumii | Asia: cel mai mare continent; Zonele naturale: de la ecuator la poli |
 | VIII | România | Carpații, dealurile și câmpiile României; Clima, râurile și vegetația României; Populația, orașele și economia României; Orașele mari, județele și locurile de vizitat din România |
 | VIII | Regiunile României | Dunărea, Delta, Marea Neagră și regiunile istorice |
 | IX | Terra, planeta oamenilor | Pământul în Univers și mișcările lui; Structura Pământului și plăcile tectonice; Atmosfera și clima; Relief, ape și harta |
@@ -365,6 +374,7 @@ Unele materii nu se predau în toate clasele (de exemplu Logica, doar în a IX-a
 | XI | Mediul și oamenii | Poluarea și dezvoltarea durabilă |
 | XII | România și Uniunea Europeană | România: așezare și relief; Clima României; Apele României; Populația și orașele României; Uniunea Europeană: state și instituții |
 | XII | România și Europa | Economia României: resurse, industrie, agricultură, transport |
+| XII | Bac: metodă și completări | Cum rezolvi subiectele la Bac la geografie; Unitățile de relief ale României, comparate; Vecinii României și organizarea teritoriului; Turismul și ariile protejate din România |
 
 ### Fizică
 
@@ -380,6 +390,7 @@ Unele materii nu se predau în toate clasele (de exemplu Logica, doar în a IX-a
 | VII | Forțe și energie | Forțe: compunere, forța elastică, forța de frecare; Lucrul mecanic, puterea și energia mecanică |
 | VII | Unde | Sunetul: cum se produce, viteză, ecou |
 | VII | Mecanică | Presiunea atmosferică și barometrul |
+| VII | Probleme și fenomene, completări | Mișcarea: grafice și probleme cu viteză; Pârghii, plan înclinat și randament: unelte care ne ajută; Sunetul și auzul: înălțime, tărie, timbru, zgomot |
 | VIII | Electricitate și căldură | Circuite electrice simple, serie și paralel |
 | VIII | Energia și viața | Curentul electric acasă: rezistență, putere, consum și siguranță |
 | VIII | Fenomene termice | Calorimetrie: căldura specifică și căldura latentă; Conducția, convecția și radiația: cum trece căldura |
@@ -417,9 +428,11 @@ Unele materii nu se predau în toate clasele (de exemplu Logica, doar în a IX-a
 | VII | Soluții | Soluții și concentrația procentuală |
 | VII | Structura substanțelor | Tabelul periodic, ioni și tipuri de legături |
 | VII | Substanțe din jurul nostru | Aerul și apa: compoziție, proprietăți, puritate |
+| VII | Chimie în jurul nostru | Acid, bază, neutru: pH-ul acasă; Separarea amestecurilor: probleme practice |
 | VIII | Reacții chimice | Reacții chimice și egalarea ecuațiilor; Oxizi, acizi, baze și săruri |
 | VIII | Calcule chimice | Molul, masa molară și calcule pe ecuație |
 | VIII | Metale și nemetale | Metale: seria activității și ruginirea; Nemetale și carbonul: de la gaze la combustibili |
+| VIII | Calcule și recunoaștere | Calcule stoechiometrice pas cu pas; Recunoașterea gazelor și a ionilor |
 | VIII | Substanțe cu importanță practică | Acidul sulfuric, acidul clorhidric, soda caustică și varul |
 | IX | Chimie generală | Structura atomului și tabelul periodic; Legături chimice; Soluții și concentrații; Acizi, baze și pH; Reacții redox și electroliză |
 | IX | Clasificarea reacțiilor | Numărul de oxidare și tipurile de reacții; Pila Daniell, acumulatorul cu plumb și bateria litiu-ion; Calcule chimice: moli, puritate, randament |
@@ -461,6 +474,7 @@ Unele materii nu se predau în toate clasele (de exemplu Logica, doar în a IX-a
 | VII | Sănătatea corpului | Pubertatea și schimbările corpului |
 | VII | Corpul uman: relația cu mediul | Creierul, nervii și simțurile; Oasele și mușchii: mișcare, postură, accidente |
 | VII | Corpul uman: nutriția | Drumul hranei, sângele și plămânii |
+| VII | Sănătatea corpului, completări | Somnul, ecranele și obiceiurile sănătoase; Fumatul, vapatul, alcoolul și drogurile: ce fac corpului |
 | VII | Corpul omenesc | Corpul omenesc în cifre; Organele și rolul lor |
 | VIII | Evoluție și mediu | Evoluția viețuitoarelor și selecția naturală |
 | VIII | Ereditate și mediu | De ce semănăm cu părinții: gene, cromozomi și variabilitate |

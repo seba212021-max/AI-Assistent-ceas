@@ -1,0 +1,93 @@
+@materie Chimie
+@clasa VII
+@capitol Chimie în jurul nostru
+# Acid, bază, neutru: pH-ul acasă
+@cuvinte pH, indicator, varză roșie, turnesol, fenolftaleină, acid, bază, neutralizare, săpun, oțet, lămâie, antiacid, arsuri la stomac
+## Pe scurt
+Lămâia și oțetul sunt acide, săpunul și soda sunt bazice, apa curată este neutră. Un indicator își schimbă culoarea și îți spune din ce grupă este o soluție.
+## Definiții
+pH: scară de la 0 la 14; sub 7 acid, 7 neutru, peste 7 bazic.
+Indicator: substanță care își schimbă culoarea după pH.
+Neutralizare: acid + bază → sare + apă.
+## Formule
+Turnesol: roșu în acid, albastru în bază. Fenolftaleină: incoloră în acid, roz-roșie în bază
+HCl + NaOH → NaCl + H₂O
+## Exemplu rezolvat
+Experiment acasă: fierbi câteva frunze de varză roșie și păstrezi zeama mov. Pui în ea oțet: devine roșie, deci acid. Pui bicarbonat: devine albastră-verzuie, deci bază. Zeama este indicatorul.
+Valori obișnuite: suc de lămâie circa 2, lapte 6,6, sânge 7,4, săpun 9-10.
+Medicamentele antiacide conțin baze slabe care neutralizează acidul din stomac.
+## Greșeli frecvente
+Guști o substanță ca să afli dacă este acidă. Niciodată la laborator!
+Torni apă în acid concentrat; se toarnă acidul în apă, încet.
+Amesteci produse de curățat: clorul cu acid dă gaz otrăvitor.
+## Întrebări
+? pH 3 arată o soluție:
++ acidă
+- bazică
+- neutră
+= Este sub 7.
+? Ce se formează la neutralizare?
++ sare și apă
+- acid mai tare
+- oxigen
+= De exemplu sare de bucătărie.
+? Fenolftaleina devine roz în:
++ bază
+- acid
+- apă curată
+= În acid rămâne incoloră.
+? Cum diluezi un acid?
++ torni acidul în apă, încet
+- torni apa în acid
+- le pui deodată
+= Altfel poate sări.
+? Ce este zeama de varză roșie?
++ un indicator
+- un acid tare
+- un metal
+= Își schimbă culoarea.
+# Separarea amestecurilor: probleme practice
+@cuvinte filtrare, decantare, cristalizare, distilare, sublimare, magnet, separare sare din apă, nisip și sare, cromatografie, ulei și apă
+## Pe scurt
+Ca să separi un amestec, cauți ce deosebește substanțele: una se dizolvă, una este atrasă de magnet, una fierbe mai repede. Alegi metoda după această diferență.
+## Definiții
+Filtrare: solidul rămâne pe hârtie, lichidul trece.
+Decantare: lași solidul să se așeze și torni lichidul.
+Cristalizare: apa se evaporă, rămân cristalele.
+Distilare: fierbi și apoi răcești vaporii.
+Cromatografie: substanțele urcă diferit pe o hârtie udă.
+## Formule
+nedizolvat + lichid → filtrare; dizolvat + lichid → cristalizare sau distilare; lichide care nu se amestecă → pâlnie de separare; fier + altceva → magnet
+## Exemplu rezolvat
+Ai un amestec de pilitură de fier, nisip și sare.
+1. Magnetul scoate fierul. 2. Pui apă: sarea se dizolvă, nisipul nu. 3. Filtrezi: rămâne nisipul. 4. Evaporezi apa: rămâne sarea.
+Ordinea contează: dacă pui apa prima, fierul ruginește.
+## Greșeli frecvente
+Încerci să filtrezi zahărul din ceai; este dizolvat, deci trece prin filtru.
+Crezi că distilarea și evaporarea sunt la fel; la distilare recuperezi lichidul.
+## Întrebări
+? Cum separi nisipul de apă?
++ filtrare
+- distilare
+- magnet
+= Nisipul nu se dizolvă.
+? Cum obții sarea din apa de mare?
++ evaporarea apei
+- filtrare
+- decantare
+= Sarea este dizolvată.
+? Cum separi uleiul de apă?
++ cu o pâlnie de separare
+- prin cristalizare
+- cu magnet
+= Nu se amestecă, uleiul stă deasupra.
+? Cum obții apă pură din apă sărată?
++ distilare
+- filtrare
+- decantare
+= Vaporii nu conțin sare.
+? Ce metodă desparte culorile unui marker?
++ cromatografia
+- magnetul
+- filtrarea
+= Fiecare colorant urcă altfel.

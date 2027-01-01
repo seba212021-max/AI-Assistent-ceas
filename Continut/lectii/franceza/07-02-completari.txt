@@ -1,0 +1,138 @@
+@materie Limba franceză
+@clasa VII
+@capitol Gramatică și comunicare, completări
+# L'imparfait: cum povestești obiceiuri din trecut
+@cuvinte imparfait, imperfect franceză, j'étais, quand j'étais petit, il y avait, terminaisons, passé composé ou imparfait, trecutul în franceză
+## Pe scurt
+Imparfait descrie cum era ceva sau ce făceai de obicei. Passé composé spune ce s-a întâmplat o dată. Într-o poveste le folosești pe amândouă.
+## Definiții
+Imparfait: fundal, obicei, descriere.
+Passé composé: acțiune terminată.
+Radical: partea din „nous” la prezent, fără -ons.
+## Formule
+nous parlons → parl- + ais, ais, ait, ions, iez, aient
+être: j'étais, tu étais, il était, nous étions, vous étiez, ils étaient
+il y avait = era, erau
+## Exemplu rezolvat
+„Când eram mic, locuiam la țară.” → Quand j'étais petit, j'habitais à la campagne.
+„Dormeam când a sunat telefonul.” → Je dormais (fundal) quand le téléphone a sonné (s-a întâmplat).
+finir: nous finissons → je finissais.
+## Greșeli frecvente
+Pornești de la „je”: je finis → „je finais”, greșit; corect: je finissais.
+Pronunți -aient; se aude la fel ca -ais.
+Folosești imparfait pentru ceva petrecut o singură dată.
+## Întrebări
+? „Nous (être) contents” la imparfait:
++ étions
+- sommes
+- êtions
+= Radicalul este ét-.
+? „Il y avait” înseamnă:
++ era / erau
+- este
+- va fi
+= Trecutul lui „il y a”.
+? Obicei din copilărie: folosești
++ imparfait
+- passé composé
+- futur
+= Tous les étés, j'allais à la mer.
+? Je (faire) à l'imparfait:
++ faisais
+- faitais
+- ferais
+= nous faisons.
+? „Hier, j'___ un film.” (am văzut)
++ ai vu
+- voyais
+- verrai
+= O acțiune terminată.
+# Poser une question: trei feluri de a întreba
+@cuvinte est-ce que, inversion, question en français, comment poser une question, qui, que, où, quand, pourquoi, combien, întrebări în franceză
+## Pe scurt
+În franceză întrebi în trei feluri: urci vocea la final, pui „est-ce que” în față sau inversezi verbul cu pronumele. Primul este pentru prieteni, ultimul este elegant.
+## Definiții
+où: unde. quand: când. comment: cum. pourquoi: de ce. combien: cât. qui: cine. que: ce.
+Inversion: verbul înaintea pronumelui: Parles-tu?
+## Formule
+Tu aimes le chocolat ? = Est-ce que tu aimes le chocolat ? = Aimes-tu le chocolat ?
+Cu vocală: A-t-il un chien ? (apare -t-)
+## Exemplu rezolvat
+„Unde locuiești?” → Tu habites où ? / Où est-ce que tu habites ? / Où habites-tu ?
+„Ce faci?” → Qu'est-ce que tu fais ?
+Răspuns la o întrebare negativă: Tu n'aimes pas ça ? – Si, j'aime ! (ba da)
+## Greșeli frecvente
+Pui inversiune după est-ce que: Est-ce que aimes-tu, greșit.
+Răspunzi „oui” la o întrebare negativă; se spune „si”.
+Uiți -t- în „a-t-elle”.
+## Întrebări
+? „Unde mergi?”
++ Où vas-tu ?
+- Quand vas-tu ?
+- Où tu est-ce que vas ?
+= où înseamnă unde.
+? „Est-ce que” se pune:
++ înaintea subiectului
+- la sfârșit
+- după verb
+= Ordinea rămâne normală.
+? Tu ne viens pas ? Răspunsul „ba da”:
++ Si
+- Oui
+- Non
+= După o întrebare negativă.
+? ___ coûte ce livre ?
++ Combien
+- Qui
+- Où
+= Cât costă.
+? „Are ea un frate?”
++ A-t-elle un frère ?
+- A elle un frère ?
+- Est elle un frère ?
+= Se pune -t- între vocale.
+# Les pronoms le, la, les, lui, leur, y, en
+@cuvinte pronoms compléments, COD, COI, lui, leur, y, en, pronume în franceză, le la les, place du pronom
+## Pe scurt
+Pronumele te scapă de repetiții. „Le, la, les” înlocuiesc un lucru sau o persoană, „lui, leur” înlocuiesc „à + persoană”, „y” înlocuiește un loc, „en” înlocuiește „de + ceva” sau o cantitate. Stau înaintea verbului.
+## Definiții
+COD: complement direct, răspunde la ce? pe cine?
+COI: complement indirect, cu „à”: cui?
+## Formule
+Je vois Marie → je la vois. Je parle à Marie → je lui parle. Je parle à mes amis → je leur parle
+Je vais à Paris → j'y vais. J'ai deux chats → j'en ai deux
+## Exemplu rezolvat
+„Tu manges la pomme ? – Oui, je la mange.”
+„Tu téléphones à tes parents ? – Oui, je leur téléphone.”
+„Tu veux du pain ? – Oui, j'en veux.”
+La negație: Je ne la mange pas. La passé composé: Je l'ai mangée (se acordă cu la pomme).
+## Greșeli frecvente
+Je vois la – greșit; pronumele stă înaintea verbului.
+Je téléphone ma mère – greșit; téléphoner à.
+leurs pentru „lor” ca pronume; corect „leur”, fără s.
+## Întrebări
+? Je regarde les photos → Je ___ regarde.
++ les
+- leur
+- en
+= Complement direct, plural.
+? Elle parle à son père → Elle ___ parle.
++ lui
+- le
+- la
+= à + persoană.
+? Nous allons au cinéma → Nous ___ allons.
++ y
+- en
+- le
+= Un loc.
+? J'ai trois frères → J'___ ai trois.
++ en
+- y
+- les
+= O cantitate.
+? Unde stă pronumele?
++ înaintea verbului
+- după verb
+- la sfârșit
+= Excepție: imperativul afirmativ.

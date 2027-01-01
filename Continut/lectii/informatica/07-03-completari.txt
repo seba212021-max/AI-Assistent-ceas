@@ -1,0 +1,197 @@
+@materie Informatică
+@clasa VII
+@capitol Programare și date, completări
+# Bucle în C++: for și while cu numere
+@cuvinte for, while, buclă, repetiție, suma numerelor până la n, tabla înmulțirii, contor, acumulator, câte numere pare, c++ gimnaziu, instrucțiune repetitivă
+## Pe scurt
+O buclă repetă aceleași instrucțiuni. Folosești for când știi de câte ori, și while când știi doar condiția de oprire.
+## Definiții
+Contor: variabilă care numără pașii.
+Acumulator: variabilă în care aduni pe rând; pornește de la 0.
+Buclă infinită: nu se mai oprește, pentru că uiți să schimbi condiția.
+## Formule
+for (int i = 1; i <= n; i++) { … }
+while (condiție) { … }
+## Exemplu rezolvat
+Suma numerelor pare de la 1 la n:
+#include <iostream>
+using namespace std;
+int main() {
+    int n = 10, s = 0;
+    for (int i = 1; i <= n; i++)
+        if (i % 2 == 0) s = s + i;
+    cout << s;
+}
+Afișează 30, adică 2 + 4 + 6 + 8 + 10.
+## Greșeli frecvente
+Pui punct și virgulă după paranteza lui for; corpul nu se mai repetă.
+Nu dai valoarea 0 lui s la început.
+Scrii i < n și pierzi ultimul număr.
+## Întrebări
+? De câte ori se repetă for (int i = 0; i < 5; i++)?
++ 5
+- 4
+- 6
+= Pentru 0, 1, 2, 3, 4.
+? Cu ce valoare pornește o sumă?
++ 0
+- 1
+- n
+= Un produs pornește de la 1.
+? Când folosești while?
++ când nu știi câți pași sunt
+- niciodată
+- doar la text
+= De exemplu, cât timp mai sunt cifre.
+? i++ înseamnă:
++ i crește cu 1
+- i se dublează
+- i devine 0
+= La fel ca i = i + 1.
+? Ce produce o buclă infinită?
++ condiția nu devine falsă niciodată
+- prea multă memorie
+- un ecran mic
+= Uiți să schimbi variabila din condiție.
+# Liste și tablouri: primul vector
+@cuvinte vector, tablou, listă, element, indice, maxim dintr-o listă, media notelor, python liste, c++ vector, parcurgere
+## Pe scurt
+Un tablou ține multe valori sub un singur nume. Fiecare are un număr de ordine, numit indice, care începe de la 0. Îl parcurgi cu o buclă.
+## Definiții
+Element: o valoare din tablou.
+Indice: poziția elementului.
+Parcurgere: treci pe la fiecare element, pe rând.
+## Formule
+Python: note = [9, 7, 10]; note[0] este 9; len(note) este 3
+C++: int note[3] = {9, 7, 10};
+## Exemplu rezolvat
+Media și nota maximă în Python:
+note = [9, 7, 10, 6]
+suma = 0
+maxim = note[0]
+for x in note:
+    suma = suma + x
+    if x > maxim:
+        maxim = x
+print(suma / len(note), maxim)
+Afișează 8.0 10.
+## Greșeli frecvente
+Crezi că primul element are indicele 1.
+Ceri note[4] la o listă cu 4 elemente: nu există.
+Pornești maximul de la 0; la numere negative iese greșit.
+## Întrebări
+? Ce indice are primul element?
++ 0
+- 1
+- −1
+= Așa este în C++ și Python.
+? a = [5, 8, 2]. Cât este a[1]?
++ 8
+- 5
+- 2
+= Al doilea element.
+? Ultimul element dintr-o listă cu 6 elemente are indicele:
++ 5
+- 6
+- 7
+= De la 0 la 5.
+? Cu ce pornești când cauți maximul?
++ cu primul element
+- cu 1 000
+- cu 0 mereu
+= Funcționează și la numere negative.
+? Ce întoarce len([4, 4, 4])?
++ 3
+- 12
+- 4
+= Numărul de elemente.
+# Cum găsești greșelile din program
+@cuvinte depanare, debug, eroare de sintaxă, eroare logică, programul nu merge, testare, mesaj de eroare, cum repar codul, cazuri limită
+## Pe scurt
+Toți programatorii fac greșeli. Important este să le cauți cu metodă: citești mesajul, găsești rândul, testezi cu un exemplu mic și schimbi un singur lucru o dată.
+## Definiții
+Eroare de sintaxă: ai scris greșit; programul nu pornește.
+Eroare la rulare: pornește și se oprește, de exemplu la împărțirea cu 0.
+Eroare logică: merge, dar rezultatul este greșit.
+Caz limită: o valoare specială: 0, 1, un număr negativ, o listă goală.
+## Formule
+citește mesajul → mergi la rând → afișează variabilele → repară → testează din nou
+## Exemplu rezolvat
+Programul calculează media a 3 numere cu (a + b + c / 3). Pentru 3, 6, 9 dă 12, nu 6.
+Cauza: împărțirea se face prima, doar la c. Repari: (a + b + c) / 3.
+Testul cu numere mici, calculat și pe hârtie, a arătat greșeala.
+## Greșeli frecvente
+Schimbi cinci lucruri deodată și nu știi ce a ajutat.
+Citești doar ultimul mesaj; în C++ contează primul.
+Testezi doar cazul ușor.
+## Întrebări
+? Programul pornește, dar dă rezultat greșit. Ce fel de eroare este?
++ logică
+- de sintaxă
+- de rețea
+= Calculul este gândit greșit.
+? Lipsește un punct și virgulă în C++. Este eroare:
++ de sintaxă
+- logică
+- la rulare
+= Nu se compilează.
+? Ce test este un caz limită pentru „media notelor”?
++ o listă fără note
+- notele 7 și 8
+- notele 9 și 10
+= Ai împărți la 0.
+? Cât schimbi o dată?
++ un singur lucru
+- tot programul
+- jumătate
+= Așa știi ce a reparat.
+? Ce te ajută să vezi unde greșește calculul?
++ afișezi variabilele pe parcurs
+- mărești fontul
+- repornești calculatorul
+= Compari cu ce te așteptai.
+# Parole, păcăleli și viață privată online
+@cuvinte parolă sigură, phishing, autentificare în doi pași, date personale, cont spart, hărțuire online, cyberbullying, mesaj fals, ce fac dacă mi-a fost spart contul
+## Pe scurt
+Cele mai multe conturi se pierd prin parole slabe și mesaje false. O parolă lungă, diferită la fiecare cont, și pasul al doilea de verificare opresc aproape toate atacurile simple.
+## Definiții
+Phishing: mesaj fals care te face să dai parola.
+Autentificare în doi pași: parolă + cod pe telefon.
+Date personale: nume, adresă, școală, poze, CNP.
+Cyberbullying: hărțuire repetată pe internet.
+## Formule
+Parolă bună: cel puțin 12 caractere, de exemplu 4 cuvinte la întâmplare; alta la fiecare cont
+Ajutor pentru copii: 116 111; urgențe: 112
+## Exemplu rezolvat
+Primești: „Contul tău va fi șters în 24 de ore! Apasă aici.” Semne de păcăleală: grabă, amenințare, adresă ciudată, cere parola. Ce faci: nu apeși; deschizi singur aplicația și verifici acolo.
+Ți-a fost spart contul: schimbi parola, ieși de pe toate dispozitivele, pornești verificarea în doi pași, anunți prietenii și un adult.
+## Greșeli frecvente
+Folosești aceeași parolă peste tot.
+Dai codul primit prin SMS cuiva care zice că este de la bancă.
+Răspunzi cu jigniri la hărțuire. Mai bine salvezi dovezile, blochezi și spui unui adult.
+## Întrebări
+? Care este parola cea mai bună?
++ patru cuvinte la întâmplare, lungi
+- 123456
+- numele tău și anul nașterii
+= Lungimea contează cel mai mult.
+? Ce este phishingul?
++ un mesaj fals care vrea datele tale
+- un joc
+- un antivirus
+= Seamănă cu unul adevărat.
+? Cineva îți cere codul din SMS. Ce faci?
++ nu îl dai nimănui
+- îl dai dacă e politicos
+- îl postezi
+= Codul deschide contul.
+? Ce faci dacă ești hărțuit online?
++ salvezi dovezi, blochezi, spui unui adult
+- ștergi tot și taci
+- răspunzi la fel
+= Poți suna și la 116 111.
+? Ce nu pui public?
++ adresa de acasă
+- culoarea preferată
+- o rețetă
+= Este dată personală.

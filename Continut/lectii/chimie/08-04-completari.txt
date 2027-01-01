@@ -1,0 +1,93 @@
+@materie Chimie
+@clasa VIII
+@capitol Calcule și recunoaștere
+# Calcule stoechiometrice pas cu pas
+@cuvinte calcule pe ecuația reacției, mol, masă molară, regula de trei, volum molar, 22,4 litri, exces, gimnaziu, probleme chimie clasa a 8-a, puritate
+## Pe scurt
+O ecuație chimică este ca o rețetă. Îți spune câți moli din fiecare intră și ies. Treci de la grame la moli, folosești rețeta, apoi te întorci la grame.
+## Definiții
+Mol: 6,022·10²³ particule.
+Masă molară: masa unui mol, în grame.
+Volum molar: 22,4 L pentru un gaz la 0 °C și 1 atm.
+## Formule
+n = m/M; n = V/22,4
+## Exemplu rezolvat
+Cât hidrogen dau 13 g de zinc cu acid clorhidric?
+Zn + 2 HCl → ZnCl₂ + H₂. M(Zn) = 65 g/mol.
+n(Zn) = 13/65 = 0,2 mol. Din ecuație: n(H₂) = 0,2 mol.
+V = 0,2 · 22,4 = 4,48 L. m(HCl) = 0,4 · 36,5 = 14,6 g.
+## Greșeli frecvente
+Nu egalezi ecuația.
+Uiți coeficientul 2 la HCl.
+Folosești 22,4 pentru solide sau lichide.
+## Întrebări
+? Câți moli sunt în 36 g de apă (M = 18)?
++ 2
+- 18
+- 0,5
+= 36/18.
+? Ce volum au 0,5 mol de gaz în condiții normale?
++ 11,2 L
+- 22,4 L
+- 44,8 L
+= 0,5·22,4.
+? 2 H₂ + O₂ → 2 H₂O. Din 4 moli de H₂ ies:
++ 4 moli de apă
+- 2 moli de apă
+- 8 moli de apă
+= Raportul este 2 la 2.
+? Masa molară a CO₂ (C = 12, O = 16):
++ 44 g/mol
+- 28 g/mol
+- 192 g/mol
+= 12 + 32.
+? Primul pas la o problemă pe ecuație:
++ scrii și egalezi ecuația
+- înmulțești tot
+- rotunjești masele
+= Altfel raportul este greșit.
+# Recunoașterea gazelor și a ionilor
+@cuvinte recunoaștere oxigen, recunoaștere hidrogen, dioxid de carbon apa de var, clorură azotat de argint, sulfat clorură de bariu, culoarea flăcării, precipitat, analiză
+## Pe scurt
+Fiecare substanță are un semn al ei: un precipitat alb, o flacără colorată, o pocnitură. Chimistul folosește aceste semne ca pe amprente.
+## Definiții
+Precipitat: solid care apare într-o soluție și se depune.
+Reactiv: substanța folosită la recunoaștere.
+## Formule
+O₂: aprinde un băț cu jar. H₂: arde cu pocnitură. CO₂: tulbură apa de var
+Cl⁻ + Ag⁺ → AgCl (alb). SO₄²⁻ + Ba²⁺ → BaSO₄ (alb)
+Cu²⁺ + HO⁻ → albastru. Fe³⁺ + HO⁻ → brun-roșcat. Fe²⁺ + HO⁻ → verzui
+Flacără: sodiu galben, potasiu violet, calciu roșu-cărămiziu, cupru verde
+## Exemplu rezolvat
+Ai trei eprubete: apă curată, apă cu sare, apă cu sulfat de sodiu. Cum le deosebești?
+Pui în fiecare câteva picături de clorură de bariu: precipitat alb doar la sulfat. În celelalte două pui azotat de argint: precipitat alb la sare. A treia este apa.
+## Greșeli frecvente
+Pui azotat de argint direct peste tot și confunzi rezultatele.
+Recunoști gazele mirosindu-le de aproape.
+Spui că CO₂ arde; el stinge focul.
+## Întrebări
+? Ce gaz tulbură apa de var?
++ CO₂
+- O₂
+- H₂
+= Apare carbonat de calciu.
+? Ce culoare dă sodiul flăcării?
++ galben
+- verde
+- violet
+= De aceea sarea colorează flacăra.
+? Cu ce recunoști clorurile?
++ azotat de argint
+- apă de var
+- turnesol
+= Precipitat alb de AgCl.
+? Un băț cu jar se reaprinde în:
++ oxigen
+- azot
+- dioxid de carbon
+= Oxigenul întreține arderea.
+? Precipitat albastru cu NaOH arată:
++ ioni de cupru
+- ioni de fier(III)
+- ioni de sodiu
+= Hidroxid de cupru.

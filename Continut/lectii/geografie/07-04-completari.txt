@@ -1,0 +1,91 @@
+@materie Geografie
+@clasa VII
+@capitol Asia și zonele naturale ale lumii
+# Asia: cel mai mare continent
+@cuvinte Asia, Himalaya, Everest, Marea Moartă, musoni, Japonia, Indonezia, Siberia, deșertul Gobi, cele mai lungi râuri din Asia, Orientul Mijlociu
+## Pe scurt
+Asia este cel mai întins și cel mai populat continent. Are cel mai înalt vârf (Everest) și cel mai jos loc de pe uscat (malul Mării Moarte). Clima merge de la gheață la junglă.
+## Definiții
+Muson: vânt care își schimbă direcția după anotimp; vara aduce ploi mari.
+Arhipelag: grup de insule, ca Japonia, Indonezia, Filipine.
+Podiș înalt: Tibet, „acoperișul lumii”.
+## Formule
+Suprafață: circa 44 de milioane km²; populație: circa 4,8 miliarde
+Everest: 8 849 m; Marea Moartă: circa −430 m; Yangtze: circa 6 300 km
+## Exemplu rezolvat
+De ce cultivă India atât de mult orez? Musonul de vară aduce ploi puternice din iunie până în septembrie, iar orezul crește în apă. Dacă musonul întârzie, recolta scade.
+De ce are Japonia multe cutremure? Stă la întâlnirea a patru plăci tectonice. Casele sunt construite să se legene fără să cadă.
+## Greșeli frecvente
+Crezi că Rusia este doar în Europa; cea mai mare parte este în Asia.
+Crezi că Marea Moartă este mare; este un lac foarte sărat.
+Spui că toată Asia este caldă.
+## Întrebări
+? Care este cel mai înalt vârf din lume?
++ Everest
+- K2
+- Mont Blanc
+= 8 849 m, în Himalaya.
+? Ce aduce musonul de vară?
++ ploi puternice
+- zăpadă
+- secetă
+= Vine dinspre ocean.
+? Unde este cel mai jos loc de pe uscat?
++ la Marea Moartă
+- la Marea Neagră
+- în Gobi
+= Circa 430 m sub nivelul mării.
+? De ce are Japonia multe cutremure?
++ este la marginea unor plăci tectonice
+- este insulă
+- are climă rece
+= Face parte din Cercul de foc.
+? Ce este un arhipelag?
++ un grup de insule
+- un munte
+- un golf
+= De exemplu Indonezia.
+# Zonele naturale: de la ecuator la poli
+@cuvinte pădure ecuatorială, savană, deșert, tundră, taiga, stepă, climă mediteraneeană, zone naturale, animale din savană, permafrost, latitudine
+## Pe scurt
+Cu cât te depărtezi de ecuator, cu atât este mai frig. După căldură și ploaie apar zonele naturale: junglă, savană, deșert, pădure, tundră.
+## Definiții
+Savană: ierburi înalte și copaci rari; două anotimpuri, ploios și secetos.
+Taiga: pădure de conifere din nord.
+Tundră: mușchi, licheni, tufe mici; pământul rămâne înghețat (permafrost).
+Oază: loc cu apă în deșert.
+## Formule
+ecuator → pădure ecuatorială → savană → deșert → zonă mediteraneeană → pădure de foioase și stepă → taiga → tundră → gheață
+## Exemplu rezolvat
+Cum recunoști zona după climă: 27 °C tot anul și 2 500 mm de ploaie: pădure ecuatorială. 45 °C ziua, 5 °C noaptea, sub 250 mm: deșert cald. −25 °C iarna, 15 °C vara, conifere: taiga.
+De ce este frig noaptea în deșert? Nu sunt nori care să țină căldura.
+## Greșeli frecvente
+Crezi că orice deșert este cald; Gobi are ierni geroase, iar Antarctica este și ea un deșert rece.
+Pui leul în junglă; el trăiește în savană.
+Pui urșii polari la Polul Sud; sunt doar în nord.
+## Întrebări
+? Unde trăiesc leii și girafele?
++ în savană
+- în taiga
+- în tundră
+= Savana africană.
+? Ce este taigaua?
++ pădure de conifere din nord
+- deșert
+- junglă
+= Este foarte întinsă în Rusia și Canada.
+? Unde trăiesc pinguinii?
++ în emisfera sudică
+- la Polul Nord
+- în taiga
+= Urșii polari sunt la nord.
+? Ce este permafrostul?
++ pământ înghețat permanent
+- o ploaie rece
+- un vânt
+= Este tipic tundrei.
+? De ce sunt nopțile reci în deșert?
++ cerul senin lasă căldura să plece
+- plouă noaptea
+- nisipul este rece mereu
+= Norii ar păstra căldura.

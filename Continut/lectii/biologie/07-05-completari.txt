@@ -1,0 +1,91 @@
+@materie Biologie
+@clasa VII
+@capitol Sănătatea corpului, completări
+# Somnul, ecranele și obiceiurile sănătoase
+@cuvinte somn, câte ore trebuie să dorm, ecran, lumină albastră, obiceiuri sănătoase, adolescent, oboseală, telefon seara, melatonină, sport
+## Pe scurt
+În somn corpul crește, creierul fixează ce ai învățat și se reface. Un adolescent are nevoie de 8-10 ore pe noapte. Lumina telefonului seara întârzie somnul.
+## Definiții
+Melatonina: hormonul care anunță corpul că este noapte.
+Somn REM: etapa în care visezi cel mai mult.
+Ritm circadian: ceasul intern de circa 24 de ore.
+## Formule
+6-12 ani: 9-12 ore; 13-18 ani: 8-10 ore; adult: cel puțin 7 ore
+Mișcare pentru copii și adolescenți: 60 de minute pe zi
+## Exemplu rezolvat
+Te trezești la 6:45 și ai 15 ani. La ce oră te culci pentru 9 ore de somn? 6:45 minus 9 ore = 21:45.
+Cu o oră înainte: telefonul departe, lumină slabă, fără cafea sau energizante după prânz. Trezește-te la aceeași oră și în weekend, cu cel mult o oră diferență.
+## Greșeli frecvente
+Crezi că recuperezi toată săptămâna duminică.
+Înveți noaptea; memoria scade.
+Bei energizante ca să stai treaz; îți strică somnul și inima bate repede.
+## Întrebări
+? Câte ore de somn îi trebuie unui adolescent?
++ 8-10
+- 5-6
+- 12-14
+= Creierul încă se dezvoltă.
+? Ce face melatonina?
++ pregătește corpul de somn
+- dă energie
+- digeră mâncarea
+= Lumina puternică o scade.
+? De ce nu ajută învățatul toată noaptea?
++ memoria se fixează în somn
+- cărțile sunt grele
+- noaptea este frig
+= Fără somn uiți mai mult.
+? Câtă mișcare pe zi este recomandată la vârsta ta?
++ 60 de minute
+- 5 minute
+- deloc
+= Mersul pe jos se pune și el.
+? Ce amâni seara?
++ ecranele
+- periajul dinților
+- cititul unei cărți
+= Lumina lor întârzie somnul.
+# Fumatul, vapatul, alcoolul și drogurile: ce fac corpului
+@cuvinte fumat, vape, țigară electronică, nicotină, alcool, droguri, dependență, plămâni, cum refuz, adolescenți, renunțare la fumat
+## Pe scurt
+Nicotina, alcoolul și drogurile schimbă chimia creierului. Cu cât începi mai devreme, cu atât dependența apare mai ușor. Vapatul nu este abur de apă: conține de obicei nicotină și alte substanțe.
+## Definiții
+Dependență: nevoia puternică de a lua din nou o substanță, chiar dacă face rău.
+Sevraj: starea rea care apare când te oprești.
+Toleranță: ai nevoie de tot mai mult pentru același efect.
+## Formule
+Ajutor gratuit: TelVerde Stop Fumat 0800 878 673; urgență 112
+## Exemplu rezolvat
+Cum refuzi fără să te cerți: „Nu, mersi.” „Nu îmi place.” „Am antrenament.” Apoi schimbi subiectul sau pleci.
+Dacă un prieten a băut prea mult și nu se trezește: îl întorci pe o parte, suni la 112, nu îl lași singur, nu îi dai cafea și nu îl pui sub duș rece.
+Ce se întâmplă după renunțarea la fumat: în câteva zile revin mirosul și gustul; după un an, riscul de boală de inimă scade cam la jumătate.
+## Greșeli frecvente
+Crezi că vapatul este sigur.
+Crezi că „o dată nu contează”; la unele droguri prima dată poate fi fatală.
+Îți este teamă să ceri ajutor; medicul vrea să te ajute, nu să te pedepsească.
+## Întrebări
+? Ce substanță din țigări dă dependență?
++ nicotina
+- apa
+- cofeina
+= Este și în multe vape-uri.
+? Prietenul tău a băut mult și nu se trezește. Ce faci?
++ îl întorci pe o parte și suni la 112
+- îl lași să doarmă singur
+- îi dai cafea
+= Se poate îneca cu vomă.
+? Ce este toleranța?
++ nevoia de doză tot mai mare
+- răbdarea
+- alergia
+= Este un semn de dependență.
+? De ce sunt adolescenții mai expuși?
++ creierul lor încă se dezvoltă
+- sunt mai mici
+- mănâncă mai puțin
+= Dependența se instalează mai repede.
+? Vaporii de la țigara electronică sunt:
++ amestec cu nicotină și alte substanțe
+- doar apă
+- aer curat
+= Nu sunt inofensivi.

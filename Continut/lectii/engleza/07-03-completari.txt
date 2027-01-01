@@ -1,0 +1,139 @@
+@materie Limba engleză
+@clasa VII
+@capitol Gramatică și comunicare, completări
+# Must, have to, should, can: reguli, sfaturi, voie
+@cuvinte must, have to, should, can, mustn't, don't have to, verbe modale engleză, sfaturi în engleză, obligație, permisiune
+## Pe scurt
+Verbele modale arată regula, sfatul sau voia. După ele pui verbul simplu, fără „to”. Doar „have to” are „to”.
+## Definiții
+must: trebuie, regulă puternică. mustn't: este interzis.
+have to: trebuie, regulă din afară. don't have to: nu este nevoie.
+should: ar trebui, sfat. can: pot, am voie.
+## Formule
+subiect + modal + verb: You should sleep.
+Întrebare: Should I go? Can I come in?
+have to: Do you have to…? She has to…
+## Exemplu rezolvat
+„Nu ai voie să fugi pe hol.” → You mustn't run in the corridor.
+„Nu trebuie să vii mâine, este sâmbătă.” → You don't have to come tomorrow.
+Sfat pentru un prieten obosit: You should go to bed earlier. You shouldn't drink energy drinks.
+## Greșeli frecvente
+You must to go – greșit; corect: You must go.
+He cans swim – greșit; corect: He can swim.
+Confunzi mustn't (interzis) cu don't have to (nu e nevoie).
+## Întrebări
+? „Nu este nevoie să plătești” în engleză:
++ You don't have to pay.
+- You mustn't pay.
+- You can't pay.
+= mustn't ar însemna interzis.
+? Alege forma corectă:
++ She should study.
+- She should to study.
+- She shoulds study.
+= Modal + verb simplu.
+? „It's late. You ___ go to bed.” (sfat)
++ should
+- mustn't
+- can to
+= Este un sfat.
+? „Este interzis să fumezi” se spune:
++ You mustn't smoke.
+- You don't have to smoke.
+- You should smoke.
+= Interdicție.
+? Întrebarea corectă:
++ Does he have to work?
+- Has he to works?
+- Do he have to work?
+= „have to” folosește do/does.
+# Articolele a, an, the și substantivele care nu se numără
+@cuvinte a sau an, the, articol în engleză, countable, uncountable, some, any, information, advice, când folosesc the, articolul zero
+## Pe scurt
+„A/an” înseamnă unul oarecare, „the” înseamnă cel pe care îl știm amândoi. Uneori nu pui nimic. Alegi „an” după sunet, nu după literă.
+## Definiții
+Countable: se numără: an apple, two apples.
+Uncountable: nu se numără: water, money, advice, information, homework.
+Articol zero: fără articol, când vorbești în general.
+## Formule
+an + sunet de vocală: an hour, an umbrella; a + sunet de consoană: a university, a dog
+some: afirmație; any: întrebare și negație
+## Exemplu rezolvat
+„Am văzut un câine. Câinele era mare.” → I saw a dog. The dog was big. Prima dată „a”, apoi „the”.
+„Îmi plac câinii.” → I like dogs. În general, fără „the”.
+„Un sfat” → a piece of advice, nu „an advice”.
+## Greșeli frecvente
+a hour – greșit; h nu se aude: an hour.
+informations – greșit; information nu are plural.
+I like the music când vorbești în general; corect: I like music.
+## Întrebări
+? ___ hour
++ an
+- a
+- two
+= Se aude vocala.
+? ___ university
++ a
+- an
+- some
+= Începe cu sunetul „iu”, consoană.
+? „Nu am bani” se spune:
++ I don't have any money.
+- I don't have some moneys.
+- I don't have a money.
+= money nu se numără.
+? Sun este scris cu:
++ the sun
+- a sun
+- an sun
+= Este unul singur.
+? „Informații utile”:
++ useful information
+- useful informations
+- an useful information
+= Fără plural.
+# Cum povestești o carte sau un film în engleză
+@cuvinte book review, film review, recenzie în engleză, cum descriu un film în engleză, main character, plot, I recommend, compunere engleză, my favourite film
+## Pe scurt
+O recenzie are patru părți: ce este, despre ce este vorba, ce ți-a plăcut și dacă recomanzi. Povestea se spune la prezent simplu.
+## Definiții
+Plot: povestea. Main character: personajul principal. Setting: locul și timpul.
+Ending: sfârșitul. Spoiler: dezvăluirea sfârșitului.
+## Formule
+It is a … film directed by … It is set in … It is about …
+The main character is … In the end, …
+What I liked most was … I would recommend it to …
+## Exemplu rezolvat
+My favourite book is an adventure story. It is set on a small island. It is about a girl who finds an old map. She and her brother follow it, but the sea is dangerous. What I liked most was the friendship between them. The middle is a bit slow. I would recommend it to anyone who likes mysteries.
+Structura: gen, loc, subiect, conflict, părere bună, critică, recomandare.
+## Greșeli frecvente
+The film tells about – greșit; spui The film is about.
+Spui sfârșitul.
+Amesteci trecutul cu prezentul.
+I recommend you this film – mai bine: I recommend this film to you.
+## Întrebări
+? Cum spui „Filmul este despre un băiat”?
++ The film is about a boy.
+- The film tells about a boy.
+- The film is for a boy.
+= Expresia este „is about”.
+? La ce timp povestești subiectul?
++ present simple
+- future
+- past perfect
+= Așa se face în recenzii.
+? „Setting” înseamnă:
++ locul și timpul acțiunii
+- sfârșitul
+- autorul
+= It is set in London.
+? Cum recomanzi?
++ I would recommend it to teenagers.
+- I recommend teenagers it.
+- I am recommend it.
+= recommend something to somebody.
+? Ce eviți?
++ să spui sfârșitul
+- să spui părerea ta
+- să spui genul
+= Este spoiler.

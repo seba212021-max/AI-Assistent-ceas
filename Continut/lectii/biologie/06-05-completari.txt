@@ -1,0 +1,94 @@
+@materie Biologie
+@clasa VI
+@capitol Plante și animale, completări
+# Fotosinteza și respirația plantelor, cu experimente
+@cuvinte fotosinteză, clorofilă, respirația plantelor, oxigen, dioxid de carbon, amidon, experiment cu iod, plante noaptea, de ce sunt frunzele verzi, lumina și planta
+## Pe scurt
+Planta își face singură hrana din apă, dioxid de carbon și lumină. Atunci iese oxigen. Ca orice viețuitoare, respiră tot timpul, zi și noapte.
+## Definiții
+Clorofilă: substanța verde care prinde lumina.
+Stomate: găuri mici în frunză, prin care intră și ies gazele.
+Amidon: hrana de rezervă a plantei.
+## Formule
+apă + dioxid de carbon + lumină → glucoză + oxigen
+glucoză + oxigen → apă + dioxid de carbon + energie
+## Exemplu rezolvat
+Experiment: acoperi o parte de frunză cu hârtie neagră, două zile. Scoți apoi culoarea verde în alcool încălzit, doar cu profesorul, și pui iod. Partea luminată devine albastră-neagră, pentru că are amidon. Partea acoperită nu.
+Concluzie: fără lumină nu se face amidon.
+Poți dormi cu plante în cameră? Da. Ele consumă foarte puțin oxigen, mult mai puțin decât un om.
+## Greșeli frecvente
+Crezi că planta respiră doar noaptea.
+Crezi că planta mănâncă pământ; din sol ia apă și săruri.
+Spui că fotosinteza se face în rădăcină.
+## Întrebări
+? Ce gaz iese la fotosinteză?
++ oxigen
+- dioxid de carbon
+- azot
+= De aceea contează pădurile.
+? Când respiră plantele?
++ tot timpul
+- doar noaptea
+- niciodată
+= Au nevoie mereu de energie.
+? Cu ce recunoști amidonul?
++ cu iod
+- cu apă
+- cu oțet
+= Devine albastru-negru.
+? Ce prinde lumina?
++ clorofila
+- rădăcina
+- apa
+= Este în frunzele verzi.
+? Ce ia planta din sol?
++ apă și săruri minerale
+- zahăr
+- oxigen doar
+= Zahărul și-l face singură.
+# Cum se înmulțesc și cresc animalele: ou, pui, metamorfoză
+@cuvinte înmulțirea animalelor, ouă, pui vii, metamorfoză, mormoloc, omidă, fluture, mamifere, clocit, ciclul de viață al broaștei, animale vivipare, ovipare
+## Pe scurt
+Unele animale fac ouă, altele nasc pui vii. Unele se schimbă complet în timp ce cresc: omida devine fluture, iar mormolocul devine broască.
+## Definiții
+Ovipar: depune ouă. Vivipar: naște pui.
+Metamorfoză: schimbare mare a corpului în timpul creșterii.
+Fecundație: unirea celulei femele cu cea masculă.
+## Formule
+Fluture: ou → omidă → pupă → adult
+Broască: ou → mormoloc cu branhii → picioare → adult cu plămâni
+Clocire: găina 21 de zile; gestație: vaca circa 9 luni, elefantul circa 22 de luni
+## Exemplu rezolvat
+De ce depune broasca mii de ouă, iar elefantul naște un singur pui? Broasca nu își păzește ouăle și cele mai multe sunt mâncate. Elefantul își crește puiul ani întregi, deci îi ajunge unul.
+Regulă: cu cât grija este mai mare, cu atât sunt mai puțini pui.
+Excepție: ornitorincul este mamifer, dar depune ouă.
+## Greșeli frecvente
+Spui că delfinul depune ouă; este mamifer și naște.
+Crezi că fluturele crește; adultul nu mai crește.
+Spui că mormolocul respiră cu plămâni de la început.
+## Întrebări
+? Care este ordinea la fluture?
++ ou, omidă, pupă, adult
+- ou, pupă, omidă, adult
+- omidă, ou, adult, pupă
+= Metamorfoză completă.
+? Cu ce respiră mormolocul?
++ branhii
+- plămâni
+- frunze
+= Trăiește în apă.
+? Cât clocește găina?
++ 21 de zile
+- 9 luni
+- 3 zile
+= Aproximativ trei săptămâni.
+? Ce mamifer depune ouă?
++ ornitorincul
+- balena
+- liliacul
+= Trăiește în Australia.
+? De ce fac peștii multe ouă?
++ puține supraviețuiesc
+- le place apa
+- sunt mari
+= Cei mai mulți nu au grijă de ele.
