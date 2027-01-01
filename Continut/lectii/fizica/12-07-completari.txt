@@ -1,0 +1,328 @@
+@materie Fizică
+@clasa XII
+@capitol Mate-info: fizică modernă, completări
+# Relativitatea: dilatarea timpului, contracția lungimii, E = mc²
+@cuvinte dilatarea timpului, contracția lungimilor, factorul Lorentz, gamma, E egal mc pătrat, energie de repaus, Einstein, paradoxul gemenilor, muoni, mate-info
+## Pe scurt
+La viteze apropiate de cea a luminii, timpul trece mai lent pentru cel care se mișcă, iar lungimile par mai scurte. Masa și energia sunt două fețe ale aceluiași lucru.
+## Definiții
+Factorul Lorentz γ: spune cât de mari sunt efectele; este 1 la viteze mici.
+Timp propriu: timpul măsurat de ceasul care se mișcă odată cu fenomenul.
+Energie de repaus: energia pe care o are un corp doar pentru că are masă.
+## Formule
+γ = 1/√(1 − v²/c²)
+Δt = γ·Δt₀; L = L₀/γ
+E₀ = m·c²; E = γ·m·c²; Ec = (γ − 1)·m·c²
+## Exemplu rezolvat
+v = 0,8c: γ = 1/√(1 − 0,64) = 1/0,6 ≈ 1,667.
+O călătorie de 3 ani pe navă durează 5 ani pe Pământ. O navă de 100 m pare lungă de 60 m.
+Energia de repaus a 1 g: 10⁻³·9·10¹⁶ = 9·10¹³ J, cât 25 de milioane de kWh.
+## Greșeli frecvente
+Aduni vitezele ca în mecanica obișnuită: 0,8c + 0,8c nu dă 1,6c.
+Crezi că efectele se văd la viteza unei mașini; acolo γ diferă de 1 abia la a cincisprezecea zecimală.
+Inversezi formulele: timpul se înmulțește cu γ, lungimea se împarte.
+## Întrebări
+? v = 0,6c. Cât este γ?
++ 1,25
+- 1,67
+- 0,8
+= 1/√(1 − 0,36) = 1/0,8.
+? Ce viteză nu poate depăși niciun corp?
++ viteza luminii în vid
+- viteza sunetului
+- viteza Pământului
+= Ar fi nevoie de energie infinită.
+? O riglă de 1 m trece cu γ = 2. Ce lungime măsori?
++ 0,5 m
+- 2 m
+- 1 m
+= L = L₀/γ.
+? Ce arată E₀ = mc²?
++ masa este o formă de energie
+- lumina are masă
+- energia crește cu viteza sunetului
+= O masă mică are energie uriașă.
+? De ce nu observăm dilatarea timpului în tren?
++ viteza este mult prea mică față de c
+- trenul este prea greu
+- ceasurile sunt electronice
+= γ este practic 1.
+# Efectul Compton și presiunea luminii
+@cuvinte efectul Compton, foton, impulsul fotonului, împrăștiere, raze X, lungime de undă Compton, presiunea luminii, velă solară, mate-info
+## Pe scurt
+Fotonul are și impuls, ca o particulă. Când un foton de raze X lovește un electron, îi dă din energia lui și pleacă cu lungime de undă mai mare. Acesta este efectul Compton.
+## Definiții
+Foton: porția de energie a luminii.
+Lungimea de undă Compton a electronului: Λ = h/(m·c) ≈ 2,43·10⁻¹² m.
+Presiunea luminii: împingerea foarte mică produsă de lumină pe o suprafață.
+## Formule
+ε = h·ν = h·c/λ; p = h/λ
+λ′ − λ = Λ·(1 − cos θ)
+## Exemplu rezolvat
+Raze X cu λ = 10 pm împrăștiate la 90°.
+Δλ = 2,43·(1 − 0) = 2,43 pm, deci λ′ = 12,43 pm.
+La 180°: Δλ = 2·2,43 = 4,86 pm, schimbarea maximă.
+Pentru lumina vizibilă, 500 nm, aceeași schimbare este de 200 000 de ori mai mică decât λ, deci nu se observă.
+## Greșeli frecvente
+Crezi că Δλ depinde de λ; depinde doar de unghi.
+Confunzi cu efectul fotoelectric, unde fotonul dispare complet.
+Uiți că λ mai mare înseamnă energie mai mică.
+## Întrebări
+? La efectul Compton, fotonul împrăștiat are:
++ lungime de undă mai mare
+- lungime de undă mai mică
+- aceeași energie
+= A cedat energie electronului.
+? La ce unghi este schimbarea maximă?
++ 180°
+- 90°
+- 0°
+= 1 − cos 180° = 2.
+? Impulsul fotonului este:
++ h/λ
+- h·λ
+- 0
+= Deși nu are masă de repaus, are impuls.
+? Ce arată efectul Compton despre lumină?
++ se poartă și ca particulă
+- este doar undă
+- nu are energie
+= Ciocnirea este ca între două bile.
+? Ce se întâmplă cu fotonul la efectul fotoelectric?
++ este absorbit complet
+- este împrăștiat
+- se împarte în doi
+= Energia lui scoate electronul.
+# Legea dezintegrării radioactive
+@cuvinte dezintegrare, timp de înjumătățire, constanta radioactivă, activitate, becquerel, datare cu carbon, C14, nuclee rămase, mate-info
+## Pe scurt
+Nu poți spune când se dezintegrează un nucleu anume, dar știi câte rămân dintr-un număr mare. După fiecare timp de înjumătățire rămâne jumătate.
+## Definiții
+Timp de înjumătățire T½: timpul după care rămâne jumătate din nuclee.
+Constanta radioactivă λ: probabilitatea de dezintegrare pe unitatea de timp.
+Activitatea Λ: numărul de dezintegrări pe secundă, în becquereli (Bq).
+## Formule
+N = N₀·e^(−λt) = N₀·2^(−t/T½)
+λ = ln 2/T½; Λ = λ·N
+## Exemplu rezolvat
+Iod-131 are T½ = 8 zile. Cât rămâne din 80 mg după 24 de zile?
+24/8 = 3 înjumătățiri: 80 → 40 → 20 → 10 mg.
+Datare: un os are 25% din carbonul-14 al unui organism viu. Sunt 2 înjumătățiri. T½ = 5730 de ani, deci vârsta este 11 460 de ani.
+## Greșeli frecvente
+Crezi că după două înjumătățiri nu mai rămâne nimic; rămâne un sfert.
+Confunzi λ de la radioactivitate cu lungimea de undă.
+Aplici carbonul-14 la roci; merge doar la resturi de organisme, până la circa 50 000 de ani.
+## Întrebări
+? După 4 timpi de înjumătățire rămâne:
++ 1/16
+- 1/4
+- 1/8
+= (1/2)⁴.
+? T½ = 10 ore. Cât timp trece până rămâne 12,5%?
++ 30 de ore
+- 20 de ore
+- 80 de ore
+= 12,5% = 1/8 = (1/2)³.
+? Ce măsoară becquerelul?
++ dezintegrări pe secundă
+- energia absorbită
+- masa nucleului
+= 1 Bq = o dezintegrare pe secundă.
+? Poți grăbi dezintegrarea prin încălzire?
++ nu, practic deloc
+- da, mult
+- doar sub apă
+= Nucleul nu simte temperaturile obișnuite.
+? De ce nu datăm un dinozaur cu carbon-14?
++ a trecut prea mult timp
+- nu avea carbon
+- oasele sunt prea mari
+= După 66 de milioane de ani nu mai rămâne nimic măsurabil.
+# Energia de legătură a nucleului
+@cuvinte defect de masă, energie de legătură, energie de legătură pe nucleon, MeV, fisiune, fuziune, stabilitatea nucleului, unitate atomică de masă, mate-info
+## Pe scurt
+Un nucleu cântărește puțin mai puțin decât protonii și neutronii din care este făcut. Masa lipsă a devenit energie: energia de legătură. Ea explică de ce fisiunea și fuziunea dau energie.
+## Definiții
+Defect de masă Δm: diferența dintre masa particulelor separate și masa nucleului.
+Energie de legătură: energia necesară ca să desfaci complet nucleul.
+Energie pe nucleon: energia de legătură împărțită la A; arată cât de stabil este nucleul.
+## Formule
+Δm = Z·m_p + (A − Z)·m_n − m_nucleu
+E = Δm·c²; 1 u corespunde la 931,5 MeV
+## Exemplu rezolvat
+Heliu-4: 2 protoni (1,00728 u), 2 neutroni (1,00866 u), nucleul 4,00151 u.
+Δm = 2·1,00728 + 2·1,00866 − 4,00151 = 0,03037 u.
+E = 0,03037·931,5 ≈ 28,3 MeV, adică circa 7,1 MeV pe nucleon.
+Maximul este în jurul fierului, circa 8,8 MeV pe nucleon. De aceea nucleele ușoare dau energie când se unesc, iar cele grele când se rup.
+## Greșeli frecvente
+Crezi că energia de legătură este energia pe care nucleul o are și o poate da; este energia pe care trebuie să o primească.
+Folosești masa atomului amestecată cu masa protonului, fără să ții cont de electroni.
+Rotunjești masele prea devreme; diferența este foarte mică.
+## Întrebări
+? Ce nuclee sunt cele mai stabile?
++ cele din jurul fierului
+- hidrogenul
+- uraniul
+= Au cea mai mare energie pe nucleon.
+? De ce dă energie fuziunea hidrogenului?
++ produsul are energie de legătură pe nucleon mai mare
+- hidrogenul arde cu oxigen
+- protonii dispar
+= Diferența se eliberează.
+? 1 u corespunde la circa:
++ 931,5 MeV
+- 13,6 eV
+- 9,31 J
+= Din E = mc².
+? Ce este defectul de masă?
++ masa care lipsește nucleului față de părțile lui
+- o greșeală de cântărire
+- masa electronilor
+= S-a transformat în energie.
+? Energia de legătură este 92 MeV pentru un nucleu cu A = 12. Pe nucleon:
++ circa 7,7 MeV
+- 92 MeV
+- 1104 MeV
+= 92/12.
+# Nivelurile atomului de hidrogen: calcule
+@cuvinte niveluri de energie, hidrogen, 13,6 eV, serie spectrală, Lyman, Balmer, tranziție, ionizare, lungimea de undă emisă, Rydberg, mate-info
+## Pe scurt
+Electronul din hidrogen poate avea doar anumite energii, ca treptele unei scări. Când coboară o treaptă, atomul emite un foton cu energia egală cu diferența.
+## Definiții
+Starea fundamentală: n = 1, energia cea mai mică.
+Stare excitată: n ≥ 2.
+Ionizare: electronul pleacă din atom; din starea fundamentală cere 13,6 eV.
+Seria Lyman: coborâri pe n = 1 (ultraviolet). Seria Balmer: coborâri pe n = 2 (parțial vizibil).
+## Formule
+Eₙ = −13,6 eV/n²
+h·ν = E_sus − E_jos
+λ (nm) ≈ 1240/E (eV)
+## Exemplu rezolvat
+Coborârea de pe n = 3 pe n = 2.
+E₃ = −13,6/9 ≈ −1,51 eV; E₂ = −13,6/4 = −3,40 eV.
+Fotonul are 1,89 eV. λ ≈ 1240/1,89 ≈ 656 nm, lumină roșie. Este linia Hα.
+## Greșeli frecvente
+Uiți minusul: energiile sunt negative pentru că electronul este legat.
+Crezi că atomul poate absorbi orice energie sub 13,6 eV; doar diferențele dintre niveluri.
+Inversezi: energie mai mare înseamnă λ mai mică.
+## Întrebări
+? Energia nivelului n = 2 este:
++ −3,4 eV
+- −6,8 eV
+- −13,6 eV
+= −13,6/4.
+? Ce energie ionizează atomul din starea fundamentală?
++ 13,6 eV
+- 3,4 eV
+- 10,2 eV
+= Trebuie să ajungă la energia 0.
+? Trecerea 2 → 1 emite un foton de:
++ 10,2 eV
+- 3,4 eV
+- 17 eV
+= 13,6 − 3,4.
+? Seria Balmer are coborâri pe nivelul:
++ 2
+- 1
+- 3
+= De aceea are linii în vizibil.
+? Câte linii pot da atomii excitați pe n = 3?
++ 3
+- 2
+- 1
+= 3→2, 3→1 și 2→1.
+# Radiația termică: corpul negru, Wien și Stefan-Boltzmann
+@cuvinte corp negru, radiație termică, legea lui Wien, Stefan Boltzmann, culoarea stelelor, temperatura Soarelui, Planck, catastrofa ultravioletă, infraroșu, mate-info
+## Pe scurt
+Orice corp cald emite lumină, chiar dacă nu o vedem. Cu cât este mai cald, cu atât emite mai mult și spre culori mai albastre. Explicația corectă a cerut ideea de cuantă a lui Planck.
+## Definiții
+Corp negru: corp ideal care absoarbe toată radiația și emite doar după temperatura lui.
+Cuantă: cantitatea cea mai mică de energie schimbată, h·ν.
+## Formule
+Wien: λ_max·T = 2,9·10⁻³ m·K
+Stefan-Boltzmann: puterea pe unitatea de suprafață = σ·T⁴, σ = 5,67·10⁻⁸ W/(m²·K⁴)
+## Exemplu rezolvat
+Suprafața Soarelui are circa 5800 K. λ_max = 2,9·10⁻³/5800 = 5·10⁻⁷ m = 500 nm, în zona vizibilă.
+Corpul uman, 310 K: λ_max ≈ 9,4·10⁻⁶ m, infraroșu. De aceea ne văd camerele termice.
+Temperatura dublă: puterea crește de 2⁴ = 16 ori.
+## Greșeli frecvente
+Folosești grade Celsius; trebuie kelvini.
+Crezi că o stea roșie este mai fierbinte decât una albastră; este invers.
+Confunzi corpul negru cu un obiect vopsit în negru.
+## Întrebări
+? Ce stea este mai fierbinte?
++ cea albastră
+- cea roșie
+- cea galbenă
+= λ_max mai mică înseamnă temperatură mai mare.
+? Temperatura crește de 3 ori. Puterea emisă crește de:
++ 81 de ori
+- 3 ori
+- 9 ori
+= 3⁴.
+? Ce a presupus Planck?
++ energia se schimbă în porții
+- lumina nu există
+- corpurile reci nu emit
+= De aici a pornit fizica cuantică.
+? Ce fel de radiație emite corpul omenesc?
++ infraroșie
+- ultravioletă
+- raze X
+= Circa 9 micrometri.
+? În formula lui Wien, T se pune în:
++ kelvini
+- grade Celsius
+- jouli
+= T = t + 273.
+# Recapitulare pentru Bac la fizică: cum rezolvi problemele
+@cuvinte bacalaureat fizică, mecanică, termodinamică, electricitate, optică, punctaj, cum învăț la fizică, unități de măsură, verificarea rezultatului, mate-info
+## Pe scurt
+La Bac alegi două arii din patru: mecanică, termodinamică, curent continuu, optică. La fiecare arie sunt trei subiecte. Cele mai multe puncte se pierd la unități și la desen, nu la teorie.
+## Definiții
+Subiectul I: 5 întrebări cu alegere, a câte 3 puncte.
+Subiectele II și III: probleme cu patru cerințe, a câte 15 puncte.
+Punctaj: 45 de puncte pe arie, două arii, plus 10 din oficiu.
+## Formule
+Mecanică: F = m·a; L = F·d·cos α; Ec = m·v²/2; Ep = m·g·h
+Termodinamică: p·V = ν·R·T; Q = L + ΔU
+Electricitate: I = E/(R + r); P = R·I²
+Optică: 1/p₂ − 1/p₁ = 1/f; n₁·sin i = n₂·sin r
+## Exemplu rezolvat
+Metoda în 5 pași, pe un exemplu: o sursă E = 12 V, r = 1 Ω, rezistor R = 5 Ω. Ce putere primește rezistorul?
+1. Date, în unități standard: E = 12 V, r = 1 Ω, R = 5 Ω.
+2. Desen: sursa și rezistorul în serie.
+3. Formula: I = E/(R + r).
+4. Calcul: I = 12/6 = 2 A; P = 5·4 = 20 W.
+5. Verificare: puterea totală 12·2 = 24 W, din care 4 W în sursă. 20 + 4 = 24, corect.
+## Greșeli frecvente
+Lași centimetri, litri sau grade Celsius în formule.
+Scrii doar numărul, fără unitate.
+Sari peste desenul forțelor la planul înclinat.
+Nu verifici dacă rezultatul este posibil, de exemplu un randament peste 100%.
+## Întrebări
+? Câte arii rezolvi la Bac?
++ două
+- una
+- patru
+= Le alegi din patru.
+? Primul pas la o problemă este:
++ datele în unități standard
+- înlocuirea în formulă
+- rotunjirea
+= Așa eviți cele mai multe greșeli.
+? 2 litri înseamnă:
++ 0,002 m³
+- 0,2 m³
+- 2 m³
+= 1 L = 10⁻³ m³.
+? Ai obținut randamentul 130%. Ce faci?
++ cauți greșeala
+- scrii răspunsul
+- împarți la 2
+= Randamentul nu poate trece de 100%.
+? Ce temperatură pui în p·V = ν·R·T pentru 27 °C?
++ 300 K
+- 27
+- −246 K
+= T = 27 + 273.

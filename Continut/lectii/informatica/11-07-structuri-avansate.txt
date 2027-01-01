@@ -1,0 +1,645 @@
+@materie Informatică
+@clasa XI
+@capitol Mate-info: structuri de date și grafuri, completări
+# Arbori binari: reprezentare și parcurgeri
+@cuvinte arbore binar, preordine, inordine, postordine, rădăcină, stânga, dreapta, RSD, SRD, SDR, parcurgere arbore, frunze, înălțime, mate-info
+## Pe scurt
+Într-un arbore binar, fiecare nod are cel mult doi copii: stâng și drept. Parcurgerile diferă prin momentul în care vizitezi rădăcina: înainte, între sau după subarbori.
+## Definiții
+Preordine (RSD): rădăcină, stânga, dreapta.
+Inordine (SRD): stânga, rădăcină, dreapta.
+Postordine (SDR): stânga, dreapta, rădăcină.
+Frunză: nod fără copii.
+Înălțimea: numărul de muchii de pe cel mai lung drum de la rădăcină la o frunză.
+## Formule
+Arbore cu n noduri: n − 1 muchii
+Arbore binar plin de înălțime h: 2^(h+1) − 1 noduri
+## Exemplu rezolvat
+def rsd(n):
+    return "" if n is None else n[0] + rsd(n[1]) + rsd(n[2])
+def srd(n):
+    return "" if n is None else srd(n[1]) + n[0] + srd(n[2])
+def sdr(n):
+    return "" if n is None else sdr(n[1]) + sdr(n[2]) + n[0]
+a = ("A", ("B", ("D", None, None), ("E", None, None)), ("C", None, None))
+print(rsd(a), srd(a), sdr(a))
+Afișează ABDEC DBEAC DEBCA. Rădăcina A este prima la RSD și ultima la SDR.
+## Greșeli frecvente
+Uiți cazul arborelui gol și recursivitatea nu se oprește.
+Crezi că din preordine singură poți reface arborele; îți trebuie și inordinea.
+Numeri înălțimea uneori în noduri, alteori în muchii.
+## Întrebări
+? În ce parcurgere rădăcina este vizitată ultima?
++ postordine
+- preordine
+- inordine
+= Întâi subarborii, apoi rădăcina.
+? Câte muchii are un arbore cu 10 noduri?
++ 9
+- 10
+- 20
+= n − 1.
+? Ce este o frunză?
++ un nod fără copii
+- rădăcina
+- un nod cu un singur copil
+= Acolo se termină ramura.
+? Câte noduri are arborele binar plin de înălțime 3?
++ 15
+- 8
+- 7
+= 1 + 2 + 4 + 8.
+? Preordinea începe cu litera M. Ce este M?
++ rădăcina
+- o frunză
+- cel mai mic nod
+= Rădăcina se vizitează prima.
+# Arbori binari de căutare
+@cuvinte arbore binar de căutare, ABC, BST, inserare în arbore, căutare în arbore, arbore echilibrat, ștergere din arbore, log n, mate-info
+## Pe scurt
+Într-un arbore binar de căutare, tot ce este în stânga unui nod este mai mic, iar tot ce este în dreapta este mai mare. Cauți ca într-un dicționar: la fiecare pas renunți la o parte din arbore.
+## Definiții
+Proprietatea de căutare: stânga < nod < dreapta, pentru fiecare nod.
+Arbore echilibrat: înălțimea este de ordinul log₂ n.
+Arbore degenerat: fiecare nod are un singur copil; seamănă cu o listă.
+## Formule
+Căutare, inserare: O(h), unde h este înălțimea
+Echilibrat: O(log n). Degenerat: O(n)
+Inordinea dă valorile în ordine crescătoare
+## Exemplu rezolvat
+#include <iostream>
+using namespace std;
+struct Nod { int v; Nod *st, *dr; };
+void adauga(Nod*& r, int x) {
+  if (!r) r = new Nod{x, nullptr, nullptr};
+  else if (x < r->v) adauga(r->st, x);
+  else adauga(r->dr, x);
+}
+void srd(Nod* r) {
+  if (!r) return;
+  srd(r->st); cout << r->v << " "; srd(r->dr);
+}
+int main() {
+  Nod* r = nullptr;
+  for (int x : {5, 2, 8, 1, 3}) adauga(r, x);
+  srd(r);
+}
+Afișează 1 2 3 5 8. Caut 3: 3 < 5 merg la stânga, 3 > 2 merg la dreapta, găsit.
+## Greșeli frecvente
+Inserezi valori deja sortate și arborele devine o listă, deci căutarea este lentă.
+Trimiți pointerul fără & și nodul nou se pierde.
+Verifici doar copiii, nu tot subarborele, când testezi proprietatea de căutare.
+## Întrebări
+? Ce parcurgere dă valorile crescător?
++ inordine
+- preordine
+- postordine
+= Stânga este mai mică, dreapta mai mare.
+? Inserezi 1, 2, 3, 4, 5 în această ordine. Ce înălțime are arborele?
++ 4
+- 2
+- 5
+= Fiecare nod are doar copil drept.
+? Unde cauți 7 într-un arbore cu rădăcina 10?
++ în stânga
+- în dreapta
+- în ambele părți
+= 7 < 10.
+? Câți pași face căutarea într-un arbore echilibrat cu 1000 de noduri, aproximativ?
++ 10
+- 1000
+- 500
+= 2¹⁰ = 1024.
+? Unde se află minimul?
++ în nodul cel mai din stânga
+- în rădăcină
+- în cea mai adâncă frunză
+= Mergi la stânga cât se poate.
+# Heap și coada cu priorități
+@cuvinte heap, heapsort, min-heap, max-heap, coadă cu priorități, priority_queue, heapq, minim rapid, sortare prin heap, mate-info
+## Pe scurt
+Un heap este un arbore binar aproape complet, în care părintele este mereu mai mic (sau mereu mai mare) decât copiii. Cu el afli minimul imediat și îl scoți repede.
+## Definiții
+Min-heap: fiecare părinte este mai mic sau egal cu copiii lui.
+Max-heap: fiecare părinte este mai mare sau egal cu copiii lui.
+Coadă cu priorități: structură din care iese mereu elementul cel mai important.
+## Formule
+În vector, cu poziții de la 1: copiii lui i sunt 2i și 2i + 1; părintele este i / 2
+Inserare și extragere: O(log n). Citirea minimului: O(1). Heapsort: O(n log n)
+## Exemplu rezolvat
+import heapq
+h = []
+for x in [5, 1, 8, 3]:
+    heapq.heappush(h, x)
+print(heapq.heappop(h), heapq.heappop(h), len(h))
+Afișează 1 3 2. Mereu iese cel mai mic element rămas.
+În C++, priority_queue<int> este max-heap; cu greater<int> devine min-heap.
+## Greșeli frecvente
+Crezi că un heap este sortat complet. Doar primul element este sigur minimul.
+Uiți că în C++ priority_queue dă maximul.
+Cauți o valoare oarecare în heap; aceasta durează O(n).
+## Întrebări
+? Unde este minimul într-un min-heap?
++ în rădăcină
+- în ultima frunză
+- în stânga jos
+= Părintele este mai mic decât copiii.
+? Ce copii are poziția 3, numărând de la 1?
++ 6 și 7
+- 4 și 5
+- 9 și 10
+= 2·3 și 2·3 + 1.
+? Cât durează extragerea minimului?
++ O(log n)
+- O(1)
+- O(n²)
+= Heap-ul se reface pe un drum de la rădăcină la frunză.
+? Ce algoritm de grafuri folosește coada cu priorități?
++ Dijkstra
+- Roy-Warshall
+- parcurgerea în adâncime
+= Alege mereu nodul cu distanța cea mai mică.
+? Ce dă priority_queue<int> din C++?
++ maximul
+- minimul
+- primul introdus
+= Implicit este max-heap.
+# Păduri de mulțimi disjuncte (union-find)
+@cuvinte union find, mulțimi disjuncte, componente conexe, reprezentant, compresia drumului, DSU, Kruskal, mate-info
+## Pe scurt
+Union-find răspunde repede la întrebarea „sunt aceste două elemente în același grup?” și unește grupuri. Fiecare grup are un reprezentant, iar fiecare element arată spre el.
+## Definiții
+Reprezentant: elementul care dă numele grupului.
+find(x): găsește reprezentantul lui x.
+union(x, y): unește grupurile lui x și y.
+Compresia drumului: după find, x arată direct spre reprezentant.
+## Formule
+La început: tata[x] = x
+Aceeași componentă ⇔ find(x) = find(y)
+Timp pe operație: aproape constant, cu ambele îmbunătățiri
+## Exemplu rezolvat
+def gaseste(t, x):
+    while t[x] != x:
+        t[x] = t[t[x]]
+        x = t[x]
+    return x
+t = list(range(6))
+for a, b in [(1, 2), (3, 4), (2, 3)]:
+    t[gaseste(t, a)] = gaseste(t, b)
+print(gaseste(t, 1) == gaseste(t, 4), gaseste(t, 1) == gaseste(t, 5))
+Afișează True False. 1, 2, 3, 4 sunt legate, 5 este singur.
+## Greșeli frecvente
+Legi x direct de y în loc să legi reprezentanții lor.
+Uiți să inițializezi fiecare element cu el însuși.
+Folosești union-find când trebuie să și desparți grupuri; structura nu știe asta.
+## Întrebări
+? Ce arată find(x) = find(y)?
++ x și y sunt în același grup
+- x și y sunt egale
+- x și y sunt vecine
+= Au același reprezentant.
+? Ce legi la unire?
++ reprezentanții celor două grupuri
+- cele două elemente direct
+- toate elementele, pe rând
+= Altfel o parte din grup s-ar pierde.
+? 6 elemente separate și 3 uniri reușite. Câte grupuri rămân?
++ 3
+- 6
+- 2
+= Fiecare unire reușită scade numărul cu 1.
+? Unde se folosește union-find?
++ la algoritmul lui Kruskal
+- la căutarea binară
+- la sortarea prin selecție
+= Verifică dacă o muchie ar închide un ciclu.
+? Ce face compresia drumului?
++ scurtează drumul până la reprezentant
+- micșorează graful
+- șterge elemente
+= Următoarele căutări sunt mai rapide.
+# Sortarea topologică
+@cuvinte sortare topologică, graf orientat aciclic, DAG, ordinea sarcinilor, grad interior, dependențe, algoritmul lui Kahn, mate-info
+## Pe scurt
+Când unele lucruri trebuie făcute înaintea altora, sortarea topologică dă o ordine corectă. Merge doar dacă nu există cicluri, adică situații în care A cere B și B cere A.
+## Definiții
+Graf orientat aciclic: graf cu săgeți, fără drumuri care se întorc la început.
+Grad interior: numărul de săgeți care intră într-un nod.
+Algoritmul lui Kahn: scoate mereu un nod cu gradul interior 0.
+## Formule
+Dacă x → y, atunci x apare înaintea lui y
+Timp: O(n + m), pentru n noduri și m arce
+## Exemplu rezolvat
+from collections import deque
+def ordine(n, arce):
+    g = [0] * n
+    for a, b in arce:
+        g[b] += 1
+    q = deque(i for i in range(n) if g[i] == 0)
+    r = []
+    while q:
+        x = q.popleft()
+        r.append(x)
+        for a, b in arce:
+            if a == x:
+                g[b] -= 1
+                if g[b] == 0:
+                    q.append(b)
+    return r
+print(ordine(4, [(0, 1), (0, 2), (1, 3), (2, 3)]))
+Afișează [0, 1, 2, 3]. Și 0, 2, 1, 3 este o ordine bună.
+## Greșeli frecvente
+Crezi că ordinea este unică.
+Nu verifici dacă au ieșit toate nodurile. Dacă lipsesc noduri, graful are ciclu.
+Folosești grad exterior în loc de grad interior.
+## Întrebări
+? Când nu există sortare topologică?
++ când graful are un ciclu
+- când are mai multe componente
+- când are un singur nod
+= Nodurile din ciclu se așteaptă unele pe altele.
+? Ce nod se poate pune primul?
++ unul cu gradul interior 0
+- unul cu gradul exterior 0
+- oricare
+= Nimic nu trebuie făcut înaintea lui.
+? Unde folosim sortarea topologică?
++ la ordinea cursurilor cu condiții
+- la cel mai scurt drum pe hartă
+- la sortarea notelor
+= Condițiile sunt săgețile.
+? Rezultatul are 5 noduri, dar graful are 7. Ce înseamnă?
++ există un ciclu
+- graful este gol
+- algoritmul a mers bine
+= Două noduri nu au ajuns niciodată la grad 0.
+? a → b înseamnă că:
++ a vine înaintea lui b
+- b vine înaintea lui a
+- a și b sunt egale
+= Săgeata arată dependența.
+# Componente tare conexe și drumuri în grafuri orientate
+@cuvinte graf orientat, tare conex, componentă tare conexă, Roy-Warshall, matricea drumurilor, Kosaraju, grad interior, grad exterior, arce, mate-info
+## Pe scurt
+Într-un graf orientat, săgețile au sens. Două noduri sunt tare conectate dacă poți ajunge de la primul la al doilea și înapoi. Matricea drumurilor arată de unde unde se poate ajunge.
+## Definiții
+Arc: muchie cu sens, de la x la y.
+Graf tare conex: între oricare două noduri există drum în ambele sensuri.
+Componentă tare conexă: grup maxim de noduri tare conectate.
+Matricea drumurilor: D[i][j] = 1 dacă există drum de la i la j.
+## Formule
+Suma gradelor interioare = suma gradelor exterioare = numărul de arce
+Roy-Warshall: dacă D[i][k] și D[k][j] atunci D[i][j] = 1, cu k în bucla din afară; O(n³)
+## Exemplu rezolvat
+n = 4
+d = [[0, 1, 0, 0], [0, 0, 1, 0], [1, 0, 0, 1], [0, 0, 0, 0]]
+for k in range(n):
+    for i in range(n):
+        for j in range(n):
+            if d[i][k] and d[k][j]:
+                d[i][j] = 1
+print([[i for i in range(n) if i == x or d[x][i] and d[i][x]] for x in range(n)])
+Afișează [[0, 1, 2], [0, 1, 2], [0, 1, 2], [3]]. Nodurile 0, 1, 2 formează un cerc; la 3 se ajunge, dar nu te mai întorci.
+## Greșeli frecvente
+Pui k în bucla din interior; rezultatul poate fi incomplet.
+Confunzi conex cu tare conex. Un graf orientat poate fi legat, dar fără drum înapoi.
+Matricea de adiacență a unui graf orientat nu este simetrică.
+## Întrebări
+? Un graf orientat are 7 arce. Suma gradelor interioare este:
++ 7
+- 14
+- 6
+= Fiecare arc intră într-un singur nod.
+? Ce înseamnă tare conex?
++ se ajunge de la orice nod la orice nod
+- are multe arce
+- nu are cicluri
+= Drumuri în ambele sensuri.
+? Ce buclă este prima la Roy-Warshall?
++ k, nodul intermediar
+- i, nodul de start
+- j, nodul final
+= Se permit treptat mai multe noduri intermediare.
+? Un arbore orientat de la rădăcină spre frunze cu 5 noduri are câte componente tare conexe?
++ 5
+- 1
+- 4
+= Nu există drum înapoi, deci fiecare nod este singur.
+? Matricea de adiacență a unui graf neorientat este:
++ simetrică
+- mereu plină de 1
+- triunghiulară
+= Muchia merge în ambele sensuri.
+# Divide et impera: turnurile din Hanoi și alte exemple
+@cuvinte turnurile din Hanoi, divide et impera, recursivitate, teorema master, maxim recursiv, exponențiere, mutări minime, mate-info
+## Pe scurt
+Divide et impera rupe problema în probleme mai mici de același fel, le rezolvă și le combină. Turnurile din Hanoi arată cât de scurtă poate fi o soluție recursivă.
+## Definiții
+Caz de oprire: problema atât de mică încât răspunsul este direct.
+Combinare: pasul care leagă rezultatele părților.
+Turnurile din Hanoi: n discuri se mută de pe o tijă pe alta, câte unul, niciodată un disc mare peste unul mic.
+## Formule
+Hanoi: H(n) = 2·H(n − 1) + 1 = 2ⁿ − 1 mutări
+T(n) = 2T(n/2) + n ⇒ O(n log n); T(n) = T(n/2) + 1 ⇒ O(log n)
+## Exemplu rezolvat
+#include <iostream>
+using namespace std;
+int pasi = 0;
+void hanoi(int n, char a, char b, char c) {
+  if (n == 0) return;
+  hanoi(n - 1, a, c, b);
+  pasi++;
+  if (n == 3) cout << a << "->" << b << " ";
+  hanoi(n - 1, c, b, a);
+}
+int main() {
+  hanoi(3, 'A', 'B', 'C');
+  cout << pasi;
+}
+Afișează A->B 7. Discul mare se mută o singură dată, iar în total sunt 7 mutări.
+## Greșeli frecvente
+Uiți cazul de oprire.
+Împarți problema în părți care se suprapun; atunci folosește programarea dinamică.
+Calculezi același lucru de două ori la exponențiere: a^(n/2) se calculează o dată și se ridică la pătrat.
+## Întrebări
+? Câte mutări cer 5 discuri?
++ 31
+- 32
+- 10
+= 2⁵ − 1.
+? Câte mutări face discul cel mai mare?
++ una
+- două
+- n
+= Se mută direct pe tija finală.
+? Care problemă se potrivește cu divide et impera?
++ merge sort
+- căutarea liniară
+- ciurul lui Eratostene
+= Vectorul se taie în două jumătăți.
+? T(n) = T(n/2) + 1 descrie:
++ căutarea binară
+- sortarea bulelor
+- turnurile din Hanoi
+= Rămâne jumătate, cu un pas.
+? Adaugi un disc la Hanoi. Numărul de mutări:
++ se dublează și mai crește cu 1
+- crește cu 1
+- rămâne la fel
+= H(n) = 2H(n − 1) + 1.
+# Problema celor N dame
+@cuvinte problema damelor, n regine, 8 dame, backtracking, diagonale, tablă de șah, soluții, mate-info
+## Pe scurt
+Pui N dame pe o tablă de N × N astfel încât să nu se atace. Pui câte una pe fiecare linie și, dacă te blochezi, te întorci și muți dama anterioară. Este exemplul clasic de backtracking.
+## Definiții
+Soluție parțială: damele puse până acum.
+Condiție de continuare: dama nouă nu este pe aceeași coloană și nici pe aceeași diagonală cu alta.
+## Formule
+x[k] = coloana damei de pe linia k
+Se atacă dacă x[i] = x[k] sau |x[i] − x[k]| = k − i
+Număr de soluții: N = 4: 2; N = 5: 10; N = 6: 4; N = 8: 92
+## Exemplu rezolvat
+def dame(n, x):
+    k = len(x)
+    if k == n:
+        return 1
+    nr = 0
+    for c in range(n):
+        if all(x[i] != c and abs(x[i] - c) != k - i for i in range(k)):
+            nr += dame(n, x + [c])
+    return nr
+print([dame(n, []) for n in range(4, 9)])
+Afișează [2, 10, 4, 40, 92].
+## Greșeli frecvente
+Verifici coloana, dar uiți diagonalele.
+Verifici doar dama de dinainte, nu pe toate.
+Uiți să refaci starea la întoarcere, dacă folosești vectori de marcaj.
+## Întrebări
+? De ce punem exact o damă pe linie?
++ două dame pe aceeași linie se atacă
+- ca să fie mai frumos
+- nu este obligatoriu
+= N dame pe N linii înseamnă câte una.
+? Câte soluții are problema pentru 4 dame?
++ 2
+- 4
+- 0
+= Cele două sunt una oglinda celeilalte.
+? Damele de pe liniile 2 și 5 au coloanele 1 și 4. Se atacă?
++ da, pe diagonală
+- nu
+- da, pe coloană
+= |4 − 1| = 5 − 2.
+? Ce face algoritmul când nu mai găsește coloană liberă?
++ se întoarce la linia anterioară
+- se oprește definitiv
+- pune dama oriunde
+= Aceasta este revenirea.
+? Câte soluții are problema pentru 3 dame?
++ 0
+- 1
+- 3
+= Pe o tablă de 3 × 3 nu se poate.
+# Algoritmul lui Lee: cel mai scurt drum într-un labirint
+@cuvinte algoritmul lui Lee, labirint, cel mai scurt drum în matrice, coadă, BFS pe matrice, vectori de direcție, dx dy, mate-info
+## Pe scurt
+Algoritmul lui Lee găsește cel mai scurt drum într-un labirint desenat ca matrice. Pornește de la intrare și se întinde ca un val, câte un pas în toate direcțiile.
+## Definiții
+Val: căsuțele la aceeași distanță de start.
+Coadă: păstrează căsuțele care urmează să fie vizitate, în ordinea descoperirii.
+Vectori de direcție: dx și dy, care dau vecinii de sus, jos, stânga, dreapta.
+## Formule
+distanța vecinului = distanța căsuței curente + 1
+Timp: O(linii × coloane)
+## Exemplu rezolvat
+from collections import deque
+h = ["..#", ".#.", "..."]
+d = {(0, 0): 0}
+q = deque([(0, 0)])
+while q:
+    x, y = q.popleft()
+    for a, b in [(x + 1, y), (x - 1, y), (x, y + 1), (x, y - 1)]:
+        if 0 <= a < 3 and 0 <= b < 3 and h[a][b] == "." and (a, b) not in d:
+            d[(a, b)] = d[(x, y)] + 1
+            q.append((a, b))
+print(d[(1, 2)])
+Afișează 5: jos, jos, dreapta, dreapta, sus.
+## Greșeli frecvente
+Folosești o stivă în loc de coadă; atunci drumul găsit poate să nu fie cel mai scurt.
+Uiți să verifici marginile matricei.
+Marchezi căsuța la scoatere, nu la adăugare, și intră de mai multe ori în coadă.
+## Întrebări
+? Ce structură folosește algoritmul lui Lee?
++ coada
+- stiva
+- arborele de căutare
+= Primul venit, primul servit: valul crește uniform.
+? Câți vecini are o căsuță din mijloc, fără diagonale?
++ 4
+- 8
+- 2
+= Sus, jos, stânga, dreapta.
+? De ce primul drum găsit este cel mai scurt?
++ căsuțele se vizitează în ordinea distanței
+- pentru că merge mereu în dreapta
+- nu este sigur cel mai scurt
+= Distanța 3 nu se vizitează înainte de distanța 2.
+? Ce înseamnă că ieșirea nu are distanță la final?
++ nu se poate ajunge la ea
+- este chiar lângă start
+- matricea este prea mare
+= Valul nu a ajuns acolo.
+? Ce parcurgere de graf este, de fapt, Lee?
++ în lățime (BFS)
+- în adâncime (DFS)
+- topologică
+= Căsuțele sunt noduri, iar vecinii sunt muchii.
+# Cel mai lung subșir comun și distanța de editare
+@cuvinte cel mai lung subșir comun, LCS, distanța Levenshtein, distanța de editare, programare dinamică, asemănarea cuvintelor, corectare, mate-info
+## Pe scurt
+Două probleme clasice de programare dinamică pe șiruri. Prima caută cel mai lung șir de litere care apare în ambele, în aceeași ordine. A doua numără câte greșeli despart două cuvinte.
+## Definiții
+Subșir: litere luate în ordine, nu neapărat una lângă alta.
+Distanța de editare: numărul minim de litere adăugate, șterse sau schimbate.
+## Formule
+LCS: dacă a[i] = b[j], L[i][j] = L[i−1][j−1] + 1; altfel L[i][j] = max(L[i−1][j], L[i][j−1])
+Editare: dacă a[i] = b[j], D[i][j] = D[i−1][j−1]; altfel 1 + min(D[i−1][j], D[i][j−1], D[i−1][j−1])
+## Exemplu rezolvat
+def editare(a, b):
+    d = list(range(len(b) + 1))
+    for i in range(1, len(a) + 1):
+        v = d[:]
+        d[0] = i
+        for j in range(1, len(b) + 1):
+            d[j] = min(v[j] + 1, d[j - 1] + 1, v[j - 1] + (a[i - 1] != b[j - 1]))
+    return d[len(b)]
+print(editare("carte", "crate"), editare("masa", "casa"))
+Afișează 2 1. „carte” și „crate” diferă prin două litere inversate, adică două schimbări.
+## Greșeli frecvente
+Confunzi subșirul cu subsecvența; subsecvența are litere alăturate.
+Uiți prima linie și prima coloană, care numără adăugările și ștergerile.
+Încerci toate subșirurile; sunt 2ⁿ.
+## Întrebări
+? LCS pentru „ABCD” și „ACBD” are lungimea:
++ 3
+- 4
+- 2
+= De exemplu ABD sau ACD.
+? Distanța de editare dintre „pom” și „pomi” este:
++ 1
+- 0
+- 4
+= Se adaugă o literă.
+? Ce este un subșir?
++ litere în ordine, chiar cu goluri
+- doar litere alăturate
+- litere amestecate
+= „ae” este subșir în „mare”.
+? Unde se folosește distanța de editare?
++ la corectarea cuvintelor scrise greșit
+- la sortarea numerelor
+- la desenarea graficelor
+= Se caută cuvântul cel mai apropiat.
+? Cât durează calculul pentru două șiruri de lungimi n și m?
++ proporțional cu n · m
+- proporțional cu n + m
+- 2ⁿ
+= Se completează un tabel cu n linii și m coloane.
+# Greedy: alegerea activităților și rucsacul continuu
+@cuvinte greedy, selectarea activităților, spectacole, rucsac continuu, rucsac fracționar, alegere locală, când nu merge greedy, restul în monede, mate-info
+## Pe scurt
+Greedy alege la fiecare pas ce pare cel mai bun acum și nu se mai întoarce. Este rapid, dar nu dă mereu răspunsul optim. Trebuie demonstrat că merge pentru problema ta.
+## Definiții
+Alegere locală: cea mai bună opțiune la pasul curent.
+Problema spectacolelor: cât mai multe spectacole care nu se suprapun.
+Rucsac continuu: poți lua și bucăți din obiecte.
+## Formule
+Spectacole: sortezi după ora de sfârșit și iei fiecare spectacol care începe după ultimul luat
+Rucsac continuu: sortezi descrescător după valoare/greutate
+## Exemplu rezolvat
+s = [(9, 11), (10, 12), (11, 13), (12, 14), (8, 10)]
+s.sort(key=lambda p: p[1])
+ales = []
+for a, b in s:
+    if not ales or a >= ales[-1][1]:
+        ales.append((a, b))
+print(ales)
+Afișează [(8, 10), (10, 12), (12, 14)], deci 3 spectacole.
+Unde nu merge: monede de 1, 3, 4 și suma 6. Greedy ia 4 + 1 + 1, adică 3 monede, dar 3 + 3 are 2.
+## Greșeli frecvente
+Sortezi spectacolele după ora de început sau după durată.
+Folosești greedy la rucsacul discret, unde obiectele nu se pot tăia.
+Crezi că merge pentru că a mers pe exemplul din enunț.
+## Întrebări
+? După ce se sortează spectacolele?
++ după ora de sfârșit
+- după ora de început
+- după durată
+= Cel care se termină primul lasă cel mai mult timp.
+? Când nu dă greedy soluția optimă?
++ la rucsacul discret
+- la rucsacul continuu
+- la problema spectacolelor
+= Acolo este nevoie de programare dinamică.
+? Obiecte: 60 lei/10 kg, 100 lei/20 kg. Pe care îl iei întâi la rucsacul continuu?
++ pe primul, 6 lei/kg
+- pe al doilea, valorează mai mult
+- nu contează
+= Contează valoarea pe kilogram.
+? Monede 1, 5, 10 și suma 17. Câte monede dă greedy?
++ 4
+- 3
+- 17
+= 10 + 5 + 1 + 1.
+? Cum arăți că greedy nu merge?
++ cu un contraexemplu
+- cu un exemplu care merge
+- rulând de două ori
+= Un singur caz greșit ajunge.
+# Complexitatea algoritmilor: notația O
+@cuvinte complexitate, notația O, O(n), O(n log n), O(n la pătrat), timp de execuție, big O, ordin de mărime, cât durează un algoritm, eficiență, mate-info
+## Pe scurt
+Notația O spune cum crește timpul când crește numărul de date, nu câte secunde durează. O(n) înseamnă că la date duble timpul se dublează, iar O(n²) că timpul crește de patru ori. O(n log n) este puțin peste O(n) și apare la sortările rapide.
+## Definiții
+Complexitate în timp: numărul de operații, în funcție de n.
+Complexitate în memorie: spațiul suplimentar folosit.
+Cazul cel mai defavorabil: intrarea care cere cel mai mult.
+log n: de câte ori poți împărți n la 2 până ajungi la 1.
+## Formule
+O(1) < O(log n) < O(√n) < O(n) < O(n log n) < O(n²) < O(n³) < O(2ⁿ) < O(n!)
+Circa 10⁸ operații simple pe secundă, în C++
+## Exemplu rezolvat
+Ai n = 100 000 de numere și o secundă.
+O(n²) = 10¹⁰ operații: cam 100 de secunde, prea mult.
+O(n log n) ≈ 100 000 · 17 = 1,7 · 10⁶ operații: sub 0,1 secunde.
+Două bucle for una în alta, fiecare până la n: O(n²). Două bucle una după alta: O(n).
+## Greșeli frecvente
+Aduni buclele imbricate în loc să le înmulțești.
+Păstrezi constantele: O(3n + 5) se scrie O(n).
+Crezi că O(n²) este mereu mai lent; pentru n foarte mic poate fi mai rapid.
+## Întrebări
+? n crește de 10 ori la un algoritm O(n²). Timpul crește de:
++ 100 de ori
+- 10 ori
+- 20 de ori
+= 10² = 100.
+? Ce complexitate are căutarea binară?
++ O(log n)
+- O(n)
+- O(1)
+= La fiecare pas rămâne jumătate.
+? O(5n + 20) se simplifică la:
++ O(n)
+- O(5n)
+- O(25)
+= Constantele nu contează la creștere.
+? O buclă în care i se dublează până la n are:
++ O(log n)
+- O(n)
+- O(n²)
+= 1, 2, 4, 8, … ajunge repede la n.
+? Ce complexitate are merge sort?
++ O(n log n)
+- O(n²)
+- O(n)
+= log n niveluri, fiecare cu n pași.

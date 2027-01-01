@@ -1,0 +1,378 @@
+@materie Fizică
+@clasa XI
+@capitol Mate-info: oscilații, unde, curent alternativ
+# Energia oscilatorului armonic
+@cuvinte energia oscilatorului, energie cinetică și potențială la oscilații, resort, elongație, amplitudine, energie totală, conservare, mate-info
+## Pe scurt
+La un corp prins de un resort, energia trece mereu din mișcare în deformare și înapoi. Suma lor rămâne constantă dacă nu există frecare și depinde de pătratul amplitudinii.
+## Definiții
+Elongația x: depărtarea de poziția de echilibru la un moment dat.
+Amplitudinea A: elongația maximă.
+Energia totală: suma dintre energia cinetică și cea potențială elastică.
+## Formule
+E = k·A²/2 = m·v²/2 + k·x²/2
+v_max = ω·A, ω = √(k/m)
+v = ω·√(A² − x²)
+## Exemplu rezolvat
+m = 0,5 kg, k = 200 N/m, A = 0,1 m.
+E = 200·0,01/2 = 1 J. ω = √(200/0,5) = 20 rad/s. v_max = 20·0,1 = 2 m/s.
+La x = 0,06 m: v = 20·√(0,01 − 0,0036) = 20·0,08 = 1,6 m/s.
+Unde este Ec = Ep? kx²/2 = E/2, deci x = A/√2 ≈ 0,071 m.
+## Greșeli frecvente
+Crezi că viteza este maximă la capete. Acolo este zero; este maximă în echilibru.
+Pui amplitudinea în centimetri.
+Crezi că energia se dublează la amplitudine dublă; crește de 4 ori.
+## Întrebări
+? Unde este viteza maximă?
++ în poziția de echilibru
+- la elongația maximă
+- la jumătatea amplitudinii
+= Acolo toată energia este cinetică.
+? Amplitudinea se triplează. Energia crește de:
++ 9 ori
+- 3 ori
+- 6 ori
+= E este proporțională cu A².
+? Cât este energia potențială la capăt?
++ egală cu energia totală
+- zero
+- jumătate din total
+= Viteza este zero.
+? k = 100 N/m, A = 0,2 m. Energia este:
++ 2 J
+- 4 J
+- 20 J
+= 100·0,04/2.
+? Ce se întâmplă cu energia dacă există frecare?
++ scade în timp
+- crește
+- rămâne constantă
+= Oscilația se amortizează, energia devine căldură.
+# Compunerea oscilațiilor și rezonanța
+@cuvinte compunerea oscilațiilor, diferență de fază, rezonanță, oscilații forțate, amortizate, bătăi, fazori, pod care vibrează, mate-info
+## Pe scurt
+Două oscilații de aceeași frecvență se pot întări sau se pot anula, după diferența de fază. Dacă un sistem este împins exact în ritmul lui propriu, amplitudinea crește mult: aceasta este rezonanța.
+## Definiții
+În fază: diferența de fază este 0; amplitudinile se adună.
+În opoziție: diferența este π; amplitudinile se scad.
+Oscilații forțate: întreținute de o forță periodică.
+Rezonanță: frecvența forței este aproape egală cu frecvența proprie.
+Bătăi: întăriri și slăbiri periodice, când două frecvențe sunt apropiate.
+## Formule
+A² = A₁² + A₂² + 2·A₁·A₂·cos Δφ
+Frecvența bătăilor: |ν₁ − ν₂|
+## Exemplu rezolvat
+A₁ = 3 cm, A₂ = 4 cm.
+Δφ = 0: A = 7 cm. Δφ = π: A = 1 cm. Δφ = π/2: A = √(9 + 16) = 5 cm.
+Două diapazoane de 440 Hz și 443 Hz: auzi 3 bătăi pe secundă.
+## Greșeli frecvente
+Aduni mereu amplitudinile, fără să te uiți la fază.
+Crezi că la rezonanță amplitudinea crește la infinit; frecarea o limitează.
+Confunzi bătăile cu ecoul.
+## Întrebări
+? Când este amplitudinea rezultată maximă?
++ când oscilațiile sunt în fază
+- când sunt în opoziție
+- la Δφ = π/2
+= cos 0 = 1.
+? Amplitudini 6 și 8 cm, Δφ = 90°. Rezultanta este:
++ 10 cm
+- 14 cm
+- 2 cm
+= Teorema lui Pitagora.
+? De ce nu merg soldații în pas cadențat pe un pod?
++ ca să evite rezonanța
+- ca să fie liniște
+- ca să ajungă mai repede
+= Ritmul pașilor poate coincide cu frecvența proprie.
+? Frecvențe de 256 Hz și 260 Hz. Câte bătăi pe secundă?
++ 4
+- 516
+- 2
+= Diferența frecvențelor.
+? Cum împingi un leagăn ca să urce cât mai mult?
++ în ritmul lui propriu
+- cât mai des
+- o singură dată, tare
+= Este rezonanță.
+# Unde staționare: coarde și tuburi sonore
+@cuvinte undă staționară, nod, ventru, coardă vibrantă, tub sonor, armonice, chitară, fundamentală, lungime de undă, mate-info
+## Pe scurt
+Când o undă se întâlnește cu reflexia ei, pot apărea unde staționare: unele puncte stau pe loc, altele vibrează cel mai tare. Așa produc sunete corzile și tuburile instrumentelor.
+## Definiții
+Nod: punct care nu vibrează. Ventru: punct care vibrează cu amplitudine maximă.
+Fundamentala: frecvența cea mai joasă.
+Armonice: celelalte frecvențe posibile, de obicei multipli ai fundamentalei.
+## Formule
+Distanța dintre două noduri vecine: λ/2
+Coardă fixată la ambele capete: l = n·λ/2, ν = n·v/(2l), v = √(T/μ)
+Tub deschis la ambele capete: ν = n·v/(2l). Tub închis la un capăt: ν = (2n − 1)·v/(4l)
+## Exemplu rezolvat
+O coardă de 0,65 m are viteza undei 286 m/s.
+Fundamentala: ν = 286/(2·0,65) = 220 Hz. Armonica a doua: 440 Hz.
+Dacă apeși coarda la jumătate, lungimea devine 0,325 m și sunetul urcă la 440 Hz, cu o octavă.
+## Greșeli frecvente
+Folosești formula coardei la tubul închis la un capăt.
+Confunzi distanța nod-nod (λ/2) cu λ.
+Crezi că tensiunea dublă dublează frecvența; crește de √2 ori.
+## Întrebări
+? Distanța dintre două noduri vecine este 0,4 m. Lungimea de undă este:
++ 0,8 m
+- 0,4 m
+- 0,2 m
+= λ/2 = 0,4 m.
+? Ce se întâmplă cu sunetul când scurtezi coarda?
++ devine mai înalt
+- devine mai jos
+- nu se schimbă
+= Frecvența este invers proporțională cu lungimea.
+? Ce armonice are un tub închis la un capăt?
++ doar cele impare
+- doar cele pare
+- toate
+= 1, 3, 5 și așa mai departe.
+? La capătul fixat al corzii este:
++ un nod
+- un ventru
+- orice
+= Capătul nu se poate mișca.
+? Tensiunea crește de 4 ori. Frecvența crește de:
++ 2 ori
+- 4 ori
+- 16 ori
+= v = √(T/μ).
+# Interferența undelor și dispozitivul lui Young
+@cuvinte interferență, Young, două fante, franje, maxim, minim, interfranjă, diferență de drum, coerență, lungimea de undă a luminii, mate-info
+## Pe scurt
+Două unde de lumină care pornesc din aceeași sursă se întăresc în unele locuri și se sting în altele. Pe ecran apar franje luminoase și întunecate, iar din distanța dintre ele afli lungimea de undă.
+## Definiții
+Diferență de drum δ: cu cât drumul unei unde este mai lung.
+Unde coerente: au aceeași frecvență și diferență de fază constantă.
+Interfranja i: distanța dintre două franje luminoase vecine.
+## Formule
+Maxim: δ = k·λ. Minim: δ = (2k + 1)·λ/2
+i = λ·D/(2l), unde 2l este distanța dintre fante și D distanța până la ecran
+## Exemplu rezolvat
+Distanța dintre fante 1 mm, ecranul la 2 m, lumina cu λ = 600 nm.
+i = 600·10⁻⁹·2/10⁻³ = 1,2·10⁻³ m = 1,2 mm.
+A cincea franjă luminoasă este la 5·1,2 = 6 mm de centru.
+Scufundat în apă (n = 4/3): λ scade de 4/3 ori, i = 0,9 mm.
+## Greșeli frecvente
+Amesteci nm, mm și m.
+Folosești distanța dintre fante în loc de D.
+Crezi că două becuri diferite dau franje; nu sunt coerente.
+## Întrebări
+? Unde apare un maxim?
++ unde diferența de drum este un număr întreg de λ
+- unde diferența de drum este λ/2
+- doar în centru
+= Undele ajung în fază.
+? Mărești distanța până la ecran. Interfranja:
++ crește
+- scade
+- nu se schimbă
+= i este proporțională cu D.
+? Ce culoare dă franje mai depărtate?
++ roșu
+- albastru
+- toate la fel
+= Roșul are lungimea de undă mai mare.
+? De ce nu interferează lumina a două lanterne?
++ nu sunt coerente
+- sunt prea slabe
+- au aceeași culoare
+= Diferența de fază se schimbă haotic.
+? δ = 1,5λ dă:
++ o franjă întunecată
+- o franjă luminoasă
+- nimic
+= Este un multiplu impar de λ/2.
+# Circuite RLC serie: impedanța și rezonanța
+@cuvinte circuit RLC, impedanță, reactanță inductivă, reactanță capacitivă, bobină, condensator, curent alternativ, factor de putere, rezonanța tensiunilor, XL, XC, mate-info
+## Pe scurt
+În curent alternativ, bobina și condensatorul se opun trecerii curentului fără să consume energie. Opoziția totală se numește impedanță. La o anumită frecvență, efectele lor se anulează și curentul este maxim.
+## Definiții
+Reactanța inductivă X_L: opoziția bobinei; crește cu frecvența.
+Reactanța capacitivă X_C: opoziția condensatorului; scade cu frecvența.
+Impedanța Z: opoziția totală, în ohmi.
+Factor de putere: cos φ = R/Z.
+## Formule
+X_L = ωL, X_C = 1/(ωC), ω = 2πν
+Z = √(R² + (X_L − X_C)²), I = U/Z
+Rezonanță: X_L = X_C, ν₀ = 1/(2π·√(LC))
+P = U·I·cos φ = R·I²
+## Exemplu rezolvat
+R = 30 Ω, X_L = 80 Ω, X_C = 40 Ω, U = 100 V.
+Z = √(30² + 40²) = 50 Ω. I = 100/50 = 2 A. cos φ = 30/50 = 0,6.
+P = 30·4 = 120 W. Verificare: 100·2·0,6 = 120 W.
+U_L = 160 V, mai mare decât tensiunea sursei! Nu este greșeală: U_L și U_C sunt în opoziție.
+## Greșeli frecvente
+Aduni direct R + X_L + X_C. Se adună ca laturile unui triunghi dreptunghic.
+Aduni tensiunile pe elemente ca în curent continuu.
+Folosești ν în loc de ω = 2πν.
+## Întrebări
+? La rezonanță, impedanța este:
++ egală cu R
+- zero
+- maximă
+= X_L și X_C se anulează.
+? Frecvența crește. X_C:
++ scade
+- crește
+- rămâne la fel
+= X_C = 1/(ωC).
+? R = 6 Ω, X_L − X_C = 8 Ω. Z este:
++ 10 Ω
+- 14 Ω
+- 2 Ω
+= √(36 + 64).
+? Ce element consumă putere activă?
++ rezistorul
+- bobina ideală
+- condensatorul ideal
+= Bobina și condensatorul dau energia înapoi.
+? cos φ = 1 înseamnă:
++ circuitul se comportă ca un rezistor
+- nu trece curent
+- circuitul are doar bobină
+= Este cazul rezonanței.
+# Viteza luminii și cum a fost măsurată
+@cuvinte viteza luminii, c, 300000 km pe secundă, an-lumină, cât face lumina de la Soare, Rømer, Fizeau, Michelson, metrul, cât de repede merge lumina, mate-info
+## Pe scurt
+Lumina are în vid viteza de 299 792 458 m/s, adică aproape 300 000 km/s. Nimic nu poate transporta informație mai repede. Lumina de la Soare ajunge la noi în circa 8 minute și 20 de secunde.
+## Definiții
+c: viteza luminii în vid, o constantă exactă.
+An-lumină: distanța parcursă de lumină într-un an, circa 9,46 mii de miliarde de km. Este distanță, nu timp.
+Indice de refracție n: de câte ori este lumina mai lentă într-un material.
+## Formule
+v = c/n; t = d/c
+1 an-lumină ≈ 9,46·10¹⁵ m
+## Exemplu rezolvat
+Distanța Pământ-Soare: 150 000 000 km. t = 150 000 000/300 000 = 500 s = 8 min 20 s.
+În apă (n = 1,33): v = 300 000/1,33 ≈ 225 000 km/s.
+Pe Lună, la 384 000 km: lumina ajunge în circa 1,3 s.
+Cum s-a măsurat: Ole Rømer, în 1676, din întârzierea eclipselor lunii Io a lui Jupiter; Fizeau, în 1849, cu o roată dințată și o oglindă.
+## Greșeli frecvente
+Folosești anul-lumină ca unitate de timp.
+Scrii 300 000 m/s în loc de km/s.
+Crezi că lumina are aceeași viteză în sticlă ca în vid.
+## Întrebări
+? Cât este viteza luminii în vid, aproximativ?
++ 300 000 km/s
+- 300 000 km/h
+- 340 m/s
+= 340 m/s este viteza sunetului în aer.
+? Ce este un an-lumină?
++ o distanță
+- o durată
+- o viteză
+= Este drumul luminii într-un an.
+? Cât face lumina de la Soare la Pământ?
++ cam 8 minute
+- o secundă
+- o zi
+= 500 de secunde.
+? În ce material este lumina cea mai rapidă?
++ în vid
+- în sticlă
+- în apă
+= n este 1 în vid și mai mare în rest.
+? O stea este la 100 de ani-lumină. Cum o vedem?
++ cum era acum 100 de ani
+- cum este acum
+- cum va fi peste 100 de ani
+= Lumina a călătorit 100 de ani.
+# Lucrare de laborator: accelerația gravitațională cu pendulul
+@cuvinte laborator fizică, pendul gravitațional, determinarea lui g, erori de măsurare, perioadă, referat, lucrare de laborator, tabel de date, mate-info
+## Pe scurt
+Cu o sfoară, o bilă și un cronometru poți afla accelerația gravitațională. Măsori timpul pentru multe oscilații, calculezi perioada și apoi g.
+## Definiții
+Perioada T: timpul unei oscilații complete, dus-întors.
+Lungimea l: de la punctul de prindere până la centrul bilei.
+Eroare relativă: eroarea împărțită la valoarea de referință.
+## Formule
+T = 2π·√(l/g), deci g = 4π²·l/T²
+T = t/n, unde n este numărul de oscilații
+## Exemplu rezolvat
+Materiale: fir de 1 m, bilă, riglă, cronometru, suport.
+Pași: măsori l; dai unghi mic, sub 10°; cronometrezi 20 de oscilații; repeți de 5 ori; faci media.
+Date: l = 1,00 m; t pentru 20 de oscilații = 40,2 s. T = 2,01 s.
+g = 4·9,87·1,00/4,04 ≈ 9,77 m/s².
+Eroare față de 9,81: 0,04/9,81 ≈ 0,4%.
+Concluzie: T nu depinde de masa bilei, ci doar de l și g.
+## Greșeli frecvente
+Cronometrezi o singură oscilație; timpul tău de reacție strică rezultatul.
+Dai un unghi mare, la care formula nu mai este valabilă.
+Măsori lungimea doar până la nodul firului.
+## Întrebări
+? De ce cronometrăm 20 de oscilații, nu una?
++ eroarea de reacție se împarte la 20
+- ca să se oprească pendulul
+- ca să încălzim firul
+= Perioada iese mai precisă.
+? Ce se întâmplă cu perioada dacă pui o bilă de două ori mai grea?
++ rămâne la fel
+- se dublează
+- se înjumătățește
+= Masa nu apare în formulă.
+? Lungimea crește de 4 ori. Perioada:
++ se dublează
+- crește de 4 ori
+- rămâne la fel
+= √4 = 2.
+? Ce unghi se recomandă?
++ sub 10 grade
+- 45 de grade
+- 90 de grade
+= Formula este pentru oscilații mici.
+? t = 30 s pentru 15 oscilații. T este:
++ 2 s
+- 0,5 s
+- 15 s
+= 30/15.
+# Lucrare de laborator: lungimea focală a unei lentile
+@cuvinte laborator, lentilă convergentă, distanță focală, banc optic, imagine reală, formula lentilelor, referat fizică, mărire, mate-info
+## Pe scurt
+Cu o lumânare, o lentilă convergentă și un ecran afli distanța focală. Muți ecranul până când imaginea este clară și măsori două distanțe.
+## Definiții
+Distanța focală f: distanța de la lentilă la punctul unde se strâng razele paralele.
+p: distanța obiect-lentilă. p′: distanța lentilă-imagine, măsurate aici ca lungimi pozitive.
+Convergența C = 1/f, în dioptrii, cu f în metri.
+## Formule
+1/f = 1/p + 1/p′ (lungimi pozitive, imagine reală)
+mărirea = p′/p
+## Exemplu rezolvat
+Pași: așezi lumânarea, lentila și ecranul în linie; muți ecranul până la imaginea clară; notezi p și p′; repeți pentru 5 poziții.
+Date: p = 30 cm, p′ = 60 cm. 1/f = 1/30 + 1/60 = 3/60, deci f = 20 cm.
+C = 1/0,2 = 5 dioptrii. Imaginea este răsturnată și de 2 ori mai mare.
+Metodă rapidă: proiectezi pe perete o fereastră îndepărtată; distanța lentilă-perete este aproape f.
+## Greșeli frecvente
+Pui obiectul la o distanță mai mică decât f; imaginea este virtuală și nu apare pe ecran.
+Măsori de la marginea suportului, nu de la lentilă.
+Calculezi dioptriile cu f în centimetri.
+## Întrebări
+? p = p′ = 40 cm. Cât este f?
++ 20 cm
+- 40 cm
+- 80 cm
+= 1/f = 2/40.
+? De ce nu prinzi imaginea pe ecran când obiectul este prea aproape?
++ imaginea este virtuală
+- lumina este prea puternică
+- lentila se încălzește
+= Se întâmplă când p < f.
+? O lentilă cu f = 0,5 m are:
++ 2 dioptrii
+- 0,5 dioptrii
+- 50 dioptrii
+= C = 1/f.
+? Cum este imaginea reală dată de lentila convergentă?
++ răsturnată
+- dreaptă
+- colorată altfel
+= Razele se încrucișează după lentilă.
+? Cum estimezi repede f?
++ proiectezi un obiect foarte îndepărtat
+- cântărești lentila
+- măsori diametrul
+= Razele de la el sunt aproape paralele.

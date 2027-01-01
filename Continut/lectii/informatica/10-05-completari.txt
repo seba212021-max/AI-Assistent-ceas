@@ -1,0 +1,413 @@
+@materie Informatică
+@clasa X
+@capitol Mate-info: programare, completări
+# while, do-while și for: ce buclă alegi
+@cuvinte while, do while, for, buclă, diferența dintre while și do while, repetă, condiție la final, condiție la început, buclă infinită, break, continue, mate-info
+## Pe scurt
+while verifică condiția înainte, deci poate să nu se execute deloc. do-while o verifică la sfârșit, deci se execută cel puțin o dată. for este potrivit când știi de câte ori repeți.
+## Definiții
+Buclă cu test inițial: while. Buclă cu test final: do-while.
+Buclă cu contor: for.
+break oprește bucla. continue sare la pasul următor.
+## Formule
+while (cond) { … }
+do { … } while (cond);
+for (int i = 0; i < n; i++) { … }
+Python nu are do-while: while True: … if cond: break
+## Exemplu rezolvat
+#include <iostream>
+using namespace std;
+int main() {
+  int n = 0, cif = 0, c2 = 0, m = n;
+  while (m) { cif++; m /= 10; }
+  m = n;
+  do { c2++; m /= 10; } while (m);
+  cout << cif << " " << c2;
+}
+Numără cifrele lui 0. Afișează 0 1: while greșește, do-while dă răspunsul corect, pentru că 0 are o cifră.
+## Greșeli frecvente
+Uiți punctul și virgula de la finalul lui do-while.
+Pui punct și virgulă după while (cond) și bucla rămâne goală, adesea infinită.
+Uiți să schimbi variabila din condiție.
+## Întrebări
+? Ce diferență este între while și do-while?
++ do-while se execută cel puțin o dată
+- while este mai rapid
+- do-while merge doar cu numere
+= Condiția este verificată la sfârșit.
+? Citești o parolă până când este corectă. Ce buclă se potrivește cel mai bine?
++ do-while
+- for
+- niciuna
+= Trebuie citită cel puțin o dată.
+? De câte ori se execută for (i = 0; i < 5; i++)?
++ 5
+- 4
+- 6
+= i ia valorile 0, 1, 2, 3, 4.
+? Ce face break?
++ iese din buclă
+- sare la pasul următor
+- oprește programul
+= continue sare la pasul următor.
+? while (x > 0) { cout << x; } cu x = 3:
++ se repetă la infinit
+- se execută de 3 ori
+- nu se execută
+= x nu se schimbă niciodată.
+# Dicționare și mulțimi în Python
+@cuvinte dict, dicționar python, set, mulțime, cheie, valoare, frecvență, numărare cuvinte, get, in, elemente unice, mate-info
+## Pe scurt
+Un dicționar leagă o cheie de o valoare, ca o agendă: numele este cheia, telefonul este valoarea. O mulțime păstrează elemente fără repetiții. Ambele găsesc un element aproape instantaneu.
+## Definiții
+dict: perechi cheie: valoare, între acolade.
+set: elemente unice, fără ordine.
+Cheie: trebuie să fie de un tip care nu se schimbă, de exemplu text, număr sau tuplu.
+## Formule
+d = {"Ana": 9}; d["Dan"] = 7; d.get("Ema", 0); d.items(); "Ana" in d
+a | b reuniune; a & b intersecție; a - b diferență
+## Exemplu rezolvat
+text = "ana are mere ana are pere"
+f = {}
+for c in text.split():
+    f[c] = f.get(c, 0) + 1
+print(f)
+print(len(set(text.split())))
+Afișează {'ana': 2, 'are': 2, 'mere': 1, 'pere': 1} și 4 cuvinte diferite.
+## Greșeli frecvente
+Citești d["x"] când cheia nu există: apare KeyError. Folosește get.
+Folosești o listă drept cheie; nu este permis.
+Scrii {} pentru o mulțime goală. Acela este un dicționar; mulțimea goală este set().
+## Întrebări
+? Ce face d.get("x", 0) dacă x lipsește?
++ întoarce 0
+- dă eroare
+- adaugă x
+= Al doilea parametru este valoarea implicită.
+? {1, 2, 2, 3} are câte elemente?
++ 3
+- 4
+- 2
+= Repetițiile dispar.
+? Cum afli elementele comune a două mulțimi?
++ a & b
+- a | b
+- a + b
+= Aceasta este intersecția.
+? Ce poate fi cheie într-un dicționar?
++ un text
+- o listă
+- o mulțime
+= Cheia nu trebuie să se poată schimba.
+? Ce structură alegi ca să numeri aparițiile fiecărei litere?
++ dicționarul
+- mulțimea
+- o singură variabilă
+= Litera este cheia, numărul este valoarea.
+# STL în C++: vector, map, set, sort
+@cuvinte STL, vector, map, set, sort, push_back, pair, algorithm, begin end, biblioteca standard c++, unique, mate-info
+## Pe scurt
+Biblioteca standard C++ are structuri gata făcute. vector crește singur, map leagă chei de valori, set păstrează elemente unice și ordonate, iar sort sortează repede.
+## Definiții
+vector: tablou cu lungime variabilă.
+map: dicționar ordonat după cheie.
+set: mulțime ordonată, fără repetiții.
+Iterator: un fel de indicator spre un element.
+## Formule
+v.push_back(x); v.size(); sort(v.begin(), v.end());
+m[cheie]++; s.insert(x); s.count(x)
+sort(v.begin(), v.end(), greater<int>()) sortează descrescător
+## Exemplu rezolvat
+#include <iostream>
+#include <vector>
+#include <map>
+#include <algorithm>
+using namespace std;
+int main() {
+  vector<int> v = {4, 1, 4, 3};
+  sort(v.begin(), v.end());
+  map<int, int> f;
+  for (int x : v) f[x]++;
+  for (auto p : f) cout << p.first << ":" << p.second << " ";
+}
+Afișează 1:1 3:1 4:2.
+## Greșeli frecvente
+Accesezi v[5] într-un vector cu 3 elemente; C++ nu te avertizează.
+Compari int cu v.size(), care este fără semn; v.size() - 1 la vectorul gol este uriaș.
+Citești m[x] doar ca să verifici existența; asta creează cheia. Folosește count.
+## Întrebări
+? Ce face v.push_back(7)?
++ adaugă 7 la final
+- adaugă 7 la început
+- caută 7
+= Vectorul crește cu un element.
+? Ce complexitate are sort?
++ O(n log n)
+- O(n²)
+- O(n)
+= Este o sortare rapidă.
+? Ce structură păstrează automat elementele unice și ordonate?
++ set
+- vector
+- string
+= Se folosește des pentru eliminarea dublurilor.
+? Ce face f[x]++ într-un map?
++ crește numărătoarea pentru x
+- șterge x
+- sortează map-ul
+= Dacă x nu există, pornește de la 0.
+? Ce bibliotecă trebuie inclusă pentru sort?
++ algorithm
+- cmath
+- cstring
+= #include <algorithm>.
+# Numere mari: operații pe cifre
+@cuvinte numere mari, adunare pe cifre, înmulțire numere mari, overflow, depășire, long long, factorial mare, vector de cifre, transport, mate-info
+## Pe scurt
+Tipurile obișnuite din C++ au o limită. Pentru numere cu zeci de cifre, păstrezi cifrele într-un vector și calculezi ca pe hârtie, cu transport. În Python, numerele întregi nu au limită.
+## Definiții
+Depășire (overflow): rezultatul nu încape în tip și devine greșit, fără avertisment.
+Transport: cifra „ținută minte” la adunare.
+## Formule
+int: până la 2³¹ − 1 = 2 147 483 647
+long long: până la 2⁶³ − 1 ≈ 9,22 · 10¹⁸
+cifra = suma % 10; transport = suma / 10
+## Exemplu rezolvat
+#include <iostream>
+#include <vector>
+using namespace std;
+int main() {
+  vector<int> a = {1};
+  for (int k = 2; k <= 25; k++) {
+    int t = 0;
+    for (int& c : a) { t += c * k; c = t % 10; t /= 10; }
+    while (t) { a.push_back(t % 10); t /= 10; }
+  }
+  for (int i = a.size() - 1; i >= 0; i--) cout << a[i];
+}
+Afișează 25! = 15511210043330985984000000, care are 26 de cifre și nu încape în long long.
+## Greșeli frecvente
+Păstrezi cifra cea mai semnificativă prima; transportul devine greu. Mai ușor este invers.
+Uiți transportul rămas la final.
+Scrii long long x = a * b cu a, b de tip int: înmulțirea se face pe int și depășește deja.
+## Întrebări
+? Care este cel mai mare int obișnuit?
++ 2 147 483 647
+- 1 000 000
+- 9 223 372 036 854 775 807
+= Este 2³¹ − 1.
+? 13! = 6 227 020 800. Încape în int?
++ nu
+- da
+- doar negativ
+= Este peste 2,1 miliarde.
+? La adunarea pe cifre, 7 + 8 + transport 1 dă cifra:
++ 6
+- 5
+- 16
+= 16 % 10 = 6, transport 1.
+? Cum eviți depășirea la a * b cu a, b int?
++ 1LL * a * b
+- a * b * 1.0f
+- int(a * b)
+= Calculul se face pe long long.
+? Ce limită au întregii în Python?
++ doar memoria
+- 2³¹ − 1
+- 10 cifre
+= Python folosește automat numere mari.
+# Operații pe biți
+@cuvinte operatori pe biți, and, or, xor, deplasare, shift, putere a lui 2, mască, submulțimi cu biți, & | ^ <<, mate-info
+## Pe scurt
+Operațiile pe biți lucrează direct cu cifrele binare. Sunt foarte rapide și ajută la puteri ale lui 2, la paritate și la generarea submulțimilor.
+## Definiții
+& (și): 1 doar dacă ambii biți sunt 1. | (sau): 1 dacă măcar unul este 1.
+^ (xor): 1 dacă biții sunt diferiți. ~ (nu): inversează biții.
+<< și >>: mută biții la stânga sau la dreapta.
+## Formule
+x << k = x · 2ᵏ; x >> k = parte întreagă din x / 2ᵏ
+x & 1: 1 dacă x este impar
+putere a lui 2: x > 0 și (x & (x − 1)) == 0
+bitul k al lui x: (x >> k) & 1
+## Exemplu rezolvat
+print(12 & 10, 12 | 10, 12 ^ 10, 5 << 2)
+v = ["a", "b", "c"]
+print([[v[i] for i in range(3) if m >> i & 1] for m in range(8)][5])
+Afișează 8 14 6 20 și ['a', 'c']. Masca 5 este 101 în binar: bitul 0 alege a, bitul 2 alege c.
+## Greșeli frecvente
+Confunzi & cu && și | cu ||.
+Uiți parantezele: în C++, x & 1 == 0 se citește x & (1 == 0).
+Crezi că ^ este ridicare la putere. În Python puterea este **.
+## Întrebări
+? 6 & 3 este:
++ 2
+- 7
+- 9
+= 110 și 011 dau 010.
+? Cum verifici dacă x este impar?
++ x & 1
+- x | 1
+- x >> 1
+= Ultimul bit este 1 la numerele impare.
+? x ^ x este:
++ 0
+- x
+- 1
+= Biți egali dau 0.
+? 1 << 10 este:
++ 1024
+- 100
+- 20
+= 2¹⁰.
+? Câte măști trebuie pentru toate submulțimile a 4 elemente?
++ 16
+- 4
+- 8
+= 2⁴.
+# Interclasarea și problemele cu doi indici
+@cuvinte interclasare, merge, doi vectori sortați, two pointers, doi indici, sumă dată în vector sortat, problemă bac informatică, eficient, mate-info
+## Pe scurt
+Interclasarea unește doi vectori sortați într-unul sortat, parcurgând fiecare o singură dată. Aceeași idee, cu doi indici care avansează, rezolvă multe probleme de Bac în timp O(n).
+## Definiții
+Interclasare: la fiecare pas iei elementul mai mic dintre cele două „capete”.
+Doi indici: două poziții care se mișcă în același sens sau una spre alta.
+## Formule
+Timp: O(n + m). Memorie: O(n + m) pentru rezultat
+Sumă dată s în vector sortat: dacă v[i] + v[j] < s, i++; dacă este mai mare, j--
+## Exemplu rezolvat
+def uneste(a, b):
+    i = j = 0
+    r = []
+    while i < len(a) and j < len(b):
+        if a[i] <= b[j]:
+            r.append(a[i])
+            i += 1
+        else:
+            r.append(b[j])
+            j += 1
+    return r + a[i:] + b[j:]
+print(uneste([1, 4, 9], [2, 3, 10, 12]))
+Afișează [1, 2, 3, 4, 9, 10, 12].
+## Greșeli frecvente
+Uiți elementele rămase într-un vector după ce celălalt s-a terminat.
+Aplici interclasarea pe vectori nesortați.
+Concatenezi și sortezi: merge, dar la Bac pierzi punctele de eficiență.
+## Întrebări
+? Ce condiție cere interclasarea?
++ ambii vectori să fie sortați
+- vectorii să aibă aceeași lungime
+- elementele să fie pozitive
+= Altfel capetele nu sunt minimele.
+? Vectori cu 100 și 200 de elemente. Câți pași, cam?
++ 300
+- 20 000
+- 100
+= Fiecare element este luat o dată.
+? La suma căutată, v[i] + v[j] este prea mare. Ce faci?
++ scazi j
+- crești i
+- te oprești
+= Iei un element mai mic din dreapta.
+? Ce sortare folosește interclasarea?
++ merge sort
+- sortarea bulelor
+- sortarea prin numărare
+= Unește jumătățile sortate.
+? Ce faci când un vector s-a terminat?
++ copiezi restul celuilalt
+- pornești din nou
+- ștergi restul
+= Restul este deja sortat.
+# Rezolvarea subiectului de informatică la Bac
+@cuvinte bacalaureat informatică, subiecte bac informatică, pseudocod, subiectul I, subiectul II, subiectul III, program eficient, punctaj, cum învăț la info, mate-info
+## Pe scurt
+Subiectul are trei părți a câte 30 de puncte, plus 10 din oficiu. Contează să citești atent cerința și să scrii ceva la fiecare punct, pentru că baremul dă puncte pe pași.
+## Definiții
+Subiectul I: 5 întrebări cu răspuns scurt sau grilă.
+Subiectul al II-lea: pseudocod (ce afișează, pentru ce date, programul, structură echivalentă) și întrebări despre structuri de date.
+Subiectul al III-lea: un subprogram, o problemă cu matrice sau șiruri, un program eficient cu fișier.
+Eficient ca timp: fiecare element se citește o singură dată sau cu puține treceri.
+Eficient ca memorie: nu păstrezi în vector ce nu îți trebuie.
+## Formule
+Timp: 3 ore; 30 min la I, 60 la II, 75 la III, 15 verificare
+## Exemplu rezolvat
+Cerință: un fișier are cel mult 1 000 000 de numere cu cel mult 2 cifre. Afișează-le crescător.
+Idee slabă: citești în vector și sortezi. Merge, dar folosește multă memorie.
+Idee eficientă: vector de frecvență f[100]; la citire f[x]++, apoi afișezi fiecare valoare de f[x] ori. Timp O(n), memorie constantă.
+La justificare scrii: „Fiecare număr este citit o dată, iar memoria nu depinde de n.”
+## Greșeli frecvente
+Citești de la tastatură când se cere fișier.
+Uiți descrierea algoritmului, care are puncte separate.
+La subprogram scrii și citirea, deși nu se cere.
+Nu verifici cazul fără soluție („nu există”).
+## Întrebări
+? Numerele au cel mult 2 cifre și sunt foarte multe. Ce structură alegi?
++ vector de frecvență
+- matrice
+- listă înlănțuită
+= Sunt doar 100 de valori posibile.
+? Ce înseamnă „eficient ca timp”?
++ puține treceri prin date
+- cod scurt
+- variabile puține
+= Se numără operațiile, nu rândurile.
+? Ce trebuie scris la un subprogram?
++ antetul, calculele și returnarea
+- și citirea datelor în main
+- doar antetul
+= Citești exact ce cere enunțul.
+? Ce verifici la finalul problemei?
++ cazul în care nu există soluție
+- culoarea pixului
+- numele variabilelor
+= Multe bareme au puncte pentru mesajul „nu există”.
+? O structură echivalentă cu „cât timp” este:
++ o buclă cu test final, protejată de „dacă”
+- o atribuire
+- un vector
+= Repetă-până execută o dată, deci trebuie verificat înainte.
+# Generarea combinatorică fără recursivitate
+@cuvinte next_permutation, itertools, permutări python, combinări python, generare iterativă, produs cartezian, biblioteci, mate-info
+## Pe scurt
+Nu trebuie mereu să scrii backtracking. C++ are next_permutation, iar Python are modulul itertools, care dau permutări și combinări gata făcute.
+## Definiții
+Permutarea următoare: următoarea în ordinea din dicționar.
+Produs cartezian: toate perechile formate din două mulțimi.
+## Formule
+C++: sort, apoi do { … } while (next_permutation(v.begin(), v.end()));
+Python: itertools.permutations(v), combinations(v, k), product(a, b)
+## Exemplu rezolvat
+from itertools import combinations, permutations
+print(list(combinations("ABC", 2)))
+print(len(list(permutations(range(5)))))
+Afișează [('A', 'B'), ('A', 'C'), ('B', 'C')] și 120 = 5!.
+## Greșeli frecvente
+Uiți să sortezi înainte de next_permutation; pierzi permutările dinainte.
+Folosești while în loc de do-while și sari peste prima permutare.
+Generezi toate permutările pentru n = 15: sunt peste 1300 de miliarde.
+## Întrebări
+? De ce se sortează înainte de next_permutation?
++ ca să pornească de la prima permutare
+- ca să fie mai rapid
+- nu este nevoie
+= Funcția merge doar înainte, în ordine.
+? Câte perechi dă combinations pe 6 elemente luate câte 2?
++ 15
+- 30
+- 12
+= C(6, 2).
+? Ce întoarce next_permutation după ultima permutare?
++ false
+- prima permutare și true
+- eroare
+= Așa se oprește bucla.
+? product([1, 2], ["a", "b", "c"]) are câte elemente?
++ 6
+- 5
+- 8
+= 2 · 3.
+? Câte permutări au 4 elemente diferite?
++ 24
+- 16
+- 12
+= 4!.
