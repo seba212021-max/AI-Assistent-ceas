@@ -2,13 +2,13 @@
 
 31.12.2026. Punctul de plecare: aplicația **nu** e gata, iar fiecare cerință se dovedește din nou.
 
-Stări: **FUNCȚIONEAZĂ** (are dovadă), **PARȚIAL**, **LIPSEȘTE**, **SIMULAT**, **NETESTAT PE CEAS**. „CI” înseamnă [rularea @CI@](https://github.com/seba212021-max/AI-Assistent-ceas/actions/runs/@CI@), pe codul `@SHA@`. „Simulator” înseamnă Apple Watch Series 10 (46 mm), pe un Mac, deci vitezele nu sunt cele de pe ceas.
+Stări: **FUNCȚIONEAZĂ** (are dovadă), **PARȚIAL**, **LIPSEȘTE**, **SIMULAT**, **NETESTAT PE CEAS**. „CI” înseamnă [rularea 53064707361](https://github.com/seba212021-max/AI-Assistent-ceas/actions/runs/53064707361), pe codul `8aa6e83`. „Simulator” înseamnă Apple Watch Series 10 (46 mm), pe un Mac, deci vitezele nu sunt cele de pe ceas.
 
 > **Verdict: NU E GATA.** Datele mari nu sunt publicate, deci descărcarea reală nu merge; pe întrebări nevăzute sunt corecte 55%, nu 85%; lipsesc codurile și peste jumătate din lecții; încă dă calcule greșite ca sigure; nimic nu a fost încercat pe ceas.
 
 ## Cerințele, una câte una
 
-@NUMAR@
+**30 din 59 funcționează.** 20 sunt parțiale, 4 lipsesc, 5 sunt netestate pe ceas, 0 simulate. Cele care folosesc pachetele mari au fost încercate doar cu un server de probă.
 
 ### Aplicația și instalarea
 
@@ -16,8 +16,8 @@ Stări: **FUNCȚIONEAZĂ** (are dovadă), **PARȚIAL**, **LIPSEȘTE**, **SIMULAT
 | --- | --- | --- |
 | Repo public, build fără Mac | FUNCȚIONEAZĂ | CI: jobul `aplicatie`, clonare curată pe runner macOS 26; IPA construit de la zero |
 | Doar pentru ceas, arm64 | FUNCȚIONEAZĂ | `file AsistentWatch`: „Mach-O 64-bit arm64”; `UIDeviceFamily = 4` în `Info.plist` |
-| IPA mic, fără datele mari | FUNCȚIONEAZĂ | @IPA@ |
-| Bundle ID identic | FUNCȚIONEAZĂ | `ro.asistent.ceas` și `ro.asistent.ceas.watchkitapp` în build-25 și în build-ul final |
+| IPA mic, fără datele mari | FUNCȚIONEAZĂ | [build-46](https://github.com/seba212021-max/AI-Assistent-ceas/releases/tag/build-46): 8.836.617 octeți, SHA-256 `354eddd0…5292c`, aceeași ca în release; aplicația de ceas dezarhivată are 20.494.141 de octeți; baza lecțiilor din IPA este identică (SHA-256) cu cea testată |
+| Bundle ID identic | FUNCȚIONEAZĂ | `ro.asistent.ceas` și `ro.asistent.ceas.watchkitapp` în build-25 și în build-46 |
 | Fără entitlements plătite, cât mai puține extensii | FUNCȚIONEAZĂ | nicio extensie în IPA, doar aplicația de ceas și o mică aplicație-gazdă pentru iPhone, cerută de instalare; niciun fișier de entitlements în `App/` |
 | Metoda de build și instalare din [LINK] | PARȚIAL | linkul nu a fost completat; am folosit metoda din `joc-dungeon` |
 | IPA instalabil pe ceas | NETESTAT PE CEAS | metoda din [INSTALARE.md](INSTALARE.md) (WatchBridge) nu a fost încercată pe ceasul tău, iar autorul ei nu spune dacă merge cu Apple ID gratuit |
@@ -56,7 +56,7 @@ Stări: **FUNCȚIONEAZĂ** (are dovadă), **PARȚIAL**, **LIPSEȘTE**, **SIMULAT
 
 | Cerința | Starea | Dovada sau ce lipsește |
 | --- | --- | --- |
-| SQLite FTS5 comprimat, sub 20 GB | FUNCȚIONEAZĂ | `valideaza`: integritate „ok” la toate cele 4 baze; @TOTAL@ |
+| SQLite FTS5 comprimat, sub 20 GB | FUNCȚIONEAZĂ | `valideaza`: integritate „ok” la toate cele 4 baze; total 1,54 GB pe ceas |
 | Clasele V-XII, toate materiile | PARȚIAL | 24% (236 din 960 de lecții necesare) la V-VIII și 42% (404 din 960) la IX-XII, estimat; vezi [COVERAGE.md](COVERAGE.md) |
 | Evaluarea Națională și Bacalaureat | PARȚIAL | lecții despre structura probelor și Bac mode pe profil; fără variante oficiale rezolvate |
 | Facultate, 10 domenii | PARȚIAL | 65 din 300 de lecții necesare (21%), la toate cele 10 domenii |
@@ -94,7 +94,7 @@ Stări: **FUNCȚIONEAZĂ** (are dovadă), **PARȚIAL**, **LIPSEȘTE**, **SIMULAT
 | Quiz, flashcarduri cu repetiție, statistici | FUNCȚIONEAZĂ | `testQuizPanaLaRezultat`, `testCarduri`, `testRepetitie`, `testScadenteSiStatistici` |
 | Mod Bac, formule, cronologie, fapt al zilei | FUNCȚIONEAZĂ | `testFiecareDalaDeschideEcranulEi`, `testFaptNou` |
 | Favorite, istoric, căutare în istoric, ștergere | FUNCȚIONEAZĂ | `testRaspunsulSiButoaneleLui`, `testSetariSiStergere` |
-| Prima pornire | @PRIMA@ | `testPrimaPornire`, pe drumul adevărat, nu pe o scenă de probă |
+| Prima pornire | FUNCȚIONEAZĂ | `testPrimaPornire`, trecut în [rularea 53054672955](https://github.com/seba212021-max/AI-Assistent-ceas/actions/runs/53054672955) (codul `f1646fa`), pe drumul adevărat, nu pe o scenă de probă |
 | Interfața în engleză, răspunsurile în română | FUNCȚIONEAZĂ | capturile din CI |
 | Orb cu 6 stări, Reduce Motion, text mare | FUNCȚIONEAZĂ | `Orb.swift:3` și `:46`; capturi pentru fiecare stare și 7 ecrane cu text mare |
 | 60 fps, vibrații, oprire cu ecranul stins | NETESTAT PE CEAS | testele 6 și 7 |
@@ -122,7 +122,35 @@ Aceste măsurători sunt fără pachetul Wikipedia, care nu este publicat. Pe Li
 
 1 GB = 1.000.000.000 octeți. Măsurat pe fișierele construite, nu estimat.
 
-@MARIMI@
+| Parte | Descărcat, octeți | Pe ceas, octeți |
+| --- | ---: | ---: |
+| Aplicația de ceas, cu lecțiile în ea | 8.836.617 (tot IPA-ul) | 20.494.141 |
+| Model AI: Bonsai 1.7B, opțional | 248.302.272 | 248.302.272 |
+| Model vocal | nu există | 0 |
+| Wikipedia în română, cu Wikidata | 1.188.364.288 | 1.188.364.288 |
+| Wikipedia în engleză, articole esențiale | 48.041.984 | 48.041.984 |
+| Dicționar | 38.051.840 | 38.051.840 |
+| Liste și manifest | 6.553 | 841 |
+| Istoric, favorite, statistici | - | 4 KB - 0,8 MB, crește cu folosirea |
+| Cache | - | 0 după instalare; bucățile se șterg pe măsură ce sunt lipite |
+| **Total** | **1.531.597.842** | **1.543.255.366** |
+
+**În aplicație**, baza lecțiilor are 8.216.576 octeți. Textul fiecărei materii, comprimat, în octeți: fapte interesante 485.152; matematică 87.847; istorie 75.321; română 61.857; fizică 53.993; informatică 47.908; biologie 39.956; geografie 38.279; legislație (Constituția) 36.095; engleză 29.397; logică 28.661; chimie 26.674; viața de zi cu zi 21.259; franceză 19.529; economie 10.657; psihologie 9.965; medicină 6.879; inginerie 6.198; educație civică 5.800; filosofie 5.649; drept 4.697; educație tehnologică 4.198; arte 3.835; muzică 2.758; latină 2.341. Întrebările de quiz au 380.939. Restul sunt indexuri: vecini de sens 2.592.768, căutare 1.081.344, documente 1.138.688.
+
+**În pachetul Wikipedia:** text comprimat 608 MB, index de căutare 378 MB, titluri și adrese 83 MB, restul indexurilor 119 MB.
+
+| Întrebare | Răspuns |
+| --- | --- |
+| **TOTAL ACUM PE CEAS** | **1,54 GB** cu toate pachetele; 0,02 GB fără niciunul |
+| **TOTAL DUPĂ COMPLETAREA CONȚINUTULUI** | **între 1,56 și 1,60 GB**. Metoda: cele circa 1.455 de lecții lipsă, la mărimea medie a celor existente cu tot cu indexuri (10-16 MB), plus circa 6.150 de articole de lege, la mărimea articolelor din Constituție sau a celor din Wikipedia (5-30 MB) |
+| **SPAȚIU LIBER NECESAR LA INSTALARE** | **1,91 GB**: pachetele, 64 MB pentru lipirea bucăților și 300 MB rezervă |
+| **SPAȚIU LIBER NECESAR LA ACTUALIZARE** | circa 0,37-0,42 GB la noutățile de la 5 zile; **1,55 GB** dacă se înlocuiește toată Wikipedia, fiindcă versiunea veche rămâne până la capăt |
+| **CREȘTERE ESTIMATĂ PE AN** | 30-60 MB la Wikipedia, plus pachetul de noutăți, sub 60 MB. Un pachet de probă a avut 7.966.720 de octeți |
+| **Limita de 20 GB** | **DA**, este respectată |
+
+Verificare: instalarea întreagă, prin codul aplicației, pe Linux, a ocupat 1.522.761.225 de octeți, față de 1.522.760.384 cât au fișierele adunate (diferență sub 0,001%). **În simulator nu s-a făcut o instalare cu toate pachetele**, doar cu cele de probă, pentru că datele nu sunt publicate.
+
+Totalul e mult sub 5-10 GB din două motive: textul este comprimat (Wikipedia are 541.653 de articole în 1,19 GB) și lipsesc conținuturi: peste jumătate din lecții și codurile. Nu am adăugat date doar ca să crească mărimea.
 
 ## Ce era fals sau stricat și s-a reparat
 

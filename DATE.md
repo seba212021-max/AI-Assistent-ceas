@@ -20,4 +20,15 @@ După publicare, fișierele stau în [Releases, eticheta „date”](https://git
 
 ## Mărimi, măsurate pe fișierele construite la 31.12.2026
 
-@MARIMI@
+| Parte | Descărcat, octeți | Pe ceas, octeți |
+| --- | ---: | ---: |
+| Aplicația de ceas, cu lecțiile în ea | 8.836.617 (tot IPA-ul) | 20.494.141 |
+| Model AI: Bonsai 1.7B, opțional | 248.302.272 | 248.302.272 |
+| Model vocal | nu există | 0 |
+| Wikipedia în română, cu Wikidata | 1.188.364.288 | 1.188.364.288 |
+| Wikipedia în engleză, articole esențiale | 48.041.984 | 48.041.984 |
+| Dicționar | 38.051.840 | 38.051.840 |
+| Liste și manifest | 6.553 | 841 |
+| Istoric, favorite, statistici | - | 4 KB - 0,8 MB, crește cu folosirea |
+| Cache | - | 0 după instalare; bucățile se șterg pe măsură ce sunt lipite |
+| **Total** | **1.531.597.842** | **1.543.255.366** |
