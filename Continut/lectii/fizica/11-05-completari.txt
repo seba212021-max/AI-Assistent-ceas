@@ -1,0 +1,142 @@
+@materie Fizică
+@clasa XI
+@capitol Mate-info: laborator și aplicații
+# Lucrări de laborator la fizică, clasa a XI-a
+@cuvinte laborator fizică, pendul elastic experiment, inductanța unei bobine, măsurare frecvență, rezonanță circuit, erori de măsurare, referat de laborator, coarda vibrantă
+## Pe scurt
+Într-un laborator măsori, nu ghicești. Alegi o lege, vezi ce mărimi din ea poți măsura, faci mai multe încercări și spui la final cât de sigur ești de rezultat.
+## Definiții
+Liniarizare: scrii legea ca o dreaptă y = m·x, ca să citești panta.
+Eroare relativă: eroarea împărțită la valoare, în procente.
+Impedanță Z: raportul dintre tensiunea și curentul efective în curent alternativ.
+## Formule
+Resort: T² = (4π²/k)·m, panta = 4π²/k
+Bobină: Z = √(R² + (2πfL)²)
+Coardă: f = (1/2l)·√(F/μ)
+## Exemplu rezolvat
+Constanta unui resort: măsori timpul a 10 oscilații.
+m = 0,1 kg: 10T = 4,4 s, T² = 0,194 s². m = 0,2 kg: 10T = 6,3 s, T² = 0,397 s².
+Panta = (0,397 − 0,194)/0,1 = 2,03 s²/kg. k = 4π²/2,03 ≈ 19,4 N/m.
+Inductanța: în curent continuu 6 V și 0,5 A, deci R = 12 Ω. La 50 Hz: 10 V și 0,5 A, Z = 20 Ω. X = √(400 − 144) = 16 Ω, L = 16/314 ≈ 51 mH.
+## Greșeli frecvente
+Măsori o singură oscilație; timpul tău de reacție strică tot.
+Uiți masa resortului; ea mută dreapta, de aceea folosești panta, nu un singur punct.
+Scrii cinci zecimale când ai măsurat cu rigla.
+## Întrebări
+? De ce măsori 10 oscilații?
++ eroarea se împarte la 10
+- resortul se încălzește
+- ca să fie mai lung graficul
+= Timpul de reacție contează mai puțin.
+? Ce reprezinți grafic ca să obții o dreaptă la resort?
++ T² în funcție de m
+- T în funcție de m
+- m în funcție de k
+= T² este proporțional cu m.
+? În curent continuu, o bobină reală are doar:
++ rezistență
+- reactanță
+- capacitate
+= Frecvența este 0.
+? R = 3 Ω, X = 4 Ω. Z este:
++ 5 Ω
+- 7 Ω
+- 1 Ω
+= √(9 + 16).
+? O valoare de 20 cu eroare 1 are eroarea relativă:
++ 5%
+- 1%
+- 20%
+= 1/20.
+# Interferența și difracția luminii: probleme
+@cuvinte dispozitivul Young, interfranjă, rețea de difracție, interferență probleme, constanta rețelei, lungime de undă, lama cu fețe paralele, maxime și minime, irizații, CD curcubeu
+## Pe scurt
+Două unde de lumină care pornesc la fel se pot întări sau se pot stinge. Pe un ecran apar dungi, iar distanța dintre ele îți spune lungimea de undă.
+## Definiții
+Unde coerente: aceeași frecvență și diferență de fază constantă.
+Interfranjă i: distanța dintre două maxime vecine.
+Constanta rețelei d: distanța dintre două fante vecine ale rețelei.
+## Formule
+i = λD/(2l), unde 2l este distanța dintre fante
+Maxim: δ = kλ; minim: δ = (2k + 1)λ/2
+Rețea, incidență normală: d·sin θ = kλ
+Lamă pe drumul unei raze: franjele se mută cu e(n − 1)D/(2l)
+## Exemplu rezolvat
+Fante la 0,5 mm, ecran la 2 m, λ = 600 nm. i = 600·10⁻⁹·2/(0,5·10⁻³) = 2,4 mm. Al treilea maxim este la 7,2 mm de centru.
+Rețea cu 500 de trăsături pe mm: d = 2 μm. Pentru λ = 500 nm, ordinul 2: sin θ = 2·0,5/2 = 0,5, θ = 30°. Ordinul maxim: k < d/λ = 4; la 90° ordinul 4 nu se mai vede.
+## Greșeli frecvente
+Nu transformi mm și nm în metri.
+Numeri franja centrală drept ordinul 1; ea este ordinul 0.
+Crezi că interfranja crește când depărtezi fantele; scade.
+## Întrebări
+? Dublezi distanța până la ecran. Interfranja:
++ se dublează
+- se înjumătățește
+- rămâne la fel
+= i este proporțională cu D.
+? Ce culoare dă interfranje mai late?
++ roșu
+- violet
+- toate la fel
+= Are lungimea de undă mai mare.
+? δ = 2,5λ dă:
++ minim
+- maxim
+- lumină albă
+= Număr impar de jumătăți.
+? O rețea cu 100 de trăsături pe mm are d egal cu:
++ 10 μm
+- 100 μm
+- 1 μm
+= 1 mm : 100.
+? De ce vezi curcubeu pe un CD?
++ pistele lucrează ca o rețea de difracție
+- este vopsit
+- absoarbe lumina
+= Fiecare culoare pleacă sub alt unghi.
+# Seisme, tsunami și unde: fizica pericolelor
+@cuvinte cutremur, unde seismice, unde P și S, magnitudine, scara Richter, tsunami, epicentru, rezonanța clădirilor, avertizare seismică, Vrancea
+## Pe scurt
+Un cutremur trimite două feluri de unde. Undele P vin primele, undele S vin după și zguduie mai tare. Diferența de timp spune cât de departe este cutremurul.
+## Definiții
+Unde P: longitudinale, rapide, trec prin solide și lichide.
+Unde S: transversale, mai lente, doar prin solide.
+Magnitudine: măsoară energia, este o singură valoare. Intensitate: efectele într-un loc.
+## Formule
+d = Δt · v_P·v_S/(v_P − v_S)
+O unitate de magnitudine în plus: amplitudine de 10 ori, energie de circa 32 de ori
+Tsunami: v = √(g·h)
+## Exemplu rezolvat
+v_P = 6 km/s, v_S = 3,5 km/s, undele S vin după 20 s. d = 20·21/2,5 = 168 km.
+Tsunami pe ocean de 4 000 m: v = √(9,8·4 000) ≈ 198 m/s, adică circa 710 km/h. La mal, adâncimea scade, unda încetinește și se înalță.
+De ce cad unele blocuri? Perioada lor este aproape de cea a cutremurului: rezonanță. Cutremurul din Vrancea din 1977 a avut perioade lungi, de peste o secundă, și a afectat mai ales blocurile înalte din București.
+## Greșeli frecvente
+Spui „6 grade pe scara Richter de intensitate”; magnitudinea nu se măsoară în grade de intensitate.
+Crezi că magnitudinea 8 este dublul lui 4.
+Fugi pe scări în timpul zguduirii; mai sigur este să te adăpostești sub o masă solidă.
+## Întrebări
+? Ce unde vin primele?
++ P
+- S
+- de suprafață
+= Sunt cele mai rapide.
+? Ce unde nu trec prin lichid?
++ S
+- P
+- niciuna
+= Așa s-a aflat că nucleul extern este lichid.
+? De la 6 la 8, energia crește de circa:
++ 1 000 de ori
+- 2 ori
+- 100 de ori
+= 32·32.
+? De ce se înalță tsunamiul la mal?
++ apa este mai puțin adâncă și unda încetinește
+- bate vântul
+- apa este mai caldă
+= Energia se strânge pe o lungime mai mică.
+? Ce faci în timpul cutremurului, în casă?
++ te adăpostești sub o masă solidă
+- iei liftul
+- ieși pe balcon
+= Aștepți să se oprească zguduirea.

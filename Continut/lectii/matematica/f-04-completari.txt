@@ -1,0 +1,142 @@
+@materie Matematică
+@clasa Facultate
+@capitol Completări pentru anul I
+# Testarea ipotezelor și intervalul de încredere
+@cuvinte test statistic, ipoteză nulă, p-valoare, interval de încredere, testul t, eroare de tip I, semnificație statistică, eșantion, eroare standard, test A/B
+## Pe scurt
+Statistica îți spune dacă o diferență observată poate fi doar noroc. Pornești de la ipoteza că nu se întâmplă nimic și vezi cât de surprinzătoare sunt datele.
+## Definiții
+Ipoteză nulă H₀: „nu este nicio diferență”.
+p-valoare: șansa de a obține date cel puțin la fel de extreme, dacă H₀ este adevărată.
+Eroare de tip I: respingi H₀ deși este adevărată. Tip II: nu o respingi deși este falsă.
+Eroare standard: cât variază media de la un eșantion la altul.
+## Formule
+SE = s/√n
+Interval de 95%: media ± 1,96·SE (eșantion mare)
+z = (media − μ₀)/SE; respingi la 5% dacă |z| > 1,96
+## Exemplu rezolvat
+O fabrică spune că punga are 500 g. Cântărești 64 de pungi: media 497 g, s = 8 g.
+SE = 8/8 = 1. z = −3. |z| > 1,96, deci respingi afirmația la pragul de 5%.
+Interval de 95%: 497 ± 1,96, adică de la 495,04 la 498,96. 500 nu este în el.
+## Greșeli frecvente
+Spui „p = 0,03 înseamnă 3% șanse ca H₀ să fie adevărată”. Nu este asta.
+Confunzi semnificativ cu important; la un eșantion uriaș, orice diferență mică devine semnificativă.
+Faci 20 de teste și raportezi doar pe cel reușit.
+## Întrebări
+? De câte ori mărești eșantionul ca să înjumătățești SE?
++ de 4 ori
+- de 2 ori
+- de 8 ori
+= SE scade cu √n.
+? Eroarea de tip I înseamnă:
++ alarmă falsă
+- diferență ratată
+- greșeală de calcul
+= Respingi H₀ adevărată.
+? s = 10, n = 100. SE este:
++ 1
+- 0,1
+- 10
+= 10/10.
+? z = 1,2. La pragul de 5%:
++ nu respingi H₀
+- respingi H₀
+- H₀ este dovedită
+= 1,2 < 1,96; nici dovedită nu este.
+? Un interval mai îngust înseamnă:
++ estimare mai precisă
+- media este mai mare
+- datele sunt greșite
+= De obicei din eșantion mai mare.
+# Serii de puteri și raza de convergență
+@cuvinte serie de puteri, rază de convergență, criteriul raportului, serie geometrică, dezvoltare în serie, e la x ca serie, derivarea termen cu termen, interval de convergență
+## Pe scurt
+O serie de puteri este un polinom fără sfârșit. Merge bine într-un interval din jurul centrului și nu mai merge în afara lui. Jumătatea lungimii intervalului este raza de convergență.
+## Definiții
+Rază de convergență R: pentru |x − a| < R seria converge, pentru |x − a| > R diverge.
+Capete: la |x − a| = R verifici separat.
+## Formule
+R = lim |aₙ/aₙ₊₁|, dacă limita există
+1/(1 − x) = Σ xⁿ, |x| < 1
+eˣ = Σ xⁿ/n!, orice x
+ln(1 + x) = Σ (−1)ⁿ⁺¹ xⁿ/n, −1 < x ≤ 1
+## Exemplu rezolvat
+Σ xⁿ/(n·3ⁿ), n ≥ 1. aₙ/aₙ₊₁ = (n + 1)·3/n → 3, deci R = 3.
+La x = 3: Σ 1/n diverge. La x = −3: Σ (−1)ⁿ/n converge (Leibniz). Interval: [−3, 3).
+Derivare: din Σ xⁿ = 1/(1 − x) obții Σ n·xⁿ⁻¹ = 1/(1 − x)². La x = 1/2: Σ n/2ⁿ⁻¹ = 4, deci Σ n/2ⁿ = 2.
+## Greșeli frecvente
+Uiți capetele intervalului.
+Inversezi raportul; la criteriul raportului apare aₙ₊₁/aₙ, iar R este inversul.
+Folosești 1/(1 − x) = Σ xⁿ pentru x = 2.
+## Întrebări
+? Raza de convergență pentru Σ xⁿ/n!:
++ infinită
+- 1
+- 0
+= Factorialul învinge orice putere.
+? Raza pentru Σ n!·xⁿ:
++ 0
+- 1
+- infinită
+= Converge doar la x = 0.
+? Σ (x/5)ⁿ converge pentru:
++ |x| < 5
+- |x| < 1
+- orice x
+= Serie geometrică.
+? Σ 1/2ⁿ, n ≥ 0, este:
++ 2
+- 1
+- infinit
+= 1/(1 − 1/2).
+? Ce se întâmplă cu R după derivare?
++ rămâne la fel
+- se dublează
+- devine 0
+= Se pot schimba doar capetele.
+# Logică și demonstrații: cuantificatori, contrapozitivă, inducție
+@cuvinte demonstrație matematică, cuantificatori, pentru orice, există, contrapozitivă, reducere la absurd, inducție tare, negarea unei propoziții, matematică discretă, cum demonstrez
+## Pe scurt
+La facultate nu se mai cere doar rezultatul, ci demonstrația. Ai câteva tehnici: direct, prin contrapozitivă, prin absurd, prin inducție. Alegi după forma enunțului.
+## Definiții
+∀: pentru orice. ∃: există.
+Contrapozitiva lui „P ⇒ Q”: „non Q ⇒ non P”; spune același lucru.
+Reciproca: „Q ⇒ P”; poate fi falsă.
+Inducție tare: presupui adevărate toate cazurile până la n.
+## Formule
+non(∀x P(x)) = ∃x non P(x); non(∃x P(x)) = ∀x non P(x)
+non(P ⇒ Q) = P și non Q
+## Exemplu rezolvat
+Contrapozitivă: dacă n² este par, atunci n este par. Arătăm: dacă n este impar, n = 2k + 1, atunci n² = 2(2k² + 2k) + 1, impar.
+Absurd: √2 este irațional. Presupunem √2 = p/q, fracție ireductibilă. p² = 2q², deci p par, p = 2r, 2r² = q², deci și q par. Contradicție.
+Inducție tare: orice n ≥ 2 este produs de numere prime. Dacă n nu este prim, n = a·b cu a, b < n, care sunt deja produse de prime.
+## Greșeli frecvente
+Demonstrezi reciproca în locul implicației.
+Dai un exemplu și crezi că ai demonstrat „pentru orice”. Un exemplu ajunge doar pentru „există” sau ca să infirmi.
+La inducție uiți cazul de pornire.
+## Întrebări
+? Negația lui „toți studenții au trecut”:
++ cel puțin un student nu a trecut
+- niciun student nu a trecut
+- toți au picat
+= ∀ devine ∃.
+? Contrapozitiva lui „dacă plouă, iau umbrela”:
++ dacă nu iau umbrela, nu plouă
+- dacă iau umbrela, plouă
+- dacă nu plouă, nu iau umbrela
+= Se inversează și se neagă.
+? Ca să infirmi „orice număr prim este impar” dai:
++ contraexemplul 2
+- exemplul 3
+- o demonstrație lungă
+= Un singur contraexemplu ajunge.
+? Negația lui „P ⇒ Q” este:
++ P și non Q
+- non P ⇒ non Q
+- Q ⇒ P
+= Promisiunea încălcată.
+? La ce folosești inducția tare?
++ când ai nevoie de mai multe cazuri anterioare
+- la numere negative
+- la integrale
+= Nu ajunge doar cazul n − 1.

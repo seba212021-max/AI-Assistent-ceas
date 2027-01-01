@@ -1,0 +1,46 @@
+@materie Istorie
+@clasa Facultate
+@capitol Introducere
+# Revoluția industrială: explicații și dezbateri
+@cuvinte revoluția industrială cauze, de ce în Anglia, industrializare, nivel de trai, marea divergență, istorie economică, cărbune, mașina cu abur, urbanizare, dezbatere istoriografică
+## Pe scurt
+Între circa 1760 și 1840, Marea Britanie a trecut de la muncă manuală la mașini. Istoricii nu sunt de acord asupra cauzei principale: salarii mari și cărbune ieftin, instituții, colonii sau cultura științei.
+## Definiții
+Marea divergență: depărtarea economică a Europei de Asia după 1800.
+Protoindustrie: muncă la domiciliu pentru negustori, înainte de fabrici.
+Luddiți: muncitori care au distrus mașini, în 1811-1816.
+## Formule
+Explicații: Allen – salarii mari, energie ieftină; North – instituții și proprietate; Pomeranz – cărbune și resurse din colonii; Mokyr – cultura cunoașterii utile
+## Exemplu rezolvat
+Cum compari două explicații? Pui fiecare în fața aceleiași întrebări: de ce nu Țările de Jos? Aveau instituții bune și salarii mari, dar puțin cărbune. Asta sprijină argumentul energiei și slăbește explicația doar prin instituții.
+Nivelul de trai: „optimiștii” spun că salariile reale cresc; „pesimiștii” arată că oamenii erau mai scunzi și orașele mai bolnave până pe la 1850. Răspunsul depinde de indicatorul ales.
+## Greșeli frecvente
+O explici prin „geniul” unui inventator; Watt a îmbunătățit o mașină care exista deja.
+Crezi că s-a petrecut peste noapte; creșterea economică a fost lentă la început.
+Alegi doar sursele care îți convin.
+## Întrebări
+? Unde a început revoluția industrială?
++ Marea Britanie
+- Franța
+- Prusia
+= În textile, cărbune și fier.
+? Ce este marea divergență?
++ distanța economică dintre Europa și Asia
+- un război
+- o schismă
+= Termen legat de Pomeranz.
+? Ce accent pune Allen?
++ salarii mari și energie ieftină
+- religie
+- climă
+= Merita să înlocuiești munca prin mașini.
+? Ce a făcut James Watt?
++ a îmbunătățit mașina cu abur
+- a inventat focul controlat
+- a inventat trenul
+= Mașina lui Newcomen exista dinainte.
+? De ce se contrazic optimiștii și pesimiștii?
++ folosesc indicatori diferiți
+- nu citesc surse
+- vorbesc despre țări diferite
+= Salariu, înălțime, mortalitate.

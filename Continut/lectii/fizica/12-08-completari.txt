@@ -1,0 +1,142 @@
+@materie Fizică
+@clasa XII
+@capitol Mate-info: laborator și fizică modernă
+# Lucrări de laborator la fizică, clasa a XII-a
+@cuvinte laborator fizică clasa a 12-a, constanta lui Planck experiment, LED, efect fotoelectric măsurare, dioda, caracteristica diodei, timp de înjumătățire zaruri, spectre
+## Pe scurt
+Fizica modernă se poate măsura și la școală: constanta lui Planck cu LED-uri, dezintegrarea cu zaruri, spectrele cu un CD. Cauți mereu o dreaptă pe grafic.
+## Definiții
+Tensiune de prag: tensiunea la care LED-ul începe să lumineze.
+Tensiune de stopare: tensiunea care oprește toți electronii la efectul fotoelectric.
+Caracteristică: graficul curent-tensiune al unei componente.
+## Formule
+LED: e·U ≈ h·c/λ
+Fotoefect: e·U_s = h·ν − L; panta graficului U_s(ν) = h/e
+Zaruri: N = N₀·(5/6)ⁿ; T½ = ln 2/ln(6/5) ≈ 3,8 aruncări
+## Exemplu rezolvat
+LED roșu: λ = 630 nm, prag 1,9 V.
+h = e·U·λ/c = 1,6·10⁻¹⁹·1,9·630·10⁻⁹/(3·10⁸) ≈ 6,4·10⁻³⁴ J·s. Față de 6,63·10⁻³⁴, eroarea este de circa 4%.
+Zaruri: 100 de zaruri, le scoți pe cele cu 6 după fiecare aruncare. După 4 aruncări rămân cam 100·(5/6)⁴ ≈ 48.
+## Greșeli frecvente
+Legi LED-ul fără rezistor; se arde.
+Aștepți ca exact jumătate din zaruri să dispară; este un proces la întâmplare.
+Alegi tensiunea la care LED-ul luminează puternic, nu pe cea la care abia începe.
+## Întrebări
+? Panta graficului tensiune de stopare – frecvență este:
++ h/e
+- h·e
+- L/e
+= Din e·U = hν − L.
+? Care LED are pragul mai mare?
++ albastru
+- roșu
+- au același prag
+= Fotonul albastru are energie mai mare.
+? De ce pui rezistor în serie cu LED-ul?
++ ca să limiteze curentul
+- ca să schimbe culoarea
+- ca să crească tensiunea
+= Peste prag, curentul crește foarte repede.
+? Ce modelează zarurile?
++ dezintegrarea radioactivă
+- efectul fotoelectric
+- interferența
+= Fiecare are aceeași șansă la fiecare pas.
+? Cam câte din 100 de zaruri rămân după prima aruncare?
++ 83
+- 50
+- 17
+= Cinci șesimi.
+# De la tranzistor la poarta logică: fizica unui procesor
+@cuvinte tranzistor, MOSFET, poartă logică, procesor, semiconductor, siliciu, cip, nanometri, de ce se încălzește procesorul, electronică digitală, NAND
+## Pe scurt
+Un tranzistor este un întrerupător comandat electric. Câteva tranzistoare fac o poartă logică, iar miliarde de porți fac un procesor. La fiecare comutare se pierde puțină energie, de aceea se încălzește.
+## Definiții
+MOSFET: tranzistor în care tensiunea de pe poartă deschide sau închide trecerea curentului.
+Poartă NAND: dă 0 doar când ambele intrări sunt 1; din ea se pot construi toate celelalte.
+Frecvență de ceas: câte bătăi pe secundă dirijează circuitul.
+## Formule
+P ≈ a·C·U²·f (a = partea care comută)
+NOT x = x NAND x; x AND y = NOT (x NAND y)
+## Exemplu rezolvat
+De ce scad producătorii tensiunea? Puterea crește cu U². De la 1,2 V la 0,9 V, la aceeași frecvență: (0,9/1,2)² = 0,5625, deci cu aproape 44% mai puțină căldură.
+Sumator de doi biți: suma = x XOR y, transportul = x AND y. 1 + 1: suma 0, transport 1, adică 10 în binar.
+Ceasul de la mână coboară frecvența când nu faci nimic, ca să țină bateria.
+## Greșeli frecvente
+Crezi că procesorul „gândește”; face doar operații logice foarte repede.
+Crezi că „3 nm” este mărimea exactă a tranzistorului; azi este mai mult un nume de tehnologie.
+Uiți că puterea depinde de pătratul tensiunii.
+## Întrebări
+? 1 NAND 1 este:
++ 0
+- 1
+- 2
+= Este negația lui AND.
+? Tensiunea scade la jumătate. Puterea de comutare scade de:
++ 4 ori
+- 2 ori
+- 8 ori
+= Depinde de U².
+? Ce comandă un MOSFET?
++ tensiunea de pe poartă
+- temperatura
+- lumina
+= Aproape fără curent prin poartă.
+? Ce poartă dă suma unui bit cu alt bit?
++ XOR
+- AND
+- NOT
+= 1 + 1 dă suma 0 și transport 1.
+? Din ce material sunt cele mai multe cipuri?
++ siliciu
+- cupru
+- aur
+= Este semiconductor și se găsește în nisip.
+# Fisiune, fuziune și Cernavodă: energie nucleară
+@cuvinte fisiune, fuziune, Cernavodă, reactor nuclear, CANDU, reacție în lanț, apă grea, deșeuri radioactive, energie de legătură, Soare, bombă atomică, moderator
+## Pe scurt
+Energia nucleară vine din diferența de masă. Nucleele grele se pot rupe (fisiune), cele ușoare se pot uni (fuziune). În ambele cazuri, nucleele rezultate sunt mai strâns legate.
+## Definiții
+Reacție în lanț: neutronii eliberați rup alte nuclee.
+Moderator: încetinește neutronii; la Cernavodă este apa grea.
+Bare de control: absorb neutroni și opresc reacția.
+Masă critică: cantitatea minimă pentru o reacție care se întreține singură.
+## Formule
+E = Δm·c²; 1 u → 931,5 MeV
+²³⁵U + n → două nuclee + 2-3 n + circa 200 MeV
+²H + ³H → ⁴He + n + 17,6 MeV
+## Exemplu rezolvat
+Câtă energie dă 1 g de uraniu-235?
+N = 6,022·10²³/235 ≈ 2,56·10²¹ nuclee. E = 2,56·10²¹·200·1,6·10⁻¹³ ≈ 8,2·10¹⁰ J.
+Cărbunele dă circa 3·10⁷ J/kg, deci 1 g de uraniu face cât aproape 2,7 tone de cărbune.
+Cernavodă are două reactoare de tip CANDU, cu uraniu natural și apă grea, și dă cam o cincime din curentul României.
+## Greșeli frecvente
+Crezi că un reactor poate exploda ca o bombă; uraniul nu este destul de îmbogățit. Accidentele sunt altfel: abur, hidrogen, topirea miezului.
+Confunzi fisiunea cu fuziunea.
+Crezi că aburul din turnurile centralei este fum.
+## Întrebări
+? Ce proces are loc în Soare?
++ fuziune
+- fisiune
+- ardere chimică
+= Hidrogenul devine heliu.
+? Ce fac barele de control?
++ absorb neutroni
+- încălzesc apa
+- produc uraniu
+= Reglează reacția.
+? Ce moderator are Cernavodă?
++ apă grea
+- grafit
+- plumb
+= Tipul CANDU.
+? Câtă energie eliberează o fisiune?
++ circa 200 MeV
+- circa 2 eV
+- 17,6 MeV
+= Mult mai mult decât o reacție chimică.
+? De unde vine energia nucleară?
++ din scăderea masei
+- din electroni
+- din frecare
+= E = Δm·c².

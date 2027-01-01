@@ -1,0 +1,147 @@
+@materie Informatică
+@clasa Facultate
+@capitol Completări pentru anul I-II
+# Paradigme de proiectare: greedy, divide et impera, programare dinamică
+@cuvinte programare dinamică, greedy, divide et impera, subprobleme, teorema master, memoizare, schimb de argumente, rucsac, recurență, proiectarea algoritmilor
+## Pe scurt
+Trei idei acoperă o mare parte din algoritmi. Divide et impera rupe problema în bucăți separate. Programarea dinamică reține rezultatele bucăților care se repetă. Greedy alege mereu ce pare cel mai bun acum și trebuie demonstrat.
+## Definiții
+Substructură optimă: soluția bună conține soluții bune ale subproblemelor.
+Subprobleme suprapuse: aceeași subproblemă apare de multe ori.
+Memoizare: reții rezultatul unui apel.
+## Formule
+T(n) = a·T(n/b) + O(n^d): d > log_b a → O(n^d); egal → O(n^d·log n); d < log_b a → O(n^(log_b a))
+## Exemplu rezolvat
+Monede 1, 3, 4 și suma 6. Greedy: 4 + 1 + 1, adică 3 monede. Optim: 3 + 3, adică 2.
+Programare dinamică:
+def monede(v, s):
+    d = [0] + [10**9] * s
+    for x in range(1, s + 1):
+        d[x] = min(d[x - m] + 1 for m in v if m <= x)
+    return d[s]
+print(monede([1, 3, 4], 6))
+Afișează 2.
+Sortarea prin interclasare: T(n) = 2T(n/2) + O(n), deci O(n log n).
+## Greșeli frecvente
+Folosești greedy fără demonstrație.
+Scrii recursiv fără memoizare și timpul devine exponențial.
+Confunzi ordinea de calcul: ai nevoie de subproblemă înainte să o folosești.
+## Întrebări
+? T(n) = 2T(n/2) + O(1) este:
++ O(n)
+- O(log n)
+- O(n log n)
+= d = 0 < log₂2 = 1.
+? Ce distinge programarea dinamică de divide et impera?
++ subproblemele se repetă
+- folosește recursivitate
+- este mai scurtă
+= De aceea reții rezultatele.
+? Pentru ce problemă greedy este corect?
++ alegerea numărului maxim de intervale care nu se suprapun
+- rucsacul 0/1
+- restul cu monede oarecare
+= Alegi mereu intervalul care se termină primul.
+? Căutarea binară are recurența:
++ T(n) = T(n/2) + O(1)
+- T(n) = 2T(n/2) + O(n)
+- T(n) = T(n − 1) + O(1)
+= Rezultă O(log n).
+? Ce face memoizarea?
++ păstrează rezultate deja calculate
+- șterge memoria
+- sortează datele
+= Schimbi memorie pe timp.
+# Inginerie software: versiuni, teste, structură
+@cuvinte git, versiune, testare unitară, refactorizare, code review, agile, scrum, integrare continuă, șabloane de proiectare, cerințe, inginerie software
+## Pe scurt
+Codul se citește mai des decât se scrie. Ca o echipă să lucreze fără haos, are nevoie de istoric (git), de teste automate și de reguli simple despre structură.
+## Definiții
+Commit: o poză a proiectului, cu mesaj. Branch: o linie separată de lucru.
+Test unitar: verifică o bucată mică de cod. Test de integrare: verifică bucățile împreună.
+Refactorizare: schimbi forma codului, nu ce face.
+Integrare continuă: la fiecare schimbare, un server construiește și testează singur.
+## Formule
+Piramida testelor: multe unitare, mai puține de integrare, puține pe toată aplicația
+Ciclu: cerință → proiect → cod → test → livrare → feedback
+## Exemplu rezolvat
+Un bug ajunge la utilizatori. Pași buni:
+1. Scrii un test care pică din cauza bugului. 2. Repari. 3. Testul trece. 4. Rămâne în proiect, ca bugul să nu revină. 5. Mesajul commitului spune de ce, nu doar ce.
+Cuplaj mic: un modul care calculează prețul nu trebuie să știe cum se desenează butonul.
+## Greșeli frecvente
+Un commit uriaș cu mesajul „diverse”.
+Repari testul ca să treacă, în loc să repari codul.
+Pui parole în depozitul de cod; rămân în istoric chiar dacă le ștergi.
+## Întrebări
+? Ce este un test unitar?
++ verifică o bucată mică de cod
+- verifică toată aplicația
+- verifică viteza internetului
+= Rulează repede și arată exact unde este problema.
+? Refactorizarea schimbă:
++ structura, nu comportamentul
+- cerințele
+- limbajul mereu
+= De aceea ai nevoie de teste înainte.
+? Ai urcat o parolă în git. Ce faci întâi?
++ schimbi parola
+- ștergi fișierul și atât
+- nimic
+= Istoricul o păstrează.
+? Ce face integrarea continuă?
++ rulează automat construirea și testele
+- scrie cod
+- șterge ramurile
+= La fiecare schimbare trimisă.
+? De ce vrei cuplaj mic?
++ schimbi o parte fără să strici restul
+- codul devine mai lung
+- ocupă mai puțin disc
+= Modulele știu puțin unul despre altul.
+# Securitate informatică: criptare, hash, atacuri obișnuite
+@cuvinte criptografie, RSA, AES, hash, SHA-256, sare, SQL injection, XSS, HTTPS, semnătură digitală, securitate cibernetică, cum se păstrează parolele
+## Pe scurt
+Securitatea are trei scopuri: datele să rămână secrete, să nu fie schimbate și să fie disponibile. Criptarea ascunde, hash-ul verifică, semnătura arată cine a trimis.
+## Definiții
+Criptare simetrică: aceeași cheie (AES). Asimetrică: cheie publică și cheie privată (RSA).
+Hash: amprentă de lungime fixă, fără drum înapoi.
+Sare: text la întâmplare, adăugat la parolă înainte de hash.
+SQL injection: un utilizator strecoară comenzi în baza de date.
+XSS: un utilizator strecoară cod JavaScript în pagina altora.
+## Formule
+RSA: n = p·q, φ = (p − 1)(q − 1), e·d ≡ 1 mod φ; c = mᵉ mod n; m = c^d mod n
+## Exemplu rezolvat
+RSA de jucărie: p = 3, q = 11, n = 33, φ = 20, e = 3, d = 7 (3·7 = 21). Mesaj m = 4: c = 64 mod 33 = 31. Înapoi: 31⁷ mod 33 = 4.
+Apărare la SQL injection: nu lipești textul utilizatorului în comandă, ci folosești parametri: SELECT * FROM elevi WHERE nume = ?
+HTTPS folosește criptarea asimetrică pentru a stabili o cheie, apoi pe cea simetrică, mai rapidă, pentru date.
+## Greșeli frecvente
+Păstrezi parolele în clar sau cu hash rapid, fără sare; folosește bcrypt, scrypt sau Argon2.
+Inventezi propriul algoritm de criptare.
+Crezi că hash-ul se poate decripta.
+Testezi un sistem fără permisiune; este infracțiune.
+## Întrebări
+? De ce adaugi sare la parole?
++ ca două parole egale să aibă hash diferit
+- ca să fie mai scurte
+- ca să le poți citi
+= Tabelele calculate dinainte nu mai ajută.
+? Cu ce cheie semnezi digital?
++ cu cheia ta privată
+- cu cheia ta publică
+- cu cheia celuilalt
+= Oricine verifică apoi cu cea publică.
+? Cum previi SQL injection?
++ comenzi cu parametri
+- parolă lungă
+- antivirus
+= Textul nu mai este tratat drept comandă.
+? SHA-256 are amprenta de:
++ 256 de biți
+- lungimea fișierului
+- 8 biți
+= Adică 64 de cifre hexazecimale.
+? De ce nu criptează HTTPS tot cu RSA?
++ criptarea asimetrică este lentă
+- RSA este interzis
+- nu se poate
+= Se folosește doar la început.

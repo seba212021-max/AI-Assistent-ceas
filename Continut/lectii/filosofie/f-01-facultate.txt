@@ -1,0 +1,46 @@
+@materie Filosofie
+@clasa Facultate
+@capitol Introducere
+# Argumentul și epistemologia: cum știm că știm
+@cuvinte epistemologie, cunoaștere, opinie adevărată justificată, Gettier, scepticism, raționalism, empirism, inducție problema lui Hume, falsificabilitate, Popper
+## Pe scurt
+Epistemologia întreabă ce este cunoașterea și cum o deosebim de noroc sau părere. Răspunsul clasic: știi ceva dacă este adevărat, îl crezi și ai motive bune. Cazurile lui Gettier arată că nici atât nu ajunge.
+## Definiții
+Justificare: motivele pentru care crezi ceva.
+Empirism: cunoașterea vine din experiență (Locke, Hume). Raționalism: rațiunea are adevăruri proprii (Descartes, Leibniz).
+Falsificabilitate (Popper): o teorie științifică trebuie să poată fi infirmată de o observație posibilă.
+## Formule
+Cunoaștere (varianta clasică) = adevăr + convingere + justificare
+## Exemplu rezolvat
+Caz de tip Gettier: te uiți la un ceas oprit la ora 15:20 și crezi că este 15:20. Din întâmplare, chiar este. Crezi, este adevărat și ai un motiv, dar parcă nu „știi”.
+Problema inducției, la Hume: ai văzut o mie de lebede albe. Nu rezultă logic că toate sunt albe. Popper răspunde: nu confirmăm legi, ci încercăm să le răsturnăm; o lebădă neagră ajunge.
+## Greșeli frecvente
+Crezi că „nefalsificabil” înseamnă „fals”; înseamnă doar că nu este test științific.
+Confunzi scepticismul cu negarea oricărui lucru.
+Prezinți poziția unui filosof fără argumentul lui.
+## Întrebări
+? Ce arată cazurile Gettier?
++ adevăr, convingere și justificare nu ajung
+- nimic nu este adevărat
+- experiența minte mereu
+= Adevărul poate fi atins din noroc.
+? Pentru Popper, o teorie științifică trebuie să fie:
++ falsificabilă
+- dovedită definitiv
+- veche
+= Să riște să fie infirmată.
+? Cine pune problema inducției?
++ Hume
+- Platon
+- Sartre
+= Trecutul nu garantează logic viitorul.
+? Empirismul spune că sursa cunoașterii este:
++ experiența
+- revelația
+- rațiunea pură
+= Locke: mintea este la început o foaie albă.
+? „Mâine va ploua sau nu va ploua” este:
++ nefalsificabil
+- o lege științifică
+- fals
+= Nu exclude nimic.

@@ -1,0 +1,226 @@
+@materie Informatică
+@clasa IX
+@capitol Mate-info: Python, exerciții de bază
+# Cifrele unui număr: toate exercițiile clasice
+@cuvinte cifrele unui număr, suma cifrelor, oglindit, palindrom, cifra maximă, câte cifre are, ultima cifră, prelucrarea cifrelor, python, n % 10, n // 10
+## Pe scurt
+Ultima cifră este n % 10. Dacă faci n // 10, o tai. Repeți cât timp n nu este 0 și ai trecut prin toate cifrele, de la dreapta la stânga.
+## Definiții
+Oglindit: numărul citit invers: 123 → 321.
+Palindrom: egal cu oglinditul lui: 1221.
+Cifră de control: suma cifrelor repetată până rămâne o singură cifră.
+## Formule
+c = n % 10; n = n // 10
+oglindit = oglindit · 10 + c
+cifra de control a lui n > 0: 1 + (n − 1) % 9
+## Exemplu rezolvat
+n = 4752
+x = n
+suma = 0
+inv = 0
+maxim = 0
+while x > 0:
+    c = x % 10
+    suma += c
+    inv = inv * 10 + c
+    maxim = max(maxim, c)
+    x //= 10
+print(suma, inv, maxim, n == inv)
+Afișează 18 2574 7 False.
+## Greșeli frecvente
+Strici numărul inițial și nu îl mai ai la comparație; lucrează pe o copie.
+Folosești / în loc de //; apar zecimale.
+Uiți cazul n = 0, care are o cifră, deși bucla nu se execută.
+## Întrebări
+? Ce rămâne din 583 după n //= 10?
++ 58
+- 83
+- 3
+= Se taie ultima cifră.
+? 583 % 10 este:
++ 3
+- 5
+- 58
+= Restul la 10.
+? Oglinditul lui 120 este, ca număr:
++ 21
+- 021
+- 120
+= Zeroul din față dispare.
+? Cifra de control a lui 987 este:
++ 6
+- 24
+- 9
+= 24, apoi 2 + 4.
+? Cât face bucla pentru un număr cu k cifre?
++ k pași
+- k² pași
+- 10 pași
+= Câte un pas pe cifră.
+# Divizori, numere prime și cmmdc
+@cuvinte divizori, număr prim, cmmdc, algoritmul lui Euclid, ciurul lui Eratostene, descompunere în factori primi, cmmmc, python, test de primalitate
+## Pe scurt
+Nu trebuie să încerci toți divizorii până la n. Este destul până la radical din n. Pentru cmmdc, algoritmul lui Euclid este foarte rapid.
+## Definiții
+Număr prim: exact doi divizori, 1 și el însuși.
+cmmdc: cel mai mare divizor comun. cmmmc: cel mai mic multiplu comun.
+Ciurul lui Eratostene: tai multiplii fiecărui număr prim.
+## Formule
+cmmdc(a, b) = cmmdc(b, a % b), până când b = 0
+cmmmc = a·b / cmmdc
+Divizorii vin în perechi: d și n/d
+## Exemplu rezolvat
+def prim(n):
+    if n < 2:
+        return False
+    d = 2
+    while d * d <= n:
+        if n % d == 0:
+            return False
+        d += 1
+    return True
+
+def cmmdc(a, b):
+    while b:
+        a, b = b, a % b
+    return a
+
+print(prim(97), prim(91), cmmdc(84, 30), 84 * 30 // cmmdc(84, 30))
+Afișează True False 6 420. (91 = 7 · 13)
+## Greșeli frecvente
+Spui că 1 este prim.
+Scrii d * d < n și 49 iese prim.
+Ciurul pentru un singur număr; este util când ai nevoie de multe numere prime.
+## Întrebări
+? Până unde cauți divizori pentru 101?
++ până la 10
+- până la 101
+- până la 50
+= 11·11 > 101.
+? cmmdc(48, 18) este:
++ 6
+- 2
+- 9
+= 48 % 18 = 12, 18 % 12 = 6, 12 % 6 = 0.
+? Este 1 prim?
++ nu
+- da
+- uneori
+= Are un singur divizor.
+? cmmmc(4, 6) este:
++ 12
+- 24
+- 2
+= 24/2.
+? Ce folosești pentru toate numerele prime până la un milion?
++ ciurul lui Eratostene
+- testul pentru fiecare, până la n
+- cmmdc
+= Este mult mai rapid.
+# Șiruri de caractere în Python: probleme clasice
+@cuvinte string python, șiruri de caractere, vocale, split, join, inversare text, frecvența literelor, cifrul lui Cezar, slicing, parolă, numără cuvinte
+## Pe scurt
+Un text este un șir de caractere numerotate de la 0. Îl poți parcurge, tăia, inversa și despărți în cuvinte. Nu îl poți schimba pe loc; construiești altul.
+## Definiții
+Slicing: s[a:b] ia caracterele de la a până la b − 1.
+split: desparte în cuvinte. join: le lipește.
+Imutabil: nu se poate modifica direct.
+## Formule
+s[::-1] inversează; s.lower() litere mici; s.count("a"); ord("a") = 97; chr(97) = "a"
+## Exemplu rezolvat
+s = "Ana are mere"
+print(len(s.split()), s[::-1], sum(c in "aeiou" for c in s.lower()))
+
+def cezar(text, k):
+    r = ""
+    for c in text:
+        if "a" <= c <= "z":
+            r += chr((ord(c) - 97 + k) % 26 + 97)
+        else:
+            r += c
+    return r
+
+print(cezar("zebra", 3), cezar(cezar("zebra", 3), -3))
+Afișează 3 erem era anA 6, apoi cheud zebra.
+## Greșeli frecvente
+Scrii s[0] = "B"; dă eroare, textul nu se schimbă.
+Uiți că s[1:3] nu include poziția 3.
+Compari „Ana” cu „ana” fără lower().
+## Întrebări
+? "programare"[0:4] este:
++ prog
+- progr
+- rogr
+= Pozițiile 0, 1, 2, 3.
+? Ce face "a b c".split()?
++ dă lista cu trei texte
+- șterge spațiile și lipește
+- dă numărul 3
+= ["a", "b", "c"].
+? Cum verifici dacă s este palindrom?
++ s == s[::-1]
+- s == s.lower()
+- len(s) == 0
+= Comparat cu inversul.
+? De ce se folosește % 26 la cifrul lui Cezar?
++ ca după z să urmeze a
+- ca să fie mai rapid
+- pentru majuscule
+= Alfabetul este circular.
+? "-".join(["a", "b"]) este:
++ a-b
+- -ab
+- ab-
+= Cratima vine între elemente.
+# Matrice în Python: diagonale, sume, transpusă
+@cuvinte matrice python, listă de liste, diagonala principală, diagonala secundară, transpusă, suma pe linii, parcurgere matrice, for în for, tablou bidimensional
+## Pe scurt
+O matrice este o listă de linii. Primul indice este linia, al doilea este coloana. Cele mai multe exerciții înseamnă două bucle una în alta sau o regulă pentru indici.
+## Definiții
+Diagonala principală: i = j. Diagonala secundară: i + j = n − 1.
+Transpusă: liniile devin coloane.
+## Formule
+a[i][j]: linia i, coloana j
+deasupra diagonalei principale: i < j; sub ea: i > j
+a = [[0] * m for _ in range(n)]
+## Exemplu rezolvat
+a = [[1, 2, 3],
+     [4, 5, 6],
+     [7, 8, 9]]
+n = len(a)
+dp = sum(a[i][i] for i in range(n))
+ds = sum(a[i][n - 1 - i] for i in range(n))
+sus = sum(a[i][j] for i in range(n) for j in range(n) if i < j)
+t = [[a[j][i] for j in range(n)] for i in range(n)]
+print(dp, ds, sus, t[0], [sum(l) for l in a])
+Afișează 15 15 11 [1, 4, 7] [6, 15, 24].
+## Greșeli frecvente
+Scrii [[0] * m] * n: toate liniile sunt aceeași listă și se schimbă împreună.
+Inversezi linia cu coloana la matrice care nu sunt pătratice.
+Numeri de două ori elementul din centru când aduni cele două diagonale.
+## Întrebări
+? Pe diagonala secundară, pentru n = 4:
++ i + j = 3
+- i = j
+- i + j = 4
+= n − 1.
+? a[2][0] este:
++ linia 2, coloana 0
+- linia 0, coloana 2
+- suma lor
+= Numerotate de la 0.
+? i > j înseamnă elementele:
++ de sub diagonala principală
+- de deasupra
+- de pe diagonală
+= Linia este mai jos.
+? Transpusa unei matrice 2 × 5 este:
++ 5 × 2
+- 2 × 5
+- 5 × 5
+= Liniile devin coloane.
+? Câte elemente are o matrice 4 × 6?
++ 24
+- 10
+- 20
+= 4·6.
