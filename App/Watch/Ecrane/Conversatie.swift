@@ -50,7 +50,7 @@ struct RandSchimb: View {
                     ForEach(s.pasi, id: \.self) { Text($0).font(.footnote).foregroundStyle(.secondary) }
                 } else {
                     if let f = s.gasite.first?.pasaj.fisa, f.tip == .lege { Text(f.titlu).font(.system(.footnote, design: .rounded, weight: .bold)).foregroundStyle(culoare) }
-                    Text(s.text).font(.body).fixedSize(horizontal: false, vertical: true).contentTransition(.opacity)
+                    Text(s.text).font(.body).fixedSize(horizontal: false, vertical: true).contentTransition(.opacity).opacity(s.fel == .model && !s.gata ? 0.7 : 1)   // cât se scrie, textul AI nu e încă verificat cu sursa
                 }
             }
         }
@@ -67,7 +67,7 @@ struct RandSchimb: View {
         }
     }
     private func eticheta(_ f: FisaDocument) -> String {
-        let cum = f.tip == .lege ? "Exact text" : s.fel == .model ? "Worded by AI from the source" : s.fel == .nesigur ? "Closest text, may not answer" : "Text from the source"
+        let cum = f.tip == .lege ? "Exact text" : s.fel == .model ? s.gata ? "Worded by AI from the source" : "AI is writing, not checked yet" : s.fel == .nesigur ? "Closest text, may not answer" : "Text from the source"
         return [cum, f.sursa.nume, f.data.isEmpty ? "" : "version \(f.data)"].filter { !$0.isEmpty }.joined(separator: " · ")
     }
 

@@ -278,7 +278,7 @@ public enum Text {
         if are(#"\b(?:vremea|meteo|prognoza|ploua|ploaie|ninge|ninsoare|afara|soare|furtuna|temperatura|grade)\b"#), acum || c.contains("meteo") || c.contains("prognoza") { return "Merg fără internet, deci nu am date meteo." }
         if acum, are(#"\b(?:meci\w*|partida|derbi\w*|etapa|finala|cursa|scorul?|castigat|alegerile)\b"#), !are(#"\b(?:am|meu|mea|mei|mele|nostru)\b"#) { return "Merg fără internet, deci nu știu ce se întâmplă acum." }
         if are(#"\b(?:cat costa|ce pret|pretul|cursul|cotatia)\b"#), !are(#"\b(?:meu|mea|mei|mele)\b"#) { return "Merg fără internet, deci nu știu prețurile de acum." }
-        if q.split(separator: " ").count > 8, Calcul.gaseste(#"\b(?!1[5-9]\d\d\b|20\d\d\b)\d+"#, q) != nil, are(#"\b(?:cat|cati|cate|afla|calculeaza)\b"#) { return "Pare o problemă de calcul pe care nu știu să o rezolv. Împarte-o în pași mai scurți." }
+        if q.split(separator: " ").count > 8, Probleme.toateGrupurile(#"\b(?!1[5-9]\d\d\b|20\d\d\b)\d+"#, q).count >= 2, are(#"\b(?:cat|cati|cate|afla|calculeaza)\b"#) { return "Pare o problemă de calcul pe care nu știu să o rezolv. Împarte-o în pași mai scurți." }
         if deMoment(q) || !c.isDisjoint(with: ["am", "meu", "mea", "mei", "mele"]) && acum { return "Nu știu lucruri despre tine sau despre ce faci." }
         if acum { return "Merg fără internet, deci nu știu ce se întâmplă acum." }
         return nil

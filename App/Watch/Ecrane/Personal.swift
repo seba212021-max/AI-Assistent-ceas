@@ -35,14 +35,16 @@ private struct DetaliuIstoric: View {
 struct Favorite: View {
     @Environment(Model.self) private var model
     @State private var l: [Utilizator.Favorit] = []
+    @State private var lipsa: String?
     var body: some View {
         List {
             if l.isEmpty { Text("Tap the star in a lesson to keep it here.").font(.footnote).foregroundStyle(.secondary) }
             ForEach(l) { f in
                 let t = Materie.pentru(f.materie)
-                Button { Task { if let x = await model.biblioteca.fisa(f.cheie) { model.drum.append(x) } } } label: { Rand(titlu: f.titlu, detaliu: Interfata.materie(f.materie), simbol: t.simbol, culoare: t.culoare) }
+                Button { Task { if let x = await model.biblioteca.fisa(f.cheie) { model.drum.append(x) } else { lipsa = f.titlu } } } label: { Rand(titlu: f.titlu, detaliu: Interfata.materie(f.materie), simbol: t.simbol, culoare: t.culoare) }
             }.onDelete { for i in $0 { model.salveaza { _ = try model.utilizator.comutaFavorit(cheie: l[i].cheie, titlu: "", materie: "") } }; ia() }
         }.navigationTitle("Favorites").onAppear(perform: ia)
+        .alert("Not on this watch", isPresented: Binding(get: { lipsa != nil }, set: { if !$0 { lipsa = nil } })) { Button("OK") { lipsa = nil } } message: { Text("“\(lipsa ?? "")” is part of a download that was removed. Get it again from Downloads.") }
     }
     private func ia() { l = (try? model.utilizator.favorite()) ?? [] }
 }

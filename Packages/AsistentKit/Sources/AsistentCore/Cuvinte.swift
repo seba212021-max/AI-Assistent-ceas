@@ -337,7 +337,7 @@ extension Probleme {
     }
     /// Mai multe cheltuieli, atât: „câți bani se duc pe lună?”
     static func cheltuieli(_ p: Problema) -> R? {
-        guard p.toate("procent").isEmpty, p.are(#"\b(?:cat|cati bani|cat imi)\b[^.?]*\b(?:se duc|in total|total|la un loc|cheltui\w*|platesc|costa|am dat|dau|strang|am strans|am)\b[^.?]*\W*$"#), !p.are(#"raman|rest|imi trebuie|impart|fiecare|castig|salari|economis|diferenta|mai mult|mai putin|\bpe (?:zi|ora|bucata|kg)|\d ?(?:kg|litri|buc|bilet)|\brate\b|\ba \d|\bla \d|\bcate \d"#) else { return nil }
+        guard p.toate("procent").isEmpty, p.are(#"\b(?:cat|cati bani|cat imi)\b[^.?]*\b(?:se duc|in total|total|la un loc|cheltui\w*|platesc|costa|am dat|dau|strang|am strans|am)\b[^.?]*\W*$"#), !p.are(#"raman|rest|imi trebuie|impart|fiecare|castig|salari|economis|diferenta|gratis|oferta|la pret|cadou|\bunul (?:costa|e)|\buna (?:costa|e)|\b\d+ (?:de )?(?!lei|bani|euro|ron|si\b|iar\b|pe\b|apoi|plus|in\b|la\b|dolari|cat\b)[a-z]{3,}|mai mult|mai putin|\bpe (?:zi|ora|bucata|kg)|\d ?(?:kg|litri|buc|bilet)|\brate\b|\ba \d|\bla \d|\bcate \d"#) else { return nil }
         let v = p.m; guard v.count >= 2, v.contains(where: { $0.fel == "bani" }), v.allSatisfy({ $0.fel == "bani" || $0.fel.isEmpty }), Set(p.toate("bani").map(\.simbol)).count == 1 else { return nil }
         let t = v.reduce(0) { $0 + $1.n }, u = p.una("bani")!.simbol; return R(rezultat: bani(t, u), pasi: [v.map { s($0.n) }.joined(separator: " + ") + " = \(bani(t, u))"])
     }
@@ -530,7 +530,7 @@ extension Probleme {
         let q = toateGrupurile(#"\b(\#(NL)) (?:de )?(?:persoane|portii|oameni|insi|invitati|musafiri|briose|clatite|porti[ie]|prajituri)|\bpentru (\#(N))\b(?! ?(?:g|ml|l|kg|lei))|\bsuntem (\#(NL))\b"#, p.t).map { nl($0[1] + $0[2] + $0[3]) }
         guard q.count == 2, q[0] > 0, q[0] != q[1], p.toate("bani").isEmpty else { return nil }
         let i = toateGrupurile(#"(\#(N)) ?(g|grame|ml|kg|l|litri|linguri|lingurite|cani|oua|plicuri)\b(?: (?:de )?([a-z]+))?"#, p.t).filter { nr($0[1]) > 0 }; guard !i.isEmpty else { return nil }
-        let k = q[1] / q[0]; let l = i.map { g in "\(s(nr(g[1]) * k)) \(g[2] == "grame" ? "g" : g[2])\(["si", "pentru", "la", "cate", "cat", ""].contains(g[3]) ? "" : " " + g[3])" }
+        let k = q[1] / q[0], scrise = p.brut.split(whereSeparator: { !$0.isLetter }).map(String.init); let l = i.map { g in "\(s(nr(g[1]) * k)) \(g[2] == "grame" ? "g" : g[2])\(i.count == 1 || ["si", "pentru", "la", "cate", "cat", ""].contains(g[3]) ? "" : " " + (scrise.first { Text.faraDiacritice($0).lowercased() == g[3] } ?? g[3]))" }
         return R(rezultat: l.joined(separator: ", "), pasi: ["De \(s(k)) ori rețeta: \(s(q[1])) / \(s(q[0]))"] + i.map { "\(s(nr($0[1]))) · \(s(k)) = \(s(nr($0[1]) * k)) \($0[2])" })
     }
     static func kilometriMile(_ p: Problema) -> R? {

@@ -29,7 +29,7 @@ enum Liceu {
         guard q.count < 400, q.contains(where: \.isNumber) || Text.faraDiacritice(q).lowercased().range(of: #"poligon|triunghi|patrulater|gon\b|numere consecutive|ieri|alaltaieri|poimaine|jumatat|jumate|treim|\bzar|\bmonede?\b|presiunea|cuvant|electron|cifre|atomi|kilowat|an bisect|intr-un an|are un an|masa molar|procentul de"#, options: .regularExpression) != nil else { return nil }
         var t = q; for (i, c) in "⁰¹²³⁴⁵⁶⁷⁸⁹".enumerated() { t = t.replacingOccurrences(of: String(c), with: "^\(i)") }; t = t.replacingOccurrences(of: #"(\^\d+)\^(\d)"#, with: "$1$2", options: .regularExpression)
         let x = Text1(t)
-        for f in [algebra3, geometrie3, liceu3, fizica3, functii2, numarare, algebra, numere, functii, geometrie2, geometrie, probabilitati, fizica2, fizica, chimie2, chimie, cuvinte, cuvinte2] { if let r = f(x) { return r } }
+        for f in [capcane, algebra3, geometrie3, liceu3, fizica3, functii2, numarare, algebra, numere, functii, geometrie2, geometrie, probabilitati, fizica2, fizica, chimie2, chimie, cuvinte, cuvinte2] { if let r = f(x) { return r } }
         return nil
     }
 
@@ -392,14 +392,14 @@ enum Liceu {
             if let k { let azi = i - D[g[1]]!; return R(rezultat: Probleme.saptamanaRo[((azi + k) % 7 + 7) % 7].capitalized, pasi: ["Azi este \(Probleme.saptamanaRo[(azi % 7 + 7) % 7]); se numără de azi: \(sp)."]) }
         }
         // ceasul care bate orele
-        if x.are(#"\bbat"#), x.are("ora exacta|orele|fiecare ora"), x.are(#"de cate ori|cate batai"#), x.are(#"1 la 12|\bzi\b|24"#) { return R(rezultat: "156 de bătăi", pasi: ["De la 1 la 12: 12 · 13 / 2 = 78", "De două ori pe zi: 2 · 78"]) }
+        if x.are(#"\bbat"#), x.are("ora exacta|orele|fiecare ora"), x.are(#"de cate ori|cate batai"#), x.are(#"1 la 12|\bzi\b|24"#), x.are("ceas|pendul|orologi|clopot"), !x.are("inima|pulsul") { return R(rezultat: "156 de bătăi", pasi: ["De la 1 la 12: 12 · 13 / 2 = 78", "De două ori pe zi: 2 · 78"]) }
         return nil
     }
 
     // MARK: Poarta
 
     static let UNIT: [(String, String)] = [("viteză", #"km/h|m/s(?!²)"#), ("timp", #"\b(?:h|min|s|ore|ora|oră|minute|minut|secunde|zile|zi|ani|an|luni|lună|săptămâni|săptămână)\b|\d:\d\d"#), ("lungime", #"\d ?(?:km|m|cm|mm|dm)\b(?!/|²|³)"#), ("arie", "m²|hectar|\\bha\\b"), ("volum", #"m³|\d ?(?:l|ml)\b"#), ("masă", #"\d ?(?:kg|g|mg|t|tone)\b(?!/|·)"#), ("energie", #"\d ?(?:J|kJ|eV|kWh|cal|kcal)\b"#), ("putere", #"\d ?(?:W|kW|CP)\b"#), ("frecvență", #"Hz\b"#), ("tensiune", #"\d ?(?:V|kV)\b"#), ("rezistență", "Ω"), ("accelerație", "m/s²"), ("forță", #"\d ?(?:N|kN)\b"#), ("bani", #"\blei\b|€|\$"#), ("temperatură", #"°C|°F|\d ?K\b"#), ("procent", "%"), ("curent", #"\d ?(?:A|mA)\b"#), ("sarcină", #"\d ?(?:C|µC|μC)\b"#)]
-    static let CERUT: [(String, String)] = [("viteză", #"\b(?:ce|cu ce|care (?:e|este)|afla|calculeaza) viteza\b|\bviteza (?:medie|vantului|raului|apei)\b"#), ("timp", #"\b(?:in cat timp|cat timp|cat dureaza|cate (?:ore|minute|zile|secunde|saptamani|luni)|in cate (?:ore|zile|minute))\b"#), ("lungime", #"\b(?:la ce|ce) distanta\b|\bcati (?:km|kilometri|metri)\b(?! ?(?:patrati|cubi|\^|/))"#), ("volum", #"\b(?:ce|care (?:e|este)) volum\w*|\bvolumul (?:lui|ei|sau)\b|\bcati litri\b"#), ("masă", #"\bce masa\b|\bcate (?:grame|kg|kilograme)\b|\bcat cantareste\b"#), ("energie", #"\bce energie\b"#), ("putere", #"\bce putere\b"#), ("frecvență", #"\bce frecventa\b"#), ("tensiune", #"\bce tensiune\b"#), ("rezistență", #"\bce rezistenta\b"#), ("accelerație", #"\bce acceleratie\b"#), ("forță", #"\bce forta\b"#), ("temperatură", #"\bce temperatura\b"#), ("curent", #"\bce (?:curent|intensitate)\b"#), ("sarcină", #"\bce sarcina\b"#), ("procent", #"\bce procent\b|\bcat la suta\b|\bcate procente\b"#), ("bani", #"\bcat (?:costa|platesc|plateste|economis\w*)\b|\bcati (?:lei|bani|euro)\b"#)]
+    static let CERUT: [(String, String)] = [("viteză", #"\b(?:ce|cu ce|care (?:e|este)|afla|calculeaza) viteza\b|\bviteza (?:medie|vantului|raului|apei)\b"#), ("timp", #"\b(?:in cat timp|cat timp|cat dureaza|cate (?:ore|minute|zile|secunde|saptamani|luni)|in cate (?:ore|zile|minute))\b"#), ("lungime", #"\b(?:la ce|ce) distanta\b|\bcati (?:km|kilometri|metri)\b(?! ?(?:patrati|cubi|\^|/))"#), ("volum", #"\b(?:ce|care (?:e|este)) volum\w*|\bvolumul (?:lui|ei|sau)\b|\bcati litri\b"#), ("masă", #"\bce masa\b|\bcate (?:grame|kg|kilograme)\b|\bcat cantareste\b"#), ("energie", #"\bce energie\b|\blucrul? mecanic\b(?! (?:de|face))|\bcata energie\b"#), ("putere", #"\bce putere\b"#), ("frecvență", #"\bce frecventa\b"#), ("tensiune", #"\bce tensiune\b"#), ("rezistență", #"\bce rezistenta\b"#), ("accelerație", #"\bce acceleratie\b"#), ("forță", #"\bce forta\b"#), ("temperatură", #"\bce temperatura\b"#), ("curent", #"\bce (?:curent|intensitate)\b"#), ("sarcină", #"\bce sarcina\b"#), ("procent", #"\bce procent\b|\bcat la suta\b|\bcate procente\b"#), ("bani", #"\bcat (?:costa|platesc|plateste|economis\w*)\b|\bcati (?:lei|bani|euro)\b"#)]
     /// Rezultatul e de alt fel decât ce s-a cerut („ce viteză?” → „36 km”) sau sare peste o condiție scrisă („invers proporțional”, „renunț la una”).
     static func nepotrivit(_ q: String, _ r: R) -> Bool {
         let t = Text.faraDiacritice(q).lowercased(); func are(_ m: String, _ s: String? = nil) -> Bool { (s ?? t).range(of: m, options: .regularExpression) != nil }
@@ -408,10 +408,11 @@ enum Liceu {
         if !cerut.isEmpty, !dat.isEmpty, Set(cerut).isDisjoint(with: dat), rez.count < 60, !(dat == ["masă"] && cerut.contains("volum")) { return true }
         // „câte cubulețe încap?”: un număr de lucruri nu are unitate de măsură
         if let g = Calcul.gaseste(#"\bcat[ei] ([a-z]{4,})"#, t), !["ore", "minute", "zile", "secunde", "saptamani", "luni", "grame", "kilograme", "kilometri", "metri", "litri", "calorii", "procente", "grade", "euro", "bani", "dolari", "centimetri", "secole", "tone", "hectare", "kilowati", "pastile", "tablete", "cutii", "decenii"].contains(g[1]), Probleme.dupaNume[g[1]] == nil, are(#"^\W*≈? ?\d[\d .,]* ?(?:l|ml|kg|g|km|m|cm|m²|m³|lei|J|W|km/h|m/s)$"#, rez) { return true }
+        if nuCereNumar(t) || conditieSarita(t, pasi) { return true }
         if are(#"invers(?:e)? proportional"#), !are("invers|1/|/x", pasi) { return true }
         if are(#"\b(?:pretul (?:initial|de dinainte|vechi)|cat costa inainte|pret(?:ul)? (?:avea|era)|era pretul)\b"#), are("reduc|ieftin|scump|major"), !are("/|inainte|initial|100%", Text.faraDiacritice(pasi).lowercased()) { return true }
         if are(#"\brenunt"#), are("economis"), !are("(?i)renun|pe zi: |/", Text.faraDiacritice(pasi)) { return true }
-        if are(#"\b(?:ceilalti|celelalte)\b"#), are("(?:unul|una) (?:da|plateste|pune)"), !are("[−-]", pasi) { return true }
+        if are(#"\b(?:ceilalti|celelalte)\b"#), are("(?:unul|una) (?:da|plateste|pune)"), !are("[−-]|o parte", pasi) { return true }
         if are("frecare"), are("acceleratie"), !are("[−-]|μ|frec", pasi) { return true }
         // o schimbare în doi timpi („apoi se ieftinește”) cere cel puțin doi pași
         if Probleme.toateGrupurile(#"\d ?(?:%|la suta)"#, t).count >= 2, are(#"\b(?:apoi|dupa aceea|ulterior|pe urma)\b"#), r.pasi.count < 2, !are("·.*·", pasi) { return true }

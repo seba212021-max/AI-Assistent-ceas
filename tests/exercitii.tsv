@@ -147,7 +147,7 @@ Merg 8 km în 1h 40min. Ce viteză medie am?	4,8 km/h
 Conduc 2 ore cu 90 km/h și 1 oră cu 60 km/h. Ce viteză medie am?	80 km/h
 Filmul începe la 19:45 și ține 128 de minute. La ce oră se termină?	La 21:53
 Mă culc la 23:15 și mă trezesc la 6:40. Cât dorm?	7 h 25 min
-Rețeta e pentru 4 persoane și cere 300 g făină. Cât îmi trebuie pentru 10?	750 g faina
+Rețeta e pentru 4 persoane și cere 300 g făină. Cât îmi trebuie pentru 10?	750 g
 Un pachet de 6 beri e 27 lei, iar una singură 5 lei. Cât economisesc la pachet?	3 lei
 500 g cașcaval costă 24 lei, 800 g costă 36 lei. Care e mai ieftin?	Mai ieftin: 800 g la 36 lei
 Am note 7, 9, 8, 10. Ce medie am?	8,5
@@ -371,3 +371,175 @@ Am 3/4 dintr-o pizza și mănânc jumătate din ea. Cât rămâne?	3/8
 Un tren are 12 vagoane cu câte 64 de locuri. Câte locuri are?	768
 Un litru de motorină costă 7,2 lei. Cât costă plinul de 45 l?	324 lei
 O pizza cu diametrul de 32 cm costă 35 lei, una de 40 cm costă 50 lei. Care e mai avantajoasă?	Cea de 40 cm e mai avantajoasă
+Un robinet umple o cadă în 12 minute, iar scurgerea o golește în 20 de minute. Dacă uit scurgerea deschisă, în cât timp se umple cada?	30 minute
+Trei prieteni împart un taxi de 48 de lei, dar unul plătește dublu față de ceilalți. Cât plătește el?	24 lei
+La benzinărie am pus 32 de litri și am plătit 233,60 lei. Cât costă litrul?	7,30 lei/l
+Am 12 bile roșii și 8 albastre. Extrag una. Ce probabilitate e să nu fie roșie?	2/5 ≈ 40%
+Dintr-o clasă cu 28 de elevi, 3/7 sunt fete. Câți băieți sunt?	16
+Un telefon de 1500 lei scade cu 20%, apoi crește cu 20%. Cât costă?	1440 lei
+Un tren pleacă la 22:40 și face 3 ore și 35 de minute. La ce oră ajunge?	La 2:15, a doua zi
+Cât e 3/4 din 2/3?	1⁄2 = 0,5
+Un dreptunghi are perimetrul 30 cm și lungimea dublul lățimii. Ce arie are?	50 cm²
+Am mers 40 km cu 80 km/h și 40 km cu 40 km/h. Ce viteză medie am avut?	53,333 km/h
+Suma a trei numere consecutive este 72. Care sunt?	23, 24, 25
+Un corp de 500 g cade de la 20 m. Ce energie cinetică are la sol? g = 10	100 J
+Două rezistențe de 6 Ω și 3 Ω sunt legate în paralel la 12 V. Ce curent total trece?	I = 6 A
+Rezolvă |x - 3| = 5	x₁ = −2, x₂ = 8
+Rezolvă inecuația 2x - 7 < 5	x ∈ (−∞; 6)
+Câte numere de trei cifre distincte se pot forma cu cifrele 1, 2, 3, 4, 5?	60
+Derivata lui x·ln x	ln(x) + 1
+Integrala din 3x² de la 1 la 2	7
+Limita când x tinde la infinit din (3x²+1)/(x²-5)	3
+Determinantul matricei (3,1;2,4)	10
+Ce pH are o soluție cu [H+] = 0,001 M?	pH = 3
+Am cumpărat 3 kg de mere cu 4,50 lei kilogramul și 2 kg de pere cu 7 lei kilogramul. Ce rest primesc din 50 de lei?	22,50 lei
+Salariul meu de 4000 de lei crește cu 7,5%. Cât voi avea?	4300 lei
+Dacă 5 muncitori termină în 12 zile, în câte zile termină 6 muncitori?	10 zile
+Un abonament de 45 de lei pe lună are primele 2 luni gratuite. Cât plătesc într-un an?	450 lei
+Un tricou are preț redus cu 30% și costă acum 49 de lei. Cât era înainte?	70 lei
+Convertește 2,5 ore în minute	150 min
+Cât fac 5 feet în centimetri?	152,4 cm
+Temperatura e 77 °F. Câte grade Celsius sunt?	25 °C
+Un pătrat are diagonala 8 cm. Ce arie are?	32
+Un cilindru are raza 3 cm și înălțimea 10 cm. Ce volum are?	90π cm³ ≈ 282,74 cm³
+Care e panta dreptei care trece prin (1,2) și (4,11)?	m = 3
+Care e distanța dintre (1,1) și (4,5)?	5
+Numărul 84 descompus în factori primi	2² · 3 · 7
+Cel mai mare divizor comun al lui 48 și 180	12
+Log în baza 2 din 32	5
+Suma primelor 20 de numere naturale nenule	210
+Al 10-lea termen al progresiei 3, 7, 11	39
+Un acvariu de 60 cm x 30 cm x 40 cm câți litri are?	72 l
+Am 7 perechi de șosete și 5 tricouri. Câte combinații pot face?	35
+Într-o urnă sunt 5 bile albe și 3 negre. Extrag două fără întoarcere. Ce probabilitate e să fie ambele albe?	5⁄14 ≈ 35,71%
+O mașină frânează de la 72 km/h la 0 în 4 s. Ce accelerație are?	a = −5 m/s²
+Ce forță trebuie ca să dau unui corp de 3 kg accelerația 4 m/s²?	F = 12 N
+Un unghi are 35°. Cât are suplementul lui?	145°
+Un triunghi are unghiurile 40° și 75°. Cât are al treilea?	65°
+Am economisit 15 lei pe zi timp de 3 săptămâni. Cât am strâns?	315 lei
+Factura la gaz e 180 de lei și o plătesc cu o întârziere de 10 zile, penalizare 0,1% pe zi. Cât plătesc?	181,80 lei
+Bate ceasul de fiecare dată când trece ora. Câte ore sunt în 3 zile?	72 de ore
+Un produs costă 80 lei fără TVA. Cât costă cu TVA de 21%?	96,80 lei cu TVA
+Din 40 de întrebări am greșit 6. Ce procent am făcut corect?	85%
+Trei caiete și două pixuri costă 23 de lei, iar un caiet costă 5 lei. Cât costă un pix?	4 lei
+Am 5 ani mai mult decât sora mea, iar împreună avem 31. Câți ani am?	18 ani
+Cât e 2 la puterea 10 minus 24?	1000
+Un bilet de tren costă 60 de lei, elevii au reducere 50%. Cât plătesc 2 adulți și un elev?	150 lei
+La o oră de sport ard 400 de kcal. Câte ore trebuie ca să ard 1000 de kcal?	2,5 ore
+Ce rază are cercul cu aria 49π?	2401π ≈ 7542,96
+Rezolvă sistemul x + y = 10, x - y = 4	x = 7, y = 3
+Un lot de 200 de becuri are 3% defecte. Câte sunt bune?	194
+O pompă umple un butoi în 8 minute și alta îl golește în 24 de minute. Pornite împreună, în cât timp se umple butoiul?	12 minute
+Patru colegi împart 90 de lei, iar unul dă triplu. Cât dă fiecare dintre ceilalți?	15 lei
+Am plătit 91 de lei pentru 14 kg de cartofi. Cât costă kilogramul?	6,50 lei/kg
+Într-un sac sunt 6 jetoane verzi, 9 negre și 5 albe. Scot un jeton. Ce șansă am să nu fie verde?	7/10 ≈ 70%
+2/5 din cei 35 de elevi sunt băieți. Câte fete sunt în clasă?	21
+Un teren dreptunghiular are perimetrul 48 m și lungimea de trei ori mai mare decât lățimea. Ce arie are?	108 m²
+Cât este 7 inch în cm?	17,78 cm
+Care e complementul unghiului de 28°?	62°
+Două unghiuri ale unui triunghi au 90° și 34°. Cât are al treilea unghi?	56°
+Câte minute sunt în 2 zile?	2880 de minute
+Fratele meu e cu 4 ani mai mare decât mine, iar împreună avem 30 de ani. Câți ani am?	13 ani
+Biletul la muzeu e 40 de lei, iar elevii au 75% reducere. Cât plătesc 2 adulți și 3 elevi?	110 lei
+Într-o oră citesc 30 de pagini. Câte ore îmi trebuie pentru 210 pagini?	7 ore
+Un scuter frânează de la 54 km/h la 18 km/h în 5 s. Ce accelerație are?	a = −2 m/s²
+O factură de 250 de lei are penalizare 0,2% pe zi. Cât plătesc după 15 zile de întârziere?	257,50 lei
+Un pachet de 6 sticle costă 21 de lei. Cât costă o sticlă?	3,50 lei
+O cameră are 4 m pe 5 m. Câte plăci de 50 cm pe 50 cm îmi trebuie?	80 de plăci
+Vopseaua acoperă 10 m² pe litru. Câți litri îmi trebuie pentru 65 m²?	6,5 l
+Un film începe la 20:15 și durează 128 de minute. Când se termină?	La 22:23
+Am dormit de la 23:20 la 6:45. Cât am dormit?	7 h 25 min
+Câte zile sunt între 10 martie și 2 aprilie?	23 de zile
+Un kilogram de brânză costă 32 de lei. Cât costă 350 g?	11,20 lei
+Prețul a scăzut de la 80 la 68 de lei. Cu ce procent?	15% scădere
+Din 250 g de cafea folosesc 15 g pe zi. Câte zile îmi ajunge?	16,7 zile
+Rata lunară e 640 de lei timp de 5 ani. Cât plătesc în total?	38400 lei
+Cât face 1/2 + 1/3 - 1/6?	2/3 ≈ 0,666667
+Rezolvă x² + 2x - 15 = 0	x₁ = −5, x₂ = 3
+Rezolvă 3(x - 2) = 2x + 5	x = 11
+Ce valoare are f(-2) dacă f(x) = x³ - 2x + 1?	−3
+Derivata funcției sin(2x)	2cos(2x)
+Primitiva lui 1/x	ln(|x|) + C
+Combinări de 8 luate câte 3	56
+Suma primilor 10 termeni ai progresiei aritmetice 2, 5, 8	155
+Care e modulul numărului complex 3 + 4i?	5
+Calculează (2 + i)(3 - i)	7 + i
+Un corp cu masa 2 kg e ridicat la 15 m. Ce energie potențială are? g = 10	300 J
+O piatră cade liber 3 secunde. Ce distanță parcurge? g = 10	h = 45 m, v = 30 m/s
+Ce putere are un aparat de 230 V prin care trec 4 A?	920 W
+Un ceainic de 2000 W merge 6 minute. Câtă energie consumă în kWh?	0,2 kWh
+Ce rezistență echivalentă au 4 Ω și 12 Ω în paralel?	3 Ω
+Câte grame de NaCl sunt în 0,5 moli?	29,25 g
+Ce concentrație are soluția cu 25 g sare și 100 g apă?	20%
+Ce volum ocupă 2 moli de gaz în condiții normale?	≈ 44,8 l
+Un tren de 200 m trece printr-un tunel de 400 m cu 72 km/h. Cât durează?	30 s
+Doi bicicliști pleacă unul spre altul de la 60 km, cu 12 și 18 km/h. Când se întâlnesc?	2 h
+Un triunghi dreptunghic are catetele 9 și 12. Cât e ipotenuza?	15
+Ce arie are un triunghi echilateral cu latura 6?	9√3 ≈ 15,588
+Aria laterală a unui con cu raza 3 și generatoarea 5	15π ≈ 47,124
+Câte diagonale are un octogon?	20 diagonale
+Arunc două monede. Ce probabilitate e să iasă două steme?	1/4 ≈ 25%
+Arunc un zar. Ce șanse sunt să iasă un număr mai mare ca 4?	1/3 ≈ 33,33%
+TVA-ul dintr-un preț de 121 lei cu TVA 21% inclus	TVA 21 lei
+Dobânda la 5000 de lei cu 6% pe an, după 8 luni	5200 lei
+Scriu 0,00042 în notație științifică	4,2 · 10⁻⁴
+Cât e 101101 din baza 2 în baza 10?	45
+Mediana numerelor 7, 3, 9, 5, 1	5
+Un bilet are 20% reducere sau 15 lei reducere. Biletul costă 60 de lei. Ce ofertă e mai bună?	Reducerea de 15 lei: plătești 45 lei
+Scurgerea golește bazinul în 15 ore, iar robinetul îl umple în 10 ore. Dacă amândouă sunt deschise, în cât timp se umple?	30 h
+Un litru de ulei costă 9 lei. Cât costă 250 ml?	2,25 lei
+Un metru de stofă costă 48 lei. Cât costă 75 cm?	36 lei
+Sora mea e cu 6 ani mai mică decât mine. Împreună avem 28 de ani. Câți ani am eu?	17 ani
+Sunt cu 3 ani mai mic decât vărul meu, iar împreună avem 33. Câți ani am?	15 ani
+Care e TVA-ul la un preț de 605 lei cu TVA 21% inclus?	TVA 105 lei
+Scrie 73000 în notație științifică	7,3 · 10⁴
+Un laptop de 90 W merge 4 ore. Câți kWh consumă?	0,36 kWh
+Plătesc chiria de 1200 de lei pe lună timp de 2 ani. Cât plătesc în total?	28800 lei
+Un preț de 300 lei: 10% reducere sau voucher de 25 lei. Ce e mai avantajos?	Reducerea de 10%: plătești 270 lei
+Arunc un zar. Ce probabilitate e să iasă mai mic decât 3?	1/3 ≈ 33,33%
+Un vas are 12 l de apă și pierde 300 ml pe oră. În câte ore se golește?	40 ore
+Am 3 bancnote de 50 de lei și 4 de 10 lei. Câți bani am?	190 lei
+Un autobuz vine la 15 minute, altul la 20. Au plecat împreună la 8:00. Când pleacă iar împreună?	La 9:00
+O echipă câștigă 18 meciuri din 24. Ce procent a câștigat?	75%
+Într-un bloc sunt 4 scări, 10 etaje și 3 apartamente pe etaj. Câte apartamente sunt?	120
+O prăjitură pentru 6 persoane cere 300 g de făină. Câtă făină pentru 10 persoane?	500 g
+Un maraton are 42 km. Cu 10 km/h, cât durează?	4 h 12 min
+Am alergat 5 km în 27 de minute și 30 secunde. Ce ritm am pe km?	5:30 min/km
+Cât e rădăcina pătrată din 1764?	42
+Simplifică fracția 84/126	2⁄3
+Transformă 0,375 în fracție	3/8
+Un triunghi are laturile 5, 12, 13. Ce arie are?	30
+Câte laturi are un poligon cu suma unghiurilor de 1080°?	8 laturi
+Un cub are volumul 64 cm³. Ce arie totală are?	96 cm²
+O sferă are raza 3. Ce volum are?	36π ≈ 113,1
+Ecuația dreptei prin A(0,2) și B(2,6)	y = 2x + 2
+Distanța de la punctul (3,4) la origine	5
+Rezolvă 2^x = 64	x = 6
+Rezolvă log2(x) = 5	x = 32
+Câte soluții reale are x² + x + 1 = 0?	Fără soluții reale
+Calculează sin 30° + cos 60°	1
+f(x) = (x+1)/(x-2). Care e asimptota verticală?	x = 2 (verticală); y = 1 (orizontală)
+Derivata lui (x²+1)/x	(2x² − (x² + 1))/x²
+Aria dintre y = x² și y = x	1/6 ≈ 0,166667
+Integrala din e^x de la 0 la 1	e − 1 ≈ 1,718282
+Limita când x tinde la 0 din sin(3x)/x	3
+Câte anagrame are cuvântul MAMA?	6
+Un corp de 5 kg alunecă cu accelerația 2 m/s² sub o forță de 15 N. Ce forță de frecare are?	5 N
+Un resort cu k = 200 N/m e comprimat cu 10 cm. Ce energie are?	1 J
+Ce lungime de undă are un sunet de 340 Hz la viteza 340 m/s?	1 m
+Un motor are randament 25% și primește 2000 J. Ce lucru mecanic face?	500 J
+Câtă căldură trebuie ca să încălzesc 1 kg de apă de la 20 la 100 de grade?	334400 J = 334,4 kJ
+Ce tensiune e pe un rezistor de 50 Ω străbătut de 0,2 A?	U = 10 V
+Un condensator de 10 µF la 100 V. Ce sarcină are?	1 mC
+Echilibrează H2 + O2 -> H2O	2 H₂ + O₂ → 2 H₂O
+Ce masă au 3 moli de apă?	54 g
+Câți atomi sunt în 2 moli de fier?	1,204 · 10²⁴ atomi
+Ce procent de carbon e în CH4?	75% C
+Din 10 g de CaCO3 câte grame de CO2 rezultă?	4,4 g CO₂
+Amestec 200 g soluție 10% cu 300 g soluție 20%. Ce concentrație rezultă?	16%
+Un elev are notele 6, 9, 9, 10. Ce medie are?	8,5
+Cât fac 90 km/h în m/s?	25 m/s
+Câte zile are februarie 2028?	29 de zile
+Ce zi a săptămânii a fost 1 decembrie 2024?	Duminică
+Cât e 15% din 15% din 1000?	22,5
+Nu am bani, dar vreau 3 cafele de 12 lei. Cât îmi trebuie?	36 lei

@@ -81,7 +81,7 @@ public enum Probleme {
     /// Numerele cu unitate din problemă care nu apar nicăieri în rezolvare. O problemă rezolvată fără un procent sau un preț din enunț are, aproape sigur, rezultatul greșit.
     static func nefolosite(_ q: String, _ r: RezultatCalcul) -> [String] {
         let p = Problema(normal(Problema(q).t)); guard p.m.contains(where: { !$0.fel.isEmpty && $0.simbol != "" }), q.split(separator: " ").count > 6 else { return [] }
-        let t = ([r.rezultat] + r.pasi).joined(separator: " ").replacingOccurrences(of: "\u{202F}", with: " ").replacingOccurrences(of: "\u{00A0}", with: " ")
+        let t = ([r.rezultat] + r.pasi).joined(separator: " ; ").replacingOccurrences(of: "\u{202F}", with: " ").replacingOccurrences(of: "\u{00A0}", with: " ")
         let re = try! NSRegularExpression(pattern: #"\d{1,3}(?:[. ]\d{3})+(?:,\d+)?(?!\d)|\d+(?:[.,]\d+)?"#)
         var are: [Double] = []
         for x in re.matches(in: t, range: NSRange(t.startIndex..., in: t)) { are.append(nr(String(t[Range(x.range, in: t)!]))) }
@@ -127,7 +127,7 @@ public enum Probleme {
         }
         let k = 1 + c.v
         if p.are(#"includ|inclus|cu tva\b.*(?:fara|cat e tva)|contine"#) && !p.are(#"fara tva.*cu tva"#) {
-            let f = x.v / k; return R(rezultat: "\(bani(f, x.simbol)) fără TVA", pasi: ["Prețul cu TVA = preț fără TVA · \(s(k))", "\(s(x.v)) / \(s(k)) = \(bani(f, x.simbol)); TVA = \(bani(x.v - f, x.simbol))"])
+            let f = x.v / k; if p.are(#"^\W*(?:cat e(?:ste)? |care e(?:ste)? |afla |calculeaza |ce )?tva\b|\bcat (?:e(?:ste)? |reprezinta )?tva"#) { return R(rezultat: "TVA \(bani(x.v - f, x.simbol))", pasi: ["Preț fără TVA: \(s(x.v)) / \(s(k)) = \(bani(f, x.simbol))", "\(s(x.v)) − \(s(f)) = \(bani(x.v - f, x.simbol))"]) }; return R(rezultat: "\(bani(f, x.simbol)) fără TVA", pasi: ["Prețul cu TVA = preț fără TVA · \(s(k))", "\(s(x.v)) / \(s(k)) = \(bani(f, x.simbol)); TVA = \(bani(x.v - f, x.simbol))"])
         }
         return R(rezultat: "\(bani(x.v * k, x.simbol)) cu TVA", pasi: ["TVA = \(s(c.n))% din \(s(x.v)) = \(bani(x.v * c.v, x.simbol))"])
     }
@@ -215,7 +215,7 @@ public enum Probleme {
         let t = d.v / v.v; return R(rezultat: "≈ \(durata(t))", pasi: ["1 byte = 8 biți: \(s(v.n)) \(v.simbol) = \(s(v.v / 1e6)) MB/s", "\(s(d.v / 1e6)) MB / \(s(v.v / 1e6)) MB/s = \(s(t)) s", "În practică durează mai mult, pentru că viteza variază."])
     }
     static func medie(_ p: Problema) -> R? {
-        guard p.are(#"\bnot[ae]|\bmedi[ae]"#), p.m.allSatisfy({ $0.fel == "" || $0.n <= 10 }) else { return nil }
+        guard p.are(#"\bnot[ae]|\bmedi[ae]"#), !p.are(#"\bmedia (?:mea )?(?:la|a|din|pe) \#(NL) (?:de )?note"#), p.m.allSatisfy({ $0.fel == "" || $0.n <= 10 }) else { return nil }
         let tinta = p.g(#"\bmedi[ae](?: finala| generala)?(?: de| sa fie| la|:| sa iasa)? ?(?:de )?(?:minim |cel putin )?(\#(N))"#).map { nr($0[1]) }
         var v = p.m.map(\.n).filter { $0 >= 1 && $0 <= 10 }
         if let t = tinta, p.are("trebui|nevoie|iau|iei|sa am|obtin") {
@@ -561,7 +561,7 @@ public enum Probleme {
         func fel(_ x: Marime) -> String { x.fel.isEmpty ? Text.radacina(x.simbol) : x.fel }
         func ok(_ x: Marime, _ y: Marime) -> Bool { !fel(x).isEmpty && fel(x) == fel(y) }
         let gol = c.simbol.isEmpty || c.fel.isEmpty && !ok(c, a) && !ok(c, b)
-        guard !ok(a, b) else { return nil }
+        guard !ok(a, b), !(p.are(#"\bde la\b.*\bla\b"#) && p.m.contains { $0.fel == "viteză" }) else { return nil }
         let (x, y): (Marime, Marime)
         if ok(c, a) || gol && c.simbol.isEmpty && p.are(#"(?:pentru|la|cu|fac|au) \#(Int(c.n))\W*$"#) { (x, y) = (a, b) } else if ok(c, b) { (x, y) = (b, a) } else { return nil }
         guard x.v > 0, y.v > 0, c.v > 0 else { return nil }

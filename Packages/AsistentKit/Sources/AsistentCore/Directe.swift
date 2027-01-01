@@ -140,7 +140,7 @@ extension Cautare {
         let a = perechi(q), b = perechi(quiz); guard !a.isEmpty, !b.isEmpty else { return false }
         let mele = Set(Text.cuvinte(q).map(Text.radacina)), strain = Set(Text.cuvinte(quiz).filter { !Text.goale.contains($0) && !Text.usoare.contains($0) }.map(Text.radacina)).subtracting(mele); guard strain.count == 1 else { return false }   // singura deosebire
         let ale = Set(Text.cuvinte(text).map(Text.radacina))
-        return a.contains { x in !ale.contains(x.1) && b.contains { $0.0 == x.0 && $0.1 != x.1 && !mele.contains($0.1) } }
+        let inText = Set(perechi(text).map { $0.0 + " " + $0.1 }); return a.contains { x in !(ale.contains(x.1) && inText.contains(x.0 + " " + x.1)) && b.contains { $0.0 == x.0 && $0.1 != x.1 && !mele.contains($0.1) } }
     }
     static func quizPotrivit(_ q: String, _ p: Pasaj, _ ponderi: [(forme: Set<String>, pondere: Double, original: String)]) -> Bool {
         guard p.nr >= Pachet.nrIntrebari, !ponderi.isEmpty else { return true }
@@ -149,6 +149,7 @@ extension Cautare {
         let rand = p.text.split(separator: "\n", maxSplits: 1).map(String.init), ale = Set(Text.cuvinte(rand[0]).filter { !Text.goale.contains($0) && !Text.usoare.contains($0) }.map(Text.radacina))
         // „care sunt planetele?” cere lista, nu câte sunt
         if rand.count == 2, Text.cuvinte(q).starts(with: ["care", "sunt"]), !(rand[1].components(separatedBy: ". ")[0]).contains(","), numarat(rand[0]) != nil { return false }
+        if altCalificativ(q, rand[0], p.text) { return false }
         if let a = numarat(q) { if let b = numarat(rand[0]) { return !a.isDisjoint(with: b) }; let mele = ponderi.reduce(into: Set<String>()) { $0.formUnion($1.forme) }; return numara(p.text, a) && ale.filter(mele.contains).count * 2 >= ale.count }
         guard !ale.isEmpty else { return false }
         if altCalificativ(q, rand[0], p.text) { return false }

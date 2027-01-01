@@ -18,7 +18,7 @@ struct Atribut {
         .init(cere: #"\bsuprafat\w+|\bcat de (?:mare|intins\w*)\b"#, campuri: ["Suprafață (km²)", "Suprafață", "Diametru", "Rază"], propozitie: #"suprafaț.*\d"#),
         .init(cere: #"\b(?:la ce )?altitudin\w+|\bla ce inaltime\b"#, campuri: ["Altitudine (m)", "Înălțime"], propozitie: #"altitudin.*\d"#),
         .init(cere: #"\binaltime\w*|\bcat de inalt\w*"#, campuri: ["Înălțime", "Altitudine (m)"], propozitie: #"(?:înălțime|altitudine|înalt).*\d+.{0,12}\bm|\d+.{0,12}\bm.*(?:înălțime|înalt)"#),
-        .init(cere: #"\blungim\w+|\bcat de lung\w*|\bcati (?:km|kilometri)( are)?"#, campuri: ["Lungime (km)"], propozitie: #"(?:lungime|lung).*\d"#, inainte: ["raul"]),
+        .init(cere: #"\blungim\w+|\bcat de lung\w*|\bcat (?:e|este) (?:de )?lung\w*|\bcati (?:km|kilometri)( are)?"#, campuri: ["Lungime (km)"], propozitie: #"(?:lungime|lung).*\d"#, inainte: ["raul"]),
         .init(cere: #"\badancim\w+|\bcat de adanc\w*"#, campuri: ["Adâncime maximă"], propozitie: #"adânc.*\d"#),
         .init(cere: #"\b(?:de )?unde izvora\w+|\bizvorul\b"#, campuri: ["Izvor"], alaturi: ["Altitudinea izvorului (m)"], propozitie: #"izvor(?:ăște|ul|ește|asc)"#, inainte: ["raul"]),
         .init(cere: #"\b(?:in ce|unde) se varsa\b"#, campuri: ["Vărsare"], propozitie: #"se varsă|vărsare"#, inainte: ["raul"]),
@@ -34,7 +34,7 @@ struct Atribut {
         .init(cere: #"\b(?:cand|in ce an|in ce data) (?:s-a|s a|a fost|e|este) nascut\w*|\bdata nasterii"#, campuri: ["Data nașterii"], alaturi: ["Locul nașterii"], propozitie: #"(?:\bn\. |născut).*\d{3,4}"#),
         .init(cere: #"\bunde a (?:murit|decedat)|\blocul (?:mortii|decesului)"#, campuri: ["Locul decesului"], propozitie: #"\bd\. |murit|decedat|încetat din viață"#),
         .init(cere: #"\b(?:cand|in ce an) a (?:murit|decedat)|\bdata (?:mortii|decesului)"#, campuri: ["Data decesului"], alaturi: ["Locul decesului"], propozitie: #"(?:\bd\. |a murit|decedat|încetat din viață|asasinat|ucis).*\d{3,4}|\d{4}.*(?:a murit|decedat|încetat din viață|asasinat|ucis)"#),
-        .init(cere: #"\b(?:pana cand|de cand|cand|in ce ani|cat timp|cat) a (?:domnit|condus)|\bdomni\w+"#, campuri: ["Domnie"], propozitie: #"domn(?:it|ie).*\d{3,4}"#),
+        .init(cere: #"\b(?:pana cand|de cand|cand|in ce ani|cat timp|cat) a (?:domnit|condus)|\bdomni\w+"#, campuri: ["Domnie"], propozitie: #"(?:domn|domnit|domnie|domnitor)\b.*\b\d{4}\b.*(?:–|-|și|până).*\b\d{4}\b|domn(?:it|ie)\b.*\d{4}.*\d{4}"#),
         .init(cere: #"\bcine (?:a|e|este) (?:regizat|regizor\w*)|\bregizorul\b"#, campuri: ["Regizor"], propozitie: #"regiz"#, feluri: ["film", "serial"]),
         .init(cere: #"\bcine (?:joaca|a jucat) in\b|\bactorii (?:din)?"#, campuri: ["Distribuție"], feluri: ["film", "serial"]),
         .init(cere: #"\bcine (?:a scris|e autorul|este autorul)|\bautorul\b"#, campuri: ["Autor"], propozitie: #"scris[aăe]? de|autor"#, feluri: ["roman", "carte", "piesa", "nuvela", "poezie"]),
@@ -69,6 +69,9 @@ struct Atribut {
         return nil
     }
 
+    /// Un număr de oameni din 1498 nu e cel de azi: propoziția are doar ani vechi.
+    static func vechi(_ s: String) -> Bool { s.range(of: #"\b1[0-8]\d\d\b"#, options: .regularExpression) != nil && s.range(of: #"\b(?:19|20)\d\d\b"#, options: .regularExpression) == nil || s.range(of: #"\bsecolul(?:ui)? (?:al )?[XVI]+\b"#, options: .regularExpression) != nil }
+
     /// Valorile din „Date principale”: câte un „Nume: valoare.” pe rând.
     static func valori(_ text: String) -> [String: String] {
         var r: [String: String] = [:]
@@ -95,7 +98,8 @@ extension Cautare {
             let cheie = nume.map(Text.radacina).joined(separator: " ")
             var rezerva: (Gasit, String, Bool)?
             for p in pachete where p.enciclopedie {
-                for d in (a.feluri.isEmpty ? [] : p.numit(cheie, feluri: a.feluri)) + p.intocmai(intreg) + a.inainte.flatMap { p.numit(Text.radacina($0) + " " + cheie) } + p.numit(cheie).reversed() where !p.ascunse.contains(d) {
+                let fluviu = !a.inainte.isEmpty && (p.intocmai(intreg) + p.numit(cheie)).contains { (try? p.pasaje(doc: $0))?.first?.text.prefix(300).contains("fluvi") ?? false }   // „Dunărea” e fluviul, nu pârâul „Râul Dunărea”
+                for d in (a.feluri.isEmpty ? [] : p.numit(cheie, feluri: a.feluri)) + p.intocmai(intreg) + (fluviu ? [] : a.inainte).flatMap { p.numit(Text.radacina($0) + " " + cheie) } + p.numit(cheie).reversed() where !p.ascunse.contains(d) {
                     guard let pas = try? p.pasaje(doc: d), let titlu = pas.first?.fisa.titlu else { continue }
                     if let x = pas.first(where: { $0.titlu == Atribut.sectiune }) {
                         let v = Atribut.valori(pas.filter { $0.titlu == Atribut.sectiune }.map(\.text).joined(separator: "\n"))
@@ -106,7 +110,7 @@ extension Cautare {
                     }
                     guard rezerva == nil, let e = a.propozitie else { continue }
                     for x in pas.prefix(40) where x.titlu != Atribut.sectiune {
-                        if let s = Text.propozitii(x.text).first(where: { $0.count < 420 && $0.range(of: e, options: [.regularExpression, .caseInsensitive]) != nil }) {
+                        if let s = Text.propozitii(x.text).first(where: { $0.count < 420 && $0.range(of: e, options: [.regularExpression, .caseInsensitive]) != nil && !(e.contains("locuitori") && Atribut.vechi($0)) }) {
                             rezerva = (Gasit(pasaj: x, scor: 1, acoperire: 1), Cautare.cuTitlu(s, x), false); break
                         }
                     }

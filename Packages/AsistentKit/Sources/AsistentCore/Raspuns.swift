@@ -34,6 +34,12 @@ public enum Asamblare {
             if Text.faraDiacritice(g[2]).range(of: #"^(?:ce|cum) (?:sa )?(?:fac|facem|face)\b"#, options: .regularExpression) != nil, case .gasit(let y, _) = b, y.gasite.first?.pasaj.fisa.tip == .articol { b = .necunoscut(apropiate: [], corecturi: [:], motiv: "") }
             if case .gasit(var x, let e) = a { if case .gasit(let y, let f) = b, f != e { x.gasite = Array((x.gasite.prefix(1) + y.gasite.prefix(1) + x.gasite.dropFirst()).prefix(5)); r = .gasit(x, extras: e + "\n\n" + f) } else { r = .gasit(x, extras: e + "\n\nLa partea a doua a întrebării nu am un răspuns sigur.") } }
         }
+        // „legea a treia a lui Newton”: un text despre legea lui Kepler nu răspunde; se ia lecția care are numele în titlu
+        if case .gasit(var x, let e) = r, let n = Calcul.gaseste(#"\blui (\p{Lu}\p{Ll}{2,})\W*$"#, q)?[1], let alt = Calcul.gaseste(#"\blui (\p{Lu}\p{Ll}{2,})"#, e)?[1], alt != n, !e.contains(n) {
+            func are(_ s: String) -> Bool { Text.cuvinte(s).contains { Text.radacina($0) == Text.radacina(Text.faraDiacritice(n).lowercased()) } }
+            let y = x.gasite.filter { are($0.pasaj.fisa.titlu) && !($0.pasaj.titlu == "Formule") }.sorted { $0.pasaj.fisa.tip == .lectie && $1.pasaj.fisa.tip != .lectie }
+            if let z = y.first { let d = c.document(z.pasaj).first { $0.titlu == "Pe scurt" } ?? z.pasaj; x.gasite = [Gasit(pasaj: d, scor: z.scor, acoperire: z.acoperire)] + x.gasite.filter { $0.pasaj.fisa.cheie != d.fisa.cheie }; r = .gasit(x, extras: d.text) } else { r = .aproape(x, extras: e) }
+        }
         // un exemplu din lecție cu alte numere decât cele din întrebare nu e răspunsul ei
         if case .gasit(let x, let e) = r, let p = x.gasite.first?.pasaj, p.fisa.tip == .lectie || p.nr >= Pachet.nrIntrebari, Liceu.altExemplu(q, e) { r = .aproape(x, extras: e) }
         // „descoprit”, „romna”: dacă nu s-a găsit nimic sigur, se încearcă o dată întrebarea cu literele îndreptate
@@ -45,12 +51,15 @@ public enum Asamblare {
     }
     static func unaSingura(_ q: String, in c: Cautare) -> Raspuns {
         var oprit = false   // un rezultat de alt fel decât cel cerut nu se arată; se încearcă regula următoare
-        func potrivit(_ r: RezultatCalcul?) -> RezultatCalcul? { guard let r else { return nil }; if Liceu.nepotrivit(q, r) { oprit = true; return nil }; return r }
+        func potrivit(_ r: RezultatCalcul?) -> RezultatCalcul? { guard let r else { return nil }; if Liceu.nepotrivit(q, r) { oprit = oprit || !Liceu.nuCereNumar(Text.faraDiacritice(q).lowercased()); return nil }; return r }
         if let r = Gramatica.verb(q) ?? potrivit(Calcul.rezolva(q)) ?? potrivit(Probleme.rezolva(q)) ?? Silogism.verifica(q) {
             let n = Probleme.nefolosite(q, r); if n.isEmpty { return .calcul(r) }
             return .mesaj("Nu sunt sigur că pot rezolva problema asta: nu am știut ce să fac cu \(n.joined(separator: " și ")). Împarte-o în pași mai scurți și întreabă-mă pe rând.", apropiate: [])
         }
         if oprit { return .mesaj("Nu sunt sigur că pot rezolva problema asta fără greșeală. Împarte-o în pași mai scurți și întreabă-mă pe rând.", apropiate: []) }
+        // „Un tricou costă 200 lei”: sunt doar date, încă nu s-a întrebat nimic; o problemă asemănătoare din lecții n-ar fi răspunsul
+        if !q.contains("?"), Text.faraDiacritice(q).lowercased().range(of: #"^\W*(?:eu )?(?:am|aveam|un|o|doi|doua|primesc|castig) (?!cum|cand|voie|dreptul).*\b\d+(?:[.,]\d+)? ?(?:de )?(?:lei|euro|kg|km|km/h|m/s|litri|ore)\b[^.]*\W*$"#, options: .regularExpression) != nil,
+           Text.faraDiacritice(q).lowercased().range(of: #"\b(?:cat|cata|cati|cate|ce|care|cand|cum|cine|unde|calculeaza|afla|spune|vreau|explica|rezolva|ajuta\w*|afle|determina)\b"#, options: .regularExpression) == nil { return .mesaj("Am reținut datele. Ce vrei să calculez?", apropiate: []) }
         if let x = c.capitalaGresita(q) { return .gasit(Rezultat(gasite: [x.gasit], aproape: [], apropiate: [], corecturi: [:], termeni: []), extras: x.text) }
         // cuvinte: sinonime, plural, traduceri; „ce înseamnă X” întâi din lecții
         if let x = Cautare.despreCuvant(q), !(x.cuvant.count > 1 && q.contains(x.cuvant.uppercased()) && x.cerere == .inteles) {
@@ -255,6 +264,8 @@ public enum Asamblare {
             alese.append(i); lung += prop[i].count
             if alese.count == 3 || lung > maxim * 2 / 3 { break }
         }
+        // „Încadrăm poezia…”: numai începutul unui exemplu nu spune nimic; răspunsul e la sfârșitul lui
+        if p.titlu == "Exemplu rezolvat", alese == [0], p.text.count <= 420, !vreaNumar, nq.range(of: #"(?i)^\W*(?:care (?:e|este|sunt) )?dat[ae]"#, options: .regularExpression) == nil { return p.text }
         return alese.sorted().map { prop[$0] }.joined(separator: " ")
     }
 

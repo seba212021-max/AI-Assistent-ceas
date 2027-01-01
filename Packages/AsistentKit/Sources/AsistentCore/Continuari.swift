@@ -28,6 +28,8 @@ extension Dialog {
     /// „dar cu −7x în loc de −5x și +12?”
     static func coeficient(_ q: String, _ baza: String) -> String? {
         let n = q.replacingOccurrences(of: "−", with: "-"); var b = baza.replacingOccurrences(of: "−", with: "-")
+        // „dacă în loc de 12 pun 10?”: același lucru, spus invers
+        if let h = Calcul.gaseste(#"(?i)(?:în|in) loc(?:ul)? de ([^ ?]+),? (?:pun |punem |am |ar fi |era |este |e |scriu |avem )?([-+−]? ?[\d.,]*[a-z²³^\d]*)\W*$"#, q), !h[2].isEmpty { return coeficient(h[2] + " în loc de " + h[1], baza) }
         guard let g = Calcul.gaseste(#"(?i)\b(?:cu |pun |punem )?([-+]? ?[\d.,]*[a-z²³^\d]*|\S+) (?:în|in) loc(?:ul)? de ([^ ?]+)(?:,? (?:și|si) (?:cu )?([-+] ?\d+(?:[.,]\d+)?))?\W*$"#, n), !g[1].isEmpty else { return nil }
         let nou = g[1].replacingOccurrences(of: " ", with: ""), vechi = g[2], semn = "-+".contains(vechi.first!)
         guard let r = b.range(of: "(?<![\\w.,])" + (semn ? "\\\(vechi.first!) ?" : "") + NSRegularExpression.escapedPattern(for: semn ? String(vechi.dropFirst()) : vechi) + "(?![\\w.,]*\\w)", options: .regularExpression) ?? (vechi.contains(where: \.isLetter) && semn ? b.range(of: vechi) : nil) else { return nil }
@@ -52,7 +54,9 @@ extension Dialog {
         if Calcul.gaseste(#"^(?:si |deci |iar )?cat(?:i bani|i lei)? (?:mai (?:am|raman|ramane|platesc)|(?:imi |i )?(?:mai )?(?:ramane|raman|a ramas)|am acum|costa acum|costa)$"#, t) != nil { return baza }
         guard t.range(of: #"\b(?:cat|cati|ce|care|cine)\b"#, options: .regularExpression) == nil || t.hasSuffix("cat costa") || t.hasSuffix("cat e") else { return nil }
         if let g = Calcul.gaseste(#"\b(?:apoi|dupa (?:aceea|asta)|pe urma|iar|din nou|inca o data)\b.*?\b(ieftin|scump|scad|scade|reduc|cresc|creste|major)\w*\b[^\d]*(\#(Probleme.N)) ?(?:%|la suta)"#, t) { let x = "\(v) \(u) se \(["scump", "cresc", "creste", "major"].contains(g[1]) ? "scumpește" : "ieftinește") cu \(g[2])%. Cât costă?"; if calc(x) != nil { return x } }
-        if baza.contains("%") || baza.contains("la sută"), let g = Calcul.gaseste(#"\bmai (cheltui\w*|pierd|dau|platesc|donez|primesc|castig|pun|adaug) (?:inca )?(\#(Probleme.N)) ?(?:de )?(?:lei|euro|dolari)?$"#, t) { return "\(v) \(["primesc", "castig", "pun", "adaug"].contains(g[1]) ? "+" : "-") \(g[2])" }
+        // „apoi se scumpește cu 20 de lei”
+        if let g = Calcul.gaseste(#"\b(ieftin|scump|scad|reduc|cresc|creste|major)\w*\b[^\d]*(\#(Probleme.N)) ?(?:de )?(?:lei|euro|dolari)\b"#, t) { let x = "\(v) \(u) \(["scump", "cresc", "creste", "major"].contains(g[1]) ? "+" : "-") \(g[2]) \(u)"; return calc(x) != nil ? x : nil }
+        if let g = Calcul.gaseste(#"\bmai (cheltui\w*|pierd|dau|platesc|donez|primesc|castig|pun|adaug) (?:inca )?(\#(Probleme.N)) ?(?:de )?(?:lei|euro|dolari)?$"#, t), !baza.contains("+ ") { return "\(v) \(u) \(["primesc", "castig", "pun", "adaug"].contains(g[1]) ? "+" : "-") \(g[2]) \(u)" }
         return nil
     }
 

@@ -70,6 +70,13 @@ final class DialogTests: XCTestCase {
         XCTAssertTrue(r("de ce?", dupa: ["Rezolvă x² + 9 = 0"]).text.contains("Δ"), "pașii calculului")
         XCTAssertTrue(["mesaj", "necunoscut"].contains(r("dar cu cât s-a schimbat?", dupa: ["Un pulover de 80 lei se scumpește cu 10%. Cât costă?"]).fel), "nu un text oarecare")
     }
+    func testDateApoiIntrebare() {
+        XCTAssertEqual(r("cât mai am?", dupa: ["Am 90 lei și cheltui 35"]).text, "55 lei")
+        XCTAssertEqual(r("dar dacă se ieftinește cu 20%?", dupa: ["O geantă costă 150 lei"]).text, "120 lei")
+        XCTAssertEqual(r("și dacă apoi se scumpește cu 30 de lei?", dupa: ["Un produs costă 300 lei și se scumpește cu 10%"]).text, "360 lei")
+        XCTAssertEqual(r("dar dacă în loc de 8 pun 5?", dupa: ["Rezolvă x² - 6x + 8 = 0"]).text, "x₁ = 1, x₂ = 5")
+        XCTAssertTrue(r("O geantă costă 150 lei", dupa: []).text.contains("Ce vrei să calculez?"))
+    }
     func testFiltrulModelului() {
         let t = "Vectorul propriu al unei matrice nu își schimbă direcția când se înmulțește cu matricea, doar se lungește sau se scurtează. Factorul este valoarea proprie. Grupa 0 este donator universal, iar grupa AB este primitor universal."
         let f = FisaDocument(pachet: "", doc: 0, cheie: "", titlu: "Vector propriu", tip: .lectie, materie: "", clasa: "", capitol: "", url: "", data: "", sursa: Sursa(nume: "", licenta: ""), cuvinte: "")

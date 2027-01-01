@@ -31,7 +31,7 @@ Stări: **FUNCȚIONEAZĂ** (are dovadă), **PARȚIAL**, **LIPSEȘTE**, **SIMULAT
 | Întrebare → normalizare → căutare → pasaj → răspuns și sursă | FUNCȚIONEAZĂ | `Raspuns.swift`, `Cautare.swift`; toate seturile din [RAPORT_TESTE.md](RAPORT_TESTE.md) |
 | „Nu am informația asta” și subiecte apropiate | PARȚIAL | zero invenții la 94-97; pe seturile de lucru refuză corect 46 din 61, iar la alte 12 spune „Nu am un răspuns sigur”. La 3 arată un text care nu răspunde (de exemplu câte luni are Mercur), nu un fapt inventat |
 | Merge fără model | FUNCȚIONEAZĂ | așa pornește; toate testele de răspuns sunt făcute fără model |
-| Motor determinist de calcul | PARȚIAL | `Calcul.swift`, `Analiza.swift`, `Probleme.swift`, `Liceu.swift`, `Exercitii.swift`; 372 de exerciții verificate în `testLoturile`; 191 din 192 la problemele din viața reală, pe seturi de lucru. La prima rulare a loturilor noi: între 45% și 80%, iar circa 5% din răspunsuri au fost calcule greșite date ca sigure |
+| Motor determinist de calcul | PARȚIAL | `Calcul.swift`, `Analiza.swift`, `Probleme.swift`, `Liceu.swift`, `Exercitii.swift`, `Capcane.swift`; 544 de exerciții verificate în `testLoturile`; 191 din 192 la problemele din viața reală, pe seturi de lucru. Pe probleme nevăzute, la prima rulare: între 45% și 85% corecte. Calcule greșite date ca sigure: circa 20% la cele două treceri ale auditului separat, 3-5% la loturile autorului |
 | Legi: text exact, sursă, data versiunii | PARȚIAL | Constituția: 156 de articole, republicarea din 2003, copie de pe Wikisource, necomparată cu Monitorul Oficial |
 | Fără diacritice, greșeli de scriere, forme flexionate | PARȚIAL | 95 din 108 la formulările dificile (seturi de lucru) |
 | Întrebări de continuare | PARȚIAL | 222 din 249 de replici (seturi de lucru) |
@@ -139,7 +139,9 @@ Aceste măsurători sunt fără pachetul Wikipedia, care nu este publicat. Pe Li
 | Statisticile nu aveau ecran propriu | adăugat, `Personal.swift` |
 | „Try again” după lipsă de spațiu nu făcea nimic, erorile de descărcare dispăreau, pauza se pierdea la repornire | agentul separat; `testDescarcareDinButoane` |
 | După **Stop**, textul AI neverificat rămânea pe ecran | agentul separat |
-| Calcule greșite date ca sigure (alt fel de mărime, condiții ignorate) | agentul separat și 5 loturi noi; `testPoarta`, `testLoturile` |
+| Calcule greșite date ca sigure (alt fel de mărime, condiții ignorate: „golește”, „gratis”, „sau”, „nu”) | agentul separat, două treceri, și 8 loturi noi; `testPoarta`, `testLoturile`, `CapcaneTests` |
+| Răspunsuri despre altcineva: legea lui Kepler la întrebarea despre Newton, populația Portugaliei din 1498, pârâul „Dunărea” de 23 km în locul fluviului | agentul separat; rulate din nou după reparație |
+| Textul scris de AI se vedea ca verificat înainte să fie | agentul separat; acum scrie „AI is writing, not checked yet” |
 
 **Nimic simulat în aplicație.** Scenele din `Demo.swift` pornesc doar cu argumentul `-ecran`, folosit la capturi, și deschid ecranele adevărate.
 

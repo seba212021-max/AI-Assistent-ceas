@@ -102,6 +102,12 @@ public enum Dialog {
             guard v.count >= 2 else { return nil }; let a = v[v.count - 2], z = v[v.count - 1]
             return ["suma": "\(a) + (\(z))", "diferenta": "\(a) - (\(z))", "produsul": "\(a) * (\(z))", "media": "(\(a) + (\(z))) / 2"][g[1]] ?? "\(a) / (\(z))"
         }
+        // „Am 200 lei și cheltui 45”, apoi „cât mai am?”: datele se leagă de întrebare
+        if calc(baza) == nil, t.range(of: #"^(?:si |deci |atunci )?(?:cat|cati)\b"#, options: .regularExpression) != nil, !Probleme.Problema(baza).m.isEmpty { let x = baza.trimmingCharacters(in: CharacterSet(charactersIn: " ?.!")) + ". " + q.replacingOccurrences(of: #"(?i)^\W*(?:și|si|deci|atunci)\s+"#, with: "", options: .regularExpression); return calc(x) == nil ? nil : x }
+        // „Un tricou costă 200 lei”, apoi „dar dacă se ieftinește cu 10%?”
+        if calc(baza) == nil, Probleme.Problema(baza).m.count == 1, Probleme.Problema(baza).una("bani") != nil, t.range(of: #"\b(?:ieftin|scump|scad|reduc|cresc|creste|major)\w*\b.*\d"#, options: .regularExpression) != nil {
+            let schimb = q.replacingOccurrences(of: #"(?i)^\W*(?:(?:și|si|dar|iar|apoi)\s+)*(?:(?:dacă|daca)\s+)?|[ ?.!]+$"#, with: "", options: .regularExpression), x = baza.trimmingCharacters(in: CharacterSet(charactersIn: " ?.!")) + " și " + schimb + ". Cât costă acum?"; if calc(x) != nil { return x }
+        }
         guard let vechiul = calc(baza) else { return nil }
         // „dar a CO2?”, „dar din 225?”: ultimul cuvânt al întrebării e altul
         if let g = Calcul.gaseste(#"^(?:si|dar|iar) (?:la fel )?(?:pentru |cu |cea |cel )?(?:(?:a|al|ale|din|de|la|o|un|într-o|intr-o|intr-un) )?(?:lui )?([A-Za-z\d.,]+)$"#, t), let r = baza.range(of: #"(?<=\b(?:a|al|ale|lui|pentru|la|din|de|cu|o|un) )[^ ]+\s*\??\s*$"#, options: .regularExpression) {
@@ -109,7 +115,7 @@ public enum Dialog {
             let x = baza.replacingCharacters(in: r, with: i.trimmingCharacters(in: CharacterSet(charactersIn: " ?.!")) + "?"); if let y = calc(x), y != vechiul { return x }
         }
         // „dacă mai adaug 120 de lei”: suma dinainte crește
-        if let g = Calcul.gaseste(#"\b(?:mai )?(adaug|adaugam|pun|punem|primesc|primim|scot|scoatem|cheltui|cheltuim|pierd|pierdem) (?:inca )?(\#(Probleme.N))\b ?(?:de )?([a-z]*)"#, t) {
+        if !t.contains("in loc"), let g = Calcul.gaseste(#"\b(?:mai )?(adaug|adaugam|pun|punem|primesc|primim|scot|scoatem|cheltui|cheltuim|pierd|pierdem) (?:inca )?(\#(Probleme.N))\b ?(?:de )?([a-z]*)"#, t) {
             let p = Probleme.Problema(baza), n = Probleme.Problema(q).m.first, minus = ["scot", "scoatem", "cheltui", "cheltuim", "pierd", "pierdem"].contains(g[1])
             if let n, let o = p.m.first(where: { !n.fel.isEmpty ? $0.fel == n.fel : g[3].isEmpty || $0.simbol == n.simbol }) {
                 let brut = p.brut as NSString, r = brut.range(of: Probleme.N, options: .regularExpression, range: NSRange(location: o.loc, length: brut.length - o.loc)), v = o.n + (minus ? -n.n : n.n)

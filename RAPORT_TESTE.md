@@ -25,13 +25,15 @@ Aproape toate seturile au fost folosite la reparații: întâi am văzut unde gr
 | Amestecate (P-401…473) | autorul programului | 84 din 108 (78%) |
 | Auditul din Faza 10, prima trecere | agentul separat | circa 113 din 221 (51%) |
 | 385 de exerciții și continuări, în 5 loturi (E) | autorul programului | circa 247 din 385 (64%) |
+| Auditul din Faza 10, a doua trecere | agentul separat | circa 62 din 89 (70%) |
+| 180 de probleme, în 3 loturi | autorul programului | 140 din 180 (78%) |
 | **Al doilea set secret (Y), pe codul final** | agentul separat | **@SECRET@** |
 
 Întrebările agentului separat sunt mai grele: mai lungi, cu mai multe condiții și cu mai multe greșeli de scriere. După primul set secret i-am văzut greșelile, deci nu mai e secret; de aceea a fost scris al doilea.
 
-**Calcule greșite date ca sigure**, cea mai periculoasă greșeală: circa 20% din calculele dificile la auditul din Faza 10 și circa 5% (21 din 385) la loturile E, tot la prima rulare. După reparații, o poartă oprește rezultatul care are altă unitate decât cea cerută sau care nu folosește toate numerele din problemă. Greșeli de acest fel vor mai exista: verifică orice rezultat important.
+**Calcule greșite date ca sigure**, cea mai periculoasă greșeală: circa 20% din calcule la fiecare dintre cele două treceri ale auditului din Faza 10, circa 5% (21 din 385) la loturile E și 3% (6 din 180) la ultimele 3 loturi, tot la prima rulare. O parte dintre greșelile de la a doua trecere veneau chiar din regulile adăugate după prima. O poartă oprește acum multe rezultate cu altă unitate decât cea cerută, care nu folosesc toate numerele sau care sar peste un cuvânt ca „golește”, „gratis”, „nu” ori „sau”, dar nu le prinde pe toate. Greșeli de acest fel vor mai exista: verifică orice rezultat important.
 
-Răspunsurile de la prima rulare sunt în `Evaluare/teste`: `noi-prima-rulare`, `secret`, `agent-prima-rulare` și `exercitii-prima-rulare`. Pentru loturile L și P s-a păstrat doar cifra, nu și textele.
+Răspunsurile de la prima rulare sunt în `Evaluare/teste`: `noi-prima-rulare`, `secret`, `agent-prima-rulare`, `exercitii-prima-rulare`, `agent2-prima-rulare` și `probleme-prima-rulare`. Pentru loturile L și P s-a păstrat doar cifra, nu și textele.
 
 ## Seturile 1 și 2, notate de om
 
@@ -222,7 +224,7 @@ Notate automat, după cuvintele care trebuie să apară în răspuns, apoi citit
 
 ## Pe feluri de întrebări
 
-Pe toate seturile de mai sus, fără 1, 2 și cele secrete; seturi de lucru, deci arată mai bine decât în realitate.
+Pe toate seturile de mai sus, fără 1, 2 și cele secrete; seturi de lucru, deja văzute și reparate, deci arată mai bine decât în realitate. Cât de des greșește la întrebări noi se vede în primul tabel.
 
 | Felul | Corecte | „Nu am un răspuns sigur” sau pe jumătate | Greșite |
 | --- | ---: | ---: | ---: |
