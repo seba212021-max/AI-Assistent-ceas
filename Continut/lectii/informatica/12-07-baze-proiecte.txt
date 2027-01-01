@@ -1,0 +1,255 @@
+@materie Informatică
+@clasa XII
+@capitol Mate-info: baze de date și proiecte
+# Proiectarea unei baze de date: entități, relații, normalizare
+@cuvinte diagrama entitate relație, ERD, normalizare, forma normală 1, forma normală 2, forma normală 3, FN1, FN2, FN3, unu la mulți, mulți la mulți, tabel de legătură, mate-info
+## Pe scurt
+Înainte de tabele, desenezi lucrurile despre care păstrezi date și legăturile dintre ele. Normalizarea aranjează tabelele astfel încât fiecare informație să stea într-un singur loc.
+## Definiții
+Entitate: un lucru despre care păstrezi date, de exemplu Elev.
+Relație 1:n: o clasă are mulți elevi, un elev are o clasă.
+Relație n:m: un elev are mai multe cursuri, un curs are mai mulți elevi; cere un tabel de legătură.
+FN1: fiecare căsuță are o singură valoare. FN2: FN1 și nimic nu depinde doar de o parte din cheie. FN3: FN2 și nimic nu depinde de altă coloană care nu este cheie.
+## Formule
+1:n → cheia externă stă la partea „mulți”
+n:m → tabel nou cu două chei externe
+## Exemplu rezolvat
+Tabel greșit: Comanda(nr, client, telefon_client, produs1, produs2).
+FN1: produs1 și produs2 sunt valori repetate, deci le mutăm în Linie(nr_comanda, id_produs, cantitate).
+FN3: telefonul depinde de client, nu de comandă, deci facem Client(id, nume, telefon).
+Rezultat: Client, Comanda(nr, id_client), Produs(id, nume, pret), Linie.
+## Greșeli frecvente
+Pui mai multe valori într-o căsuță: „mate, info, fizică”.
+Legi n:m fără tabel de legătură.
+Repeți telefonul clientului la fiecare comandă și uiți să îl schimbi peste tot.
+## Întrebări
+? Unde stă cheia externă la relația o clasă, mulți elevi?
++ în tabelul Elev
+- în tabelul Clasa
+- în ambele
+= Fiecare elev arată spre clasa lui.
+? Cum rezolvi o relație mulți la mulți?
++ cu un tabel de legătură
+- cu o coloană în plus
+- nu se poate
+= Tabelul are câte o cheie externă spre fiecare.
+? O căsuță conține „0722…, 0733…”. Ce regulă se încalcă?
++ FN1
+- FN2
+- FN3
+= O căsuță, o valoare.
+? De ce normalizăm?
++ ca să evităm repetarea și contradicțiile
+- ca să avem mai puține tabele
+- ca interogările să fie mai scurte
+= De obicei rezultă mai multe tabele.
+? Elev(id, cod_poștal, oraș), iar orașul rezultă din codul poștal. Ce formă se încalcă?
++ FN3
+- FN1
+- niciuna
+= Orașul depinde de o coloană care nu este cheie.
+# Crearea tabelelor în SQL și constrângeri
+@cuvinte CREATE TABLE, ALTER TABLE, DROP TABLE, PRIMARY KEY, FOREIGN KEY, NOT NULL, UNIQUE, CHECK, tipuri de date sql, VARCHAR, constrângeri, mate-info
+## Pe scurt
+CREATE TABLE face un tabel nou. Constrângerile sunt reguli pe care baza de date le verifică singură, de exemplu că nota este între 1 și 10.
+## Definiții
+PRIMARY KEY: unic și obligatoriu. UNIQUE: unic. NOT NULL: obligatoriu.
+CHECK: o condiție care trebuie să fie adevărată.
+FOREIGN KEY: valoarea trebuie să existe în alt tabel.
+Tipuri uzuale: INTEGER, VARCHAR(n), DATE, DECIMAL(p, s).
+## Formule
+CREATE TABLE nume (coloana tip constrângere, …);
+ALTER TABLE nume ADD coloana tip;
+DROP TABLE nume;
+## Exemplu rezolvat
+CREATE TABLE clasa (
+  id INTEGER PRIMARY KEY,
+  nume VARCHAR(5) NOT NULL UNIQUE
+);
+CREATE TABLE elev (
+  id INTEGER PRIMARY KEY,
+  nume VARCHAR(50) NOT NULL,
+  media DECIMAL(4, 2) CHECK (media BETWEEN 1 AND 10),
+  id_clasa INTEGER REFERENCES clasa(id)
+);
+Un elev cu media 11 este refuzat de baza de date.
+## Greșeli frecvente
+Confunzi DELETE cu DROP: DELETE șterge rânduri, DROP șterge tot tabelul.
+Creezi tabelul cu cheia externă înaintea tabelului la care se referă.
+Păstrezi telefonul ca număr și pierzi zeroul din față.
+## Întrebări
+? Ce comandă șterge un tabel cu totul?
++ DROP TABLE
+- DELETE
+- ALTER TABLE
+= DELETE lasă tabelul gol, dar existent.
+? Ce constrângere interzice valorile lipsă?
++ NOT NULL
+- UNIQUE
+- CHECK
+= NULL înseamnă „fără valoare”.
+? Ce face CHECK (varsta >= 0)?
++ refuză vârstele negative
+- sortează după vârstă
+- calculează vârsta
+= Regula se verifică la fiecare adăugare.
+? Ce tip alegi pentru un număr de telefon?
++ VARCHAR
+- INTEGER
+- DATE
+= Nu faci calcule cu el și începe cu 0.
+? Câte chei primare are un tabel?
++ una
+- oricâte
+- niciuna, mereu
+= Poate fi însă formată din mai multe coloane.
+# Python și SQLite: program cu bază de date
+@cuvinte sqlite3, python baze de date, conectare, execute, commit, fetchall, SQL injection, parametri, semnul întrebării, mate-info
+## Pe scurt
+Python vine cu biblioteca sqlite3, care păstrează o bază de date întreagă într-un singur fișier. Trimiți comenzi SQL cu execute și salvezi cu commit.
+## Definiții
+Conexiune: legătura cu fișierul bazei de date.
+commit: salvează definitiv modificările.
+SQL injection: un atac în care cineva scrie cod SQL într-o casetă de text.
+Parametru: semnul ? din comandă, înlocuit în siguranță cu valoarea.
+## Formule
+con = sqlite3.connect("scoala.db")
+con.execute("INSERT INTO elev VALUES (?, ?)", (nume, nota))
+con.commit()
+con.execute("SELECT …").fetchall()
+## Exemplu rezolvat
+import sqlite3
+con = sqlite3.connect(":memory:")
+con.execute("CREATE TABLE elev (nume TEXT, nota INTEGER)")
+con.executemany("INSERT INTO elev VALUES (?, ?)", [("Ana", 9), ("Dan", 7)])
+con.commit()
+for r in con.execute("SELECT nume FROM elev WHERE nota > ?", (8,)):
+    print(r[0])
+Afișează Ana.
+## Greșeli frecvente
+Lipești textul utilizatorului în comandă cu +. Așa apare SQL injection.
+Uiți commit() și datele dispar la închidere.
+Scrii (8) în loc de (8,). Un singur parametru cere virgulă, ca să fie tuplu.
+## Întrebări
+? De ce folosim ? în comandă?
++ ca valorile să fie introduse în siguranță
+- ca să punem o întrebare
+- ca să fie mai scurt
+= Textul utilizatorului nu mai poate deveni cod SQL.
+? Ce face commit()?
++ salvează modificările
+- închide baza
+- șterge tabelul
+= Fără el, modificările se pot pierde.
+? Ce înseamnă ":memory:"?
++ baza stă doar în memorie
+- baza este criptată
+- baza este pe internet
+= Dispare când se termină programul.
+? Ce întoarce fetchall()?
++ lista cu toate rândurile
+- primul rând
+- numărul de coloane
+= Fiecare rând este un tuplu.
+? Cine poate face SQL injection?
++ oricine scrie într-o casetă neprotejată
+- doar administratorul
+- doar cine are parola bazei
+= De aceea nu se lipesc texte în comenzi.
+# Proiectul software: etape, echipă, Git
+@cuvinte proiect software, ciclul de viață, git, commit, branch, merge, versiuni, cerințe, testare, documentație, atestat informatică, lucru în echipă, agile, mate-info
+## Pe scurt
+Un program bun începe cu o listă clară de cerințe, nu cu cod. Apoi urmează proiectarea, scrierea, testarea și întreținerea. Git păstrează toate versiunile și permite lucrul în echipă.
+## Definiții
+Cerință: ce trebuie să facă programul, spus clar și verificabil.
+commit: o versiune salvată, cu un mesaj.
+branch: o ramură pe care lucrezi fără să strici versiunea principală.
+merge: unirea a două ramuri.
+Conflict: două persoane au schimbat același rând.
+## Formule
+Etape: cerințe → proiectare → implementare → testare → livrare → întreținere
+git add . ; git commit -m "mesaj" ; git push ; git pull
+## Exemplu rezolvat
+Atestat: o aplicație pentru biblioteca școlii.
+Cerințe: caut o carte după titlu; împrumut o carte; văd întârzierile.
+Proiectare: tabelele Carte, Elev, Împrumut; patru ecrane.
+Implementare: întâi căutarea, pentru că fără ea nu merge nimic.
+Testare: titlu inexistent, carte deja împrumutată, dată greșită.
+Documentație: cum se instalează, capturi de ecran, limitări.
+## Greșeli frecvente
+Scrii cod înainte să știi ce trebuie făcut.
+Salvezi versiuni ca proiect_final_2_bun.zip în loc să folosești Git.
+Testezi doar cazurile care merg.
+## Întrebări
+? Ce vine înainte de scrierea codului?
++ cerințele și proiectarea
+- testarea
+- livrarea
+= Greșelile de plan costă cel mai mult dacă sunt găsite târziu.
+? Ce este un commit?
++ o versiune salvată a proiectului
+- un virus
+- un tip de variabilă
+= Te poți întoarce oricând la ea.
+? Când apare un conflict în Git?
++ când două ramuri schimbă același rând
+- când fișierul este mare
+- când nu ai internet
+= Alegi manual varianta corectă.
+? Care este o cerință bună?
++ caută o carte după titlu în cel mult 2 secunde
+- să fie frumos
+- să meargă bine
+= Este clară și se poate verifica.
+? De ce testezi și date greșite?
++ utilizatorii vor introduce și astfel de date
+- ca să dureze mai mult
+- nu este nevoie
+= Programul trebuie să explice, nu să se oprească.
+# Securitate informatică: parole, hash, HTTPS
+@cuvinte hash, parole, sare, salt, https, criptare simetrică, criptare asimetrică, cheie publică, cheie privată, phishing, autentificare în doi pași, securitate, mate-info
+## Pe scurt
+Parolele nu se păstrează ca text, ci ca hash, o amprentă din care nu te poți întoarce. HTTPS criptează drumul dintre tine și site. Cele mai multe atacuri păcălesc omul, nu calculatorul.
+## Definiții
+Hash: funcție care transformă orice text într-un cod de lungime fixă, într-un singur sens.
+Sare (salt): text aleator adăugat parolei înainte de hash.
+Criptare simetrică: aceeași cheie criptează și decriptează, de exemplu AES.
+Criptare asimetrică: cheia publică criptează, cea privată decriptează, de exemplu RSA.
+Phishing: mesaj fals care îți cere date.
+## Formule
+Parole posibile: (număr de simboluri)^(lungime)
+8 litere mici: 26⁸ ≈ 2,1 · 10¹¹; 12 litere mici: 26¹² ≈ 9,5 · 10¹⁶
+## Exemplu rezolvat
+De ce folosim sare? Doi utilizatori au parola „soare”. Fără sare au același hash, iar un atacator vede imediat că parolele sunt egale și le caută în liste gata calculate.
+Cu sare diferită, hash-urile sunt diferite, deci listele nu mai ajută.
+De câte ori sunt mai multe parole de 12 litere decât de 8? 26⁴ = 456 976 de ori.
+## Greșeli frecvente
+Crezi că lacătul din browser înseamnă site cinstit. El arată doar că legătura este criptată.
+Folosești aceeași parolă peste tot.
+Confunzi hash cu criptarea: din hash nu se recuperează textul.
+## Întrebări
+? De ce se păstrează parolele ca hash?
++ dacă baza este furată, parolele nu se văd direct
+- ca să ocupe mai puțin
+- ca să fie mai ușor de citit
+= Hash-ul nu se poate desface.
+? Ce cheie ții secretă la criptarea asimetrică?
++ cheia privată
+- cheia publică
+- pe amândouă le publici
+= Cheia publică se dă oricui.
+? Ce arată HTTPS?
++ legătura este criptată
+- site-ul este de încredere
+- site-ul este al statului
+= Și un site fals poate avea HTTPS.
+? Ce mărește cel mai mult puterea unei parole?
++ lungimea
+- o cifră la final
+- numele tău
+= Fiecare literă în plus înmulțește numărul de variante.
+? Ce este autentificarea în doi pași?
++ parolă plus un al doilea cod sau dispozitiv
+- două parole la fel
+- parolă scrisă de două ori
+= Parola furată nu mai ajunge singură.

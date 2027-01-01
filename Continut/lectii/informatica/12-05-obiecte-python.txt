@@ -1,0 +1,289 @@
+@materie Informatică
+@clasa XII
+@capitol Mate-info: programare orientată pe obiecte
+# Clase și obiecte în Python
+@cuvinte clasă python, obiect, __init__, self, atribut, metodă, class, constructor, instanță, cum fac o clasă în python, mate-info
+## Pe scurt
+O clasă este un tipar, iar un obiect este un exemplar făcut după tipar. În Python, clasa se scrie cu class, iar __init__ pregătește obiectul la creare. self este chiar obiectul cu care lucrezi.
+## Definiții
+Atribut: o dată păstrată în obiect, de exemplu self.nume.
+Metodă: o funcție care aparține clasei și primește self ca prim parametru.
+Instanță: un obiect concret creat din clasă.
+Constructor: __init__, apelat automat la creare.
+## Formule
+class Nume:
+    def __init__(self, a): self.a = a
+ob = Nume(5)
+ob.a citește atributul; ob.metoda() apelează metoda
+## Exemplu rezolvat
+class Elev:
+    def __init__(self, nume):
+        self.nume = nume
+        self.note = []
+    def adauga(self, nota):
+        self.note.append(nota)
+    def media(self):
+        return sum(self.note) / len(self.note)
+e = Elev("Ana")
+e.adauga(9)
+e.adauga(10)
+print(e.nume, e.media())
+Afișează: Ana 9.5
+## Greșeli frecvente
+Uiți self în lista de parametri sau în fața atributului.
+Scrii e.media fără paranteze; atunci nu se apelează metoda.
+Pui note = [] direct în clasă: lista devine comună tuturor obiectelor.
+## Întrebări
+? Ce este self?
++ obiectul pentru care s-a apelat metoda
+- numele clasei
+- un cuvânt rezervat pentru tipuri
+= Prin el ajungi la atributele obiectului.
+? Când se execută __init__?
++ la crearea obiectului
+- la sfârșitul programului
+- doar dacă îl apelezi tu
+= Elev("Ana") îl apelează automat.
+? Ce diferență este între clasă și obiect?
++ clasa este tiparul, obiectul este exemplarul
+- nu este nicio diferență
+- obiectul conține clase
+= Dintr-o clasă faci oricâte obiecte.
+? Cum adaugi nota 10 elevului e din exemplu?
++ e.adauga(10)
+- Elev.adauga(10)
+- adauga(e.10)
+= Metoda se apelează pe obiect.
+? De ce se creează lista de note în __init__?
++ ca fiecare elev să aibă lista lui
+- ca să fie mai rapid
+- pentru că listele nu pot sta în clasă
+= O listă pusă direct în clasă este comună.
+# Moștenire și polimorfism în Python
+@cuvinte moștenire python, super, clasă derivată, clasă de bază, polimorfism, suprascriere, override, subclasă, mate-info
+## Pe scurt
+O clasă poate prelua tot ce are altă clasă și poate adăuga sau schimba câteva lucruri. Asta este moștenirea. Polimorfismul înseamnă că același apel dă rezultate diferite, după tipul obiectului.
+## Definiții
+Clasă de bază: clasa de la care se moștenește.
+Clasă derivată: clasa care moștenește.
+Suprascriere: redefinirea unei metode în clasa derivată.
+super(): dă acces la metodele clasei de bază.
+## Formule
+class Derivata(Baza):
+    def __init__(self, a, b): super().__init__(a); self.b = b
+isinstance(ob, Baza) verifică tipul, inclusiv moștenit
+## Exemplu rezolvat
+class Figura:
+    def aria(self):
+        return 0
+class Patrat(Figura):
+    def __init__(self, l):
+        self.l = l
+    def aria(self):
+        return self.l ** 2
+class Cerc(Figura):
+    def __init__(self, r):
+        self.r = r
+    def aria(self):
+        return 3.14 * self.r ** 2
+for f in [Patrat(3), Cerc(1)]:
+    print(f.aria())
+Afișează 9 și 3.14. Aceeași metodă, două formule.
+## Greșeli frecvente
+Uiți super().__init__() și atributele clasei de bază nu mai există.
+Folosești moștenirea când relația nu este „este un”. Un motor nu este o mașină; mașina are un motor.
+Scrii alt nume de metodă în derivată și nu o mai suprascrii.
+## Întrebări
+? Ce face super().__init__(nume)?
++ apelează constructorul clasei de bază
+- creează o clasă nouă
+- șterge atributele vechi
+= Așa se inițializează partea moștenită.
+? Ce este polimorfismul?
++ același apel se comportă diferit după tipul obiectului
+- o clasă cu multe atribute
+- o funcție cu mulți parametri
+= f.aria() calculează altceva la pătrat și la cerc.
+? Care relație se potrivește moștenirii?
++ pisica este un animal
+- mașina are roți
+- elevul are o carte
+= Moștenirea înseamnă „este un”.
+? Dacă derivata nu redefinește metoda, ce se apelează?
++ metoda din clasa de bază
+- nimic
+- apare eroare
+= Este moștenită.
+? isinstance(Patrat(2), Figura) dă:
++ True
+- False
+- eroare
+= Un pătrat este și figură.
+# Încapsulare, metode speciale și afișarea obiectelor
+@cuvinte încapsulare, atribut privat, __str__, __eq__, __len__, __add__, property, getter, setter, metode speciale, dunder, mate-info
+## Pe scurt
+Încapsularea ascunde datele din interiorul obiectului și le schimbă doar prin metode care verifică. Metodele speciale, cu două liniuțe de fiecare parte, spun cum se afișează, se compară sau se adună obiectele.
+## Definiții
+Atribut intern: numele începe cu o liniuță, _sold; prin înțelegere, nu se atinge din afară.
+@property: face ca o metodă să se citească precum un atribut.
+__str__: textul afișat de print.
+## Formule
+print(a) → a.__str__(); a == b → a.__eq__(b); a + b → a.__add__(b); len(a) → a.__len__()
+## Exemplu rezolvat
+class Cont:
+    def __init__(self):
+        self._sold = 0
+    def depune(self, suma):
+        if suma <= 0:
+            raise ValueError("suma trebuie să fie pozitivă")
+        self._sold += suma
+    @property
+    def sold(self):
+        return self._sold
+    def __str__(self):
+        return f"Cont cu {self._sold} lei"
+c = Cont()
+c.depune(50)
+print(c, c.sold)
+Afișează: Cont cu 50 lei 50
+## Greșeli frecvente
+Folosești print în __str__ în loc de return.
+Schimbi c._sold direct și ocolești verificarea.
+Crezi că două obiecte cu aceleași date sunt egale fără __eq__. Implicit se compară dacă sunt același obiect.
+## Întrebări
+? Ce trebuie să facă __str__?
++ să returneze un text
+- să afișeze cu print
+- să returneze un număr
+= print folosește textul returnat.
+? De ce se ascunde soldul unui cont?
++ ca să fie schimbat doar prin metode care verifică
+- ca programul să fie mai rapid
+- ca să ocupe mai puțin loc
+= Aceasta este încapsularea.
+? Ce metodă specială se apelează la a + b?
++ __add__
+- __str__
+- __len__
+= Numele vine din engleză, add = adună.
+? Ce înseamnă liniuța din _sold?
++ atribut intern, nu se folosește din afară
+- atributul este constant
+- atributul este gol
+= În Python este o înțelegere între programatori.
+? Ce face @property?
++ citești metoda ca pe un atribut, fără paranteze
+- face atributul global
+- salvează obiectul în fișier
+= Scrii c.sold, nu c.sold().
+# Clase în C++: public, private, constructor, destructor
+@cuvinte clase c++, private, public, constructor, destructor, class c++, operator, obiecte c++, lista de inițializare, this, mate-info
+## Pe scurt
+În C++, o clasă separă partea ascunsă (private) de cea vizibilă (public). Constructorul are numele clasei și pregătește obiectul, iar destructorul face curat la final.
+## Definiții
+private: se poate folosi doar din interiorul clasei.
+public: se poate folosi de oriunde.
+Destructor: ~Nume(), apelat automat când obiectul dispare.
+Diferența dintre struct și class: la struct totul este public implicit, la class privat implicit.
+## Formule
+class Nume { private: date; public: Nume(...) : data(valoare) {} tip metoda() const; };
+## Exemplu rezolvat
+#include <iostream>
+using namespace std;
+class Fractie {
+  int a, b;
+public:
+  Fractie(int x, int y) : a(x), b(y) {}
+  Fractie operator*(const Fractie& f) const {
+    return Fractie(a * f.a, b * f.b);
+  }
+  void afis() const { cout << a << "/" << b << "\n"; }
+};
+int main() {
+  Fractie p(1, 2), q(3, 5);
+  (p * q).afis();
+}
+Afișează 3/10.
+## Greșeli frecvente
+Uiți punctul și virgula după acolada clasei.
+Încerci să citești un atribut privat din main.
+Scrii Fractie p(); și obții declarația unei funcții, nu un obiect.
+## Întrebări
+? Ce nume are constructorul în C++?
++ același nume cu clasa
+- main
+- init
+= Nu are tip returnat.
+? De unde se poate citi un atribut private?
++ din metodele clasei
+- de oriunde
+- doar din main
+= Din afară folosești metode publice.
+? Ce înseamnă const după o metodă?
++ metoda nu schimbă obiectul
+- metoda returnează o constantă
+- metoda se apelează o singură dată
+= Compilatorul verifică acest lucru.
+? Cum se notează destructorul clasei Cont?
++ ~Cont()
+- !Cont()
+- delete Cont
+= Este apelat automat.
+? Ce este implicit privat?
++ membrii unei class
+- membrii unui struct
+- variabilele globale
+= La struct sunt publici.
+# Excepții: cum tratezi erorile în timpul rulării
+@cuvinte excepții, try, except, finally, raise, throw, catch, eroare la rulare, ValueError, ZeroDivisionError, programul se oprește cu eroare, mate-info
+## Pe scurt
+O excepție este o eroare apărută în timpul rulării, de exemplu împărțirea la zero. Dacă nu o tratezi, programul se oprește. Cu try și except programul poate să continue sau să explice ce s-a întâmplat.
+## Definiții
+try: partea care poate da eroare.
+except: ce faci dacă apare eroarea.
+finally: se execută oricum, cu eroare sau fără.
+raise: pornește tu o excepție.
+## Formule
+Python: try … except ValueError … else … finally
+C++: try { throw 1; } catch (int e) { … }
+## Exemplu rezolvat
+def citeste(text):
+    try:
+        n = int(text)
+        return 100 / n
+    except ValueError:
+        return "nu este număr"
+    except ZeroDivisionError:
+        return "nu pot împărți la zero"
+print(citeste("4"), citeste("abc"), citeste("0"))
+Afișează: 25.0 nu este număr nu pot împărți la zero
+## Greșeli frecvente
+Scrii except: fără tip și ascunzi orice greșeală, inclusiv pe ale tale.
+Pui prea mult cod în try și nu mai știi ce a eșuat.
+Folosești excepții pentru ce se poate verifica ușor cu if.
+## Întrebări
+? Ce excepție dă int("abc")?
++ ValueError
+- ZeroDivisionError
+- IndexError
+= Tipul este bun, dar valoarea nu se poate transforma.
+? Când se execută finally?
++ mereu
+- doar la eroare
+- doar fără eroare
+= Acolo se închid fișierele, de exemplu.
+? Ce excepție dă lista[10] la o listă cu 3 elemente?
++ IndexError
+- ValueError
+- KeyError
+= Poziția nu există.
+? Cum pornești o excepție în Python?
++ raise
+- throw
+- catch
+= throw se folosește în C++.
+? De ce este rău un except: gol?
++ ascunde și erorile neașteptate
+- este mai lent
+- nu este permis
+= Prinde tipul exact de care ai nevoie.

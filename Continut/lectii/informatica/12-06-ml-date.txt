@@ -1,0 +1,292 @@
+@materie Informatică
+@clasa XII
+@capitol Mate-info: date și învățare automată
+# NumPy și pandas: lucrul cu date în Python
+@cuvinte numpy, pandas, DataFrame, array, biblioteci python, csv, analiză de date, tabel în python, medie pe coloană, groupby, mate-info
+## Pe scurt
+NumPy lucrează rapid cu vectori și matrice de numere. pandas lucrează cu tabele, ca într-o foaie de calcul. Împreună sunt începutul oricărui proiect de analiză de date.
+## Definiții
+array: tablou NumPy, cu toate elementele de același tip.
+DataFrame: tabel pandas, cu rânduri și coloane cu nume.
+Operație vectorizată: se aplică tuturor elementelor deodată, fără for.
+CSV: fișier text în care valorile sunt despărțite prin virgule.
+## Formule
+import numpy as np; a = np.array([1, 2, 3]); a * 2; a.mean(); a.shape
+import pandas as pd; t = pd.read_csv("note.csv"); t.head()
+t["nota"].mean(); t[t["nota"] >= 9]; t.groupby("clasa")["nota"].mean()
+## Exemplu rezolvat
+import numpy as np
+note = np.array([7, 9, 10, 6])
+print(note.mean(), note.max())
+print(note[note >= 9])
+Afișează 8.0 10 și apoi [ 9 10]. Condiția note >= 9 dă o listă de True și False, cu care alegi elementele.
+## Greșeli frecvente
+Aștepți ca [1, 2] * 2 să dubleze elementele. La o listă obișnuită se repetă: [1, 2, 1, 2]; doar la array se dublează.
+Folosești and între condiții la pandas; corect este & cu paranteze.
+Uiți valorile lipsă, care strică mediile.
+## Întrebări
+? np.array([1, 2, 3]) * 2 dă:
++ [2 4 6]
+- [1 2 3 1 2 3]
+- eroare
+= Operația se aplică fiecărui element.
+? Ce este un DataFrame?
++ un tabel cu rânduri și coloane
+- o imagine
+- o funcție
+= Este tipul principal din pandas.
+? Ce face t.head()?
++ arată primele 5 rânduri
+- șterge prima coloană
+- sortează tabelul
+= Este prima verificare după citire.
+? Ce funcție citește un fișier CSV în pandas?
++ read_csv
+- open_table
+- load_txt
+= Întoarce un DataFrame.
+? Ce face groupby("clasa")?
++ grupează rândurile după clasă
+- sortează după clasă
+- șterge clasa
+= Urmează de obicei o medie sau o numărare.
+# scikit-learn: primul model de învățare automată
+@cuvinte scikit-learn, sklearn, fit, predict, train_test_split, model de clasificare, regresie, bibliotecă de învățare automată, acuratețe, primul model, machine learning python, mate-info
+## Pe scurt
+scikit-learn este o bibliotecă Python cu modele gata făcute. Pașii sunt mereu aceiași: împarți datele, antrenezi cu fit, prezici cu predict și măsori cât de bine merge pe date nevăzute.
+## Definiții
+X: tabelul cu caracteristici; fiecare rând este un exemplu.
+y: răspunsurile corecte.
+Set de antrenare: datele din care modelul învață.
+Set de test: datele păstrate deoparte pentru verificare.
+Acuratețe: partea de răspunsuri corecte.
+## Formule
+X_a, X_t, y_a, y_t = train_test_split(X, y, test_size=0.2)
+model.fit(X_a, y_a)
+model.predict(X_t)
+model.score(X_t, y_t)
+## Exemplu rezolvat
+Vrem să prezicem dacă un elev ia examenul, după orele de studiu.
+from sklearn.neighbors import KNeighborsClassifier
+X = [[1], [2], [3], [8], [9], [10]]
+y = [0, 0, 0, 1, 1, 1]
+m = KNeighborsClassifier(n_neighbors=3)
+m.fit(X, y)
+print(m.predict([[9], [2]]))
+Afișează [1 0]. Pentru 9 ore, cei mai apropiați trei elevi au promovat.
+## Greșeli frecvente
+Măsori modelul pe datele din care a învățat; rezultatul arată mai bun decât este.
+Dai X ca listă simplă. Trebuie tabel: o listă de rânduri.
+Te bucuri de acuratețe 95% când 95% dintre exemple sunt din aceeași clasă.
+## Întrebări
+? Ce face fit?
++ antrenează modelul pe date
+- desenează graficul
+- împarte datele
+= După fit poți folosi predict.
+? De ce păstrăm date de test?
++ ca să verificăm pe exemple nevăzute
+- ca să antrenăm mai repede
+- ca să avem copie de rezervă
+= Altfel nu știm dacă modelul a învățat sau a memorat.
+? Ce este y?
++ răspunsurile corecte
+- caracteristicile
+- numărul de exemple
+= Modelul caută legătura dintre X și y.
+? Modelul ghicește corect 18 din 20 de exemple. Acuratețea este:
++ 90%
+- 18%
+- 80%
+= 18/20 = 0,9.
+? Ce înseamnă n_neighbors=3?
++ decizia se ia după cei mai apropiați 3 vecini
+- se folosesc 3 coloane
+- se antrenează de 3 ori
+= Clasa majoritară dintre vecini câștigă.
+# Supraînvățare, subînvățare și validare
+@cuvinte overfitting, underfitting, supraînvățare, subînvățare, validare încrucișată, matrice de confuzie, precizie, recall, evaluarea modelului, generalizare, mate-info
+## Pe scurt
+Un model bun merge pe date noi, nu doar pe cele văzute. Dacă a învățat pe de rost, este supraînvățat. Dacă este prea simplu, nu prinde nici tiparul din datele de antrenare.
+## Definiții
+Supraînvățare: foarte bine la antrenare, slab la test.
+Subînvățare: slab și la antrenare, și la test.
+Precizie: dintre cele declarate pozitive, câte sunt într-adevăr pozitive.
+Recall (sensibilitate): dintre cele cu adevărat pozitive, câte au fost găsite.
+Validare încrucișată: datele se împart în k părți și fiecare parte este, pe rând, test.
+## Formule
+precizie = AP/(AP + FP); recall = AP/(AP + FN)
+AP = adevărat pozitive, FP = fals pozitive, FN = fals negative
+## Exemplu rezolvat
+Un filtru de spam marchează 40 de mesaje. 30 sunt spam, 10 sunt bune. În total erau 50 de mesaje spam.
+Precizie = 30/40 = 75%. Recall = 30/50 = 60%.
+Dacă vrei să nu pierzi mesaje bune, contează precizia. La un test medical de depistare contează recall-ul, ca să nu scape bolnavi.
+## Greșeli frecvente
+Alegi modelul după rezultatul la antrenare.
+Te uiți doar la acuratețe când clasele sunt foarte diferite ca mărime.
+Reglezi modelul de multe ori pe setul de test; atunci nici acela nu mai este „nevăzut”.
+## Întrebări
+? 99% la antrenare și 60% la test înseamnă:
++ supraînvățare
+- subînvățare
+- model foarte bun
+= A memorat exemplele.
+? Cum reduci supraînvățarea?
++ mai multe date sau un model mai simplu
+- mai puține date
+- antrenezi mai mult
+= Modelul nu mai are cum să memoreze zgomotul.
+? Precizia răspunde la întrebarea:
++ câte dintre cele marcate pozitive sunt corecte
+- câte pozitive am găsit din toate
+- câte exemple avem
+= A doua este recall-ul.
+? AP = 8, FN = 2. Recall-ul este:
++ 80%
+- 20%
+- 25%
+= 8/(8 + 2).
+? La validarea încrucișată cu k = 5, fiecare exemplu este folosit la test:
++ o dată
+- de 5 ori
+- niciodată
+= Părțile se schimbă pe rând.
+# Rețele neuronale: cum învață
+@cuvinte rețea neuronală, neuron artificial, ponderi, funcție de activare, gradient, backpropagation, strat ascuns, învățare profundă, deep learning, cum învață inteligența artificială, mate-info
+## Pe scurt
+O rețea neuronală este formată din multe calcule simple legate în straturi. Fiecare legătură are o pondere. Învățarea înseamnă să schimbi puțin câte puțin ponderile, ca eroarea să scadă.
+## Definiții
+Neuron artificial: adună intrările înmulțite cu ponderi, adaugă o constantă și aplică o funcție de activare.
+Funcție de activare: face rețeaua neliniară, de exemplu ReLU sau sigmoida.
+Funcție de cost: măsoară cât de greșit este răspunsul.
+Coborârea pe gradient: ponderile se mută în direcția în care costul scade.
+## Formule
+ieșire = f(w₁x₁ + w₂x₂ + … + b)
+ReLU(z) = max(0, z); sigmoida(z) = 1/(1 + e^(−z))
+pondere nouă = pondere − rata de învățare × derivata costului
+## Exemplu rezolvat
+Un neuron cu w₁ = 2, w₂ = −1, b = 1 și ReLU primește x₁ = 3, x₂ = 4.
+z = 2·3 − 1·4 + 1 = 3. Ieșirea: max(0, 3) = 3.
+Un pas de învățare: pondere 2, derivata costului 0,5, rata 0,1. Ponderea nouă: 2 − 0,1·0,5 = 1,95.
+## Greșeli frecvente
+Crezi că rețeaua „înțelege” ca un om. Ea potrivește numere ca să reducă eroarea.
+Alegi rata de învățare prea mare și costul sare în loc să scadă.
+Uiți funcția de activare: fără ea, oricâte straturi fac cât unul singur.
+## Întrebări
+? Ce se schimbă la antrenare?
++ ponderile
+- datele de intrare
+- numărul de clase
+= Structura rămâne, numerele se ajustează.
+? ReLU(−5) este:
++ 0
+- −5
+- 5
+= Valorile negative devin zero.
+? La ce folosește funcția de activare?
++ face posibile relații neliniare
+- mărește viteza
+- citește datele
+= Fără ea rețeaua este o singură funcție liniară.
+? Derivata costului este pozitivă. Ponderea:
++ scade
+- crește
+- rămâne la fel
+= Se scade rata × derivata.
+? Ce este un strat ascuns?
++ un strat între intrare și ieșire
+- un strat șters
+- un strat cu date secrete
+= „Ascuns” înseamnă doar că nu este nici intrare, nici ieșire.
+# Regresia liniară și gradientul, calculate de mână
+@cuvinte regresie liniară, dreapta de regresie, cele mai mici pătrate, predicție, pantă, eroare pătratică, tendință, mate-info
+## Pe scurt
+Regresia liniară găsește dreapta care trece cel mai bine printre puncte. „Cel mai bine” înseamnă că suma pătratelor distanțelor pe verticală este cât mai mică.
+## Definiții
+Reziduu: diferența dintre valoarea reală și cea dată de dreaptă.
+Eroarea pătratică medie: media pătratelor reziduurilor.
+Panta: cât crește y când x crește cu 1.
+## Formule
+y = a·x + b
+a = suma((x − x̄)(y − ȳ)) / suma((x − x̄)²)
+b = ȳ − a·x̄
+## Exemplu rezolvat
+Puncte: (1, 2), (2, 4), (3, 5).
+x̄ = 2, ȳ = 11/3 ≈ 3,667.
+Sus: (−1)(−1,667) + 0 + 1·1,333 = 3. Jos: 1 + 0 + 1 = 2. a = 1,5.
+b = 3,667 − 3 = 0,667. Dreapta: y = 1,5x + 0,667.
+Predicție pentru x = 4: 6,667.
+## Greșeli frecvente
+Prezici mult în afara datelor; tendința poate să nu continue.
+Crezi că legătura arată cauza. Două mărimi pot crește împreună din alt motiv.
+Lași un punct greșit, foarte depărtat; el trage dreapta după el.
+## Întrebări
+? Ce minimizează regresia liniară?
++ suma pătratelor erorilor
+- suma valorilor
+- numărul de puncte
+= De aici numele „cele mai mici pătrate”.
+? y = 3x + 2. Cu cât crește y când x crește cu 1?
++ 3
+- 2
+- 5
+= Este panta.
+? Prin ce punct trece mereu dreapta de regresie?
++ (x̄, ȳ)
+- (0, 0)
+- (1, 1)
+= Rezultă din b = ȳ − a·x̄.
+? Vânzările de înghețată și înecurile cresc împreună. De ce?
++ ambele cresc vara
+- înghețata produce înecuri
+- înecurile cresc vânzările
+= Corelația nu este cauză.
+? Ce este un reziduu?
++ valoarea reală minus valoarea prezisă
+- panta dreptei
+- media lui x
+= Arată cât greșește dreapta la un punct.
+# Etica inteligenței artificiale și protecția datelor
+@cuvinte etica AI, date personale, GDPR, prejudecăți în algoritmi, bias, halucinații, deepfake, folosirea AI la școală, răspundere, mate-info
+## Pe scurt
+Un model învață din date făcute de oameni, deci poate copia și greșelile lor. Cine folosește un astfel de sistem răspunde de rezultat. Datele personale se folosesc doar cu un temei legal și cât este nevoie.
+## Definiții
+Bias: abatere sistematică, de exemplu rezultate mai slabe pentru un grup puțin prezent în date.
+Halucinație: un răspuns inventat, spus cu siguranță.
+Date personale: orice informație despre o persoană care poate fi identificată.
+GDPR: regulamentul european despre datele personale, aplicat din 25 mai 2018.
+## Formule
+Întrebări de pus: De unde sunt datele? Cine lipsește din ele? Ce se întâmplă dacă greșește? Cine verifică?
+## Exemplu rezolvat
+Un program de selecție a angajaților a învățat din angajările vechi, unde erau mai ales bărbați. El dă punctaj mai mic femeilor, deși nimeni nu a scris o astfel de regulă.
+Cauza: datele. Soluții: date echilibrate, verificarea rezultatelor pe grupuri și decizia finală luată de un om.
+## Greșeli frecvente
+Crezi că un calculator este automat obiectiv.
+Copiezi un răspuns generat fără să verifici sursa.
+Pui într-un serviciu online date personale ale altora fără acordul lor.
+## Întrebări
+? De ce poate fi nedrept un model?
++ a învățat din date nedrepte
+- calculatoarele au sentimente
+- are prea multă memorie
+= Datele aduc cu ele și prejudecățile.
+? Ce este o halucinație a unui model?
++ un răspuns inventat care pare sigur
+- o imagine colorată
+- o eroare de curent
+= De aceea verifici sursa.
+? Adresa de e-mail cu numele tău este:
++ dată personală
+- dată publică, fără protecție
+- secret de stat
+= Te poate identifica.
+? Cine răspunde dacă predai o temă generată cu greșeli?
++ tu
+- programul
+- nimeni
+= Cine folosește rezultatul își asumă conținutul.
+? Cum verifici dacă un model este nedrept?
++ compari rezultatele pe grupuri diferite
+- îl rulezi de două ori
+- îi mărești viteza
+= Diferențele mari arată o problemă în date sau în model.
