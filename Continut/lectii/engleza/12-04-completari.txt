@@ -1,0 +1,186 @@
+@materie Limba engleză
+@clasa XII
+@capitol Gramatică și examen, nivel B2
+# Inversion: cum pui accent în engleză
+@cuvinte inversion, never have I, not only but also, hardly when, no sooner than, had I known, inversiune, engleză avansată, emphasis, B2, C1
+## Pe scurt
+Dacă începi propoziția cu o expresie negativă, ordinea devine ca la întrebare: auxiliarul trece înaintea subiectului. Efectul este un ton mai puternic și mai formal.
+## Definiții
+Inversion: auxiliar + subiect + verb, în afirmație.
+Expresii care o cer la început: never, rarely, not only, hardly, no sooner, under no circumstances, only then.
+## Formule
+Never have I seen … = Nu am văzut niciodată …
+Not only did he lie, but he also … = Nu doar că a mințit, dar a și …
+Hardly had we left when it rained. No sooner had we left than it rained.
+Had I known, I would have come = If I had known …
+## Exemplu rezolvat
+Transformă: „I have never eaten such good soup.”
+Pui never la început: Never have I eaten such good soup.
+Transformă: „He rarely calls.” Nu există auxiliar, deci adaugi does: Rarely does he call. Verbul pierde -s.
+## Greșeli frecvente
+Never I have seen: lipsește inversiunea.
+No sooner … when: corect este than.
+Rarely does he calls: după does, verbul este la forma de bază.
+## Întrebări
+? Never ___ such a big dog.
++ have I seen
+- I have seen
+- I saw
+= Auxiliarul trece înaintea subiectului.
+? Hardly had she arrived ___ the phone rang.
++ when
+- than
+- then
+= Hardly … when; no sooner … than.
+? Not only ___ English, but he also speaks French.
++ does he speak
+- he speaks
+- speaks he
+= Se adaugă does.
+? „Had I known” înseamnă:
++ dacă aș fi știut
+- am știut
+- voi ști
+= Înlocuiește if I had known.
+? Under no circumstances ___ open this door.
++ should you
+- you should
+- you
+= Expresie negativă la început.
+# Key word transformations: metodă și structuri
+@cuvinte key word transformation, rewrite the sentence, rescrie propoziția, used to, be used to, it's time, would rather, too enough, unless, despite, although, examen engleză
+## Pe scurt
+Primești o propoziție și un cuvânt obligatoriu. Scrii alta cu același sens. Secretul este să recunoști structura cerută de cuvânt.
+## Definiții
+used to + verb: făceam în trecut. be used to + -ing: sunt obișnuit să.
+would rather + verb de bază: aș prefera. would rather you + past: aș prefera ca tu.
+despite + substantiv sau -ing; although + propoziție.
+## Formule
+too + adjectiv + to = not + adjectiv opus + enough to
+unless = if not
+It's time + past simple: It's time we left.
+start … ago = have … for
+## Exemplu rezolvat
+I started learning English five years ago. (FOR) → I have been learning English for five years.
+He is too young to drive. (ENOUGH) → He is not old enough to drive.
+Although it rained, we went out. (DESPITE) → Despite the rain, we went out.
+If you don't hurry, you'll be late. (UNLESS) → Unless you hurry, you'll be late.
+## Greșeli frecvente
+Schimbi cuvântul dat; el rămâne exact așa.
+Scrii despite of; corect despite sau in spite of.
+Pui not după unless; negația este deja inclusă.
+## Întrebări
+? ___ you study, you will fail.
++ Unless
+- If
+- Despite
+= Dacă nu înveți.
+? I'm not used to ___ early.
++ getting up
+- get up
+- got up
+= Be used to + -ing.
+? It's time we ___ home.
++ went
+- go
+- going
+= Past simple cu sens de prezent.
+? ___ being tired, she finished.
++ Despite
+- Although
+- Because
+= Urmează -ing.
+? She is too short to reach it = She isn't ___ to reach it.
++ tall enough
+- enough tall
+- too tall
+= Enough stă după adjectiv.
+# The passive voice, avansat: have something done, is said to
+@cuvinte causative, have something done, get something done, is said to, it is believed that, pasiv avansat, mi-am reparat mașina, engleză B2
+## Pe scurt
+Când plătești sau rogi pe altcineva să facă ceva, folosești have something done. Când spui o părere generală fără sursă, folosești is said to sau it is believed that.
+## Definiții
+Causative: altcineva face lucrul pentru tine.
+Reporting passive: „se spune că”, „se crede că”.
+## Formule
+have + obiect + participiu trecut: I had my hair cut.
+It is said that he is rich. = He is said to be rich.
+Pentru trecut: He is said to have been rich.
+## Exemplu rezolvat
+„Mi-am reparat mașina la service”: I had my car repaired. Dacă spui I repaired my car, ai reparat-o tu.
+„Se crede că au plecat”: They are believed to have left.
+Timpul se vede la have: I'm having my house painted = tocmai mi se zugrăvește casa.
+## Greșeli frecvente
+I had cut my hair înseamnă că îl tunsesem eu, nu la frizer.
+He is said that he is rich: amestec de două structuri.
+Uiți have been/have left când fapta este în trecut.
+## Întrebări
+? M-am tuns la frizer:
++ I had my hair cut
+- I cut my hair
+- I had cut my hair
+= Altcineva a făcut-o.
+? She is said ___ five languages.
++ to speak
+- that she speaks
+- speaking
+= Is said + to infinitiv.
+? We're having the kitchen ___.
++ painted
+- paint
+- painting
+= Participiu trecut.
+? It is believed that he left = He is believed ___.
++ to have left
+- to leave
+- left
+= Fapta este anterioară.
+? Who repaired it? „I got it repaired” înseamnă:
++ altcineva a reparat
+- eu am reparat
+- nu s-a reparat
+= Get este varianta mai colocvială pentru have.
+# Collocations și false friends
+@cuvinte collocations, false friends, make or do, cuvinte care păcălesc, actually, eventually, sensible, sympathetic, library, a face în engleză, take, heavy rain
+## Pe scurt
+Unele cuvinte merg mereu împreună: make a mistake, do homework. Altele seamănă cu cele românești, dar înseamnă altceva. Le înveți în perechi, nu izolat.
+## Definiții
+Collocation: cuvinte care se folosesc împreună natural.
+False friend: cuvânt care pare cunoscut, dar are alt sens.
+## Formule
+make: a mistake, a decision, friends, money, noise. do: homework, the dishes, your best, business
+actually = de fapt; eventually = în cele din urmă; sensible = rezonabil; sympathetic = înțelegător; library = bibliotecă; novel = roman; fabric = material textil; pathetic = jalnic
+## Exemplu rezolvat
+„Actualmente lucrez la o fabrică” nu este Actually I work in a fabric. Corect: I currently work in a factory.
+„Eventual vin și eu” nu este eventually. Corect: I might come too.
+„Este o persoană sensibilă”: She is a sensitive person. Sensible înseamnă cu capul pe umeri.
+## Greșeli frecvente
+do a mistake: corect make a mistake.
+strong rain: corect heavy rain.
+Traduci „actual” prin actual; actual înseamnă real.
+## Întrebări
+? ___ a decision
++ make
+- do
+- take, mereu greșit
+= Make a decision; take a decision apare în engleza britanică.
+? „Eventually” înseamnă:
++ în cele din urmă
+- eventual
+- mereu
+= Eventual = possibly, maybe.
+? A library este:
++ o bibliotecă
+- o librărie
+- o carte
+= Librărie = bookshop.
+? Which is correct?
++ heavy rain
+- strong rain
+- big rain
+= Este o asociere fixă.
+? I must ___ my homework.
++ do
+- make
+- take
+= Do homework.

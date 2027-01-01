@@ -1,0 +1,179 @@
+@materie Limba engleză
+@clasa X
+@capitol Gramatică și exprimare, nivel B1-B2
+# Used to, would, be used to
+@cuvinte used to, would pentru trecut, be used to, get used to, obiceiuri din trecut, obișnuiam să, sunt obișnuit, diferența
+## Pe scurt
+Used to spune ce făceai în trecut și nu mai faci. Would spune același lucru, dar doar pentru acțiuni repetate. Be used to înseamnă altceva: ești obișnuit cu ceva.
+## Definiții
+used to + verb: obicei sau stare din trecut.
+would + verb: acțiune repetată în trecut, nu stare.
+be used to + substantiv sau -ing: a fi obișnuit cu.
+get used to: a se obișnui.
+## Formule
+I used to play. I didn't use to play. Did you use to play?
+## Exemplu rezolvat
+„Când eram mic, locuiam la țară” este stare: I used to live in the country. Nu poți folosi would.
+„În fiecare vară mergeam la bunici” este acțiune repetată: We used to go / We would go to our grandparents every summer.
+„Sunt obișnuit cu frigul”: I'm used to the cold.
+## Greșeli frecvente
+didn't used to: corect didn't use to.
+I'm used to wake up early: corect waking up.
+I would have a dog când vrei să spui că aveai un câine: corect I used to have.
+## Întrebări
+? I ___ be shy, but now I'm not.
++ used to
+- would
+- am used to
+= Este o stare din trecut.
+? She is used to ___ late.
++ working
+- work
+- worked
+= După be used to urmează -ing.
+? Did you ___ play football?
++ use to
+- used to
+- using to
+= După did, forma de bază.
+? „M-am obișnuit cu orașul”:
++ I got used to the city
+- I used to the city
+- I use the city
+= Get used to = proces.
+? Care este corectă?
++ We would swim every day that summer
+- We would have a big house
+- We would know him
+= Would doar pentru acțiuni repetate.
+# Linking words și paragraful bine construit
+@cuvinte linking words, conectori în engleză, however, therefore, moreover, in addition, although, whereas, paragraf, topic sentence, coherence
+## Pe scurt
+Un paragraf bun are o idee principală, o explicație și un exemplu. Conectorii arată legătura dintre idei: adaugi, opui, dai o cauză sau tragi o concluzie.
+## Definiții
+Topic sentence: prima propoziție, care spune ideea.
+Supporting sentences: explicațiile și exemplele.
+## Formule
+Adăugare: moreover, in addition, also. Opoziție: however, although, whereas
+Cauză: because, since, as. Urmare: therefore, as a result, so
+Exemplu: for instance, such as. Concluzie: in conclusion, to sum up
+## Exemplu rezolvat
+Learning a language opens doors. To begin with, you can talk to more people. For instance, English helps tourists in most countries. Moreover, it improves your memory. However, it takes time, so you need patience.
+Punctuație: However, și Therefore, la început de propoziție sunt urmate de virgulă.
+## Greșeli frecvente
+Although it was late, but we stayed: although și but nu merg împreună.
+Pui conectori la fiecare propoziție.
+Scrii like în loc de such as într-un text formal.
+## Întrebări
+? It was cold. ___, we went swimming.
++ However
+- Therefore
+- Because
+= Idei opuse.
+? He didn't study. ___, he failed.
++ As a result
+- However
+- Although
+= Urmare.
+? ___ it was raining, we went out.
++ Although
+- Despite
+- However
+= Urmează o propoziție cu subiect și verb.
+? What is a topic sentence?
++ ideea principală a paragrafului
+- ultima propoziție
+- titlul
+= De obicei este prima.
+? „Moreover” înseamnă:
++ în plus
+- totuși
+- de exemplu
+= Adaugă un argument.
+# Narrative tenses: cum povestești în engleză
+@cuvinte narrative tenses, past perfect, past continuous, past simple, story, povestire în engleză, when, while, before, after, had done
+## Pe scurt
+Într-o povestire, past simple duce acțiunea înainte, past continuous descrie fundalul, iar past perfect se întoarce la ceva întâmplat mai înainte.
+## Definiții
+Past perfect: had + participiu; acțiune terminată înaintea altei acțiuni din trecut.
+Past perfect continuous: had been + -ing; durata de dinainte.
+## Formule
+fundal: was/were + -ing; acțiune: past simple; mai înainte: had + participiu
+## Exemplu rezolvat
+It was raining (fundal) when I got home (acțiune). I couldn't open the door because I had lost my keys (mai înainte). I had been looking for them for an hour when my brother arrived.
+Ordinea reală: am pierdut cheile → am căutat → a venit fratele.
+## Greșeli frecvente
+Folosești past perfect la fiecare verb din trecut.
+When I arrived, the film started și the film had started au sensuri diferite: în a doua ai întârziat.
+Folosești present perfect cu yesterday.
+## Întrebări
+? When we arrived, the train ___. (plecase deja)
++ had left
+- left
+- was leaving
+= Plecarea este anterioară.
+? I ___ TV when the lights went out.
++ was watching
+- watched
+- had watched
+= Acțiune în desfășurare.
+? She was tired because she ___ all day.
++ had been working
+- works
+- is working
+= Durată dinaintea momentului.
+? Ce timp duce povestea înainte?
++ past simple
+- past perfect
+- present perfect
+= Acțiunile principale.
+? After he ___ dinner, he went out.
++ had finished
+- has finished
+- finishes
+= Prima acțiune din trecut.
+# Countable, uncountable și cantități
+@cuvinte countable, uncountable, substantive nenumărabile, advice, information, news, much many, few little, a piece of, furniture, money
+## Pe scurt
+Unele substantive nu au plural în engleză, deși în română au: informații, sfaturi, mobile. Cu ele nu folosești a/an și nici many.
+## Definiții
+Countable: se pot număra: a book, two books.
+Uncountable: nu se numără: advice, information, news, furniture, money, luggage, homework.
+## Formule
+many, few, a few + plural; much, little, a little + uncountable
+a piece of advice / information / news; a loaf of bread
+few = puțini, prea puțini; a few = câțiva
+## Exemplu rezolvat
+„Am două sfaturi pentru tine”: I have two pieces of advice for you, nu two advices.
+„Știrile sunt bune”: The news is good. Verbul este la singular.
+„Am câțiva prieteni”: I have a few friends. I have few friends înseamnă că am prea puțini.
+## Greșeli frecvente
+informations, advices, furnitures: nu există.
+The news are: corect the news is.
+Confunzi few cu a few.
+## Întrebări
+? She gave me some good ___.
++ advice
+- advices
+- an advice
+= Substantiv nenumărabil.
+? How ___ money do you need?
++ much
+- many
+- few
+= Money este nenumărabil.
+? The news ___ bad.
++ is
+- are
+- were
+= Verb la singular.
+? We have ___ time, hurry up!
++ little
+- few
+- many
+= Time este nenumărabil aici.
+? I have a few friends înseamnă:
++ am câțiva prieteni
+- nu am prieteni
+- am prea puțini prieteni
+= A few este pozitiv.

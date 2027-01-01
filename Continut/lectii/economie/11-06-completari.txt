@@ -1,0 +1,142 @@
+@materie Economie
+@clasa XI
+@capitol Calcule și instituții
+# Elasticitatea cererii: calcule
+@cuvinte elasticitate, coeficient de elasticitate, cerere elastică, cerere inelastică, venit total, modificare procentuală, prețul crește, probleme economie bac
+## Pe scurt
+Elasticitatea arată cât de mult reacționează cumpărătorii când se schimbă prețul. La pâine reacționează puțin, la vacanțe mult. Vânzătorul are nevoie de ea ca să știe dacă o scumpire îi aduce bani.
+## Definiții
+Cerere elastică: coeficientul este mai mare decât 1.
+Cerere inelastică: coeficientul este mai mic decât 1.
+Elasticitate unitară: coeficientul este 1.
+## Formule
+E = −(ΔC/C₀) / (ΔP/P₀)
+Venit total = preț · cantitate
+Elastică: scumpirea scade venitul. Inelastică: scumpirea crește venitul
+## Exemplu rezolvat
+Prețul crește de la 10 la 12 lei, cererea scade de la 100 la 90 de bucăți.
+ΔC/C₀ = −10%; ΔP/P₀ = +20%. E = 10/20 = 0,5: cerere inelastică.
+Venit înainte: 1000 lei. După: 12 · 90 = 1080 lei. A crescut, cum era de așteptat.
+## Greșeli frecvente
+Inversezi raportul: preț sus, cantitate jos.
+Uiți minusul din formulă și spui că elasticitatea este negativă.
+Împarți la valoarea nouă în loc de cea inițială.
+## Întrebări
+? Prețul scade cu 10%, cererea crește cu 30%. E este:
++ 3
+- 1/3
+- 20
+= 30/10.
+? Cererea pentru insulină este:
++ inelastică
+- foarte elastică
+- unitară
+= Bolnavii au nevoie de ea la orice preț.
+? E = 2 și prețul crește cu 5%. Cererea:
++ scade cu 10%
+- crește cu 10%
+- scade cu 2,5%
+= 2 · 5%.
+? Când aduce o scumpire venit mai mare?
++ când cererea este inelastică
+- când cererea este elastică
+- niciodată
+= Se pierd puțini clienți.
+? Ce face cererea mai elastică?
++ existența multor înlocuitori
+- lipsa înlocuitorilor
+- necesitatea
+= Cumpărătorul trece la alt produs.
+# Costuri, productivitate și prag de rentabilitate: calcule
+@cuvinte cost fix, cost variabil, cost mediu, cost marginal, productivitatea muncii, prag de rentabilitate, rata profitului, cifra de afaceri, probleme rezolvate economie
+## Pe scurt
+Costurile fixe rămân la fel oricât produci, cele variabile cresc cu producția. Pragul de rentabilitate este producția de la care nu mai ai pierdere.
+## Definiții
+Cost total = cost fix + cost variabil.
+Cost marginal: cât costă o bucată în plus.
+Productivitatea muncii: producția împărțită la numărul de lucrători sau de ore.
+Cifra de afaceri: preț · cantitate vândută.
+## Formule
+CTM = CT/Q; Cmg = ΔCT/ΔQ
+Prag: Q = CF/(P − CVM)
+Profit = CA − CT; rata profitului la cost = profit/CT · 100
+## Exemplu rezolvat
+Chiria și restul costurilor fixe: 6 000 lei. Fiecare tort costă 40 lei și se vinde cu 100 lei.
+Prag: 6 000/(100 − 40) = 100 de torturi.
+La 150 de torturi: CA = 15 000, CT = 6 000 + 6 000 = 12 000, profit 3 000 lei. Rata profitului la cost: 25%.
+## Greșeli frecvente
+Pui chiria la costuri variabile.
+Confunzi cifra de afaceri cu profitul.
+Calculezi rata profitului la cost împărțind la cifra de afaceri; aceea este altă rată.
+## Întrebări
+? CF = 2 000, P = 50, CVM = 30. Pragul este:
++ 100 de bucăți
+- 40 de bucăți
+- 25 de bucăți
+= 2 000/20.
+? 5 lucrători fac 200 de piese. Productivitatea este:
++ 40 de piese pe lucrător
+- 1000
+- 205
+= 200/5.
+? Costul crește de la 500 la 530 când faci încă 3 bucăți. Costul marginal este:
++ 10
+- 30
+- 530
+= 30/3.
+? Care este cost fix?
++ chiria
+- materia primă
+- ambalajul
+= Se plătește și dacă nu produci.
+? CA = 800, CT = 1 000. Firma are:
++ pierdere de 200
+- profit de 200
+- profit de 1 800
+= 800 − 1 000.
+# Cum funcționează o bancă: depozit, credit, dobândă
+@cuvinte bancă, depozit, credit, DAE, dobândă fixă, dobândă variabilă, IRCC, rată lunară, garantarea depozitelor, BNR, rol bancă, ipotecă
+## Pe scurt
+Banca strânge bani de la cei care economisesc și îi împrumută altora. Câștigă din diferența de dobândă. La un credit, uită-te la DAE și la suma totală, nu doar la rata lunară.
+## Definiții
+Depozit: bani lăsați la bancă pentru dobândă.
+DAE: dobânda anuală efectivă, care cuprinde și comisioanele.
+IRCC: indice de referință pentru creditele în lei ale consumatorilor, cu dobândă variabilă.
+BNR: Banca Națională a României; stabilește dobânda de politică monetară și emite moneda.
+Garantarea depozitelor: până la 100 000 de euro pe persoană și bancă.
+## Formule
+Dobândă simplă: D = S · d · n; compusă: Sₙ = S · (1 + d)ⁿ
+Profitul băncii ≈ dobânzi încasate − dobânzi plătite − cheltuieli
+## Exemplu rezolvat
+Depozit de 10 000 lei, 5% pe an, 3 ani, cu dobândă compusă: 10 000 · 1,05³ = 11 576,25 lei.
+Două credite de 10 000 lei: A are rată 320 lei, 36 de luni: total 11 520. B are rată 230 lei, 60 de luni: total 13 800. B pare mai ieftin lunar, dar costă cu 2 280 lei mai mult.
+## Greșeli frecvente
+Alegi după rata cea mai mică.
+Compari dobânda fără comisioane.
+Uiți că inflația poate fi mai mare decât dobânda depozitului.
+## Întrebări
+? Ce cuprinde DAE, pe lângă dobândă?
++ comisioanele obligatorii
+- salariul tău
+- inflația
+= De aceea este bună la comparat.
+? Cine stabilește politica monetară în România?
++ BNR
+- Ministerul Educației
+- bursa
+= Este banca centrală.
+? 1 000 lei la 10% dobândă simplă, 2 ani. Dobânda:
++ 200 lei
+- 210 lei
+- 100 lei
+= 1 000 · 0,1 · 2.
+? Cum câștigă banca?
++ din diferența dintre dobânzi
+- tipărește bani
+- din taxe de stat
+= Dă credite mai scumpe decât plătește depozitele.
+? Până la ce sumă sunt garantate depozitele?
++ 100 000 de euro
+- 10 000 de euro
+- fără limită
+= Pe deponent și pe bancă.

@@ -1,0 +1,139 @@
+@materie Filosofie
+@clasa XII
+@capitol Autori și texte, completări
+# Descartes și îndoiala metodică
+@cuvinte Descartes, cuget deci exist, cogito ergo sum, îndoială metodică, raționalism, idei înnăscute, geniul rău, certitudine, dualism
+## Pe scurt
+Descartes vrea o bază sigură pentru cunoaștere. Se îndoiește de tot: de simțuri, de vis, chiar de matematică. Descoperă că de un lucru nu se poate îndoi: că se îndoiește, deci gândește, deci există.
+## Definiții
+Îndoială metodică: te îndoiești intenționat, ca să găsești ce rezistă.
+Cogito: „Cuget, deci exist”, formula lui René Descartes (1596-1650).
+Raționalism: rațiunea este izvorul principal al cunoașterii.
+Dualism: mintea și corpul sunt două lucruri diferite.
+## Formule
+simțurile mă înșală → poate visez → poate un geniu rău mă înșală → dar, dacă mă înșală, exist
+## Exemplu rezolvat
+De ce nu merge „merg, deci exist”? Pot visa că merg. Mersul poate fi îndoielnic, dar gândul că merg este sigur gând. De aceea punctul de plecare este gândirea.
+Critică: unii spun că din „există gânduri” nu rezultă imediat un „eu”.
+## Greșeli frecvente
+Crezi că Descartes este un sceptic; îndoiala lui este doar un drum spre certitudine.
+Traduci „cuget” prin „sunt deștept”.
+Îl pui printre empiriști.
+## Întrebări
+? Cine a spus „Cuget, deci exist”?
++ René Descartes
+- Platon
+- John Locke
+= În latină: Cogito, ergo sum.
+? Ce scop are îndoiala lui Descartes?
++ să găsească o certitudine
+- să arate că nimic nu este adevărat
+- să critice religia
+= De aceea se numește metodică.
+? Ce curent reprezintă?
++ raționalismul
+- empirismul
+- utilitarismul
+= Rațiunea este pe primul loc.
+? De ce nu se poate îndoi de gândire?
++ îndoiala este ea însăși gândire
+- pentru că o vede
+- pentru că i-a spus cineva
+= Ar trebui să gândească pentru a se îndoi.
+? Ce este dualismul?
++ separarea dintre minte și corp
+- lupta dintre bine și rău
+- două adevăruri
+= Apare întrebarea cum se influențează.
+# Libertate și responsabilitate: Sartre, Mill, Rousseau
+@cuvinte libertate, responsabilitate, existențialism, Sartre, Mill, Despre libertate, principiul vătămării, Rousseau, contract social, voința generală, determinism
+## Pe scurt
+Ești liber să faci orice? Mill spune: da, cât timp nu faci rău altora. Rousseau spune că libertatea adevărată este să asculți de legea la care ai consimțit. Sartre spune că nu poți scăpa de libertate: și când nu alegi, ai ales.
+## Definiții
+Principiul vătămării (Mill): societatea te poate opri doar ca să împiedice răul făcut altora.
+Contract social: înțelegerea prin care oamenii formează statul.
+Voința generală: binele comun, nu suma dorințelor.
+Existențialism: omul există întâi și apoi se definește prin ce alege.
+Determinism: ideea că tot ce se întâmplă are cauze care nu lasă loc alegerii.
+## Formule
+libertate ↔ responsabilitate: dacă ai ales, răspunzi
+## Exemplu rezolvat
+Trebuie să fie obligatorie centura de siguranță? După Mill, dacă te pui în pericol doar pe tine, statul nu ar trebui să te oblige. Contraargument: accidentul tău îi afectează și pe alții (familia, pasagerii, spitalul). Răspunsul bun arată ambele părți și apoi alege.
+## Greșeli frecvente
+Confunzi libertatea cu „fac ce vreau”.
+Crezi că Sartre spune că totul este permis; el insistă pe răspundere.
+Pui voința generală egală cu votul majorității.
+## Întrebări
+? Ce limitează libertatea la Mill?
++ răul făcut altora
+- părerea majorității
+- tradiția
+= Este principiul vătămării.
+? „Omul este condamnat să fie liber” este ideea lui:
++ Sartre
+- Platon
+- Rousseau
+= Nu poate să nu aleagă.
+? Ce este contractul social?
++ înțelegerea care stă la baza statului
+- un act de vânzare
+- o lege penală
+= La Rousseau, Locke și Hobbes, în forme diferite.
+? Dacă determinismul este adevărat, problema este:
++ dacă mai răspundem de fapte
+- cine are dreptate la vot
+- cât durează viața
+= Răspunderea pare să ceară alegere.
+? La Rousseau, voința generală urmărește:
++ binele comun
+- interesul celui mai bogat
+- orice dorință
+= Nu este simpla adunare a intereselor.
+# Cum scrii la Bac la filosofie: definiție, argument, critică
+@cuvinte bac filosofie, subiecte filosofie, text argumentativ, cum scriu la filosofie, punct de vedere, teză, contraargument, concluzie, concept filosofic
+## Pe scurt
+La filosofie nu contează să ai „părerea bună”, ci să o susții. Definești termenii, spui teza unui filosof, aduci argumentul, pui o obiecție și închei cu poziția ta.
+## Definiții
+Teză: afirmația pe care o susții.
+Argument: motive legate logic de teză.
+Obiecție: un motiv serios împotriva tezei.
+Concept: un termen cu sens precis, de exemplu dreptate.
+## Formule
+definiție → teza autorului → argumentul lui → exemplu → obiecție → concluzia ta
+## Exemplu rezolvat
+Tema: este minciuna permisă uneori?
+Definiție: minciuna este o afirmație falsă făcută cu intenția de a înșela.
+Teza lui Kant: nu este permisă niciodată, pentru că, dacă toți ar minți, nimeni nu ar mai crede pe nimeni.
+Obiecție: a minți un criminal despre locul unde se ascunde cineva pare corect.
+Concluzie: regula este bună, dar viața cuiva poate cântări mai mult.
+## Greșeli frecvente
+Scrii doar ce simți, fără argument.
+Atribui o idee filosofului greșit.
+Folosești ca argument „așa zice toată lumea”.
+Lași concluzia pe dinafară.
+## Întrebări
+? Cu ce începi analiza unei teme?
++ cu definirea termenilor
+- cu concluzia
+- cu o glumă
+= Altfel nu este clar despre ce vorbești.
+? Ce este o obiecție?
++ un motiv împotriva tezei
+- o definiție
+- un exemplu favorabil
+= Arată că ai gândit și cealaltă parte.
+? „Toată lumea crede asta” este:
++ un argument slab
+- o dovadă
+- o definiție
+= Mulți se pot înșela.
+? Kant respinge minciuna pentru că:
++ nu poate deveni regulă pentru toți
+- produce pagube financiare
+- este ilegală
+= Este imperativul categoric.
+? Ce aduce puncte la final?
++ o concluzie legată de argumente
+- un citat la întâmplare
+- repetarea temei
+= Concluzia închide raționamentul.

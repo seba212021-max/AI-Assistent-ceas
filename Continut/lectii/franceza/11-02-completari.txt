@@ -1,0 +1,137 @@
+@materie Limba franceză
+@clasa XI
+@capitol Grammaire et expression, niveau B1
+# Le gérondif et le participe présent
+@cuvinte gérondif, participe présent, en + ant, gerunziu în franceză, en mangeant, simultanéité, manière, ayant, étant, sachant
+## Pe scurt
+Le gérondif se formează cu en și terminația -ant: en parlant. Arată că două acțiuni se petrec în același timp sau cum se face ceva. Participe présent nu are en și ține locul unei propoziții cu qui.
+## Definiții
+Gérondif: en + participe présent; același subiect ca verbul principal.
+Participe présent: invariabil; parlant = qui parle.
+## Formule
+forma nous la prezent, fără -ons, + ant: nous finissons → finissant
+excepții: être → étant, avoir → ayant, savoir → sachant
+## Exemplu rezolvat
+Il mange et il regarde la télé. → Il mange en regardant la télé.
+Mod: Elle a appris le français en écoutant des chansons = a învățat ascultând cântece.
+Les élèves qui parlent anglais → Les élèves parlant anglais.
+## Greșeli frecvente
+Folosești gérondif cu alt subiect: En sortant, la pluie a commencé este greșit.
+Uiți en la gérondif.
+Acorzi participiul prezent: les filles parlant, nu parlantes.
+## Întrebări
+? Gérondif de la finir:
++ en finissant
+- en finant
+- finissant de
+= Nous finissons → finissant.
+? Participe présent de la savoir:
++ sachant
+- savant
+- savoir
+= Este o excepție.
+? Il travaille ___ de la musique.
++ en écoutant
+- écouter
+- écouté
+= Două acțiuni simultane.
+? „Qui parle” se înlocuiește cu:
++ parlant
+- parlé
+- parler
+= Participe présent.
+? Condiția pentru gérondif este:
++ același subiect
+- subiecte diferite
+- verbul la trecut
+= Altfel se folosește o propoziție.
+# La voix passive et la mise en relief
+@cuvinte voix passive, être + participe, par, c'est qui, c'est que, pasiv în franceză, accord, mise en relief, on
+## Pe scurt
+La pasiv, cel care suferă acțiunea devine subiect. Se formează cu être și participiul trecut, care se acordă. Ca să scoți în față un cuvânt, folosești c'est … qui sau c'est … que.
+## Definiții
+Complément d'agent: cel care face acțiunea, introdus prin par.
+Mise en relief: evidențierea unui cuvânt.
+## Formule
+être (la timpul verbului activ) + participe passé acordat + par
+c'est + subiect + qui; c'est + complement + que
+## Exemplu rezolvat
+Activ: Le chat a mangé la souris. Pasiv: La souris a été mangée par le chat. Mangée are -e pentru că souris este feminin.
+Paul a cassé le vase → C'est Paul qui a cassé le vase (Paul, nu altul). C'est le vase que Paul a cassé (vaza, nu altceva).
+Franceza preferă des on: On a volé ma voiture = Mi s-a furat mașina.
+## Greșeli frecvente
+Uiți acordul participiului la pasiv.
+Pui être la alt timp decât verbul activ.
+C'est moi qui a fait: corect c'est moi qui ai fait.
+## Întrebări
+? Pasivul pentru „On construit la maison”:
++ La maison est construite
+- La maison construit
+- La maison a construite
+= Prezent: est + participiu acordat.
+? La lettre ___ écrite par Marie hier.
++ a été
+- est
+- avait
+= Trecut: passé composé al lui être.
+? C'est moi qui ___ raison.
++ ai
+- a
+- est
+= Verbul se acordă cu moi, persoana I.
+? Cu ce se introduce autorul acțiunii?
++ par
+- pour
+- avec
+= Par le chat.
+? C'est ce livre ___ je cherche.
++ que
+- qui
+- dont
+= Livre este complement.
+# Le discours indirect
+@cuvinte discours indirect, vorbire indirectă franceză, il dit que, il a dit que, concordance des temps, demander si, ce que, ce qui
+## Pe scurt
+Când redai ce a spus cineva, adaugi que și schimbi persoanele. Dacă verbul introductiv este la trecut, se schimbă și timpurile.
+## Definiții
+Discours direct: cuvintele exacte, între ghilimele.
+Discours indirect: redarea lor cu que, si, ce que, de.
+Concordance des temps: potrivirea timpurilor.
+## Formule
+présent → imparfait; passé composé → plus-que-parfait; futur → conditionnel présent
+est-ce que → si; qu'est-ce que → ce que; imperativ → de + infinitif
+demain → le lendemain; hier → la veille
+## Exemplu rezolvat
+Il a dit : « Je viendrai demain. » → Il a dit qu'il viendrait le lendemain.
+Elle demande : « Est-ce que tu viens ? » → Elle demande si je viens.
+Il m'a dit : « Ferme la porte ! » → Il m'a dit de fermer la porte.
+## Greșeli frecvente
+Il demande que si: pui doar si.
+Uiți să schimbi je în il.
+Schimbi timpul deși verbul introductiv este la prezent.
+## Întrebări
+? Il dit : « J'ai faim. » → Il dit ___ faim.
++ qu'il a
+- qu'il avait
+- que j'ai
+= Verb la prezent, timpul nu se schimbă.
+? Il a dit : « Je suis fatigué. » → Il a dit qu'il ___ fatigué.
++ était
+- est
+- sera
+= Présent → imparfait.
+? « Qu'est-ce que tu fais ? » → Il demande ___ je fais.
++ ce que
+- que
+- si
+= Qu'est-ce que → ce que.
+? « Attends ! » → Elle me dit ___.
++ d'attendre
+- attendre
+- que j'attends
+= Imperativ → de + infinitiv.
+? Demain devine:
++ le lendemain
+- la veille
+- aujourd'hui
+= La veille înlocuiește hier.
