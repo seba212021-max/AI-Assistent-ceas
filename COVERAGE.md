@@ -57,7 +57,7 @@ Restul materiilor nu sunt complete. Clasa a IX-a are programe noi din anul școl
 | Drept | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă | 7 |
 | Inginerie | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă | 8 |
 | Medicină | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă | 8 |
-| Viața de zi cu zi | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă |
+| Viața de zi cu zi (fără clasă: 33 de lecții) | - | - | - | - | - | - | - | - | - |
 
 ## Cuvinte și întrebări de quiz
 
@@ -87,7 +87,6 @@ Restul materiilor nu sunt complete. Clasa a IX-a are programe noi din anul școl
 | Drept | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă | 1.856 / 35 |
 | Inginerie | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă | 2.082 / 40 |
 | Medicină | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă | 2.180 / 40 |
-| Viața de zi cu zi | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă | lipsă |
 
 ## Cât la sută este acoperit, estimat
 

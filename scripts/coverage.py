@@ -37,13 +37,16 @@ o = ["# Acoperirea conținutului", "", "Fișier generat cu `scripts/coverage.py`
      "## Lecții pe materii și clase", "", "| Materie | " + " | ".join(ROM) + " |", "| --- |" + " ---: |" * len(ROM)]
 extra = [m for m in d if m not in MATERII]
 for m in MATERII + extra:
+    if m in d and not any(c in d[m] for c in ROM): o.append(f"| {m} (fără clasă: {sum(len(x) for c in d[m].values() for x in c.values())} de lecții) |" + " - |" * len(ROM)); continue
     o.append(f"| {m} | " + " | ".join(str(sum(len(x) for x in d[m][c].values()) or "lipsă") if m in d else "lipsă" for c in ROM) + " |")
 # Cât ar trebui: 10 lecții pentru fiecare oră pe săptămână din planul-cadru obișnuit (profil real). Este o măsură de volum, nu o comparație cu programa.
 ORE = {"Limba și literatura română": "4 4 4 4 4 3 3 3", "Matematică": "4 4 4 4 4 4 4 4", "Informatică": "1 1 1 1 4 4 4 4", "Istorie": "2 1 1 2 2 1 1 1", "Geografie": "1 1 1 2 1 1 1 1", "Fizică": "0 2 2 2 3 3 3 3", "Chimie": "0 0 2 2 2 2 2 1", "Biologie": "1 2 2 1 2 2 1 1",
        "Limba engleză": "2 2 2 2 2 2 2 2", "Limba franceză": "2 2 2 2 2 1 1 1", "Logică": "0 0 0 0 1 0 0 0", "Psihologie": "0 0 0 0 0 1 0 0", "Economie": "0 0 0 0 0 0 1 0", "Filosofie": "0 0 0 0 0 0 0 1", "Educație civică": "1 1 1 1 0 0 0 0", "Arte vizuale": "1 1 1 1 0 0 0 0", "Muzică": "1 1 1 1 0 0 0 0", "Educație tehnologică": "1 1 1 1 0 0 0 0", "Limba latină": "0 0 0 1 0 0 0 0"}
 def nl(m, c): return sum(len(x) for x in d[m][c].values()) if m in d else 0
 o += ["", "## Cuvinte și întrebări de quiz", "", "În fiecare căsuță: cuvinte / întrebări.", "", "| Materie | " + " | ".join(ROM) + " |", "| --- |" + " ---: |" * len(ROM)]
-for m in MATERII + extra: o.append(f"| {m} | " + " | ".join(f"{cuv[m, c]:,}".replace(",", ".") + f" / {intr[m, c]}" if cuv[m, c] else "lipsă" for c in ROM) + " |")
+for m in MATERII + extra:
+    if m in d and not any(c in d[m] for c in ROM): continue
+    o.append(f"| {m} | " + " | ".join(f"{cuv[m, c]:,}".replace(",", ".") + f" / {intr[m, c]}" if cuv[m, c] else "lipsă" for c in ROM) + " |")
 o += ["", "## Cât la sută este acoperit, estimat", "", "Metoda: pentru o oră pe săptămână din planul-cadru obișnuit (profil real) am socotit 10 lecții pe an. Procentul este numărul de lecții împărțit la cât ar trebui, cel mult 100. **Este o estimare a volumului, nu o comparație cu programa, capitol cu capitol.**", "",
       "| Materie | " + " | ".join(ROM[:8]) + " |", "| --- |" + " ---: |" * 8]
 tot = collections.defaultdict(lambda: [0, 0])
