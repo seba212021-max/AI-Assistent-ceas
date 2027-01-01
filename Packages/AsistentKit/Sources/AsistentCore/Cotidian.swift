@@ -283,7 +283,7 @@ extension Probleme {
         return Text.goale.contains(g[1]) || Text.goale.contains(g[2]) ? nil : (g[1], g[2])
     }
     static func raport(_ p: Problema) -> R? {
-        guard p.are(#"raport\w*|proportional cu|proportia|parti (?:de|egale)?"#) || p.are(#"impart\w*"#), let g = p.g(#"(\d+) ?(?::|la|/) ?(\d+)(?: ?(?::|la|/) ?(\d+))?(?! ?(?:cm|km|m\b))"#) ?? p.g(#"proportional cu (\d+)(?:,| si) ?(\d+)(?:(?:,| si) ?(\d+))?"#), !p.are("hart|scar|impartit") else { return nil }
+        guard p.are(#"raport\w*|proportional cu|proportia|parti (?:de|egale)?"#) || p.are(#"impart\w*"#), let g = p.g(#"(\d+) ?(?::|la|/) ?(\d+)(?: ?(?::|la|/) ?(\d+))?(?! ?(?:cm|km|m\b))"#) ?? p.g(#"(?:proportional cu|raport(?:ul)?(?: de)?|parti) (\d+)(?:,| si) ?(\d+)(?:(?:,| si) ?(\d+))?"#), !p.are("hart|scar|impartit") else { return nil }
         let r = [g[1], g[2], g[3]].filter { !$0.isEmpty }.map(nr); guard let tot = p.m.first(where: { x in !r.contains(x.n) && x.fel != "procent" }), r.reduce(0, +) > 0 else { return nil }
         guard p.m.filter({ x in !r.contains(x.n) }).count == 1 else { return nil }
         let u = tot.fel == "bani" ? tot.simbol : "", k = tot.n / r.reduce(0, +), v = r.map { $0 * k }; func w(_ x: Double) -> String { u.isEmpty ? s(x) : bani(x, u) }

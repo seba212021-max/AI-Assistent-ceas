@@ -207,6 +207,8 @@ public enum Text {
         // „bunica zice papușoi, ce e ăla?”, „aria cercului formula?”
         t = t.replacingOccurrences(of: #"(?i)^.{0,40}\b(?:zice|zic|zicea|spune|spun|spunea|zis|auzit|citit|scrie)\b (?:de |la |cuvântul |cuvantul |mereu |tot )*[„"]?(\p{L}{3,})[”"]?,?\.? (?:și |si )?ce (?:e|este|i|îi|ii|s|sunt|înseamnă|inseamna)(?: (?:ăla|ala|aia|asta|alea|ăștia))?\W*$"#, with: "ce înseamnă $1", options: .regularExpression)
         t = t.replacingOccurrences(of: #"(?i)^(\p{L}[\p{L} ]{3,40}?),? (?:formula|formla|formula\?)\W*$"#, with: "formula $1", options: .regularExpression)
+        // „care-i treaba cu X”, „cu ce se mănâncă X”, „explică-mi și mie ce-i aia X”: toate cer „ce este X”
+        for (a, b) in vorbire { t = t.replacingOccurrences(of: a, with: b, options: .regularExpression) }
         // „sunetulu”: ultima literă uitată
         t = t.replacingOccurrences(of: #"\b(\p{L}{3,}ulu)\b"#, with: "$1i", options: .regularExpression)
         // „h2so4”: formula scrisă cu litere mici
@@ -231,6 +233,16 @@ public enum Text {
         if t.range(of: #"(?i)^\W*(?:who|what|when|where)\b"#, options: .regularExpression) != nil { for (a, b) in engleza { t = t.replacingOccurrences(of: a, with: b, options: .regularExpression) } }
         return t
     }
+    static let vorbire: [(String, String)] = [
+        (#"(?i)^\W*care(?:-i|i| e| este) (?:treaba|faza|chestia|povestea|șmecheria|smecheria|ideea|secretul) cu "#, "ce este "),
+        (#"(?i)^\W*cu ce se m[ăa]n[âa]nc[ăa] (?!(?:sarmal|mamalig|mămălig|paste|pastel|peste|pește|supa|ciorb|micii|fript|branz|brânz)\w*)"#, "ce este "),
+        (#"(?i)^\W*ce(?:-i|i| e| este| sunt|-s) cu (?=\p{L}{3,}(?: \p{L}+){0,3}\W*$)"#, "ce este "),
+        (#"(?i)^\W*(?:explic[ăa]-mi|zi-mi|spune-mi|l[ăa]mure[șs]te-m[ăa]) (?:și mie |si mie |te rog |și mie te rog )?ce(?:-i|i| e| este|-s| sunt) (?:aia|ăla|ala|alea|ăia|asta|cu) "#, "ce este "),
+        (#"(?i)\bnu (?:prea )?(?:pricep|m[ăa] prind la|le am cu|o am cu|m[ăa] descurc (?:cu|la)|dau de cap[ăa]t la) "#, "nu înțeleg "),
+        (#"(?i)^\W*cine(?:-i|i| e| este| a fost| era) (?:tipul|ăla|ala|omul|cel|cea|tipa|persoana|nenea|savantul|inventatorul|scriitorul|autorul) (?:ăla |ala )?(?:care|ce) (?=a\b|au\b)"#, "cine "),
+        (#"(?i)^\W*(cum (?:se |as |aș |să |sa )?(?:spune|zice|zici|spui|spun|zic)|cum(?:-i|i| e| este)) ((?:în|in|pe) (?:limba )?(?:englez[ăa]|francez[ăa]|german[ăa]|spaniol[ăa]|italian[ăa]|latin[ăa])) (?:la |pentru )?[„"]?([^?„”"]+?)[”"]?\W*$"#, "$1 $3 $2"),
+        (#"(?i)^\W*ce (?:scrie|se [îi]nt[âa]mpl[ăa]|se petrece) (?:în|in) (?:cartea |romanul |nuvela |piesa |basmul |povestea )?(.+?),? (?:pe scurt|ca rezumat|rezumat)\W*$"#, "rezumat $1"),
+    ]
     /// Întrebările scurte în engleză se aduc la forma românească, fiindcă textele sunt în română.
     static let engleza: [(String, String)] = [(#"(?i)^\W*who (?:wrote|has written) "#, "cine a scris "), (#"(?i)^\W*who (?:invented) "#, "cine a inventat "), (#"(?i)^\W*who (?:discovered) "#, "cine a descoperit "), (#"(?i)^\W*who (?:painted) "#, "cine a pictat "), (#"(?i)^\W*what is the capital(?: city)? of "#, "care este capitala "), (#"(?i)^\W*when was (.+?) born\W*$"#, "când s-a născut $1"), (#"(?i)^\W*when did (.+?) die\W*$"#, "când a murit $1"), (#"(?i)^\W*where was (.+?) born\W*$"#, "unde s-a născut $1"), (#"(?i)^\W*who (?:is|was) "#, "cine este "), (#"(?i)^\W*what (?:is|are) (?:a |an |the )?"#, "ce este ")]
     static let sinonime: [String: [String]] = {

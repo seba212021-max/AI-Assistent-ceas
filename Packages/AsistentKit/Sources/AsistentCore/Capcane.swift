@@ -13,7 +13,7 @@ extension Liceu {
         (#"\b(?:kilogram|litru|kg|l|litrul|kilogramul)\b.*\bcost.*\b\d+ ?(?:g|grame|de grame|ml|mililitri)\b"#, #"/|0,|1000|1\s000"#),
         // banii primiți se adună, oricare ar fi regula care a răspuns
         (#"^\W*(?:eu )?(?:am|aveam) \d+ .*\b(?:primesc|gasesc|am primit|am gasit|mi se dau)\b.*\bcat"#, #"\+"#),
-        (#"\bin plus\b.*\?|\?.*\bin plus\b"#, #"−|-|\+"#),
+        (#"\bin plus\b.*\?|\?.*\bin plus\b"#, #"−|-|\+|in plus"#),
         (#"\b(?:al doilea|a doua)\b.*(?:reducere|redus|ieftin)"#, #"\+|%"#),
         (#"\b(?:de la|peste) \d+ (?:de )?[a-z]+\b.*\d+ ?% reducere"#, "reducerea|sub "),
         (#"\bani mai (?:mare|mic)"#, "ani|suma|cel mare"),

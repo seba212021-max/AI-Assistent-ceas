@@ -6,7 +6,7 @@ import Foundation
 extension Cautare {
     struct Forma { var nr: Double; var treapta: Int; var bun: Bool { treapta > 0 } }
     /// Cât costă o greșeală, față de frecvența cuvântului (logaritm natural).
-    static let pretGreseala = 5.0, minimNecunoscut = 0.2, bonus = [1.5, 2.7, 5.0]   // alt cuvânt, din lecții, din vorbirea de zi cu zi
+    static let pretGreseala = 5.0, minimNecunoscut = 0.2, bonus = [1.5, 2.7, 6.5]   // alt cuvânt, din lecții, din vorbirea de zi cu zi
     static let taste: [UInt8: [UInt8]] = Dictionary(uniqueKeysWithValues: ["asqwz", "bvngh", "cxvdf", "dsfecx", "ewrds", "fdgrcv", "gfhtvb", "hgjybn", "iuojk", "jhkunm", "kjlim", "lkop", "mnjk", "nbmhj", "oipkl", "pol", "qwa", "retdf", "sadwzx", "tryfg", "uyihj", "vcbfg", "wqeas", "xzcsd", "ytugh", "zxas"].map { let u = Array($0.utf8); return (u[0], Array(u.dropFirst())) })
     /// Simboluri, funcții și unități: nu sunt cuvinte greșite.
     static let semne: Set<String> = ["sin", "cos", "tg", "ctg", "tan", "lim", "log", "arctg", "arcsin", "arccos", "sqrt", "mod", "div", "kwh", "max", "min", "cmmdc", "cmmmc", "nacl", "hcl", "naoh", "koh", "kcl", "nahco", "caco", "ohm", "mol", "atm", "bar", "ppm", "adn", "arn", "atp", "pib", "tva", "html", "css", "sql", "cpu", "gpu", "ram", "usb", "php", "python", "java", "int", "float", "string", "for", "while", "print", "input", "pop", "push", "append", "def", "len", "stl", "bfs", "dfs", "ascii", "http", "https", "www", "gps", "led", "xor", "and", "not", "abc", "abcd", "mnp", "ron", "eur", "usd", "gbp", "pdf", "cas", "cass", "ong", "onu", "ue", "sua", "urss", "nato", "ipa", "imc", "dna", "rna", "ok"]

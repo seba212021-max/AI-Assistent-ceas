@@ -90,8 +90,10 @@ public enum Probleme {
         for x in try! NSRegularExpression(pattern: #"(\d+) (?:h|min) (\d+) (?:min|s)\b"#).matches(in: t, range: NSRange(t.startIndex..., in: t)) { are.append(nr(String(t[Range(x.range(at: 1), in: t)!])) * 60 + nr(String(t[Range(x.range(at: 2), in: t)!]))) }
         let scari: [Double] = [1, 100, 1000, 60, 3600, 3.6, 10, 1e6, 1e9, 24, 7, 12, 30, 2].flatMap { [$0, 1 / $0] }
         return p.m.filter { x in
-            guard x.n.isFinite, x.n != 1, !x.fel.isEmpty else { return false }
-            var c = scari.map { x.n * $0 } + [x.n * x.n]; if x.fel == "procent" { c += [1 + x.v, 1 - x.v, 100 - x.n, 100 + x.n] }
+            guard x.n.isFinite, x.n != 1 else { return false }
+            // „8 oameni”, „12 vagoane”: și numărul de lucruri trebuie folosit; anii calendaristici, clasele și rangurile nu sunt cantități
+            if x.fel.isEmpty { guard x.simbol.count >= 4, !x.simbol.hasPrefix("part"), x.n >= 2, !(1000...2100).contains(x.n), !["este", "sunt", "pentru", "care", "daca", "atunci", "apoi", "radacini", "solutii", "cifre", "dupa", "inainte", "prin", "calculeaza", "unde", "cand", "este", "egal", "minus", "plus"].contains(x.simbol), !p.are(#"gratis|gratuit|cadou|la pret(?:ul)? de \d"#) else { return false } }
+            var c = scari.map { x.n * $0 } + [x.n * x.n]; if x.fel.isEmpty { c += [x.n + 1, x.n - 1] }; if x.fel == "procent" { c += [1 + x.v, 1 - x.v, 100 - x.n, 100 + x.n] }
             return !c.contains { y in are.contains { abs($0 - y) <= 2e-3 * max(abs(y), 1e-9) } }
         }.map { s($0.n) + ($0.simbol == "%" ? "%" : $0.simbol.isEmpty ? "" : " " + $0.simbol) }
     }
@@ -104,7 +106,7 @@ public enum Probleme {
         // întâi regula care folosește toate numerele din enunț; dacă niciuna nu o face, prima găsită (iar `nefolosite` o oprește mai departe)
         let p = Problema(q), n = Problema(normal(p.t), brut: p.brut); var rezerva: R?
         func bun(_ r: R?) -> R? { guard let r else { return nil }; if nefolosite(q, r).isEmpty, !Liceu.nepotrivit(q, r) { return r }; rezerva = rezerva ?? r; return nil }
-        if let r = bun(cuvinte(n)) ?? bun(scoala(p)) ?? bun(cotidian(p)) { return r }
+        if let r = bun(viata(n)) ?? bun(cuvinte(n)) ?? bun(scoala(p)) ?? bun(cotidian(p)) { return r }
         for f in [ecuatieChimica, ph, stoechiometrie, gaze, incrucisare, legatDeX, adn, complement, numarare, zile, ore, rate, tva, dobanda, inflatie, elasticitate, bacsis, reduceri, vopsea, rotunde, drum, curent, descarcare, medie, harta,
                   cadere, rezistente, carnot, optica, franare, foton, injumatatire, oscilatii, energie, mase, miscare, regulaDeTrei] { if let r = bun(f(p)) { return r } }
         return rezerva
@@ -565,9 +567,10 @@ public enum Probleme {
         let gol = c.simbol.isEmpty || c.fel.isEmpty && !ok(c, a) && !ok(c, b)
         guard !ok(a, b), p.toate("grade").count < 2, !(p.are(#"\bde la\b.*\bla\b"#) && p.m.contains { $0.fel == "viteză" }) else { return nil }
         let (x, y): (Marime, Marime)
-        if ok(c, a) || gol && c.simbol.isEmpty && p.are(#"(?:pentru|la|cu|fac|au) \#(Int(c.n))\W*$"#) { (x, y) = (a, b) } else if ok(c, b) { (x, y) = (b, a) } else { return nil }
+        if ok(c, a) || gol && c.simbol.isEmpty && p.are(#"(?:pentru|la|cu|fac|au|costa|platesc|iau|pe|cumpar|vin) \#(Int(c.n))\W*$"#) { (x, y) = (a, b) } else if ok(c, b) { (x, y) = (b, a) } else { return nil }
         guard x.v > 0, y.v > 0, c.v > 0 else { return nil }
-        let invers = (p.are("muncitor|robinet|pomp|zugrav|utilaj|excavat|tractoa|instalat") && y.fel == "timp") || x.fel == "viteză" && y.fel == "timp" || p.are("(?:hrana|provizii|mancare) (?:pentru|ajung)") && y.fel == "timp"
+        let oameni = p.are(#"\b(?:oameni|persoane|prieteni|elevi|tarani|mesteri|angajati|frati|colegi|baieti)\b"#) && p.are(#"\b(?:sapa|termina|fac|face|construi\w*|zugrav\w*|vopsesc|culeg|munc\w*|lucr\w*|ridica|monteaza|curata|repara|descarca|gata)\b"#) && !p.are("consum|mananc|bea|beau")
+        let invers = (p.are("muncitor|robinet|pomp|zugrav|utilaj|excavat|tractoa|instalat") || oameni) && y.fel == "timp" || x.fel == "viteză" && y.fel == "timp" || p.are("(?:hrana|provizii|mancare) (?:pentru|ajung)") && y.fel == "timp"
         let cv = c.simbol.isEmpty ? c.n : c.v, xv = c.simbol.isEmpty ? x.n : x.v, r = invers ? y.n * xv / cv : y.n * cv / xv
         let u = y.simbol, rot = y.fel == "bani" ? bani(r, u) : "\(s(r)) \(u)"
         return R(rezultat: rot, pasi: [invers ? "Invers proporțional: mai mult înseamnă mai puțin timp." : "Direct proporțional (regula de trei simplă).", "\(s(y.n)) · \(s(invers ? xv : cv)) / \(s(invers ? cv : xv)) = \(s(r)) \(u)"])

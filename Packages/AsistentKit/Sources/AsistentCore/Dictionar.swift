@@ -35,6 +35,15 @@ extension Cautare {
     }
 
     /// Ce se cere și despre ce cuvânt, cu diacriticele scrise de utilizator.
+    /// Perechi de antonime uzuale, pentru cuvintele la care dicționarul nu le dă.
+    static let opuse: [String: String] = {
+        var r: [String: String] = [:]
+        for g in ["bun/rău", "mare/mic", "înalt/scund", "lung/scurt", "lat/îngust", "gros/subțire", "greu/ușor", "tare/moale", "cald/rece", "fierbinte/înghețat", "nou/vechi", "tânăr/bătrân", "frumos/urât", "deștept/prost", "inteligent/prost", "harnic/leneș", "curajos/laș", "curajos/fricos", "generos/zgârcit", "darnic/avar", "vesel/trist", "fericit/nefericit", "bogat/sărac", "plin/gol", "curat/murdar", "uscat/ud", "umed/uscat", "repede/încet", "rapid/lent", "devreme/târziu", "aproape/departe", "sus/jos", "înainte/înapoi", "înăuntru/afară", "deschis/închis", "aprins/stins", "început/sfârșit", "intrare/ieșire", "a urca/a coborî", "a intra/a ieși", "a deschide/a închide", "a începe/a termina", "a câștiga/a pierde", "a cumpăra/a vinde", "a da/a lua", "a iubi/a urî", "a râde/a plânge", "a construi/a dărâma", "a aprinde/a stinge", "a crește/a scădea", "a aduna/a scădea", "a înmulți/a împărți", "prieten/dușman", "pace/război", "zi/noapte", "lumină/întuneric", "viață/moarte", "adevăr/minciună", "dragoste/ură", "bucurie/tristețe", "curaj/teamă", "putere/slăbiciune", "bogăție/sărăcie", "victorie/înfrângere", "succes/eșec", "noroc/ghinion", "ordine/dezordine", "liniște/zgomot", "gălăgios/liniștit", "calm/agitat", "răbdător/nerăbdător", "politicos/obraznic", "modest/îngâmfat", "modest/lăudăros", "sincer/mincinos", "cinstit/necinstit", "sincer/fals", "adevărat/fals", "corect/greșit", "drept/strâmb", "simplu/complicat", "ușor/dificil", "clar/neclar", "limpede/tulbure", "dulce/amar", "sărat/nesărat", "viu/mort", "sănătos/bolnav", "puternic/slab", "gras/slab", "adânc/superficial", "ascuțit/bont", "neted/aspru", "des/rar", "mult/puțin", "tot/nimic", "mereu/niciodată", "primul/ultimul", "maxim/minim", "pozitiv/negativ", "activ/pasiv", "static/dinamic", "concret/abstract", "optimist/pesimist", "egoist/altruist", "ospitalier/neospitalier", "ieftin/scump", "interior/exterior", "intern/extern", "nord/sud", "est/vest", "stânga/dreapta", "permis/interzis", "obligatoriu/facultativ", "legal/ilegal", "moral/imoral", "vizibil/invizibil", "posibil/imposibil", "atent/neatent", "ordonat/dezordonat", "recunoscător/nerecunoscător", "încrezător/neîncrezător", "sigur/nesigur", "celebru/necunoscut", "efemer/etern", "trecător/veșnic", "a uita/a-și aminti", "a accepta/a refuza", "a permite/a interzice", "a lăuda/a critica", "a apropia/a îndepărta", "a uni/a despărți", "a ataca/a apăra", "a respecta/a disprețui"] {
+            let p = g.split(separator: "/").map(String.init)
+            for (a, b) in [(p[0], p[1]), (p[1], p[0])] { let k = Text.faraDiacritice(a).lowercased(); for c in [k, k.hasPrefix("a ") ? String(k.dropFirst(2)) : k] where !(r[c]?.components(separatedBy: ", ").contains(b) ?? false) { r[c] = r[c].map { $0 + ", " + b } ?? b } }
+        }
+        return r
+    }()
     static func despreCuvant(_ q: String) -> (cerere: Cerere, cuvant: String)? {
         let t = Text.cuvinte(Text.faraRugaminte(q)).joined(separator: " "), al = #"(?:(?:pentru|la|al|a|ale|ai|lui|de|cu|cuvantului|cuvantul|cuvintele|termenului|verbului|substantivului|adjectivului) )*"#
         let da = #"^(?:(?:care|ce|cum|da|dami|zi|vreau|stii|gaseste)(?: mi)?(?: e| este| sunt| ii| i| se spune)?(?: un| niste| cateva| doua| trei| \d+)? )?"#, limbi = limbiDictionar.keys.sorted().joined(separator: "|")
@@ -43,8 +52,8 @@ extension Cautare {
             return x.split(separator: " ").map { w in l.last { Text.cuvinte($0).joined(separator: " ") == w } ?? String(w) }.joined(separator: " ")
         }
         func scurt(_ x: String) -> Bool { x.split(separator: " ").count <= 3 }
-        if let g = Calcul.gaseste(da + "sinonim(?:ul|e|ele)? " + al + "(.+)$", t), scurt(g[1]) { return (.sinonime, original(g[1])) }
-        if let g = Calcul.gaseste(da + "(?:antonim(?:ul|e|ele)?|opusul|contrarul) " + al + "(.+)$", t), scurt(g[1]) { return (.antonime, original(g[1])) }
+        if let g = Calcul.gaseste(da + "(?:sinonim(?:ul|e|ele)?|(?:alt|un alt|alte) cuv(?:ant|inte)|(?:un )?cuvant(?:ul)? (?:asemanator|apropiat|similar|cu acelasi (?:sens|inteles)|cu sens asemanator)|cum altfel (?:pot |as putea |se poate )?(?:spun|spune|zic|zice|sa spun|sa zic)(?: la)?)(?: ca)? " + al + "(.+)$", t), scurt(g[1]) { return (.sinonime, original(g[1])) }
+        if let g = Calcul.gaseste(da + "(?:antonim(?:ul|e|ele)?|opusul|contrarul|contrariul|inversul|cuvantul opus|cuvant opus|cuvantul contrar|cuvant contrar) " + al + "(.+)$", t), scurt(g[1]) { return (.antonime, original(g[1])) }
         if let g = Calcul.gaseste(da + "pluralul " + al + "(.+)$", t) ?? Calcul.gaseste("^(?:cum (?:se (?:spune|zice|scrie)|e|este|face) )?(?:la plural )?(.+?) la plural$", t) ?? Calcul.gaseste("^cum (?:se (?:spune|zice|scrie)|e|este|face) la plural " + al + "(.+)$", t), scurt(g[1]) { return (.plural, original(g[1])) }
         if let g = Calcul.gaseste("^ce (?:parte de vorbire|gen|fel de cuvant) (?:e|este|are|i)(?: cuvantul| substantivul)? (.+)$", t), scurt(g[1]) { return (.fel, original(g[1])) }
         if let g = Calcul.gaseste("^(?:cum (?:se |as |sa )?(?:spune|zice|zici|spui|spun|zic|traduce|traduc|scrie)(?: la)?|tradu|traducerea|ce inseamna) (.+?) (?:in|pe) (?:limba )?(\(limbi))$", t), scurt(g[1]), let l = limbiDictionar[g[2]] { return (.traducere(l), original(g[1])) }
@@ -83,6 +92,7 @@ extension Cautare {
         case .sinonime, .antonime:
             let nume = cerere == .sinonime ? "Sinonime" : "Antonime"
             guard let p = fisaCuvant(w) else { return nu("Cuvântul „\(w)” nu este în dicționar.") }
+            if cerere == .antonime, sectiune(p, nume) == nil, let o = Cautare.opuse[Text.faraDiacritice(w).lowercased()] { return gata(p[0], "Antonime pentru „\(w)”: \(o).") }
             guard let s = sectiune(p, nume) ?? deBaza(p).flatMap({ sectiune($0, nume) }) else { return nu("Dicționarul nu dă \(nume.lowercased()) pentru „\(w)”.") }
             return gata(s, "\(nume) pentru „\(s.fisa.titlu)”: \(s.text)")
         case .plural:
