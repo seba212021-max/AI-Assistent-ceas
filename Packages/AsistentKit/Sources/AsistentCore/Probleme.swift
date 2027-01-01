@@ -97,7 +97,9 @@ public enum Probleme {
     }
     typealias R = RezultatCalcul
 
-    public static func rezolva(_ q: String) -> RezultatCalcul? {
+    public static func rezolva(_ intrebare: String) -> RezultatCalcul? {
+        // „x⁴”: exponentul scris sus nu se pierde
+        var q = intrebare; for (i, c) in "⁴⁵⁶⁷⁸⁹".enumerated() { q = q.replacingOccurrences(of: "([a-z)])\(c)", with: "$1^\(i + 4)", options: .regularExpression) }
         guard q.contains(where: \.isNumber) || q.contains("→") || q.contains("->") || q.contains("anagrame") || q.contains("izomeri") || q.contains(where: \.isUppercase) || Text.faraDiacritice(q).range(of: #"(?i)fahr|celsius|kelvin|molar|jumatat|sfert|treim|electron|cate zile|atomic|simbol|unitat|masoar|masuram|\binch|\btol\b|\bmil[ae]\b|\bcati (?:cm|km|m)\b"#, options: .regularExpression) != nil else { return nil }
         // întâi regula care folosește toate numerele din enunț; dacă niciuna nu o face, prima găsită (iar `nefolosite` o oprește mai departe)
         let p = Problema(q), n = Problema(normal(p.t), brut: p.brut); var rezerva: R?
@@ -215,7 +217,7 @@ public enum Probleme {
         let t = d.v / v.v; return R(rezultat: "≈ \(durata(t))", pasi: ["1 byte = 8 biți: \(s(v.n)) \(v.simbol) = \(s(v.v / 1e6)) MB/s", "\(s(d.v / 1e6)) MB / \(s(v.v / 1e6)) MB/s = \(s(t)) s", "În practică durează mai mult, pentru că viteza variază."])
     }
     static func medie(_ p: Problema) -> R? {
-        guard p.are(#"\bnot[ae]|\bmedi[ae]"#), !p.are(#"\bmedia (?:mea )?(?:la|a|din|pe) \#(NL) (?:de )?note"#), p.m.allSatisfy({ $0.fel == "" || $0.n <= 10 }) else { return nil }
+        guard p.are(#"\bnot[ae]|\bmedi[ae]"#), !p.are(#"\b\#(NL) (?:de )?note\b"#), p.m.allSatisfy({ $0.fel == "" || $0.n <= 10 }) else { return nil }
         let tinta = p.g(#"\bmedi[ae](?: finala| generala)?(?: de| sa fie| la|:| sa iasa)? ?(?:de )?(?:minim |cel putin )?(\#(N))"#).map { nr($0[1]) }
         var v = p.m.map(\.n).filter { $0 >= 1 && $0 <= 10 }
         if let t = tinta, p.are("trebui|nevoie|iau|iei|sa am|obtin") {
@@ -561,7 +563,7 @@ public enum Probleme {
         func fel(_ x: Marime) -> String { x.fel.isEmpty ? Text.radacina(x.simbol) : x.fel }
         func ok(_ x: Marime, _ y: Marime) -> Bool { !fel(x).isEmpty && fel(x) == fel(y) }
         let gol = c.simbol.isEmpty || c.fel.isEmpty && !ok(c, a) && !ok(c, b)
-        guard !ok(a, b), !(p.are(#"\bde la\b.*\bla\b"#) && p.m.contains { $0.fel == "viteză" }) else { return nil }
+        guard !ok(a, b), p.toate("grade").count < 2, !(p.are(#"\bde la\b.*\bla\b"#) && p.m.contains { $0.fel == "viteză" }) else { return nil }
         let (x, y): (Marime, Marime)
         if ok(c, a) || gol && c.simbol.isEmpty && p.are(#"(?:pentru|la|cu|fac|au) \#(Int(c.n))\W*$"#) { (x, y) = (a, b) } else if ok(c, b) { (x, y) = (b, a) } else { return nil }
         guard x.v > 0, y.v > 0, c.v > 0 else { return nil }

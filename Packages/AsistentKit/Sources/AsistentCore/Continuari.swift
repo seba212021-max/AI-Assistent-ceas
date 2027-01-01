@@ -8,7 +8,14 @@ extension Dialog {
 
     static func urmatoarea(_ q: String, _ baza: String, vechi: [String]) -> String? {
         let t = Text.faraDiacritice(q).trimmingCharacters(in: CharacterSet(charactersIn: " ?.!")).lowercased(), b = Text.faraDiacritice(baza.replacingOccurrences(of: "²", with: "^2").replacingOccurrences(of: "³", with: "^3").replacingOccurrences(of: "⁴", with: "^4")).trimmingCharacters(in: CharacterSet(charactersIn: " ?.!"))
-        return functie(t, b) ?? coeficient(q, baza) ?? valori(t, baza) ?? bani(q, t, baza) ?? altNume(q, t, baza) ?? opera(q, t, baza, vechi)
+        return diferenta(t, b) ?? functie(t, b) ?? coeficient(q, baza) ?? valori(t, baza) ?? bani(q, t, baza) ?? altNume(q, t, baza) ?? opera(q, t, baza, vechi)
+    }
+
+    /// „Ce e mai mare, 3/4 sau 5/7?” → „cu cât?”
+    static func diferenta(_ t: String, _ b: String) -> String? {
+        guard Calcul.gaseste(#"^(?:si |dar )?(?:cu cat|care (?:e|este) diferenta|ce diferenta (?:e|este)(?: intre ele)?)(?: (?:e|este) mai (?:mare|mic))?$"#, t) != nil, let g = Calcul.gaseste(#"(?i)\bmai (?:mare|mic)a?\b[^\d-]*(-?\d+(?:[.,/]\d+)?) (?:sau|ori|decat|ca|si) (-?\d+(?:[.,/]\d+)?)\W*$"#, b) else { return nil }
+        func v(_ s: String) -> Double { let p = s.replacingOccurrences(of: ",", with: ".").split(separator: "/").compactMap { Double($0) }; return p.count == 2 ? p[0] / p[1] : p.first ?? 0 }
+        return v(g[1]) >= v(g[2]) ? "\(g[1]) - \(g[2])" : "\(g[2]) - \(g[1])"
     }
 
     /// „dar f(−1)?”, „și derivata în 2?”, „dar integrala de la 0 la 2?”: aceeași funcție.

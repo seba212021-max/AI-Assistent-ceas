@@ -58,8 +58,8 @@ public enum Asamblare {
         }
         if oprit { return .mesaj("Nu sunt sigur că pot rezolva problema asta fără greșeală. Împarte-o în pași mai scurți și întreabă-mă pe rând.", apropiate: []) }
         // „Un tricou costă 200 lei”: sunt doar date, încă nu s-a întrebat nimic; o problemă asemănătoare din lecții n-ar fi răspunsul
-        if !q.contains("?"), Text.faraDiacritice(q).lowercased().range(of: #"^\W*(?:eu )?(?:am|aveam|un|o|doi|doua|primesc|castig) (?!cum|cand|voie|dreptul).*\b\d+(?:[.,]\d+)? ?(?:de )?(?:lei|euro|kg|km|km/h|m/s|litri|ore)\b[^.]*\W*$"#, options: .regularExpression) != nil,
-           Text.faraDiacritice(q).lowercased().range(of: #"\b(?:cat|cata|cati|cate|ce|care|cand|cum|cine|unde|calculeaza|afla|spune|vreau|explica|rezolva|ajuta\w*|afle|determina)\b"#, options: .regularExpression) == nil { return .mesaj("Am reținut datele. Ce vrei să calculez?", apropiate: []) }
+        if !q.contains("?"), Text.faraDiacritice(q).lowercased().range(of: #"^\W*(?:eu )?(?:am|aveam|un|o|doi|doua|primesc|castig) (?!cum|cand|voie|dreptul).*\b\d+(?:[.,]\d+)? ?(?:de )?(?:lei|euro|kg|km|km/h|m/s|litri)\b[^.]*\W*$"#, options: .regularExpression) != nil,
+           Text.faraDiacritice(q).lowercased().range(of: #"\b(?:cat|cata|cati|cate|ce|care|cand|cum|cine|unde|calculeaza|afla|spune|explica|rezolva|ajuta\w*|afle|determina)\b"#, options: .regularExpression) == nil { return .mesaj("Am reținut datele. Ce vrei să calculez?", apropiate: []) }
         if let x = c.capitalaGresita(q) { return .gasit(Rezultat(gasite: [x.gasit], aproape: [], apropiate: [], corecturi: [:], termeni: []), extras: x.text) }
         // cuvinte: sinonime, plural, traduceri; „ce înseamnă X” întâi din lecții
         if let x = Cautare.despreCuvant(q), !(x.cuvant.count > 1 && q.contains(x.cuvant.uppercased()) && x.cerere == .inteles) {

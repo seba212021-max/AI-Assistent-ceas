@@ -11,6 +11,14 @@ extension Liceu {
         (#"\b(?:moduri|feluri|aseza|aranja).*\b(?:cerc|masa rotunda)\b"#, "rotund|cerc"),
         (#"\b(?:ieftin|scump|reduce\b|reducere)"#, #"%|−|-|\+|/|[·*] ?[01][,.]"#),
         (#"\b(?:kilogram|litru|kg|l|litrul|kilogramul)\b.*\bcost.*\b\d+ ?(?:g|grame|de grame|ml|mililitri)\b"#, #"/|0,|1000|1\s000"#),
+        // banii primiți se adună, oricare ar fi regula care a răspuns
+        (#"^\W*(?:eu )?(?:am|aveam) \d+ .*\b(?:primesc|gasesc|am primit|am gasit|mi se dau)\b.*\bcat"#, #"\+"#),
+        (#"\bin plus\b.*\?|\?.*\bin plus\b"#, #"−|-|\+"#),
+        (#"\b(?:al doilea|a doua)\b.*(?:reducere|redus|ieftin)"#, #"\+|%"#),
+        (#"\b(?:de la|peste) \d+ (?:de )?[a-z]+\b.*\d+ ?% reducere"#, "reducerea|sub "),
+        (#"\bani mai (?:mare|mic)"#, "ani|suma|cel mare"),
+        (#"\bzar\w*\b.*\bmai m\w+\b.*\b(?:si|dar)\b.*\b(?:par|impar|prim)\b"#, " si "),
+        (#"[a-z]\^[4-9]|[a-z][⁴-⁹]"#, #"\^|[³-⁹]|numeric|t ="#),
         (#"\bprimele? \d+.*\bgratuit|\bsub \d+ (?:lei|kg|km).*\bpeste \d+"#, "prim|peste|sub|transe|gratuit"),
     ]
     /// Cine, de ce, unde: nu cer un număr, oricâte cifre ar fi în întrebare.
@@ -44,7 +52,7 @@ extension Liceu {
         // „am 200 lei și cheltui 45; cât mai am?”
         if let g = x.g(#"^\W*(?:eu )?(?:am|aveam|primesc|am primit) (\#(N)) ?(?:de )?(lei|euro|dolari)\b(.*?)\b(?:cat|cati bani|cati lei) (?:mai am|imi (?:mai )?(?:raman|ramane)|mi-a(?:u)? (?:mai )?ramas|raman[e]?)\W*$"#), !g[3].contains(where: { "%/?".contains($0) }), !x.are(#"\bpe (?:zi|luna|saptamana)|fiecare|rate|la suta|jumatate|sfert|treime|bucat|\b\d+ (?:de )?(?!lei|euro|dolari|si\b|iar|pe\b|apoi|cat|cu\b)[a-z]{3,}"#) {
             let c = Calcul.gaseste("\\b(?:cheltui|dau|dat|platesc|platit|pierd|pierdut|cheltuit)\\b", g[3]), v = Probleme.toateGrupurile("\\b(\(N))\\b", g[3]).map { nr($0[1]) }, tot = nr(g[1]), r = tot - v.reduce(0, +)
-            if c != nil, !v.isEmpty, !x.are("primesc.*primesc|castig|adaug") { return R(rezultat: r < 0 ? "Nu ajung: lipsesc \(Probleme.bani(-r, p.una("bani")!.simbol))" : Probleme.bani(r, p.una("bani")!.simbol), pasi: ["\(s(tot)) − \(v.map { s($0) }.joined(separator: " − ")) = \(s(r))"]) }
+            if c != nil, !v.isEmpty, !x.are("primesc.*primesc|castig|adaug|gasesc|gasit|(?:am|aveam) .*\\bprim") { return R(rezultat: r < 0 ? "Nu ajung: lipsesc \(Probleme.bani(-r, p.una("bani")!.simbol))" : Probleme.bani(r, p.una("bani")!.simbol), pasi: ["\(s(tot)) − \(v.map { s($0) }.joined(separator: " − ")) = \(s(r))"]) }
         }
         // „media la 4 note e 8; ce notă îmi trebuie pentru 8,4?”
         if x.are(#"\bnota\b"#), let g = x.g(#"\bmedia (?:mea )?(?:la|a|din|pe) (\#(NLB)) (?:de )?note (?:e|este|de|=) ?(\#(N))\b[^.?]*[.;,?]?.*?(?:media|pentru|sa am|ajung la|devina)[^\d]*(\#(N))\W*$"#).map({ (Probleme.nl($0[1]), nr($0[2]), nr($0[3])) }) ?? x.g(#"\bmedia (?:mea )?(?:e |este |de )?(\#(N)) (?:din|la|pe|cu|dupa) (\#(NLB)) (?:de )?note\b.*?(?:media|pentru|sa am|ajung la|devina)[^\d]*(\#(N))\W*$"#).map({ (Probleme.nl($0[2]), nr($0[1]), nr($0[3])) }), g.1 <= 10, g.2 <= 10 {
@@ -84,7 +92,7 @@ extension Liceu {
         // unul plătește dublu
         if x.are(#"\bunul (?:plateste|da|pune) (?:dublu|de doua ori|triplu|de trei ori)"#), let b = p.una("bani"), p.toate("bani").count == 1, let n = x.g(#"\b(\#(Probleme.NL)) (?:de )?(?:prieteni|persoane|colegi|oameni|frati|amici)"#).map({ Probleme.nl($0[1]) }), n > 1 { let k: Double = x.are("triplu|trei ori") ? 3 : 2, a = b.v / (n - 1 + k); return x.are("ceilalti (?:platesc|dau)|cat (?:platesc|dau|plateste|da)? ?(?:fiecare )?(?:ceilalti|dintre ceilalti)|ceilalti fiecare|fiecare dintre ceilalti") ? R(rezultat: c(a), pasi: ["Părți: \(s(n - 1)) + \(s(k)) = \(s(n - 1 + k))", "\(s(b.v)) / \(s(n - 1 + k)) = \(c(a)) (o parte; unul dă \(s(k)))"]) : R(rezultat: c(a * k), pasi: ["Părți: \(s(n - 1)) + \(s(k)) = \(s(n - 1 + k)); o parte = \(s(b.v)) / \(s(n - 1 + k)) = \(c(a))", "\(s(k)) · \(s(a)) = \(c(a * k))"]) }
         // două lucruri care pornesc odată și se repetă la 15 și la 20 de minute
-        if x.are("din nou|iar(?:asi)? (?:impreuna|odata|in acelasi timp)|iar impreuna"), x.are("impreuna|odata|acelasi timp|simultan"), case let T = x.toate(#"\b(\d+) ?(?:de )?(?:minute|min|zile|ore)?\b(?!:)"#).map({ $0[1] }).filter({ !$0.isEmpty }), let o = x.g(#"\b(\d{1,2}):(\d\d)\b"#), x.are("minute|min") {
+        if x.are(#"din nou|iar(?:asi)? (?:impreuna|odata|in acelasi timp)|iar impreuna|(?:cand|la ce ora)\b[^?]*\b(?:impreuna|odata|simultan|acelasi timp)"#), x.are("impreuna|odata|acelasi timp|simultan"), case let T = x.toate(#"\b(\d+) ?(?:de )?(?:minute|min|zile|ore)?\b(?!:)"#).map({ $0[1] }).filter({ !$0.isEmpty }), let o = x.g(#"\b(\d{1,2}):(\d\d)\b"#), x.are("minute|min") {
             let n = x.toate(#"(?<![:\d])(\d+)(?![:\d])"#).compactMap { Int($0[1]) }.filter { $0 > 0 }; guard !T.isEmpty, (2...4).contains(n.count) else { return nil }
             func cd(_ a: Int, _ b: Int) -> Int { b == 0 ? a : cd(b, a % b) }; let m = n.reduce(1) { $0 / cd($0, $1) * $1 }, t = (Int(o[1])! * 60 + Int(o[2])! + m) % 1440; return R(rezultat: "La \(t / 60):\(t % 60 < 10 ? "0" : "")\(t % 60)", pasi: ["Cel mai mic multiplu comun al lui \(n.map(String.init).joined(separator: ", ")) este \(m)", "\(o[0]) + \(m) min"])
         }
@@ -117,7 +125,7 @@ extension Liceu {
         // energia unui aparat în kWh
         if x.are("kwh|kilowat"), x.are("cat[ae]? (?:energie|curent)|cat consuma|ce energie|cati kwh"), let w = p.una("putere"), p.toate("putere").count == 1, p.toate("bani").isEmpty, let g = x.g(#"\b(\#(N)) (?:de )?(minute|min|ore|h)\b"#), !x.are("pe zi|zilnic|zile|saptaman|luna") { let h = nr(g[1]) / (g[2].hasPrefix("m") ? 60 : 1); return R(rezultat: "\(s(w.v / 1000 * h)) kWh", pasi: ["\(s(w.v / 1000)) kW · \(s(h)) h = \(s(w.v / 1000 * h)) kWh"]) }
         // un zar: „mai mare ca 4”
-        if x.are("probabilit|sansa|sanse"), x.are(#"\b(?:un|1) zar\b"#), !x.are("suma|zaruri|de \\d+ ori"), let g = x.g(#"\bmai (mare|mic) (?:de|ca|decat) (?:cat )?([1-6])\b"#), let k = Int(g[2]) { let r = g[1] == "mare" ? 6 - k : k - 1; return R(rezultat: r == 0 ? "0, imposibil" : "\(fractie(r, 6)) ≈ \(s(Double(r) / 6 * 100, 2))%", pasi: ["Cazuri favorabile: \(r) din 6"]) }
+        if x.are("probabilit|sansa|sanse"), x.are(#"\b(?:un|1) zar\b"#), !x.are("suma|zaruri|de \\d+ ori"), !x.are(#"\b(?:par|impar|prim|divizibil|multiplu)\b"#), let g = x.g(#"\bmai (mare|mic) (?:de|ca|decat) (?:cat )?([1-6])\b"#), let k = Int(g[2]) { let r = g[1] == "mare" ? 6 - k : k - 1; return R(rezultat: r == 0 ? "0, imposibil" : "\(fractie(r, 6)) ≈ \(s(Double(r) / 6 * 100, 2))%", pasi: ["Cazuri favorabile: \(r) din 6"]) }
         // notația științifică
         if x.are("stiintific"), let g = x.g(#"(?<![\w.,])(\d+(?:[.,]\d+)?)(?![\w^·*])"#), x.toate(#"\d+(?:[.,]\d+)?"#).count == 1 { let v = nr(g[1]); guard v > 0 else { return nil }; let e = Int(floor(log10(v))), m = v / pow(10, Double(e)), sus = ["-": "⁻", "0": "⁰", "1": "¹", "2": "²", "3": "³", "4": "⁴", "5": "⁵", "6": "⁶", "7": "⁷", "8": "⁸", "9": "⁹"]; return R(rezultat: "\(s(m, 6)) · 10" + String(e).map { sus[String($0)]! }.joined(), pasi: ["Virgula se mută \(abs(e)) locuri spre \(e < 0 ? "dreapta" : "stânga")"]) }
         // reducere în procente sau în lei: care e mai bună
@@ -138,7 +146,7 @@ extension Liceu {
         // descompunerea în factori primi
         if x.are(#"factori primi"#), let g = x.g(#"\b(\d{1,12})\b"#), x.toate(#"\d+"#).count == 1, var n = Int(g[1]), n > 1 { let N0 = n; var r: [(Int, Int)] = [], d = 2; while d * d <= n { var e = 0; while n % d == 0 { n /= d; e += 1 }; if e > 0 { r.append((d, e)) }; d += 1 }; if n > 1 { r.append((n, 1)) }; let sus = ["0": "⁰", "1": "¹", "2": "²", "3": "³", "4": "⁴", "5": "⁵", "6": "⁶", "7": "⁷", "8": "⁸", "9": "⁹"]; let t = r.map { "\($0.0)" + ($0.1 > 1 ? String($0.1).map { sus[String($0)]! }.joined() : "") }.joined(separator: " · "); return r.count == 1 && r[0].1 == 1 ? R(rezultat: "\(N0) e număr prim", pasi: ["Nu se împarte la niciun prim până la √\(N0)"]) : R(rezultat: t, pasi: ["\(N0) se împarte pe rând la cele mai mici numere prime"]) }
         // suplement, complement, al treilea unghi
-        if let g = x.g(#"\b(\#(N)) ?(?:°|de grade|grade)"#), let h = x.g(#"\b(suplement|complement)(?:ul|ar)"#), x.toate(#"\d+(?:[.,]\d+)? ?(?:°|de grade|grade)"#).count == 1 { let t: Double = h[1] == "suplement" ? 180 : 90, v = t - nr(g[1]); guard v >= 0 else { return R(rezultat: "Nu are \(h[1])", pasi: ["E mai mare de \(s(t))°"]) }; return R(rezultat: "\(s(v))°", pasi: ["\(s(t))° − \(g[1])° = \(s(v))°"]) }
+        if let g = x.g(#"\b(\#(N)) ?(?:°|de grade|grade)"#), let h = x.g(#"\b(suplement|complement)(?:ul|ar)"#), !x.are("mai mare|mai mic|ori"), x.toate(#"\d+(?:[.,]\d+)? ?(?:°|de grade|grade)"#).count == 1 { let t: Double = h[1] == "suplement" ? 180 : 90, v = t - nr(g[1]); guard v >= 0 else { return R(rezultat: "Nu are \(h[1])", pasi: ["E mai mare de \(s(t))°"]) }; return R(rezultat: "\(s(v))°", pasi: ["\(s(t))° − \(g[1])° = \(s(v))°"]) }
         if x.are("triunghi"), x.are("al treilea|celalalt unghi|al 3-lea"), x.are("unghi"), case let U = x.toate(#"\b(\d+(?:[.,]\d+)?) ?(?:°|de grade|grade)"#), U.count == 2 { let a = nr(U[0][1]), b = nr(U[1][1]); guard a + b < 180 else { return R(rezultat: "Nu există un asemenea triunghi", pasi: ["\(s(a))° + \(s(b))° nu poate fi 180° sau mai mult"]) }; return R(rezultat: "\(s(180 - a - b))°", pasi: ["180° − \(s(a))° − \(s(b))° = \(s(180 - a - b))°"]) }
         // penalizare pe zi de întârziere
         if x.are("penaliz|penalit|intarzier"), let b = p.una("bani"), p.toate("bani").count == 1, let q = x.g(#"(\#(N)) ?(?:%|la suta) (?:pe|/|pentru fiecare) ?zi"#), let z = x.g(#"\b(\d+) (?:de )?zile"#) { let pen = b.v * nr(q[1]) / 100 * nr(z[1]), doar = x.are(#"\b(?:ce|cat[ae]?) (?:e |este |sunt )?penal"#); return R(rezultat: c(doar ? pen : b.v + pen), pasi: ["Penalizare: \(s(b.v)) · \(q[1])% · \(z[1]) zile = \(c(pen))"] + (doar ? [] : ["\(s(b.v)) + \(s(pen)) = \(c(b.v + pen))"])) }

@@ -1,0 +1,18 @@
+import XCTest
+@testable import AsistentCore
+
+/// Formulări vecine cu cele deja reparate, găsite la a treia trecere a auditului separat: a doua condiție din enunț schimbă rezultatul.
+final class ConditiiTests: XCTestCase {
+    private func verifica(_ l: [(String, String)], file: StaticString = #filePath, line: UInt = #line) {
+        for (q, a) in l { let r = Calcul.rezolva(q)?.rezultat ?? Probleme.rezolva(q)?.rezultat ?? "-"; XCTAssertTrue(r.replacingOccurrences(of: "\u{202F}", with: "").contains(a), "\(q) → \(r), se aștepta \(a)", file: file, line: line) }
+    }
+    func testBipatrate() { verifica([("Câte soluții reale are ecuația x⁴ - 10x² + 9 = 0?", "4 soluții"), ("Rezolvă în R ecuația x⁴ - 7x² + 10 = 0", "√5"), ("Câte rădăcini reale are x^4 + 3x^2 + 2 = 0?", "Nicio"), ("Rezolvă ecuația bipătrată x⁴ - 8x² - 9 = 0", "= 3")]) }
+    func testBaniInOrdine() { verifica([("Am 300 lei și primesc 40, apoi cheltui 90. Cât mai am?", "250 lei"), ("Am 90 lei, cheltui 30 și găsesc 15. Cât am?", "75 lei"), ("Am 300 lei, cheltui 10% și apoi încă 50 lei. Cât mai am?", "220 lei"), ("O bluză de 120 lei se ieftinește cu 25%, apoi mai scade cu 15 lei. Cât costă acum?", "75 lei")]) }
+    func testVarste() { verifica([("Ana e cu 2 ani mai mare decât Dan, Dan cu 5 ani mai mare decât Ion, Ion are 8 ani. Câți ani au împreună?", "36 ani"), ("Maria e cu 4 ani mai mare decât Ioana. Peste 2 ani vor avea împreună 30 de ani. Câți ani are Ioana?", "11 ani"), ("Fratele meu e cu 6 ani mai mare decât mine. Împreună avem 30 de ani. Câți ani am eu?", "12 ani")]) }
+    func testGazeInKelvini() { verifica([("Un gaz ocupă 3 l la 27°C. Ce volum are la 227°C, la presiune constantă?", "5 l"), ("Un balon are 2 atm la 27°C. Ce presiune are la 87°C, la volum constant?", "2,4 atm")]); XCTAssertNil(Calcul.rezolva("se dizolvă 30 g la 20°C; câte grame la 40°C?") ?? Probleme.rezolva("se dizolvă 30 g la 20°C; câte grame la 40°C?")) }
+    func testDinVolum() { verifica([("O sferă are volumul 36π cm³. Ce rază are?", "3 cm"), ("Un cilindru are volumul 80π și înălțimea 5. Cât e raza?", "4"), ("Un con are volumul 12π cm³ și raza 3 cm. Cât e înălțimea?", "4 cm"), ("Un cub are volumul 64 cm³. Cât e suma muchiilor?", "48")]) }
+    func testNotaPentruMedie() { verifica([("După 3 note am media 7. Cât trebuie să iau ca să urc la 7,5?", "Nota 9"), ("După 4 note am media 8. Cât îmi trebuie ca să urc la 8,4?", "Nota 10"), ("După 9 note am media 6. Cât trebuie să iau ca să urc la 7?", "Nu ajunge")]) }
+    func testSanse() { verifica([("Am 3 bile roșii și 7 albe. Scot două fără întoarcere. Ce șansă e să fie una roșie și una albă?", "7/15"), ("O urnă are 3 bile negre și 5 albe. Extrag două bile. Care e probabilitatea să fie de culori diferite?", "15/28"), ("Ce probabilitate e să iasă la un zar un număr mai mare ca 3 și impar?", "1/6"), ("Arunc un zar. Care e probabilitatea să iasă un număr par sau mai mare decât 4?", "2/3")]) }
+    func testUnghiuri() { verifica([("Un unghi e cu 10 grade mai mare decât complementul lui. Cât are?", "50°"), ("Un unghi e cu 60 de grade mai mic decât suplementul lui. Cât are?", "60°"), ("Care e suplementul unui unghi de 35 de grade?", "145")]) }
+    func testCumparaturi() { verifica([("Un tricou e 80 lei, al doilea e cu 50% reducere. Cât plătesc pe 2?", "120 lei"), ("Un bilet costă 20 lei, de la 10 bilete ai 25% reducere. Cât costă 12 bilete?", "180 lei"), ("Un bilet costă 20 lei, de la 10 bilete ai 25% reducere. Cât costă 8 bilete?", "160 lei"), ("Iau un credit de 10000 lei și plătesc 500 lei pe lună timp de 2 ani. Cât dau în plus?", "2000 lei"), ("Un autobuz vine la 12 minute, altul la 18. Au plecat împreună la 8:15. Când mai pleacă împreună?", "8:51")]) }
+}

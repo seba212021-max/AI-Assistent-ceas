@@ -59,6 +59,7 @@ extension Probleme {
 
     static func forme(_ p: Problema) -> R? {
         let vreaV = p.are("volum"), vreaA = p.are(#"\bari[ae]|suprafat"#), vreaP = p.are("perimetr|lungimea (?:cercului|unui cerc)|circumferint"), vreaD = p.are("diagonal"), lat = p.are("lateral"), vreaI = p.are("ipotenuz"), vreaG = p.are("generatoare")
+        guard !(vreaV && p.are(#"\b(?:ce|care (?:e|este)|cat (?:e|este)|afla|calculeaza|determina) (?:\w+ )?(?:raza|inaltime\w*|diametru\w*|generatoare\w*|latura|muchia)\b"#)) else { return nil }
         guard vreaV || vreaA || vreaP || vreaD || vreaI || vreaG else { return nil }
         let l = p.m.filter { $0.fel == "lungime" || $0.fel.isEmpty }, sim = l.first { $0.fel == "lungime" }?.simbol ?? "", x = l.map { m in sim.isEmpty || m.fel.isEmpty ? m.n : m.v / (dupaNume[sim]?.3 ?? 1) }
         guard !x.isEmpty, x.allSatisfy({ $0 > 0 }) else { return nil }

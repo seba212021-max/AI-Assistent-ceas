@@ -90,8 +90,14 @@ extension Cautare {
             let comun = !cine && q0.range(of: "(?:^|\\P{L})" + NSRegularExpression.escapedPattern(for: x.prefix(1).uppercased()), options: .regularExpression) == nil && !q0.contains(where: \.isUppercase)
             for p in pachete where p.enciclopedie {
                 let exact = comun ? ((try? p.sql.toate("SELECT id FROM document WHERE titlu IN (?,?)", [.text(x.prefix(1).uppercased() + x.dropFirst()), .text(original.prefix(1).uppercased() + original.dropFirst())]) { $0.int(0) }) ?? []) : []
-                for d in exact + p.intocmai(x) + p.intocmai(w.joined(separator: " ")) + p.numit(rad.joined(separator: " ")) where !p.ascunse.contains(d) {
-                    guard let pas = (try? p.pasaje(doc: d))?.first(where: { $0.titlu != Atribut.sectiune }) else { continue }
+                // „Alexandru cel Bun” are articolul lui: nu se trece la orice alt Alexandru
+                let intreg = p.intocmai(x), scurtat = !intreg.isEmpty && w.count < x.split(separator: " ").count
+                for d in exact + intreg + (scurtat ? [] : p.intocmai(w.joined(separator: " ")) + p.numit(rad.joined(separator: " "))) where !p.ascunse.contains(d) {
+                    let toate = (try? p.pasaje(doc: d)) ?? []
+                    // prima secțiune poate fi doar un rând cu anii; atunci vorbește următoarea
+                    guard let pas = toate.first(where: { $0.titlu != Atribut.sectiune && (!intreg.contains(d) || $0.text.range(of: #"\b(?:este|sunt|era|erau|a fost|au fost)\b"#, options: .regularExpression) != nil) }) else { continue }
+                    // „volumul” nu e rezervația Võlumäe: un nume comun se potrivește doar cu terminațiile românești
+                    if comun, !exact.contains(d), w.count == 1, let r = rad.first, let tt = Text.cuvinte(pas.fisa.titlu).first, tt.hasPrefix(r), tt.dropFirst(r.count).range(of: #"^(?:u|ul|ului|a|e|i|ii|ie|ia|iei|le|lor|uri|urile|ea|ele|lui|re|ri|ul ui|at|ata|ari|are)?$"#, options: .regularExpression) == nil, !w[0].hasPrefix(tt), !tt.hasPrefix(w[0]) { continue }
                     let prop = Text.propozitii(pas.text); guard let s = prop.first, s.count > 25, s.range(of: #"se poate referi|poate însemna|pot însemna|poate să însemne|se pot referi|poate desemna|următoarele sensuri|\bse referă la:"#, options: .regularExpression) == nil else { continue }
                     if s.range(of: #"\b(?:este|sunt|e|era|erau|a fost|au fost|reprezintă|înseamnă|constă|desemnează|numește)\b"#, options: .regularExpression) == nil { continue }
                     if let materie, Dialog.materia(Text.cuvinte(pas.fisa.titlu).joined(separator: " ")) != nil, pas.fisa.materie == materie { return gata(pas, s) }

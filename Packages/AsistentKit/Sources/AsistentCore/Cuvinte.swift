@@ -347,7 +347,7 @@ extension Probleme {
     }
     static func nota4(_ p: Problema) -> R? {
         guard p.are(#"\bce nota|\bcat (?:trebuie sa iau|imi trebuie)"#), let m = p.g(#"\bmedia\b[^.?\d]{0,30}(\#(N))"#) else { return nil }
-        let t = nr(m[1]), n = p.m.filter { $0.fel.isEmpty && $0.n >= 1 && $0.n <= 10 && $0.n == $0.n.rounded() && $0.n != t }.map(\.n); guard n.count >= 2, t <= 10, t >= 1, !p.are(#"\b(?:la|din|cu|am) \#(NL) note"#) else { return nil }
+        let t = nr(m[1]), n = p.m.filter { $0.fel.isEmpty && $0.n >= 1 && $0.n <= 10 && $0.n == $0.n.rounded() && $0.n != t }.map(\.n); guard n.count >= 2, t <= 10, t >= 1, !p.are(#"\b\#(NL) (?:de )?note\b"#) else { return nil }
         let x = t * Double(n.count + 1) - n.reduce(0, +); return R(rezultat: x > 10 ? "Nu ajunge o singură notă" : x <= 1 ? "Orice notă" : x == 10 ? "Nota 10" : "Cel puțin \(s(x))", pasi: ["Suma de care ai nevoie: \(s(t)) · \(n.count + 1) = \(s(t * Double(n.count + 1)))", "Ai deja: \(n.map { s($0) }.joined(separator: " + ")) = \(s(n.reduce(0, +)))", "\(s(t * Double(n.count + 1))) − \(s(n.reduce(0, +))) = \(s(x))\(x > 10 ? ", mai mult decât 10" : "")"])
     }
     static func masaApei(_ p: Problema) -> R? {

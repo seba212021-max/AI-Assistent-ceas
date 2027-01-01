@@ -63,7 +63,7 @@ extension Probleme {
         var t = p.toate("timp")
         // „unul în 20 de minute, altul în 30”: unitatea se spune o singură dată
         if t.count == 1, let g = p.g(#"\b(?:al doilea|a doua|altul|alta|celalalt|cealalta|unul|una)\D{0,24}\b(?:in|de) (\#(N))(?! ?[a-z%])"#) { t.append(Marime(n: nr(g[1]), fel: "timp", simbol: t[0].simbol, factor: t[0].factor, loc: 0, cuvant: "")) }
-        guard t.count >= 2, t.count <= 3, p.are(#"impreuna|amandoi|amandoua|ambele|toate (?:trei|deschise)|deodata|in acelasi timp|simultan"#), p.are(#"\bcat|\bcand|\bcate"#), p.toate("viteză").isEmpty, p.una("bani") == nil else { return nil }
+        guard t.count >= 2, t.count <= 3, p.are(#"impreuna|amandoi|amandoua|ambele|toate (?:trei|deschise)|deodata|in acelasi timp|simultan"#), p.are(#"\bcat|\bcand|\bcate"#), p.toate("viteză").isEmpty, p.una("bani") == nil, !p.are(#"\bani mai|\bvarst|\bcati ani\b"#) else { return nil }
         let scurge = p.are(#"goles|evacu|scurg|se pierde"#), a = t.map(\.v), rata = scurge && a.count == 2 ? 1 / a[0] - 1 / a[1] : a.reduce(0) { $0 + 1 / $1 }
         let u = t[0]; guard rata > 0 else { return R(rezultat: "Nu se umple niciodată", pasi: ["Se scurge cel puțin la fel de repede cum se umple."]) }
         let x = 1 / rata, semn = scurge && a.count == 2 ? " − " : " + "
@@ -370,6 +370,8 @@ extension Probleme {
         let tot = e.reduce(0) { $0 + nr($1[1]) }, coada = p.t.components(separatedBy: CharacterSet(charactersIn: ".?!")).filter { $0.range(of: "sans|probabil", options: .regularExpression) != nil }.last ?? p.t
         let radacini = e.map { Text.radacina($0[2]) }, cerute = Text.cuvinte(coada).map(Text.radacina)
         guard let i = radacini.indices.last(where: { x in cerute.contains { $0.prefix(4) == radacini[x].prefix(4) } && (Calcul.gaseste("\(e[x][1]) (?:de )?(?:[a-z]+ )?\(e[x][2])", coada) == nil || cerute.filter { $0.prefix(4) == radacini[x].prefix(4) }.count > 1) }) ?? radacini.indices.first(where: { x in cerute.contains { $0.prefix(4) == radacini[x].prefix(4) } }) else { return nil }
+        // „una roșie și una albă”: două culori deodată nu sunt o singură culoare
+        let curata = coada.replacingOccurrences(of: #"\d+ (?:de )?(?:[a-z]+ )?[a-z]{3,}"#, with: " ", options: .regularExpression), cc = Set(Text.cuvinte(curata).map { String(Text.radacina($0).prefix(4)) }); guard Set(radacini.map { String($0.prefix(4)) }).filter(cc.contains).count < 2, !p.are("culori diferite") else { return nil }
         let k = Calcul.gaseste(#"\b(doua|doi|trei|patru|2|3|4) (?:bile )?(?:\w+ )?"#, coada).map { nl($0[1]) } ?? 1, n = nr(e[i][1]), inapoi = p.are(#"cu (?:inapoiere|repunere|returnare)|pun inapoi|punand(?:-o)? inapoi|o pun la loc"#) && !p.are(#"fara (?:inapoiere|repunere|returnare|sa)"#)
         var a = 1.0, b = 1.0, l: [String] = []; for j in stride(from: 0, to: k, by: 1) { let d = inapoi ? 0 : j; a *= n - d; b *= tot - d; l.append("\(s(n - d))/\(s(tot - d))") }
         guard a >= 0, b > 0, b < 1e15 else { return nil }; let c = Double(max(1, Calcul.cmmdc(Int(a), Int(b))))
