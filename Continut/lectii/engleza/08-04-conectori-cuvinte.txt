@@ -1,0 +1,62 @@
+@materie Limba engleză
+@clasa VIII
+@capitol Vocabular
+# Cuvinte mici și conectori englezi: although, because, unless
+@cuvinte ce înseamnă although, ce înseamnă because, ce înseamnă however, ce înseamnă therefore, ce înseamnă unless, ce înseamnă while, conectori engleză, linking words, cuvinte de legătură în engleză
+## Pe scurt
+Cuvintele mici leagă ideile. Dacă le știi, înțelegi textul chiar când îți scapă câteva cuvinte mari. Atenție la cele care seamănă: though, through, thought.
+## Definiții
+Although: deși.
+Because: pentru că.
+However: totuși, cu toate acestea.
+Therefore: prin urmare.
+Unless: dacă nu.
+While: în timp ce.
+Until: până când.
+Even: chiar, până și.
+Still: încă, tot.
+Yet: încă (la negație), totuși.
+Already: deja.
+Almost: aproape.
+Instead: în schimb, în loc.
+Whether: dacă (da sau nu).
+Though: deși, totuși.
+Since: de când, din moment ce.
+Maybe: poate.
+Quite: destul de.
+Rather: mai degrabă.
+Such: astfel de, așa.
+## Exemplu rezolvat
+„Deși ploua, am ieșit.” → Although it was raining, we went out. Nu mai pui but.
+„Nu pleca dacă nu te sun.” → Don't leave unless I call you. Unless are deja negația în el.
+„Am stat acasă pentru că eram bolnav.” → I stayed at home because I was ill.
+## Greșeli frecvente
+Although … but … în aceeași propoziție; alegi unul.
+Unless you don't come; corect: unless you come.
+Confunzi though (deși) cu through (prin) și cu thought (gând).
+## Întrebări
+? ___ it was late, we stayed.
++ Although
+- Because
+- Unless
+= Deși era târziu.
+? „Unless” înseamnă:
++ dacă nu
+- până când
+- deja
+= Are negația inclusă.
+? I can't go ___ I'm ill.
++ because
+- although
+- unless
+= Pentru că.
+? „Almost” înseamnă:
++ aproape
+- totuși
+- mereu
+= It's almost ready.
+? Care cuvânt înseamnă „prin”?
++ through
+- though
+- thought
+= Se pronunță diferit de though.

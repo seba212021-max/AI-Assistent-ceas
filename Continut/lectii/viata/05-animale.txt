@@ -1,0 +1,85 @@
+@materie Viața de zi cu zi
+@clasa 
+@capitol Animale și natură
+# Câini și pisici: cât trăiesc și ce vor să spună
+@cuvinte câine, pisică, cât trăiește un câine, cât trăiește o pisică, de ce latră, de ce toarce, vârsta câinelui, limbajul animalelor, coada câinelui
+## Pe scurt
+Un câine trăiește de obicei 10-13 ani, cei mici mai mult decât cei mari. O pisică de casă trăiește 12-18 ani. Câinele latră ca să comunice: avertizează, cere atenție, se bucură sau îi este teamă.
+## Definiții
+Lătrat: felul în care câinele avertizează, își apără teritoriul sau cheamă.
+Tors: vibrația pe care o face pisica, mai ales când este liniștită, uneori și când o doare ceva.
+Socializare: obișnuirea puiului cu oameni, zgomote și alte animale.
+## Exemplu rezolvat
+Cum citești un câine: coada mișcată larg și corpul moale arată bucurie. Corpul țeapăn, urechile pe spate și mârâitul înseamnă „lasă-mă în pace”. Nu îl atingi; te retragi încet, în lateral, fără să fugi.
+Înainte să mângâi câinele cuiva, întrebi stăpânul și îl lași să îți miroasă mâna.
+## Greșeli frecvente
+Crezi că un an de câine înseamnă mereu șapte ani de om; în primul an crește mult mai repede.
+Îi dai ciocolată, ceapă sau struguri; sunt toxice pentru câini.
+Crezi că orice coadă mișcată înseamnă prietenie.
+## Întrebări
+? Cât trăiește de obicei un câine?
++ 10-13 ani
+- 3-4 ani
+- 30 de ani
+= Cei de talie mică trăiesc mai mult.
+? Ce aliment este toxic pentru câini?
++ ciocolata
+- orezul fiert
+- morcovul
+= Conține teobromină.
+? Ce faci când un câine mârâie?
++ te retragi încet
+- fugi repede
+- îl mângâi
+= Fuga îl poate face să te urmărească.
+? De ce latră un câine?
++ comunică ceva
+- se plictisește mereu
+- îi este somn
+= Avertizare, bucurie, teamă sau cerere.
+? Ce înseamnă torsul pisicii de cele mai multe ori?
++ este liniștită
+- este furioasă
+- îi este frig
+= Uneori toarce și când are dureri.
+# De ce cad lucrurile: gravitația, pe înțeles
+@cuvinte gravitație, de ce cad lucrurile, de ce nu cădem de pe Pământ, mărul lui Newton, greutate, atracție, cădere, pana și piatra, sus și jos
+## Pe scurt
+Lucrurile cad pentru că Pământul le atrage. Această atracție se numește gravitație. Tot ea ține Luna pe orbită și pe noi pe pământ.
+## Definiții
+Gravitație: atracția dintre oricare două corpuri cu masă; cu cât masa este mai mare, cu atât atrage mai tare.
+Greutate: forța cu care te atrage planeta. Se schimbă de la o planetă la alta.
+Masă: câtă materie ai. Este aceeași peste tot.
+## Exemplu rezolvat
+Lași o pană și o piatră de la aceeași înălțime. Piatra ajunge prima, pentru că aerul frânează pana. Fără aer, ele cad la fel. Un astronaut a arătat asta pe Lună, în 1971, cu un ciocan și o pană.
+De ce nu cad oamenii din Australia „în jos”? „Jos” înseamnă spre centrul Pământului, oriunde ai fi.
+## Greșeli frecvente
+Crezi că lucrurile grele cad mai repede în vid.
+Crezi că în spațiu nu este gravitație; astronauții plutesc pentru că ei și stația cad împreună în jurul Pământului.
+Confunzi masa cu greutatea.
+## Întrebări
+? De ce cade un măr din copac?
++ îl atrage Pământul
+- îl împinge vântul
+- este prea copt pentru aer
+= Este gravitația.
+? Fără aer, ce cade mai repede: ciocanul sau pana?
++ cad la fel
+- ciocanul
+- pana
+= Aerul face diferența.
+? Încotro este „jos”?
++ spre centrul Pământului
+- spre Polul Sud
+- spre mare
+= De aceea nimeni nu cade de pe planetă.
+? Pe Lună ai greutatea:
++ mai mică
+- mai mare
+- la fel
+= Cam de șase ori mai mică.
+? De ce plutesc astronauții în stație?
++ cad împreună cu stația în jurul Pământului
+- nu există gravitație acolo
+- sunt foarte ușori
+= Este o cădere continuă.

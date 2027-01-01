@@ -86,6 +86,8 @@ extension Probleme {
     static func inainteDeReducere(_ p: Problema) -> R? {
         guard p.are(#"\b(?:cat|ce pret)\b.*\b(?:inainte|initial|la inceput|intreg|normal|fara reducere|erau?|costau?|aveau?)|\bpret(?:ul)? (?:intreg|initial|normal|vechi)"#), p.toate("procent").count == 1, let c = p.una("procent") else { return nil }
         let jos = p.are(#"redu[sc]|reducer|ieftin|discount|scazut"#), sus = p.are(#"scump|crescut|major|marit"#); guard jos != sus else { return nil }
+        // „cât costă acum?”, „cât plătesc după reducere?” cer prețul nou, nu pe cel dinainte
+        if p.are(#"\b(?:cat|ce pret)\b[^?]*\b(?:costa|e|este|are|platesc|ajunge|vine) (?:acum|dupa|la final|cu reducere)\b[^?\d]*$"#), !p.are(#"\b(?:inainte|initial|la inceput|intreg|normal|fara reducere)\b"#) { return nil }
         let n = p.m.filter { $0.fel == "bani" || $0.fel.isEmpty }; guard n.count == 1, toateN(p.t).count == 2 else { return nil }
         guard p.are(#"\b(?:am (?:platit|dat|luat)|acum|dupa (?:o )?(?:reducere|scumpire|ce)|a ajuns|costa acum|redus[ae]?|scumpit[ae]?)\b"#), !p.are(#"\b(?:costa|era|avea) (?:initial |inainte )?\#(N)[^?]*\bcat (?:costa|e|este) (?:acum|dupa)"#) else { return nil }
         let f = jos ? 1 - c.v : 1 + c.v; guard f > 0 else { return nil }; let u = moneda(p)

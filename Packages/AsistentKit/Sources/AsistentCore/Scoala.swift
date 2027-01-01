@@ -286,10 +286,10 @@ extension Probleme {
     static func element(_ p: Problema) -> R? {
         func fisa(_ i: Int) -> String { "\(elemente[i].1.capitalized) (\(elemente[i].0))" }
         if p.are("element|atom"), let g = p.g(#"(?:numar\w* atomic|\bz)\D{0,8}(\d+)|(\d+) (?:de )?protoni"#), let z = Int(g[1] + g[2]), (1...118).contains(z) { return R(rezultat: fisa(z - 1), pasi: ["Z = \(z) înseamnă \(z) protoni în nucleu."]) }
-        let cere = p.are(#"numar\w* atomic|cati protoni"#), simbol = p.are("simbol\\w* chimic|ce simbol|simbolul"); guard cere || simbol && p.are("chimi|element|metal|gaz") || p.are("ce element (?:chimic|are|este|e|are simbol)") else { return nil }
+        let cere = p.are(#"numar\w* atomic|cati (?:protoni|electroni)"#) && !p.are("strat|valent|cedeaz|primes|pierd|ion|izotop"), simbol = p.are("simbol\\w* chimic|ce simbol|simbolul"); guard cere || simbol && p.are("chimi|element|metal|gaz") || p.are("ce element (?:chimic|are|este|e|are simbol)") else { return nil }
         let c = Set(Text.cuvinte(p.brut).map(Text.radacina)), sim = p.brut.split(whereSeparator: { !$0.isLetter }).map(String.init)
         if let i = elemente.firstIndex(where: { c.contains(Text.radacina(Text.faraDiacritice($0.1))) }) ?? elemente.firstIndex(where: { e in e.0.count > 1 && sim.contains(e.0) }) ?? (p.are("simbol") ? elemente.firstIndex { e in sim.dropFirst().contains(e.0) } : nil) {
-            return cere ? R(rezultat: "Z = \(i + 1)", pasi: ["\(fisa(i)): \(i + 1) protoni în nucleu"]) : R(rezultat: fisa(i), pasi: ["Numărul atomic Z = \(i + 1)"])
+            return cere ? R(rezultat: "Z = \(i + 1)", pasi: ["\(fisa(i)): \(i + 1) protoni în nucleu și \(i + 1) electroni în atomul neutru"]) : R(rezultat: fisa(i), pasi: ["Numărul atomic Z = \(i + 1)"])
         }
         return nil
     }

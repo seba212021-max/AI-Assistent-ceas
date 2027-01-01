@@ -23,6 +23,14 @@ final class LectiiRealeTests: XCTestCase {
     /// Comparația ia ambii termeni din aceeași materie, nu „coada” animalelor.
     func testComparatii() { contine([("Care este diferența dintre coadă și stivă?", ["primul intrat", "ultimul intrat"]), ("Ce deosebire este între conducție și convecție?", ["conducție", "convecție"])]) }
     func testListaPeAni() { contine([("Ce teritorii a pierdut România în 1940?", ["Basarabia", "Transilvaniei", "Cadrilater"])]) }
+    func testCatADomnit() { contine([("cati ani a domnit stefan cel mare", ["47"]), ("cum calculez aria rombului", ["d₁"])]) }
+    func testDefinitiiScurteSiAcronime() { contine([("ce inseamna whether", ["dacă"]), ("ce inseamna although", ["deși"]), ("diferenta dintre ram si rom", ["RAM", "ROM", "opre"]), (Text.indreapta("ce este sql ul"), ["limbaj"]), ("ce viteza are lumina", ["299"])]) }
+    /// La pericol răspund pașii practici, nu definiția fenomenului.
+    func testCeFacLaPericol() {
+        for (q, a) in [("ce fac daca e cutremur", "mas"), ("cum sa opresc sangerarea", "ape"), ("ce sa fac la o inundatie", ""), ("ce fac in caz de cutremur", "mas"), ("ce facem daca sangereaza", "ape")] { guard let r = Urgente.raspunde(q, in: Self.c), case .gasit(let g, let t) = r else { XCTFail(q); continue }
+            XCTAssertEqual(g.gasite.first?.pasaj.fisa.materie, Urgente.materie, q); XCTAssertTrue(a.isEmpty || t.contains(a), "\(q) → \(t)") }
+        contine([("ce este un graf", ["noduri"]), ("ce este mediana intr-un triunghi", ["mijloc"]), ("ce este mediana unui triunghi", ["mijloc"])])
+    }
     func testVecini() { contine([("Cu ce state se învecinează România?", ["Ungaria", "Serbia", "Bulgaria"])]) }
     /// „Cine a descris operonul lac?” (quiz) nu răspunde la ce face operonul.
     func testQuizCineNuRaspundeLaCe() { for q in ["Ce face operonul lac?", "Ce descrie operonul lactozei?"] { XCTAssertFalse(text(q).contains("Cine a"), "\(q) → \(text(q))"); XCTAssertFalse(text(q).isEmpty, q) } }

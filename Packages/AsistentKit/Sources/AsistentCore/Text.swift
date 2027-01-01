@@ -214,13 +214,17 @@ public enum Text {
         // „h2so4”: formula scrisă cu litere mici
         for (k, _) in Self.formule where k.contains(where: \.isNumber) && k.count > 2 && t.lowercased().contains(k.lowercased()) { t = t.replacingOccurrences(of: "(?i)(?<![\\p{L}\\d])" + k + "(?![\\p{L}\\d])", with: k, options: .regularExpression) }
         // „intro zi”, „intrun an”, „sa nascut”: cratima uitată
-        t = t.replacingOccurrences(of: #"(?i)\b(într|intr|dintr|printr|pr[ie]ntr)(o|un)\b"#, with: "$1-$2", options: .regularExpression)
+        t = t.replacingOccurrences(of: #"(?i)\b(într|intr|dintr|printr|pr[ie]ntr) ?(o|un)\b"#, with: "$1-$2", options: .regularExpression)
+        t = t.replacingOccurrences(of: #"(?i)\b(cine|când|cand|unde|cum|cât|cat) la (?=(?:omor|uci[sg]|inven|scri|învin|invin|descoper|pict|compus|constru|f[ăa]cut|numit|ales|trimis|arestat|[îi]nlocuit|[îi]ncoronat|ajutat|n[ăa]scut|trădat|tradat|cre[as]|condus|crescut|găsit|gasit|v[ăa]zut)\p{L}*\b)"#, with: "$1 l-a ", options: .regularExpression)
+        t = t.replacingOccurrences(of: #"(?i)\b(cine (?:l-|i-|le-|o )?a) (?:omor[âa]t|[îi]mpușcat mortal)(o)?\b"#, with: "$1 ucis$2", options: .regularExpression)
+        // „cum se calculează aria trapezului?” cere formula
+        if !t.contains(where: \.isNumber) { t = t.replacingOccurrences(of: #"(?i)^\W*cum (?:se )?(?:calculeaz[ăa]|calculez|calculăm|calculam|afl[ăa]|aflu|aflăm|aflam) (aria|volumul|perimetrul|lungimea cercului|suprafața|suprafata|diagonala) (\p{L}[\p{L} ]{2,40}?)\W*$"#, with: "formula $1 $2", options: .regularExpression) }
         t = t.replacingOccurrences(of: #"(?i)\bsa (?!(?:ajut|caut|arat|uit|mut|salut|las|invit|ascult|port|pierd|cert|sărut|sarut|simt|văd|vad|aud|pot|scot|scut|iubesc|fie|vis|scris\w)\b)(?=(?:nascut|născut|intamplat|întâmplat|terminat|inceput|început|\p{L}{2,}(?:at|it|ut|ât|is|us|es|as|rs|ns|ps|pt|rt))\b)"#, with: "s-a ", options: .regularExpression)
         t = t.replacingOccurrences(of: #"(?i)\bce (?:i|îi|ii|e) (?:ala|ăla|aia)\b"#, with: "ce este", options: .regularExpression).replacingOccurrences(of: #"(?i)\bce (?:s|îs|is|sunt) (?:alea|aia|ăia)\b"#, with: "ce sunt", options: .regularExpression)
         t = t.replacingOccurrences(of: #"(?i)^(\W*(?:și |si |dar )?(?:unde|cine|cum|care)) (?:i|îi|ii) (?=\p{L}{3,})"#, with: "$1 este ", options: .regularExpression).replacingOccurrences(of: #"(?i)^(\W*(?:și |si |dar )?(?:unde|cine|cum|care)) (?:s|îs|is) (?=\p{L}{3,})"#, with: "$1 sunt ", options: .regularExpression)
         t = t.replacingOccurrences(of: #"(?i)\b(secunde|minute|ore|zile|luni|ani|metri|grame|litri|cm|ml|bani|lei) (?:is|îs|îi|ii|s|i) (?=(?:in|în|intr|într|la|pe)\b)"#, with: "$1 sunt ", options: .regularExpression)
         // „ADN-ul”, „PIB-ului”, „GPS-ul”: terminația nu e un cuvânt
-        t = t.replacingOccurrences(of: #"(?<![\p{L}-])(\p{Lu}[\p{Lu}\d]+|(?i:adn|arn|pib|gps|ong|atp|tva|imc|cpu|ram|html|sql|usb|dvd|led|laser|bullying|online|site|link|blog|mouse|show|weekend|smartphone))-?(?:ului|ul|urile|urilor|uri|ii|ei|u)(?![\p{L}])"#, with: "$1", options: .regularExpression)
+        t = t.replacingOccurrences(of: #"(?<![\p{L}-])(\p{Lu}[\p{Lu}\d]+|(?i:adn|arn|pib|gps|ong|atp|tva|imc|cpu|ram|html|sql|usb|dvd|led|laser|bullying|online|site|link|blog|mouse|show|weekend|smartphone))(?:-?| (?=(?:ului|ul|urile|urilor)(?![\p{L}])))(?:ului|ul|urile|urilor|uri|ii|ei|u)(?![\p{L}])"#, with: "$1", options: .regularExpression)
         // „romania”, „bucuresti” scrise fără majusculă sunt tot nume proprii
         for (a, b) in [("românia|romania", "România"), ("româniei|romaniei", "României"), ("bucuresti", "București"), ("bucurestiului", "Bucureștiului")] { t = t.replacingOccurrences(of: "(?<![\\p{L}-])(?:\(a))(?![\\p{L}-])", with: b, options: .regularExpression) }
         // „gradul 2”, „gradul II” → „gradul al doilea”, cum scrie în lecții
@@ -234,6 +238,11 @@ public enum Text {
         return t
     }
     static let vorbire: [(String, String)] = [
+        // „ce viteză are lumina?” → „care este viteza lumina”; „ce face algoritmul lui X?” → „ce este”
+        (#"(?i)^\W*(?:ce|c[âa]t[ăa]?) vitez[ăa] are ([^\d]+)$"#, "care este viteza $1"), (#"(?i)^\W*(?:ce|c[âa]t[ăa]?) mas[ăa] are ([^\d]+)$"#, "care este masa $1"), (#"(?i)^\W*ce densitate are ([^\d]+)$"#, "care este densitatea $1"),
+        (#"(?i)^\W*(?:ce|la ce) (?:face|ajut[ăa]|folose[șs]te) (?=(?:algoritm|metod|teorem|criteri)\p{L}*\b)"#, "ce este "),
+        // nume străine scrise cum se aud
+        (#"(?i)\b(?:niuton|niutăn|newtăn)\b"#, "Newton"), (#"(?i)\b(?:ain[sș]tain|ein[sș]tain|ain[sș]tein)\b"#, "Einstein"), (#"(?i)\b(?:[sș]e[ck]?spir|[sș]ekspir|shakespear|sheakspeare|shakspeare)\b"#, "Shakespeare"), (#"(?i)\b(?:froid|froyd)\b"#, "Freud"), (#"(?i)\bdarvin\b"#, "Darwin"), (#"(?i)\b(?:bethoven|betoven|beetoven)\b"#, "Beethoven"), (#"(?i)\b(?:voltair|volter)\b"#, "Voltaire"), (#"(?i)\b(?:vaterlo|waterlo)\b"#, "Waterloo"), (#"(?i)\b(?:niu ?iork|new ?iork|niu york)\b"#, "New York"), (#"(?i)\b(?:ni[țt][sș]e|nietsche|nitzsche)\b"#, "Nietzsche"), (#"(?i)\b(?:va[sș]ington|washinton|wasington)\b"#, "Washington"), (#"(?i)\b(?:cercil|ciorcil|churcil)\b"#, "Churchill"), (#"(?i)\b(?:picaso|picasso)\b"#, "Picasso"), (#"(?i)\b(?:deicstra|dijcstra|dikstra|dijstra|daikstra)\b"#, "Dijkstra"), (#"(?i)\b(?:paiton|piton)(?= ?(?:\?|$|program|lista|liste|cod))"#, "Python"),
         (#"(?i)^\W*care(?:-i|i| e| este) (?:treaba|faza|chestia|povestea|șmecheria|smecheria|ideea|secretul) cu "#, "ce este "),
         (#"(?i)^\W*cu ce se m[ăa]n[âa]nc[ăa] (?!(?:sarmal|mamalig|mămălig|paste|pastel|peste|pește|supa|ciorb|micii|fript|branz|brânz)\w*)"#, "ce este "),
         (#"(?i)^\W*ce(?:-i|i| e| este| sunt|-s) cu (?=\p{L}{3,}(?: \p{L}+){0,3}\W*$)"#, "ce este "),

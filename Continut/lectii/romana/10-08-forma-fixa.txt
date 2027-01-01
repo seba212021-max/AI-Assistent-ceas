@@ -1,0 +1,46 @@
+@materie Limba și literatura română
+@clasa X
+@capitol Poezia
+# Poezii cu formă fixă: sonet, rondel, glosă, gazel
+@cuvinte sonet, rondel, glosă, gazel, haiku, formă fixă, catren, terțină, Eminescu Glossă, Macedonski rondeluri, Voiculescu sonete, Doinaș
+## Pe scurt
+Unele poezii au reguli stabilite dinainte: câte versuri, câte strofe și ce se repetă. Ele se numesc poezii cu formă fixă. Cea mai cunoscută este sonetul.
+## Definiții
+Sonet: poezie de 14 versuri, așezate de obicei în două catrene și două terține.
+Rondel: poezie de 13 versuri, în care primele două se întorc ca refren.
+Glosă: prima strofă dă tema; fiecare strofă următoare se încheie cu câte un vers din ea, iar ultima reia tema în ordine inversă.
+Gazel: poezie de origine persană, cu aceeași rimă la versurile pare.
+Haiku: poezie japoneză de 17 silabe, 5-7-5.
+## Exemplu rezolvat
+Cum recunoști sonetul: numeri versurile. 4 + 4 + 3 + 3 = 14. Sonetul lui Shakespeare are altă împărțire: trei catrene și două versuri finale.
+Autori români: Mihai Eminescu – „Glossă” și sonete; Alexandru Macedonski – „Poema rondelurilor”; Vasile Voiculescu – „Ultimele sonete închipuite ale lui Shakespeare”.
+## Greșeli frecvente
+Confunzi sonetul cu sunetul sau cu simfonia.
+Spui că orice poezie cu catrene este sonet.
+Spui că „Glossă” are refren; are versuri reluate după o regulă.
+## Întrebări
+? Câte versuri are un sonet?
++ 14
+- 12
+- 16
+= Două catrene și două terține.
+? Cine a scris „Poema rondelurilor”?
++ Alexandru Macedonski
+- George Bacovia
+- Ion Barbu
+= Publicată după moartea lui.
+? Ce are glosa la final?
++ tema în ordine inversă
+- un dialog
+- o morală în proză
+= Ca în „Glossă” de Eminescu.
+? O terțină are:
++ 3 versuri
+- 4 versuri
+- 2 versuri
+= Un catren are 4.
+? Câte silabe are un haiku?
++ 17
+- 14
+- 20
+= 5-7-5.

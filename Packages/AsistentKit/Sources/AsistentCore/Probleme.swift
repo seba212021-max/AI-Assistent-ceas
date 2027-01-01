@@ -25,7 +25,7 @@ public enum Probleme {
         u("timp", "ani", 31_557_600, "ani,an"); u("timp", "luni", 2_629_800, "luni,luna")
         return r.sorted { $0.0.count > $1.0.count }
     }()
-    static let regUnitati = try! NSRegularExpression(pattern: "(?<![\\w.,^])(\(N))\\s*(?:de )?(" + unitati.map { NSRegularExpression.escapedPattern(for: $0.0) }.joined(separator: "|") + ")(?![a-z0-9^/])|(?<![\\w.,^])(\(N))(?:\\s+(?:de )?([a-z]{3,}))?")
+    static let regUnitati = try! NSRegularExpression(pattern: "(?<![\\w.,^])(\(N))\\s*(?:de )?(" + unitati.map { NSRegularExpression.escapedPattern(for: $0.0) }.joined(separator: "|") + ")(?![a-z0-9^/]|-(?:a|au)\\b)|(?<![\\w.,^])(\(N))(?:\\s+(?:de )?([a-z]{3,}))?")
     static let dupaNume = Dictionary(unitati.map { ($0.0, $0) }, uniquingKeysWith: { a, _ in a })
 
     struct Problema {
@@ -102,7 +102,7 @@ public enum Probleme {
     public static func rezolva(_ intrebare: String) -> RezultatCalcul? {
         // „x⁴”: exponentul scris sus nu se pierde
         var q = intrebare; for (i, c) in "⁴⁵⁶⁷⁸⁹".enumerated() { q = q.replacingOccurrences(of: "([a-z)])\(c)", with: "$1^\(i + 4)", options: .regularExpression) }
-        guard q.contains(where: \.isNumber) || q.contains("→") || q.contains("->") || q.contains("anagrame") || q.contains("izomeri") || q.contains(where: \.isUppercase) || Text.faraDiacritice(q).range(of: #"(?i)fahr|celsius|kelvin|molar|jumatat|sfert|treim|electron|cate zile|atomic|simbol|unitat|masoar|masuram|\binch|\btol\b|\bmil[ae]\b|\bcati (?:cm|km|m)\b"#, options: .regularExpression) != nil else { return nil }
+        guard q.contains(where: \.isNumber) || q.contains("→") || q.contains("->") || q.contains("anagrame") || q.contains("izomeri") || q.contains(where: \.isUppercase) || Text.faraDiacritice(q).range(of: #"(?i)fahr|celsius|kelvin|molar|jumatat|sfert|treim|electron|cati protoni|cate zile|atomic|simbol|unitat|masoar|masuram|\binch|\btol\b|\bmil[ae]\b|\bcati (?:cm|km|m)\b"#, options: .regularExpression) != nil else { return nil }
         // întâi regula care folosește toate numerele din enunț; dacă niciuna nu o face, prima găsită (iar `nefolosite` o oprește mai departe)
         let p = Problema(q), n = Problema(normal(p.t), brut: p.brut); var rezerva: R?
         func bun(_ r: R?) -> R? { guard let r else { return nil }; if nefolosite(q, r).isEmpty, !Liceu.nepotrivit(q, r) { return r }; rezerva = rezerva ?? r; return nil }
@@ -276,7 +276,9 @@ public enum Probleme {
             return R(rezultat: x.0 + zi(x.1), pasi: (d.map { ["\(ora(st).0) + \(durata($0 * 60)) = \(ora(st + $0).0)\(zi(ora(st + $0).1)), ora din \(a.0)"] } ?? []) + ["\(a.0): \(u(a.1)), \(b.0): \(u(b.1)) (\(sezon)); diferența este de \(s(abs(b.1 - a.1))) h"])
         }
         let d2 = d ?? p.una("lungime").flatMap { l in p.una("viteză").map { l.v / $0.v / 60 } }
-        guard let d = d2, d > 0, p.are("cand|la ce ora|ce ora|ajung|termin|sosi|se incheie") else { return nil }
+        guard let d = d2, d > 0, p.are("cand|la ce ora|ce ora|ajung|termin|sosi|se incheie") || p.are(#"\bcat (?:e|este|va fi|o sa fie|arata|era|a fost)\b[^.?]*\b(?:ceas\w*|ora)\b|\b(?:ceas\w*|ora)\b[^.?]*\b(?:va fi|o sa fie|va arata|arata|era)\b"#) else { return nil }
+        // „cât era ceasul acum 20 de minute?”
+        if p.are(#"\b(?:acum|cu) (?:\#(N)|o|un|jumatate) ?(?:de )?(?:ore|ora|minute|min|h)\b"#), p.are(#"\bera\b|\ba fost\b"#), !p.are(#"\bpeste\b|\bdupa\b"#) { let x = ora(st - d); return R(rezultat: "Era \(x.0)\(zi(x.1))", pasi: ["\(ora(st).0) − \(durata(d * 60)) = \(x.0)"]) }
         if let g = p.g(#"cu (\#(NL)) (?:ore|ora) (in urma|inapoi|mai putin|inainte|in fata|mai mult|in plus|in minus)"#) {
             let k = nl(g[1]) * (["in urma", "inapoi", "mai putin", "in minus"].contains(g[2]) ? -1 : 1), a = ora(st + d), b = ora(st + d + k * 60)
             return R(rezultat: "\(b.0)\(zi(b.1)), ora locală", pasi: ["\(ora(st).0) + \(durata(d * 60)) = \(a.0)\(zi(a.1)), ora de acasă", "Decalajul: \(k < 0 ? "−" : "+") \(s(abs(k))) h"])

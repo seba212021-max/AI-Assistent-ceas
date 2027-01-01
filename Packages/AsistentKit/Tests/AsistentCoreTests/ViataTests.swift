@@ -13,6 +13,17 @@ final class ViataTests: XCTestCase {
     func testNumarNefolosit() {
         let x = RezultatCalcul(rezultat: "24 lei", pasi: ["3 · 8 = 24"]); XCTAssertFalse(Probleme.nefolosite("Cumpăr 3 caiete la 8 lei și le împart la 5 prieteni. Cât dă fiecare dintre ei?", x).isEmpty)
     }
+    /// Ce aveam, ce vine, ce pleacă; în orice ordine, cu sau fără „mai”.
+    func testAveamSiApoi() {
+        for (q, a) in [("aveam 900 lei si scot 250 cat mai am", "650 lei"), ("scot 250 din cont si aveam 900 cat mai am", "650 lei"), ("am 9 creioane si cumpar inca 4 cate am in total", "13 creioane"), ("am 9 creioane si mai primesc 4 si pierd 2 cate am", "11 creioane"), ("derivata lui cosinus de x", "sin"), ("cati electroni are azotul", "7")] { XCTAssertTrue(r(q).contains(a), "\(q) → \(r(q))") }
+        // lucruri diferite sau prețuri: nu se adună
+        for q in ["am 9 creioane si cumpar 4 pixuri cate am", "am 9 creioane a 4 lei cate am"] { XCTAssertFalse(r(q).contains("13"), "\(q) → \(r(q))") }
+    }
+    /// „cât costă acum” cere prețul nou; „cât era înainte”, pe cel vechi.
+    func testPretulDeAcumSiCelDinainte() {
+        for (q, a) in [("o bluză de 120 lei are reducere de 25% cat costa acum", "90 lei"), ("acum costa 90 lei, redus cu 25%. cat costa inainte?", "120 lei"), ("o masa de 400 s-a scumpit cu 5% cat e acum", "420"),
+                       ("peste 50 de minute cat e ceasul daca acum e 11:20", "La 12:10"), ("acum e 9:05, cat era ceasul acum 15 minute", "Era 8:50"), ("o carte de 50 s-a ieftinit cu 10% cat e acum", "45"), ("cat fac 3 la a patra", "81"), ("derivata lui x la a cincea", "5x⁴"), ("transforma 54 km pe ora in metri pe secunda", "15 m/s")] { XCTAssertTrue(r(q).contains(a), "\(q) → \(r(q))") }
+    }
     func testRelatii() {
         for (q, a) in [("Tramvaiul vine din 15 în 15 minute. Câte vin într-o oră?", "4"), ("La o petrecere sunt 50 de invitați și mesele au 6 locuri. Câte mese trebuie?", "9"), ("Un dreptunghi are lungimea 10 și lățimea cu 3 mai mică. Cât e aria?", "70"), ("7x minus 5 egal 3x plus 11", "x = 4"),
                        ("O geacă de 200 a ajuns la 150. Cât la sută e reducerea?", "25% scădere"), ("Cu 60 la oră, în cât timp fac 150 km?", "2 h 30 min"), ("Suma a două numere e 40 și unul e triplul celuilalt. Care sunt?", "10 și 30"), ("Bunicul are 70 de ani și e de 5 ori mai în vârstă ca mine. Câți ani am?", "14 ani"),

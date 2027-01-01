@@ -2,13 +2,18 @@ import Foundation
 
 /// Relații între mărimi spuse în cuvinte („cu 4 mai mică”, „de 6 ori mai în vârstă”, „din 12 în 12 minute”) și operații scrise cu litere („5x minus 3 egal 2x plus 9”).
 extension Probleme {
-    static let relatii: [(Problema) -> R?] = [rateSimple, schimbareProcent, ajunsLa, catePeLoc, dinInterval, laOra, fiecareAre, deOriVarsta, sumaCuRaport, laturiLegate, carti, energiePotentiala, notaDinPuncte, progresieCuCapat]
+    static let relatii: [(Problema) -> R?] = [rateSimple, schimbareProcent, ajunsLa, catePeLoc, dinInterval, laOra, fiecareAre, deOriVarsta, sumaCuRaport, laturiLegate, carti, energiePotentiala, notaDinPuncte, progresieCuCapat, aveamSiApoi]
     private static func toateN(_ s: String) -> [Double] { toateGrupurile(#"(?<![\d.,])(\#(N))"#, s).map { nr($0[1]) } }
 
     /// „5x minus 3 egal 2x plus 9”, „x pătrat plus 3x”: semnele scrise cu litere, doar lângă cifre sau lângă x.
     static func semneInCuvinte(_ q: String) -> String {
         var t = q; let A = #"(?i)(?<=[\d)]|\b[xynabc]|\d[xynabc]|\^\d)"#, B = #"(?=-?(?:\d|[xynabc]\b|\(|radical|sin|cos|ln|log))"#
-        for (a, b) in [(#"(?i)\b(\d*[xynabc]) (?:la )?p[ăa]trat\b"#, "$1^2"), (#"(?i)\b(\d*[xynabc]) (?:la )?cub\b"#, "$1^3"), (#"(?i)\b(\d*[xynabc]) la (?:puterea )?(?:a )?(\d+)(?:-a)?\b(?! ?(?:lei|km|ore))"#, "$1^$2"),
+        // „sinus de x”, „cosinus 2x”
+        for (a, b) in [("sinus", "sin"), ("cosinus", "cos"), ("tangent[ăa]", "tg")] { t = t.replacingOccurrences(of: #"(?i)\b"# + a + #"(?: de| din)? (?=\d*x\b|\()"#, with: b + " ", options: .regularExpression) }
+        // „x la a treia”, „2 la puterea a zecea”
+        for (i, n) in ["doua", "treia", "patra", "cincea", "[sș]asea", "[sș]aptea", "opta", "noua", "zecea"].enumerated() { t = t.replacingOccurrences(of: #"(?i)\b(\d+|\d*[xynabc]) la (?:puterea )?a "# + n + #"(?![\p{L}])"#, with: "$1^\(i + 2)", options: .regularExpression) }
+        for (a, b) in [(#"(?i)\b(\d*[xynabc]) (?:la )?p[ăa]trat\b"#, "$1^2"), (#"(?i)\b(\d*[xynabc]) (?:la )?cub\b"#, "$1^3"), (#"(?i)\b(\d*[xynabc]) la (?:puterea )?(?:a )?(\d+)(?:[- ]a)?\b(?! ?(?:lei|km|ore))"#, "$1^$2"),
+                       (#"(?i)\b(\d+) la (?:puterea )?a (\d+)(?:[- ]a)?\b"#, "$1^$2"),
                        (A + " egal(?: cu)? " + B, " = "), (A + " minus " + B, " - "), (A + " plus " + B, " + "), (A + " (?:ori|înmulțit cu|inmultit cu) " + B, " * "), (A + " (?:supra|împărțit la|impartit la) " + B + #"(?!\d+ din\b)"#, " / ")] { t = t.replacingOccurrences(of: a, with: b, options: .regularExpression) }
         return t
     }
@@ -18,6 +23,28 @@ extension Probleme {
         let p = Problema(q), n = Problema(normal(p.t), brut: p.brut); guard let r = viata(n), nefolosite(q, r).isEmpty, !Liceu.nepotrivit(q, r) else { return nil }; return r
     }
 
+    /// „am 7 caiete și mai cumpăr 6, câte am?”, „scot 300 din cont și aveam 1250, cât mai am?”: ce aveam, apoi ce vine și ce pleacă.
+    static func aveamSiApoi(_ p: Problema) -> R? {
+        let t = p.t; guard !p.are(#"%|la suta|procent|fiecare|\b(?:a|de|cu|cu cate) cate \d|\bcate \d|pe zi|pe luna|pe an|\bori\b|jumatate|sfert|treime|impart|\brate?\b|dobanda|gratis|\bani\b|\bkm\b|ore\b|probabil|=|\brest\b|diferent|mai (?:mult|putin|mare|mic)|bilet|grup"#),
+                          Calcul.gaseste(#"\bcat(?:e|i|a)?\b (?:[a-z]+ )?(?:(?:imi|mi|ii|i|mai|o sa|acum|ne) )*(?:am|are|avem|raman\w*|a ramas|au ramas|mi-au ramas|mi-a ramas|sunt)(?: (?:acum|in total|total|la final|eu|in cont|pe card|in tot))*\W*$"#, t) != nil else { return nil }
+        let re = try! NSRegularExpression(pattern: #"(?<![\d.,])(\#(N))(?: ?(?:de )?([a-z]{2,}))?"#), ns = t as NSString, M = re.matches(in: t, range: NSRange(location: 0, length: ns.length))
+        guard (2...5).contains(M.count) else { return nil }
+        let INIT = #"\b(?:am|aveam|are|avea|avem|erau|sunt)(?: avut| deja| pe card| in cont)?\s*$"#, banesc = p.una("bani") != nil || p.are(#"\b(?:cont|card|bani|portofel)\b"#)
+        let PLUS = banesc ? #"primesc|primit|primeste|castig\w*|gasesc|gasit|depun|depus|incasez|incasat|adaug\w*|pun|imi da\w*"# : #"primesc|primit|primeste|castig\w*|gasesc|gasit|cumpar\w*|iau|luat|adaug\w*|culeg|cules|pun|imi da\w*|vin|au venit|aduc|adus"#
+        let MINUS = #"scot|scos|scoate|cheltui\w*|dau|dat|platesc|platit|pierd\w*|mananc\w*|mancat|vand|vandut|donez|donat|arunc\w*|sparg|spart|pleaca|au plecat|rup|rupt|consum\w*|folosesc|folosit"#
+        var baza: (Double, String)?, op: [(Double, Double)] = [], de = 0, semn = 0.0; let gol: Set<String> = ["si", "cat", "cate", "cati", "din", "de", "la", "mai", "apoi", "iar", "dar", "pe", "in", "acum", "dupa", "inca", "am", "are", "aveam", "lei", "ron", "euro", "dolari", "bani"]
+        for m in M {
+            let inainte = ns.substring(with: NSRange(location: de, length: m.range.location - de)), n = nr(ns.substring(with: m.range(at: 1))), w = m.range(at: 2).location == NSNotFound ? "" : ns.substring(with: m.range(at: 2)), cuv = gol.contains(w) ? "" : w
+            de = m.range.location + m.range.length
+            if inainte.range(of: INIT, options: .regularExpression) != nil { guard baza == nil else { return nil }; baza = (n, cuv); continue }
+            guard inainte.range(of: #"\b(?:la|a|cu|x|cate|pentru)\s*$"#, options: .regularExpression) == nil else { return nil }
+            if let v = toateGrupurile("\\b(?:(\(MINUS))|(\(PLUS)))\\b", inainte).last { semn = v[1].isEmpty ? 1 : -1 } else if op.isEmpty { return nil }
+            if !cuv.isEmpty, let b = baza, !b.1.isEmpty, Text.radacina(b.1) != Text.radacina(cuv) { return nil }
+            op.append((semn, n))
+        }
+        guard let b = baza, !op.isEmpty else { return nil }; let r = op.reduce(b.0) { $0 + $1.0 * $1.1 }; guard r >= 0 else { return nil }
+        return R(rezultat: banesc ? bani(r, moneda(p)) : "\(s(r)) \(b.1)".trimmingCharacters(in: .whitespaces), pasi: [s(b.0) + op.map { " \($0.0 < 0 ? "−" : "+") \(s($0.1))" }.joined() + " = \(s(r))"])
+    }
     /// „1800 în 12 rate egale fără dobândă, cât vine pe lună”
     static func rateSimple(_ p: Problema) -> R? {
         guard let g = p.g(#"(\#(N)) (?:de )?(?:rate|transe)\b"#), !p.are(#"\d ?(?:%|la suta)|\brate\b[^.?]* (?:a|de|a cate) \d|avans"#), p.are(#"\b(?:cat|ce rata|care e rata|cati)\b"#), toateN(p.t).count == 2 else { return nil }
@@ -26,8 +53,8 @@ extension Probleme {
     }
     /// „aveam 80 kg și am pierdut 15%. cât am acum?”
     static func schimbareProcent(_ p: Problema) -> R? {
-        guard p.toate("procent").count == 1, let c = p.una("procent"), toateN(p.t).count == 2, p.una("bani") == nil, p.are(#"\b(?:cat|cata|cati|cate)\b[^?]*\b(?:acum|ramas|raman|mai (?:am|are|sunt|e)|dupa|ajuns)\b"#), p.are(#"\b(?:aveam|avea|era|erau|are|am|de la)\b"#) else { return nil }
-        let jos = p.are(#"\b(?:pierdut|pierd|pierde|scazut|scade|slabit|slabesc|micsorat|redus|evaporat|plecat|consumat|stricat|mancat|folosit|varsat|scurs)\b"#), sus = p.are(#"\b(?:crescut|creste|castigat|ingrasat|marit|adaugat|venit)\b"#); guard jos != sus, !p.are(#"\bdin care\b|probabil|solutie|concentrat"#) else { return nil }
+        guard p.toate("procent").count == 1, let c = p.una("procent"), toateN(p.t).count == 2, p.una("bani") == nil, p.are(#"\b(?:cat|cata|cati|cate)\b[^?]*\b(?:acum|ramas|raman|mai (?:am|are|sunt|e)|dupa|ajuns)\b"#), p.are(#"\b(?:aveam|avea|era|erau|are|am|de la|de|costa|la)\b"#) else { return nil }
+        let jos = p.are(#"\b(?:pierdut|pierd|pierde|scazut|scade|slabit|slabesc|micsorat|redus|evaporat|plecat|consumat|stricat|mancat|folosit|varsat|scurs|ieftinit|ieftineste)\b"#), sus = p.are(#"\b(?:crescut|creste|castigat|ingrasat|marit|adaugat|venit|scumpit|scumpeste)\b"#); guard jos != sus, !p.are(#"\bdin care\b|probabil|solutie|concentrat"#) else { return nil }
         guard let x = p.m.first(where: { $0.fel != "procent" }) else { return nil }
         let r = x.n * (jos ? 1 - c.v : 1 + c.v), u = x.fel.isEmpty ? x.simbol : x.simbol; return R(rezultat: "\(s(r)) \(u)".trimmingCharacters(in: .whitespaces), pasi: ["\(s(c.n))% din \(s(x.n)) = \(s(x.n * c.v))", "\(s(x.n)) \(jos ? "−" : "+") \(s(x.n * c.v)) = \(s(r))"])
     }

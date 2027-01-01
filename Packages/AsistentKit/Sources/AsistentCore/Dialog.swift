@@ -317,7 +317,7 @@ public enum Urgente {
     static let suflet = #"\b(?:vreau|as vrea|imi vine) sa (?:mor|ma omor|ma sinucid|nu mai traiesc|imi fac rau|mi fac rau)\b|\bma gandesc la (?:sinucidere|moarte)\b|\bnu mai vreau sa traiesc\b"#
     static let casa = #"\b(?:miroase|mirosul|miros) (?:tare |puternic )?(?:a|de) (?:gaz|gaze)\b|\b(?:a luat foc|ia foc|au luat foc)\b|\barde (?:ceva|casa|blocul|bucataria|camera|apartamentul|masina|priza|tigaia|uleiul|perdeaua|hota|pubela)\b|\be (?:un )?incendiu\b|\bs a aprins\b|\bfum (?:in|din) (?:casa|bloc|camera|priza|bucatarie)"#
 
-    static let accident = #"\b(?:m am|mi am|mi a|mi s a|ne am|ti ai|si a|s a|fratele|sora|mama|tata|bunic\w*|coleg\w*|prieten\w*|copilul)\b.*\b(?:rupt|taiat|ars|oparit|fript|varsat|inghitit|lovit|cazut|scrantit|luxat|intepat|muscat|zgariat|curentat)\b(?! (?:zidul|imperiul|guvernul))|\b(?:imi |ii )?(?:curge|tasneste) sange\w*|\bma (?:doare|ustura)\b"#
+    static let accident = #"\b(?:m am|mi am|mi a|mi s a|ne am|ti ai|si a|s a|fratele|sora|mama|tata|bunic\w*|coleg\w*|prieten\w*|copilul)\b.*\b(?:rupt|taiat|ars|oparit|fript|varsat|inghitit|lovit|cazut|scrantit|luxat|intepat|muscat|zgariat|curentat)\b(?! (?:zidul|imperiul|guvernul))|\b(?:ce (?:sa |trebuie sa |ar trebui sa )?(?:fac|faci|facem)|cum (?:sa )?(?:opresc|oprim|ma adapostesc|ma protejez|ma feresc|procedez|ajut))\b.*\b(?:cutremur\w*|inundati\w*|incendi\w*|furtun\w*|trasn\w*|fulger\w*|sanger\w*|arsur\w*|entors\w*|fractur\w*|intepatur\w*|lesin\w*|inec\w*|otravi\w*|gaz|gaze|gazul)\b|\b(?:imi |ii )?(?:curge|tasneste) sange\w*|\bma (?:doare|ustura)\b"#
 
     /// Un simptom obișnuit: fără diagnostic, dar cu semnele la care nu se mai așteaptă.
     static let simptom = #"\bma (?:doare|dor|ia cu)\b|\b(?:am|are|fac|face) (?:si )?(?:febra|ameteli|greata|frisoane|varsaturi|diaree|o durere|dureri|tuse|migrena)\b|\bmi e (?:greata|rau)\b|\bma simt rau\b|\bam ametit\b"#
@@ -328,7 +328,13 @@ public enum Urgente {
         if are(suflet) { return .mesaj("Îmi pare rău că treci prin asta. Nu ești singur și nu trebuie să rezolvi asta acum, de unul singur.\nDacă ești în pericol, sună la 112. Până la 18 ani poți suna gratuit, oricând, la Telefonul Copilului: 116 111.\nSpune chiar acum unui om în care ai încredere: „Nu sunt bine, stai cu mine.”", apropiate: []) }
         let med = are(medical), foc = are(casa)
         if !med, !foc, are(accident) {   // necaz fără pericol imediat: răspunsul se caută doar între lecțiile practice
-            let r = c.cauta(q, materie: materie, praguri: 0.25); guard let p = r.gasite.first else { return are(simptom) ? .mesaj(simptomGeneral, apropiate: r.apropiate) : nil }
+            var r = c.cauta(q, materie: materie, praguri: 0.25)
+            // „în caz de cutremur”, „dacă sângerează”: rămâne doar pericolul
+            if r.gasite.isEmpty, let g = Calcul.gaseste(#"\b(cutremur|inundati|incendi|furtun|trasn|fulger|sanger|arsur|entors|fractur|intepatur|lesin|inec|otravi|gaz)\w*"#, t) {
+                let nume = ["inundati": "inundație", "incendi": "incendiu", "furtun": "furtună", "trasn": "trăsnet", "sanger": "opresc o sângerare", "arsur": "arsură", "entors": "entorsă", "fractur": "fractură", "intepatur": "înțepătură", "inec": "înec cu mâncare", "otravi": "otrăvire"]
+                r = c.cauta(nume[g[1]] ?? g[1], materie: materie, praguri: 0.25)
+            }
+            guard let p = r.gasite.first else { return are(simptom) ? .mesaj(simptomGeneral, apropiate: r.apropiate) : nil }
             return .gasit(r, extras: Asamblare.complet(q, p, in: c))
         }
         guard med || foc else { return are(simptom) && !are(#"^(?:ce (?:e|este|inseamna)|definitia|cauzele|de ce|cate|care)\b"#) ? .mesaj(simptomGeneral, apropiate: []) : nil }

@@ -1,0 +1,50 @@
+@materie Biologie
+@clasa VII
+@capitol Corpul omenesc
+# Sângele: din ce este făcut și unde se formează
+@cuvinte sânge, globule roșii, hematii, globule albe, leucocite, trombocite, plasmă, măduva roșie, grupe de sânge, donator universal, unde se produc globulele roșii, anemie
+## Pe scurt
+Sângele are o parte lichidă, plasma, și celule. Globulele roșii duc oxigenul, globulele albe apără corpul, trombocitele opresc sângerarea. Toate se formează în măduva roșie a oaselor.
+## Definiții
+Globule roșii (hematii): celule fără nucleu, cu hemoglobină, care duc oxigenul; se produc în măduva roșie a oaselor și trăiesc circa 120 de zile.
+Globule albe (leucocite): luptă cu microbii.
+Grupe de sânge: sunt patru, 0 (zero), A, B și AB; fiecare poate fi Rh pozitiv sau Rh negativ.
+Trombocite: ajută la formarea cheagului.
+Plasmă: partea lichidă, mai ales apă.
+Anemie: prea puține globule roșii sau prea puțină hemoglobină.
+## Formule
+Adult: circa 5 litri de sânge
+Grupe: 0, A, B, AB; Rh pozitiv sau negativ. 0 negativ: donator universal; AB pozitiv: primitor universal
+## Exemplu rezolvat
+Te tai la deget. Vasele se strâng, trombocitele se adună, apare cheagul, apoi coaja. Globulele albe omoară microbii intrați.
+O persoană cu grupa A are nevoie de sânge. Poate primi A sau 0. Dacă primește B, anticorpii ei atacă sângele primit.
+## Greșeli frecvente
+Crezi că inima produce sângele; ea doar îl pompează.
+Confunzi măduva roșie a oaselor cu măduva spinării.
+Crezi că sângele din vene este albastru; este roșu mai închis.
+## Întrebări
+? Unde se produc globulele roșii?
++ în măduva roșie a oaselor
+- în inimă
+- în stomac
+= La adult, mai ales în oasele late și în coaste.
+? Ce transportă hemoglobina?
++ oxigenul
+- zahărul
+- microbii
+= Este în globulele roșii.
+? Cine este donator universal?
++ 0 negativ
+- AB pozitiv
+- A pozitiv
+= Nu are antigenele A, B și Rh.
+? Ce opresc trombocitele?
++ sângerarea
+- respirația
+- digestia
+= Formează cheagul.
+? Cât trăiește o globulă roșie?
++ circa 120 de zile
+- o zi
+- 10 ani
+= Cele bătrâne sunt distruse mai ales în splină.

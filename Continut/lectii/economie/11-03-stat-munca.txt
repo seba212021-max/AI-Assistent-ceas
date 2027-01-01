@@ -49,6 +49,7 @@ Pe piața muncii firmele sunt cele care cer, iar oamenii cei care oferă.
 ## Pe scurt
 PIB-ul măsoară valoarea bunurilor și serviciilor finale produse într-o țară într-un an. Statul strânge taxe și plătește școli, spitale, drumuri și pensii. Când cheltuie mai mult decât strânge, are deficit și se împrumută.
 ## Definiții
+PIB (produsul intern brut): valoarea bunurilor și serviciilor finale produse într-o țară într-un an.
 PIB-ul nominal este calculat la prețurile anului; PIB-ul real scoate efectul scumpirilor.
 Deficitul bugetar este diferența dintre cheltuieli și venituri într-un an.
 Datoria publică este suma împrumuturilor nerambursate ale statului.

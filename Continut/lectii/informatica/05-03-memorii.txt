@@ -1,0 +1,46 @@
+@materie Informatică
+@clasa V
+@capitol Calculatorul
+# Memoria: RAM, ROM, SSD și hard disk
+@cuvinte RAM, ROM, diferența dintre RAM și ROM, SSD, HDD, hard disk, stick, memorie internă, memorie externă, gigabyte, calculator lent
+## Pe scurt
+Memoria RAM este masa de lucru: rapidă, dar se șterge când oprești calculatorul. Memoria ROM păstrează programul de pornire și nu se pierde. Fișierele tale stau pe SSD sau pe hard disk.
+## Definiții
+RAM: memorie de lucru, rapidă, care se golește la oprire.
+ROM: memorie din care se citește; păstrează datele și fără curent. Are programul de pornire.
+SSD: stocare fără piese în mișcare, rapidă. HDD: stocare pe discuri care se rotesc, mai lentă și mai ieftină.
+## Formule
+1 KB ≈ 1 000 B; 1 MB ≈ 1 000 KB; 1 GB ≈ 1 000 MB; 1 TB ≈ 1 000 GB
+## Exemplu rezolvat
+Diferența dintre RAM și ROM: RAM se scrie și se citește tot timpul și pierde datele la oprire; ROM se citește și le păstrează.
+Scrii o temă și pică lumina înainte să salvezi: textul era doar în RAM, deci s-a pierdut. După „Salvează”, este pe SSD și rămâne.
+Calculatorul merge greu cu multe file deschise? De obicei s-a umplut RAM-ul.
+## Greșeli frecvente
+Spui „am 512 GB de RAM” când vorbești de stocare.
+Crezi că dacă ștergi poze, crește RAM-ul; eliberezi doar stocarea.
+## Întrebări
+? Ce memorie se golește la oprire?
++ RAM
+- ROM
+- SSD
+= Este memoria de lucru.
+? Unde stau pozele salvate?
++ pe SSD sau hard disk
+- în RAM
+- în ROM
+= Acolo rămân și fără curent.
+? Ce are ROM-ul?
++ programul de pornire
+- filmele tale
+- paginile web
+= Calculatorul îl citește când pornește.
+? Ce este mai rapid, SSD sau HDD?
++ SSD
+- HDD
+- sunt la fel
+= Nu are piese în mișcare.
+? 2 GB înseamnă cam:
++ 2 000 MB
+- 200 MB
+- 20 MB
+= 1 GB ≈ 1 000 MB.

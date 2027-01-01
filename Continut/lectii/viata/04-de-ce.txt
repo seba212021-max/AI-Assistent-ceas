@@ -179,7 +179,7 @@ Crezi că apusul este roșu pentru că Soarele se răcește.
 # Cât de mare este Soarele și cât de departe sunt planetele
 @cuvinte câte Pământuri încap în Soare, mărimea Soarelui, diametrul Pământului, distanța până la Lună, distanța până la Soare, comparație planete, cât de mare este universul, Calea Lactee
 ## Pe scurt
-Soarele este de circa 109 ori mai lat decât Pământul. În volumul lui ar încăpea aproximativ 1,3 milioane de Pământuri. Dacă Soarele ar fi cât o ușă, Pământul ar fi cât o monedă mică.
+Soarele este de circa 109 ori mai lat decât Pământul. Temperatura Soarelui este de circa 5 500 °C la suprafață și de circa 15 milioane de grade în centru. În volumul lui ar încăpea aproximativ 1,3 milioane de Pământuri. Dacă Soarele ar fi cât o ușă, Pământul ar fi cât o monedă mică.
 ## Definiții
 Unitate astronomică: distanța medie Pământ-Soare, circa 150 de milioane de km.
 An-lumină: drumul luminii într-un an, circa 9,5 mii de miliarde de km.
