@@ -1,0 +1,182 @@
+@materie Matematică
+@clasa VIII
+@capitol Evaluarea Națională: completări
+# Unghiuri și distanțe în spațiu
+@cuvinte unghiul dintre dreaptă și plan, teorema celor trei perpendiculare, distanța de la un punct la un plan, unghi diedru, proiecție, cub, geometrie în spațiu, clasa a 8-a
+## Pe scurt
+Problemele din spațiu se reduc la triunghiuri din plan. Găsești proiecția, apoi un triunghi dreptunghic și aplici Pitagora sau trigonometria.
+## Definiții
+Proiecția unui punct pe plan: piciorul perpendicularei.
+Unghiul dreptei cu planul: unghiul dintre dreaptă și proiecția ei.
+Unghi diedru: unghiul dintre două plane, măsurat între două drepte perpendiculare pe muchia comună.
+Teorema celor trei perpendiculare: dacă MA ⊥ plan și AB ⊥ d, d în plan, atunci MB ⊥ d.
+## Formule
+Diagonala cubului: l√3; a paralelipipedului: √(a² + b² + c²)
+## Exemplu rezolvat
+Cub cu latura 6. Ce unghi face diagonala AC′ cu baza?
+Proiecția lui AC′ pe bază este AC = 6√2. CC′ = 6. tg = 6/(6√2) = √2/2, unghiul este de circa 35°.
+Teorema celor trei perpendiculare: M este deasupra lui A, MA = 8, distanța de la A la dreapta d este 6. Distanța de la M la d: √(64 + 36) = 10.
+## Greșeli frecvente
+Măsori unghiul cu o dreaptă oarecare din plan, nu cu proiecția.
+Crezi că pe desen unghiurile drepte arată drept.
+Nu spui de ce este triunghiul dreptunghic.
+## Întrebări
+? Diagonala unui cub cu latura 5 este:
++ 5√3
+- 5√2
+- 15
+= Diagonala feței este 5√2.
+? Diagonala paralelipipedului 3, 4, 12 este:
++ 13
+- 19
+- 12
+= √169.
+? Ce este proiecția unei drepte perpendiculare pe plan?
++ un punct
+- o dreaptă
+- un plan
+= Toate punctele cad în același loc.
+? Cu ce se măsoară unghiul dintre o dreaptă și un plan?
++ cu proiecția ei
+- cu orice dreaptă din plan
+- cu o paralelă
+= Este cel mai mic unghi posibil.
+? MA ⊥ plan, AB ⊥ d, MA = 5, AB = 12. Distanța de la M la d:
++ 13
+- 17
+- 12
+= Triunghi dreptunghic în A.
+# Trunchiul de piramidă și trunchiul de con
+@cuvinte trunchi de piramidă, trunchi de con, volumul trunchiului, galeată, aria laterală, secțiune paralelă cu baza, raport de asemănare, apotema trunchiului
+## Pe scurt
+Dacă tai o piramidă sau un con paralel cu baza, partea de jos este un trunchi. O găleată este un trunchi de con. Volumul se află din formulă sau scăzând corpul mic din cel mare.
+## Definiții
+Raport de asemănare k: de câte ori este corpul mic mai mic decât cel mare.
+Generatoarea G: segmentul de pe marginea conului.
+## Formule
+V trunchi de piramidă = h/3 · (A_B + A_b + √(A_B·A_b))
+V trunchi de con = πh/3 · (R² + r² + R·r); A_l = π·G·(R + r)
+Ariile se raportează ca k², volumele ca k³
+## Exemplu rezolvat
+Găleată: R = 15 cm, r = 10 cm, h = 30 cm.
+V = π·30/3·(225 + 100 + 150) = 4 750π ≈ 14 900 cm³, adică aproape 15 litri.
+Un con cu înălțimea 12 este tăiat la 6 cm de vârf. k = 1/2, volumul conului mic este 1/8 din cel mare, trunchiul este 7/8.
+## Greșeli frecvente
+Crezi că la jumătatea înălțimii volumul este jumătate; este o optime sus.
+Folosești generatoarea în loc de înălțime la volum.
+Uiți termenul R·r.
+## Întrebări
+? k = 1/3. Raportul volumelor este:
++ 1/27
+- 1/9
+- 1/3
+= k³.
+? 1 litru este:
++ 1 000 cm³
+- 100 cm³
+- 1 m³
+= 1 dm³.
+? Ce formă are un pahar care se îngustează la bază?
++ trunchi de con
+- cilindru
+- con
+= Are două baze circulare diferite.
+? Raportul ariilor când k = 1/2:
++ 1/4
+- 1/2
+- 1/8
+= k².
+? R = 2, r = 1, h = 3. V este:
++ 7π
+- 9π
+- 12π
+= π·(4 + 1 + 2).
+# Minim, maxim și inegalități la gimnaziu
+@cuvinte valoare minimă, expresie minimă, pătrat perfect, x la pătrat mai mare ca zero, media aritmetică și geometrică, inegalități, clasa a 8-a, evaluarea națională
+## Pe scurt
+Un pătrat nu este niciodată negativ. Dacă scrii o expresie ca pătrat plus un număr, vezi imediat cea mai mică valoare a ei.
+## Definiții
+Pătrat perfect: (x + a)².
+Valoare minimă: cea mai mică valoare posibilă.
+Inegalitatea mediilor: media aritmetică a două numere pozitive este cel puțin cât media geometrică.
+## Formule
+x² + 2ax + b = (x + a)² + b − a²
+(a + b)/2 ≥ √(ab)
+a² + b² ≥ 2ab
+## Exemplu rezolvat
+E = x² − 6x + 14 = (x − 3)² + 5. Minimul este 5, pentru x = 3.
+E = x² + y² − 2x + 4y + 5 = (x − 1)² + (y + 2)². Este 0 doar pentru x = 1, y = −2.
+Dreptunghi cu perimetrul 20: l + L = 10, aria ≤ 25, maximă la pătratul cu latura 5.
+## Greșeli frecvente
+Spui că minimul este x = 3; x este locul, iar 5 este valoarea.
+Uiți să scazi a² după completarea pătratului.
+Crezi că x² > 0 pentru orice x; la x = 0 este 0.
+## Întrebări
+? Minimul lui x² + 7 este:
++ 7
+- 0
+- −7
+= Pentru x = 0.
+? x² − 4x + 4 este:
++ (x − 2)²
+- (x + 2)²
+- (x − 4)²
+= Pătrat perfect.
+? x² + y² = 0, cu x, y reale. Atunci:
++ x = y = 0
+- x = −y
+- orice valori
+= O sumă de pătrate este 0 doar dacă toate sunt 0.
+? Minimul lui x² − 2x + 10 este:
++ 9
+- 10
+- 1
+= (x − 1)² + 9.
+? Aria maximă a unui dreptunghi cu perimetrul 12:
++ 9
+- 12
+- 8
+= Pătrat cu latura 3.
+# Recapitulare pentru Evaluarea Națională: plan și capcane
+@cuvinte evaluarea națională matematică, cum învăț pentru evaluare, plan de învățare, greșeli la evaluare, subiecte evaluare națională, capcane, timp, clasa a 8-a
+## Pe scurt
+Testul are 90 de puncte și 10 din oficiu. Primele două subiecte sunt cu variante de răspuns, iar al treilea cere rezolvări complete. Dacă faci sigur exercițiile simple, ai deja peste jumătate din punctaj.
+## Definiții
+Subiectul I: algebră și numere, 30 de puncte. Subiectul al II-lea: geometrie, 30 de puncte. Subiectul al III-lea: 6 probleme, 30 de puncte.
+Rezolvare completă: date, pași, calcule, răspuns.
+## Formule
+Timp: 2 ore; 25 de minute la I, 25 la II, 55 la III, 15 verificare
+## Exemplu rezolvat
+Plan pe 6 săptămâni:
+1: fracții, procente, divizibilitate. 2: ecuații, sisteme, probleme. 3: formule de calcul, funcții. 4: triunghiuri, patrulatere, cerc. 5: corpuri geometrice. 6: teste complete, cronometrate.
+Capcană des întâlnită: „cu 20% mai ieftin” și apoi se cere prețul inițial. Nu aduni 20% la prețul nou, ci împarți la 0,8.
+## Greșeli frecvente
+Nu citești până la capăt și răspunzi la altă întrebare.
+Lași goală o întrebare cu variante; un răspuns greșit nu scade puncte.
+Nu scrii unitățile și nici justificarea la subiectul al III-lea.
+## Întrebări
+? Cât timp are proba?
++ 2 ore
+- 3 ore
+- 1 oră
+= 120 de minute.
+? Un produs redus cu 20% costă 80 lei. Costa:
++ 100 lei
+- 96 lei
+- 120 lei
+= 80 : 0,8.
+? Nu știi răspunsul la o întrebare cu variante. Ce faci?
++ alegi varianta cea mai probabilă
+- o lași goală
+- scrii două variante
+= Nu se scad puncte.
+? La subiectul al III-lea contează:
++ și pașii
+- doar răspunsul final
+- doar desenul
+= Baremul dă puncte pe pași.
+? Ce faci în ultimele 15 minute?
++ verifici calculele și cerințele
+- începi o problemă nouă
+- predai imediat
+= Multe greșeli sunt de neatenție.

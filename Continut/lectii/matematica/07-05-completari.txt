@@ -1,0 +1,138 @@
+@materie Matematică
+@clasa VII
+@capitol Algebră și geometrie, completări
+# Probleme rezolvate cu ecuații și sisteme
+@cuvinte ecuații din probleme, sistem de ecuații, metoda substituției, metoda reducerii, necunoscută, cum pun problema în ecuație, vârste, bani, bilete
+## Pe scurt
+Partea grea nu este rezolvarea, ci scrierea ecuației. Notezi ce nu știi cu x, traduci fiecare frază în matematică, rezolvi, apoi verifici în text.
+## Definiții
+Metoda substituției: scoți o necunoscută dintr-o ecuație și o pui în cealaltă.
+Metoda reducerii: aduni ecuațiile ca să dispară o necunoscută.
+## Formule
+„cu 5 mai mult” → x + 5; „de 3 ori mai mare” → 3x; „jumătate” → x/2; „împreună” → +
+## Exemplu rezolvat
+La un spectacol s-au vândut 200 de bilete: adulți 30 lei, copii 20 lei. S-au strâns 4 800 lei.
+a + c = 200; 30a + 20c = 4 800.
+Din prima: c = 200 − a. 30a + 4 000 − 20a = 4 800, 10a = 800, a = 80, c = 120.
+Proba: 2 400 + 2 400 = 4 800.
+## Greșeli frecvente
+Nu scrii ce înseamnă x.
+Traduci „cu 5 mai mult decât y” prin 5y.
+Dai x ca răspuns, deși se cere altceva.
+## Întrebări
+? „De 4 ori mai mare decât x” se scrie:
++ 4x
+- x + 4
+- x/4
+= „De … ori” înseamnă înmulțire.
+? x + y = 10 și x − y = 2. Soluția este:
++ x = 6, y = 4
+- x = 8, y = 2
+- x = 5, y = 5
+= Adunând: 2x = 12.
+? Un tată are 40 de ani, fiul 10. Peste câți ani va fi tatăl de 3 ori mai mare?
++ 5
+- 10
+- 20
+= 40 + x = 3(10 + x).
+? Un număr plus dublul lui dă 36. Numărul este:
++ 12
+- 18
+- 9
+= 3x = 36.
+? Ce faci după ce ai aflat x?
++ verifici în text
+- ștergi ecuația
+- îl rotunjești
+= Proba prinde greșelile de traducere.
+# Arii: formule și descompunere
+@cuvinte aria triunghiului, aria trapezului, aria rombului, aria paralelogramului, aria triunghiului echilateral, descompunere în figuri, formulele ariilor, clasa a 7-a
+## Pe scurt
+Toate ariile pornesc de la dreptunghi. O figură complicată se taie în bucăți cunoscute sau se completează până la una cunoscută, din care scazi.
+## Definiții
+Înălțime: distanța perpendiculară dintre bază și vârf sau dintre baze.
+Apotemă: distanța de la centrul unui poligon regulat la o latură.
+## Formule
+Triunghi: b·h/2; dreptunghic: c₁·c₂/2; echilateral: l²√3/4
+Paralelogram: b·h; romb: d₁·d₂/2; trapez: (B + b)·h/2; pătrat: l²
+Triunghi cu două laturi și unghi: a·b·sin C/2
+## Exemplu rezolvat
+Trapez cu baza mare 10, baza mică 6, înălțimea 4: (16·4)/2 = 32.
+Înălțimea pe ipotenuză, catete 6 și 8: aria 24, ipotenuza 10, h = 2·24/10 = 4,8.
+Curte în formă de L: dreptunghi 10 × 8 din care lipsește un colț de 4 × 3: 80 − 12 = 68 m².
+## Greșeli frecvente
+Folosești latura oblică în loc de înălțime la paralelogram.
+Uiți împărțirea la 2 la triunghi, romb și trapez.
+Aduni centimetri cu metri.
+## Întrebări
+? Un romb cu diagonalele 6 și 8 are aria:
++ 24
+- 48
+- 14
+= 48/2.
+? Triunghi echilateral cu latura 4. Aria:
++ 4√3
+- 16√3
+- 8
+= 16√3/4.
+? Paralelogram cu baza 7 și înălțimea 3:
++ 21
+- 10,5
+- 20
+= b·h.
+? Trapez: baze 5 și 9, înălțime 6. Aria:
++ 42
+- 84
+- 270
+= 14·6/2.
+? Dublezi laturile unui pătrat. Aria:
++ crește de 4 ori
+- se dublează
+- crește de 8 ori
+= (2l)² = 4l².
+# Patrulatere: cum le recunoști și demonstrezi
+@cuvinte paralelogram, romb, dreptunghi, pătrat, trapez isoscel, proprietăți diagonale, cum demonstrez că e paralelogram, linie mijlocie, patrulatere particulare
+## Pe scurt
+Pătratul este și romb, și dreptunghi, iar toate trei sunt paralelograme. Ca să demonstrezi ce figură ai, cauți proprietatea care o definește, de obicei la laturi sau la diagonale.
+## Definiții
+Paralelogram: laturi opuse paralele. Dreptunghi: paralelogram cu un unghi drept.
+Romb: paralelogram cu două laturi vecine egale. Pătrat: dreptunghi și romb în același timp.
+Trapez: doar două laturi paralele. Isoscel: cu laturile neparalele egale.
+Linie mijlocie: unește mijloacele a două laturi.
+## Formule
+Linia mijlocie în triunghi: jumătate din a treia latură; în trapez: (B + b)/2
+Diagonale: în jumătăți → paralelogram; + egale → dreptunghi; + perpendiculare → romb; toate → pătrat
+## Exemplu rezolvat
+Într-un patrulater, diagonalele se taie în jumătăți și sunt egale, dar nu perpendiculare. Ce este?
+În jumătăți: paralelogram. Egale: dreptunghi. Nu sunt perpendiculare: nu este pătrat. Răspuns: dreptunghi.
+Mijloacele laturilor oricărui patrulater formează un paralelogram, pentru că fiecare latură a lui este linie mijlocie într-un triunghi format cu o diagonală.
+## Greșeli frecvente
+Spui „are diagonalele egale, deci este dreptunghi”; și trapezul isoscel le are egale.
+Crezi că pătratul nu este romb.
+Uiți să arăți întâi că este paralelogram.
+## Întrebări
+? Diagonalele rombului sunt:
++ perpendiculare
+- egale mereu
+- paralele
+= Și se taie în jumătăți.
+? Este pătratul dreptunghi?
++ da
+- nu
+- doar uneori
+= Are toate proprietățile lui.
+? Linia mijlocie a trapezului cu bazele 8 și 12 este:
++ 10
+- 20
+- 4
+= Media bazelor.
+? Un paralelogram cu un unghi drept este:
++ dreptunghi
+- romb
+- trapez
+= Atunci toate unghiurile sunt drepte.
+? Suma unghiurilor unui patrulater este:
++ 360°
+- 180°
+- 540°
+= Se împarte în două triunghiuri.

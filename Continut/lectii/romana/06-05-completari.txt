@@ -1,0 +1,142 @@
+@materie Limba și literatura română
+@clasa VI
+@capitol Gramatică și scriere, completări
+# Verbul: timpurile trecutului și viitorului, pe exemple
+@cuvinte imperfect, perfect compus, perfect simplu, mai mult ca perfect, viitor, timpurile verbului, conjugare, eu mergeam, am mers, mersei, mersesem, voi merge
+## Pe scurt
+Româna are patru timpuri pentru trecut. Fiecare spune altceva: durează, s-a terminat, abia s-a terminat sau s-a terminat înaintea altei acțiuni.
+## Definiții
+Imperfect: acțiune în desfășurare: mergeam.
+Perfect compus: acțiune terminată: am mers.
+Perfect simplu: terminată de curând, folosit mai ales în Oltenia și în povești: mersei.
+Mai-mult-ca-perfect: terminată înaintea altei acțiuni trecute: mersesem.
+Viitor: voi merge; viitor anterior: voi fi mers; popular: o să merg, am să merg.
+## Formule
+a lucra: lucram, am lucrat, lucrai, lucrasem, voi lucra
+a citi: citeam, am citit, citii, citisem, voi citi
+## Exemplu rezolvat
+„Citeam (fundal) când a sunat (acțiune) telefonul. Terminasem (mai înainte) deja tema.”
+Ordinea: întâi am terminat tema, apoi citeam, apoi a sunat.
+La plural, mai-mult-ca-perfectul are „-ră-”: noi citiserăm, voi citiserăți, ei citiseră.
+## Greșeli frecvente
+Scrii „vroiam”; corect „voiam” sau „vream”.
+Scrii „citi-sem” cu cratimă.
+Confunzi „cântasem” (trecut) cu „cântăm” (prezent).
+## Întrebări
+? „Plecasem” este la:
++ mai-mult-ca-perfect
+- imperfect
+- viitor
+= Acțiune anterioară altei acțiuni.
+? Ce timp arată „desenam”?
++ imperfect
+- perfect compus
+- prezent
+= Acțiune care dura.
+? Perfectul compus al lui „a scrie”, persoana I singular:
++ am scris
+- scriam
+- scrisesem
+= Auxiliarul „am” + participiu.
+? „Voi fi terminat” este:
++ viitor anterior
+- imperfect
+- perfect simplu
+= Se termină înaintea altei acțiuni viitoare.
+? „O să plou” se corectează:
++ o să plouă
+- o sa ploue
+- va să plou
+= Conjunctivul la persoana a III-a.
+# Cratima și apostroful: s-a, l-a, ne-am, într-o
+@cuvinte cratimă, liniuță, s-a sau sa, l-a sau la, i-a sau ia, ne-am sau neam, într-un, dintr-o, să-mi, mi-a sau mia, când se scrie cu cratimă
+## Pe scurt
+Cratima arată că două cuvinte se pronunță legat. Ca să afli dacă se scrie cu ea, înlocuiești: dacă poți pune „mi-a”, „ți-a” sau „el a”, sunt două cuvinte.
+## Definiții
+s-a: „se” + „a” (s-a dus). sa: a ei, a lui (casa sa).
+l-a: „îl” + „a” (l-a văzut). la: prepoziție (la școală).
+i-a: „îi” + „a” (i-a spus). ia: verbul a lua (ia cartea).
+ne-am: „ne” + „am” (ne-am dus). neam: familie.
+## Formule
+Test: pune verbul la viitor. „S-a dus” → „se va duce”: două cuvinte. „Cartea sa” rămâne la fel.
+## Exemplu rezolvat
+„Mama (s-a/sa) supărat.” Se va supăra: s-a.
+„(L-a/La) luat (l-a/la) film.” Îl va lua la film: L-a luat la film.
+„(Într-o/Întro) zi”: mereu într-o, într-un, dintr-o, printr-un.
+„Dă-mi”, „spune-i”, „du-te”: verb la imperativ + pronume, cu cratimă.
+## Greșeli frecvente
+Scrii „m-ai bine”; corect „mai bine”. „M-ai” este în „m-ai chemat”.
+Scrii „v-a veni”; corect „va veni”. „V-a” este în „v-a spus vouă”.
+Scrii „nu-i” ca „nui”.
+## Întrebări
+? Alege: „Ana ___ cumpărat o carte.”
++ și-a
+- șia
+- și a
+= Își va cumpăra.
+? „El ___ cartea de pe masă.” (acum)
++ ia
+- i-a
+- i-ia
+= Verbul a lua la prezent.
+? „___ întâlnit ieri.”
++ Ne-am
+- Neam
+- Ne am
+= Ne vom întâlni.
+? Care este corect?
++ va pleca mâine
+- v-a pleca mâine
+- va-pleca mâine
+= Viitor, fără pronume.
+? „Casa ___ este mare.” (a ei)
++ sa
+- s-a
+- să
+= Adjectiv posesiv.
+# Virgula: unde se pune și unde nu
+@cuvinte virgulă, punctuație, când pun virgulă, virgula între subiect și predicat, virgula înainte de și, dar, care, vocativ, enumerare, însă
+## Pe scurt
+Virgula desparte cuvinte de același fel, strigări și explicații. Nu se pune niciodată între subiect și predicat. Înainte de „dar” și „iar” se pune aproape mereu.
+## Definiții
+Enumerare: mai multe cuvinte de același fel.
+Vocativ: numele celui strigat: „Ana, vino!”
+Explicație (apoziție): „Mihai, vecinul meu, este medic.”
+## Formule
+Da: la enumerare fără „și”; la vocativ; înainte de dar, iar, însă (la început de propoziție), ci; la explicații; după subordonata de la început
+Nu: între subiect și predicat; între predicat și complementul direct; înaintea unui singur „și” din enumerare
+## Exemplu rezolvat
+„Am cumpărat mere, pere și prune.” Virgulă la enumerare, nu înainte de „și”.
+„Copile, vino aici!” Vocativ.
+„Când plouă, stau acasă.” Subordonata este prima.
+„Cartea pe care am citit-o este bună.” Fără virgulă: fără acea parte nu știi care carte. „Mihai, care este vecinul meu, a plecat.” Cu virgule: este doar o explicație.
+## Greșeli frecvente
+„Elevii din clasa mea, au câștigat.” Virgula desparte subiectul de predicat: greșit.
+Pui virgulă la fiecare respirație.
+Uiți a doua virgulă la explicații.
+## Întrebări
+? Unde este greșită virgula?
++ Fratele meu, cântă.
+- Ana, hai la masă!
+- Vreau, dar nu pot.
+= Este între subiect și predicat.
+? „Nu alb ___ negru.” Ce semn pui înainte de „ci”?
++ virgulă
+- punct
+- nimic
+= „Nu alb, ci negru.”
+? „Ioana vino repede!” Ce lipsește?
++ virgula după Ioana
+- virgula după vino
+- nimic
+= Ioana este la vocativ.
+? Câte virgule are „roșii castraveți ardei și ceapă”, scris corect?
++ 2
+- 3
+- 1
+= Înaintea lui „și” nu se pune.
+? „Dacă vrei ___ mergem.”
++ virgulă
+- două puncte
+- nimic
+= Subordonata stă la început.

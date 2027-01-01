@@ -1,0 +1,184 @@
+@materie Matematică
+@clasa V
+@capitol Numere naturale și fracții, completări
+# Împărțirea cu rest
+@cuvinte împărțire cu rest, teorema împărțirii cu rest, cât, rest, deîmpărțit, împărțitor, câți mai rămân, cutii, probleme cu rest
+## Pe scurt
+Nu orice împărțire iese exact. Ce rămâne se numește rest și este mereu mai mic decât împărțitorul. Cu el afli câte cutii pline ai și câte lucruri rămân pe dinafară.
+## Definiții
+Deîmpărțit: numărul pe care îl împarți. Împărțitor: numărul la care împarți.
+Cât: de câte ori încape. Rest: ce rămâne.
+## Formule
+D = Î · C + R, cu 0 ≤ R < Î
+## Exemplu rezolvat
+100 de ouă în cofraje de 12. 100 : 12 = 8, rest 4, pentru că 12 · 8 = 96 și 100 − 96 = 4.
+Ai 8 cofraje pline și 4 ouă rămase. Ca să le pui pe toate, îți trebuie 9 cofraje.
+Ce numere împărțite la 5 dau câtul 7? De la 35 (rest 0) la 39 (rest 4).
+## Greșeli frecvente
+Lași un rest mai mare decât împărțitorul.
+Răspunzi 8 cofraje când întrebarea este de câte ai nevoie pentru toate.
+Uiți proba.
+## Întrebări
+? 47 : 6 dă câtul și restul:
++ 7 rest 5
+- 6 rest 11
+- 8 rest 1
+= 6·7 = 42.
+? Ce resturi poate da împărțirea la 4?
++ 0, 1, 2, 3
+- 1, 2, 3, 4
+- 0, 1, 2, 3, 4
+= Restul este mai mic decât 4.
+? D = ?, împărțitorul 9, câtul 5, restul 2.
++ 47
+- 45
+- 16
+= 9·5 + 2.
+? 50 de copii, mașini de câte 4 locuri. Câte mașini?
++ 13
+- 12
+- 12,5
+= 12 pline și încă una.
+? Restul la împărțirea cu 10 este:
++ ultima cifră
+- prima cifră
+- mereu 0
+= 347 = 34·10 + 7.
+# Operații cu fracții ordinare
+@cuvinte adunarea fracțiilor, scăderea fracțiilor, înmulțirea fracțiilor, împărțirea fracțiilor, numitor comun, fracție dintr-un număr, întreg în fracție, amplificare, simplificare
+## Pe scurt
+Ca să aduni sau să scazi fracții, ai nevoie de același numitor. La înmulțire, înmulțești sus cu sus și jos cu jos. La împărțire, înmulțești cu fracția răsturnată.
+## Definiții
+Amplificare: înmulțești sus și jos cu același număr.
+Simplificare: împarți sus și jos la același număr.
+Fracție ireductibilă: nu se mai poate simplifica.
+## Formule
+a/n + b/n = (a + b)/n
+a/b · c/d = (a·c)/(b·d)
+a/b : c/d = a/b · d/c
+a/b din N = N : b · a
+## Exemplu rezolvat
+1/2 + 1/3: numitorul comun 6. 3/6 + 2/6 = 5/6.
+3/4 · 2/9 = 6/36 = 1/6.
+5/6 : 2/3 = 5/6 · 3/2 = 15/12 = 5/4.
+3/5 din 40 = 40 : 5 · 3 = 24.
+## Greșeli frecvente
+Aduni și numitorii: 1/2 + 1/3 nu este 2/5.
+Răstorni prima fracție la împărțire, nu pe a doua.
+Uiți să simplifici la final.
+## Întrebări
+? 1/4 + 1/2 este:
++ 3/4
+- 2/6
+- 1/8
+= 1/4 + 2/4.
+? 2/3 din 18 este:
++ 12
+- 9
+- 27
+= 18 : 3 · 2.
+? 2/5 · 5/8 este:
++ 1/4
+- 7/13
+- 10/13
+= 10/40.
+? 3 : 1/2 este:
++ 6
+- 1,5
+- 2/3
+= În 3 întregi încap 6 jumătăți.
+? 12/18 simplificată este:
++ 2/3
+- 6/8
+- 3/4
+= Împărțim la 6.
+# Operații cu fracții zecimale
+@cuvinte adunare cu virgulă, înmulțire cu virgulă, împărțire cu virgulă, zecimale, înmulțire cu 10, bani, 0,5, transformare fracție în zecimală
+## Pe scurt
+La adunare și scădere pui virgula sub virgulă. La înmulțire, numeri câte zecimale au cei doi factori împreună. La împărțire, muți virgula ca împărțitorul să fie întreg.
+## Definiții
+Zecimale: cifrele de după virgulă: zecimi, sutimi, miimi.
+Fracție periodică: cifre care se repetă la nesfârșit, ca 1/3 = 0,333…
+## Formule
+· 10, 100, 1000: muți virgula la dreapta cu 1, 2, 3 locuri; : 10, 100, 1000: la stânga
+0,5 = 1/2; 0,25 = 1/4; 0,75 = 3/4; 0,2 = 1/5; 0,125 = 1/8
+## Exemplu rezolvat
+3,5 + 12,75: 3,50 + 12,75 = 16,25.
+2,4 · 0,3: 24 · 3 = 72, două zecimale, deci 0,72.
+7,2 : 0,9 = 72 : 9 = 8.
+3 kg de mere la 4,99 lei/kg: 3 · 4,99 = 14,97 lei.
+## Greșeli frecvente
+Aliniezi la dreapta ca la numerele întregi, nu după virgulă.
+Crezi că 0,15 este mai mare decât 0,6 pentru că 15 > 6.
+Crezi că înmulțirea mărește mereu; cu 0,3 micșorează.
+## Întrebări
+? 1,2 + 0,35 este:
++ 1,55
+- 0,47
+- 1,37
+= 1,20 + 0,35.
+? 0,5 · 0,5 este:
++ 0,25
+- 2,5
+- 1
+= Un sfert.
+? 4,8 : 0,6 este:
++ 8
+- 0,8
+- 80
+= 48 : 6.
+? Care este mai mare: 0,7 sau 0,65?
++ 0,7
+- 0,65
+- sunt egale
+= 0,70 > 0,65.
+? 3,47 · 100 este:
++ 347
+- 34,7
+- 0,0347
+= Virgula merge două locuri la dreapta.
+# Probleme cu mișcare, muncă și vârste: metoda figurativă și falsei ipoteze
+@cuvinte metoda figurativă, metoda falsei ipoteze, metoda mersului invers, metoda comparației, probleme de clasa a 5-a, segmente, capete și picioare, aflarea a două numere
+## Pe scurt
+Problemele grele devin ușoare dacă alegi metoda potrivită. Desenezi segmente când știi suma și diferența. Presupui ceva fals și corectezi la probleme cu capete și picioare. Mergi înapoi când știi rezultatul final.
+## Definiții
+Metoda figurativă: numerele devin segmente.
+Falsa ipoteză: presupui că toate sunt de același fel.
+Mersul invers: pornești de la sfârșit și faci operațiile opuse.
+## Formule
+numărul mic = (suma − diferența) : 2
+ipoteză: (diferența totală) : (diferența la o bucată) = câte sunt de celălalt fel
+## Exemplu rezolvat
+Falsa ipoteză: într-o parcare sunt 20 de vehicule, mașini și motociclete, cu 64 de roți.
+Presupunem că toate sunt mașini: 80 de roți. Sunt cu 16 mai multe. Fiecare motocicletă are cu 2 roți mai puțin: 16 : 2 = 8 motociclete și 12 mașini. Proba: 16 + 48 = 64.
+Mers invers: mă gândesc la un număr, îl dublez, adaug 6 și obțin 30. 30 − 6 = 24, 24 : 2 = 12.
+## Greșeli frecvente
+Nu faci proba.
+La mers invers, păstrezi ordinea operațiilor; ea se inversează.
+La sumă și diferență, uiți să scazi diferența înainte de împărțire.
+## Întrebări
+? Suma a două numere este 50 și diferența 10. Numărul mic este:
++ 20
+- 30
+- 25
+= (50 − 10) : 2.
+? Un număr plus 8, apoi înmulțit cu 3, dă 45. Numărul este:
++ 7
+- 15
+- 23
+= 45 : 3 − 8.
+? 10 animale, găini și iepuri, 28 de picioare. Câți iepuri?
++ 4
+- 6
+- 7
+= Toate găini: 20; 8 : 2 = 4.
+? Ce metodă folosești când știi doar rezultatul final?
++ mersul invers
+- falsa ipoteză
+- metoda figurativă
+= Faci operațiile opuse.
+? Trei caiete și un pix: 17 lei; trei caiete și 3 pixuri: 21 lei. Un pix costă:
++ 2 lei
+- 4 lei
+- 5 lei
+= 4 lei pentru 2 pixuri, prin comparație.

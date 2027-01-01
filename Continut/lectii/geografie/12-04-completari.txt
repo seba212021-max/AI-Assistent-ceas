@@ -1,0 +1,183 @@
+@materie Geografie
+@clasa XII
+@capitol Bac: metodă și completări
+# Cum rezolvi subiectele la Bac la geografie
+@cuvinte bac geografie, hartă, diagramă climatică, climogramă, subiectul I, subiectul II, subiectul III, comparație de relief, calcul spor natural, amplitudine termică, densitate
+## Pe scurt
+Primele două subiecte pornesc de la o hartă: una a Europei și una a României. Al treilea are grafice, calcule și explicații. Cele mai sigure puncte vin din recunoașterea pe hartă și din calcule simple.
+## Definiții
+Diagramă climatică: coloane pentru precipitații, linie pentru temperatură.
+Amplitudine termică: diferența dintre temperatura cea mai mare și cea mai mică.
+Comparație: o deosebire cere același criteriu la ambii termeni.
+## Formule
+amplitudine = Tmax − Tmin
+densitate = populație/suprafață; spor natural = natalitate − mortalitate
+## Exemplu rezolvat
+Luna iulie are 22 °C, ianuarie −3 °C. Amplitudinea: 22 − (−3) = 25 °C.
+Deosebire corectă între Carpații Orientali și Câmpia Română, pe criteriul altitudine: Carpații Orientali au maximum 2303 m (vârful Pietrosul), iar Câmpia Română are sub 300 m.
+Greșit: „Carpații au păduri, iar câmpia este joasă”, pentru că sunt criterii diferite.
+## Greșeli frecvente
+Scazi greșit numerele negative.
+Compari pe criterii diferite.
+Scrii numele unui oraș în locul literei sau invers; citește cerința.
+Uiți unitatea de măsură.
+## Întrebări
+? Tmax = 24 °C, Tmin = −4 °C. Amplitudinea este:
++ 28 °C
+- 20 °C
+- 24 °C
+= 24 + 4.
+? Pe diagrama climatică, coloanele arată:
++ precipitațiile
+- temperatura
+- vântul
+= Linia arată temperatura.
+? O deosebire bună folosește:
++ același criteriu la ambele unități
+- criterii diferite
+- doar o unitate
+= De exemplu altitudinea ambelor.
+? 400 000 de locuitori pe 5 000 km² înseamnă:
++ 80 loc./km²
+- 800 loc./km²
+- 8 loc./km²
+= 400 000/5 000.
+? Ce arată o precipitație cu maximul iarna și vara secetoasă?
++ climă mediteraneeană
+- climă polară
+- climă ecuatorială
+= Este semnul zonei Mării Mediterane.
+# Unitățile de relief ale României, comparate
+@cuvinte Carpații Orientali, Carpații Meridionali, Carpații Occidentali, Subcarpați, Podișul Transilvaniei, Podișul Moldovei, Câmpia de Vest, altitudine maximă, Moldoveanu, comparație, tipuri de relief
+## Pe scurt
+Relieful României este împărțit aproape egal: munți, dealuri și podișuri, câmpii. Munții formează un inel, cu podișul Transilvaniei în mijloc și câmpii la margini.
+## Definiții
+Carpații Orientali: mai lungi și mai lați, cu roci în fâșii: vulcanice la vest, cristaline în centru, fliș la est.
+Carpații Meridionali: cei mai înalți și masivi, cu relief glaciar.
+Carpații Occidentali: mai scunzi și fragmentați, cu peșteri și minereuri.
+Subcarpați: dealuri lipite de munte, cu depresiuni.
+## Formule
+Moldoveanu 2544 m (Meridionali); Pietrosul Rodnei 2303 m (Orientali); Cucurbăta Mare 1849 m (Occidentali)
+## Exemplu rezolvat
+Trei deosebiri între Carpații Meridionali și cei Occidentali:
+Altitudine: 2544 m față de 1849 m.
+Roci: mai ales cristaline față de mozaic (cristaline, calcar, vulcanice).
+Relief: văi și lacuri glaciare numeroase față de relief carstic întins, cu peșteri ca Scărișoara.
+## Greșeli frecvente
+Pui vârful Omu la Carpații Orientali; este în Bucegi, la Meridionali.
+Confunzi Subcarpații cu Podișul Getic.
+Spui că Dobrogea este câmpie; este podiș vechi.
+## Întrebări
+? Care este cel mai înalt vârf din România?
++ Moldoveanu
+- Negoiu
+- Pietrosul Rodnei
+= 2544 m, în Munții Făgăraș.
+? Unde sunt cei mai mulți munți vulcanici?
++ în vestul Carpaților Orientali
+- în Meridionali
+- în Dobrogea
+= De la Oaș la Harghita.
+? Ce relief au adesea Carpații Occidentali?
++ carstic, cu peșteri
+- glaciar întins
+- deltaic
+= Au mult calcar.
+? Ce sunt Subcarpații?
++ dealuri la marginea munților
+- câmpii joase
+- munți vulcanici
+= Alternează dealuri și depresiuni.
+? Care este pământul cel mai vechi din România?
++ Podișul Dobrogei
+- Câmpia Română
+- Delta Dunării
+= Munții Măcin sunt foarte vechi și tociți.
+# Vecinii României și organizarea teritoriului
+@cuvinte vecinii României, granițe, județe, câte județe are România, regiuni de dezvoltare, capitală, Dunărea graniță, suprafața României, puncte de trecere a frontierei, coordonate
+## Pe scurt
+România are 238 397 km² și se învecinează cu Ucraina, Republica Moldova, Bulgaria, Serbia și Ungaria, iar la sud-est cu Marea Neagră. Este împărțită în 41 de județe și municipiul București.
+## Definiții
+Județ: unitate administrativă condusă de un consiliu județean.
+Regiune de dezvoltare: grup de județe folosit pentru fonduri europene; sunt 8.
+Comună: unul sau mai multe sate cu o primărie.
+## Formule
+Poziție: paralela 45° nord și meridianul 25° est se întâlnesc în centrul țării
+Lungimea granițelor: circa 3 150 km, mai mult de jumătate pe ape
+## Exemplu rezolvat
+Cu cine se învecinează fiecare latură: nord și est - Ucraina; est - Republica Moldova, pe Prut; sud - Bulgaria, mai ales pe Dunăre; sud-vest - Serbia, pe Dunăre; vest - Ungaria.
+Câte vecinătăți terestre? Cinci state. Marea Neagră este limită naturală, nu stat.
+## Greșeli frecvente
+Uiți Serbia sau pui Polonia printre vecini.
+Spui 42 de județe; sunt 41 plus București.
+Confunzi Prutul (granița cu Moldova) cu Siretul.
+## Întrebări
+? Câte județe are România?
++ 41
+- 42
+- 8
+= Bucureștiul este municipiu, separat.
+? Ce râu desparte România de Republica Moldova?
++ Prut
+- Siret
+- Nistru
+= Se varsă în Dunăre.
+? Cu câte state are România graniță?
++ 5
+- 4
+- 6
+= Ucraina, Moldova, Bulgaria, Serbia, Ungaria.
+? Ce paralelă trece prin mijlocul țării?
++ 45° nord
+- 25° nord
+- 60° nord
+= La jumătatea distanței dintre Ecuator și Pol.
+? Câte regiuni de dezvoltare sunt?
++ 8
+- 41
+- 4
+= Nu au conducere aleasă proprie.
+# Turismul și ariile protejate din România
+@cuvinte turism, Delta Dunării, parcuri naționale, Retezat, stațiuni, litoral, mănăstiri din Bucovina, UNESCO, Maramureș, turism balnear, arii protejate
+## Pe scurt
+România are mare, munte, deltă, băi și monumente. Delta Dunării este rezervație a biosferei. Parcul Retezat, creat în 1935, este cel mai vechi parc național.
+## Definiții
+Parc național: zonă mare ocrotită, cu reguli stricte.
+Rezervație a biosferei: zonă ocrotită în care trăiesc și oameni, după reguli.
+Turism balnear: tratament cu ape minerale sau nămol.
+## Formule
+UNESCO, exemple: bisericile pictate din Moldova, bisericile de lemn din Maramureș, satele cu biserici fortificate din Transilvania, Sighișoara, cetățile dacice din Munții Orăștiei, Mănăstirea Hurezi, Delta Dunării, Roșia Montană, ansamblul Brâncuși de la Târgu Jiu
+## Exemplu rezolvat
+Un traseu de 5 zile pentru cine iubește istoria: Alba Iulia (cetatea), Sarmizegetusa Regia (cetățile dacice), Sibiu, Sighișoara, Brașov.
+Pentru natură: Tulcea - Sulina cu vaporul, apoi plimbare cu barca pe canale, primăvara, când sunt păsările.
+Băi: Băile Felix și Băile Herculane (ape termale), Techirghiol (nămol).
+## Greșeli frecvente
+Lași gunoi sau faci foc în zone protejate.
+Hrănești urșii la marginea drumului; devin periculoși.
+Confunzi Sarmizegetusa Regia (dacă, în munți) cu Ulpia Traiana Sarmizegetusa (romană, în Țara Hațegului).
+## Întrebări
+? Care este cel mai vechi parc național din România?
++ Retezat
+- Piatra Craiului
+- Ceahlău
+= Din 1935.
+? Unde se face tratament cu nămol?
++ Techirghiol
+- Sulina
+- Sighișoara
+= Lacul este sărat, aproape de mare.
+? Ce ești obligat să faci la întâlnirea cu un urs la drum?
++ să rămâi în mașină și să nu îl hrănești
+- să îi dai mâncare
+- să faci poze de aproape
+= Hrănirea este interzisă și periculoasă.
+? Unde este Sarmizegetusa Regia?
++ în Munții Orăștiei
+- în Delta Dunării
+- lângă Constanța
+= A fost capitala lui Decebal.
+? Ce statut are Delta Dunării?
++ rezervație a biosferei
+- județ
+- stațiune de schi
+= Este și în patrimoniul UNESCO.

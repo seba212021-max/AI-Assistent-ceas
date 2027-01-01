@@ -1,0 +1,143 @@
+@materie Limba și literatura română
+@clasa VIII
+@capitol Evaluarea Națională: completări
+# Recapitulare pentru Evaluarea Națională la română
+@cuvinte evaluarea națională română, cum învăț pentru evaluare, compunere, text literar și nonliterar, punctaj, rezumat, cerințe, clasa a 8-a, plan de învățare
+## Pe scurt
+Testul pornește de la două texte, unul literar și unul nonliterar. Ai cerințe de înțelegere, de limbă și de scriere. Cele mai multe puncte se pierd din neatenție la cerință și la ortografie.
+## Definiții
+Text nonliterar: informează (articol, afiș, interviu).
+Text literar: creează o lume imaginară și emoție.
+Cerință cu suport: răspunsul trebuie să aibă dovadă din text.
+## Formule
+Răspuns bun = ideea ta + dovada din text + explicația
+Timp: 2 ore; 50 de minute la înțelegere, 25 la limbă, 35 la compunere, 10 recitire
+## Exemplu rezolvat
+Cerință: „Precizează o trăsătură a personajului și susțin-o cu un citat.”
+Răspuns slab: „Este curajos.”
+Răspuns bun: „Andrei este curajos, pentru că intră singur în peșteră: «a aprins lanterna și a pășit înăuntru».”
+Ultimele zece minute: caută s-a / sa, l-a / la, i la plural, virgula înainte de dar și care.
+## Greșeli frecvente
+Copiezi un citat prea lung, fără explicație.
+Scrii mai puține cuvinte decât se cer.
+Povestești textul când se cere părerea.
+Uiți titlul sau semnătura la tipurile de text care le cer.
+## Întrebări
+? Ce trebuie să însoțească o trăsătură de caracter?
++ o dovadă din text
+- o altă trăsătură
+- un desen
+= Altfel este doar o părere.
+? Un articol despre animale din reviste este text:
++ nonliterar
+- liric
+- dramatic
+= Informează.
+? Ce verifici la final?
++ ortografia și punctuația
+- culoarea pixului
+- numărul de pagini ale cărții
+= Aduc puncte ușoare.
+? „Părerea ta” cere:
++ opinie și motiv
+- rezumatul
+- biografia autorului
+= Motivele fac diferența.
+? Cât timp ai la probă?
++ 2 ore
+- 50 de minute
+- 4 ore
+= 120 de minute.
+# Subordonatele circumstanțiale: loc, timp, mod, cauză, scop, condiție
+@cuvinte subordonată circumstanțială, de loc, de timp, de mod, de cauză, de scop, condițională, concesivă, consecutivă, cum recunosc, elemente de relație
+## Pe scurt
+O circumstanțială spune unde, când, cum, de ce sau cu ce condiție se petrece acțiunea. O recunoști punând întrebarea potrivită verbului din regentă și uitându-te la cuvântul de legătură.
+## Definiții
+Regentă: propoziția de care depinde subordonata.
+Element de relație: cuvântul care leagă propozițiile: unde, când, fiindcă, dacă, deși.
+## Formule
+Loc: unde? (unde, de unde, oriunde). Timp: când? (când, până, în timp ce)
+Mod: cum? (cum, ca și cum). Cauză: din ce cauză? (fiindcă, deoarece, pentru că)
+Scop: cu ce scop? (ca să). Condiție: dacă, de
+Concesie: în ciuda cărui fapt? (deși, chiar dacă). Consecință: încât, că
+## Exemplu rezolvat
+„Nu a venit deoarece era bolnav.” Din ce cauză nu a venit? Cauzală.
+„A plecat devreme ca să prindă trenul.” Cu ce scop? Finală (de scop).
+„Deși ningea, au jucat fotbal.” În ciuda cărui fapt? Concesivă.
+„A strigat așa de tare, încât a răgușit.” Consecutivă.
+## Greșeli frecvente
+Confunzi cauza cu scopul: cauza este înainte, scopul este ceva dorit.
+Te iei doar după cuvântul de legătură: „când” poate introduce și o completivă: „Știu când vine.”
+Uiți virgula la concesiva așezată la început.
+## Întrebări
+? „Învăț fiindcă îmi place.” Subordonata este:
++ de cauză
+- de scop
+- de timp
+= Din ce cauză?
+? „Vin dacă mă chemi.”
++ condițională
+- cauzală
+- de loc
+= Cu ce condiție?
+? „Mergem unde vrei tu.”
++ de loc
+- de timp
+- de mod
+= Unde mergem?
+? „Știu când vine.” Subordonata este:
++ completivă directă
+- de timp
+- de scop
+= Ce știu?
+? „Deși” introduce o propoziție:
++ concesivă
+- de scop
+- consecutivă
+= În ciuda cărui fapt.
+# Cum se formează cuvintele: derivare, compunere, conversiune
+@cuvinte derivare, sufix, prefix, rădăcină, compunere, conversiune, schimbarea valorii gramaticale, familie de cuvinte, cuvinte compuse, abreviere
+## Pe scurt
+Limba face cuvinte noi din cele vechi. Adaugă bucăți la început sau la sfârșit, lipește două cuvinte sau folosește același cuvânt ca altă parte de vorbire.
+## Definiții
+Rădăcină: partea comună a cuvintelor înrudite. Prefix: în față. Sufix: la sfârșit.
+Derivare: cu prefixe și sufixe: ne-drept-ate.
+Compunere: din două cuvinte: untdelemn, floarea-soarelui, CFR.
+Conversiune: schimbarea părții de vorbire: „frumos” (adjectiv) → „cântă frumos” (adverb) → „frumosul” (substantiv).
+Familie de cuvinte: toate cuvintele formate de la aceeași rădăcină.
+## Formule
+pădure → pădurar, păduros, împădurit, despădurire
+## Exemplu rezolvat
+Analizează „neînțelegere”: rădăcina „înțeleg”, prefixul „ne-”, sufixul „-ere”. Procedeu: derivare.
+„Bolnavul doarme.” „Bolnav” este de obicei adjectiv; aici are articol și este subiect, deci a devenit substantiv: conversiune.
+„Bunăvoință”: bună + voință, compunere.
+## Greșeli frecvente
+Numești sufix o desinență: „-i” din „elevi” arată pluralul, nu face cuvânt nou.
+Pui în familia lui „mare” (adjectiv) cuvinte de la „mare” (apă).
+Scrii „inegal” cu doi n; „înnoi” are doi n, pentru că este în + nou.
+## Întrebări
+? „Pietrar” s-a format prin:
++ derivare cu sufix
+- compunere
+- conversiune
+= piatră + -ar.
+? „Binele învinge.” „Bine” a devenit:
++ substantiv
+- verb
+- prepoziție
+= Are articol hotărât.
+? „Redeschide” are prefixul:
++ re-
+- des-
+- -ide
+= Înseamnă din nou.
+? Care este compus?
++ câine-lup
+- căsuță
+- fugar
+= Două cuvinte unite.
+? „-e” din „case” este:
++ desinență de plural
+- sufix
+- prefix
+= Nu formează un cuvânt nou.

@@ -1,0 +1,225 @@
+@materie Istorie
+@clasa XII
+@capitol Bac: completări și metodă
+# Cum rezolvi subiectele la Bac la istorie
+@cuvinte bac istorie, subiectul I surse, subiectul II, subiectul III eseu, cauză efect, cum scriu eseul la istorie, punctaj istorie, surse istorice, cronologie
+## Pe scurt
+Subiectele I și II cer să citești surse și să răspunzi pe baza lor. Subiectul al III-lea este un eseu cu cerințe clare. Punctele se dau pentru fiecare element cerut, dacă este corect și în ordine.
+## Definiții
+Sursă primară: text din epocă. Sursă secundară: scrisă de un istoric.
+Relație cauză-efect: ce a produs evenimentul și ce a urmat.
+Punct de vedere: afirmația ta, susținută cu un fapt istoric.
+## Formule
+Subiectul I: 30 de puncte; II: 30; III: 30; oficiu: 10
+Argument istoric = fapt + conector + explicație (deoarece, astfel)
+## Exemplu rezolvat
+Cerință: „Argumentează printr-un fapt istoric că statul medieval Moldova a avut relații cu puterile vecine.”
+Răspuns: În 1475, Ștefan cel Mare a câștigat lupta de la Vaslui împotriva otomanilor, deoarece Moldova refuzase plata tributului. Astfel se vede relația de conflict cu Imperiul Otoman.
+Are fapt (lupta), an, actori și legătura cu afirmația.
+## Greșeli frecvente
+Răspunzi din cunoștințele tale când se cere „din sursa A”.
+Nu scrii litera sursei când se cere.
+Amesteci ordinea evenimentelor în eseu.
+Scrii „a avut loc o luptă” fără an și fără cine cu cine.
+## Întrebări
+? Ce conține un argument istoric bun?
++ un fapt concret și legătura cu afirmația
+- doar părerea ta
+- doar un an
+= Cine, când, ce și de ce contează.
+? „Precizați, din sursa B…” înseamnă:
++ iei informația din text
+- scrii ce știi tu
+- compari cu manualul
+= Răspunsul trebuie să fie în sursă.
+? Câte puncte are eseul?
++ 30
+- 50
+- 10
+= Cât fiecare dintre celelalte subiecte.
+? Un text scris de un istoric de azi despre Ștefan este sursă:
++ secundară
+- primară
+- falsă
+= Nu este din epocă.
+? În ce ordine scrii evenimentele în eseu?
++ cronologic
+- alfabetic
+- la întâmplare
+= Se acordă puncte pentru coerență.
+# Autonomii și statul medieval: întemeierea Țării Românești și a Moldovei
+@cuvinte Basarab I, Posada, Bogdan I, Dragoș, întemeiere, descălecat, 1330, 1359, Dobrotici, Transilvania voievodat, cneaz, voievod
+## Pe scurt
+În secolul al XIV-lea, la sud și la est de Carpați apar două state românești. Țara Românească își apără independența la Posada, în 1330. Moldova se desprinde de Ungaria sub Bogdan I, în jurul anului 1359.
+## Definiții
+Cneaz: conducător al unui grup de sate. Voievod: conducător militar al mai multor cnezate.
+Descălecat: tradiția întemeierii unui stat de către cineva venit de peste munți.
+Mitropolie: centru bisericesc; recunoașterea ei întărea statul.
+## Formule
+1330: Posada, Basarab I învinge pe Carol Robert de Anjou
+circa 1359: Bogdan I, domn independent al Moldovei; 1359: mitropolia Țării Românești
+## Exemplu rezolvat
+Întemeiere în doi pași, la Moldova: întâi Dragoș, trimis de regele Ungariei ca apărare împotriva tătarilor; apoi Bogdan din Maramureș, care îi alungă pe urmașii lui și nu mai ascultă de rege.
+Cauze comune: slăbirea tătarilor, drumurile comerciale spre Marea Neagră, presiunea Ungariei.
+Dobrogea: Balica, Dobrotici și Ivanco conduc un stat până la sfârșitul secolului XIV, când ajunge la Mircea cel Bătrân.
+## Greșeli frecvente
+Confunzi pe Dragoș cu Bogdan I.
+Spui că Posada a fost împotriva turcilor; a fost împotriva ungurilor.
+Uiți că Transilvania era voievodat în cadrul Ungariei.
+## Întrebări
+? Cine a câștigat la Posada?
++ Basarab I
+- Mircea cel Bătrân
+- Bogdan I
+= În 1330.
+? Cine a făcut Moldova independentă?
++ Bogdan I
+- Dragoș
+- Ștefan cel Mare
+= A venit din Maramureș.
+? Împotriva cui s-a luptat la Posada?
++ regelui Ungariei
+- sultanului
+- tătarilor
+= Carol Robert de Anjou.
+? Ce rol a avut la început Moldova lui Dragoș?
++ apărare împotriva tătarilor
+- port la mare
+- mănăstire
+= Era o marcă de apărare a regatului ungar.
+? Ce întărea un stat nou, pe lângă armată?
++ recunoașterea unei mitropolii
+- un imn
+- un parlament
+= Biserica dădea autoritate domnului.
+# Ștefan cel Mare și Mihai Viteazul: domnii, date, sfârșit
+@cuvinte cât a domnit Ștefan cel Mare, cine l-a ucis pe Mihai Viteazul, George Basta, Turda, 1601, 1457, 1504, 47 de ani, Călugăreni, Șelimbăr, 1600, prima unire
+## Pe scurt
+Ștefan cel Mare a domnit în Moldova 47 de ani, din 1457 până în 1504. Mihai Viteazul a unit pentru scurt timp cele trei țări în 1600 și a fost ucis în 1601, lângă Turda, din ordinul generalului Basta.
+## Definiții
+Plaiuri și cetăți: sistemul de apărare al lui Ștefan: Suceava, Neamț, Hotin, Chilia, Cetatea Albă.
+Haraci (tribut): bani plătiți otomanilor pentru pace.
+Răscumpărarea păcii: tributul plătit când nu mai există ajutor.
+## Formule
+Ștefan: 1475 Vaslui (victorie); 1476 Valea Albă (înfrângere); 1484 pierde Chilia și Cetatea Albă; 1497 Codrii Cosminului
+Mihai: 1595 Călugăreni; 1599 Șelimbăr; 1600 unirea; 9/19 august 1601 moartea
+## Exemplu rezolvat
+Cum a ajuns Mihai să fie ucis? După 1600 pierde Transilvania și Moldova. Cere ajutor împăratului Rudolf al II-lea. Împreună cu generalul Basta câștigă la Guruslău, în august 1601. Basta nu vrea să împartă puterea și pune soldați să îl omoare în tabăra de la Câmpia Turzii.
+De ce a rezistat Ștefan atât de mult? Armată mare de țărani, cetăți și alianțe schimbate după nevoie.
+## Greșeli frecvente
+Spui că Mihai a fost ucis de turci.
+Crezi că unirea din 1600 a durat ani; a durat câteva luni.
+Confunzi bătălia de la Vaslui cu cea de la Valea Albă.
+## Întrebări
+? Câți ani a domnit Ștefan cel Mare?
++ 47
+- 30
+- 57
+= 1457-1504.
+? Din ordinul cui a fost ucis Mihai Viteazul?
++ generalului Basta
+- sultanului
+- regelui Poloniei
+= Lângă Turda, în 1601.
+? Ce luptă a câștigat Ștefan în 1475?
++ Vaslui
+- Valea Albă
+- Călugăreni
+= Împotriva lui Soliman Pașa.
+? În ce an a unit Mihai cele trei țări?
++ 1600
+- 1859
+- 1918
+= Pentru câteva luni.
+? Ce a câștigat Mihai la Șelimbăr?
++ Transilvania
+- Moldova
+- Dobrogea
+= L-a învins pe Andrei Báthory, în 1599.
+# România și organizațiile internaționale: NATO, UE, Schengen
+@cuvinte NATO, Uniunea Europeană, aderare, 2004, 2007, Schengen, când a intrat România în UE, când a intrat România în NATO, integrare, politica externă după 1989
+## Pe scurt
+După 1989, România a căutat siguranță și dezvoltare în Occident. A intrat în NATO la 29 martie 2004 și în Uniunea Europeană la 1 ianuarie 2007. În spațiul Schengen a intrat treptat, cu granițele terestre de la 1 ianuarie 2025.
+## Definiții
+NATO: alianță militară; un atac asupra unui membru este un atac asupra tuturor (articolul 5).
+Schengen: zonă fără controale la granițele dintre state.
+Criterii de aderare: democrație, economie de piață, legi armonizate.
+## Formule
+1993: Consiliul Europei; 1994: Parteneriatul pentru Pace; 1995: cererea de aderare la UE; 2004: NATO; 2007: UE; 2024-2025: Schengen
+## Exemplu rezolvat
+Ce a schimbat intrarea în UE pentru un om obișnuit: poate munci și studia în orice stat membru, firmele vând fără taxe vamale, localitățile primesc fonduri europene. În schimb, legile trebuie să respecte regulile comune.
+Ordinea evenimentelor contează la Bac: NATO înaintea UE.
+## Greșeli frecvente
+Confunzi 2004 cu 2007.
+Crezi că UE înseamnă automat Schengen sau euro; România nu folosește euro.
+Confunzi Consiliul Europei cu Consiliul European.
+## Întrebări
+? În ce an a intrat România în Uniunea Europeană?
++ 2007
+- 2004
+- 1995
+= La 1 ianuarie, împreună cu Bulgaria.
+? În ce an a intrat România în NATO?
++ 2004
+- 2007
+- 1989
+= La 29 martie.
+? Ce spune articolul 5 al NATO?
++ atacul asupra unuia este atac asupra tuturor
+- fiecare se apără singur
+- interzice armata
+= Este apărarea colectivă.
+? Ce înseamnă Schengen?
++ fără controale la granițele interne
+- monedă unică
+- armată comună
+= România a intrat cu aerul și marea în 2024, cu uscatul în 2025.
+? Ce monedă folosește România?
++ leul
+- euro
+- dolarul
+= Nu este în zona euro.
+# Economia și societatea interbelică: reforma agrară, industrie, viață
+@cuvinte reforma agrară din 1921, industrializare, Malaxa, petrol, Ploiești, viața în interbelic, alfabetizare, sat și oraș, prin noi înșine, criza economică în România
+## Pe scurt
+România interbelică era o țară de țărani: cam patru din cinci oameni trăiau la sat. Reforma din 1921 le-a dat pământ. Industria a crescut, mai ales petrolul, dar criza din 1929-1933 a lovit tare.
+## Definiții
+Reformă agrară: pământul marilor moșieri este împărțit țăranilor, cu despăgubire.
+„Prin noi înșine”: politica liberalilor de a dezvolta economia cu bani românești.
+„Porțile deschise”: politica țărăniștilor de a primi capital străin.
+## Formule
+1921: circa 6 milioane de hectare expropriate, circa 1,4 milioane de familii împroprietărite
+1930: recensământ cu 18 milioane de locuitori, 71,9% români
+## Exemplu rezolvat
+De ce nu a rezolvat reforma sărăcia? Loturile erau mici și se împărțeau la fiecare generație. Lipseau uneltele și creditele. Mulți țărani s-au îndatorat, iar în criză prețul grâului s-a prăbușit. În 1932 și 1934 legi speciale au redus datoriile.
+Partea bună: cerea internă a crescut, fabrici precum Malaxa și IAR făceau locomotive și avioane.
+## Greșeli frecvente
+Crezi că reforma a dat pământ gratuit; țăranii au plătit în rate.
+Crezi că interbelicul a fost doar „Micul Paris”; satul trăia greu.
+Confunzi reforma din 1921 cu cea a lui Cuza din 1864 sau cu cea din 1945.
+## Întrebări
+? În ce an a fost marea reformă agrară interbelică?
++ 1921
+- 1864
+- 1945
+= După promisiunea făcută soldaților în 1917.
+? Unde trăiau cei mai mulți români în 1930?
++ la sat
+- la oraș
+- în străinătate
+= Circa 80%.
+? „Prin noi înșine” era lozinca:
++ liberalilor
+- țărăniștilor
+- comuniștilor
+= Dezvoltare cu capital românesc.
+? Ce resursă era cea mai importantă la export, pe lângă cereale?
++ petrolul
+- aurul
+- cafeaua
+= Zona Ploiești.
+? De ce s-au îndatorat țăranii?
++ loturi mici și lipsa uneltelor
+- cumpărau mașini
+- plăteau armata
+= Criza a agravat situația.

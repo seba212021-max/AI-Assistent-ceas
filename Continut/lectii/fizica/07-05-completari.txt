@@ -1,0 +1,139 @@
+@materie Fizică
+@clasa VII
+@capitol Probleme și fenomene, completări
+# Mișcarea: grafice și probleme cu viteză
+@cuvinte grafic de mișcare, viteză medie, întâlnirea a două mașini, transformare km/h în m/s, distanță timp viteză, probleme cu trenuri, gimnaziu
+## Pe scurt
+Viteza spune ce distanță parcurgi într-o unitate de timp. Pe graficul distanță-timp, linia mai înclinată înseamnă viteză mai mare, iar linia orizontală înseamnă că stai pe loc.
+## Definiții
+Viteză medie: toată distanța împărțită la tot timpul.
+Mișcare uniformă: viteză constantă.
+## Formule
+v = d/t; d = v·t; t = d/v
+km/h → m/s: împarți la 3,6; m/s → km/h: înmulțești cu 3,6
+Una spre alta: vitezele se adună; una din urma alteia: se scad
+## Exemplu rezolvat
+Un tren lung de 200 m trece cu 72 km/h printr-un tunel de 600 m. Cât durează până iese tot?
+72 : 3,6 = 20 m/s. Distanța: 200 + 600 = 800 m. Timp: 40 s.
+Dus cu 60 km/h și întors cu 40 km/h, 120 km pe sens: timp 2 + 3 = 5 h, viteza medie 240/5 = 48 km/h, nu 50.
+## Greșeli frecvente
+Faci media vitezelor în loc de distanță totală pe timp total.
+Uiți lungimea trenului.
+Amesteci km/h cu secunde.
+## Întrebări
+? 90 km/h înseamnă:
++ 25 m/s
+- 9 m/s
+- 324 m/s
+= 90 : 3,6.
+? Linie orizontală pe graficul distanță-timp:
++ corpul stă pe loc
+- viteză mare
+- corpul se întoarce
+= Distanța nu se schimbă.
+? Două mașini la 300 km una de alta, cu 70 și 80 km/h, una spre alta. Se întâlnesc după:
++ 2 h
+- 30 h
+- 4 h
+= 300 : 150.
+? Alergi 400 m în 80 s. Viteza este:
++ 5 m/s
+- 0,2 m/s
+- 32 m/s
+= 400 : 80.
+? Un tren de 100 m trece pe lângă un stâlp cu 10 m/s. Durează:
++ 10 s
+- 1 s
+- 100 s
+= Parcurge lungimea lui.
+# Pârghii, plan înclinat și randament: unelte care ne ajută
+@cuvinte pârghie, scripete, roabă, clește, randament, mașini simple, plan înclinat, regula de aur, brațul forței, balansoar, gimnaziu
+## Pe scurt
+Mașinile simple nu economisesc energie, ci forță. Ce câștigi la forță pierzi la distanță. O pârghie lungă te lasă să ridici ceva greu cu puțină forță.
+## Definiții
+Brațul forței: distanța perpendiculară de la punctul de sprijin la direcția forței.
+Randament: ce parte din lucrul făcut este folositoare.
+Regula de aur a mecanicii: forță mai mică, drum mai lung.
+## Formule
+F·b_F = R·b_R
+Scripete fix: F = R; scripete mobil: F = R/2
+Plan înclinat fără frecare: F·l = G·h
+η = lucru util / lucru consumat
+## Exemplu rezolvat
+Un copil de 30 kg stă la 2 m de centrul unui balansoar. Unde stă tatăl, de 75 kg, ca să fie echilibru? 30·2 = 75·b, b = 0,8 m.
+Ridici o ladă de 600 N la 1 m pe o rampă de 4 m: fără frecare, F = 600·1/4 = 150 N. Dacă tragi de fapt cu 200 N: η = 600/800 = 75%.
+## Greșeli frecvente
+Crezi că pârghia micșorează lucrul mecanic.
+Măsori brațul de la capăt, nu de la punctul de sprijin.
+Obții randament peste 100% și nu te miri.
+## Întrebări
+? La un scripete mobil ideal ridici 100 N cu:
++ 50 N
+- 100 N
+- 200 N
+= Dar tragi de două ori mai multă sfoară.
+? Regula de aur spune:
++ ce câștigi la forță pierzi la drum
+- forța se dublează mereu
+- energia se creează
+= Lucrul mecanic rămâne același.
+? 20 N la 3 m echilibrează la 1 m:
++ 60 N
+- 20 N
+- 6,7 N
+= 20·3 = R·1.
+? De ce are roaba mânere lungi?
++ ca brațul forței să fie mare
+- ca să fie grea
+- ca să nu ruginească
+= Forța necesară scade.
+? Lucru util 300 J, consumat 400 J. η este:
++ 75%
+- 133%
+- 25%
+= 300/400.
+# Sunetul și auzul: înălțime, tărie, timbru, zgomot
+@cuvinte înălțimea sunetului, tăria sunetului, decibeli, timbru, hertz, frecvență, ultrasunete, căști tari, protecția auzului, ecou, viteza sunetului
+## Pe scurt
+Sunetul este o vibrație care se transmite prin aer, apă sau solide. Frecvența dă înălțimea, amplitudinea dă tăria, iar forma vibrației dă timbrul, adică felul în care deosebești o vioară de un pian.
+## Definiții
+Hertz (Hz): o vibrație pe secundă.
+Infrasunet: sub 20 Hz. Ultrasunet: peste 20 000 Hz.
+Decibel (dB): unitatea pentru tăria sunetului.
+## Formule
+v = d/t; aer 340 m/s, apă circa 1 500 m/s, oțel circa 5 000 m/s
+Ecou: d = v·t/2; îl auzi separat dacă peretele este la cel puțin 17 m
+## Exemplu rezolvat
+Strigi spre o stâncă și auzi ecoul după 2 s: d = 340·2/2 = 340 m.
+Tării obișnuite: șoaptă 30 dB, conversație 60 dB, concert 100-110 dB. Peste 85 dB, timp îndelungat, auzul se strică pentru totdeauna.
+Regulă simplă la căști: volum sub 60%, cel mult 60 de minute o dată.
+## Greșeli frecvente
+Confunzi sunet înalt (subțire) cu sunet tare.
+Crezi că sunetul trece prin vid. În spațiu nu se aude nimic.
+Uiți să împarți la 2 la ecou.
+## Întrebări
+? Ce schimbă frecvența mai mare?
++ sunetul devine mai înalt
+- sunetul devine mai tare
+- sunetul dispare
+= Tăria depinde de amplitudine.
+? Prin ce nu trece sunetul?
++ vid
+- apă
+- fier
+= Are nevoie de un material.
+? Ecou după 1 s. Distanța este:
++ 170 m
+- 340 m
+- 680 m
+= 340·1/2.
+? Unde merge sunetul cel mai repede?
++ prin oțel
+- prin aer
+- prin apă
+= Particulele sunt legate strâns.
+? De la ce tărie, timp îndelungat, este în pericol auzul?
++ 85 dB
+- 30 dB
+- 50 dB
+= Celulele auditive nu se refac.
